@@ -57,7 +57,9 @@ const tutPicNote = (c) =>
   / free"/.test(c.html)
     ? "a real photograph, not the drawing described in the unit. You cannot see it, so don't describe what is in it beyond what its subject is called in the unit"
     : c.html.match(/(?:alt|aria-label)="([^"]{3,120})"/)?.[1] || "a picture";
-const tutShowable = (c) => tutIsPic(c) || tutEqs(c).length > 0;
+// the unit's 3D scenes card: IAm can put the scene itself on the board
+const tutIsSim = (c) => c.key === "sims";
+const tutShowable = (c) => tutIsPic(c) || tutIsSim(c) || tutEqs(c).length > 0;
 const tutCards = (id) =>
   FXALL.map((c, i) => [c, i])
     .filter(([c]) => c.sec === id)
@@ -70,11 +72,13 @@ const tutCards = (id) =>
         .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
         .replace(/\s+/g, " ")
         .trim();
-      return tutIsPic(c)
-        ? `${words} [picture ${i}: ${tutPicNote(c)}]`.trim()
-        : tutEqs(c).length
-          ? `${words} [equation ${i}: ${tutEqs(c).join("; ")}]`
-          : words;
+      return tutIsSim(c)
+        ? `[3D scene ${i}: ${words}. A live picture the child can turn, with sliders to change it]`
+        : tutIsPic(c)
+          ? `${words} [picture ${i}: ${tutPicNote(c)}]`.trim()
+          : tutEqs(c).length
+            ? `${words} [equation ${i}: ${tutEqs(c).join("; ")}]`
+            : words;
     })
     .filter(Boolean);
 // the numbers after SHOW: that name real picture cards not shown yet in this lesson, at most two; and the card as it is drawn in the chat
@@ -85,6 +89,7 @@ const tutShowIds = (str, now) =>
     .slice(0, 2);
 // what is drawn in the chat: only the picture (with its credit), drawing, table or chart of the card, never the card's words; or just its equations
 const tutPicHtml = (n) => {
+  if (tutIsSim(FXALL[n])) return simBoardHtml(FXALL[n].html);
   const box = document.createElement("div");
   box.innerHTML = FXALL[n].html;
   const seen = [...box.querySelectorAll("figure, .fximg, table, svg")].filter(
@@ -109,7 +114,10 @@ function tutBoardDraw() {
   const key = L.join() + ":" + TUT.at;
   if (L.length && board.dataset.key !== key) {
     board.dataset.key = key;
+    board.querySelector(".fxsim")?.simStop?.();
     board.innerHTML = `${L.length > 1 ? `<div class="row tutnav"><button class="btn line sm" data-tut="prev" aria-label="Earlier picture" ${TUT.at ? "" : "disabled"}>◀</button><span class="xs muted">${TUT.at + 1} of ${L.length}</span><button class="btn line sm" data-tut="next" aria-label="Later picture" ${TUT.at < L.length - 1 ? "" : "disabled"}>▶</button></div>` : ""}<div class="tutpic">${tutPicHtml(L[TUT.at])}</div>`;
+    const sim = board.querySelector(".fxsim");
+    if (sim) simBoard(sim);
   }
 }
 // the chat follows what IAm is saying, unless the child has scrolled up to read; scrolling back to the bottom picks it up again
@@ -195,10 +203,10 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
 - Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
-- Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart) or [equation N: the equations]. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
+- Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart), [equation N: the equations] or [3D scene N: its name]. A 3D scene is a live picture the child can turn and change with sliders: put it on their screen when the idea is something to try, and invite them to play with it ("slide it and tell me what you see"). When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
 const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
-SHOW: the number of a [picture N] or [equation N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
+SHOW: the number of a [picture N], [equation N] or [3D scene N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
 SAY: what you say aloud. It can run over several sentences and can include quotation marks.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
@@ -960,6 +968,7 @@ function tutDialog() {
     }
   });
   d.addEventListener("close", () => {
+    d.querySelector(".tutboard .fxsim")?.simStop?.();
     if (TUT) TUT.hands = false;
     tutStopTalk();
     tutMic();

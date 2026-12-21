@@ -4662,6 +4662,10 @@ input.fxin {
     display: none;
   }
 }
+.tutboard .fxsim .sim3d {
+  margin-inline: 0;
+  border-radius: 16px;
+}
 .simcv {
   display: block;
   width: 100%;

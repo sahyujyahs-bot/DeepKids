@@ -79,9 +79,9 @@ SUBI = {x['id']: i for i, x in enumerate(SUBL)}   # curriculum order
 data['units'] = {}
 import re, importlib.util as _iu
 _sp = _iu.spec_from_file_location('c3d', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'c3_daily.py')); _m = _iu.module_from_spec(_sp); _sp.loader.exec_module(_m); C3D = _m.X   # NCERT Class 3 chapter extras (jokes and more)
-FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "videos", "how_we_found_out", "story", "games", "worksheets", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
+FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "sims", "videos", "how_we_found_out", "story", "games", "worksheets", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
 FLOWK = ("games", "experiments", "activities", "projects", "challenges")
-PLAB = {"explanations_more": "More core ideas", "intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
+PLAB = {"explanations_more": "More core ideas", "sims": "Try it in 3D", "intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
         "challenging": "Is this true?", "big_questions": "Big questions", "roots": "Roots", "videos": "Watch", "quiz": "Quiz", "open_questions": "Nobody knows yet",
         "jokes": "Jokes", "maths": "Maths", "applications": "Where people use it", "photos": "Real pictures", "spotted": "Spot it around you", "did_you_know": "Did you know?",
         "ask_kids": "Questions for the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
@@ -94,7 +94,7 @@ SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.js
 # the Main flow's order in every unit (mirrors FXMAIN in the app): do, think, learn, do, learn, play, think, test. Today and the
 # Plan take a unit's parts in this order, so the parts come first that the unit's Main flow shows: the Required and Recommended
 # ones, the story, and an Optional experiment, activity and game when the unit has no other of that kind
-FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "experiments", "how_we_found_out", "games", "roots", "big_questions", "quiz")
+FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "sims", "experiments", "how_we_found_out", "games", "roots", "big_questions", "quiz")
 def main_first(u, out):
     pick = [p for p in out if p[10] != 'opt' or p[2] == 'story']
     for k in ('activities', 'experiments', 'games'):
@@ -109,7 +109,7 @@ def unit_parts(u):
     if 'opt' in tg and any(t not in (None, 'opt') for t in tg) and 'explanations' in order and 'explanations_more' not in order: order.insert(order.index('explanations') + 1, 'explanations_more')
     if u.get('roots') and 'roots' not in order: order.append('roots')
     if u.get('how_we_found_out') and 'how_we_found_out' not in order: order.append('how_we_found_out')
-    for k in ("videos", "jokes", "maths", "applications", "photos", "spotted", "did_you_know", "ask_kids", "song", "links", "buy"):
+    for k in ("videos", "jokes", "maths", "applications", "photos", "sims", "spotted", "did_you_know", "ask_kids", "song", "links", "buy"):
         if k not in order: order.append(k)
     ents = {x['id']: (k, x) for k in FLOWK for x in u.get(k, [])}
     ents.update({w['id']: ('worksheets', w) for w in u.get('worksheets', [])})
@@ -141,7 +141,7 @@ def unit_parts(u):
         first = next((p[0] for p in out if p[2] == kind), None)
         if first: need.add(first)
     for p in out:
-        p.append(('opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out', 'ask_kids') else 'opt'))
+        p.append(('opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out', 'ask_kids', 'sims') else 'opt'))
     return main_first(u, out)
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing

@@ -36,9 +36,8 @@ function simCards(u) {
     .join("");
 }
 async function simOpen(b) {
-  const host = b.parentNode,
-    sim = SIMS[host.dataset.sim];
-  if (!sim) return;
+  const host = b.parentNode;
+  if (!SIMS[host.dataset.sim]) return;
   b.disabled = true;
   b.textContent = "Loading…";
   try {
@@ -48,9 +47,39 @@ async function simOpen(b) {
     b.textContent = "🔬 Try it in 3D";
     return toast("The 3D picture needs the internet the first time. Try again when you are online.");
   }
+  simMount(host);
+}
+// draw the scene named on the host (with a row of buttons to pick another, when the unit has several)
+function simMount(host) {
+  const sim = SIMS[host.dataset.sim],
+    all = (host.dataset.all || "").split(",").filter((id) => SIMS[id]);
   host.classList.remove("fxvid");
-  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas></div><div class="simctl"></div><p class="mosay simsay" aria-live="polite"></p><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
+  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas></div>${
+    all.length > 1
+      ? `<div class="row">${all.map((id) => `<button class="chip" data-fx="simpick" data-sim="${esc(id)}" aria-pressed="${id === host.dataset.sim}">${esc(SIMS[id].title)}</button>`).join("")}</div>`
+      : ""
+  }<div class="simctl"></div><p class="mosay simsay" aria-live="polite"></p><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
   simStart(host, sim);
+}
+function simPick(b) {
+  const host = b.closest(".fxsim");
+  host.simStop?.();
+  host.dataset.sim = b.dataset.sim;
+  simMount(host);
+}
+// IAm's board: the unit's 3D scenes card becomes the live scene itself, which starts at once (the child asked to see it)
+const simBoardHtml = (cardHtml) => {
+  const ids = [...cardHtml.matchAll(/data-sim="([^"]+)"/g)].map((m) => m[1]);
+  return `<div class="fxsim" data-sim="${esc(ids[0])}" data-all="${esc(ids.join(","))}"><p class="fxsm">Loading the 3D picture…</p></div>`;
+};
+async function simBoard(host) {
+  try {
+    await threeLoad();
+  } catch (e) {
+    host.innerHTML = '<p class="fxsm">The 3D picture needs the internet the first time.</p>';
+    return;
+  }
+  if (host.isConnected) simMount(host);
 }
 function simReset(b) {
   const host = b.closest(".fxsim");

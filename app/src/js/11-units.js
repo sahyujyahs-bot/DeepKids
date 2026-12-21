@@ -517,6 +517,7 @@ const FXORDER = [
   "experiments",
   "terms",
   "explanations",
+  "sims",
   "videos",
   "how_we_found_out",
   "story",
@@ -535,7 +536,6 @@ const FXORDER = [
   "did_you_know",
   "ask_kids",
   "photos",
-  "sims",
   "models",
   "jokes",
   "song",
@@ -925,6 +925,7 @@ const FXS = {
   maths: ["Maths time", "➗", "Real problems from our experiments. Each one brings its maths idea into your queue."],
   applications: ["Real-life uses", "⚙️", "Where people put this idea to work."],
   photos: ["Real pictures", "📷", "Real photos and old drawings from free books, with who made them."],
+  sims: ["Try it in 3D", "🔬", "A scene to turn and change, to see the idea work."],
   spotted: ["Spot it around you", "🔍", "Look for these at home and outside this week."],
   ask_kids: ["Questions for the day", "🗣️", "For the parent: drop these in at meals and on walks."],
   song: ["Song", "🎵", "Our song for this topic."],
@@ -1040,6 +1041,7 @@ const fxGroup = (k) =>
     explanations: "idea",
     terms: "idea",
     how_we_found_out: "idea",
+    sims: "idea",
     applications: "idea",
     big_questions: "think",
     open_questions: "think",
@@ -1263,6 +1265,7 @@ const FXMAIN = [
   "ask_kids",
   "story",
   "explanations",
+  "sims",
   "experiments",
   "how_we_found_out",
   "games",
@@ -1281,6 +1284,7 @@ const FXSTAGE = {
   roots: "Think",
   big_questions: "Think",
   explanations: "Learn",
+  sims: "Learn",
   how_we_found_out: "Learn",
   games: "Play",
   quiz: "Test",
@@ -2009,6 +2013,7 @@ function fxClick(e) {
   if (a === "play") return ytPlay(b);
   if (a === "sim") return simOpen(b);
   if (a === "simreset") return simReset(b);
+  if (a === "simpick") return simPick(b);
   if (a === "m3d") {
     const v = b.parentNode;
     v.innerHTML = `<iframe src="https://sketchfab.com/models/${encodeURIComponent(v.dataset.sk)}/embed?autostart=1&ui_infos=0&ui_hint=2" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen title="3D model"></iframe>`;
