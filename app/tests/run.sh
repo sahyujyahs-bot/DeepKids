@@ -15,6 +15,7 @@ node "$ROOT/app/tests/matrix.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/clickall.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitflow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/tutor.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/tutorsim.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/tutorvoice.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/gcal.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/lenscard.js" http://127.0.0.1:8777/app.html
