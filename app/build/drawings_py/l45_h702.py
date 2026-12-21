@@ -36,16 +36,12 @@ put('sci.evolution.fossils-and-extinction.L4', 'term.31', pterosaur())
 
 # 2 falling paper
 def paper():
-    b = sun(0, 0, 0)[:0]
-    b += thin(0, 0, 0, 0)
-    b += path('M300,230 L520,190 L560,230 L340,275Z', '#ffffff')
-    b += thin(330,240,470,214,GREY,3)+thin(345,255,495,228,GREY,3)
-    for x in (340, 420, 500):
-        b += arrow(x, 340, x, 290)
-    b += arrow(430, 250, 430, 500)
-    b += T(430, 385, 'air resistance', 's').replace('x="430"', 'x="620"').replace('y="385"', 'y="330"')
-    b += T(520, 440, 'gravity', 's').replace('x="520"', 'x="530"')
-    b += T(400, 70, 'A sheet falling', 't')
+    b = path('M250,250 L550,215 L590,262 L290,300Z', '#ffffff')
+    b += thin(285, 262, 480, 240, GREY, 3) + thin(300, 278, 515, 252, GREY, 3)
+    b += arrow(330, 460, 330, 330) + T(330, 505, 'air resistance', 's')
+    b += arrow(470, 300, 470, 430) + T(470, 475, 'gravity', 's')
+    b += T(400, 90, 'A sheet drifting down', 't')
+    b += T(400, 135, 'the two arrows are the same length', 's')
     return b
 put('sci.motion.newtons-laws.L4', 'term.12', paper())
 
