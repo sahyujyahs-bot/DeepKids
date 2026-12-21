@@ -375,6 +375,11 @@ const NAV = [
   ["library", "Library"],
   ["stream", "Streams"],
 ];
+// a refresh comes back to the section that was open (kept for this browser tab only)
+const savedTab = () => {
+  const t = sessionStorage.getItem("dk-tab");
+  return NAV.some(([k]) => k === t) ? t : "today";
+};
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
 function render() {
@@ -452,6 +457,7 @@ function renderMain() {
   document.getElementById("me").innerHTML = meAvatar();
   document.getElementById("hello").innerHTML =
     `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
+  sessionStorage.setItem("dk-tab", tab);
   nav.innerHTML = NAV.map(
     ([k, n]) =>
       `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,

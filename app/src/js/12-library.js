@@ -1014,6 +1014,23 @@ async function noteGap(q) {
     await (await window.claude?.use?.("request"))?.saw({ topic: q });
   } catch (e) {}
 }
+// a search box shows Clear while its results are up and the box is empty or still holds what was searched for
+const findIsClear = (q, id) => {
+  const v = (document.getElementById(id)?.value ?? q ?? "").trim();
+  return !!(q || "").trim() && (!v || v === q.trim());
+};
+// takes the results and the typed words away together
+function clearFind(key, id) {
+  ui[key] = "";
+  render();
+  const i = document.getElementById(id);
+  if (i) i.value = "";
+}
+function findBoxTyped(i) {
+  const b = i.parentElement.querySelector("button[data-act]"),
+    q = i.id === "fq" ? ui.fq : ui.libq;
+  if (b) b.textContent = findIsClear(q, i.id) ? "Clear" : i.id === "fq" ? "Find" : "Search";
+}
 // a topic searched for on Today: shown, and recorded if nothing matched
 function findTopic(q) {
   ui.fq = q;
@@ -1053,7 +1070,7 @@ function topicsTab() {
       .slice()
       .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
       .slice(0, 8);
-  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
+  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">${findIsClear(q, "tq") ? "Clear" : "Search"}</button></div>
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
     h += matchPanel(q) + `</section>`;
@@ -1480,6 +1497,7 @@ Object.assign(ACT, {
     commit();
   },
   tfind(b, e, a, k) {
+    if (findIsClear(ui.libq, "tq")) return clearFind("libq", "tq");
     ui.libq = document.getElementById("tq")?.value || "";
     sfx("tap");
     render();
