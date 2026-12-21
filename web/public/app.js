@@ -11791,6 +11791,23 @@ async function noteGap(q) {
     await (await window.claude?.use?.("request"))?.saw({ topic: q });
   } catch (e) {}
 }
+// a search box shows Clear while its results are up and the box is empty or still holds what was searched for
+const findIsClear = (q, id) => {
+  const v = (document.getElementById(id)?.value ?? q ?? "").trim();
+  return !!(q || "").trim() && (!v || v === q.trim());
+};
+// takes the results and the typed words away together
+function clearFind(key, id) {
+  ui[key] = "";
+  render();
+  const i = document.getElementById(id);
+  if (i) i.value = "";
+}
+function findBoxTyped(i) {
+  const b = i.parentElement.querySelector("button[data-act]"),
+    q = i.id === "fq" ? ui.fq : ui.libq;
+  if (b) b.textContent = findIsClear(q, i.id) ? "Clear" : i.id === "fq" ? "Find" : "Search";
+}
 // a topic searched for on Today: shown, and recorded if nothing matched
 function findTopic(q) {
   ui.fq = q;
@@ -11830,7 +11847,7 @@ function topicsTab() {
       .slice()
       .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
       .slice(0, 8);
-  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
+  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">${findIsClear(q, "tq") ? "Clear" : "Search"}</button></div>
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
     h += matchPanel(q) + `</section>`;
@@ -12257,6 +12274,7 @@ Object.assign(ACT, {
     commit();
   },
   tfind(b, e, a, k) {
+    if (findIsClear(ui.libq, "tq")) return clearFind("libq", "tq");
     ui.libq = document.getElementById("tq")?.value || "";
     sfx("tap");
     render();
@@ -59622,7 +59640,7 @@ function exploreCard() {
 // search at the top of Today: a topic in, the units we have out, each one to do now, tomorrow or later
 function findBar() {
   const q = (ui.fq || "").trim();
-  return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
+  return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${findIsClear(q, "fq") ? "Clear" : "Find"}</button></div>${
     q ? matchPanel(q) : ""
   }</section>`;
 }
@@ -59732,10 +59750,8 @@ Object.assign(ACT, {
   },
   ffind() {
     sfx("tap");
-    if (ui.fq) {
-      ui.fq = "";
-      render();
-    } else findTopic((document.getElementById("fq")?.value || "").trim());
+    if (findIsClear(ui.fq, "fq")) clearFind("fq", "fq");
+    else findTopic((document.getElementById("fq")?.value || "").trim());
   },
   topen(b, e, a, k) {
     const id = b.dataset.id,
@@ -65424,7 +65440,7 @@ function googleFamily() {
     ui.lgBusy = true;
     openAccount("g" + g.id, (g.user_metadata?.full_name || g.user_metadata?.name || "").split(" ")[0]).then(() => {
       ui.lgBusy = false;
-      tab = "today";
+      tab = savedTab();
       render();
     });
   }
@@ -69310,6 +69326,11 @@ const NAV = [
   ["library", "Library"],
   ["stream", "Streams"],
 ];
+// a refresh comes back to the section that was open (kept for this browser tab only)
+const savedTab = () => {
+  const t = sessionStorage.getItem("dk-tab");
+  return NAV.some(([k]) => k === t) ? t : "today";
+};
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
 function render() {
@@ -69387,6 +69408,7 @@ function renderMain() {
   document.getElementById("me").innerHTML = meAvatar();
   document.getElementById("hello").innerHTML =
     `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
+  sessionStorage.setItem("dk-tab", tab);
   nav.innerHTML = NAV.map(
     ([k, n]) =>
       `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
@@ -70785,7 +70807,7 @@ document.addEventListener(
     if (!b) return;
     const id = b.dataset.act === "tfind" ? "tq" : "invName",
       v = (document.getElementById(id)?.value || "").trim();
-    if (!v) {
+    if (!v && !(id === "tq" && ui.libq)) {
       e.preventDefault();
       e.stopPropagation();
       sfx("no");
@@ -70797,10 +70819,14 @@ document.addEventListener(
   },
   true,
 );
+document.addEventListener("input", (e) => {
+  if (e.target.id === "fq" || e.target.id === "tq") findBoxTyped(e.target);
+});
 document.addEventListener("visibilitychange", trackVisibleTime);
 document.addEventListener("visibilitychange", tutVisible);
 /* History: every finished part, named clearly (lesson parts of board chapters too, not only whole chapters) */
 // To finish: units show all parts and the core path separately
+tab = savedTab();
 boot().then(() => {
   signInReturn();
   pickerLost();
