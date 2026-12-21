@@ -955,7 +955,11 @@
      "items": [
       {
        "f": "LOOSE BULB",
-       "b": "Unscrew the bulb one turn, so it still looks in place."
+       "b": "Unscrew the bulb one turn, so it still looks in place.",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CLIP ON THE PLASTIC",
@@ -983,7 +987,11 @@
       },
       {
        "f": "TIRED CELL",
-       "b": "Swap in a used-up cell from the drawer."
+       "b": "Swap in a used-up cell from the drawer.",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "PAPER UNDER THE BAND",

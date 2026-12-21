@@ -480,7 +480,11 @@
      "items": [
       {
        "f": "Led by the oldest female, often a grandmother.",
-       "b": "Elephant family"
+       "b": "Elephant family",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The mother lays all the eggs, deep in the nest.",

@@ -4650,7 +4650,11 @@
       },
       {
        "f": "I am penicillin, which kills many bacteria.",
-       "b": "Living being. Penicillin was first found in a mould called Penicillium. Family: medicine."
+       "b": "Living being. Penicillin was first found in a mould called Penicillium. Family: medicine.",
+       "img": {
+        "src": "media/cards/chemistry-in-industry-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am artemisinin, a newer medicine for malaria.",

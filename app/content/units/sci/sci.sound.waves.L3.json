@@ -515,7 +515,11 @@
       },
       {
        "f": "An auto driving down the road",
-       "b": "Not a wave. The auto itself travels along the road."
+       "b": "Not a wave. The auto itself travels along the road.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A twist running along the straw wave machine",

@@ -416,7 +416,11 @@
       },
       {
        "f": "Coconut water carton (star card)",
-       "b": "Dry bin. Paper, plastic and foil stuck together do not rot quickly."
+       "b": "Dry bin. Paper, plastic and foil stuck together do not rot quickly.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mango stone",

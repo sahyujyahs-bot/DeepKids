@@ -505,7 +505,11 @@
      "items": [
       {
        "f": "Amma calls you for breakfast, and you answer.",
-       "b": "Awake. You notice the world around you and answer it."
+       "b": "Awake. You notice the world around you and answer it.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You fly over the Howrah Bridge on a giant kite.",
