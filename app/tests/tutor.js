@@ -415,7 +415,8 @@ const ID = "sci.food.healthy-food.L1";
         TUT_METHOD.includes("no deeper definition") &&
         TUT_METHOD.includes("not a push or a pull") &&
         TUT_METHOD.includes("say its name") &&
-        TUT_METHOD.includes("short quiz"),
+        TUT_METHOD.includes("short quiz") &&
+        TUT_METHOD.includes("wait until they say they have them"),
     ),
   );
   ok(
