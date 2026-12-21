@@ -5139,10 +5139,23 @@ dialog .fxfab {
 .tutok {
   display: grid;
   justify-items: center;
-  gap: 12px;
-  max-width: 100%;
-  padding: 18px 16px;
+  gap: 14px;
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 8px 8px 24px;
+  background: none;
+  box-shadow: none;
   text-align: center;
+}
+.tutok .iam.hero {
+  width: 190px;
+  margin: 0;
+}
+.tuttitle {
+  margin: 0;
+  font-size: var(--fs-head);
+  line-height: 1.3;
 }
 .tutok .btn {
   width: 100%;
@@ -5154,11 +5167,29 @@ dialog .fxfab {
 .tutnote {
   color: var(--muted);
   font-size: var(--fs-small);
-  text-align: left;
 }
 .tutvoice {
   display: grid;
   gap: 2px;
+}
+/* the lesson takes the whole screen; on a wide screen the talk stays in a readable column */
+#fxTutor {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: 100dvh;
+  margin: 0;
+}
+#fxTutor .fxcbox {
+  height: 100dvh;
+  border-radius: 0;
+}
+#fxTutor .fxchead,
+#fxTutor .iamchap,
+#fxTutor .fxmsgs,
+#fxTutor .fxcin,
+#fxTutor .tutboard {
+  padding-inline: max(16px, calc((100% - 760px) / 2));
 }
 .tutmic[aria-pressed="true"] {
   background: var(--peri);
@@ -10018,9 +10049,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="20cd1663e01807848b";window.DK_APPV="20cd1663e0";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=20cd1663e01807848b"></script>
+<script>window.DK_BUILD="9b026eb7591807848b";window.DK_APPV="9b026eb759";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=9b026eb7591807848b"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=20cd1663e01807848b"></script>
+<script src="/platform.js?v=9b026eb7591807848b"></script>
 </body>
 </html>
