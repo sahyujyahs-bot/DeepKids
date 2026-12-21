@@ -1181,7 +1181,7 @@ function fxTutor(u, focus = null) {
   T0.intro = (T0.intro || 0) + 1;
   save();
   d.querySelector(".fxmsgs").innerHTML =
-    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : `IAm will teach “${esc(u.title)}”.`}</b>
+    `<div class="fxm ai tutok">${iamFace("hero")}<h2 class="tuttitle">${M?.ts ? `Welcome back! Let's carry on with “${esc(u.title)}”.` : `IAm will teach “${esc(u.title)}”.`}</h2>
     <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name. The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
     <button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
