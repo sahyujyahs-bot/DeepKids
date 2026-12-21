@@ -314,6 +314,29 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(900);
   ok("he offers when Today sends the child straight in", !!(await p.$(".tutoffer")));
   await p.click('#fxDlg [data-fx="tutorno"], .tutoffer [data-fx="tutorno"]');
+  // coming from a button for one part (a project from Today), he offers that part, and the lesson starts on it
+  const want = await p.evaluate(async (id) => {
+    ui.tutOffered = new Set();
+    await fxOpen(id);
+    const c =
+        FXALL.find((x) => FXALL.sections.find((q) => q.id === x.sec)?.kind === "projects") || FXALL[FXALL.length - 1],
+      sec = FXALL.sections.find((q) => q.id === c.sec);
+    ui.tutOffered = new Set();
+    await fxOpen(id, false, "", c.key);
+    window.WANT = sec.id;
+    return FXKC[fxGroup(sec.kind)][0].toLowerCase();
+  }, ID);
+  await p.waitForTimeout(900);
+  ok(
+    "the offer names the part the button led to",
+    await p.evaluate(
+      (w) => new RegExp("this " + w).test(document.querySelector(".tutoffer .fxm")?.innerText || ""),
+      want,
+    ),
+  );
+  await p.click('.tutoffer [data-fx="tutoryes"]');
+  ok("saying yes starts the lesson on that part", await p.evaluate(() => TUT?.focus?.id === window.WANT));
+  await p.evaluate(() => document.getElementById("fxTutor").close());
   // the chat with IAm on a unit has a way into the lesson too
   await p.evaluate(() => fxChat("", false, iamWhere()));
   await p.waitForTimeout(300);

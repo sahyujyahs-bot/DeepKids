@@ -306,6 +306,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
       .join(" | ") || "none left"
   }`;
   const input = `The child is about ${age} years old. ${tutKid()}
+${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
@@ -1031,13 +1032,15 @@ function tutDialog() {
   return d;
 }
 // when a unit opens, the lion already on screen offers to teach it: a cloud by him, said aloud; once for each unit while the app stays open
-function tutOffer(u) {
+function tutOffer(u, focus = null) {
   const fab = document.getElementById("fxFab");
   if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
-  const say = tutSt().units[u.id]?.ts
-      ? "Welcome back! Shall we carry on with this lesson?"
-      : "Hello! Shall I teach you this lesson?",
+  ui.tutFocus = focus;
+  const what = focus ? `this ${FXKC[fxGroup(focus.kind)][0].toLowerCase()}` : "this lesson",
+    say = tutSt().units[u.id]?.ts
+      ? `Welcome back! Shall we carry on with ${what}?`
+      : `Hello! Shall I teach you ${what}?`,
     r = fab.getBoundingClientRect(),
     w = Math.min(300, innerWidth - 24),
     cloud = document.createElement("div");
@@ -1056,7 +1059,7 @@ function tutOffer(u) {
 function tutOfferAnswer(u, yes) {
   document.querySelector(".tutoffer")?.remove();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
-  if (yes) fxTutor(u);
+  if (yes) fxTutor(u, ui.tutFocus);
 }
 // the parent chooses IAm's deep voice (paid in credits) or the phone's own (free)
 const tutVoiceSay = () =>
@@ -1076,7 +1079,7 @@ function tutVoiceTap(b) {
   b.previousElementSibling.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
-function fxTutor(u) {
+function fxTutor(u, focus = null) {
   if (!fxTutorOn()) {
     toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
     fxClose();
@@ -1086,7 +1089,7 @@ function fxTutor(u) {
     d = tutDialog();
   FXU = u;
   FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
-  TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
+  TUT = { u, flow: tutFlow(u), chat: [], txt: {}, focus };
   d.querySelector(".tutboard").hidden = true;
   delete d.querySelector(".tutboard").dataset.key;
   d.querySelector(".fxmsgs").dataset.up = "0";
