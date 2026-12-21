@@ -3759,9 +3759,95 @@ button.card:active,
   min-width: 0;
   overflow-wrap: anywhere;
 }
-.thingl {
+/* a section of a card that opens and closes: its name, how many things are inside, an arrow */
+.mfold {
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--ink) 4%, var(--surface));
+}
+.mfold .mfold {
+  background: var(--surface);
+}
+.mfold > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--tap);
+  padding: 8px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.mfold > summary::-webkit-details-marker {
+  display: none;
+}
+.mfold > summary b {
+  flex: 1;
+  min-width: 0;
+  font: 600 var(--fs-body) / 1.3 var(--body);
+}
+.mfold > summary .ico {
+  flex: none;
+  transform: rotate(90deg);
+  color: var(--muted);
+}
+.mfold[open] > summary .ico {
+  transform: rotate(-90deg);
+}
+.mcount {
+  flex: none;
+  min-width: 26px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 600 var(--fs-small) / 1.4 var(--body);
+  text-align: center;
+}
+.mfold .mfold .mcount {
+  background: var(--track);
+}
+.mbody {
+  display: grid;
+  gap: 8px;
+  padding: 0 14px 14px;
+}
+/* a piece of the family's own material */
+.mbhead {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.mbhead h3 {
+  font: 600 var(--fs-head) / 1.25 var(--body);
+  overflow-wrap: anywhere;
+}
+.mbusy {
   display: grid;
   gap: 6px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--sun) 30%, var(--surface));
+  font: 600 var(--fs-body) / 1.4 var(--body);
+}
+.mbusy span {
+  display: flex;
+  gap: 4px;
+}
+.mbusy i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: dkdot 1s infinite;
+}
+.mbusy i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.mbusy i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.mbusy small {
+  font: 500 var(--fs-small) / 1.4 var(--body);
+  color: var(--muted);
 }
 .irow {
   display: grid;
@@ -10533,6 +10619,10 @@ function pathMap(units) {
      .join("")}</div>`;
 }
 
+// a section that opens and closes (a name, how many things are inside, then them); it stays as the family left it through every redraw
+const fold = (id, title, count, body, open) =>
+  `<details class="mfold" data-fold="${esc(id)}"${(ui.folds?.[id] ?? open) ? " open" : ""}><summary><b>${title}</b>${count == null ? "" : `<span class="mcount">${count}</span>`}${icon("next")}</summary><div class="mbody">${body}</div></details>`;
+
 /* Saving and loading, accounts, export and import */
 let ACC = null,
   DBR = null,
@@ -12013,6 +12103,17 @@ function buildDayPlan(date) {
     // the family's own notes that go with this lesson: on its days until each is ticked once
     if (!l.done) {
       shelfAdd(l.u);
+      mbForUnit(l.u.c?.unit)
+        .slice(0, 2)
+        .forEach((b) =>
+          once("mat-" + b.id + "-" + l.u.k, 10, {
+            kind: "mynote",
+            mk: l.u.k,
+            unit: true,
+            title: "Your notes: " + b.title,
+            sub: "A part of " + l.u.title + ", added by you",
+          }),
+        );
       myNotesFor(l.u)
         .slice(0, 2)
         .forEach((m) =>
@@ -18210,6 +18311,23 @@ function fxCards(u) {
       SL.push({ ...m, n: got.length });
     }
   }
+  // the family's own material that they added to this unit: one more part at the end, only for them
+  for (const b of mbForUnit(u.id)) {
+    const n0 = C.length;
+    mbCards(b).forEach(([html, say], i) => add("mine." + b.id + "." + i, html, say));
+    const got = C.slice(n0),
+      id = "mine-" + b.id;
+    got.forEach((c) => (c.sec = id));
+    SL.push({
+      id,
+      title: b.title,
+      emoji: "📎",
+      kind: "mine",
+      mins: Math.max(3, got.length * 2),
+      lead: "From your own material. Only your family sees this part.",
+      n: got.length,
+    });
+  }
   C.sections = SL;
   return C;
   function fxOne(o) {
@@ -18913,9 +19031,9 @@ const fxTabOrder = (u, SL, f) => {
   if (f === "all") return [];
   const at = (k) => {
       const i = FXMAIN.indexOf(k);
-      return i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
+      return k === "mine" ? FXMAIN.length : i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
     },
-    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story",
+    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story" || s.kind === "mine",
     pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
     main = ["activities", "experiments", "games"]
       .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
@@ -21147,22 +21265,32 @@ function thingCover(i) {
 }
 // everything DeepKids has on a name, found with no web search: the lessons that list it (listed) and the lessons, streams,
 // lens, games and questions that match its words. Open each one or add it to the plan.
-function thingMatches(name, listed = []) {
+function thingMatches(id, name, listed = []) {
   const seen = new Set(),
     L = [...listed, ...topicHits(name, 1, 30)]
       .filter((u) => !seen.has(u.k) && seen.add(u.k))
       .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    M = contentMatches(name, 8);
-  return `<details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
-    L.length
-      ? L.slice(0, 30)
-          .map(
+    G = contentGroups(contentMatches(name, 8)),
+    n = L.length + G.lens.length + G.streams.length + G.more.length,
+    sub = (key, title, rows) => (rows.length ? fold(`${id}-${key}`, title, rows.length, rows.join("")) : "");
+  return fold(
+    id,
+    "What we have on it",
+    n,
+    n
+      ? sub(
+          "units",
+          "Units and lessons",
+          L.slice(0, 30).map(
             (u) =>
               `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
-          )
-          .join("")
-      : ""
-  }${contentRows(M)}${L.length + M.n ? "" : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`}</details>`;
+          ),
+        ) +
+          sub("streams", "Streams", G.streams) +
+          sub("lens", "Lens", G.lens) +
+          sub("more", "Games, questions and papers", G.more)
+      : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`,
+  );
 }
 function shelfThing(i, use) {
   const name = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
@@ -21175,7 +21303,7 @@ function shelfThing(i, use) {
         : ""
     }</div>
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
-    ${thingMatches(name, use[i.id] || [])}</div>`;
+    ${thingMatches("tm-" + i.id, name, use[i.id] || [])}</div>`;
 }
 // a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
@@ -21638,28 +21766,35 @@ function contentMatches(text, n = 3) {
 // one result that is not a unit: its kind above, its name, and where it opens
 const matchRow = (kind, title, act) =>
   `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
-function contentRows(M) {
-  const rows = [
-    ...M.lens.map((r) =>
+// what else DeepKids has on a topic, in groups: lens, streams, and games, questions and papers
+function contentGroups(M) {
+  return {
+    lens: M.lens.map((r) =>
       matchRow(
         `Learn through ${esc(r.L.name.toLowerCase())}`,
         r.m.t,
         `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
       ),
     ),
-    ...M.streams.map((B) =>
+    streams: M.streams.map((B) =>
       matchRow(
         `Streams › ${esc(strmOf(B).name)} · Level ${B.level}`,
         B.name,
         `data-act="strmopen" data-id="${esc(B.id)}"`,
       ),
     ),
-    ...M.games.map((r) =>
-      matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
-    ),
-    ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
-    ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
-  ];
+    more: [
+      ...M.games.map((r) =>
+        matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
+      ),
+      ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
+      ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
+    ],
+  };
+}
+function contentRows(M) {
+  const G = contentGroups(M),
+    rows = [...G.lens, ...G.streams, ...G.more];
   return rows.length
     ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>`
     : "";
@@ -23698,36 +23833,153 @@ function mbProgress(b) {
       : ""
   }`;
 }
+// the family's material added to a DeepKids unit as one more part, for this family only
+const mbForUnit = (unitId) => (S.mine?.books || []).filter((b) => b.text && (b.units || []).includes(unitId));
+// its cards: the summary and key points when there are some, the words themselves, then the quiz when there is one
+function mbCards(b) {
+  const o = b.out || {},
+    eb = `<span class="fxeb">📎 From your material · ${esc(b.title)}</span>`,
+    card = (h, body, say) => [`<div class="fxtxt">${eb}<h2>${esc(h)}</h2>${body}</div>`, say];
+  const C = [];
+  if (o.summary)
+    C.push(
+      card(
+        "In short",
+        `<p>${esc(o.summary)}</p>${(o.points || []).length ? `<ul>${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}`,
+        o.summary,
+      ),
+    );
+  const paras = b.text.split(/\n{2,}/).filter((p) => p.trim()),
+    chunks = [];
+  paras.forEach((p) =>
+    chunks.length && chunks[chunks.length - 1].length + p.length < 700
+      ? (chunks[chunks.length - 1] += "\n\n" + p)
+      : chunks.push(p),
+  );
+  chunks.slice(0, 6).forEach((c, i) =>
+    C.push(
+      card(
+        i ? "Your material, continued" : "Your material",
+        c
+          .split(/\n+/)
+          .map((p) => `<p>${esc(p)}</p>`)
+          .join(""),
+        c,
+      ),
+    ),
+  );
+  if ((o.quiz || []).length)
+    C.push(
+      card(
+        "Check yourself",
+        `<ol>${o.quiz.map((x) => `<li>${esc(x.q)}</li>`).join("")}</ol>`,
+        o.quiz.map((x) => x.q).join(" "),
+      ),
+    );
+  return C;
+}
+// the DeepKids units that match a piece of material, to add it to
+const mbUnitHits = (b) =>
+  topicHits([b.title, ...(b.topics || [])].join(" "), 1, 12)
+    .filter((u) => u.k.startsWith("unit|"))
+    .slice(0, 5);
+function mbAttachHtml(b) {
+  if (!b.text) return "";
+  const U = mbUnitHits(b);
+  return U.length
+    ? fold(
+        "mb-" + b.id + "-attach",
+        "Add it to a unit",
+        U.length,
+        `<p class="xs muted">It becomes one more part at the end of that unit, for your family only. You can take it out again.</p>${U.map(
+          (u) => {
+            const id = u.k.slice(5),
+              on = (b.units || []).includes(id);
+            return `<div class="lrow"><button class="plain" data-act="mbunit" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b></button><button class="btn xs ${on ? "" : "soft"}" data-act="mbattach" data-id="${esc(b.id)}" data-u="${esc(id)}">${on ? "✓ Added · take out" : "Add as a part"}</button></div>`;
+          },
+        ).join("")}`,
+      )
+    : "";
+}
+function myBooksAttach(id, unitId) {
+  const b = mbBook(id);
+  if (!b) return;
+  const on = (b.units || []).includes(unitId);
+  b.units = on ? b.units.filter((x) => x !== unitId) : [...(b.units || []), unitId];
+  FXALL = []; // a unit open behind this draws its parts again
+  sfx("ok");
+  toast(on ? "Taken out of the unit" : "Added to the unit as a part. Open the unit to see it.");
+  mbSaved();
+}
 // one thing the family added: what can be done with it, what was made, the lessons made from it, and what DeepKids has that matches it
 function mbCard(b) {
-  const o = b.out || {};
-  return `<section class="card ${subjClass(b.subj)}"><div class="sech"><h3 class="fs5">${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
+  const o = b.out || {},
+    id = "mb-" + b.id,
+    busy = ui.mbBusyId === b.id && ui.mbBusy,
+    done = (k) => (k === "lessons" ? b.lessons?.length : o[k]);
+  return `<section class="card mbcard ${subjClass(b.subj)}"><div class="mbhead"><h3>${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
       ${b.err ? `<p class="sm note">${esc(b.err)}</p>` : ""}
+      ${busy ? `<div class="mbusy" role="status"><span><i></i><i></i><i></i></span>${esc(ui.mbBusy)}<small>This can take a minute. You can leave this page; it keeps going.</small></div>` : ""}
       ${
         b.text
           ? `<div class="row chips">${["summary", "quiz", "fix", "lessons"]
               .map(
                 (k) =>
-                  `<button class="chip" data-act="mbdo" data-id="${esc(b.id)}" data-do="${k}" ${ui.mbBusy ? "disabled" : ""}>${(k === "lessons" ? b.lessons?.length : o[k === "fix" ? "fix" : k]) ? "✓ " : ""}${MB_DO[k]}</button>`,
+                  `<button class="chip" data-act="mbdo" data-id="${esc(b.id)}" data-do="${k}" ${ui.mbBusy ? "disabled" : ""}>${done(k) ? "✓ " : ""}${MB_DO[k]}</button>`,
               )
               .join("")}</div>`
           : ""
       }
-      ${o.summary ? `<div class="note"><b>Summary</b><p class="sm">${esc(o.summary)}</p>${(o.points || []).length ? `<ul class="sm">${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}</div>` : ""}
-      ${(o.quiz || []).length ? `<details class="thingl"><summary class="link pointer">Quiz · ${o.quiz.length} questions</summary>${o.quiz.map((x, i) => `<p class="sm"><b>${i + 1}. ${esc(x.q)}</b><br><span class="muted">${esc(x.a)}</span></p>`).join("")}</details>` : ""}
-      ${Array.isArray(o.fix) ? `<div class="note"><b>Mistakes</b>${o.fix.length ? o.fix.map((x) => `<p class="sm">✗ ${esc(x.said)}<br>✓ <b>${esc(x.right)}</b><br><span class="muted">${esc(x.why)}</span></p>`).join("") : `<p class="sm">Nothing wrong found.</p>`}</div>` : ""}
-      ${(b.lessons || [])
-        .map(
-          (u) =>
-            `<div class="row between nowrap"><button class="plain" data-act="chapter" data-k="${esc(u.k)}" style="text-align:left;min-width:0"><b>${esc(u.title)}</b><br>${(u.c.with || []).length ? `<span class="xs">Goes with: ${u.c.with.map((k) => esc(chT(unitByK(k)) || k)).join(", ")}</span><br>` : ""}<span class="xs muted">${u.c.p.days.length} day${u.c.p.days.length === 1 ? "" : "s"} · ${u.c.p.check.length} questions</span></button>${
-              (S.extra?.[u.subj] || []).includes(u.k)
-                ? `<span class="xs">✓ In the plan</span>`
-                : `<button class="btn soft sm" data-act="mbplan" data-k="${esc(u.k)}">＋ Plan</button>`
-            }</div>`,
-        )
-        .join("")}
+      ${
+        o.summary
+          ? fold(
+              id + "-summary",
+              "Summary",
+              null,
+              `<p class="sm">${esc(o.summary)}</p>${(o.points || []).length ? `<ul class="sm">${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}`,
+            )
+          : ""
+      }
+      ${(o.quiz || []).length ? fold(id + "-quiz", "Quiz", o.quiz.length, o.quiz.map((x, i) => `<p class="sm"><b>${i + 1}. ${esc(x.q)}</b><br><span class="muted">${esc(x.a)}</span></p>`).join("")) : ""}
+      ${
+        Array.isArray(o.fix)
+          ? fold(
+              id + "-fix",
+              "Mistakes",
+              o.fix.length || "none",
+              o.fix.length
+                ? o.fix
+                    .map(
+                      (x) =>
+                        `<p class="sm">✗ ${esc(x.said)}<br>✓ <b>${esc(x.right)}</b><br><span class="muted">${esc(x.why)}</span></p>`,
+                    )
+                    .join("")
+                : `<p class="sm">Nothing wrong found.</p>`,
+            )
+          : ""
+      }
+      ${
+        (b.lessons || []).length
+          ? fold(
+              id + "-lessons",
+              "Lessons made",
+              b.lessons.length,
+              b.lessons
+                .map(
+                  (u) =>
+                    `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(u.title)}</b><br>${(u.c.with || []).length ? `<span class="xs">Goes with: ${u.c.with.map((k) => esc(chT(unitByK(k)) || k)).join(", ")}</span><br>` : ""}<span class="xs muted">${u.c.p.days.length} day${u.c.p.days.length === 1 ? "" : "s"} · ${u.c.p.check.length} questions</span></button>${
+                      (S.extra?.[u.subj] || []).includes(u.k)
+                        ? `<span class="xs">✓ In the plan</span>`
+                        : `<button class="btn soft sm" data-act="mbplan" data-k="${esc(u.k)}">＋ Plan</button>`
+                    }</div>`,
+                )
+                .join(""),
+            )
+          : ""
+      }
       ${mbProgress(b)}
-      ${thingMatches([b.title, ...(b.topics || [])].join(" "))}
+      ${mbAttachHtml(b)}
+      ${thingMatches(id + "-match", [b.title, ...(b.topics || [])].join(" "))}
       <button class="link xs self-start" data-act="mbdel" data-id="${esc(b.id)}">Remove this</button></section>`;
 }
 function myBooksTab() {
@@ -23841,6 +24093,7 @@ async function myBooksAdd() {
     return mbSaved();
   }
   ui.mbBusy = "Reading it…";
+  ui.mbBusyId = book.id;
   render();
   try {
     const r = await mbAsk(
@@ -23879,6 +24132,7 @@ async function myBooksDo(id, kind) {
         "default",
       ],
     }[kind];
+  ui.mbBusyId = id;
   ui.mbBusy = {
     summary: "Writing the summary…",
     quiz: "Writing the quiz…",
@@ -24071,6 +24325,12 @@ Object.assign(ACT, {
   mbpick(b) {
     ui.mbDo = b.dataset.do;
     render();
+  },
+  mbattach(b) {
+    myBooksAttach(b.dataset.id, b.dataset.u);
+  },
+  mbunit(b, e, a, k) {
+    fxOpen(k.slice(5), true);
   },
   mbdo(b) {
     myBooksDo(b.dataset.id, b.dataset.do);
@@ -69113,7 +69373,10 @@ function itemAction(it, a) {
       refresh: [`data-act="refresh" data-date="${today}"`, "Play it"],
       finish: [`data-act="tofinish"`, "Open the list"],
       project: [it.pj?.open || "", it.pj?.state === "going" ? "Continue the project" : "Start the project"],
-      mynote: [`data-act="chapter" data-k="${it.mk}"`, "Open your notes"],
+      mynote: [
+        `data-act="${it.unit ? "mbunit" : "chapter"}" data-k="${it.mk}"`,
+        it.unit ? "Open the unit" : "Open your notes",
+      ],
     }[it.kind] || [`data-act="tlcheck" ${a}`, "Done"]
   );
 }
@@ -80805,7 +81068,7 @@ document.addEventListener(
   "toggle",
   (e) => {
     const d = e.target;
-    if (d?.matches?.("details.planfold[data-fold]")) (ui.folds = ui.folds || {})[d.dataset.fold] = d.open;
+    if (d?.matches?.("details[data-fold]")) (ui.folds = ui.folds || {})[d.dataset.fold] = d.open;
   },
   true,
 );
