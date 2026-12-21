@@ -142,6 +142,25 @@ function tutFlow(u) {
 const tutDone = (id, s) => !!(fxSt().done[id]?.["man:" + s.id] || fxSt().done[id]?.["sec:" + s.id]);
 const tutAllDone = () => TUT.flow.main.every((s) => tutDone(TUT.u.id, s));
 const tutSec = (id) => FXALL.sections.find((s) => s.id === id);
+// what IAm writes for a part may be its id, its title or its number in the Main flow: find the part either way
+function tutPartRef(str) {
+  const t = String(str || "")
+      .trim()
+      .toLowerCase(),
+    all = [...TUT.flow.main, ...TUT.flow.opt];
+  if (!t) return null;
+  return (
+    all.find((x) => x.id.toLowerCase() === t.split(/\s/)[0]) ||
+    all.find((x) => x.title.toLowerCase() === t || t.includes(x.title.toLowerCase())) ||
+    (/^(part\s*)?\d+$/.test(t) ? TUT.flow.main[parseInt(t.replace(/\D/g, ""), 10) - 1] : null) ||
+    null
+  );
+}
+// he is now on this part: the chapter line and the board follow, and the child has met it
+function tutAt(sec) {
+  TUT.part = sec.id;
+  (TUT.met ||= new Set()).add(sec.id);
+}
 const TUT_STOP = new Set(
   "that this what with have from they them then than were will would could should about there their which when where your into just like also some more very much been does done make made want know tell".split(
     " ",
@@ -209,6 +228,8 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Words marked "by microphone" were typed by a phone that often mishears children, especially Indian accents ("run and go" came out as "rann ko"). If such words don't fit what you just asked, don't build on them: kindly check what they meant with a guess from your question ("Did you say run and go?"), then carry on with their answer.
 - Know the time. You are told the day and time where the child is: use it. Don't suggest what doesn't fit the hour (birds at noon or at night, stars in daylight, a market that is shut); say when would be better, and for anything that takes several days, keep count of which day they are on and say it ("Day 2 of your bird diary"), and put it in SUM.
 - If they can't do a Main flow activity, experiment or game (no materials, no one to play with, not the right place or time), offer another of the same kind from the Optional parts list straight away, naming it and what it is, and teach that one instead. When they have done it, put both ids in DONE, the replacement and the one it stood in for, so the unit can still be finished. If there is no other of that kind, say so, set it aside for later, and carry on.
+- "Maybe", "I don't know" and "not sure" are answers too, even to a yes-or-no question. Take them kindly, give a small clue or simply tell them, and go on to the next question. Never ask the question again.
+- If the child interrupts you, deal with what they said in a sentence or two, then go back to exactly where you were (your own POS note) and carry on from there, not from the start of the part. When you have set a part aside, go on to the next part in the list, never back to the one you left.
 - Never ask the same question more than twice. If they can't or won't do something after the second try ("no birds near me", "I don't have that"), accept it kindly, remember it in NOTES, and move on straight away: offer another part or the same thing for later. Never keep pushing the same activity.
 - Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
@@ -216,7 +237,9 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
 const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
 SHOW: the number of a [picture N], [equation N] or [3D scene N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
-PART: the id of the part (Main flow or Optional) you are teaching in this reply. Give it in every reply, and change it as soon as you move to another part.
+PART: the id (like a1 or e2, as written before each part's title) of the part you are teaching in this reply. Begin every reply with it, and change it the moment you move to another part.
+POS: where you are inside that part, in at most 15 words, and what comes next ("asked question 2 of 4; next: question 3"). Give it in every reply: it is how you find your place again after the child interrupts.
+SKIP: the ids of parts you are setting aside for now, not teaching (the child can't do it, doesn't want it, or you chose to leave it). Leave out when none.
 SAY: what you say aloud. It can run over several sentences and can include quotation marks.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
@@ -234,7 +257,9 @@ function tutSaying(text) {
   const lines = [];
   let started = false;
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|POS|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
     started = true;
@@ -257,7 +282,9 @@ function tutReply(text) {
   }
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|POS|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
     else pre += line + "\n";
@@ -272,7 +299,11 @@ function tutReply(text) {
     say: (tag.say?.trim() || pre.trim()).replace(/^\*+|\*+$/g, "").trim(),
     done,
     show: tag.show,
-    part: String(tag.part || "").match(/[\w.-]+/)?.[0],
+    part: String(tag.part || "").trim(),
+    pos: String(tag.pos || "")
+      .trim()
+      .slice(0, 200),
+    skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
@@ -286,6 +317,12 @@ const tutStuck = (said) => {
   const last = me.slice(-2);
   return last.length === 2 && last.every((t) => t.split(/\s+/).length <= 12 && TUT_NO.test(t));
 };
+// the child knows only the parts already taught or begun: the rest of the unit, above all its story, is still new to them
+function tutMetLine() {
+  const T = TUT,
+    met = [...T.flow.main, ...T.flow.opt].filter((x) => tutDone(T.u.id, x) || T.met?.has(x.id));
+  return `The child has so far met only these parts: ${met.map((x) => x.title).join("; ") || "none yet"}. Everything else in the unit is still new to them. Never quote, name or use anything from a part they haven't met (above all a story, its characters, or the answer to a later question), except to say what is coming.`;
+}
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
     u = T.u,
@@ -297,7 +334,9 @@ function tutPrompt(said, start, carry, mic) {
       .slice(-TUTOR_TURNS)
       .map((m) => (m.r === "me" ? (m.mic ? "Child (by microphone): " : "Child: ") : "You: ") + m.t)
       .join("\n"),
-    next = T.flow.main.find((x) => !tutDone(id, x)),
+    // a part he set aside comes last, so he moves on to the next one instead of going back to it
+    open = T.flow.main.filter((x) => !tutDone(id, x)),
+    next = open.find((x) => !T.skipped?.has(x.id)) || open[0],
     // the whole Main flow in order, in full; a part already done is only named
     main = T.flow.main
       .map((x, i) => {
@@ -328,6 +367,9 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
 ${tutStuck(said) ? "\nThe child has now said no or can't twice running about this part. Do NOT ask about it again and do not repeat the question or the request. Say that is fine in a few words, then offer a different part of the same kind from the Optional list (or the next part) in this very reply." : ""}
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
+${T.skipped?.size ? `\nSet aside for now, not to be taught unless the child asks: ${[...T.skipped].map((i) => tutSec(i)?.title).join(", ")}.` : ""}
+${T.pos ? `\nWhere you were, in your own words from your last reply: ${T.pos}. If the child just interrupted with a question, answer it briefly and then go back to exactly there.` : ""}
+${tutMetLine()}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') : ""}
@@ -413,7 +455,13 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
     if (T.live) T.chat[T.live.i].t = r.say.trim();
     else T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
-    if (r.part && tutSec(r.part)) T.part = r.part;
+    const at = tutPartRef(r.part);
+    if (at) tutAt(at);
+    if (r.pos) T.pos = r.pos;
+    (String(r.skip || "").match(/[\w.-]+/g) || [])
+      .map(tutSec)
+      .filter(Boolean)
+      .forEach((x) => (T.skipped ||= new Set()).add(x.id));
     T.chat[spoken].part = T.part;
     T.chat[spoken].show = tutShowIds(r.show, spoken);
     tutCredits();
@@ -458,9 +506,9 @@ function tutLive(text) {
   }
   T.chat[T.live.i].t = say;
   // the part he says he is on comes first in the reply: the chapter line and the board follow it at once
-  const part = text.match(/^\s*\W{0,3}PART\W{0,3}\s*:\s*([\w.-]+)/im)?.[1];
-  if (part && part !== T.part && tutSec(part)) {
-    T.part = part;
+  const at = tutPartRef(text.match(/^\s*\W{0,3}PART\W{0,3}\s*:\s*(.*)$/im)?.[1]);
+  if (at && at.id !== T.part) {
+    tutAt(at);
     tutCredits();
   }
   T.chat[T.live.i].part = T.part;
@@ -591,10 +639,7 @@ function tutVisible() {
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
   // the chapter line shows once the lesson has begun, not on the first card
-  iamChapter(
-    document.getElementById("fxTutor"),
-    TUT.begun ? (tutSec(TUT.part)?.title ?? TUT.flow.main.find((x) => !tutDone(TUT.u.id, x))?.title) : "",
-  );
+  iamChapter(document.getElementById("fxTutor"), TUT.begun ? (tutSec(TUT.part)?.title ?? "") : "");
   const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;

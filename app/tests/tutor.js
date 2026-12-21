@@ -450,6 +450,29 @@ const ID = "sci.food.healthy-food.L1";
       return r;
     }),
   );
+  ok(
+    "his place is kept: parts are found by id, title or number; a part set aside comes last; unmet parts are named off-limits",
+    await p.evaluate(() => {
+      const m = TUT.flow.main,
+        keep = [TUT.part, TUT.skipped, TUT.met, TUT.pos];
+      TUT.skipped = new Set([m[0].id]);
+      TUT.met = new Set();
+      TUT.pos = "asked question 2 of 4";
+      const pr = tutPrompt("hello", false, false, false).join("\n"),
+        r =
+          tutPartRef(m[1].id)?.id === m[1].id &&
+          tutPartRef(m[1].title)?.id === m[1].id &&
+          tutPartRef("PART 2")?.id === m[1].id &&
+          new RegExp(
+            "The next part to teach is PART " + (m.indexOf(m.find((x) => x !== m[0] && !tutDone(TUT.u.id, x))) + 1),
+          ).test(pr) &&
+          /Set aside for now/.test(pr) &&
+          /asked question 2 of 4/.test(pr) &&
+          /met only these parts/.test(pr);
+      [TUT.part, TUT.skipped, TUT.met, TUT.pos] = keep;
+      return r;
+    }),
+  );
   // the pictures sit on their own board: arrows go back and forth, and the chat can be scrolled without being pulled back down
   const board = await p.evaluate(() => {
     const keep = TUT.chat.slice(),
