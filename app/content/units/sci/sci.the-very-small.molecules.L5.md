@@ -55,7 +55,7 @@
 - **Random walk**: A random walk is a wandering path made of many small moves, each in a chance direction. *e.g.* A molecule bumped about in water follows a random walk.
 - **Activation energy**: The activation energy is the energy a bump must carry for two molecules to react, like the height of a hill to climb. *e.g.* A hill of 50 kilojoules lets only a few bumps in a billion count.
 - **Energy**: Energy is a word for what it takes to make something move or change, and nobody has one final definition of it. *e.g.* A marble at the top of a ramp holds energy that turns into movement as it rolls down.
-- **Kilojoule**: A kilojoule is a unit for measuring energy, equal to a thousand joules. *e.g.* A teaspoon of sugar holds about 17 kilojoules of food energy.
+- **Kilojoule**: A kilojoule is a unit for measuring energy, equal to a thousand joules. *e.g.* A gram of sugar holds about 17 kilojoules of food energy, so one level teaspoon holds about 65.
 - **Mole**: A mole is a very large count of molecules, about 6 followed by 23 zeros, used so that chemists can weigh them. *e.g.* Chemists give the hill of a reaction in kilojoules for each mole.
 - **Reaction**: A reaction is a change in which atoms swap partners and new molecules form. *e.g.* Baking soda and lemon juice react and give off carbon dioxide gas.
 - **Dissolve**: To dissolve is to spread through a liquid as separate molecules. *e.g.* Sugar dissolves in tea.
