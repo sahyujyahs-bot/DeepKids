@@ -474,7 +474,11 @@
       },
       {
        "f": "Water pump. 800 watts. Runs for 1 hour.",
-       "b": "800 watts times 1 hour is 800 watt-hours. That is 8 squares. Points: 5."
+       "b": "800 watts times 1 hour is 800 watt-hours. That is 8 squares. Points: 5.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mixer grinder. 500 watts. Runs for 12 minutes, which is one fifth of an hour.",
@@ -506,15 +510,27 @@
       },
       {
        "f": "SURPRISE. The battery was not fully charged.",
-       "b": "Cross out 3 squares of your battery. If your cards no longer fit, put back the card with the fewest points."
+       "b": "Cross out 3 squares of your battery. If your cards no longer fit, put back the card with the fewest points.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SURPRISE. A neighbour shares her battery.",
-       "b": "Draw 2 more squares on your battery. You may add one more card if it fits."
+       "b": "Draw 2 more squares on your battery. You may add one more card if it fits.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SURPRISE. It is a very hot night.",
-       "b": "The ceiling fan card is worth 3 more points. If you did not choose it, you may swap one card for it if it fits."
+       "b": "The ceiling fan card is worth 3 more points. If you did not choose it, you may swap one card for it if it fits.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SURPRISE. The power cut lasts 2 hours longer than planned.",

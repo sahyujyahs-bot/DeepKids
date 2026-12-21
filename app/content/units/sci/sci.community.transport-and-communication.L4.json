@@ -1732,7 +1732,11 @@
       },
       {
        "f": "Move 30 tonnes of rice to a port.",
-       "b": "Good choices: a barge on a canal, or a goods train. A load this big needs the cheap carrying of water or rails."
+       "b": "Good choices: a barge on a canal, or a goods train. A load this big needs the cheap carrying of water or rails.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L4-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Tell someone in the next room that dinner is ready.",
@@ -1748,11 +1752,19 @@
       },
       {
        "f": "Tell a ship in mid-ocean where it is.",
-       "b": "Good choices: a satellite signal. Satellites send exact times, and a receiver works out its place from them."
+       "b": "Good choices: a satellite signal. Satellites send exact times, and a receiver works out its place from them.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Warn the next hill of danger at night.",
-       "b": "Good choices: a fire or a torch signal, or a drum. The two sides must agree a code, and the path must be clear."
+       "b": "Good choices: a fire or a torch signal, or a drum. The two sides must agree a code, and the path must be clear.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L4-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Send a photo to a friend across the world in a second.",
@@ -1764,7 +1776,11 @@
       },
       {
        "f": "Give orders to a rover on Mars.",
-       "b": "Good choice: radio. No message can go faster than light, and the delay is minutes, so the rover works from a list."
+       "b": "Good choice: radio. No message can go faster than light, and the delay is minutes, so the rover works from a list.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L4-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Carry fresh fish from a coast town to a town 300 kilometres inland on the same day.",

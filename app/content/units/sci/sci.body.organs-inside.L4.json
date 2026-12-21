@@ -478,7 +478,11 @@
       },
       {
        "f": "Breathing in and out.",
-       "b": "Automatic, but you can take over. The brainstem breathes for you in your sleep. You can also hold your breath, sigh or sing."
+       "b": "Automatic, but you can take over. The brainstem breathes for you in your sleep. You can also hold your breath, sigh or sing.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Blinking your eyes.",
@@ -498,15 +502,27 @@
       },
       {
        "f": "Digesting your lunch.",
-       "b": "Automatic only. Your gut squeezes the food along without one decision from you."
+       "b": "Automatic only. Your gut squeezes the food along without one decision from you.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your pupils getting smaller in bright sunlight.",
-       "b": "Automatic only. Tiny muscles in your eyes react to light in a fraction of a second."
+       "b": "Automatic only. Tiny muscles in your eyes react to light in a fraction of a second.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sweating after you run in the heat.",
-       "b": "Automatic only. Your skin sweats to let heat out, and you cannot order it to stop."
+       "b": "Automatic only. Your skin sweats to let heat out, and you cannot order it to stop.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Walking to the door.",
@@ -518,15 +534,27 @@
       },
       {
        "f": "Goosebumps on a cold morning.",
-       "b": "Automatic only. Tiny muscles at the base of each hair tighten, and you cannot order them to."
+       "b": "Automatic only. Tiny muscles at the base of each hair tighten, and you cannot order them to.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Hiccups.",
-       "b": "Automatic only. Your diaphragm gives a sudden jerk. You cannot start hiccups on purpose."
+       "b": "Automatic only. Your diaphragm gives a sudden jerk. You cannot start hiccups on purpose.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Yawning.",
-       "b": "Automatic, but you can take over. A yawn comes by itself, though you can fake one or hold one back."
+       "b": "Automatic, but you can take over. A yawn comes by itself, though you can fake one or hold one back.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your mouth watering at the smell of hot pakoras.",
@@ -534,7 +562,11 @@
       },
       {
        "f": "Waving your hand at a friend.",
-       "b": "You decide. A signal goes from your brain along a nerve to the arm muscles on your command."
+       "b": "You decide. A signal goes from your brain along a nerve to the arm muscles on your command.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your leg kicking when a doctor taps just below the knee.",
@@ -542,11 +574,19 @@
       },
       {
        "f": "Laughing.",
-       "b": "Automatic, but you can take over. A real laugh bursts out on its own, and you can also laugh on purpose."
+       "b": "Automatic, but you can take over. A real laugh bursts out on its own, and you can also laugh on purpose.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Shivering when you are cold.",
-       "b": "Automatic only. Muscles shake to make heat, and you cannot order them to start or stop."
+       "b": "Automatic only. Muscles shake to make heat, and you cannot order them to start or stop.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chewing a piece of roti.",
@@ -558,7 +598,11 @@
       },
       {
        "f": "Your tummy rumbling.",
-       "b": "Automatic only. Gas and liquid moving in your gut make the sound. The gut moves by itself."
+       "b": "Automatic only. Gas and liquid moving in your gut make the sound. The gut moves by itself.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pulling your hand off a hot tava.",
@@ -590,11 +634,19 @@
       },
       {
        "f": "Jumping when there is a sudden loud bang.",
-       "b": "Automatic only. This startle reflex starts in the brainstem faster than a thought."
+       "b": "Automatic only. This startle reflex starts in the brainstem faster than a thought.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Choosing to hold your breath for ten seconds.",
-       "b": "You decide. You chose it. After a while, your body pushes you to breathe again, so you cannot hold it for ever."
+       "b": "You decide. You chose it. After a while, your body pushes you to breathe again, so you cannot hold it for ever.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

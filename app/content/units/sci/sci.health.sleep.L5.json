@@ -1953,15 +1953,27 @@
       },
       {
        "f": "A lark: a person whose clock runs early",
-       "b": "Active: Dawn, Day. A lark wakes early and bright. This is a clock setting and not a fault."
+       "b": "Active: Dawn, Day. A lark wakes early and bright. This is a clock setting and not a fault.",
+       "img": {
+        "src": "media/cards/sleep-L5-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An owl: a person whose clock runs late",
-       "b": "Active: Dusk, Night. An owl is at their best late in the evening. This is a clock setting and not a fault."
+       "b": "Active: Dusk, Night. An owl is at their best late in the evening. This is a clock setting and not a fault.",
+       "img": {
+        "src": "media/cards/sleep-L5-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A nurse on night duty",
-       "b": "Active: Night. People who work night shifts are awake at night, so their body clock is working against the day."
+       "b": "Active: Night. People who work night shifts are awake at night, so their body clock is working against the day.",
+       "img": {
+        "src": "media/cards/sleep-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pigeon",

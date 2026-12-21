@@ -614,15 +614,27 @@
      "items": [
       {
        "f": "You feel the lift start to go up.",
-       "b": "Balance"
+       "b": "Balance",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You scratch your back in the dark.",
-       "b": "Body position"
+       "b": "Body position",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The bathroom tiles feel cold under your feet.",
-       "b": "Warm and cold"
+       "b": "Warm and cold",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A thorn pricks your finger as you pick a flower.",
@@ -630,7 +642,11 @@
       },
       {
        "f": "Your tummy rumbles before lunch.",
-       "b": "Inside senses"
+       "b": "Inside senses",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The boat rocks on the river at Guwahati and you hold the side.",
@@ -646,11 +662,19 @@
       },
       {
        "f": "You bite your tongue by mistake.",
-       "b": "Pain"
+       "b": "Pain",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You are thirsty after playing in the sun.",
-       "b": "Inside senses"
+       "b": "Inside senses",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You stand on one foot to put on a sock.",
@@ -658,15 +682,27 @@
       },
       {
        "f": "Your leg 'falls asleep' after sitting cross-legged.",
-       "b": "Body position"
+       "b": "Body position",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A peppermint sweet makes your breath feel cool.",
-       "b": "Warm and cold"
+       "b": "Warm and cold",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your heart thumps after running up the stairs.",
-       "b": "Inside senses"
+       "b": "Inside senses",
+       "img": {
+        "src": "media/cards/more-senses-L3-g2-1-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You pull your hand back from a hot tawa.",

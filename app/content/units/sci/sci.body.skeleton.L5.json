@@ -705,7 +705,11 @@
      "items": [
       {
        "f": "Shake your head to say no.",
-       "b": "Pivot joint, at the top of the neck. One bone turns round a peg on the bone below."
+       "b": "Pivot joint, at the top of the neck. One bone turns round a peg on the bone below.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Turn a key in a lock.",
@@ -717,7 +721,11 @@
       },
       {
        "f": "Bend your arm to scratch your shoulder.",
-       "b": "Hinge joint, the elbow. It bends one way and back."
+       "b": "Hinge joint, the elbow. It bends one way and back.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kick a football with a straight swing from the knee.",
@@ -725,7 +733,11 @@
       },
       {
        "f": "Curl one finger to say 'come here'.",
-       "b": "Hinge joints, in the finger. Each one bends one way and back."
+       "b": "Hinge joints, in the finger. Each one bends one way and back.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Swing your arm in a full circle, like a bowler.",
@@ -749,7 +761,11 @@
       },
       {
        "f": "Spread your fingers wide apart and close them.",
-       "b": "Ellipsoid joints, the knuckles. They bend two ways."
+       "b": "Ellipsoid joints, the knuckles. They bend two ways.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Flap your hand up and down as if fanning a fire.",
@@ -761,11 +777,19 @@
       },
       {
        "f": "Stand on a slope so your foot tilts.",
-       "b": "Gliding joints, between the small ankle bones. Flat surfaces slide a little."
+       "b": "Gliding joints, between the small ankle bones. Flat surfaces slide a little.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Nod your head to say yes.",
-       "b": "Ellipsoid joint, between the skull and the top neck bone. It rocks forward and back."
+       "b": "Ellipsoid joint, between the skull and the top neck bone. It rocks forward and back.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bite into a guava.",

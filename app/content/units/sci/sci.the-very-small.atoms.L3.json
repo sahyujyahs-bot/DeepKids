@@ -638,7 +638,11 @@
       },
       {
        "f": "🇮🇳 India, from north to south",
-       "b": "3. About 3,200 kilometres"
+       "b": "3. About 3,200 kilometres",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "🏔️ Mount Everest",
@@ -666,7 +670,11 @@
       },
       {
        "f": "🧒 You",
-       "b": "7. About 1 and a quarter metres tall"
+       "b": "7. About 1 and a quarter metres tall",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "🏏 A cricket bat",
@@ -782,7 +790,11 @@
       },
       {
        "f": "⚡ An electron",
-       "b": "22. Nobody has found any size at all. It may have none."
+       "b": "22. Nobody has found any size at all. It may have none.",
+       "img": {
+        "src": "media/cards/atoms-L3-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

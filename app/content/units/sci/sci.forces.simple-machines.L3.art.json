@@ -15,6 +15,10 @@
   "src": "media/img/sci.forces.simple-machines.L3/expl.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.12": {
+  "src": "media/img/sci.forces.simple-machines.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.forces.simple-machines.L3/expl.2.webp",
   "drawn": true
@@ -95,6 +99,10 @@
  },
  "flow.p1": "media/img/sci.forces.simple-machines.L3/flow.p1.webp",
  "intro": "media/img/sci.forces.simple-machines.L3/intro.webp",
+ "roots.0": {
+  "src": "media/img/sci.forces.simple-machines.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.forces.simple-machines.L3/setup.a1.0.webp",
   "drawn": true

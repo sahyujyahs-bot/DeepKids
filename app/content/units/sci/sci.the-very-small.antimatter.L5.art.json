@@ -23,6 +23,10 @@
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.15.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -43,6 +47,10 @@
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.2.webp",
   "drawn": true
  },
+ "expl.20": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.21": {
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.21.webp",
   "drawn": true
@@ -62,6 +70,10 @@
  "expl.6": {
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.6.webp",
   "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.8": {
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.8.webp",
@@ -106,6 +118,30 @@
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.antimatter.L5/setup.e1.0.webp",
   "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.the-very-small.antimatter.L5/summary.webp",
@@ -162,6 +198,10 @@
  "term.2": {
   "src": "media/img/sci.the-very-small.antimatter.L5/term.2.webp",
   "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.21": {
   "src": "media/img/sci.the-very-small.antimatter.L5/term.21.webp",

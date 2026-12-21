@@ -857,15 +857,27 @@
       },
       {
        "f": "High barks with gaps, and a play bow",
-       "b": "A dog: 'Let's play!'"
+       "b": "A dog: 'Let's play!'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Low, fast barks at the gate, no gaps",
-       "b": "A dog: 'A stranger is here. Stay back.'"
+       "b": "A dog: 'A stranger is here. Stay back.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A soft, buzzing purr on a lap",
-       "b": "A cat: 'I am calm. Stay close.'"
+       "b": "A cat: 'I am calm. Stay close.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sharp hiss, back arched, fur puffed up",
@@ -925,7 +937,11 @@
       },
       {
        "f": "Chirping all night by rubbing wings together",
-       "b": "A male cricket: 'Here I am, come and find me.'"
+       "b": "A male cricket: 'Here I am, come and find me.'",
+       "img": {
+        "src": "media/cards/animal-communication-L2-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A soft 'cluck-cluck', and chicks running",

@@ -710,7 +710,11 @@
       },
       {
        "f": "The eggs hatch in a few days.",
-       "b": "SCABIES MITE, step 2 of 5."
+       "b": "SCABIES MITE, step 2 of 5.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The young mites grow up on the skin and mate.",
@@ -732,7 +736,11 @@
      "items": [
       {
        "f": "CUT: a folded cloth over the water pot.",
-       "b": "Guinea worm, between steps 2 and 3. The copepods are held back and cannot reach a mouth."
+       "b": "Guinea worm, between steps 2 and 3. The copepods are held back and cannot reach a mouth.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CUT: a person with a blister keeps the foot out of the pond.",
@@ -744,23 +752,43 @@
       },
       {
        "f": "CUT: a mosquito net over the bed.",
-       "b": "Filaria step 2, and malaria steps 1 and 3. The mosquito cannot bite the sleeper."
+       "b": "Filaria step 2, and malaria steps 1 and 3. The mosquito cannot bite the sleeper.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CUT: fill blocked drains and empty still water.",
-       "b": "Filaria and malaria, before step 1. Fewer mosquitoes are born."
+       "b": "Filaria and malaria, before step 1. Fewer mosquitoes are born.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CUT: test and treat every case of malaria.",
-       "b": "Malaria, step 1. A treated person has no parasites for a mosquito to drink."
+       "b": "Malaria, step 1. A treated person has no parasites for a mosquito to drink.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CUT: keep dung out of the pond.",
-       "b": "Liver fluke, between steps 1 and 2. The eggs never reach the water."
+       "b": "Liver fluke, between steps 1 and 2. The eggs never reach the water.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CUT: cook water plants before eating them.",
-       "b": "Liver fluke, between steps 4 and 5. Heat kills the cysts."
+       "b": "Liver fluke, between steps 4 and 5. Heat kills the cysts.",
+       "img": {
+        "src": "media/cards/parasites-L4-g1-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CUT: treat the whole household on the same day.",

@@ -1475,7 +1475,11 @@
       },
       {
        "f": "A mosquito bites you at night.",
-       "b": "A foe to you, because some carry malaria or dengue. Her young feed fish and dragonfly nymphs, and male mosquitoes drink nectar and pollinate some flowers."
+       "b": "A foe to you, because some carry malaria or dengue. Her young feed fish and dragonfly nymphs, and male mosquitoes drink nectar and pollinate some flowers.",
+       "img": {
+        "src": "media/cards/insects-L3-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A ladybird sits on a rose covered with aphids.",

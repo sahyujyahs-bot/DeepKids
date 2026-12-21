@@ -123,13 +123,33 @@
   "src": "media/img/sci.gravity.orbits.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.gravity.orbits.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.gravity.orbits.L4/setup.e1.2.webp",
   "drawn": true
  },
+ "setup.e2.0": {
+  "src": "media/img/sci.gravity.orbits.L4/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.gravity.orbits.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.gravity.orbits.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.gravity.orbits.L4/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.gravity.orbits.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.gravity.orbits.L4/summary.webp",
@@ -151,6 +171,18 @@
   "src": "media/img/sci.gravity.orbits.L4/term.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.12": {
+  "src": "media/img/sci.gravity.orbits.L4/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.13": {
+  "src": "media/img/sci.gravity.orbits.L4/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.gravity.orbits.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.15": {
   "src": "media/img/sci.gravity.orbits.L4/term.15.webp",
   "drawn": true
@@ -166,6 +198,10 @@
  "term.18": {
   "src": "media/img/sci.gravity.orbits.L4/term.18.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.gravity.orbits.L4/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.gravity.orbits.L4/term.2.webp",
@@ -203,6 +239,14 @@
   "src": "media/img/sci.gravity.orbits.L4/term.27.webp",
   "drawn": true
  },
+ "term.28": {
+  "src": "media/img/sci.gravity.orbits.L4/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.29": {
+  "src": "media/img/sci.gravity.orbits.L4/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.3": {
   "src": "media/img/sci.gravity.orbits.L4/term.3.webp",
   "drawn": true
@@ -211,13 +255,29 @@
   "src": "media/img/sci.gravity.orbits.L4/term.30.webp",
   "drawn": true
  },
+ "term.31": {
+  "src": "media/img/sci.gravity.orbits.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.32": {
+  "src": "media/img/sci.gravity.orbits.L4/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.33": {
   "src": "media/img/sci.gravity.orbits.L4/term.33.webp",
   "drawn": true
  },
+ "term.34": {
+  "src": "media/img/sci.gravity.orbits.L4/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.35": {
   "src": "media/img/sci.gravity.orbits.L4/term.35.webp",
   "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.gravity.orbits.L4/term.36.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.37": {
   "src": "media/img/sci.gravity.orbits.L4/term.37.webp",

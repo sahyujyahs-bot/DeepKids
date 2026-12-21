@@ -103,6 +103,10 @@
   "src": "media/img/sci.space-time.space.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.space-time.space.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.space-time.space.L4/setup.e1.0.webp",
   "drawn": true
@@ -130,6 +134,18 @@
  "setup.e2.2": {
   "src": "media/img/sci.space-time.space.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.space-time.space.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.space-time.space.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.space-time.space.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.space-time.space.L4/summary.webp",
@@ -159,6 +175,14 @@
   "src": "media/img/sci.space-time.space.L4/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.space-time.space.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.space-time.space.L4/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.16": {
   "src": "media/img/sci.space-time.space.L4/term.16.webp",
   "drawn": true
@@ -187,9 +211,17 @@
   "src": "media/img/sci.space-time.space.L4/term.21.webp",
   "credit": "NASA/Carla Thomas, public domain"
  },
+ "term.22": {
+  "src": "media/img/sci.space-time.space.L4/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.23": {
   "src": "media/img/sci.space-time.space.L4/term.23.webp",
   "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.space-time.space.L4/term.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.25": {
   "src": "media/img/sci.space-time.space.L4/term.25.webp",
@@ -250,6 +282,10 @@
  "term.5": {
   "src": "media/img/sci.space-time.space.L4/term.5.webp",
   "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.space-time.space.L4/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.space-time.space.L4/term.8.webp",

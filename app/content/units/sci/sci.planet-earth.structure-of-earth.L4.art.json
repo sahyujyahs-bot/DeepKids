@@ -115,6 +115,14 @@
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.3.webp",
   "drawn": true
@@ -122,6 +130,26 @@
  "setup.e2.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/summary.webp",
@@ -235,6 +263,10 @@
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.32.webp",
   "credit": "nicos_fotowelt, via Pixabay"
  },
+ "term.33": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.34": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.34.webp",
   "drawn": true
@@ -250,6 +282,10 @@
  "term.37": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.37.webp",
   "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.39": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.39.webp",
@@ -310,6 +346,10 @@
  "term.54": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.54.webp",
   "drawn": true
+ },
+ "term.55": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.55.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.56": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.56.webp",

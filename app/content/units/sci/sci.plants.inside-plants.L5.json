@@ -691,7 +691,11 @@
      "items": [
       {
        "f": "Carries water and minerals up from the roots.",
-       "b": "Xylem."
+       "b": "Xylem.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Carries sugar from a leaf to a growing fruit.",
@@ -699,15 +703,27 @@
       },
       {
        "f": "The working pipes are dead, empty cells.",
-       "b": "Xylem. Each cell empties and dies before the pipe can carry water."
+       "b": "Xylem. Each cell empties and dies before the pipe can carry water.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The working pipes are living cells.",
-       "b": "Phloem. Sieve tube cells stay alive."
+       "b": "Phloem. Sieve tube cells stay alive.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The flow goes one way only: up.",
-       "b": "Xylem."
+       "b": "Xylem.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The flow can go up or down, toward a sink.",
@@ -735,7 +751,11 @@
       },
       {
        "f": "The pipe walls are hardened with lignin.",
-       "b": "Xylem. Lignin stops the pipe being squashed."
+       "b": "Xylem. Lignin stops the pipe being squashed.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The end walls have holes, like a tea strainer.",
@@ -743,11 +763,19 @@
       },
       {
        "f": "The cambium makes this.",
-       "b": "Both. Xylem on the inner side, phloem on the outer side."
+       "b": "Both. Xylem on the inner side, phloem on the outer side.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Runs through every vein of a leaf.",
-       "b": "Both. Every vein holds xylem and phloem side by side."
+       "b": "Both. Every vein holds xylem and phloem side by side.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Growth rings are made of this.",
@@ -775,7 +803,11 @@
       },
       {
        "f": "Each pipe cell needs a companion cell alongside.",
-       "b": "Phloem. The companion cell keeps the sieve tube cell alive."
+       "b": "Phloem. The companion cell keeps the sieve tube cell alive.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

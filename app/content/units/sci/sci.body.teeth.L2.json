@@ -493,7 +493,11 @@
       },
       {
        "f": "Tearing a piece off a chewy dosa",
-       "b": "Canines"
+       "b": "Canines",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Gripping and pulling a strip of dried mango",
@@ -537,7 +541,11 @@
       },
       {
        "f": "Grinding roasted chana into a paste",
-       "b": "Molars"
+       "b": "Molars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chewing a mouthful of poha",
@@ -681,7 +689,11 @@
       },
       {
        "f": "Going to the dentist for a check-up",
-       "b": "Helper. A dentist can find a small cavity before it grows."
+       "b": "Helper. A dentist can find a small cavity before it grows.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Eating payasam at the end of a meal",
@@ -701,7 +713,11 @@
       },
       {
        "f": "Your mouth watering when you smell food",
-       "b": "Helper. Saliva washes acid away and puts minerals back in enamel."
+       "b": "Helper. Saliva washes acid away and puts minerals back in enamel.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Brushing very hard with a hard brush",

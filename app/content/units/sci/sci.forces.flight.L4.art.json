@@ -95,6 +95,10 @@
   "src": "media/img/sci.forces.flight.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "roots.0": {
+  "src": "media/img/sci.forces.flight.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.forces.flight.L4/setup.a1.0.webp",
   "drawn": true
@@ -279,6 +283,22 @@
   "src": "media/img/sci.forces.flight.L4/setup.p2.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.forces.flight.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.forces.flight.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.forces.flight.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.forces.flight.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.forces.flight.L4/summary.webp",
   "credit": "Jon Sullivan · Public domain · Wikimedia Commons"
@@ -306,6 +326,10 @@
  "term.13": {
   "src": "media/img/sci.forces.flight.L4/term.13.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.forces.flight.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.15": {
   "src": "media/img/sci.forces.flight.L4/term.15.webp",

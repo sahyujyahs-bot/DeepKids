@@ -1146,7 +1146,11 @@
      "items": [
       {
        "f": "Adds a million big numbers in one second.",
-       "b": "Computer. A chip takes billions of steps each second."
+       "b": "Computer. A chip takes billions of steps each second.",
+       "img": {
+        "src": "media/cards/brains-and-computers-L5-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Learns a new word after hearing it once or twice.",
@@ -1158,11 +1162,19 @@
       },
       {
        "f": "Remembers every word of a thousand books exactly.",
-       "b": "Computer. Stored text stays exactly the same."
+       "b": "Computer. Stored text stays exactly the same.",
+       "img": {
+        "src": "media/cards/brains-and-computers-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Recognises a familiar face in under a second.",
-       "b": "Both. Brains do this easily, and picture programs can sort faces too, with mistakes."
+       "b": "Both. Brains do this easily, and picture programs can sort faces too, with mistakes.",
+       "img": {
+        "src": "media/cards/brains-and-computers-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Gets fooled by a faint pattern nobody can see.",
@@ -1170,7 +1182,11 @@
       },
       {
        "f": "Gets fooled by an optical illusion.",
-       "b": "Brain. Illusions trick the way our brains fill in what we see."
+       "b": "Brain. Illusions trick the way our brains fill in what we see.",
+       "img": {
+        "src": "media/cards/brains-and-computers-L5-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Finds strong Go moves by practising against copies of itself.",
@@ -1178,7 +1194,11 @@
       },
       {
        "f": "Learns by changing the strength of its connections.",
-       "b": "Both. Synapses change in brains, and weights change in networks."
+       "b": "Both. Synapses change in brains, and weights change in networks.",
+       "img": {
+        "src": "media/cards/brains-and-computers-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Works with crores of slow parts all at the same moment.",

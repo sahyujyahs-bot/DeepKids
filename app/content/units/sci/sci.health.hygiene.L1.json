@@ -321,7 +321,11 @@
       },
       {
        "f": "After sneezing into your hands",
-       "b": "Wash! A sneeze sprays germs onto your hands."
+       "b": "Wash! A sneeze sprays germs onto your hands.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "After stroking a dog or a cat",

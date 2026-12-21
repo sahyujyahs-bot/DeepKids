@@ -1101,7 +1101,11 @@
       },
       {
        "f": "Someone sees a wire with the copper showing.",
-       "b": "Danger. Freeze and shout: Do not touch. Tell a grown-up."
+       "b": "Danger. Freeze and shout: Do not touch. Tell a grown-up.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Crows sit on the wire outside.",

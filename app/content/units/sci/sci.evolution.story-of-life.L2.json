@@ -1008,7 +1008,11 @@
       },
       {
        "f": "The first humans like us, in Africa.",
-       "b": "31 December, half an hour before midnight. About 300,000 years ago."
+       "b": "31 December, half an hour before midnight. About 300,000 years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

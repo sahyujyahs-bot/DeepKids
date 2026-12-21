@@ -1812,7 +1812,11 @@
       },
       {
        "f": "Rani Chennamma of Kittur fights the Company",
-       "b": "Year: 1824"
+       "b": "Year: 1824",
+       "img": {
+        "src": "media/cards/freedom-struggle-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Savitribai Phule opens a school for girls in Pune",
@@ -1892,7 +1896,11 @@
       },
       {
        "f": "The Quit India movement",
-       "b": "Year: 1942"
+       "b": "Year: 1942",
+       "img": {
+        "src": "media/cards/freedom-struggle-L5-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The great famine of Bengal",
@@ -1904,7 +1912,11 @@
       },
       {
        "f": "Independence and Partition, 15 August",
-       "b": "Year: 1947"
+       "b": "Year: 1947",
+       "img": {
+        "src": "media/cards/freedom-struggle-L5-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Constitution of India comes into force",

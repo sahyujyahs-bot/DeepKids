@@ -642,7 +642,11 @@
       },
       {
        "f": "A whisper",
-       "b": "About 30 decibels. Safe all day."
+       "b": "About 30 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A quiet bedroom at night",
@@ -678,7 +682,11 @@
       },
       {
        "f": "People talking quietly",
-       "b": "About 50 decibels. Safe all day."
+       "b": "About 50 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A tap running into a steel bucket",
@@ -690,19 +698,35 @@
       },
       {
        "f": "A normal conversation",
-       "b": "About 60 decibels. That is 1,000 times the energy of a whisper. Safe all day."
+       "b": "About 60 decibels. That is 1,000 times the energy of a whisper. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A classroom full of chatting children",
-       "b": "About 65 decibels. Safe all day, but tiring for the teacher."
+       "b": "About 65 decibels. Safe all day, but tiring for the teacher.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A car passing 10 metres away",
-       "b": "About 70 decibels. Safe all day, but it masks speech."
+       "b": "About 70 decibels. Safe all day, but it masks speech.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A vacuum cleaner running in the room",
-       "b": "About 75 decibels. Safe for many hours."
+       "b": "About 75 decibels. Safe for many hours.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A busy city street",

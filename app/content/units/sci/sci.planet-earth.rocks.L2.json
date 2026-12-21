@@ -418,7 +418,11 @@
      "items": [
       {
        "f": "The builder",
-       "b": "You need granite to build 200 new flats and a school. Without stone, families have nowhere to live."
+       "b": "You need granite to build 200 new flats and a school. Without stone, families have nowhere to live.",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The woman who grazes goats on the hill",
@@ -430,15 +434,27 @@
       },
       {
        "f": "A peahen who nests on the hill",
-       "b": "You lay your eggs in the bushes on the hill. The noise and the digging will scare you away."
+       "b": "You lay your eggs in the bushes on the hill. The noise and the digging will scare you away.",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A girl who goes to the village school",
-       "b": "Your school is old and the roof leaks. A new school would need stone. But you love climbing the hill."
+       "b": "Your school is old and the roof leaks. A new school would need stone. But you love climbing the hill.",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A scientist who studies the land",
-       "b": "You know the rain soaks into the hill and fills the village wells. A deep pit could change where the water goes."
+       "b": "You know the rain soaks into the hill and fills the village wells. A deep pit could change where the water goes.",
+       "img": {
+        "src": "media/cards/rocks-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

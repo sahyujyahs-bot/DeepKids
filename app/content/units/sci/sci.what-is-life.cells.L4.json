@@ -696,11 +696,19 @@
       },
       {
        "f": "Alcohol, made by a yeast cell.",
-       "b": "PASS. The molecules are small, so the alcohol leaves the yeast cell through the membrane."
+       "b": "PASS. The molecules are small, so the alcohol leaves the yeast cell through the membrane.",
+       "img": {
+        "src": "media/cards/cells-L4-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Glucose, a sugar, outside a muscle cell.",
-       "b": "HELPER. Glucose cannot slip between the fat molecules of the membrane. So a carrier protein in the membrane passes it across."
+       "b": "HELPER. Glucose cannot slip between the fat molecules of the membrane. So a carrier protein in the membrane passes it across.",
+       "img": {
+        "src": "media/cards/cells-L4-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Amino acids, the building blocks for proteins, outside a cell.",
@@ -720,7 +728,11 @@
       },
       {
        "f": "A grain of starch from a roti.",
-       "b": "BLOCK. Starch is far too big. Digestion first cuts it into sugar, and sugar can then be carried in."
+       "b": "BLOCK. Starch is far too big. Digestion first cuts it into sugar, and sugar can then be carried in.",
+       "img": {
+        "src": "media/cards/cells-L4-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A big protein from food, such as one from dal.",

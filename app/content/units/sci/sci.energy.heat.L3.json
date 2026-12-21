@@ -459,23 +459,43 @@
       },
       {
        "f": "A room in Chennai in May",
-       "b": "about 32 °C"
+       "b": "about 32 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A Kolkata night in January, outdoors",
-       "b": "about 12 °C"
+       "b": "about 12 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your skin",
-       "b": "about 33 °C"
+       "b": "about 33 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Inside your body",
-       "b": "about 37 °C"
+       "b": "about 37 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child with a fever",
-       "b": "39 °C"
+       "b": "39 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A hen's body",

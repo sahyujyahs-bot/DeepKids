@@ -491,7 +491,11 @@
       },
       {
        "f": "Name a whale that migrates.",
-       "b": "The humpback whale."
+       "b": "The humpback whale.",
+       "img": {
+        "src": "media/cards/migration-L3-g1-1-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "What do humpback whales eat in cold seas?",

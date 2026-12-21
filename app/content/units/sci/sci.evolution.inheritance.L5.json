@@ -512,7 +512,11 @@
       },
       {
        "f": "The language you speak at home",
-       "b": "Surroundings. A baby adopted into a Tamil-speaking home grows up speaking Tamil, whoever the birth parents were."
+       "b": "Surroundings. A baby adopted into a Tamil-speaking home grows up speaking Tamil, whoever the birth parents were.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "How tall you grow",
@@ -548,11 +552,19 @@
       },
       {
        "f": "A scar on your knee",
-       "b": "Surroundings. A scar comes from a wound. It is not passed on to children."
+       "b": "Surroundings. A scar comes from a wound. It is not passed on to children.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The ridges of your fingerprints",
-       "b": "Both. The general pattern runs in families. The fine detail forms by chance before birth. Identical twins have different prints."
+       "b": "Both. The general pattern runs in families. The fine detail forms by chance before birth. Identical twins have different prints.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Being short-sighted",
@@ -564,7 +576,11 @@
       },
       {
        "f": "How well you swim",
-       "b": "Both, mostly surroundings. Nobody swims without learning. Body shape, which is partly inherited, helps a little."
+       "b": "Both, mostly surroundings. Nobody swims without learning. Body shape, which is partly inherited, helps a little.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The colour of a hydrangea flower, blue or pink",
@@ -600,11 +616,19 @@
       },
       {
        "f": "Your accent when you speak English",
-       "b": "Surroundings. You sound like the people you grew up hearing."
+       "b": "Surroundings. You sound like the people you grew up hearing.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Phenylketonuria harming the brain",
-       "b": "Both. The condition is inherited. A special diet from the first weeks of life prevents the harm."
+       "b": "Both. The condition is inherited. A special diet from the first weeks of life prevents the harm.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "How long a garlic shoot grows in a week",

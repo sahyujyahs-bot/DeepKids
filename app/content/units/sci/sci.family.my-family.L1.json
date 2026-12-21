@@ -2626,11 +2626,19 @@
       },
       {
        "f": "I lost my slipper on the road.",
-       "b": "Anyone who sees it can pick it up. A shopkeeper or a stranger could help."
+       "b": "Anyone who sees it can pick it up. A shopkeeper or a stranger could help.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I fell and scraped my knee.",
-       "b": "A friend, a teacher, a neighbour or any grown-up can clean it and comfort you."
+       "b": "A friend, a teacher, a neighbour or any grown-up can clean it and comfort you.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I cannot read this word.",
@@ -2638,31 +2646,59 @@
       },
       {
        "f": "It is raining and I have no umbrella.",
-       "b": "Anyone who shares an umbrella, or holds a paper over your head."
+       "b": "Anyone who shares an umbrella, or holds a paper over your head.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am very sad today.",
-       "b": "Someone who listens, hugs, or sits beside you."
+       "b": "Someone who listens, hugs, or sits beside you.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I cannot carry this heavy bag.",
-       "b": "Anyone who carries one end of the bag with you."
+       "b": "Anyone who carries one end of the bag with you.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am hungry and have no lunch.",
-       "b": "A friend who shares, a neighbour, or a teacher."
+       "b": "A friend who shares, a neighbour, or a teacher.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am lost in a crowd.",
-       "b": "A shopkeeper, a police officer, or a kind grown-up who helps you find your people. Stay where you can be seen, and do not go off with someone you do not know."
+       "b": "A shopkeeper, a police officer, or a kind grown-up who helps you find your people. Stay where you can be seen, and do not go off with someone you do not know.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am afraid of the dark.",
-       "b": "Someone who stays with you, holds your hand or leaves a light on."
+       "b": "Someone who stays with you, holds your hand or leaves a light on.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The little one next door is crying.",
-       "b": "A big child, a neighbour or anyone who sings, plays or hugs."
+       "b": "A big child, a neighbour or anyone who sings, plays or hugs.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "My plant looks dry.",
@@ -2674,15 +2710,27 @@
       },
       {
        "f": "I have a fever and cannot go out.",
-       "b": "Anyone who brings water, sits beside you, or calls a doctor."
+       "b": "Anyone who brings water, sits beside you, or calls a doctor.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I need someone to play with.",
-       "b": "A friend, a neighbour, a sister or brother, or anyone who says yes."
+       "b": "A friend, a neighbour, a sister or brother, or anyone who says yes.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am new in school and know nobody.",
-       "b": "A child who smiles, a teacher, or anyone who asks 'Will you sit with me?'"
+       "b": "A child who smiles, a teacher, or anyone who asks 'Will you sit with me?'",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "My friend's pet dog is hungry.",
@@ -2694,11 +2742,19 @@
       },
       {
        "f": "An old neighbour cannot reach the top shelf.",
-       "b": "A child, a grown-up, or anyone with long arms."
+       "b": "A child, a grown-up, or anyone with long arms.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The road is busy and I must cross.",
-       "b": "A grown-up, a bigger child, a police officer, or any careful person who holds your hand."
+       "b": "A grown-up, a bigger child, a police officer, or any careful person who holds your hand.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I won a prize and want to tell someone.",
@@ -2714,11 +2770,19 @@
       },
       {
        "f": "I have nobody to eat with.",
-       "b": "A friend, a neighbour, a teacher who sits down with you."
+       "b": "A friend, a neighbour, a teacher who sits down with you.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Someone has to wake me up early.",
-       "b": "Anyone who knocks on the door or sings you awake."
+       "b": "Anyone who knocks on the door or sings you awake.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A stray puppy is shivering in the rain.",
@@ -2730,7 +2794,11 @@
       },
       {
        "f": "I do not understand the sum.",
-       "b": "A friend, a teacher, or an older child."
+       "b": "A friend, a teacher, or an older child.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -2845,67 +2913,131 @@
      "items": [
       {
        "f": "Amma (Tamil)",
-       "b": "mother"
+       "b": "mother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Aai (Marathi)",
-       "b": "mother"
+       "b": "mother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Appa (Tamil)",
-       "b": "father"
+       "b": "father",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Achan (Malayalam)",
-       "b": "father"
+       "b": "father",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Nanna (Telugu)",
-       "b": "father"
+       "b": "father",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Baba (Bengali)",
-       "b": "father"
+       "b": "father",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Akka (Tamil)",
-       "b": "older sister"
+       "b": "older sister",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chechi (Malayalam)",
-       "b": "older sister"
+       "b": "older sister",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Thangai (Tamil)",
-       "b": "younger sister"
+       "b": "younger sister",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chelli (Telugu)",
-       "b": "younger sister"
+       "b": "younger sister",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Nani (Hindi)",
-       "b": "mother's mother"
+       "b": "mother's mother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ammamma (Telugu)",
-       "b": "mother's mother"
+       "b": "mother's mother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dadi (Hindi)",
-       "b": "father's mother"
+       "b": "father's mother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Nanamma (Telugu)",
-       "b": "father's mother"
+       "b": "father's mother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dada (Bengali)",
-       "b": "older brother"
+       "b": "older brother",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dada (Hindi)",
-       "b": "father's father"
+       "b": "father's father",
+       "img": {
+        "src": "media/cards/my-family-L1-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

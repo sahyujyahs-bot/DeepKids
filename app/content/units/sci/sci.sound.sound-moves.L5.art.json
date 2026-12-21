@@ -59,6 +59,10 @@
   "src": "media/img/sci.sound.sound-moves.L5/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.sound.sound-moves.L5/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.sound.sound-moves.L5/expl.6.webp",
   "drawn": true
@@ -115,13 +119,37 @@
   "src": "media/img/sci.sound.sound-moves.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.sound.sound-moves.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.sound.sound-moves.L5/setup.e1.2.webp",
   "drawn": true
  },
+ "setup.e1.3": {
+  "src": "media/img/sci.sound.sound-moves.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.sound.sound-moves.L5/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.sound.sound-moves.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.sound.sound-moves.L5/setup.e2.2.webp",
   "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.sound.sound-moves.L5/setup.e2.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.sound.sound-moves.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.2": {
   "src": "media/img/sci.sound.sound-moves.L5/story.2.webp",

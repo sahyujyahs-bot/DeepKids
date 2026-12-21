@@ -1541,7 +1541,8 @@
      "think": "Two beings can both look pale. What would you check before you give them the same name?"
     }
    ],
-   "safety": "Cook the sprouts well before you eat them, and wash your hands after handling the damp pads."
+   "safety": "Cook the sprouts well before you eat them, and wash your hands after handling the damp pads.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Pale Sprouts, Green Sprouts: does a sprout need light to be green?\": green moong, steel bowl, water, two small cups, kitchen tissue, cardboard box with a lid, ruler, paper tape, pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1694,7 +1695,8 @@
      "parent": "Oil fills the gaps between the fibres, so light passes through instead of bouncing back. As the water dries, air returns and the spot goes white again. If the water spot dried very fast, try a bigger drop and look at once. Paper also holds a little white powder, like chalk, so it never turns fully clear. The oil spot still shows the main effect.",
      "think": "If white can mean 'many tiny pieces with air between them', what other white things could be white in the same way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil Spot: why white paper turns see-through\": white paper sheet, cooking oil, small bowl, water, cotton buds, pencil, salt, dark plate, magnifier. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1843,7 +1845,8 @@
      "parent": "A cut apple's brown colour is made by an enzyme of the same family as tyrosinase, working with air. The enzyme needs a little copper. It works best in air and slows in sour juice. The wrapped slice stays pale for a while because little air reaches it. Lemon juice also holds vitamin C, which stops the brown from forming.",
      "think": "If a changed instruction broke one worker in a pigment-making line, what would you expect to see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Brown Apple: an enzyme that makes brown pigment, and what slows it\": apple, kitchen knife, board, saucers, lemon, small bowl of water, cling film, clock, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1952,7 +1955,8 @@
      "think": "If you had a count of 16 head-head, would you decide the coins are unfair, or toss more?"
     }
    ],
-   "safety": "Keep the coins away from children under 5, who may put them in their mouths."
+   "safety": "Keep the coins away from children under 5, who may put them in their mouths.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Two coins, two parents: how often does a child get two changed copies?\": coins of different sizes, tray with a rim, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2055,7 +2059,8 @@
      "adult": false,
      "think": "Everyone has melanocytes, and every person's skin is different. What could the word 'typical' mean for skin?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find your own sunshade: where does your skin keep melanin?\": magnifier, lamp, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2164,7 +2169,8 @@
      "think": "Who should decide what helps a person with low vision, the person or somebody else?"
     }
    ],
-   "safety": "Lower the butter paper while you walk, and keep the floor clear."
+   "safety": "Lower the butter paper while you walk, and keep the floor clear.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Read it from the back row: what helps when sight is not sharp?\": sheets of plain paper, thick black marker, butter paper, measuring tape, ruler, paper tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2258,7 +2264,8 @@
      "adult": false,
      "think": "How could you be sure about a fact before you tell it to someone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fact for a false belief: answering kindly with what we know\": small paper cards, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2414,7 +2421,8 @@
      ],
      "think": "Did you find more beings that are white because something is missing, or because something is built? What do you think that means?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A detective's notebook of white: five white beings and their causes\": notebook, pencil, coloured pencils, magnifier, field guide book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2519,7 +2527,8 @@
     "A shade tent at a sports day made from cloth and poles, so that the child can watch and cheer.",
     "A cooling sleeve that is thin and light, to stay comfortable in Chennai's heat."
    ],
-   "your_turn": "Design your own sun kit. Which part would you add first, and who would you ask? Do you think any design is ever perfectly safe?"
+   "your_turn": "Design your own sun kit. Which part would you add first, and who would you ask? Do you think any design is ever perfectly safe?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shade for a sunny school day: design a hat and sleeves that keep the sun off\": toy figure, paper, card, scrap of thin cloth, tape, torch, scissors, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2613,7 +2622,8 @@
     "A big notice painted on the floor or a wall, with letters as tall as a child.",
     "A poster in which the message is also a picture that tells the story without any words."
    ],
-   "your_turn": "Design a notice that you would like to read yourself, from the farthest corner of a hall. What did you change first? How would you know if it works for someone you have not met?"
+   "your_turn": "Design a notice that you would like to read yourself, from the farthest corner of a hall. What did you change first? How would you know if it works for someone you have not met?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A notice for the back row: design a page that is easy to read with low vision\": sheets of paper, thick black marker, coloured pens, tape, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

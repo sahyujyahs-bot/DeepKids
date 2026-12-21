@@ -544,7 +544,11 @@
       },
       {
        "f": "A singer stretches her vocal folds tighter.",
-       "b": "FASTER. Tighter folds are pulled back harder."
+       "b": "FASTER. Tighter folds are pulled back harder.",
+       "img": {
+        "src": "media/cards/vibration-L5-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A clothes peg is clipped to the middle of a string made of rubber bands.",

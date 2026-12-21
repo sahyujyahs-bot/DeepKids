@@ -1107,7 +1107,8 @@
      "mins": 25,
      "what": "Repeat both runs once more, with the 15-second rest first, and compare the three tables."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clothes-Peg Test: how long does a tired muscle need to get its power back?\": clothes peg, clock with a second hand, paper and pencil, chair, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1217,7 +1218,8 @@
      "parent": "Breathing rate depends on many things, including how well rested a child is. Expect a clear rise above the resting number and a slow fall over several minutes. Numbers after 3 minutes are usually close to, but not exactly at, the resting number.",
      "think": "Breathing is quicker after effort and slower in rest. Who or what decides how fast you breathe? You, or something in your body?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Breath Catch-Up Test: how long does your breathing take to settle?\": clock, phone timer, chair, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1329,7 +1331,8 @@
      "parent": "Expect both numbers to be higher after the jumps and to differ a little from day to day. If one day is odd, say so honestly and look for a reason, such as a late night or a big meal. Never compare children.",
      "think": "Is it breathing, the heart, or something in the muscles that settles first? What would you test next?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Breath and Pulse Diary: how quickly does your body settle after play?\": clock with a second hand, paper, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1439,7 +1442,8 @@
     "Refill with the pouring itself, by letting the pour drive a second bottle that tips back, so that the stall does not wait.",
     "Ask the customers to take smaller bursts, six small pours of one katori each, so that the trickle keeps up."
    ],
-   "your_turn": "Invent your own way to serve a burst from a slow trickle. What did you change, and which part of a body is like your tank? What would happen if the stall were open all day?"
+   "your_turn": "Invent your own way to serve a burst from a slow trickle. What did you change, and which part of a body is like your tank? What would happen if the stall were open all day?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The burst-and-refill tank: serve six katoris of water from a trickle\": two plastic bottles, one with a small hole, steel katori, tray or bucket, straw, roll of tape, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1709,7 +1713,8 @@
      ],
      "think": "The yeast made the gas to get ATP, and the balloon filled as a side effect. Does that mean the yeast were 'trying' to blow up the balloon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Yeast Balloon: can a cell make ATP with no oxygen to spare?\": three plastic bottles marked A, B and C, balloons, dry yeast, sugar, water, string, ruler, masking tape, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1832,7 +1837,8 @@
      "adult": false,
      "think": "In brown fat, the protons leak on purpose, so that all the energy becomes heat. Why might a baby need that?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dam Dance: act out how protons make ATP\": steel bowls, dal grains, stool, stiff card with a slot, paper wheel on a pencil, paper slips, paper clips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1920,7 +1926,8 @@
      "adult": false,
      "think": "Is energy a real thing, or a way of keeping accounts? Scientists do not yet agree. What do you think?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One day's energy chain: from the Sun to your hand, drawn in six boxes\": sheet of paper, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

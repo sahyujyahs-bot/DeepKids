@@ -502,7 +502,11 @@
       },
       {
        "f": "A baby needs her vaccines.",
-       "b": "The nurse at the government health centre. Children's vaccines there are free."
+       "b": "The nurse at the government health centre. Children's vaccines there are free.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Smoke is coming out of a flat downstairs.",
@@ -534,7 +538,11 @@
       },
       {
        "f": "A chappal strap has broken.",
-       "b": "The cobbler, who mends shoes and chappals."
+       "b": "The cobbler, who mends shoes and chappals.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Someone has fallen on the road and is not moving.",
@@ -542,7 +550,11 @@
       },
       {
        "f": "Your school uniform is too short.",
-       "b": "The tailor, who can let out the hem or stitch a new uniform."
+       "b": "The tailor, who can let out the hem or stitch a new uniform.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The family needs rice and dal at a low price.",
@@ -550,7 +562,11 @@
       },
       {
        "f": "A child is being hurt by a grown-up.",
-       "b": "Childline. Call 1098."
+       "b": "Childline. Call 1098.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The fan stopped and the lights went off in the whole building.",

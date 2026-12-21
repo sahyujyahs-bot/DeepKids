@@ -11,6 +11,10 @@
   "src": "media/img/sci.microorganisms.parasites.L4/expl.10.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.11": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.microorganisms.parasites.L4/expl.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -211,9 +215,25 @@
   "src": "media/img/sci.microorganisms.parasites.L4/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.microorganisms.parasites.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.microorganisms.parasites.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.microorganisms.parasites.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.4": {
   "src": "media/img/sci.microorganisms.parasites.L4/story.4.webp",
   "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.microorganisms.parasites.L4/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.microorganisms.parasites.L4/summary.webp",
@@ -222,6 +242,10 @@
  "term.0": {
   "src": "media/img/sci.microorganisms.parasites.L4/term.0.webp",
   "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
   "src": "media/img/sci.microorganisms.parasites.L4/term.10.webp",
@@ -278,6 +302,10 @@
  "term.7": {
   "src": "media/img/sci.microorganisms.parasites.L4/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.microorganisms.parasites.L4/term.9.webp",

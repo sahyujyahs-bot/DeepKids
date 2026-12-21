@@ -331,43 +331,83 @@
       },
       {
        "f": "Your tongue in your mouth",
-       "b": "Your tongue touches your teeth all day. You notice it only when you think about it."
+       "b": "Your tongue touches your teeth all day. You notice it only when you think about it.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The smell of your home",
-       "b": "You stop smelling your own home. Visitors notice its smell at once."
+       "b": "You stop smelling your own home. Visitors notice its smell at once.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your breathing",
-       "b": "Breathing goes on by itself. You can notice it, and slow it down, when you choose."
+       "b": "Breathing goes on by itself. You can notice it, and slow it down, when you choose.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your heartbeat",
-       "b": "Most of the time you hardly feel your heartbeat. Put a hand on your chest after running, and you will."
+       "b": "Most of the time you hardly feel your heartbeat. Put a hand on your chest after running, and you will.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your nose",
-       "b": "Your nose is in front of your eyes all day. Close one eye and look for it."
+       "b": "Your nose is in front of your eyes all day. Close one eye and look for it.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your feet on the floor",
-       "b": "Your feet press on the floor all the time you stand. You notice when you pay attention."
+       "b": "Your feet press on the floor all the time you stand. You notice when you pay attention.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Blinking",
-       "b": "You blink many times a minute. Each blink makes the world dark for a moment, and you hardly notice."
+       "b": "You blink many times a minute. Each blink makes the world dark for a moment, and you hardly notice.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sounds from the road",
-       "b": "A city flat is full of road sounds. You stop noticing them until something changes, such as a horn or a siren."
+       "b": "A city flat is full of road sounds. You stop noticing them until something changes, such as a horn or a siren.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your food being digested",
-       "b": "Your stomach works on your food for hours. You almost never notice it happening."
+       "b": "Your stomach works on your food for hours. You almost never notice it happening.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your hair growing",
-       "b": "Your hair grows a little every day. Nobody notices it growing, only that it has grown."
+       "b": "Your hair grows a little every day. Nobody notices it growing, only that it has grown.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The light in the room",

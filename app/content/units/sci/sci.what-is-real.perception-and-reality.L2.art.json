@@ -19,6 +19,14 @@
   "src": "media/img/sci.what-is-real.perception-and-reality.L2/expl.4.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L2/flow.a1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.a2": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L2/flow.a2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a3": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L2/flow.a3.webp",
   "drawn": true
@@ -155,9 +163,21 @@
   "src": "media/img/sci.what-is-real.perception-and-reality.L2/story.2.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L2/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.5": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L2/story.5.webp",
   "drawn": true
+ },
+ "story.6": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L2/story.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L2/summary.webp",

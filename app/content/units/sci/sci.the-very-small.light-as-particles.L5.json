@@ -1138,7 +1138,8 @@
      "adult": false,
      "parent": "Ultraviolet light, which we cannot see, has enough energy in each packet to damage skin. Red light does not, however bright."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Can a lot of red do what a little blue does? A glow sticker test\": glow stickers, phone, closed box, timer, book, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1252,7 +1253,8 @@
      ],
      "parent": "Coins do have name tags, as your tally showed: about half alike. Bose found that photons follow the three-way count. Applied to the many photons of a hot object's glow, his way of counting matches what is measured, and counting with name tags does not. Your coin test shows what each way of counting would predict. It is not a test of photons."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two coins, forty tosses: counting with and without name tags\": coins, paper, pencil, small cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1365,7 +1367,8 @@
      "adult": false,
      "parent": "Keep marbles away from under-fives."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One marble hits another: a model of Compton's bounce\": marbles, ruler, tape measure, chalk, paper tape, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1451,7 +1454,8 @@
      "parent": "Planck's answer was that light energy is given in whole steps. The steps at short wavelengths are large, so a warm object seldom has enough energy for one.",
      "think": "What would have to be true about light energy so that hot objects do not give out endless ultraviolet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The glow ladder: sort six glowing things by how hot they are\": six paper cards, coloured pencils, crayons, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1736,7 +1740,8 @@
      "parent": "Ordinary dice follow the 36-way count, because each die is its own thing. Bose found that photons of the same colour follow the count without name tags, and the measurements agree. The dice do not prove anything about photons. They only show that counting with and without name tags gives different predictions.",
      "think": "If photons were counted with name tags, would the measured glow still match?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Name tags for dice: four days of counting\": coloured dice, paper cubes, paper, pencil, tray, cloth, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1846,7 +1851,8 @@
     "Use two phones at once, one on each side of the sticker, so that twice as many packets arrive.",
     "Cover the torch with a thin blue plastic sheet. It lets blue through and blocks other colours. See if purer blue works better than a plain white torch."
    ],
-   "your_turn": "Design your own way of waking the sticker, and say how it works and what could go wrong. Does it matter more to have the right colour or a lot of light? How do you know?"
+   "your_turn": "Design your own way of waking the sticker, and say how it works and what could go wrong. Does it matter more to have the right colour or a lot of light? How do you know?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wake it fastest: make a glow sticker glow as brightly as you can in 15 seconds\": glow stickers, phone, phone torch, kitchen foil, cardboard, tape, timer, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

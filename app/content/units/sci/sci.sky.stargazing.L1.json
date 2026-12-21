@@ -910,11 +910,19 @@
       },
       {
        "f": "HOT AIR!",
-       "b": "First shiver your whole body, like a star in moving air. Then sway only a tiny bit, like a planet."
+       "b": "First shiver your whole body, like a star in moving air. Then sway only a tiny bit, like a planet.",
+       "img": {
+        "src": "media/cards/stargazing-L1-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "LIGHT ON THE MOON!",
-       "b": "A grown-up holds a torch or lamp, as the Sun. Stand like the Moon, with your arms in a circle, and turn your face to the light. The side facing the light is the lit side."
+       "b": "A grown-up holds a torch or lamp, as the Sun. Stand like the Moon, with your arms in a circle, and turn your face to the light. The side facing the light is the lit side.",
+       "img": {
+        "src": "media/cards/stargazing-L1-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SHOOTING STAR!",

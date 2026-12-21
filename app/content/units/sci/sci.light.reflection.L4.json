@@ -683,7 +683,11 @@
       },
       {
        "f": "A new bicycle frame painted with glossy paint.",
-       "b": "Blurry or partial image. Gloss paint is smooth but not perfectly flat. It gives bright patches and soft images."
+       "b": "Blurry or partial image. Gloss paint is smooth but not perfectly flat. It gives bright patches and soft images.",
+       "img": {
+        "src": "media/cards/reflection-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A steel tray, rubbed with fine sandpaper.",
@@ -695,11 +699,19 @@
       },
       {
        "f": "A white wall.",
-       "b": "No image. The wall is made of tiny bumps facing every way. Each bump bounces light somewhere different, so there is no image. But you can see the wall from anywhere."
+       "b": "No image. The wall is made of tiny bumps facing every way. Each bump bounces light somewhere different, so there is no image. But you can see the wall from anywhere.",
+       "img": {
+        "src": "media/cards/reflection-L4-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sheet of plain white paper.",
-       "b": "No image. Paper is a tangle of tiny fibres. It scatters the light in every direction, so there is no image of anything."
+       "b": "No image. Paper is a tangle of tiny fibres. It scatters the light in every direction, so there is no image of anything.",
+       "img": {
+        "src": "media/cards/reflection-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt.",

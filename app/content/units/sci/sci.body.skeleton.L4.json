@@ -571,7 +571,11 @@
       },
       {
        "f": "A human child, who is playing this game.",
-       "b": "Inside. You have about 206 bones, and more than half are in your hands and feet."
+       "b": "Inside. You have about 206 bones, and more than half are in your hands and feet.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -690,7 +694,11 @@
       },
       {
        "f": "Stand and rise onto your toes.",
-       "b": "The back of the lower leg. The calf muscles pull the heel up."
+       "b": "The back of the lower leg. The calf muscles pull the heel up.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand on your heels and lift your toes off the floor.",
@@ -706,15 +714,27 @@
       },
       {
        "f": "Bite your back teeth together firmly.",
-       "b": "The cheek, just in front of the corner of the jaw. This muscle closes the jaw."
+       "b": "The cheek, just in front of the corner of the jaw. This muscle closes the jaw.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Squeeze your hand into a tight fist.",
-       "b": "The palm side of the forearm. The muscles that close your fingers are in the forearm."
+       "b": "The palm side of the forearm. The muscles that close your fingers are in the forearm.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lift one arm straight out to the side.",
-       "b": "The top of the shoulder. This muscle lifts the arm."
+       "b": "The top of the shoulder. This muscle lifts the arm.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lie on your back and lift your head and shoulders.",
@@ -722,7 +742,11 @@
       },
       {
        "f": "Lift both shoulders towards your ears.",
-       "b": "Between the neck and the shoulder, on each side."
+       "b": "Between the neck and the shoulder, on each side.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Rest your arm palm down on a table and lift only the hand.",

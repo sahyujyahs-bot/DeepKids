@@ -319,7 +319,11 @@
       },
       {
        "f": "Air weighs nothing at all.",
-       "b": "False. Air is very light, but it does weigh something."
+       "b": "False. Air is very light, but it does weigh something.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An octopus has three hearts.",
@@ -355,7 +359,11 @@
       },
       {
        "f": "All the dinosaurs are gone.",
-       "b": "False. Birds are dinosaurs. The crow at your window is one."
+       "b": "False. Birds are dinosaurs. The crow at your window is one.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Soap turns yellow haldi red.",

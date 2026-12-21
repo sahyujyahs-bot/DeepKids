@@ -55,6 +55,10 @@
   "src": "media/img/sci.community.festivals-around-me.L1/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.community.festivals-around-me.L1/flow.a1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a2": {
   "src": "media/img/sci.community.festivals-around-me.L1/flow.a2.webp",
   "drawn": true
@@ -78,6 +82,10 @@
  "flow.p1": {
   "src": "media/img/sci.community.festivals-around-me.L1/flow.p1.webp",
   "drawn": true
+ },
+ "flow.p2": {
+  "src": "media/img/sci.community.festivals-around-me.L1/flow.p2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "intro": {
   "src": "media/img/sci.community.festivals-around-me.L1/intro.webp",

@@ -643,31 +643,59 @@
       },
       {
        "f": "Throwing a ball",
-       "b": "Hand pushes the ball forward"
+       "b": "Hand pushes the ball forward",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Catching a ball",
-       "b": "Hands move back to slow the ball"
+       "b": "Hands move back to slow the ball",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kicking a football",
-       "b": "The foot pushes the ball, and the ball pushes back on the foot."
+       "b": "The foot pushes the ball, and the ball pushes back on the foot.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kabaddi raider turning fast",
-       "b": "Foot pushes sideways on the mat"
+       "b": "Foot pushes sideways on the mat",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bowling in cricket",
-       "b": "The hand pushes the ball forward as the arm swings. Then the hand lets go of the ball."
+       "b": "The hand pushes the ball forward as the arm swings. Then the hand lets go of the ball.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Skipping with a rope",
-       "b": "The legs push down on the floor, and the floor pushes you up. Then the legs bend and spring as you land."
+       "b": "The legs push down on the floor, and the floor pushes you up. Then the legs bend and spring as you land.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Swimming",
-       "b": "Arms push water back, water pushes you forward"
+       "b": "Arms push water back, water pushes you forward",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lagori: throwing the ball at the stones",
@@ -687,11 +715,19 @@
       },
       {
        "f": "Running on sand",
-       "b": "Feet push, sand slides back, so the push is weaker"
+       "b": "Feet push, sand slides back, so the push is weaker",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kho-kho runner dodging a chaser",
-       "b": "Feet push sideways on the ground, and the ground pushes the runner the other way"
+       "b": "Feet push sideways on the ground, and the ground pushes the runner the other way",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

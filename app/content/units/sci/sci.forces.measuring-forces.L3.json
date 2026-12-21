@@ -919,7 +919,11 @@
      "items": [
       {
        "f": "One molecule walking inside your cell",
-       "b": "About 6 millionths of a millionth of a newton"
+       "b": "About 6 millionths of a millionth of a newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The gravity pull between the lead balls in Henry Cavendish's experiment of 1798",
@@ -1015,15 +1019,27 @@
       },
       {
        "f": "A Class 3 child standing on the floor",
-       "b": "About 250 newtons"
+       "b": "About 250 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A grown-up standing on the floor",
-       "b": "About 600 newtons"
+       "b": "About 600 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A grown-up's hardest bite with the back teeth",
-       "b": "Several hundred newtons"
+       "b": "Several hundred newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A scooter standing on its wheels",
@@ -1083,7 +1099,11 @@
       },
       {
        "f": "MYSTERY: pick something from home and weigh it",
-       "b": "Write the thing and its newtons here"
+       "b": "Write the thing and its newtons here",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

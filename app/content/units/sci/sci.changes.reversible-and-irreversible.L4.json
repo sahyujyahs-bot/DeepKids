@@ -577,7 +577,11 @@
       },
       {
        "f": "Wet cement sets into a hard floor.",
-       "b": "No way back. The cement reacted with the water. It did not only dry."
+       "b": "No way back. The cement reacted with the water. It did not only dry.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sheet of paper is torn into small pieces.",

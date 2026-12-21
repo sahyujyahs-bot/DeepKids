@@ -1196,7 +1196,11 @@
       },
       {
        "f": "The height of an adult",
-       "b": "About 10⁰ metres, which is 1 metre."
+       "b": "About 10⁰ metres, which is 1 metre.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mango",
@@ -1292,7 +1296,11 @@
       },
       {
        "f": "The Planck length",
-       "b": "About 10⁻³⁵ metres, which is a metre divided by ten 35 times. No machine can reach it."
+       "b": "About 10⁻³⁵ metres, which is a metre divided by ten 35 times. No machine can reach it.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

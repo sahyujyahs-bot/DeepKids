@@ -1079,15 +1079,27 @@
      "items": [
       {
        "f": "A family picks up litter",
-       "b": "Take 2 litter tokens off the lake."
+       "b": "Take 2 litter tokens off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Someone drops a wrapper",
-       "b": "Move the raincloud 1 step along the rain track."
+       "b": "Move the raincloud 1 step along the rain track.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Neighbours snip their loops",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cloth bag for shopping",
@@ -1107,7 +1119,11 @@
       },
       {
        "f": "A school clean-up day",
-       "b": "Take 3 litter tokens off the lake."
+       "b": "Take 3 litter tokens off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kites flown with nylon string",
@@ -1127,7 +1143,11 @@
       },
       {
        "f": "Waste thrown in the lake",
-       "b": "Move the raincloud 2 steps along the rain track."
+       "b": "Move the raincloud 2 steps along the rain track.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cotton string for kites",

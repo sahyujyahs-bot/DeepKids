@@ -986,7 +986,11 @@
       },
       {
        "f": "A sewing machine needle",
-       "b": "BACK AND FORTH, up and down"
+       "b": "BACK AND FORTH, up and down",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -1116,11 +1120,19 @@
       },
       {
        "f": "An auto on the road",
-       "b": "MOTOR, an engine"
+       "b": "MOTOR, an engine",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You, walking to the kitchen",
-       "b": "BY THEMSELVES"
+       "b": "BY THEMSELVES",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A door closing in the wind",

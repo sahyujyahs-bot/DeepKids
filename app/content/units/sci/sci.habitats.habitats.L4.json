@@ -1875,7 +1875,11 @@
       },
       {
        "f": "The deep sea, one kilometre down",
-       "b": "Heat, light and water here: cold, dark, wet."
+       "b": "Heat, light and water here: cold, dark, wet.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A burrow in the Thar desert",
@@ -1961,7 +1965,11 @@
       },
       {
        "f": "Snow leopard. Needs cold, bright, dry or damp.",
-       "b": "Fits: Cold desert of Ladakh or Himalayan meadow in snow-melt time."
+       "b": "Fits: Cold desert of Ladakh or Himalayan meadow in snow-melt time.",
+       "img": {
+        "src": "media/cards/habitats-L4-g1-1-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Anglerfish. Needs cold, dark, wet.",

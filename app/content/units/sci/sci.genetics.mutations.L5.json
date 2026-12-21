@@ -1258,7 +1258,8 @@
      "mins": 30,
      "what": "Repeat both chains with the second starting strip and compare the two days."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copy of a Copy Test: do slips pile up, and how much does checking help?\": fourteen paper strips, pencil, eraser, phone timer, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1368,7 +1369,8 @@
      "parent": "This is a model only. A change in a living being is not picked by one hunter, and grains do not have young. The lesson is the idea of place, and nothing else.",
      "think": "Sickle cell protects against malaria in one place and brings hardship in another. How is that like the two cloths? How is it not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice and urad on two cloths: the same change helps in one place and not in another\": white rice grains, black urad dal grains, white cloth, black cloth, timer, bowl, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1458,7 +1460,8 @@
      "adult": false,
      "think": "A dot on a gene might spoil a protein, and a dot elsewhere may do nothing. What would happen to a being if all the DNA of a being were genes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where do the dots land? Slips on a strip where most of the DNA is not genes\": squared paper, two bowls, paper slips, red pencil, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1547,7 +1550,8 @@
      "adult": false,
      "think": "A swap of one letter can end the chain, and a doubled stretch of a lakh of letters in a quiet place can do nothing. Is it the size of the change, or the place, that matters?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four edits to one message: silent, swapped, stopped and shifted\": paper strip with letters, sheet with code table, pencil, eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1709,7 +1713,8 @@
      "parent": "Treat the sprouts with respect. After the project, cook or compost the sprouts, or plant a few in a pot. Most of the variation is not from mutation. Do not tell the child which is which. The point is that nobody can tell without testing.",
      "think": "Is the odd sprout a mistake? A seed keeper might save the plant, and a seed company might pull the plant out. What would you say to each of them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The odd one in the tray: finding differences among sprouts, and deciding what to keep\": moong seeds, steel plate, kitchen tissue, ruler, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1813,7 +1818,8 @@
     "Mark every letter with a tiny tick when checked, so that none is skipped.",
     "Check each copy twice, with two different methods, as a cell has proofreading and a second team."
    ],
-   "your_turn": "Invent your own checking method and test it. What did it catch, and what did it miss? Can any method catch every slip?"
+   "your_turn": "Invent your own checking method and test it. What did it catch, and what did it miss? Can any method catch every slip?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A copying checker you can trust: design a way to catch slips in a copied strip\": paper strips, pencil, phone timer, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

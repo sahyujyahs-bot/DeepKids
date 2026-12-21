@@ -586,7 +586,11 @@
       },
       {
        "f": "A tiny blue frog. Lives in square D.",
-       "b": "Lives in one square only. If square D is cleared, she is gone for ever."
+       "b": "Lives in one square only. If square D is cleared, she is gone for ever.",
+       "img": {
+        "src": "media/cards/biodiversity-L5-g1-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A macaque. Lives in square I.",

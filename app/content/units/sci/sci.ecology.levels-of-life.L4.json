@@ -1234,7 +1234,11 @@
       },
       {
        "f": "All the Asiatic lions of Gir forest",
-       "b": "Population. Many of one species in one place."
+       "b": "Population. Many of one species in one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L4-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The mosquitoes of one village pond",

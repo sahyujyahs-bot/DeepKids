@@ -374,43 +374,83 @@
      "items": [
       {
        "f": "clap, clap, clap, clap",
-       "b": "4 claps"
+       "b": "4 claps",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "clap, clap, rest, clap",
-       "b": "3 claps and 1 silent beat"
+       "b": "3 claps and 1 silent beat",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "clap, pat, clap, pat",
-       "b": "2 claps and 2 knee pats"
+       "b": "2 claps and 2 knee pats",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "pat, pat, clap, rest",
-       "b": "2 knee pats, 1 clap and 1 silent beat"
+       "b": "2 knee pats, 1 clap and 1 silent beat",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "clap, clap, pat, pat",
-       "b": "2 claps and 2 knee pats"
+       "b": "2 claps and 2 knee pats",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "stamp, clap, clap, rest",
-       "b": "1 stamp, 2 claps and 1 silent beat"
+       "b": "1 stamp, 2 claps and 1 silent beat",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "clap, rest, clap, rest",
-       "b": "2 claps and 2 silent beats"
+       "b": "2 claps and 2 silent beats",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "pat, clap, clap, clap",
-       "b": "1 knee pat and 3 claps"
+       "b": "1 knee pat and 3 claps",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "stamp, stamp, clap, rest",
-       "b": "2 stamps, 1 clap and 1 silent beat"
+       "b": "2 stamps, 1 clap and 1 silent beat",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "clap, pat, pat, clap",
-       "b": "2 claps and 2 knee pats"
+       "b": "2 claps and 2 knee pats",
+       "img": {
+        "src": "media/cards/music-L2-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Say 'ta ka di mi'. Clap on 'ta', pat on the other three.",

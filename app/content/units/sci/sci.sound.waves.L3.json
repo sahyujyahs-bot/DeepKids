@@ -451,7 +451,11 @@
       },
       {
        "f": "A Mexican wave at Chepauk stadium",
-       "b": "Wave. The standing up travels round the stadium. Every person stays in their seat."
+       "b": "Wave. The standing up travels round the stadium. Every person stays in their seat.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The river Kaveri flowing to the sea",
@@ -515,7 +519,11 @@
       },
       {
        "f": "A twist running along the straw wave machine",
-       "b": "Wave. The twist travels from straw to straw. Each straw only turns a little and turns back."
+       "b": "Wave. The twist travels from straw to straw. Each straw only turns a little and turns back.",
+       "img": {
+        "src": "media/cards/waves-L3-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A crow flying home",

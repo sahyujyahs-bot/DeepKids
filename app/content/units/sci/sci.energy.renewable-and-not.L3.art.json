@@ -43,6 +43,10 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.18.webp",
   "drawn": true
  },
+ "expl.19": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.2.webp",
   "drawn": true
@@ -135,6 +139,14 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.3.webp",
   "drawn": true
@@ -151,9 +163,25 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.2.webp",
   "drawn": true
  },
+ "setup.e2.3": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.energy.renewable-and-not.L3/summary.webp",

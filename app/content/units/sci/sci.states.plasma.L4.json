@@ -1979,7 +1979,8 @@
      "think": "If the light of a faraway star were spread out in a CD, what would you hope to see, and what could it tell you?"
     }
    ],
-   "backup": "If no lamp at home holds a glowing gas, use one of these. Look from across the street, with a grown-up, at a tube light in a shop, a stairwell or a school corridor. Or look from a window at dusk at an orange street lamp that holds sodium, which gives one strong orange band. Or look at a neon indicator lamp on a switchboard, if it is not an LED. If you cannot find any, compare the LED with the torch. Then draw the pattern of a fluorescent lamp: a dark strip with four bright bands, violet, blue-green, green and orange, under a smooth rainbow strip. Say that you did not see it yourself."
+   "backup": "If no lamp at home holds a glowing gas, use one of these. Look from across the street, with a grown-up, at a tube light in a shop, a stairwell or a school corridor. Or look from a window at dusk at an orange street lamp that holds sodium, which gives one strong orange band. Or look at a neon indicator lamp on a switchboard, if it is not an LED. If you cannot find any, compare the LED with the torch. Then draw the pattern of a fluorescent lamp: a dark strip with four bright bands, violet, blue-green, green and orange, under a smooth rainbow strip. Say that you did not see it yourself.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The CD Rainbow Test: what do different lamps show in a CD?\": old CD, torch, curly CFL bulb, LED bulb, pencil, coloured pencils, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2118,7 +2119,8 @@
      "think": "If the air on a damp monsoon day lets charge leak away, why does a thunderstorm still build up so much charge?"
     }
    ],
-   "backup": "If the air is damp and the comb picks up nothing, wipe it dry. Rub it on a dry polyester cloth or wool for 30 strokes in the driest room, around midday. A rubbed balloon is a good backup. Rub it 20 times on dry hair and hold it near the paper bits or a wall."
+   "backup": "If the air is damp and the comb picks up nothing, wipe it dry. Rub it on a dry polyester cloth or wool for 30 strokes in the driest room, around midday. A rubbed balloon is a good backup. Rub it 20 times on dry hair and hold it near the paper bits or a wall.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubbed Comb: loose charges that pull on paper\": plastic comb, ruler, pen, woollen cloth, tiny bits of paper, plate, dry cloth, balloon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2228,7 +2230,8 @@
      ],
      "think": "What would a magnet do to the free electrons and ions in your drawing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build an atom, then knock an electron out\": lump of clay, small beads, toothpicks, straws, thread, small paper flags, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2315,7 +2318,8 @@
      "adult": false,
      "think": "Is a glowing gas lamp always a plasma? What would you need to know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The lamp census: which lamps hold a glowing gas?\": notebook, pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2398,7 +2402,8 @@
      "adult": false,
      "think": "If a star's hydrogen mark is weak, can you be sure there is little hydrogen?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spectrum detective: read the light of mystery stars\": coloured pencils, ruler, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2521,7 +2526,8 @@
      "adult": false,
      "think": "If every lamp in your lane were LED, where in the sky or on the Earth would you still find a plasma?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The light census of my lane: four days of lamps\": old CD, notebook, coloured pencils, squared paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2637,7 +2643,8 @@
     "Cut a short piece of a tube and look down the tube at the CD, so that only the lamp's light enters.",
     "Draw a scale on card beside the bands, so you can measure where each band sits."
    ],
-   "your_turn": "Design your own viewer. Draw it, build it and test it on a lamp three times. Say how you know your viewer shows the lamp's own colours and not something the viewer makes up."
+   "your_turn": "Design your own viewer. Draw it, build it and test it on a lamp three times. Say how you know your viewer shows the lamp's own colours and not something the viewer makes up.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a viewer for a clearer spectrum\": shoe box, tissue roll, old CD, tape, scissors, black paper, black marker, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2827,7 +2834,11 @@
       },
       {
        "f": "The blue arc at a welder's rod",
-       "b": "Plasma. A strong current makes a hot stream of ions and electrons."
+       "b": "Plasma. A strong current makes a hot stream of ions and electrons.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A candle flame",

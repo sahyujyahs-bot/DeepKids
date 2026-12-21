@@ -1124,7 +1124,11 @@
       },
       {
        "f": "White paper with a brightener in sunlight",
-       "b": "Alive: no. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: fluorescence."
+       "b": "Alive: no. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: fluorescence.",
+       "img": {
+        "src": "media/cards/living-light-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The stripe on a safety jacket at dusk",
@@ -1136,7 +1140,11 @@
       },
       {
        "f": "A coral lit by blue light",
-       "b": "Alive: yes. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: yes. Kind: biofluorescence."
+       "b": "Alive: yes. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: yes. Kind: biofluorescence.",
+       "img": {
+        "src": "media/cards/living-light-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A leaf's faint red glow",
@@ -1164,7 +1172,11 @@
       },
       {
        "f": "The Bologna stone",
-       "b": "Alive: no. When a lamp goes off: keeps glowing and fades slowly. Needs a lamp to start: yes. Lives in the sea: no. Kind: phosphorescence."
+       "b": "Alive: no. When a lamp goes off: keeps glowing and fades slowly. Needs a lamp to start: yes. Lives in the sea: no. Kind: phosphorescence.",
+       "img": {
+        "src": "media/cards/living-light-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Glow paint on a stair edge",
@@ -1216,7 +1228,11 @@
       },
       {
        "f": "A vampire squid's glowing cloud",
-       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence.",
+       "img": {
+        "src": "media/cards/living-light-L5-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A dragonfish's red lamp",
@@ -1228,7 +1244,11 @@
       },
       {
        "f": "A milky sea seen from space",
-       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence.",
+       "img": {
+        "src": "media/cards/living-light-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

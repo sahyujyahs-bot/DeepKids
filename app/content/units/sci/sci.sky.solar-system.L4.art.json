@@ -191,6 +191,18 @@
   "src": "media/img/sci.sky.solar-system.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.sky.solar-system.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.sky.solar-system.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.sky.solar-system.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.sky.solar-system.L4/summary.webp",
   "credit": "NASA/STSCI (S.T.A.R.S) · Public domain · Wikimedia Commons"
@@ -218,6 +230,10 @@
  "term.13": {
   "src": "media/img/sci.sky.solar-system.L4/term.13.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.sky.solar-system.L4/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.15": {
   "src": "media/img/sci.sky.solar-system.L4/term.15.webp",

@@ -1498,11 +1498,19 @@
       },
       {
        "f": "Dhol drummers and bhangra dancers at Baisakhi",
-       "b": "Music"
+       "b": "Music",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g1-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Carols sung from door to door at Christmas",
-       "b": "Music"
+       "b": "Music",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g1-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cattle bathed and fed sweet pongal on Mattu Pongal",
@@ -1609,7 +1617,11 @@
       },
       {
        "f": "A song sung to a whole room",
-       "b": "Stays whole. Each listener hears all of it."
+       "b": "Stays whole. Each listener hears all of it.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A pot of pongal ladled into bowls",
@@ -1629,15 +1641,27 @@
       },
       {
        "f": "A kolam that a whole lane looks at",
-       "b": "Stays whole. Looking does not use up any of it."
+       "b": "Stays whole. Looking does not use up any of it.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A bag of puffed rice shared out",
-       "b": "Shrinks. Each handful is smaller when there are more hands."
+       "b": "Shrinks. Each handful is smaller when there are more hands.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A story told aloud to a class",
-       "b": "Stays whole. Every child hears the whole story."
+       "b": "Stays whole. Every child hears the whole story.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A seat on a bench in a full hall",
@@ -1653,7 +1677,11 @@
       },
       {
        "f": "A dance step that you teach a friend",
-       "b": "Stays whole. You still know it after you teach it."
+       "b": "Stays whole. You still know it after you teach it.",
+       "img": {
+        "src": "media/cards/festivals-around-me-L1-g2-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The sound of a drum across a huge crowded ground",

@@ -959,15 +959,27 @@
       },
       {
        "f": "CLIP ON THE PLASTIC",
-       "b": "Clip one wire onto its own plastic cover, not the metal."
+       "b": "Clip one wire onto its own plastic cover, not the metal.",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SAME END",
-       "b": "Move one wire so both wires are on the flat end of the cell."
+       "b": "Move one wire so both wires are on the flat end of the cell.",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "WIRE JUST OFF",
-       "b": "Take one wire end out from under the band, but leave it lying close to the cell."
+       "b": "Take one wire end out from under the band, but leave it lying close to the cell.",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "TIRED CELL",
@@ -975,11 +987,19 @@
       },
       {
        "f": "PAPER UNDER THE BAND",
-       "b": "Slip a small piece of paper between one wire end and the cell."
+       "b": "Slip a small piece of paper between one wire end and the cell.",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "TURN THE CELL",
-       "b": "Turn the cell round. Trick card: the bulb still lights, so there is no fault!"
+       "b": "Turn the cell round. Trick card: the bulb still lights, so there is no fault!",
+       "img": {
+        "src": "media/cards/circuits-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "NO FAULT",

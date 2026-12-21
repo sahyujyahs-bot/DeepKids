@@ -7,6 +7,14 @@
   "src": "media/img/sci.weather.ice-ages.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.weather.ice-ages.L5/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.11": {
+  "src": "media/img/sci.weather.ice-ages.L5/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.12.webp",
   "drawn": true
@@ -30,6 +38,10 @@
  "expl.17": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.17.webp",
   "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.weather.ice-ages.L5/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.2": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.2.webp",
@@ -67,6 +79,34 @@
   "src": "media/img/sci.weather.ice-ages.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.weather.ice-ages.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.weather.ice-ages.L5/intro.webp",
   "credit": "NASA, public domain"
@@ -86,6 +126,22 @@
  "setup.e1.2": {
   "src": "media/img/sci.weather.ice-ages.L5/setup.e1.2.webp",
   "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.weather.ice-ages.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.weather.ice-ages.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.weather.ice-ages.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.weather.ice-ages.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.weather.ice-ages.L5/summary.webp",
@@ -134,6 +190,10 @@
  "term.18": {
   "src": "media/img/sci.weather.ice-ages.L5/term.18.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.weather.ice-ages.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.weather.ice-ages.L5/term.2.webp",

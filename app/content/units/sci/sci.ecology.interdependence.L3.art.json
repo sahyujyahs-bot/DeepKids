@@ -79,6 +79,10 @@
   "src": "media/img/sci.ecology.interdependence.L3/intro.webp",
   "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.ecology.interdependence.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.ecology.interdependence.L3/setup.a1.0.webp",
   "drawn": true
@@ -186,6 +190,10 @@
  "setup.p1.2": {
   "src": "media/img/sci.ecology.interdependence.L3/setup.p1.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.ecology.interdependence.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.ecology.interdependence.L3/summary.webp",

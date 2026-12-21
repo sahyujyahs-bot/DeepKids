@@ -677,7 +677,11 @@
       },
       {
        "f": "X-rays fall on a hand.",
-       "b": "PASSES ON. Most X-rays go through skin and muscle. Bones soak up many of them, which is why they show as shadows."
+       "b": "PASSES ON. Most X-rays go through skin and muscle. Bones soak up many of them, which is why they show as shadows.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wi-Fi radio waves meet a brick wall.",

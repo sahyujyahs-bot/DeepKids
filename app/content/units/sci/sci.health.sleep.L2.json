@@ -460,7 +460,11 @@
       },
       {
        "f": "Telling someone about your day",
-       "b": "Helps. Talking about worries can calm you down."
+       "b": "Helps. Talking about worries can calm you down.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Watching a phone in bed",
@@ -472,7 +476,11 @@
       },
       {
        "f": "Racing round the house",
-       "b": "Keeps you awake. Running makes your heart beat fast. Play hard earlier in the day."
+       "b": "Keeps you awake. Running makes your heart beat fast. Play hard earlier in the day.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A big plate of sweets at bedtime",

@@ -819,7 +819,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leave It Out: how few parts does a dough recipe need?\": bag of wheat flour, jug of water, salt, bottle of cooking oil, rolling pin, board, small bowls, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -925,7 +926,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Strips, One Page: do overlaps let you build something long?\": two printed pages, scissors, pen, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1036,7 +1038,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Should We Build It? A family panel on six real proposals\": six paper cards, paper, pen, three signs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1113,7 +1116,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Field or Tank? Two ways to make one medicine\": sheet of ruled paper, pen, number cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1354,7 +1358,8 @@
      "say": "A good critic finds the failure that two of your catches share.",
      "kid": "Answer the critic and change one sheet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Safety Catch: bacteria for a treatment tank\": paper, pencils, coloured pens, drawing of a lake. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1497,7 +1502,8 @@
     }
    ],
    "safety": "Read the news with a grown-up, who chooses where to look. Do not search the web alone. If a story is frightening, put it aside and choose another.",
-   "backup": "If you cannot find a real story on a day, use a sample headline again with new questions. Or ask a grown-up to find a story about a medicine made in tanks, a new crop or food made in a laboratory. The story need not mention DNA."
+   "backup": "If you cannot find a real story on a day, use a sample headline again with new questions. Or ask a grown-up to find a story about a medicine made in tanks, a new crop or food made in a laboratory. The story need not mention DNA.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Headline Detective: what did they really make?\": newspaper, notebook, coloured pens, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

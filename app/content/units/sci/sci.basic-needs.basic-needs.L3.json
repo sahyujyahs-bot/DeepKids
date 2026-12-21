@@ -492,7 +492,11 @@
       },
       {
        "f": "Plastic sheet and rope",
-       "b": "Need: shelter"
+       "b": "Need: shelter",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mosquito net",
@@ -600,7 +604,11 @@
       },
       {
        "f": "Fancy shoes",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

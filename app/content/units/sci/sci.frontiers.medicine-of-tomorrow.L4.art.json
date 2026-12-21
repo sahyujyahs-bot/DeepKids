@@ -11,13 +11,25 @@
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.14.webp",
   "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.16": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/expl.16.webp",
@@ -111,13 +123,37 @@
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e2.0.webp",
   "drawn": true
  },
+ "setup.e2.1": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/summary.webp",
@@ -163,6 +199,10 @@
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.17.webp",
   "drawn": true
  },
+ "term.18": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.19": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -178,6 +218,10 @@
  "term.21": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.23.webp",
@@ -250,6 +294,10 @@
  "term.39": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.39.webp",
   "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.40": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/term.40.webp",

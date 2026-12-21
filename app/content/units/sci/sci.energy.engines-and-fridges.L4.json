@@ -1968,7 +1968,8 @@
      "think": "A fridge cools food by moving heat from inside to outside. How is your band like a very small fridge?"
     }
    ],
-   "backup": "If the band feels no different, stretch faster and farther, but never beyond three times its length, and touch your lip at once. Use a wider or thicker band, or two bands held together, or a strip cut from an unused balloon by a grown-up. A grown-up can do the test on their own lip to check. If your child is not allergic and cannot use the lip, use the inside of the wrist and let a grown-up hold the band. Rest for a minute between tries so that your lip and the band return to normal."
+   "backup": "If the band feels no different, stretch faster and farther, but never beyond three times its length, and touch your lip at once. Use a wider or thicker band, or two bands held together, or a strip cut from an unused balloon by a grown-up. A grown-up can do the test on their own lip to check. If your child is not allergic and cannot use the lip, use the inside of the wrist and let a grown-up hold the band. Rest for a minute between tries so that your lip and the band return to normal.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Band Heat Pump: does a stretched band get hotter and a released band colder?\": wide rubber bands, thick rubber band, strip of balloon, clock, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2108,7 +2109,8 @@
      "think": "If your cloth works worse on a damp day, what does that tell you about where the heat goes?"
     }
    ],
-   "backup": "If you have no thermometer, use the blind finger test, or hold the back of one hand against each tumbler. If the air is very damp and you see little difference, repeat the test in the driest part of the afternoon with more fanning. Say that the damp air made evaporation slow. If you have no steel tumblers, use two small plastic bottles of the same kind."
+   "backup": "If you have no thermometer, use the blind finger test, or hold the back of one hand against each tumbler. If the air is very damp and you see little difference, repeat the test in the driest part of the afternoon with more fanning. Say that the damp air made evaporation slow. If you have no steel tumblers, use two small plastic bottles of the same kind.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wet Cloth Cooler: does evaporating water carry heat away?\": steel tumblers, cotton cloths, water, digital kitchen thermometer, rubber bands, small tray, paper fan, folded newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2201,7 +2203,8 @@
      "adult": false,
      "think": "If the heat taken from the food is only moved to the kitchen, where else could a fridge put it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does the heat go? Feel the heat leaving a fridge\": notebook, pencil, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2287,7 +2290,8 @@
      "adult": true,
      "think": "If the burnt gas stayed in the cylinder, what would happen to the next push?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the engine: act out the four strokes\": paper cards, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2364,7 +2368,8 @@
      "adult": false,
      "think": "Is a cyclone more like an engine or a pump for heat?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the machines: engine, pump or neither?\": paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2500,7 +2505,8 @@
      "parent": "This is a rough test, because the weather changes. A fair comparison would use two rooms on the same day.",
      "think": "If you could cool one room for a whole family without any machine, which way would you use first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A cool-room plan with no machine: five days of trying\": room thermometer, notebook, squared paper, pencil, cotton sheet, old cloth, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2615,7 +2621,8 @@
     "Add a slow paper fan or hang the cloth in a breezy window, so that fresh air keeps evaporation going.",
     "Wrap the bottle in a reflective foil sheet before the wet cloth, so that the Sun does not add heat."
    ],
-   "your_turn": "Design your own cooler. Draw it, build it and test it three times. Say how you know the cooling came from your design, and where the heat went."
+   "your_turn": "Design your own cooler. Draw it, build it and test it three times. Say how you know the cooling came from your design, and where the heat went.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep it cool with no electricity: a cooler for a bottle of water\": small water bottles, cotton cloths, clay pot, tray, sand, bowl of water, kitchen thermometer, paper fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

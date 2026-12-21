@@ -467,15 +467,27 @@
       },
       {
        "f": "Name a stamina exercise.",
-       "b": "Skipping, cycling, swimming, kho-kho or running."
+       "b": "Skipping, cycling, swimming, kho-kho or running.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L3-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Name a strength exercise.",
-       "b": "Climbing, carrying or wall push-ups."
+       "b": "Climbing, carrying or wall push-ups.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L3-g1-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Name a flexibility exercise.",
-       "b": "Yoga or stretching."
+       "b": "Yoga or stretching.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L3-g1-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "In which yoga pose do you lie on your tummy and lift your chest?",

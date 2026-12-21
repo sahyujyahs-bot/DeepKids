@@ -546,7 +546,11 @@
       },
       {
        "f": "PLANT. A leaf has built you into sugar.",
-       "b": "1 or 2: the plant respires. Go to Air. 3: an animal eats the plant. Go to Animal. 4 or 5: a leaf falls. Go to Soil. 6: you are built into wood. Stay in Plant."
+       "b": "1 or 2: the plant respires. Go to Air. 3: an animal eats the plant. Go to Animal. 4 or 5: a leaf falls. Go to Soil. 6: you are built into wood. Stay in Plant.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "ANIMAL. You are part of an animal's body or food.",
@@ -558,7 +562,11 @@
       },
       {
        "f": "SEA WATER. You are dissolved in the sea.",
-       "b": "1 or 2: you escape back to the Air. 3 or 4: a sea snail builds you into a shell. Go to Shell and Rock. 5 or 6: you sink into deep water. Stay in Sea Water."
+       "b": "1 or 2: you escape back to the Air. 3 or 4: a sea snail builds you into a shell. Go to Shell and Rock. 5 or 6: you sink into deep water. Stay in Sea Water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SHELL AND ROCK. You are in a shell on the sea floor, slowly turning into limestone.",
@@ -687,7 +695,11 @@
      "items": [
       {
        "f": "Dry leaves swept from under a tree",
-       "b": "Brown. Dry and tough, with much carbon and little nitrogen."
+       "b": "Brown. Dry and tough, with much carbon and little nitrogen.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Torn newspaper",
@@ -707,7 +719,11 @@
       },
       {
        "f": "Coconut fibre from the husk",
-       "b": "Brown. It is dry and tough, and it keeps air spaces open in the bin."
+       "b": "Brown. It is dry and tough, and it keeps air spaces open in the bin.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sawdust from a carpenter",
@@ -727,15 +743,27 @@
       },
       {
        "f": "Vegetable peels",
-       "b": "Green. Soft and wet, with more nitrogen than dry leaves."
+       "b": "Green. Soft and wet, with more nitrogen than dry leaves.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Used tea leaves",
-       "b": "Green. Tea leaves are rich in nitrogen, though they look brown."
+       "b": "Green. Tea leaves are rich in nitrogen, though they look brown.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Banana peels",
-       "b": "Green. Wet and soft. Decomposers eat them quickly."
+       "b": "Green. Wet and soft. Decomposers eat them quickly.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Flowers from an old garland",
@@ -747,7 +775,11 @@
       },
       {
        "f": "Fresh grass cuttings",
-       "b": "Green. Fresh grass is rich in nitrogen. A pile of only grass turns slimy and smells."
+       "b": "Green. Fresh grass is rich in nitrogen. A pile of only grass turns slimy and smells.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Used coffee powder from the filter",
@@ -767,7 +799,11 @@
       },
       {
        "f": "A broken glass bangle",
-       "b": "Keep out. Glass was never alive. No decomposer eats it, and it can cut your hand."
+       "b": "Keep out. Glass was never alive. No decomposer eats it, and it can cut your hand.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Leftover oily curry",
@@ -779,7 +815,11 @@
       },
       {
        "f": "Fish bones and meat scraps",
-       "b": "Keep out of a small home bin. They do rot, but they smell strongly and bring rats and flies."
+       "b": "Keep out of a small home bin. They do rot, but they smell strongly and bring rats and flies.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A used battery",
@@ -791,7 +831,11 @@
       },
       {
        "f": "Dog or cat droppings",
-       "b": "Keep out. They can carry germs and worms that make people ill."
+       "b": "Keep out. They can carry germs and worms that make people ill.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

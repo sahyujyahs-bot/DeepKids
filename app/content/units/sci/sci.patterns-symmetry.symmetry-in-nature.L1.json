@@ -938,7 +938,11 @@
       },
       {
        "f": "Your face",
-       "b": "Nearly two halves, never exactly."
+       "b": "Nearly two halves, never exactly.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A question mark",

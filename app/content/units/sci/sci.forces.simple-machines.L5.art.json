@@ -147,9 +147,25 @@
   "src": "media/img/sci.forces.simple-machines.L5/setup.e2.0.webp",
   "drawn": true
  },
+ "setup.e2.1": {
+  "src": "media/img/sci.forces.simple-machines.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.forces.simple-machines.L5/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.forces.simple-machines.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.forces.simple-machines.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.forces.simple-machines.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.forces.simple-machines.L5/summary.webp",
@@ -215,9 +231,37 @@
   "src": "media/img/sci.forces.simple-machines.L5/term.21.webp",
   "drawn": true
  },
+ "term.22": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.23": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.24": {
   "src": "media/img/sci.forces.simple-machines.L5/term.24.webp",
   "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.26": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.27": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.28": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.29": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.29.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.forces.simple-machines.L5/term.3.webp",
@@ -298,6 +342,10 @@
  "term.47": {
   "src": "media/img/sci.forces.simple-machines.L5/term.47.webp",
   "drawn": true
+ },
+ "term.48": {
+  "src": "media/img/sci.forces.simple-machines.L5/term.48.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.forces.simple-machines.L5/term.5.webp",

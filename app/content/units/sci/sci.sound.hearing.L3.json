@@ -582,7 +582,11 @@
       },
       {
        "f": "A tone of 17,000 hertz",
-       "b": "The very top of MIDDLE. Heard by: child, dog, cat, mouse. Not heard by: grandparent, elephant, pigeon, moth."
+       "b": "The very top of MIDDLE. Heard by: child, dog, cat, mouse. Not heard by: grandparent, elephant, pigeon, moth.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The lowest part of an elephant's rumble",
@@ -602,7 +606,11 @@
       },
       {
        "f": "A dog whistle",
-       "b": "HIGH. Heard by: dog, cat, mouse, moth. Not heard by: child, grandparent, elephant, pigeon."
+       "b": "HIGH. Heard by: dog, cat, mouse, moth. Not heard by: child, grandparent, elephant, pigeon.",
+       "img": {
+        "src": "media/cards/hearing-L3-g1-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A bat hunting a moth",

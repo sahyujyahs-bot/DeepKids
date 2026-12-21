@@ -263,35 +263,67 @@
      "items": [
       {
        "f": "Brown eyes",
-       "b": "Born with it. Eye colour comes from the genes you got from your parents."
+       "b": "Born with it. Eye colour comes from the genes you got from your parents.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Speaking Telugu",
-       "b": "Learned it. A baby learns the language spoken around them."
+       "b": "Learned it. A baby learns the language spoken around them.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Riding a cycle",
-       "b": "Learned it. Everyone wobbles at first, and gets better with practice."
+       "b": "Learned it. Everyone wobbles at first, and gets better with practice.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Curly hair",
-       "b": "Born with it. Curly hair comes from genes. Straightened hair still grows out curly."
+       "b": "Born with it. Curly hair comes from genes. Straightened hair still grows out curly.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Drawing a kolam",
-       "b": "Learned it. It takes many mornings of practice."
+       "b": "Learned it. It takes many mornings of practice.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Being tall",
-       "b": "Both. Genes set roughly how tall you can grow. Good food and health help you get there."
+       "b": "Both. Genes set roughly how tall you can grow. Good food and health help you get there.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Swimming",
-       "b": "Learned it. People learn to swim with practice, often with a teacher."
+       "b": "Learned it. People learn to swim with practice, often with a teacher.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A dimple",
-       "b": "Born with it. A dimple comes from the genes you got from your parents."
+       "b": "Born with it. A dimple comes from the genes you got from your parents.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Making rasam",
@@ -303,7 +335,11 @@
       },
       {
        "f": "A newborn baby holding a finger tightly",
-       "b": "Born with it. Babies can grip a finger tightly from the day they are born."
+       "b": "Born with it. Babies can grip a finger tightly from the day they are born.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A duckling swimming the day after she hatches",
@@ -323,19 +359,35 @@
       },
       {
        "f": "Being left-handed",
-       "b": "Both. It runs partly in families. But even identical twins can use different hands."
+       "b": "Both. It runs partly in families. But even identical twins can use different hands.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The shape of your ears",
-       "b": "Born with it. Ear shape comes from genes."
+       "b": "Born with it. Ear shape comes from genes.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Singing a Bihu song",
-       "b": "Learned it. Children in Assam learn Bihu songs from the people around them."
+       "b": "Learned it. Children in Assam learn Bihu songs from the people around them.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Being a fast runner",
-       "b": "Both. Genes help shape your legs and muscles. Training makes you faster."
+       "b": "Both. Genes help shape your legs and muscles. Training makes you faster.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

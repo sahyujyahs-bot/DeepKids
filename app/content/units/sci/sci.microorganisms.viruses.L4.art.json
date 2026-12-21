@@ -123,6 +123,10 @@
   "src": "media/img/sci.microorganisms.viruses.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.microorganisms.viruses.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.microorganisms.viruses.L4/setup.e1.2.webp",
   "drawn": true
@@ -135,9 +139,25 @@
   "src": "media/img/sci.microorganisms.viruses.L4/setup.e2.0.webp",
   "drawn": true
  },
+ "setup.e2.1": {
+  "src": "media/img/sci.microorganisms.viruses.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.microorganisms.viruses.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.microorganisms.viruses.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.microorganisms.viruses.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.microorganisms.viruses.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.microorganisms.viruses.L4/summary.webp",
@@ -247,6 +267,10 @@
   "src": "media/img/sci.microorganisms.viruses.L4/term.31.webp",
   "drawn": true
  },
+ "term.32": {
+  "src": "media/img/sci.microorganisms.viruses.L4/term.32.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.33": {
   "src": "media/img/sci.microorganisms.viruses.L4/term.33.webp",
   "drawn": true
@@ -279,6 +303,10 @@
   "src": "media/img/sci.microorganisms.viruses.L4/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.microorganisms.viruses.L4/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.41": {
   "src": "media/img/sci.microorganisms.viruses.L4/term.41.webp",
   "drawn": true
@@ -310,6 +338,10 @@
  "term.48": {
   "src": "media/img/sci.microorganisms.viruses.L4/term.48.webp",
   "drawn": true
+ },
+ "term.49": {
+  "src": "media/img/sci.microorganisms.viruses.L4/term.49.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.microorganisms.viruses.L4/term.5.webp",

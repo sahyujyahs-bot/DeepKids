@@ -1962,11 +1962,19 @@
       },
       {
        "f": "Hookworms living in the gut.",
-       "b": "Anaemia from low iron. Hookworms drink blood, so the body loses iron."
+       "b": "Anaemia from low iron. Hookworms drink blood, so the body loses iron.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A two-minute walk every twenty minutes of sitting.",
-       "b": "Type 2 diabetes. Short breaks make the rise in blood sugar after a sweet drink smaller. This is a helper."
+       "b": "Type 2 diabetes. Short breaks make the rise in blood sugar after a sweet drink smaller. This is a helper.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A squeeze of lemon on dal, or a lemon rasam with the meal.",
@@ -1994,7 +2002,11 @@
       },
       {
        "f": "Short sleep, night after night.",
-       "b": "Type 2 diabetes. Short sleep raises hunger hormones and blood sugar the next day."
+       "b": "Type 2 diabetes. Short sleep raises hunger hormones and blood sugar the next day.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Screens late in the evening.",
@@ -2006,7 +2018,11 @@
       },
       {
        "f": "Women and girls eating last at home.",
-       "b": "Anaemia from low iron. Girls and women need the most iron, and may get the least food."
+       "b": "Anaemia from low iron. Girls and women need the most iron, and may get the least food.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Soaking and sprouting grains and dals.",
@@ -2022,7 +2038,11 @@
       },
       {
        "f": "Deeper fat around the belly and organs.",
-       "b": "Type 2 diabetes. Fat held deep in the belly, around the organs, is the kind most tied to diabetes, and it can hide in a slim body."
+       "b": "Type 2 diabetes. Fat held deep in the belly, around the organs, is the kind most tied to diabetes, and it can hide in a slim body.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dirtier air in a city.",
@@ -2054,7 +2074,11 @@
       },
       {
        "f": "Footpaths, a playground and a vegetable market nearby.",
-       "b": "More than one. A neighbourhood that makes walking and good food easy helps sugar, pressure and iron."
+       "b": "More than one. A neighbourhood that makes walking and good food easy helps sugar, pressure and iron.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Polished white rice as the main grain.",
@@ -2070,7 +2094,11 @@
       },
       {
        "f": "Muscles that rarely work.",
-       "b": "Type 2 diabetes. Muscles are the largest store of glucose after a meal, and working muscles take sugar out of the blood."
+       "b": "Type 2 diabetes. Muscles are the largest store of glucose after a meal, and working muscles take sugar out of the blood.",
+       "img": {
+        "src": "media/cards/diseases-of-modern-living-L5-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

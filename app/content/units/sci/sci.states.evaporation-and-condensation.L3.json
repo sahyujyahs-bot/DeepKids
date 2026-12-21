@@ -521,7 +521,11 @@
       },
       {
        "f": "A mopped floor drying",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cold bottle wet on the outside",
@@ -533,11 +537,19 @@
       },
       {
        "f": "Sweat drying on your arm",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dew on a scooter seat in the morning",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Red chillies drying in the sun",
@@ -553,7 +565,11 @@
       },
       {
        "f": "Wet hair drying under a fan",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water dripping from an AC pipe",
@@ -581,11 +597,19 @@
       },
       {
        "f": "A wet kolam on the doorstep drying",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your breath misting a steel plate",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Fish drying on a rack in the sun at a fishing village",
@@ -741,7 +765,11 @@
       },
       {
        "f": "Name one thing that slows drying.",
-       "b": "Damp air, still air, cold, or folding."
+       "b": "Damp air, still air, cold, or folding.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g2-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Does water need to boil to evaporate?",
@@ -757,7 +785,11 @@
       },
       {
        "f": "Name a living thing that drinks fog.",
-       "b": "The Namib Desert beetle."
+       "b": "The Namib Desert beetle.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g2-1-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Who showed that dew does not fall from the sky?",

@@ -590,7 +590,11 @@
      "items": [
       {
        "f": "Human hair",
-       "b": "Rung 1 of 12. The top. It gives electrons to nearly everything."
+       "b": "Rung 1 of 12. The top. It gives electrons to nearly everything.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wool",
@@ -602,15 +606,27 @@
       },
       {
        "f": "Nylon",
-       "b": "Rung 3 of 12. It gives electrons to everything below it, and takes them from hair and wool."
+       "b": "Rung 3 of 12. It gives electrons to everything below it, and takes them from hair and wool.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Silk",
-       "b": "Rung 4 of 12. Gives to the rungs below it, takes from the rungs above it."
+       "b": "Rung 4 of 12. Gives to the rungs below it, takes from the rungs above it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Paper",
-       "b": "Rung 5 of 12. In the middle. It charges weakly with its close neighbours."
+       "b": "Rung 5 of 12. In the middle. It charges weakly with its close neighbours.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cotton",
@@ -638,7 +654,11 @@
       },
       {
        "f": "Polyester",
-       "b": "Rung 9 of 12. Many clothes are made of it. It takes electrons from most materials above it."
+       "b": "Rung 9 of 12. Many clothes are made of it. It takes electrons from most materials above it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Polystyrene, such as a clear plastic ruler",

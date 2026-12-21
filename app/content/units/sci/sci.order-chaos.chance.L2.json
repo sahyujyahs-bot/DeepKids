@@ -952,7 +952,11 @@
       },
       {
        "f": "A dropped spoon falls up to the ceiling.",
-       "b": "Impossible. Gravity pulls it down."
+       "b": "Impossible. Gravity pulls it down.",
+       "img": {
+        "src": "media/cards/chance-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "It rains on a July day in Kochi.",

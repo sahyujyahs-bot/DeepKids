@@ -1326,7 +1326,11 @@
       },
       {
        "f": "Extra coaching paid for by a rich family.",
-       "b": "Allowed. Money can buy coaching, which many people think is unfair but is not against the rules."
+       "b": "Allowed. Money can buy coaching, which many people think is unfair but is not against the rules.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Road racing shoes with soles thicker than 40 millimetres.",

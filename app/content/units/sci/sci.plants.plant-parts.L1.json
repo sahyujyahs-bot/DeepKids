@@ -456,7 +456,11 @@
       },
       {
        "f": "Coconut palm: flowers",
-       "b": "Flowers. Small cream flowers on a long bunch. Some grow into coconuts."
+       "b": "Flowers. Small cream flowers on a long bunch. Some grow into coconuts.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Coconut palm: fruit",
@@ -571,7 +575,11 @@
       },
       {
        "f": "I hold the plant up tall.",
-       "b": "Stem"
+       "b": "Stem",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g2-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water travels up through me, from the roots to the leaves.",

@@ -111,9 +111,17 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e2.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/setup.e2.2.webp",
@@ -123,9 +131,29 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.0.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.3.webp",
   "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.6": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.7": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/story.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/summary.webp",
@@ -205,6 +233,10 @@
  },
  "term.8": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L5/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L5/term.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

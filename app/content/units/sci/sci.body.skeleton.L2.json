@@ -1015,27 +1015,51 @@
      "items": [
       {
        "f": "The front of your leg, below the knee",
-       "b": "Bone. This is your shin bone, just under the skin."
+       "b": "Bone. This is your shin bone, just under the skin.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your elbow",
-       "b": "Bend. The elbow is a hinge joint. It bends one way, like a door."
+       "b": "Bend. The elbow is a hinge joint. It bends one way, like a door.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The front of your tummy",
-       "b": "Soft. There is no bone at the front of the tummy, so it can bend and stretch."
+       "b": "Soft. There is no bone at the front of the tummy, so it can bend and stretch.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The top of your head",
-       "b": "Bone. Your skull is a hard case round your brain."
+       "b": "Bone. Your skull is a hard case round your brain.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The tip of your nose",
-       "b": "Soft and bendy. It is cartilage, not bone."
+       "b": "Soft and bendy. It is cartilage, not bone.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your shoulder",
-       "b": "Bend. The shoulder is a ball and socket joint. It moves in a circle."
+       "b": "Bend. The shoulder is a ball and socket joint. It moves in a circle.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The sides of your chest",
@@ -1043,23 +1067,43 @@
       },
       {
        "f": "The back of your lower leg, the calf",
-       "b": "Soft. This is a big muscle. The bone is deep inside it."
+       "b": "Soft. This is a big muscle. The bone is deep inside it.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your knee",
-       "b": "Bend. The knee is a hinge joint."
+       "b": "Bend. The knee is a hinge joint.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The flap of your ear",
-       "b": "Soft and bendy. It is cartilage, not bone."
+       "b": "Soft and bendy. It is cartilage, not bone.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The bumps down the middle of your back",
-       "b": "Bone. These are the small bones of your backbone."
+       "b": "Bone. These are the small bones of your backbone.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your wrist",
-       "b": "Bend. The wrist moves up and down and side to side."
+       "b": "Bend. The wrist moves up and down and side to side.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The bone that runs across the top of your chest to your shoulder",
@@ -1067,15 +1111,27 @@
       },
       {
        "f": "The middle of your upper arm",
-       "b": "Soft on the outside. It is muscle. The bone is deep inside."
+       "b": "Soft on the outside. It is muscle. The bone is deep inside.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The knobs on each side of your ankle",
-       "b": "Bone. These are the ends of your leg bones."
+       "b": "Bone. These are the ends of your leg bones.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your hip",
-       "b": "Bend. The hip is a ball and socket joint, like the shoulder."
+       "b": "Bend. The hip is a ball and socket joint, like the shoulder.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }
@@ -1176,7 +1232,11 @@
       },
       {
        "f": "Ribs",
-       "b": "Question: what do your ribs keep safe? Answer: your heart and lungs."
+       "b": "Question: what do your ribs keep safe? Answer: your heart and lungs.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Collarbones",
@@ -1204,11 +1264,19 @@
       },
       {
        "f": "Hand bones",
-       "b": "Question: how many bones are in one finger? Answer: 3."
+       "b": "Question: how many bones are in one finger? Answer: 3.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Hip bone",
-       "b": "Question: name a ball and socket joint in your leg. Answer: the hip."
+       "b": "Question: name a ball and socket joint in your leg. Answer: the hip.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Thigh bone",
@@ -1220,7 +1288,11 @@
       },
       {
        "f": "Kneecap",
-       "b": "Question: is a baby's kneecap hard bone? Answer: no, it is soft cartilage at first and turns to bone over a few years."
+       "b": "Question: is a baby's kneecap hard bone? Answer: no, it is soft cartilage at first and turns to bone over a few years.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Two shin bones",
@@ -1232,7 +1304,11 @@
       },
       {
        "f": "Foot bones",
-       "b": "Question: what joins your calf muscle to your heel bone? Answer: a tendon."
+       "b": "Question: what joins your calf muscle to your heel bone? Answer: a tendon.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

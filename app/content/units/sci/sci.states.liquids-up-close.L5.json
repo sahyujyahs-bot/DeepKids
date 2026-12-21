@@ -1030,7 +1030,8 @@
      "parent": "A liquid with strong surface tension can hold up a bigger drop before it falls, so the same millilitre gives fewer drops. Say what the test cannot tell us. The drop count does not give an exact number for surface tension. It also depends on the dropper's tip, so counts from different droppers cannot be compared.",
      "think": "If you had a drop count for honey, would it tell you how fast honey pours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drop Count: how many drops make one millilitre?\": medicine dropper, steel bowls, tap water, cooking oil, dish-washing liquid, spoon, tray, kitchen paper, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1146,7 +1147,8 @@
      "parent": "Why it happens: camphor slowly dissolves and weakens the surface next to the crumb. The stronger surface farther away pulls harder, so the crumb is tugged one way and then another. Soap weakens the whole surface, so no side pulls harder. Say what the test cannot tell us. We cannot see the surface pull, only its effect, and different camphor tablets behave a little differently.",
      "think": "Could a beetle on a pond use this trick to escape from a danger?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Camphor Dance: why does a crumb move and then stop?\": wide steel plate, water, camphor tablet, toothpick, dish-washing liquid, kitchen paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1361,7 +1363,8 @@
      "parent": "Each angle of the Y is about 120 degrees, a third of a full turn. Rough folding is fine. Real froth films are curved, so look at where the films meet and not at the bubbles' far sides.",
      "think": "What would happen if four films tried to meet at one line?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Froth watch: three films, one angle\": wide bowl, water, dish-washing liquid, drinking straw, round paper, pencil, ruler, hand lens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1474,7 +1477,8 @@
      "adult": false,
      "think": "Why do cooks warm honey, ghee or jaggery syrup before they pour it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Honey Slide: cold, cool and warm\": honey, steel bowl, steel tray, book, teaspoon, bowl of water, phone stopwatch, ruler, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1571,7 +1575,8 @@
      "adult": false,
      "think": "How might a plant use a waxy surface in the monsoon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bead, bun or flat: one drop on four surfaces\": dropper, steel plate, waxed paper, plastic bag, waxy leaf, paper, dish-washing liquid, toothpick, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1669,7 +1674,8 @@
      "adult": false,
      "think": "Why might a bubble last longer on a damp evening than on a dry afternoon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A three-day bubble recipe test\": jars, water, dish-washing liquid, sugar, glycerine bottle, drinking straw, wet plate, phone stopwatch, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1787,7 +1793,8 @@
     "Use a tilted gutter of folded plastic so that drops gather into one stream."
    ],
    "your_turn": "Invent a surface of your own that sheds water better than ours. Test it three times and write how many books it needed.",
-   "think": "Is the best slide always the one the drop leaves fastest, or does it depend on what you want the drop to do?"
+   "think": "Is the best slide always the one the drop leaves fastest, or does it depend on what you want the drop to do?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drop Slide: make a surface that sheds water at a gentle tilt\": stiff card, plastic bag, wax crayon, candle stub, flour, dropper, books, ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

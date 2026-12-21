@@ -429,43 +429,83 @@
      "items": [
       {
        "f": "Dry seed",
-       "b": "Curl up small and keep still. A dry seed waits."
+       "b": "Curl up small and keep still. A dry seed waits.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water!",
-       "b": "Puff out your cheeks and stretch a little. The seed soaks up water and swells."
+       "b": "Puff out your cheeks and stretch a little. The seed soaks up water and swells.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Root!",
-       "b": "Push one foot down and out. The root comes out first and grows down."
+       "b": "Push one foot down and out. The root comes out first and grows down.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Root drinks",
-       "b": "Make a slurping sound. The root drinks water from the soil."
+       "b": "Make a slurping sound. The root drinks water from the soil.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Root holds on",
-       "b": "Press both feet hard into the floor. The root holds the plant in place."
+       "b": "Press both feet hard into the floor. The root holds the plant in place.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Shoot!",
-       "b": "Bend your back and push up slowly, head down, like a bent finger. The shoot comes up curled."
+       "b": "Bend your back and push up slowly, head down, like a bent finger. The shoot comes up curled.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Into the light",
-       "b": "Straighten up and lift your head. The shoot reaches the light."
+       "b": "Straighten up and lift your head. The shoot reaches the light.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Seed leaves",
-       "b": "Open both hands wide above your head. The seed leaves open."
+       "b": "Open both hands wide above your head. The seed leaves open.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "No water",
-       "b": "Droop down slowly. A young plant with no water wilts."
+       "b": "Droop down slowly. A young plant with no water wilts.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Rain",
-       "b": "Stand up tall again. A drink helps the young plant stand up."
+       "b": "Stand up tall again. A drink helps the young plant stand up.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L1-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

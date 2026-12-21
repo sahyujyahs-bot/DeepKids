@@ -55,6 +55,10 @@
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.5.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.6": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.7": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.7.webp",
   "drawn": true
@@ -65,6 +69,14 @@
  },
  "expl.9": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.a1": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/flow.a1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.a2": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/flow.a2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a3": {
@@ -87,9 +99,17 @@
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.ch2.webp",
   "drawn": true
  },
+ "flow.ch3": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/flow.ch3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.e1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.e1.webp",
   "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/flow.e2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.p1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.p1.webp",
@@ -107,13 +127,45 @@
   "src": "media/img/sci.environment.swachh-bharat.L3/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.3.webp",
   "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.environment.swachh-bharat.L3/summary.webp",
@@ -211,6 +263,10 @@
   "src": "media/img/sci.environment.swachh-bharat.L3/term.29.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.3": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/term.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.30": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.30.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -237,6 +293,10 @@
  },
  "term.36": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.36.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.37": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/term.37.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.38": {

@@ -1687,7 +1687,11 @@
       },
       {
        "f": "Your own hair.",
-       "b": "Natural polymer. Hair is also keratin, a protein your body built from your food."
+       "b": "Natural polymer. Hair is also keratin, a protein your body built from your food.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A plastic carry bag.",
@@ -1739,15 +1743,27 @@
       },
       {
        "f": "The latex that drips from a rubber tree.",
-       "b": "Natural polymer. Natural rubber is a long chain of a small piece called isoprene."
+       "b": "Natural polymer. Natural rubber is a long chain of a small piece called isoprene.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The black handle of a pressure cooker.",
-       "b": "Made polymer. It is a thermoset, with chains tied to each other all through, so it does not soften on the stove."
+       "b": "Made polymer. It is a thermoset, with chains tied to each other all through, so it does not soften on the stove.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A nylon rope.",
-       "b": "Made polymer. Nylon is made of two kinds of piece joined in turn, and the chains are lined up by stretching."
+       "b": "Made polymer. Nylon is made of two kinds of piece joined in turn, and the chains are lined up by stretching.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A glass of water.",
@@ -1783,7 +1799,11 @@
       },
       {
        "f": "Your fingernail.",
-       "b": "Natural polymer. Nails are keratin, the same protein as hair."
+       "b": "Natural polymer. Nails are keratin, the same protein as hair.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A polyester shirt.",
@@ -1811,7 +1831,11 @@
       },
       {
        "f": "A coconut coir rope.",
-       "b": "Natural polymer. Coir is made mostly of cellulose and lignin, which are both polymers."
+       "b": "Natural polymer. Coir is made mostly of cellulose and lignin, which are both polymers.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The coating on a non-stick pan.",

@@ -1137,7 +1137,8 @@
      "parent": "Do not ask the child to draw anything frightening. This is a calm planning map. If your home is a flat in a tall building, mark the stairs, the highest safe floor and the way out. Ask your child who should help each person.",
      "think": "If water came to your lane, who would knock on whose door first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sponge Hill Test: bare slope and covered slope\": steel plates, bowls, dry kitchen sponges, folded cotton towel, steel tumbler, measuring jug, books, phone timer, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1267,7 +1268,8 @@
      "parent": "A tray model is much smaller than a hill. It cannot show how deep layers of rock or a road cut change the slope. The warning signs on a real slope are new cracks, tilting trees or poles, stuck doors and a stream that suddenly turns muddy or stops.",
      "think": "What would a hill need to be like to hold in heavy rain?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A hill in a tray: when does a wet slope slip?\": tray with a rim, dry soil, tablespoon, tumbler of water, pieces of dry grass, thin string, newspaper, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1355,7 +1357,8 @@
      "parent": "A bag near the door or at a known high place is best. Check it twice a year, and change the water and food."
     }
    ],
-   "think": "What would you put in the bag if you had to leave for three days?"
+   "think": "What would you put in the bag if you had to leave for three days?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The go-bag check: what goes in and why\": plastic box, water bottle, packet of dry food, torch, first-aid box, toy, comb, heavy book, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1437,7 +1440,8 @@
      "parent": "Add your lane's name and a landmark to the card."
     }
    ],
-   "think": "What would you do if you could not describe where you are?"
+   "think": "What would you do if you could not describe where you are?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Practise a call to 112, with a toy phone\": toy phone, block of wood, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1527,7 +1531,8 @@
      "think": "Where would 10,000 litres go if the ground could not soak it up?"
     }
    ],
-   "think": "Where does the rain on your roof go when it rains hard?"
+   "think": "Where does the rain on your roof go when it rains hard?",
+   "art": "A tidy flat-lay on a plain table of everything for \"How much is a millimetre of rain?\": steel tray, measuring jug, ruler, steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1643,7 +1648,8 @@
      "parent": "Make sure the plan includes people who use wheelchairs, people who cannot hear a loudspeaker, elders and animals. Keep one copy in the go-bag."
     }
    ],
-   "think": "What would you add to the plan after talking to your neighbour?"
+   "think": "What would you add to the plan after talking to your neighbour?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our safety plan: a lane map, a bag and a helper list over five days\": lane map on paper, plastic box, phone, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1741,7 +1747,8 @@
     "Build small walls with channels so that the water flows in a zig-zag and takes longer to reach the bottom.",
     "Plant a row of small sticks or thread like roots and see how they slow the flow."
    ],
-   "your_turn": "Design your own way to slow the water on the slope. Draw it, build it, test it three times and write down the numbers. Say what you would do if the rain were ten times as much."
+   "your_turn": "Design your own way to slow the water on the slope. Draw it, build it, test it three times and write down the numbers. Say what you would do if the rain were ten times as much.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Slow the flood: design a hill that holds back the rain\": steel plate, bowl, books, sponges, folded cloth, cardboard scraps, small cups, bottle caps, thread, measuring jug, tumbler of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

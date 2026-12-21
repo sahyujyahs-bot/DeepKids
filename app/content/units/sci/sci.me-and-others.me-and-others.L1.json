@@ -271,7 +271,11 @@
      "items": [
       {
        "f": "Stand up if you have a nose.",
-       "b": "Everyone stands: we are all similar here."
+       "b": "Everyone stands: we are all similar here.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you like mangoes.",
@@ -291,11 +295,19 @@
       },
       {
        "f": "Stand up if you have curly hair.",
-       "b": "Count who stands. Hair is different."
+       "b": "Count who stands. Hair is different.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you sleep every night.",
-       "b": "Everyone stands: every person needs sleep."
+       "b": "Everyone stands: every person needs sleep.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you like karela.",
@@ -311,19 +323,35 @@
       },
       {
        "f": "Stand up if your favourite colour is blue.",
-       "b": "Count who stands. People have different favourites."
+       "b": "Count who stands. People have different favourites.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you were once a baby.",
-       "b": "Everyone stands: every person was a baby once."
+       "b": "Everyone stands: every person was a baby once.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you can whistle.",
-       "b": "Count who stands. Not everyone can."
+       "b": "Count who stands. Not everyone can.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you have a mouth.",
-       "b": "Everyone stands: every person has a mouth."
+       "b": "Everyone stands: every person has a mouth.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you like the rain.",
@@ -343,11 +371,19 @@
       },
       {
        "f": "Stand up if you feel sad sometimes.",
-       "b": "Everyone stands: every person feels sad sometimes."
+       "b": "Everyone stands: every person feels sad sometimes.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you like to sing.",
-       "b": "Count who stands. People like different things."
+       "b": "Count who stands. People like different things.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you speak more than one language.",
@@ -355,7 +391,11 @@
       },
       {
        "f": "Stand up if you need food to grow.",
-       "b": "Everyone stands: every person needs food."
+       "b": "Everyone stands: every person needs food.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stand up if you were born in this city.",
@@ -363,7 +403,11 @@
       },
       {
        "f": "Stand up if you like to be hugged.",
-       "b": "Count who stands. Some people like hugs, some do not."
+       "b": "Count who stands. Some people like hugs, some do not.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g1-0-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }
@@ -452,7 +496,11 @@
      "items": [
       {
        "f": "A new girl sits alone at lunch.",
-       "b": "You could sit with her and ask her name."
+       "b": "You could sit with her and ask her name.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A little child drops their ice cream.",
@@ -468,7 +516,11 @@
       },
       {
        "f": "A friend falls down and cries.",
-       "b": "You could help them up and ask, 'Are you hurt?'"
+       "b": "You could help them up and ask, 'Are you hurt?'",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "It is very hot, and a crow sits on the balcony with an open beak.",
@@ -484,7 +536,11 @@
       },
       {
        "f": "A grown-up at home is tired after work.",
-       "b": "You could bring them a glass of water."
+       "b": "You could bring them a glass of water.",
+       "img": {
+        "src": "media/cards/me-and-others-L1-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your friend cannot find their pencil.",

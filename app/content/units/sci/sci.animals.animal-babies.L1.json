@@ -270,15 +270,27 @@
       },
       {
        "f": "Baby gecko",
-       "b": "Like the parent. A baby gecko hatches looking just like a tiny grown-up gecko."
+       "b": "Like the parent. A baby gecko hatches looking just like a tiny grown-up gecko.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Baby crocodile",
-       "b": "Like the parent. A baby crocodile hatches from an egg, looking like a small crocodile."
+       "b": "Like the parent. A baby crocodile hatches from an egg, looking like a small crocodile.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Human baby",
-       "b": "A bit of both. A human baby has the same parts as a grown-up, but a big head and short legs."
+       "b": "A bit of both. A human baby has the same parts as a grown-up, but a big head and short legs.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Duckling",
@@ -330,15 +342,27 @@
       },
       {
        "f": "Ant young (white and soft)",
-       "b": "Very different. Ant young are white and soft, with no legs. Grown-up ants feed them."
+       "b": "Very different. Ant young are white and soft, with no legs. Grown-up ants feed them.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Flamingo chick",
-       "b": "Very different at first. The chick is grey and white, and slowly turns pink from the food they eat."
+       "b": "Very different at first. The chick is grey and white, and slowly turns pink from the food they eat.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Baby snake",
-       "b": "Like the parent. Many baby snakes hatch from eggs, looking like small snakes."
+       "b": "Like the parent. Many baby snakes hatch from eggs, looking like small snakes.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -428,7 +452,11 @@
      "items": [
       {
        "f": "A mother cat",
-       "b": "She carries her kitten gently in her mouth, by the loose skin on the back of the neck. Pinch the toy gently behind the neck with two fingers, like a cat's mouth."
+       "b": "She carries her kitten gently in her mouth, by the loose skin on the back of the neck. Pinch the toy gently behind the neck with two fingers, like a cat's mouth.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mother monkey",
@@ -480,7 +508,11 @@
       },
       {
        "f": "A human mother or father",
-       "b": "Many carry their baby in their arms, in a sling or tied in a saree. Rock the toy gently in your arms."
+       "b": "Many carry their baby in their arms, in a sling or tied in a saree. Rock the toy gently in your arms.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mother elephant",

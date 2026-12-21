@@ -1094,7 +1094,8 @@
      "think": "If you could add a fourth surface, which would you choose and what would you expect?",
      "parent": "Steel is a conductor and wood and cloth are insulators. Steel takes heat out of your hand quickly. It also passes heat into the ice cube quickly. The whole plate is at room temperature, so it keeps supplying heat to the spot under the cube. On wood and cloth the heat arrives slowly, so the spot under the cube cools down. The test does not show how the steel does it, and it does not give a number. Repeating with swapped places checks that the result belongs to the material, not to the spot on the table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cold Plate Puzzle: steel feels colder than wood, so which melts an ice cube faster?\": steel plate, wooden board, folded kitchen towel, three ice cubes, plate, clock, paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1204,7 +1205,8 @@
      "think": "How does this help to explain why steel feels cold?",
      "parent": "The skin's sensors report how the skin's own temperature is changing. In the cold-then-middle hand, heat flows into the skin, so it feels warm. In the warm-then-middle hand, heat flows out, so it feels cool. The test shows that touch is not a thermometer. It does not tell us what the sensors are, which is a question scientists still study."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Hands, One Bowl: can your skin read the temperature of water?\": three wide bowls, ice cubes, jug of water, towel, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1410,7 +1412,8 @@
      "adult": false,
      "think": "Which would you pick for the handle of a pan, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel and rank eight things: which feels coldest?\": steel spoon, wooden spoon, plastic lid, glass tumbler, tile, foil, cloth, thermocol, paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1488,7 +1491,8 @@
      "think": "Is the air or the wool doing the work of keeping you warm?",
      "parent": "A sweater does not make heat. It slows the heat of the body on its way out. Still air carries heat badly, so more still air between fibres means slower heat loss."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fluffy or flat? Finding the trapped air\": woollen sweater, quilt, bubble wrap, thermocol, ruler, heavy book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1588,7 +1592,8 @@
      "think": "Would the same house suit a cold place such as the hills?",
      "parent": "Builders disagree about which matters most in which climate, and the project cannot settle this. A good answer says what the child saw and what they would test, for example with thermometers on two walls."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool homes: how do people keep rooms cool without electricity?\": paper, pencil, ruler, tape measure, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1686,7 +1691,8 @@
      "think": "Why does no design keep the cube for ever?",
      "parent": "Heat always gets in in the end, since no insulator stops heat completely. A good design makes the cube last much longer than the control."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep an ice cube whole for as long as you can\": two ice cubes, steel katori, plate, steel dabba, plastic box, bigger box with lid, newspaper, cloth, foil, bubble wrap, thermocol, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

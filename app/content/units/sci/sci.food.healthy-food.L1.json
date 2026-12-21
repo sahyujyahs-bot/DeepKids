@@ -935,19 +935,35 @@
      "items": [
       {
        "f": "You played in the hot sun.",
-       "b": "You sweated. Take out 2 beans."
+       "b": "You sweated. Take out 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You ran round the building three times.",
-       "b": "You sweated and breathed hard. Take out 2 beans."
+       "b": "You sweated and breathed hard. Take out 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You slept all night.",
-       "b": "Your breath took a little water. Take out 1 bean."
+       "b": "Your breath took a little water. Take out 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You went to the toilet.",
-       "b": "Water leaves your body when you wee. Take out 1 bean."
+       "b": "Water leaves your body when you wee. Take out 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You sat in a cool room and read a book.",
@@ -955,7 +971,11 @@
       },
       {
        "f": "You ate a bowl of salty chips.",
-       "b": "Salt makes you thirsty. Take out 1 bean."
+       "b": "Salt makes you thirsty. Take out 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You walked to the market in the afternoon heat.",
@@ -963,7 +983,11 @@
       },
       {
        "f": "You danced at a wedding.",
-       "b": "You sweated and breathed hard. Take out 2 beans."
+       "b": "You sweated and breathed hard. Take out 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You drank a tumbler of water.",
@@ -1015,11 +1039,19 @@
       },
       {
        "f": "You ate a biscuit.",
-       "b": "A biscuit has almost no water. No beans."
+       "b": "A biscuit has almost no water. No beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You ate a handful of roasted chana.",
-       "b": "Roasted chana is dry. No beans."
+       "b": "Roasted chana is dry. No beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

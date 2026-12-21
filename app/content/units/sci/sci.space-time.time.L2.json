@@ -494,11 +494,19 @@
      "items": [
       {
        "f": "A blink",
-       "b": "Seconds: less than one second."
+       "b": "Seconds: less than one second.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sneeze",
-       "b": "Seconds: about one second."
+       "b": "Seconds: about one second.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Brushing your teeth well",
@@ -550,7 +558,11 @@
       },
       {
        "f": "A baby growing inside the mother",
-       "b": "Months or years: about 9 months."
+       "b": "Months or years: about 9 months.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Earth going once round the Sun",

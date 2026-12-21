@@ -119,6 +119,10 @@
   "src": "media/img/sci.light.light-carries-messages.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.light.light-carries-messages.L4/setup.e1.2.webp",
   "drawn": true
@@ -126,6 +130,14 @@
  "setup.e2.0": {
   "src": "media/img/sci.light.light-carries-messages.L4/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.0": {
   "src": "media/img/sci.light.light-carries-messages.L4/story.0.webp",
@@ -290,6 +302,10 @@
  "term.41": {
   "src": "media/img/sci.light.light-carries-messages.L4/term.41.webp",
   "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.light.light-carries-messages.L4/term.42.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.43": {
   "src": "media/img/sci.light.light-carries-messages.L4/term.43.webp",

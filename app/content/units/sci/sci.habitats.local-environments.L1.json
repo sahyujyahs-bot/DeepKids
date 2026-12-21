@@ -468,7 +468,11 @@
       },
       {
        "f": "Someone touches you!",
-       "b": "Roll up into a tight ball. Count to five, then uncurl."
+       "b": "Roll up into a tight ball. Count to five, then uncurl.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

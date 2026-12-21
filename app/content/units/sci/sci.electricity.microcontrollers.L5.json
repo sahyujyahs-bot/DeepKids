@@ -1517,7 +1517,11 @@
       },
       {
        "f": "JOB: Start a toy when someone claps.",
-       "b": "Pair J. Sound makes a signal, and a loud clap makes a big one."
+       "b": "Pair J. Sound makes a signal, and a loud clap makes a big one.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "JOB: Know that a toy has been tipped over.",
@@ -1561,7 +1565,11 @@
       },
       {
        "f": "SENSOR: A load cell under the floor",
-       "b": "Pair G, the sensor half."
+       "b": "Pair G, the sensor half.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SENSOR: A light-sensitive part on top of the lamp",
@@ -1585,7 +1593,11 @@
       },
       {
        "f": "SENSOR: A tilt sensor",
-       "b": "Pair K, the sensor half."
+       "b": "Pair K, the sensor half.",
+       "img": {
+        "src": "media/cards/microcontrollers-L5-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SENSOR: An infra-red sensor that looks for light bounced back from the hand",

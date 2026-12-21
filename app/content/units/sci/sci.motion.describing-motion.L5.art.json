@@ -111,6 +111,10 @@
   "src": "media/img/sci.motion.describing-motion.L5/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.motion.describing-motion.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.motion.describing-motion.L5/setup.a1.0.webp",
   "drawn": true
@@ -243,9 +247,17 @@
   "src": "media/img/sci.motion.describing-motion.L5/spot.5.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.motion.describing-motion.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.motion.describing-motion.L5/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.motion.describing-motion.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.motion.describing-motion.L5/summary.webp",

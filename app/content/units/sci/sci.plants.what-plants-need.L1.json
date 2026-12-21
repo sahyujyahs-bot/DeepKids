@@ -490,7 +490,11 @@
       },
       {
        "f": "Under a thick black cloth",
-       "b": "Yellow. A thick black cloth blocks the light."
+       "b": "Yellow. A thick black cloth blocks the light.",
+       "img": {
+        "src": "media/cards/what-plants-need-L1-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

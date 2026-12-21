@@ -795,7 +795,11 @@
       },
       {
        "f": "Mango peel, clean",
-       "b": "Compost pot. Peels are not wasted food. They feed the soil."
+       "b": "Compost pot. Peels are not wasted food. They feed the soil.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dal that smells sour or odd",

@@ -590,7 +590,11 @@
       },
       {
        "f": "Someone uses a flag as a tablecloth.",
-       "b": "Wrong: the flag is never used as a cloth or a cover"
+       "b": "Wrong: the flag is never used as a cloth or a cover",
+       "img": {
+        "src": "media/cards/national-identity-L3-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The flag is flown halfway down the pole when a national leader dies.",

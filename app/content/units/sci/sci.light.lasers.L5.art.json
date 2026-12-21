@@ -115,6 +115,22 @@
   "src": "media/img/sci.light.lasers.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.light.lasers.L5/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.light.lasers.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.light.lasers.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.light.lasers.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.light.lasers.L5/setup.e2.0.webp",
   "drawn": true
@@ -122,6 +138,18 @@
  "setup.e2.1": {
   "src": "media/img/sci.light.lasers.L5/setup.e2.1.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.light.lasers.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.light.lasers.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.light.lasers.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.light.lasers.L5/summary.webp",
@@ -242,6 +270,10 @@
  "term.34": {
   "src": "media/img/sci.light.lasers.L5/term.34.webp",
   "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.light.lasers.L5/term.35.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.36": {
   "src": "media/img/sci.light.lasers.L5/term.36.webp",

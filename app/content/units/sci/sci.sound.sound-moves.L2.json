@@ -753,7 +753,11 @@
       },
       {
        "f": "A pin dropped on a tiled floor",
-       "b": "The pin and the floor shake a little. Soft and high."
+       "b": "The pin and the floor shake a little. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Thunder overhead",
@@ -809,7 +813,11 @@
       },
       {
        "f": "A shout across a playground",
-       "b": "The throat shakes the air. Loud. Either high or low is fine, if you give a reason."
+       "b": "The throat shakes the air. Loud. Either high or low is fine, if you give a reason.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A tap dripping into a steel sink",
@@ -869,7 +877,11 @@
       },
       {
        "f": "A clap of two hands",
-       "b": "The hands shake the air. Loud. Either high or low is fine, if you give a reason."
+       "b": "The hands shake the air. Loud. Either high or low is fine, if you give a reason.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A stretched rubber band, plucked",

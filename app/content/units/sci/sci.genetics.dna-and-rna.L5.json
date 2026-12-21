@@ -1260,7 +1260,8 @@
      "mins": 7,
      "what": "Check each translation with a second person, or check it again yourself, and write what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The One-Letter-Late Test: what does it do to a message if reading starts one letter late?\": paper strip, pencil, ruler, coloured pencils, small paper squares, code table sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1363,7 +1364,8 @@
      ],
      "parent": "With one letter deleted the translation is Met, Ala, Glu, Ser, Lys, Val, Leu, Pro, Thr, Gly. Five of the seven amino acids after the gap are different, and two, Lys and Leu, are the same by chance. With three letters deleted the translation is Met, Ala, Glu, Lys, Gly, Leu, Thr, Asp, Trp, Stop. Only the Phe is lost. All the others are the same and in order."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Drop one, drop three: how the first reading frame tests were done\": paper strip, pencil, eraser, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1491,7 +1493,8 @@
      ],
      "think": "A cell copies from many thousands of origins. What do you think the cell needs to do at the end, when all the pieces meet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Many painters, one wall: why copying starts in many places\": printed row of letters, paper strips, pencil, phone stopwatch, sticky tape, glue stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1598,7 +1601,8 @@
      ],
      "think": "A human gene has about eight or nine exons, and a cell can leave some out. What might that do for a cell with only 20,000 genes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cut and join: one message, two proteins\": paper strip, blunt scissors, sticky tape, glue stick, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1701,7 +1705,8 @@
      "parent": "Check that the child's table has every cell filled. If a message does not decode, look for a cell that was used twice or skipped.",
      "think": "Nothing in your message changed, and yet it said something different. Where was the meaning: in the symbols, in the table, or in the reader?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our own three-letter code: invent it, send a message, and decode it\": paper, ruler, pencil, coloured pencils, cards with circle, square, triangle and star. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1802,7 +1807,8 @@
     "Split some boxes in two, as the real code does, so that more meanings fit.",
     "Leave a few cells meaning stop, so that a bad slip ends the message quickly."
    ],
-   "your_turn": "Invent your own code table with 8 meanings. How many of your slips are silent? Is the best code the one with the most silent slips, or does a code need other things too?"
+   "your_turn": "Invent your own code table with 8 meanings. How many of your slips are silent? Is the best code the one with the most silent slips, or does a code need other things too?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A code that survives slips: make a code in which a copying slip often changes nothing\": paper, pencil, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1833,19 +1839,35 @@
      "items": [
       {
        "f": "Message codon 1: AUG",
-       "b": "Needs a tRNA with anticodon UAC, which carries Met. The anticodon pairs with the codon letter for letter: A with U, U with A, G with C."
+       "b": "Needs a tRNA with anticodon UAC, which carries Met. The anticodon pairs with the codon letter for letter: A with U, U with A, G with C.",
+       "img": {
+        "src": "media/cards/dna-and-rna-L5-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Message codon 2: GCU",
-       "b": "Needs a tRNA with anticodon CGA, which carries Ala. The anticodon pairs with the codon letter for letter: G with C, C with G, U with A."
+       "b": "Needs a tRNA with anticodon CGA, which carries Ala. The anticodon pairs with the codon letter for letter: G with C, C with G, U with A.",
+       "img": {
+        "src": "media/cards/dna-and-rna-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Message codon 3: GAA",
-       "b": "Needs a tRNA with anticodon CUU, which carries Glu. The anticodon pairs with the codon letter for letter: G with C, A with U, A with U."
+       "b": "Needs a tRNA with anticodon CUU, which carries Glu. The anticodon pairs with the codon letter for letter: G with C, A with U, A with U.",
+       "img": {
+        "src": "media/cards/dna-and-rna-L5-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Message codon 4: UUC",
-       "b": "Needs a tRNA with anticodon AAG, which carries Phe. The anticodon pairs with the codon letter for letter: U with A, U with A, C with G."
+       "b": "Needs a tRNA with anticodon AAG, which carries Phe. The anticodon pairs with the codon letter for letter: U with A, U with A, C with G.",
+       "img": {
+        "src": "media/cards/dna-and-rna-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Message codon 5: AAA",
@@ -1873,7 +1895,11 @@
       },
       {
        "f": "Message codon 11: UAA (stop)",
-       "b": "No tRNA reads a stop codon. Nobody plays a card here. The ribosome lets go, the chain is finished, and the game ends."
+       "b": "No tRNA reads a stop codon. Nobody plays a card here. The ribosome lets go, the chain is finished, and the game ends.",
+       "img": {
+        "src": "media/cards/dna-and-rna-L5-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

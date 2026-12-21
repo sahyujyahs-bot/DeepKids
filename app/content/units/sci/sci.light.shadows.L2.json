@@ -394,11 +394,19 @@
      "items": [
       {
        "f": "Make your hand's shadow bigger than your head.",
-       "b": "Hint: move your hand close to the torch."
+       "b": "Hint: move your hand close to the torch.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Make a shadow as small as a coin.",
-       "b": "Hint: hold something small right next to the wall."
+       "b": "Hint: hold something small right next to the wall.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Make a shadow with a hole of light in it.",
@@ -422,11 +430,19 @@
       },
       {
        "f": "Make a shadow that points to the door.",
-       "b": "Hint: put the torch on the side away from the door. The shadow falls on the far side."
+       "b": "Hint: put the torch on the side away from the door. The shadow falls on the far side.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Make a shadow vanish without moving the thing.",
-       "b": "Hint: switch off the torch, or turn the torch away from the thing."
+       "b": "Hint: switch off the torch, or turn the torch away from the thing.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Make a round shadow with a steel plate.",
@@ -561,7 +577,11 @@
       },
       {
        "f": "Gone!",
-       "b": "Step out of the light. Your shadow disappears."
+       "b": "Step out of the light. Your shadow disappears.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sharp!",
@@ -581,15 +601,27 @@
       },
       {
        "f": "Thin!",
-       "b": "Turn sideways to the torch. Your shadow gets narrow."
+       "b": "Turn sideways to the torch. Your shadow gets narrow.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wide!",
-       "b": "Face the torch and stretch your arms out. Your shadow gets wide."
+       "b": "Face the torch and stretch your arms out. Your shadow gets wide.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Hide!",
-       "b": "Stand right behind the caller, in the caller's shadow. Your own shadow joins theirs and seems to vanish."
+       "b": "Stand right behind the caller, in the caller's shadow. Your own shadow joins theirs and seems to vanish.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

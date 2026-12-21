@@ -1027,7 +1027,11 @@
      "items": [
       {
        "f": "A strong wind pushes you from behind.",
-       "b": "Big force. Lean and step forward."
+       "b": "Big force. Lean and step forward.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pretend you are a steel pin. A giant magnet on the wall pulls you.",
@@ -1035,11 +1039,19 @@
       },
       {
        "f": "The Earth pulls you extra hard.",
-       "b": "Big force. Sink down slowly to the floor."
+       "b": "Big force. Sink down slowly to the floor.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A big wave pushes you towards the beach.",
-       "b": "Big force. Rock forward and back."
+       "b": "Big force. Rock forward and back.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A rope ties you to a friend, who pulls gently.",
@@ -1071,7 +1083,11 @@
       },
       {
        "f": "Still! No new force.",
-       "b": "Freeze where you are."
+       "b": "Freeze where you are.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

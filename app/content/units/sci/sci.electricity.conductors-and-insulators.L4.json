@@ -483,7 +483,11 @@
      "items": [
       {
        "f": "The copper inside an electric cord",
-       "b": "Conductor. Copper has free electrons, and very little holds them back."
+       "b": "Conductor. Copper has free electrons, and very little holds them back.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
@@ -495,7 +499,11 @@
       },
       {
        "f": "Kitchen foil",
-       "b": "Conductor. The foil is aluminium, the same metal as the big power lines across the country."
+       "b": "Conductor. The foil is aluminium, the same metal as the big power lines across the country.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A five-rupee coin",
@@ -599,7 +607,11 @@
       },
       {
        "f": "Candle wax",
-       "b": "Insulator. Wax was one of the first insulators people found."
+       "b": "Insulator. Wax was one of the first insulators people found.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A tumbler of tap water",
@@ -623,11 +635,19 @@
       },
       {
        "f": "Your fingertip",
-       "b": "It depends on the push and on wetness. At 3 volts, dry skin lets almost nothing through. Wet skin at 230 volts lets through enough to kill."
+       "b": "It depends on the push and on wetness. At 3 volts, dry skin lets almost nothing through. Wet skin at 230 volts lets through enough to kill.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A kite string near a power line",
-       "b": "It depends on what the string is made of and whether it is wet. Dry cotton insulates. Wet string or string coated with metal conducts. Never fly a kite near power lines."
+       "b": "It depends on what the string is made of and whether it is wet. Dry cotton insulates. Wet string or string coated with metal conducts. Never fly a kite near power lines.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A piece of silicon from a computer chip",

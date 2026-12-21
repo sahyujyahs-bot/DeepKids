@@ -667,7 +667,11 @@
       },
       {
        "f": "Indian calendars adding an extra month",
-       "b": "About every 2 and a half to 3 years"
+       "b": "About every 2 and a half to 3 years",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A similar eclipse coming back",

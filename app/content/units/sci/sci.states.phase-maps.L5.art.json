@@ -55,6 +55,10 @@
   "src": "media/img/sci.states.phase-maps.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.states.phase-maps.L5/flow.a3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.ch1": {
   "src": "media/img/sci.states.phase-maps.L5/flow.ch1.webp",
   "drawn": true
@@ -79,6 +83,10 @@
   "src": "media/img/sci.states.phase-maps.L5/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.states.phase-maps.L5/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.states.phase-maps.L5/setup.e1.1.webp",
   "drawn": true
@@ -94,6 +102,14 @@
  "setup.e2.1": {
   "src": "media/img/sci.states.phase-maps.L5/setup.e2.1.webp",
   "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.states.phase-maps.L5/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.states.phase-maps.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.states.phase-maps.L5/summary.webp",
@@ -203,6 +219,10 @@
   "src": "media/img/sci.states.phase-maps.L5/term.32.webp",
   "drawn": true
  },
+ "term.33": {
+  "src": "media/img/sci.states.phase-maps.L5/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.35": {
   "src": "media/img/sci.states.phase-maps.L5/term.35.webp",
   "credit": "Collier Sparks, CC0, via iNaturalist"
@@ -214,6 +234,10 @@
  "term.37": {
   "src": "media/img/sci.states.phase-maps.L5/term.37.webp",
   "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.states.phase-maps.L5/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.39": {
   "src": "media/img/sci.states.phase-maps.L5/term.39.webp",

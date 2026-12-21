@@ -1056,7 +1056,11 @@
       },
       {
        "f": "Glycogen in your liver and muscles",
-       "b": "Carbohydrate. A chain of glucose that an animal stores as fuel between meals."
+       "b": "Carbohydrate. A chain of glucose that an animal stores as fuel between meals.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cellulose in a cotton shirt",
@@ -1132,7 +1136,11 @@
       },
       {
        "f": "Cholesterol in a cell's skin",
-       "b": "Lipid. Keeps the membrane from being too runny or too stiff."
+       "b": "Lipid. Keeps the membrane from being too runny or too stiff.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Haemoglobin in red blood cells",
@@ -1144,11 +1152,19 @@
       },
       {
        "f": "Collagen in skin and bone",
-       "b": "Protein. A strong, rope-like protein that holds the body together."
+       "b": "Protein. A strong, rope-like protein that holds the body together.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Amylase in your spit",
-       "b": "Protein, and an enzyme. Starts to cut starch into sugars."
+       "b": "Protein, and an enzyme. Starts to cut starch into sugars.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An antibody",
@@ -1160,7 +1176,11 @@
       },
       {
        "f": "Actin and myosin in a muscle",
-       "b": "Proteins. They slide past each other to shorten the muscle."
+       "b": "Proteins. They slide past each other to shorten the muscle.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The thread of a silkworm's cocoon",
@@ -1188,11 +1208,19 @@
       },
       {
        "f": "ATP, the cell's small change",
-       "b": "Nucleic acid family. ATP is a nucleotide with extra phosphates, and carries energy."
+       "b": "Nucleic acid family. ATP is a nucleotide with extra phosphates, and carries energy.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The RNA inside a ribosome",
-       "b": "Nucleic acid. This RNA does the joining of the amino acids."
+       "b": "Nucleic acid. This RNA does the joining of the amino acids.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A whole ribosome",

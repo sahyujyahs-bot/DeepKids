@@ -1054,7 +1054,8 @@
      "parent": "This test shows only one side of light, the spreading side. A different kind of test, with a camera or a glow star, shows the other side. Neither test alone shows everything.",
      "think": "Your eyes chose the test. Would a different test show you a different light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One lamp, many lamps: a far lamp seen through thin cloth\": phone with torch, kitchen foil, pin, sticky tape, three thin cloths, ruler, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1151,7 +1152,8 @@
      "adult": false,
      "think": "If light were a stream of tiny balls, would a gap make dark lines? Why do you think so?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The two-finger slit: dark lines in a gap\": sheet of paper, pencil, white card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1267,7 +1269,8 @@
      "adult": false,
      "think": "Could a peacock feather make its colours in a similar way, without paint?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colours from a soap film: light adding and cancelling\": steel bangle, rimmed plate, jug of water, dishwashing liquid, torch, old CD. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1375,7 +1378,8 @@
      "parent": "Some phones smooth out grain, so a dim photo may not look grainy. This is a model of how a camera chip catches whole packets, not a measurement of real light.",
      "think": "If light were a smooth wave, would a dim picture ever look grainy? What does that say?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A rice camera: why dim photos look grainy\": sheet of gridded paper, rimmed tray, cup of rice, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1761,7 +1765,8 @@
      "adult": false,
      "think": "Your verdict depends on the tests you chose. Would a different set of tests give a different verdict?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five days of light detectives: wave clues and packet clues\": notebook, pencil, three thin cloths, phone with torch, bangle, bowl of soapy water, glow-in-the-dark sticker, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1879,7 +1884,8 @@
     "Cross two layers of fine net at an angle, to make a pattern of spots in a different shape.",
     "Look through a feather, whose branches work like many tiny gaps, and see the streaks and colours it makes."
    ],
-   "your_turn": "Make a design that is not like any of these, and say how it works. Is the best viewer for spreading light also the best viewer for seeing the lamp clearly?"
+   "your_turn": "Make a design that is not like any of these, and say how it works. Is the best viewer for spreading light also the best viewer for seeing the lamp clearly?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The widest spread: build a viewer that spreads one lamp into the farthest spots\": phone with torch, foil, pin, thin cloths, fine net, steel tea strainer, feather, card frame, scissors, tape, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

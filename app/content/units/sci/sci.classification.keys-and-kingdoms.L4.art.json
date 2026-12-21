@@ -115,6 +115,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.e1.3.webp",
   "drawn": true
@@ -130,6 +134,14 @@
  "setup.e2.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/story.3.webp",

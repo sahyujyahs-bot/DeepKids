@@ -3804,7 +3804,11 @@
       },
       {
        "f": "Stomach acid in an empty stomach",
-       "b": "1 to 2. Hydrochloric acid, made on purpose by cells in the stomach wall."
+       "b": "1 to 2. Hydrochloric acid, made on purpose by cells in the stomach wall.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lemon juice",
@@ -3864,7 +3868,11 @@
       },
       {
        "f": "The surface of healthy skin",
-       "b": "5 to 6. A little acidic, which keeps many germs down."
+       "b": "5 to 6. A little acidic, which keeps many germs down.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Rainwater in the open air",
@@ -3884,7 +3892,11 @@
       },
       {
        "f": "Saliva, the water in your mouth",
-       "b": "6 to 7. Close to neutral, so it does not hurt your teeth or tongue."
+       "b": "6 to 7. Close to neutral, so it does not hurt your teeth or tongue.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Tap water",
@@ -3896,7 +3908,11 @@
       },
       {
        "f": "Blood in your body",
-       "b": "7 to 8. Held between 7.35 and 7.45 by your lungs, kidneys and chemical buffers."
+       "b": "7 to 8. Held between 7.35 and 7.45 by your lungs, kidneys and chemical buffers.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sea water",

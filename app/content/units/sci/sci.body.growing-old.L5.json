@@ -1200,7 +1200,11 @@
       },
       {
        "f": "A person",
-       "b": "About 80 years in a long life. For this game use 80. The longest known human life was about 122 years."
+       "b": "About 80 years in a long life. For this game use 80. The longest known human life was about 122 years.",
+       "img": {
+        "src": "media/cards/growing-old-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A teak tree in Kerala",

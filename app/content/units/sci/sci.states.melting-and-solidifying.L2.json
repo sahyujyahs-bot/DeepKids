@@ -1383,7 +1383,11 @@
       },
       {
        "f": "Butter from the fridge",
-       "b": "Your warm hand. Butter melts a little below the warmth of your body."
+       "b": "Your warm hand. Butter melts a little below the warmth of your body.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L2-g2-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ghee set hard on a cold day",

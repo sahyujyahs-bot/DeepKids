@@ -602,7 +602,11 @@
       },
       {
        "f": "My voice is cracking and getting deeper.",
-       "b": "TEENAGER"
+       "b": "TEENAGER",
+       "img": {
+        "src": "media/cards/growing-old-L3-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I grew so fast this year that none of my shoes fit.",
@@ -614,7 +618,11 @@
       },
       {
        "f": "My bones are at their thickest and strongest.",
-       "b": "ADULT"
+       "b": "ADULT",
+       "img": {
+        "src": "media/cards/growing-old-L3-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I have started holding the newspaper further away to read it.",
@@ -622,11 +630,19 @@
       },
       {
        "f": "I found my first few grey hairs.",
-       "b": "ADULT"
+       "b": "ADULT",
+       "img": {
+        "src": "media/cards/growing-old-L3-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "My hair is mostly white now.",
-       "b": "OLDER ADULT"
+       "b": "OLDER ADULT",
+       "img": {
+        "src": "media/cards/growing-old-L3-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I hold my phone at arm's length to read a message.",
@@ -658,7 +674,11 @@
       },
       {
        "f": "I can learn something new today.",
-       "b": "ALL AGES"
+       "b": "ALL AGES",
+       "img": {
+        "src": "media/cards/growing-old-L3-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I need sleep, food, water and people who love me.",
@@ -670,7 +690,11 @@
       },
       {
        "f": "Exercise makes my muscles stronger.",
-       "b": "ALL AGES"
+       "b": "ALL AGES",
+       "img": {
+        "src": "media/cards/growing-old-L3-g1-0-24.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       "TRY IT: Pinch the skin on the back of your hand. Count how long it takes to go flat.",
       "TRY IT: Hold this card close to your nose and slowly move it away. When do the words go sharp?",

@@ -510,7 +510,11 @@
       },
       {
        "f": "This one happened about 370 million years ago.",
-       "b": "Late Devonian. It is the second of the five."
+       "b": "Late Devonian. It is the second of the five.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "This one came in several steps, spread over a long time.",
@@ -550,7 +554,11 @@
       },
       {
        "f": "This one happened about 201 million years ago.",
-       "b": "End of the Triassic. It is the fourth of the five."
+       "b": "End of the Triassic. It is the fourth of the five.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The land began to split where the Atlantic Ocean is now, and lava poured out.",

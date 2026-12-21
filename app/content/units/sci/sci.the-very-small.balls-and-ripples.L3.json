@@ -1044,7 +1044,8 @@
      "parent": "The test shows how three ordinary things behave. It cannot tell you what light or an electron does. The lesson uses these results to ask that next. If a try gave a different result, ask what could have been different, and try again.",
      "think": "If two travellers pass through each other, are they ever really in the same place at the same time?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bump or pass through? Marbles, a rope and a tray\": marbles, long cotton rope, bright ribbon, steel tray, jug of water, scraps of paper, towel, torch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1179,7 +1180,8 @@
      "adult": false,
      "think": "Could two sounds in a room cancel each other in the same way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two fingers, one calm line: a pattern in the tray\": steel tray, jug of water, torch, scraps of paper or a leaf, towel, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1294,7 +1296,8 @@
      "adult": false,
      "think": "If something made stripes behind two slits, what would that tell you about it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two gaps and a sprinkle of rice: two heaps\": stiff card, scissors, tray, rice, books, ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1397,7 +1400,8 @@
      "parent": "Light does bend round edges, but only a very tiny bit. The bending is too small to see at a doorway. That is why light seemed to move like balls for so long.",
      "think": "Light also goes through doorways. Does light turn the corner like sound? What would you look for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Round the door: does a marble turn the corner?\": marble, steel bowl, spoon, masking tape, chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1516,7 +1520,8 @@
      "parent": "The game does not explain why electrons follow stripe rules. Nobody agrees on that yet. The game only shows that single dots can build up a pattern.",
      "think": "In the game, a rule decided where dots were likely to land. What do you think decides it for a real electron?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dots that build stripes: a paper game with slips\": paper slips, steel katori, long paper strip with columns, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1895,7 +1900,8 @@
      "adult": false,
      "think": "Why might the middle box be hard to fill in? What would you test next?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five days of balls and ripples at home\": notebook, pencil, marble, torch, steel bowl with water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2013,7 +2019,8 @@
     "Tap with two fingers at a steady beat, and put the boat on a still line where the two ripples cancel.",
     "Make a zig-zag wall of katoris so that ripples have to go round several corners before they reach the boat."
    ],
-   "your_turn": "Design your own harbour that is not like any of these. Say how it works and what its weak point is. Is the best harbour for a boat also the best for the fish and plants that live in the water?"
+   "your_turn": "Design your own harbour that is not like any of these. Say how it works and what its weak point is. Is the best harbour for a boat also the best for the fish and plants that live in the water?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A calm harbour: keep a little boat still in a tray of ripples\": steel tray, paper boat, books, steel katoris, folded cloth, sponge, torch, towel, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

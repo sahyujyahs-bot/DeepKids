@@ -1639,7 +1639,11 @@
       },
       {
        "f": "A silver anklet turns dark in a drawer.",
-       "b": "Corrosion. The silver gives electrons to sulfur in the air and forms a dark layer."
+       "b": "Corrosion. The silver gives electrons to sulfur in the air and forms a dark layer.",
+       "img": {
+        "src": "media/cards/electrochemistry-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cycle chain left in the rain turns stiff and brown.",

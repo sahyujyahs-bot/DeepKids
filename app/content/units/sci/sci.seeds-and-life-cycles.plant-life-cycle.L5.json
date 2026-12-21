@@ -929,7 +929,11 @@
       },
       {
        "f": "A bristlecone pine in California",
-       "b": "About 4,800 years, counted in rings. A perennial and a conifer."
+       "b": "About 4,800 years, counted in rings. A perennial and a conifer.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

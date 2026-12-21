@@ -2128,15 +2128,27 @@
      "items": [
       {
        "f": "GO AHEAD",
-       "b": "Fine to do. A grown-up is beside you and you know the person."
+       "b": "Fine to do. A grown-up is beside you and you know the person.",
+       "img": {
+        "src": "media/cards/phones-and-internet-L2-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "ASK FIRST",
-       "b": "Ask a grown-up, or ask the person in the picture, before you do anything."
+       "b": "Ask a grown-up, or ask the person in the picture, before you do anything.",
+       "img": {
+        "src": "media/cards/phones-and-internet-L2-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "STOP AND TELL",
-       "b": "Stop. Do not answer. Keep it. Tell a trusted adult the same day."
+       "b": "Stop. Do not answer. Keep it. Tell a trusted adult the same day.",
+       "img": {
+        "src": "media/cards/phones-and-internet-L2-g1-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

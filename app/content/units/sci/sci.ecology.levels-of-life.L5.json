@@ -629,7 +629,11 @@
       },
       {
        "f": "You",
-       "b": "Organism. You are one living being. Your body is also home to many others."
+       "b": "Organism. You are one living being. Your body is also home to many others.",
+       "img": {
+        "src": "media/cards/levels-of-life-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "One olive ridley turtle laying her eggs on a beach in Odisha",
@@ -641,7 +645,11 @@
       },
       {
        "f": "All the house sparrows of Mysuru",
-       "b": "Population. They are one species in one place."
+       "b": "Population. They are one species in one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L5-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the neem trees of one village",
@@ -657,7 +665,11 @@
       },
       {
        "f": "All the people of Kochi",
-       "b": "Population. Humans are one species of animal, and these are the humans of one place."
+       "b": "Population. Humans are one species of animal, and these are the humans of one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The trees, crabs, fish, birds and microbes of the Pichavaram mangrove, without the water or the mud",

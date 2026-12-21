@@ -1138,7 +1138,8 @@
      ],
      "think": "If the cars start still and move apart, where did the motion come from? What is the total with one direction counted as plus and the other as minus?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Meeting Point of Two Cars: where do two cars on a rubber band meet?\": two small toy cars, rubber band loop, masking tape, ruler, small coins, modelling clay, kitchen scale, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1250,7 +1251,8 @@
      "parent": "A heavier coin hitting a lighter one should leave an angle smaller than the equal-coin angle, usually. The test cannot say for sure. Real coins spin and lose a little movement energy, and that moves the angle.",
      "think": "Why might a right angle come from keeping both momentum and movement energy?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coin Corner: do two equal coins leave a glancing hit at a right angle?\": two coins of the same kind, chart paper, protractor, ruler, pencil, carrom striker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1340,7 +1342,8 @@
      "parent": "The number comes from the square root of the rebound height divided by the drop height. A bounciness number of 0 means the ball stuck, and a number of 1 would be a perfect bounce.",
      "think": "Where did the movement energy go that the ball did not give back?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How bouncy is it? Finding a bounciness number\": tennis ball, rubber ball, ball of modelling clay, measuring tape, phone, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1426,7 +1429,8 @@
      ],
      "think": "Why might a Kathak dancer open her arms to slow down at the end of a chakkar?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spin faster, spin slower: arms in and arms out\": swivel stool, plastic bottles filled with water, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1503,7 +1507,8 @@
      "adult": false,
      "think": "If a test changed when you turned to face another way, what would that tell you about the world?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A kolam turned and mirrored: which changes leave it the same?\": squared paper, pencil, coloured pencil, tracing paper, pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1599,7 +1604,8 @@
      "parent": "Small changes of a few centimetres are normal. A big change means something else changed, such as the floor, the band or a wheel. Finding that out is part of the science.",
      "think": "Which differences would make you doubt the sameness, and which would you put down to friction?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same result everywhere? The Meeting Point test in three places\": two toy cars, rubber band loop, masking tape, ruler, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1716,7 +1722,8 @@
     "Build a little wall round the roof so the passenger cannot slide off.",
     "Hang the passenger on a short loop of thread inside a box on the roof, so that it swings and not slides."
    ],
-   "your_turn": "Design your own bumper or roof from things at home and test it three times. Which idea kept the passenger on best? Can any design be good for every car and every ramp?"
+   "your_turn": "Design your own bumper or roof from things at home and test it three times. Which idea kept the passenger on best? Can any design be good for every car and every ramp?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A bumper for a passenger: stop a car without throwing off its load\": toy car, hardback book, stack of books, cardboard strips, masking tape, lump of clay, rubber bands, sponge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

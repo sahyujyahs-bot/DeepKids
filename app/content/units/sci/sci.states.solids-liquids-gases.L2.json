@@ -1227,51 +1227,99 @@
      "items": [
       {
        "f": "Ice!",
-       "b": "Freeze close together and hold hands or shoulders. Do not move from your spot."
+       "b": "Freeze close together and hold hands or shoulders. Do not move from your spot.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water!",
-       "b": "Stay close and touch shoulders, but slide past each other slowly."
+       "b": "Stay close and touch shoulders, but slide past each other slowly.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Steam!",
-       "b": "Let go and spread out to every corner of the room."
+       "b": "Let go and spread out to every corner of the room.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The freezer door shuts!",
-       "b": "Water turns to ice. Freeze close together."
+       "b": "Water turns to ice. Freeze close together.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The kettle boils!",
-       "b": "Water turns to steam. Spread out to the corners."
+       "b": "Water turns to steam. Spread out to the corners.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ice on a hot day!",
-       "b": "Ice melts into water. Loosen up and slide."
+       "b": "Ice melts into water. Loosen up and slide.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Steam meets a cold lid!",
-       "b": "Steam turns back into water drops. Come close and slide."
+       "b": "Steam turns back into water drops. Come close and slide.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pour the water into a bowl!",
-       "b": "Water takes the shape of the bowl. Move to fill a circle on the floor."
+       "b": "Water takes the shape of the bowl. Move to fill a circle on the floor.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pour the water into a thin bottle!",
-       "b": "Water takes the shape of the bottle. Line up close in a thin line."
+       "b": "Water takes the shape of the bottle. Line up close in a thin line.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ice in a thin bottle!",
-       "b": "Ice keeps its shape. Hold on tight. You cannot squeeze into a line."
+       "b": "Ice keeps its shape. Hold on tight. You cannot squeeze into a line.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Steam fills the kitchen!",
-       "b": "A gas fills all the space. Spread out across the whole room."
+       "b": "A gas fills all the space. Spread out across the whole room.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kulfi in the freezer!",
-       "b": "Liquid milk freezes into a solid. Freeze close together."
+       "b": "Liquid milk freezes into a solid. Freeze close together.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

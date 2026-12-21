@@ -1034,11 +1034,19 @@
       },
       {
        "f": "Name an animal faster than you.",
-       "b": "For example a dog, a crow or a cheetah."
+       "b": "For example a dog, a crow or a cheetah.",
+       "img": {
+        "src": "media/cards/speed-L2-g2-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Name something slower than you.",
-       "b": "For example a snail, an ant or a tortoise."
+       "b": "For example a snail, an ant or a tortoise.",
+       "img": {
+        "src": "media/cards/speed-L2-g2-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Why do tiny quick steps lose to an ordinary walk?",

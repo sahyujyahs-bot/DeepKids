@@ -1029,7 +1029,11 @@
      "items": [
       {
        "f": "GO",
-       "b": "Start walking. Your feet push back on the floor."
+       "b": "Start walking. Your feet push back on the floor.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CHEETAH",
@@ -1049,7 +1053,11 @@
       },
       {
        "f": "STATUE",
-       "b": "Stop and freeze. Your feet push forward on the floor to stop you."
+       "b": "Stop and freeze. Your feet push forward on the floor to stop you.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

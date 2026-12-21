@@ -1889,19 +1889,35 @@
      "items": [
       {
        "f": "Sum 2",
-       "b": "1 of the 36 ways. Out of 72 rolls, expect about 2."
+       "b": "1 of the 36 ways. Out of 72 rolls, expect about 2.",
+       "img": {
+        "src": "media/cards/chance-L4-g1-2-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sum 3",
-       "b": "2 of the 36 ways. Out of 72 rolls, expect about 4."
+       "b": "2 of the 36 ways. Out of 72 rolls, expect about 4.",
+       "img": {
+        "src": "media/cards/chance-L4-g1-2-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sum 4",
-       "b": "3 of the 36 ways. Out of 72 rolls, expect about 6."
+       "b": "3 of the 36 ways. Out of 72 rolls, expect about 6.",
+       "img": {
+        "src": "media/cards/chance-L4-g1-2-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sum 5",
-       "b": "4 of the 36 ways. Out of 72 rolls, expect about 8."
+       "b": "4 of the 36 ways. Out of 72 rolls, expect about 8.",
+       "img": {
+        "src": "media/cards/chance-L4-g1-2-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sum 6",
@@ -1929,7 +1945,11 @@
       },
       {
        "f": "Sum 12",
-       "b": "1 of the 36 ways. Out of 72 rolls, expect about 2."
+       "b": "1 of the 36 ways. Out of 72 rolls, expect about 2.",
+       "img": {
+        "src": "media/cards/chance-L4-g1-2-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

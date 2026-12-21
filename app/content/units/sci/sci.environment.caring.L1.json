@@ -301,7 +301,11 @@
       },
       {
        "f": "Chips packet",
-       "b": "Wind: flies far. Rain: floats away to the drain."
+       "b": "Wind: flies far. Rain: floats away to the drain.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dry leaf",

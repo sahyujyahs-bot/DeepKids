@@ -123,9 +123,41 @@
   "src": "media/img/sci.sky.birth-of-solar-system.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.1.webp",
   "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/summary.webp",
@@ -150,6 +182,10 @@
  "term.12": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.12.webp",
   "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.14": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.14.webp",

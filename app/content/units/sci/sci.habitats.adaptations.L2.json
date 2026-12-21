@@ -491,23 +491,43 @@
      "items": [
       {
        "f": "Air in!",
-       "b": "Your swim bladder fills up. Rise up tall on your toes."
+       "b": "Your swim bladder fills up. Rise up tall on your toes.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Air out!",
-       "b": "Your swim bladder gets smaller. Sink down into a crouch."
+       "b": "Your swim bladder gets smaller. Sink down into a crouch.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Tail fin!",
-       "b": "Wiggle your bottom from side to side and move two steps forward."
+       "b": "Wiggle your bottom from side to side and move two steps forward.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Side fins!",
-       "b": "Hold your arms out like side fins and turn round slowly."
+       "b": "Hold your arms out like side fins and turn round slowly.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Back fin!",
-       "b": "Stand still with one hand on top of your head. Do not wobble."
+       "b": "Stand still with one hand on top of your head. Do not wobble.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Shark!",
@@ -519,7 +539,11 @@
       },
       {
        "f": "Hover!",
-       "b": "Your swim bladder is just right. Stay perfectly still, halfway down."
+       "b": "Your swim bladder is just right. Stay perfectly still, halfway down.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sandstorm!",
@@ -539,7 +563,11 @@
       },
       {
        "f": "Out of the water!",
-       "b": "Your gills stick together. Freeze, then flop on the floor like a fish."
+       "b": "Your gills stick together. Freeze, then flop on the floor like a fish.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mudskipper!",
@@ -551,7 +579,11 @@
       },
       {
        "f": "Back in the water!",
-       "b": "Stand up and swim with your arms. You can breathe again."
+       "b": "Stand up and swim with your arms. You can breathe again.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

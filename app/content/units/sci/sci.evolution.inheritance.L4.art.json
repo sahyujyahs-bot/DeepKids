@@ -115,6 +115,10 @@
   "src": "media/img/sci.evolution.inheritance.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.evolution.inheritance.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.evolution.inheritance.L4/setup.e1.2.webp",
   "drawn": true
@@ -127,13 +131,33 @@
   "src": "media/img/sci.evolution.inheritance.L4/setup.e2.0.webp",
   "drawn": true
  },
+ "setup.e2.1": {
+  "src": "media/img/sci.evolution.inheritance.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.evolution.inheritance.L4/setup.e2.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.evolution.inheritance.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.evolution.inheritance.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.evolution.inheritance.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.evolution.inheritance.L4/summary.webp",
   "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
   "src": "media/img/sci.evolution.inheritance.L4/term.1.webp",
@@ -145,6 +169,10 @@
  },
  "term.11": {
   "src": "media/img/sci.evolution.inheritance.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.13": {
@@ -175,9 +203,21 @@
   "src": "media/img/sci.evolution.inheritance.L4/term.19.webp",
   "drawn": true
  },
+ "term.2": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.21": {
   "src": "media/img/sci.evolution.inheritance.L4/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.23": {
   "src": "media/img/sci.evolution.inheritance.L4/term.23.webp",
@@ -190,6 +230,10 @@
  "term.25": {
   "src": "media/img/sci.evolution.inheritance.L4/term.25.webp",
   "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.27": {
   "src": "media/img/sci.evolution.inheritance.L4/term.27.webp",
@@ -262,6 +306,10 @@
  "term.6": {
   "src": "media/img/sci.evolution.inheritance.L4/term.6.webp",
   "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.evolution.inheritance.L4/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.evolution.inheritance.L4/term.8.webp",

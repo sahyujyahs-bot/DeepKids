@@ -679,15 +679,27 @@
       },
       {
        "f": "A girl ties back her davani before cooking.",
-       "b": "SAFE. A tied-back davani cannot swing into the flame, so the cloth, which is fuel, stays away from the heat."
+       "b": "SAFE. A tied-back davani cannot swing into the flame, so the cloth, which is fuel, stays away from the heat.",
+       "img": {
+        "src": "media/cards/fire-L3-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A paper lantern hangs right above a diya.",
-       "b": "SPARK. Paper is a fuel, the diya's flame is heat, and there is air all around. The lantern can catch fire."
+       "b": "SPARK. Paper is a fuel, the diya's flame is heat, and there is air all around. The lantern can catch fire.",
+       "img": {
+        "src": "media/cards/fire-L3-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The gas regulator is turned off at night.",
-       "b": "SAFE. With the regulator off, no gas can leak, so there is no fuel."
+       "b": "SAFE. With the regulator off, no gas can leak, so there is no fuel.",
+       "img": {
+        "src": "media/cards/fire-L3-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child lights a cracker while holding it in the hand.",

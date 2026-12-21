@@ -1105,7 +1105,11 @@
       },
       {
        "f": "A child standing still on the floor.",
-       "b": "Weight, down. Support force from the floor, up. They are equal."
+       "b": "Weight, down. Support force from the floor, up. They are equal.",
+       "img": {
+        "src": "media/cards/everyday-forces-L4-g1-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A rubbed balloon stuck to a wall and not sliding down.",

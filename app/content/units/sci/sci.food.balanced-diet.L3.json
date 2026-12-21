@@ -891,7 +891,11 @@
       },
       {
        "f": "Ragi dosa, sambar with drumstick and pumpkin, buttermilk",
-       "b": "Balanced! Nothing is missing. Everyone who held up all three tokens scores 2 points."
+       "b": "Balanced! Nothing is missing. Everyone who held up all three tokens scores 2 points.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

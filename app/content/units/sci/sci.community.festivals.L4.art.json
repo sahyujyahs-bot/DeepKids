@@ -115,6 +115,10 @@
   "src": "media/img/sci.community.festivals.L4/roots.0.webp",
   "drawn": true
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.community.festivals.L4/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.community.festivals.L4/setup.e1.1.webp",
   "drawn": true
@@ -122,6 +126,18 @@
  "setup.e1.2": {
   "src": "media/img/sci.community.festivals.L4/setup.e1.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.community.festivals.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.community.festivals.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.community.festivals.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.community.festivals.L4/summary.webp",
@@ -203,6 +219,10 @@
   "src": "media/img/sci.community.festivals.L4/term.25.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.26": {
+  "src": "media/img/sci.community.festivals.L4/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.27": {
   "src": "media/img/sci.community.festivals.L4/term.27.webp",
   "drawn": true
@@ -218,6 +238,10 @@
  "term.3": {
   "src": "media/img/sci.community.festivals.L4/term.3.webp",
   "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.community.festivals.L4/term.30.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.31": {
   "src": "media/img/sci.community.festivals.L4/term.31.webp",

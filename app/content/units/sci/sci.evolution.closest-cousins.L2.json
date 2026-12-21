@@ -1117,7 +1117,11 @@
      "items": [
       {
        "f": "Groom a friend's hair, picking out tiny bits.",
-       "b": "Grooming. All the great apes groom, chimpanzees and bonobos most of all."
+       "b": "Grooming. All the great apes groom, chimpanzees and bonobos most of all.",
+       "img": {
+        "src": "media/cards/closest-cousins-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Beat your chest with your hands, then sit down calmly.",
@@ -1141,7 +1145,11 @@
       },
       {
        "f": "Pant 'ah-ha, ah-ha' with your mouth wide open.",
-       "b": "A young chimpanzee laughing while being tickled."
+       "b": "A young chimpanzee laughing while being tickled.",
+       "img": {
+        "src": "media/cards/closest-cousins-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pretend to swing arm over arm along a branch.",

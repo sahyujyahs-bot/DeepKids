@@ -1140,7 +1140,11 @@
       },
       {
        "f": "A meeting: where and when it takes place.",
-       "b": "4 numbers: three for the place and one for the time."
+       "b": "4 numbers: three for the place and one for the time.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A phone working out its position from satellite signals.",

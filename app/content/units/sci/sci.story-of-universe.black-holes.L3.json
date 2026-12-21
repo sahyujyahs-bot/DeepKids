@@ -1048,7 +1048,11 @@
       },
       {
        "f": "A jet aeroplane at top speed",
-       "b": "About a quarter of a kilometre a second (about 900 kilometres an hour)"
+       "b": "About a quarter of a kilometre a second (about 900 kilometres an hour)",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

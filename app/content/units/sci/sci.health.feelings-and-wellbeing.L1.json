@@ -871,7 +871,11 @@
       },
       {
        "f": "Your best friend comes to play.",
-       "b": "Most children feel happy or excited."
+       "b": "Most children feel happy or excited.",
+       "img": {
+        "src": "media/cards/feelings-and-wellbeing-L1-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A loud thunderclap wakes you up at night.",
@@ -895,7 +899,11 @@
       },
       {
        "f": "You lose a race at school.",
-       "b": "Many children feel sad or cross. Some feel proud they tried."
+       "b": "Many children feel sad or cross. Some feel proud they tried.",
+       "img": {
+        "src": "media/cards/feelings-and-wellbeing-L1-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You are going on a train to see your cousins tomorrow.",

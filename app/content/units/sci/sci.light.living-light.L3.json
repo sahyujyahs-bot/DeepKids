@@ -776,7 +776,11 @@
       },
       {
        "f": "Vampire squid: squirts glowing slime and swims away.",
-       "b": "SCARE"
+       "b": "SCARE",
+       "img": {
+        "src": "media/cards/living-light-L3-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bobtail squid: keeps glowing bacteria to hide their shadow.",

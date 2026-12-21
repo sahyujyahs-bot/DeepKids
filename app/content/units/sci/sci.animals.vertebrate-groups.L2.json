@@ -1180,51 +1180,99 @@
      "items": [
       {
        "f": "Crow, sparrow, bat, peacock",
-       "b": "Bat. A bat is a mammal with fur. The others are birds."
+       "b": "Bat. A bat is a mammal with fur. The others are birds.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sardine, shark, river dolphin, rohu",
-       "b": "River dolphin. She is a mammal who breathes air. The others are fish."
+       "b": "River dolphin. She is a mammal who breathes air. The others are fish.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Frog, toad, house gecko, tree frog",
-       "b": "House gecko. A gecko is a reptile with dry scales. The others are amphibians."
+       "b": "House gecko. A gecko is a reptile with dry scales. The others are amphibians.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cobra, crocodile, turtle, frog",
-       "b": "Frog. A frog is an amphibian with damp skin. The others are reptiles."
+       "b": "Frog. A frog is an amphibian with damp skin. The others are reptiles.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cow, goat, pangolin, cobra",
-       "b": "Cobra. A cobra is a reptile. The others are mammals."
+       "b": "Cobra. A cobra is a reptile. The others are mammals.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Hen, duck, crow, butterfly",
-       "b": "Butterfly. A butterfly has wings but no backbone. The others are birds."
+       "b": "Butterfly. A butterfly has wings but no backbone. The others are birds.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ant, prawn, earthworm, sardine",
-       "b": "Sardine. A sardine has a backbone. The others are invertebrates."
+       "b": "Sardine. A sardine has a backbone. The others are invertebrates.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dog, cat, human, crocodile",
-       "b": "Crocodile. A crocodile is a reptile. The others are mammals, humans too."
+       "b": "Crocodile. A crocodile is a reptile. The others are mammals, humans too.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Seahorse, shark, turtle, sardine",
-       "b": "Turtle. A turtle is a reptile who breathes air. The others are fish."
+       "b": "Turtle. A turtle is a reptile who breathes air. The others are fish.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bat, elephant, duck, monkey",
-       "b": "Duck. A duck is a bird. The others are mammals."
+       "b": "Duck. A duck is a bird. The others are mammals.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Gecko, cobra, peacock, crocodile",
-       "b": "Peacock. A peacock is a bird. The others are reptiles."
+       "b": "Peacock. A peacock is a bird. The others are reptiles.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Crab, snail, spider, toad",
-       "b": "Toad. A toad has a backbone. The others are invertebrates."
+       "b": "Toad. A toad has a backbone. The others are invertebrates.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

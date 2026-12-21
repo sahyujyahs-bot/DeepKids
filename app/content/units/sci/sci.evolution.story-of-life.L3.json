@@ -627,7 +627,11 @@
       },
       {
        "f": "Oxygen starts to fill the air",
-       "b": "Oxygen starts to fill the air: about 2.4 billion years ago"
+       "b": "Oxygen starts to fill the air: about 2.4 billion years ago",
+       "img": {
+        "src": "media/cards/story-of-life-L3-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stromatolites grow at Vempalle, in India",
@@ -639,7 +643,11 @@
       },
       {
        "f": "The first animals",
-       "b": "The first animals: about 600 million years ago"
+       "b": "The first animals: about 600 million years ago",
+       "img": {
+        "src": "media/cards/story-of-life-L3-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The first land plants",
@@ -651,11 +659,19 @@
       },
       {
        "f": "Dinosaurs die out",
-       "b": "Dinosaurs die out: 66 million years ago"
+       "b": "Dinosaurs die out: 66 million years ago",
+       "img": {
+        "src": "media/cards/story-of-life-L3-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The first people like us",
-       "b": "The first people like us: about 300,000 years ago"
+       "b": "The first people like us: about 300,000 years ago",
+       "img": {
+        "src": "media/cards/story-of-life-L3-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wöhler makes urea in a lab",

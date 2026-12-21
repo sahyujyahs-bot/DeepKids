@@ -293,7 +293,11 @@
       },
       {
        "f": "A friend whispering a secret",
-       "b": "Near. A whisper is soft, so your friend must be close."
+       "b": "Near. A whisper is soft, so your friend must be close.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A koel calling in a tree outside",
@@ -317,7 +321,11 @@
       },
       {
        "f": "Your own tummy rumbling",
-       "b": "Near. It is inside you!"
+       "b": "Near. It is inside you!",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A ticking clock on your table",

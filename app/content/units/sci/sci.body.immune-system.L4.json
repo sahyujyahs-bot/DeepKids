@@ -588,7 +588,11 @@
       },
       {
        "f": "Tears wash dust out of your eye.",
-       "b": "Quick defence. Tears are always ready, and wash away anything, not one particular germ."
+       "b": "Quick defence. Tears are always ready, and wash away anything, not one particular germ.",
+       "img": {
+        "src": "media/cards/immune-system-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A white blood cell eats a bacterium at a cut within minutes.",
@@ -624,7 +628,11 @@
       },
       {
        "f": "Stomach acid kills many germs in your food.",
-       "b": "Quick defence. The acid works on almost every germ that is swallowed."
+       "b": "Quick defence. The acid works on almost every germ that is swallowed.",
+       "img": {
+        "src": "media/cards/immune-system-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A scout cell at a cut carries a piece of germ to a lymph node.",
@@ -636,7 +644,11 @@
       },
       {
        "f": "Your skin keeps germs out of your body.",
-       "b": "Quick defence. The skin is a wall that is the same against all germs."
+       "b": "Quick defence. The skin is a wall that is the same against all germs.",
+       "img": {
+        "src": "media/cards/immune-system-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The second time a germ arrives, antibodies appear in three days, not ten.",

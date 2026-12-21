@@ -492,7 +492,11 @@
       },
       {
        "f": "All the workers are females.",
-       "b": "Ant colony"
+       "b": "Ant colony",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Young males leave as teenagers. Daughters stay for life.",
@@ -500,11 +504,19 @@
       },
       {
        "f": "Members call each other with long howls.",
-       "b": "Wolf pack"
+       "b": "Wolf pack",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Members follow scent trails to food.",
-       "b": "Ant colony"
+       "b": "Ant colony",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Members talk with deep rumbles you feel more than hear.",
@@ -528,15 +540,27 @@
       },
       {
        "f": "They hunt deer and blackbuck together.",
-       "b": "Wolf pack"
+       "b": "Wolf pack",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "When danger comes, they gather round the calves.",
-       "b": "Elephant family"
+       "b": "Elephant family",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "They tap antennae when they meet.",
-       "b": "Ant colony"
+       "b": "Ant colony",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "People once wrongly said they were ruled by a fighting 'alpha'.",
@@ -544,7 +568,11 @@
       },
       {
        "f": "The young learn from older members.",
-       "b": "All three"
+       "b": "All three",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "In India you can see them in Nagarhole, Periyar and Kaziranga.",
@@ -694,7 +722,11 @@
       },
       {
        "f": "Name one way elephants talk to each other.",
-       "b": "Deep rumbles, trumpets or touch"
+       "b": "Deep rumbles, trumpets or touch",
+       "img": {
+        "src": "media/cards/animal-societies-L3-g2-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Who stays in the family for life: daughters or sons?",

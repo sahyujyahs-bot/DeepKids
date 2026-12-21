@@ -372,11 +372,19 @@
      "items": [
       {
        "f": "An open window",
-       "b": "Air. It lets fresh air into the room."
+       "b": "Air. It lets fresh air into the room.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your nose",
-       "b": "Air. You breathe in through your nose."
+       "b": "Air. You breathe in through your nose.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler of water",
@@ -420,7 +428,11 @@
       },
       {
        "f": "A woollen shawl",
-       "b": "Clothes. It keeps you warm on a cold night."
+       "b": "Clothes. It keeps you warm on a cold night.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A roof",

@@ -2014,7 +2014,8 @@
      "think": "The wheel made no energy. Where did the energy in the lifted clips come from?"
     }
    ],
-   "backup": "If the thread keeps slipping, count turns instead. Put a dot of tape on one spoon. Count how many turns the wheel makes while one mug empties, from 10 centimetres and from 50 centimetres. The high pour should give clearly more turns. If you have no spoons, use six bottle caps stuck with clay to a cardboard disc. If the clay will not hold, use a small potato or a cork for the hub."
+   "backup": "If the thread keeps slipping, count turns instead. Put a dot of tape on one spoon. Count how many turns the wheel makes while one mug empties, from 10 centimetres and from 50 centimetres. The high pour should give clearly more turns. If you have no spoons, use six bottle caps stuck with clay to a cardboard disc. If the clay will not hold, use a small potato or a cork for the hub.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Wheel Lift: does water from higher up lift more paper clips?\": plastic spoons, modelling clay, pencil, stacks of books in plastic bags, thread, paper clips, masking tape, mug, bucket of water, jug, ruler, string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2163,7 +2164,8 @@
      "think": "If the work was the same, how can the watts be different?"
     }
    ],
-   "backup": "If you have no rice packet, use a 1 litre water bottle, which weighs about 1 kilogram. If you have no steady table, use the seat of a chair about 45 centimetres high, and change the height in the sum. If your child is very young, lift half a kilogram and halve the joules."
+   "backup": "If you have no rice packet, use a 1 litre water bottle, which weighs about 1 kilogram. If you have no steady table, use the seat of a chair about 45 centimetres high, and change the height in the sum. If your child is very young, lift half a kilogram and halve the joules.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My Watts: how fast can your arm lift a packet of rice?\": packet of rice, measuring tape, ruler, phone with stopwatch, notebook, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2255,7 +2257,8 @@
      "adult": false,
      "think": "Is there ever a first link, or does every source get its energy from something before?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper chain: trace a fan's energy back\": paper strips, pencil, glue, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2342,7 +2345,8 @@
      "parent": "Both watts and hours matter. A fridge has few watts but runs all day.",
      "think": "Does an appliance with few watts but running all day use more than one with many watts for a few minutes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watt detective: read the labels on your appliances\": notebook, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2441,7 +2445,8 @@
      "adult": false,
      "think": "Is the moving air using up its energy when it moves the paper bits?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Winnow: let moving air sort the heavy from the light\": whole moong, torn tissue paper, flat tray, paper fan, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2570,7 +2575,8 @@
      "parent": "Count everyone who lives in the home. The average is a rough guide, since a fridge runs all day for everyone.",
      "think": "If every person in your home used one unit less each day, how many units would be saved in a week?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our meter week: counting the units your home uses\": notebook, squared paper, pencil, ruler, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2692,7 +2698,8 @@
     "Pour into the cups from the side, like a real water mill, so that the water pushes the cups round.",
     "Use a pulley made from a bottle cap to change how far the clips rise for each turn."
    ],
-   "your_turn": "Design your own wheel. Draw it, build it, test it three times and say how you know that the extra clips came from your design and not from pouring harder."
+   "your_turn": "Design your own wheel. Draw it, build it, test it three times and say how you know that the extra clips came from your design and not from pouring harder.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift more with the same mug of water: improve your wheel\": water wheel, plastic spoons, bottle caps, small cups, modelling clay, tape, thread, paper clips, bucket, mug. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

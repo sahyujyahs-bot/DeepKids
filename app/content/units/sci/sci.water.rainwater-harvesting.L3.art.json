@@ -7,6 +7,10 @@
   "src": "media/img/sci.water.rainwater-harvesting.L3/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.11": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/expl.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -18,6 +22,14 @@
  "expl.13": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/expl.13.webp",
   "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.15": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.16": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/expl.16.webp",
@@ -75,6 +87,14 @@
   "src": "media/img/sci.water.rainwater-harvesting.L3/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.a3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.a4": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.a4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a5": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/flow.a5.webp",
   "drawn": true
@@ -87,13 +107,33 @@
   "src": "media/img/sci.water.rainwater-harvesting.L3/flow.a7.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.ch1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.ch2": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.ch2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.ch3": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.ch3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.e1": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/flow.e1.webp",
   "drawn": true
  },
+ "flow.e2": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.e2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.e3": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/flow.e3.webp",
   "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/flow.p1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.p2": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/flow.p2.webp",
@@ -123,6 +163,10 @@
   "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e1.2.webp",
   "drawn": true
  },
+ "setup.e1.3": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e2.0.webp",
   "drawn": true
@@ -142,6 +186,26 @@
  "setup.e3.1": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e3.1.webp",
   "drawn": true
+ },
+ "setup.e3.2": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e3.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e3.3": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e3.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/summary.webp",

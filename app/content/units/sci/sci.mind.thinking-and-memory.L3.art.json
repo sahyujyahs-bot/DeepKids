@@ -71,6 +71,10 @@
   "src": "media/img/sci.mind.thinking-and-memory.L3/flow.e3.webp",
   "drawn": true
  },
+ "flow.old1": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/flow.old1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.p1": {
   "src": "media/img/sci.mind.thinking-and-memory.L3/flow.p1.webp",
   "drawn": true
@@ -211,9 +215,21 @@
   "src": "media/img/sci.mind.thinking-and-memory.L3/setup.p1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.3": {
   "src": "media/img/sci.mind.thinking-and-memory.L3/story.3.webp",
   "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.mind.thinking-and-memory.L3/summary.webp",

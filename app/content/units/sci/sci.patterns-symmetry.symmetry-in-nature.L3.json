@@ -457,7 +457,11 @@
       },
       {
        "f": "bubble in the middle of a raft",
-       "b": "Order 6"
+       "b": "Order 6",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "hexagonal nut",
@@ -573,7 +577,11 @@
       },
       {
        "f": "human face",
-       "b": "Order 1: one line of symmetry, no rotational symmetry"
+       "b": "Order 1: one line of symmetry, no rotational symmetry",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "tulsi flower",

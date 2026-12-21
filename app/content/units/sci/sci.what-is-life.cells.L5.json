@@ -555,11 +555,19 @@
       },
       {
        "f": "The people in India",
-       "b": "More than 140 crore, which is 1.4 billion."
+       "b": "More than 140 crore, which is 1.4 billion.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The people on Earth",
-       "b": "About 800 crore, which is 8 billion."
+       "b": "About 800 crore, which is 8 billion.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The nerve cells in one human brain",
@@ -603,11 +611,19 @@
       },
       {
        "f": "The ants on Earth",
-       "b": "About 20,000 trillion. A team counted samples from all over the world in 2022."
+       "b": "About 20,000 trillion. A team counted samples from all over the world in 2022.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The bacteria on the whole Earth",
-       "b": "About 1 followed by 30 zeros. That is a million trillion trillion."
+       "b": "About 1 followed by 30 zeros. That is a million trillion trillion.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -733,7 +749,11 @@
       },
       {
        "f": "A hair, above the skin",
-       "b": "Not alive. It is made of dead cells packed with a tough material. The root under the skin is alive."
+       "b": "Not alive. It is made of dead cells packed with a tough material. The root under the skin is alive.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A nerve cell in your brain",
@@ -785,7 +805,11 @@
       },
       {
        "f": "A flake of skin falling off your arm",
-       "b": "Not alive now. It was one of your living cells a few weeks ago."
+       "b": "Not alive now. It was one of your living cells a few weeks ago.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A piece of bone",

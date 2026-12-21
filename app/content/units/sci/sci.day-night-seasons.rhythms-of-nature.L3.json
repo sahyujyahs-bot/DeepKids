@@ -635,7 +635,11 @@
       },
       {
        "f": "A child asleep",
-       "b": "NIGHT. People sleep at night, when the body is coolest."
+       "b": "NIGHT. People sleep at night, when the body is coolest.",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-1-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -780,11 +784,19 @@
       },
       {
        "f": "Name a flower that opens at night.",
-       "b": "Pavazhamalli (shiuli), or Brahma kamal"
+       "b": "Pavazhamalli (shiuli), or Brahma kamal",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g2-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Name a flower that opens in the morning.",
-       "b": "Lotus"
+       "b": "Lotus",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g2-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "When do jasmine buds open?",
@@ -824,7 +836,11 @@
       },
       {
        "f": "Name a butterfly that migrates in South India.",
-       "b": "Blue tiger"
+       "b": "Blue tiger",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g2-1-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "What does the Moon set the time for on coral reefs?",

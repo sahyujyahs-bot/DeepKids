@@ -163,6 +163,14 @@
   "src": "media/img/sci.materials.natural-and-made.L2/story.0.webp",
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
  },
+ "story.2": {
+  "src": "media/img/sci.materials.natural-and-made.L2/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.materials.natural-and-made.L2/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.materials.natural-and-made.L2/summary.webp",
   "credit": "meenakshi madhavan from New Delhi, india, CC BY 2.0, via Wikimedia Commons"
@@ -202,6 +210,10 @@
  "term.7": {
   "src": "media/img/sci.materials.natural-and-made.L2/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.materials.natural-and-made.L2/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.materials.natural-and-made.L2/term.9.webp",
