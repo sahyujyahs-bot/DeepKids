@@ -95,9 +95,17 @@
   "src": "media/img/sci.plants.what-plants-need.L2/setup.e1.2.webp",
   "drawn": true
  },
+ "setup.e1.3": {
+  "src": "media/img/sci.plants.what-plants-need.L2/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.plants.what-plants-need.L2/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.plants.what-plants-need.L2/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.g1.0": {
   "src": "media/img/sci.plants.what-plants-need.L2/setup.g1.0.webp",

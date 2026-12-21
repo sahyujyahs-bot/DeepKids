@@ -1063,7 +1063,11 @@
       },
       {
        "f": "The sides of your chest",
-       "b": "Bone. These are your ribs. They keep your heart and lungs safe."
+       "b": "Bone. These are your ribs. They keep your heart and lungs safe.",
+       "img": {
+        "src": "media/cards/skeleton-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The back of your lower leg, the calf",

@@ -63,6 +63,10 @@
   "src": "media/img/sci.health.safe-touch.L2/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.a3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a4": {
   "src": "media/img/sci.health.safe-touch.L2/flow.a4.webp",
   "drawn": true
@@ -105,6 +109,10 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.health.safe-touch.L2/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.health.safe-touch.L2/setup.e2.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.0": {

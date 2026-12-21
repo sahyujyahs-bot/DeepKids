@@ -1149,7 +1149,11 @@
       },
       {
        "f": "Your breath",
-       "b": "Gas. You breathe out air."
+       "b": "Gas. You breathe out air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L2-g1-1-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

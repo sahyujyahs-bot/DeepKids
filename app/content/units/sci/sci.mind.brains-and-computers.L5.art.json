@@ -19,6 +19,10 @@
   "src": "media/img/sci.mind.brains-and-computers.L5/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.mind.brains-and-computers.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.mind.brains-and-computers.L5/expl.14.webp",
   "drawn": true
@@ -113,6 +117,10 @@
  },
  "story.0": {
   "src": "media/img/sci.mind.brains-and-computers.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.mind.brains-and-computers.L5/story.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {

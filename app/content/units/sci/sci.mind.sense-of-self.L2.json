@@ -881,7 +881,11 @@
       },
       {
        "f": "Your face in a mirror",
-       "b": "In a mirror, your sides look swapped compared with a photo. Other people see you the way a photo does."
+       "b": "In a mirror, your sides look swapped compared with a photo. Other people see you the way a photo does.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A milk tooth that fell out",
