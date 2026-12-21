@@ -455,3 +455,7 @@ function pathMap(units) {
      })
      .join("")}</div>`;
 }
+
+// a section that opens and closes (a name, how many things are inside, then them); it stays as the family left it through every redraw
+const fold = (id, title, count, body, open) =>
+  `<details class="mfold" data-fold="${esc(id)}"${(ui.folds?.[id] ?? open) ? " open" : ""}><summary><b>${title}</b>${count == null ? "" : `<span class="mcount">${count}</span>`}${icon("next")}</summary><div class="mbody">${body}</div></details>`;

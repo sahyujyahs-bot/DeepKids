@@ -31,36 +31,153 @@ function mbProgress(b) {
       : ""
   }`;
 }
+// the family's material added to a DeepKids unit as one more part, for this family only
+const mbForUnit = (unitId) => (S.mine?.books || []).filter((b) => b.text && (b.units || []).includes(unitId));
+// its cards: the summary and key points when there are some, the words themselves, then the quiz when there is one
+function mbCards(b) {
+  const o = b.out || {},
+    eb = `<span class="fxeb">📎 From your material · ${esc(b.title)}</span>`,
+    card = (h, body, say) => [`<div class="fxtxt">${eb}<h2>${esc(h)}</h2>${body}</div>`, say];
+  const C = [];
+  if (o.summary)
+    C.push(
+      card(
+        "In short",
+        `<p>${esc(o.summary)}</p>${(o.points || []).length ? `<ul>${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}`,
+        o.summary,
+      ),
+    );
+  const paras = b.text.split(/\n{2,}/).filter((p) => p.trim()),
+    chunks = [];
+  paras.forEach((p) =>
+    chunks.length && chunks[chunks.length - 1].length + p.length < 700
+      ? (chunks[chunks.length - 1] += "\n\n" + p)
+      : chunks.push(p),
+  );
+  chunks.slice(0, 6).forEach((c, i) =>
+    C.push(
+      card(
+        i ? "Your material, continued" : "Your material",
+        c
+          .split(/\n+/)
+          .map((p) => `<p>${esc(p)}</p>`)
+          .join(""),
+        c,
+      ),
+    ),
+  );
+  if ((o.quiz || []).length)
+    C.push(
+      card(
+        "Check yourself",
+        `<ol>${o.quiz.map((x) => `<li>${esc(x.q)}</li>`).join("")}</ol>`,
+        o.quiz.map((x) => x.q).join(" "),
+      ),
+    );
+  return C;
+}
+// the DeepKids units that match a piece of material, to add it to
+const mbUnitHits = (b) =>
+  topicHits([b.title, ...(b.topics || [])].join(" "), 1, 12)
+    .filter((u) => u.k.startsWith("unit|"))
+    .slice(0, 5);
+function mbAttachHtml(b) {
+  if (!b.text) return "";
+  const U = mbUnitHits(b);
+  return U.length
+    ? fold(
+        "mb-" + b.id + "-attach",
+        "Add it to a unit",
+        U.length,
+        `<p class="xs muted">It becomes one more part at the end of that unit, for your family only. You can take it out again.</p>${U.map(
+          (u) => {
+            const id = u.k.slice(5),
+              on = (b.units || []).includes(id);
+            return `<div class="lrow"><button class="plain" data-act="mbunit" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b></button><button class="btn xs ${on ? "" : "soft"}" data-act="mbattach" data-id="${esc(b.id)}" data-u="${esc(id)}">${on ? "✓ Added · take out" : "Add as a part"}</button></div>`;
+          },
+        ).join("")}`,
+      )
+    : "";
+}
+function myBooksAttach(id, unitId) {
+  const b = mbBook(id);
+  if (!b) return;
+  const on = (b.units || []).includes(unitId);
+  b.units = on ? b.units.filter((x) => x !== unitId) : [...(b.units || []), unitId];
+  FXALL = []; // a unit open behind this draws its parts again
+  sfx("ok");
+  toast(on ? "Taken out of the unit" : "Added to the unit as a part. Open the unit to see it.");
+  mbSaved();
+}
 // one thing the family added: what can be done with it, what was made, the lessons made from it, and what DeepKids has that matches it
 function mbCard(b) {
-  const o = b.out || {};
-  return `<section class="card ${subjClass(b.subj)}"><div class="sech"><h3 class="fs5">${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
+  const o = b.out || {},
+    id = "mb-" + b.id,
+    busy = ui.mbBusyId === b.id && ui.mbBusy,
+    done = (k) => (k === "lessons" ? b.lessons?.length : o[k]);
+  return `<section class="card mbcard ${subjClass(b.subj)}"><div class="mbhead"><h3>${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
       ${b.err ? `<p class="sm note">${esc(b.err)}</p>` : ""}
+      ${busy ? `<div class="mbusy" role="status"><span><i></i><i></i><i></i></span>${esc(ui.mbBusy)}<small>This can take a minute. You can leave this page; it keeps going.</small></div>` : ""}
       ${
         b.text
           ? `<div class="row chips">${["summary", "quiz", "fix", "lessons"]
               .map(
                 (k) =>
-                  `<button class="chip" data-act="mbdo" data-id="${esc(b.id)}" data-do="${k}" ${ui.mbBusy ? "disabled" : ""}>${(k === "lessons" ? b.lessons?.length : o[k === "fix" ? "fix" : k]) ? "✓ " : ""}${MB_DO[k]}</button>`,
+                  `<button class="chip" data-act="mbdo" data-id="${esc(b.id)}" data-do="${k}" ${ui.mbBusy ? "disabled" : ""}>${done(k) ? "✓ " : ""}${MB_DO[k]}</button>`,
               )
               .join("")}</div>`
           : ""
       }
-      ${o.summary ? `<div class="note"><b>Summary</b><p class="sm">${esc(o.summary)}</p>${(o.points || []).length ? `<ul class="sm">${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}</div>` : ""}
-      ${(o.quiz || []).length ? `<details class="thingl"><summary class="link pointer">Quiz · ${o.quiz.length} questions</summary>${o.quiz.map((x, i) => `<p class="sm"><b>${i + 1}. ${esc(x.q)}</b><br><span class="muted">${esc(x.a)}</span></p>`).join("")}</details>` : ""}
-      ${Array.isArray(o.fix) ? `<div class="note"><b>Mistakes</b>${o.fix.length ? o.fix.map((x) => `<p class="sm">✗ ${esc(x.said)}<br>✓ <b>${esc(x.right)}</b><br><span class="muted">${esc(x.why)}</span></p>`).join("") : `<p class="sm">Nothing wrong found.</p>`}</div>` : ""}
-      ${(b.lessons || [])
-        .map(
-          (u) =>
-            `<div class="row between nowrap"><button class="plain" data-act="chapter" data-k="${esc(u.k)}" style="text-align:left;min-width:0"><b>${esc(u.title)}</b><br>${(u.c.with || []).length ? `<span class="xs">Goes with: ${u.c.with.map((k) => esc(chT(unitByK(k)) || k)).join(", ")}</span><br>` : ""}<span class="xs muted">${u.c.p.days.length} day${u.c.p.days.length === 1 ? "" : "s"} · ${u.c.p.check.length} questions</span></button>${
-              (S.extra?.[u.subj] || []).includes(u.k)
-                ? `<span class="xs">✓ In the plan</span>`
-                : `<button class="btn soft sm" data-act="mbplan" data-k="${esc(u.k)}">＋ Plan</button>`
-            }</div>`,
-        )
-        .join("")}
+      ${
+        o.summary
+          ? fold(
+              id + "-summary",
+              "Summary",
+              null,
+              `<p class="sm">${esc(o.summary)}</p>${(o.points || []).length ? `<ul class="sm">${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}`,
+            )
+          : ""
+      }
+      ${(o.quiz || []).length ? fold(id + "-quiz", "Quiz", o.quiz.length, o.quiz.map((x, i) => `<p class="sm"><b>${i + 1}. ${esc(x.q)}</b><br><span class="muted">${esc(x.a)}</span></p>`).join("")) : ""}
+      ${
+        Array.isArray(o.fix)
+          ? fold(
+              id + "-fix",
+              "Mistakes",
+              o.fix.length || "none",
+              o.fix.length
+                ? o.fix
+                    .map(
+                      (x) =>
+                        `<p class="sm">✗ ${esc(x.said)}<br>✓ <b>${esc(x.right)}</b><br><span class="muted">${esc(x.why)}</span></p>`,
+                    )
+                    .join("")
+                : `<p class="sm">Nothing wrong found.</p>`,
+            )
+          : ""
+      }
+      ${
+        (b.lessons || []).length
+          ? fold(
+              id + "-lessons",
+              "Lessons made",
+              b.lessons.length,
+              b.lessons
+                .map(
+                  (u) =>
+                    `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(u.title)}</b><br>${(u.c.with || []).length ? `<span class="xs">Goes with: ${u.c.with.map((k) => esc(chT(unitByK(k)) || k)).join(", ")}</span><br>` : ""}<span class="xs muted">${u.c.p.days.length} day${u.c.p.days.length === 1 ? "" : "s"} · ${u.c.p.check.length} questions</span></button>${
+                      (S.extra?.[u.subj] || []).includes(u.k)
+                        ? `<span class="xs">✓ In the plan</span>`
+                        : `<button class="btn soft sm" data-act="mbplan" data-k="${esc(u.k)}">＋ Plan</button>`
+                    }</div>`,
+                )
+                .join(""),
+            )
+          : ""
+      }
       ${mbProgress(b)}
-      ${thingMatches([b.title, ...(b.topics || [])].join(" "))}
+      ${mbAttachHtml(b)}
+      ${thingMatches(id + "-match", [b.title, ...(b.topics || [])].join(" "))}
       <button class="link xs self-start" data-act="mbdel" data-id="${esc(b.id)}">Remove this</button></section>`;
 }
 function myBooksTab() {
@@ -174,6 +291,7 @@ async function myBooksAdd() {
     return mbSaved();
   }
   ui.mbBusy = "Reading it…";
+  ui.mbBusyId = book.id;
   render();
   try {
     const r = await mbAsk(
@@ -212,6 +330,7 @@ async function myBooksDo(id, kind) {
         "default",
       ],
     }[kind];
+  ui.mbBusyId = id;
   ui.mbBusy = {
     summary: "Writing the summary…",
     quiz: "Writing the quiz…",
@@ -404,6 +523,12 @@ Object.assign(ACT, {
   mbpick(b) {
     ui.mbDo = b.dataset.do;
     render();
+  },
+  mbattach(b) {
+    myBooksAttach(b.dataset.id, b.dataset.u);
+  },
+  mbunit(b, e, a, k) {
+    fxOpen(k.slice(5), true);
   },
   mbdo(b) {
     myBooksDo(b.dataset.id, b.dataset.do);

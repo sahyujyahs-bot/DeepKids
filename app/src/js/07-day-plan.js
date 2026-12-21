@@ -599,6 +599,17 @@ function buildDayPlan(date) {
     // the family's own notes that go with this lesson: on its days until each is ticked once
     if (!l.done) {
       shelfAdd(l.u);
+      mbForUnit(l.u.c?.unit)
+        .slice(0, 2)
+        .forEach((b) =>
+          once("mat-" + b.id + "-" + l.u.k, 10, {
+            kind: "mynote",
+            mk: l.u.k,
+            unit: true,
+            title: "Your notes: " + b.title,
+            sub: "A part of " + l.u.title + ", added by you",
+          }),
+        );
       myNotesFor(l.u)
         .slice(0, 2)
         .forEach((m) =>

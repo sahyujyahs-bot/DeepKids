@@ -1038,7 +1038,7 @@ document.addEventListener(
   "toggle",
   (e) => {
     const d = e.target;
-    if (d?.matches?.("details.planfold[data-fold]")) (ui.folds = ui.folds || {})[d.dataset.fold] = d.open;
+    if (d?.matches?.("details[data-fold]")) (ui.folds = ui.folds || {})[d.dataset.fold] = d.open;
   },
   true,
 );

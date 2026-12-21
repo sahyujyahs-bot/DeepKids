@@ -534,22 +534,32 @@ function thingCover(i) {
 }
 // everything DeepKids has on a name, found with no web search: the lessons that list it (listed) and the lessons, streams,
 // lens, games and questions that match its words. Open each one or add it to the plan.
-function thingMatches(name, listed = []) {
+function thingMatches(id, name, listed = []) {
   const seen = new Set(),
     L = [...listed, ...topicHits(name, 1, 30)]
       .filter((u) => !seen.has(u.k) && seen.add(u.k))
       .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    M = contentMatches(name, 8);
-  return `<details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
-    L.length
-      ? L.slice(0, 30)
-          .map(
+    G = contentGroups(contentMatches(name, 8)),
+    n = L.length + G.lens.length + G.streams.length + G.more.length,
+    sub = (key, title, rows) => (rows.length ? fold(`${id}-${key}`, title, rows.length, rows.join("")) : "");
+  return fold(
+    id,
+    "What we have on it",
+    n,
+    n
+      ? sub(
+          "units",
+          "Units and lessons",
+          L.slice(0, 30).map(
             (u) =>
               `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
-          )
-          .join("")
-      : ""
-  }${contentRows(M)}${L.length + M.n ? "" : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`}</details>`;
+          ),
+        ) +
+          sub("streams", "Streams", G.streams) +
+          sub("lens", "Lens", G.lens) +
+          sub("more", "Games, questions and papers", G.more)
+      : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`,
+  );
 }
 function shelfThing(i, use) {
   const name = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
@@ -562,7 +572,7 @@ function shelfThing(i, use) {
         : ""
     }</div>
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
-    ${thingMatches(name, use[i.id] || [])}</div>`;
+    ${thingMatches("tm-" + i.id, name, use[i.id] || [])}</div>`;
 }
 // a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
@@ -1025,28 +1035,35 @@ function contentMatches(text, n = 3) {
 // one result that is not a unit: its kind above, its name, and where it opens
 const matchRow = (kind, title, act) =>
   `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
-function contentRows(M) {
-  const rows = [
-    ...M.lens.map((r) =>
+// what else DeepKids has on a topic, in groups: lens, streams, and games, questions and papers
+function contentGroups(M) {
+  return {
+    lens: M.lens.map((r) =>
       matchRow(
         `Learn through ${esc(r.L.name.toLowerCase())}`,
         r.m.t,
         `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
       ),
     ),
-    ...M.streams.map((B) =>
+    streams: M.streams.map((B) =>
       matchRow(
         `Streams › ${esc(strmOf(B).name)} · Level ${B.level}`,
         B.name,
         `data-act="strmopen" data-id="${esc(B.id)}"`,
       ),
     ),
-    ...M.games.map((r) =>
-      matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
-    ),
-    ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
-    ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
-  ];
+    more: [
+      ...M.games.map((r) =>
+        matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
+      ),
+      ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
+      ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
+    ],
+  };
+}
+function contentRows(M) {
+  const G = contentGroups(M),
+    rows = [...G.lens, ...G.streams, ...G.more];
   return rows.length
     ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>`
     : "";

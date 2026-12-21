@@ -3750,9 +3750,95 @@ button.card:active,
   min-width: 0;
   overflow-wrap: anywhere;
 }
-.thingl {
+/* a section of a card that opens and closes: its name, how many things are inside, an arrow */
+.mfold {
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--ink) 4%, var(--surface));
+}
+.mfold .mfold {
+  background: var(--surface);
+}
+.mfold > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--tap);
+  padding: 8px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.mfold > summary::-webkit-details-marker {
+  display: none;
+}
+.mfold > summary b {
+  flex: 1;
+  min-width: 0;
+  font: 600 var(--fs-body) / 1.3 var(--body);
+}
+.mfold > summary .ico {
+  flex: none;
+  transform: rotate(90deg);
+  color: var(--muted);
+}
+.mfold[open] > summary .ico {
+  transform: rotate(-90deg);
+}
+.mcount {
+  flex: none;
+  min-width: 26px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 600 var(--fs-small) / 1.4 var(--body);
+  text-align: center;
+}
+.mfold .mfold .mcount {
+  background: var(--track);
+}
+.mbody {
+  display: grid;
+  gap: 8px;
+  padding: 0 14px 14px;
+}
+/* a piece of the family's own material */
+.mbhead {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.mbhead h3 {
+  font: 600 var(--fs-head) / 1.25 var(--body);
+  overflow-wrap: anywhere;
+}
+.mbusy {
   display: grid;
   gap: 6px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--sun) 30%, var(--surface));
+  font: 600 var(--fs-body) / 1.4 var(--body);
+}
+.mbusy span {
+  display: flex;
+  gap: 4px;
+}
+.mbusy i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: dkdot 1s infinite;
+}
+.mbusy i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.mbusy i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.mbusy small {
+  font: 500 var(--fs-small) / 1.4 var(--body);
+  color: var(--muted);
 }
 .irow {
   display: grid;
