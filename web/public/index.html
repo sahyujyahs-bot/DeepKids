@@ -7344,6 +7344,44 @@ header.top #backTop {
 .pagetop h1 {
   font-size: var(--fs-title);
 }
+/* the By subject list: every subject area and topic is a group that opens and closes */
+.dkgh {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.dkgh b {
+  flex: 1;
+  min-width: 0;
+}
+.dkgh .ico {
+  transition: transform 0.15s;
+}
+.dkgh[aria-expanded="true"] .ico {
+  transform: rotate(90deg);
+}
+.dkgrps,
+.dkgb {
+  display: grid;
+  gap: 10px;
+}
+.dkgb {
+  margin-top: 10px;
+}
+.dkt .dkgh {
+  box-shadow: none;
+  border: 1.5px solid var(--rule);
+}
 .libfilt {
   display: flex;
   align-items: center;
@@ -9980,9 +10018,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="93cd556cab1807848b";window.DK_APPV="93cd556cab";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=93cd556cab1807848b"></script>
+<script>window.DK_BUILD="0f5145503f1807848b";window.DK_APPV="0f5145503f";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=0f5145503f1807848b"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=93cd556cab1807848b"></script>
+<script src="/platform.js?v=0f5145503f1807848b"></script>
 </body>
 </html>
