@@ -1005,7 +1005,7 @@ document.addEventListener(
     if (!b) return;
     const id = b.dataset.act === "tfind" ? "tq" : "invName",
       v = (document.getElementById(id)?.value || "").trim();
-    if (!v) {
+    if (!v && !(id === "tq" && ui.libq)) {
       e.preventDefault();
       e.stopPropagation();
       sfx("no");
@@ -1017,10 +1017,14 @@ document.addEventListener(
   },
   true,
 );
+document.addEventListener("input", (e) => {
+  if (e.target.id === "fq" || e.target.id === "tq") findBoxTyped(e.target);
+});
 document.addEventListener("visibilitychange", trackVisibleTime);
 document.addEventListener("visibilitychange", tutVisible);
 /* History: every finished part, named clearly (lesson parts of board chapters too, not only whole chapters) */
 // To finish: units show all parts and the core path separately
+tab = savedTab();
 boot().then(() => {
   signInReturn();
   pickerLost();

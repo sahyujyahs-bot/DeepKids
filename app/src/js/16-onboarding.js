@@ -21,7 +21,7 @@ function googleFamily() {
     ui.lgBusy = true;
     openAccount("g" + g.id, (g.user_metadata?.full_name || g.user_metadata?.name || "").split(" ")[0]).then(() => {
       ui.lgBusy = false;
-      tab = "today";
+      tab = savedTab();
       render();
     });
   }

@@ -674,7 +674,7 @@ function exploreCard() {
 // search at the top of Today: a topic in, the units we have out, each one to do now, tomorrow or later
 function findBar() {
   const q = (ui.fq || "").trim();
-  return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
+  return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${findIsClear(q, "fq") ? "Clear" : "Find"}</button></div>${
     q ? matchPanel(q) : ""
   }</section>`;
 }
@@ -784,10 +784,8 @@ Object.assign(ACT, {
   },
   ffind() {
     sfx("tap");
-    if (ui.fq) {
-      ui.fq = "";
-      render();
-    } else findTopic((document.getElementById("fq")?.value || "").trim());
+    if (findIsClear(ui.fq, "fq")) clearFind("fq", "fq");
+    else findTopic((document.getElementById("fq")?.value || "").trim());
   },
   topen(b, e, a, k) {
     const id = b.dataset.id,
