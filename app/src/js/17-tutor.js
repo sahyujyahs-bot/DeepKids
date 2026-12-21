@@ -1074,13 +1074,13 @@ const tutVoiceSwap = () => (S.tutorPhone ? "Use IAm's deep voice" : "Use the pho
 // the voice line and its short switch button, when IAm's deep voice is on offer
 const tutVoiceHtml = () =>
   window.DK_PLATFORM?.speak
-    ? `<br><span class="xs muted">${tutVoiceSay()}</span><br><button class="link sm" data-tut="phone">${tutVoiceSwap()}</button>`
+    ? `<p class="tutvoice xs muted"><span>${tutVoiceSay()}</span><button class="link xs" data-tut="phone">${tutVoiceSwap()}</button></p>`
     : "";
 function tutVoiceTap(b) {
   S.tutorPhone = !S.tutorPhone;
   save();
   b.textContent = tutVoiceSwap();
-  b.previousElementSibling.previousElementSibling.textContent = tutVoiceSay();
+  b.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
 function fxTutor(u, focus = null) {
@@ -1103,10 +1103,10 @@ function fxTutor(u, focus = null) {
   T0.intro = (T0.intro || 0) + 1;
   save();
   d.querySelector(".fxmsgs").innerHTML =
-    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    ${full ? `<br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.` : "<br>A reply takes a credit or so."}
-    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
-    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
+    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : `IAm will teach “${esc(u.title)}”.`}</b>
+    <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name. The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
+    <button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
+    <button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;
   tutMuteDraw();
   tutPauseDraw();
