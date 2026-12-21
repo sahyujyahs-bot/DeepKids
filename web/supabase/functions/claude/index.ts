@@ -109,9 +109,9 @@ Deno.serve(async (req) => {
   const turns: Turn[] = typeof body.input === "string" ? [{ role: "user", content: body.input }] : (body.input ?? []);
   if (!turns.length || turns[turns.length - 1].role !== "user") return reply(req, 400, { code: "bad_request", message: "Nothing to answer" });
   // text that is the same on every call of a conversation (the tutor's unit) goes first and is kept, so it is read once
-  const context = typeof body.context === "string" ? body.context.slice(0, 60000) : "";
+  const context = typeof body.context === "string" ? body.context.slice(0, 120000) : "";
   const total = turns.reduce((a, t) => a + String(t.content).length, context.length);
-  if (total > 60000) return reply(req, 413, { code: "too_large", message: "Message too long" });
+  if (total > 150000) return reply(req, 413, { code: "too_large", message: "Message too long" });
 
   const messages = turns.map((t, i) => {
     const last = i === turns.length - 1;

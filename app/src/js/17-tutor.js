@@ -1012,9 +1012,16 @@ function tutListen() {
     tutMic();
   };
   r.onerror = (e) => {
-    if (e?.error !== "not-allowed" && e?.error !== "service-not-allowed") return;
+    const why = {
+      "not-allowed": "Allow the microphone for this site in your browser's settings, then tap 🎤 again.",
+      "service-not-allowed": "Allow the microphone for this site in your browser's settings, then tap 🎤 again.",
+      "audio-capture": "No microphone was found. Check that one is plugged in and chosen in your browser's settings.",
+      network:
+        "Your browser's listening service couldn't be reached. It works in Chrome or Edge with internet (not Brave). You can type instead.",
+    }[e?.error];
+    if (!why) return;
     T.hands = false;
-    toast("Allow the microphone for this site in your browser's settings, then tap 🎤 again.", 5000);
+    toast(why, 6000);
   };
   try {
     r.start();
@@ -1047,6 +1054,7 @@ function tutMic() {
 }
 function tutMicTap() {
   const T = TUT;
+  if (!TUT_RECOGNISE) return toast("This browser can't listen. Chrome or Edge can. You can type instead.", 6000);
   T.hands = !T.hands;
   T.quiet = 0;
   if (!T.hands) tutStopTalk();
