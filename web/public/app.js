@@ -9169,7 +9169,7 @@ function fxDraw(open, cards) {
     <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
-    <button class="btn line big" data-fx="tutor">Have IAm teach it to me</button>
+    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
     <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${fxTierFilter(F0)}
     ${F0 === "main" ? fxMainFlow(side, part) : ""}${(F0 === "main" ? [] : groups)
@@ -67018,6 +67018,7 @@ function mergeTutor(a, b) {
   return {
     kid: { likes: join("likes"), hard: join("hard"), notes: join("notes"), style: a.kid?.style || b.kid?.style || "" },
     units,
+    intro: Math.max(a.intro || 0, b.intro || 0),
   };
 }
 // what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
@@ -68024,9 +68025,14 @@ function fxTutor(u) {
   d.querySelector(".tutboard").hidden = true;
   delete d.querySelector(".tutboard").dataset.key;
   d.querySelector(".fxmsgs").dataset.up = "0";
+  // the long notice is shown twice; after that, one line
+  const T0 = tutSt(),
+    full = (T0.intro || 0) < 2;
+  T0.intro = (T0.intro || 0) + 1;
+  save();
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.
+    ${full ? `<br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.` : "<br>A reply takes a credit or so."}
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;

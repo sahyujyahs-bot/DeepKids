@@ -64,8 +64,8 @@
     root.innerHTML =
       "<style>" +
       CSS +
-      '</style><div class="b" role="dialog" aria-label="Cookie choice"><p>We would like to count visits with Google Analytics, and on the shop to measure our ads (Google and Meta). That uses cookies, and only if you say yes. <a href="/privacy">Privacy</a></p>' +
-      '<div class="r"><button class="n">No thanks</button><button class="y">Yes, that is fine</button></div></div>';
+      '</style><div class="b" role="dialog" aria-label="Cookie choice"><p>We use cookies to count visits. <a href="/privacy">Privacy</a></p>' +
+      '<div class="r"><button class="n">No thanks</button><button class="y">OK</button></div></div>';
     function done(yes) {
       choose(yes);
       host.remove();
