@@ -68066,6 +68066,8 @@ function tutDialog() {
   d.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tut]");
     if (e.target === d || b?.dataset.tut === "x") d.close();
+    const pick = e.target.closest('[data-fx="simpick"]');
+    if (pick) simPick(pick);
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();

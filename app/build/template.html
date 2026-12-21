@@ -18760,7 +18760,7 @@ async function fxOpen(id, straightIn, from, part) {
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
-  if (FXSI < 0) tutOffer(u);
+  tutOffer(u); // also when Today sends the child straight into a part
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -76432,8 +76432,18 @@ function fxChat(about, photo, at = null, think = "") {
       const b = e.target.closest("[data-cx]");
       if (!b) return;
       if (b.dataset.cx === "x") d.close();
+      if (b.dataset.cx === "mute") {
+        S.tutorMute = !S.tutorMute;
+        if (S.tutorMute) iamHush();
+        save();
+        iamMuteDraw(b);
+      }
       if (b.dataset.cx === "plus") plusGo();
       if (b.dataset.cx === "send") fxSend();
+      if (b.dataset.cx === "teach") {
+        d.close();
+        fxTutor(FXU);
+      }
       if (b.dataset.cx === "pic") d.querySelector("input[type=file]").click();
       if (b.dataset.cx === "q") {
         d.querySelector("textarea").value = b.dataset.q;
@@ -76459,13 +76469,17 @@ function fxChat(about, photo, at = null, think = "") {
   if (think) FXCHAT = [];
   d.dataset.where = at?.where || "";
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null;
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">${u ? "About: " + esc(u.title) : at ? "On " + esc(at.where) : "Any question, any subject"}</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
-    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-cx="mute"></button><button class="fxx" data-cx="x" aria-label="Close">✕</button></div><p class="iamchap xs muted" hidden></p>
+    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
     <div class="fxcin"><button class="fxb" data-cx="pic" aria-label="Add a photo">📷</button><textarea rows="2" placeholder="${photo ? "Add a photo of the finished worksheet, then tap Send" : "Type a question…"}"></textarea><button class="fxb" data-cx="send">Send</button><input type="file" accept="image/*" capture="environment" hidden></div></div>`;
   d.querySelector("input[type=file]").onchange = (e) => {
     d._pic = e.target.files[0] || null;
     if (d._pic) toast("Photo added");
   };
+  iamMuteDraw(d.querySelector('[data-cx="mute"]'));
+  iamChapter(d, u && FXSI >= 0 ? FXALL.sections[FXSI]?.title : "");
+  d._from = window.DK_PLATFORM?.plus?.().credits;
+  fxChatCredits(d);
   if (!d.open) d.showModal();
   d.querySelector("textarea").focus();
   if (photo) d.querySelector("input[type=file]").click();
@@ -76492,6 +76506,11 @@ const IAM_VOICE = `How you think and speak, always:
 - No bias of caste, class, religion, language ("English is smarter"), city over village, skin colour or disability. Not only Western: credit knowledge from India, China, the Arab world, Africa and indigenous peoples by name.
 - Never say "too advanced", "when you are older" or "you will learn this later", and never call any being simple, lower, primitive or a pest.
 - Plain words a parent and child understand; no poetry where understanding is needed.`;
+// the credits left, shown in the chat as in the lessons
+function fxChatCredits(d) {
+  const left = window.DK_PLATFORM?.plus?.().credits;
+  if (typeof left === "number") iamCredits(d.querySelector(".tutcr"), left, d._from ?? left);
+}
 async function fxSend() {
   const d = document.getElementById("fxChat"),
     ta = d.querySelector("textarea"),
@@ -76500,6 +76519,7 @@ async function fxSend() {
   if (!q && !pic) return;
   ta.value = "";
   d._pic = null;
+  iamUnlock();
   FXCHAT.push({ r: "me", t: q || "(photo)" });
   const box = d.querySelector(".fxmsgs");
   box.insertAdjacentHTML(
@@ -76515,6 +76535,7 @@ async function fxSend() {
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
 ${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u && q === "Explain this simply" ? "\nThey tapped 'Explain this simply': explain the whole unit's big idea, not one card, in two short passages in plain words (what it is, then why it matters), and end with one question for them. Do not start teaching the lesson part by part." : ""}
 Conversation so far:\n${FXCHAT.slice(-8)
     .map((m) => (m.r === "me" ? "Them: " : "You: ") + m.t)
     .join("\n")}`;
@@ -76538,6 +76559,8 @@ Conversation so far:\n${FXCHAT.slice(-8)
   }
   FXCHAT.push({ r: "ai", t: txt });
   iamSay(d, txt);
+  fxChatCredits(d);
+  iamSpeak(txt);
   const w = box.querySelector(".fxwait");
   if (w) {
     w.classList.remove("fxwait");
@@ -76714,6 +76737,21 @@ function iamLook(ms = 6000) {
   }, 200);
 }
 // after an answer arrives, he speaks for about as long as it would take to say it
+// the header of every IAm panel (lesson or chat) is the same: his face, the credits left, voice on or off, and under it the chapter
+function iamCredits(el, left, from) {
+  el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, from - left)} used now</span>`;
+}
+// the voice button is the same in both, and one setting (S.tutorMute) turns IAm's voice off everywhere
+function iamMuteDraw(b) {
+  b.setAttribute("aria-pressed", !!S.tutorMute);
+  b.textContent = S.tutorMute ? "🔇" : "🔊";
+  b.setAttribute("aria-label", S.tutorMute ? "Turn IAm's voice on" : "Turn IAm's voice off");
+}
+function iamChapter(d, title) {
+  const p = d.querySelector(".iamchap");
+  p.hidden = !title;
+  p.textContent = title || "";
+}
 function iamSay(el, text) {
   el.classList.remove("iamthink");
   el.classList.add("iamtalk");
@@ -77425,11 +77463,12 @@ function tutVisible() {
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
+  iamChapter(document.getElementById("fxTutor"), TUT.flow.main.find((x) => !tutDone(TUT.u.id, x))?.title);
   const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
   TUT.from ??= left;
-  el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, TUT.from - left)} used now</span>`;
+  iamCredits(el, left, TUT.from);
 }
 const tutScrolled = (e) => {
   const b = e.currentTarget;
@@ -77671,6 +77710,58 @@ function tutPhoneVoice(sy) {
   sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
   tutSpeakPart(sy);
 }
+// IAm's voice in the plain chat is the same voice as in the lessons: Google's deep voice, the phone's if that fails, silent when turned off
+let IAMTALK = null,
+  IAMAUDIO = null;
+function iamHush() {
+  IAMTALK = null;
+  IAMAUDIO?.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}
+// called from a tap, so the phone lets the sound play when the answer arrives
+function iamUnlock() {
+  if (!window.DK_PLATFORM?.speak || S.tutorMute) return;
+  const a = (IAMAUDIO ||= new Audio());
+  tutHall(a);
+  a.src = TUT_SILENCE;
+  a.play().catch(() => {});
+}
+function iamSpeak(text) {
+  iamHush();
+  const parts = voxSentences(text);
+  if (S.tutorMute || !("speechSynthesis" in window) || !parts.length) return;
+  const sy = (IAMTALK = { parts, at: 0, clips: {}, phone: false });
+  const next = () => {
+    if (IAMTALK !== sy) return;
+    if (++sy.at < parts.length) return one();
+    IAMTALK = null;
+  };
+  const phone = () => {
+    const u = voxUtter(parts[sy.at]);
+    u.onend = u.onerror = next;
+    speechSynthesis.speak(u);
+  };
+  const one = () => {
+    if (IAMTALK !== sy) return;
+    if (!window.DK_PLATFORM?.speak || S.tutorPhone || sy.phone) return phone();
+    for (let i = sy.at; i <= sy.at + 1 && i < parts.length; i++) tutClip(sy, i).catch(() => {});
+    const fail = () => {
+      sy.phone = true;
+      one();
+    };
+    tutClip(sy, sy.at).then((blob) => {
+      if (IAMTALK !== sy) return;
+      const a = (IAMAUDIO ||= new Audio());
+      URL.revokeObjectURL(a.src);
+      a.src = URL.createObjectURL(blob);
+      tutDeepen(a);
+      a.onended = next;
+      a.onerror = fail;
+      a.play().catch(fail);
+    }, fail);
+  };
+  one();
+}
 // hear a voice before choosing it. IAm's deep voice is a short recording that comes with the app, so listening costs nothing.
 let TUT_CLIP = null;
 function tutSample(which) {
@@ -77794,10 +77885,7 @@ function tutMuteTap() {
   tutMuteDraw();
 }
 function tutMuteDraw() {
-  const b = document.querySelector('#fxTutor [data-tut="mute"]');
-  b.setAttribute("aria-pressed", !!S.tutorMute);
-  b.textContent = S.tutorMute ? "🔇" : "🔊";
-  b.setAttribute("aria-label", S.tutorMute ? "Turn IAm's voice on" : "Turn IAm's voice off");
+  iamMuteDraw(document.querySelector('#fxTutor [data-tut="mute"]'));
 }
 function tutDialog() {
   let d = document.getElementById("fxTutor");
@@ -77805,7 +77893,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div><p class="iamchap xs muted" hidden></p>
     <div class="tutboard" hidden></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
@@ -77814,6 +77902,8 @@ function tutDialog() {
   d.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tut]");
     if (e.target === d || b?.dataset.tut === "x") d.close();
+    const pick = e.target.closest('[data-fx="simpick"]');
+    if (pick) simPick(pick);
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
