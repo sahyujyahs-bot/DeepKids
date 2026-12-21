@@ -560,6 +560,20 @@ function tutLiveEnd() {
   }
 }
 
+// on a wide screen, the Main flow down the side like a contents page: done, met, and the one he is on now
+function tutMapDraw() {
+  const T = TUT,
+    nav = document.querySelector("#fxTutor .tutmap");
+  nav.innerHTML = T.begun
+    ? `<b class="xs muted">In this unit</b><ol>${T.flow.main
+        .map((x) => {
+          const now = x.id === T.part,
+            done = tutDone(T.u.id, x) || (T.met?.has(x.id) && !now);
+          return `<li class="${now ? "now" : done ? "done" : ""}"${now ? ' aria-current="step"' : ""}>${done ? "✓ " : ""}${esc(x.title)}</li>`;
+        })
+        .join("")}</ol>`
+    : "";
+}
 // the screen
 function tutDraw() {
   const T = TUT,
@@ -570,6 +584,7 @@ function tutDraw() {
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
   tutBoardDraw();
+  tutMapDraw();
   box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
@@ -1084,6 +1099,7 @@ function tutDialog() {
   d.id = "fxTutor";
   d.className = "fxchat";
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div><p class="iamchap xs muted" hidden></p>
+    <nav class="tutmap" aria-label="Parts of this unit"></nav>
     <div class="tutboard" hidden></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
