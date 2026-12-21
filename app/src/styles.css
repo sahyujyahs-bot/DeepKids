@@ -7196,6 +7196,44 @@ header.top #backTop {
 .pagetop h1 {
   font-size: var(--fs-title);
 }
+/* the By subject list: every subject area and topic is a group that opens and closes */
+.dkgh {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.dkgh b {
+  flex: 1;
+  min-width: 0;
+}
+.dkgh .ico {
+  transition: transform 0.15s;
+}
+.dkgh[aria-expanded="true"] .ico {
+  transform: rotate(90deg);
+}
+.dkgrps,
+.dkgb {
+  display: grid;
+  gap: 10px;
+}
+.dkgb {
+  margin-top: 10px;
+}
+.dkt .dkgh {
+  box-shadow: none;
+  border: 1.5px solid var(--rule);
+}
 .libfilt {
   display: flex;
   align-items: center;

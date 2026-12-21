@@ -1,4 +1,4 @@
-/* The Library's DeepKids units are grouped by subject area (Biology, Physics, Chemistry, Environmental science…) and topic, with a level filter. */
+/* The Library's DeepKids units are grouped by subject area (Biology, Physics, Chemistry, Environmental science…) and topic; each group opens and closes. The filters are the original ones. */
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -30,36 +30,41 @@ const { chromium } = require("playwright");
   await p.click('#nav button:has-text("Library")');
   await p.waitForTimeout(400);
   const bad = [];
-  const state = () =>
-    p.evaluate(() => ({
-      view: document.querySelector('[data-act="dkv"][aria-pressed="true"]')?.textContent,
-      areas: [...document.querySelectorAll('[data-act="dka"]')].map((x) => x.textContent.trim()),
-      topics: [...document.querySelectorAll(".fxsh")].length,
-      units: document.querySelectorAll(".fxucard").length,
-    }));
   await p.evaluate(() => document.querySelector('[data-act="lfilt"]')?.click());
   await p.waitForTimeout(200);
-  let s = await state();
-  if (s.view !== "By subject") bad.push("By subject is not the default view: " + s.view);
+  if (await p.$('[data-act="dkv"][data-v="subject"], [data-act="dka"]'))
+    bad.push("a subject view or area filter is back");
+  const heads = () =>
+    p.evaluate(() => [...document.querySelectorAll(".dkgh")].map((x) => x.querySelector("b").textContent));
+  const areas = await heads();
   for (const a of ["Biology", "Chemistry", "Physics", "Environmental science"])
-    if (!s.areas.some((x) => x.startsWith(a))) bad.push("no area chip for " + a);
-  for (const a of s.areas) {
-    await p.evaluate((a) => document.querySelector(`[data-act="dka"][data-a="${a}"]`).click(), a.replace(/ \d+$/, ""));
-    await p.waitForTimeout(150);
-    s = await state();
-    if (!s.units || !s.topics) bad.push(`${a}: nothing shown`);
+    if (!areas.includes(a)) bad.push("no group for " + a);
+  if (await p.$(".fxucard")) bad.push("units show before any group is opened");
+  const y0 = await p.evaluate(() => (window.scrollTo(0, 300), scrollY));
+  for (const a of areas) {
+    await p.evaluate(
+      (a) => [...document.querySelectorAll(".dkgh")].find((x) => x.querySelector("b").textContent === a).click(),
+      a,
+    );
+    await p.waitForTimeout(120);
   }
-  await p.evaluate(() => document.querySelector('[data-act="dkl"][data-l="3"]').click());
+  if ((await p.evaluate(() => scrollY)) !== y0) bad.push("opening a group moved the page");
+  const tops = await p.evaluate(() => document.querySelectorAll(".dkt .dkgh").length);
+  if (!tops) bad.push("no topic groups inside the areas");
+  await p.evaluate(() => document.querySelector(".dkt .dkgh").click());
   await p.waitForTimeout(150);
-  s = await state();
-  if (!s.units) bad.push("Level 3: nothing shown");
-  await p.evaluate(() => document.querySelector('[data-act="dkv"][data-v="level"]').click());
+  if (!(await p.$(".fxucard"))) bad.push("opening a topic shows no units");
+  await p.evaluate(() => document.querySelector(".dkt .dkgh").click());
   await p.waitForTimeout(150);
-  s = await state();
-  if (s.view !== "By level" || !s.units) bad.push("By level view broke");
+  if (await p.$(".fxucard")) bad.push("a topic does not close");
+  await p.evaluate(() => document.querySelector('[data-act="bl"][data-l="3"]').click());
+  await p.waitForTimeout(200);
+  if ((await heads()).length < 4) bad.push("Level 3: groups missing");
   if (errs.length) bad.push("page errors: " + errs.join("; "));
   console.log(bad.join("\n"));
-  console.log(bad.length ? `libsubject: ${bad.length} problem(s)` : "libsubject: subject areas, topics and levels all show");
+  console.log(
+    bad.length ? `libsubject: ${bad.length} problem(s)` : "libsubject: subject areas, topics and levels all show",
+  );
   await b.close();
   process.exit(bad.length ? 1 : 0);
 })();

@@ -73,23 +73,25 @@ function dkTrackBrowse() {
   const c = combinedBrowse(sj);
   return { ...c, ctl: chips + c.ctl, sum: [SUBJ[sj], ...c.sum] };
 }
-// a DeepKids subject three ways, picked under View: by subject area and topic (the default), every unit by level 1 to 5, or the topics of a class (only where the subject has them)
+// a DeepKids subject two ways, picked under View: every unit by level 1 to 5 (the default), or the topics of a class (only where the subject has them)
 const hasClassPlan = (sj) => !!DATA.combined?.[sj];
 const dkViewPick = (sj) =>
-  pickRow(
-    "v",
-    "View",
-    [["subject", "By subject"], ["level", "By level"], ...(hasClassPlan(sj) ? [["class", "Board topic units"]] : [])]
-      .map(
-        ([k, n]) =>
-          `<button class="chip" aria-pressed="${dkView(sj) === k}" data-act="dkv" data-v="${k}">${n}</button>`,
+  hasClassPlan(sj)
+    ? pickRow(
+        "v",
+        "View",
+        [
+          ["topic", "DeepKids units"],
+          ["class", "Board topic units"],
+        ]
+          .map(
+            ([k, n]) =>
+              `<button class="chip" aria-pressed="${(ui.dkview === "class" ? "class" : "topic") === k}" data-act="dkv" data-v="${k}">${n}</button>`,
+          )
+          .join(""),
       )
-      .join(""),
-  );
-const dkView = (sj) =>
-  ui.dkview === "class" && hasClassPlan(sj) ? "class" : ui.dkview === "level" ? "level" : "subject";
-const combinedBrowse = (sj) =>
-  ({ class: combinedTopicList, level: fxTopicLadder, subject: fxSubjectLadder })[dkView(sj)](sj);
+    : "";
+const combinedBrowse = (sj) => (ui.dkview === "class" && hasClassPlan(sj) ? combinedTopicList(sj) : fxTopicLadder(sj));
 // the areas of science a parent looks for, each with the topics under it; a topic not named here sits under its strand
 const SCI_AREAS = [
   [
@@ -146,71 +148,11 @@ const SCI_AREAS = [
   ],
   ["Earth and space", ["Planet Earth", "Sun, Moon, stars and planets", "Day, night, seasons and rhythms of nature"]],
 ];
-// every unit of a subject by area (Biology, Physics, Chemistry, Environmental science…) and the topics inside it, every
-// level together or one level at a time, so a parent can scroll to what they are looking for
-function fxSubjectLadder(sj) {
-  const T = DATA.ladder?.[sj] || [];
-  if (!T.length) return { ctl: "", sum: [], count: "", body: "" };
-  const areaOf = (t) => (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(t.name))?.[0]) || t.strand,
-    lvs = [...new Set(T.flatMap((t) => t.levels.map(([l]) => +l)))].sort((a, b) => a - b),
-    lv = lvs.includes(ui.dkl) ? ui.dkl : 0,
-    rows = T.map((t) => ({
-      name: t.name,
-      area: areaOf(t),
-      byLevel: t.levels
-        .filter(([l]) => !lv || +l === lv)
-        .map(([l, L]) => [+l, L.filter(([id]) => DATA.units?.[id]).map(([id]) => DATA.units[id])])
-        .filter(([, L]) => L.length),
-    })).filter((r) => r.byLevel.length),
-    count = (r) => r.byLevel.reduce((n, [, L]) => n + L.length, 0),
-    order = (a) => (SCI_AREAS.findIndex(([n]) => n === a) + 99) % 99,
-    areas = [...new Set(rows.map((r) => r.area))].sort((a, b) => order(a) - order(b)),
-    area = areas.includes(ui.dka) ? ui.dka : areas[0],
-    here = rows.filter((r) => r.area === area),
-    total = here.reduce((n, r) => n + count(r), 0),
-    chip = (on, act, data, label) =>
-      `<button class="chip" aria-pressed="${on}" data-act="${act}" ${data}>${label}</button>`;
-  const body = `<p class="xs muted">${total} unit${total === 1 ? "" : "s"} in ${esc(area)}, by topic. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}</p>
-   <section class="fxnew">${here
-     .map(
-       (r) =>
-         `<h3 class="fxsh">${esc(r.name)} <span class="sm muted">${count(r)}</span></h3>${r.byLevel
-           .map(
-             ([l, L]) =>
-               `${lv ? "" : `<p class="xs muted">Level ${l} · about Class ${DATA.levels?.[l]?.cls || l}</p>`}${fxUnitBtns(L)}`,
-           )
-           .join("")}`,
-     )
-     .join("")}</section>`;
-  return {
-    ctl:
-      dkViewPick(sj) +
-      pickRow(
-        "a",
-        "Area",
-        areas
-          .map((a) =>
-            chip(
-              area === a,
-              "dka",
-              `data-a="${esc(a)}"`,
-              `${esc(a)} ${rows.filter((r) => r.area === a).reduce((n, r) => n + count(r), 0)}`,
-            ),
-          )
-          .join(""),
-      ) +
-      pickRow(
-        "c",
-        "Level",
-        [[0, "All levels"], ...lvs.map((l) => [l, `Level ${l}`])]
-          .map(([l, n]) => chip(lv === l, "dkl", `data-l="${l}"`, n))
-          .join(""),
-      ),
-    sum: [area, lv ? `Level ${lv}` : "All levels"],
-    count: `${total} units`,
-    body,
-  };
-}
+// one group that opens and closes (a subject area, or a topic inside it): its name and count, and what it holds only while open
+const dkGroup = (key, name, n, inner, cls = "") => {
+  const on = !!ui.dkopen?.[key];
+  return `<div class="dkgrp ${cls}"><button class="dkgh" data-act="dkg" data-g="${esc(key)}" aria-expanded="${on}">${icon("next")}<b>${esc(name)}</b><span class="sm muted">${n}</span></button>${on ? `<div class="dkgb">${inner}</div>` : ""}</div>`;
+};
 // every unit of a subject, one level at a time: pick a level, see its units by strand; any open unit can be added to the
 // plan alongside the class plan, and a count says how many more are coming
 function fxTopicLadder(sj) {
@@ -228,16 +170,26 @@ function fxTopicLadder(sj) {
       .map((x, i) => [x, parts(x[0]), i])
       .sort((a, b) => b[1] - a[1] || a[2] - b[2])
       .map(([x]) => x),
-    strands = [...new Set(T.map((t) => t.strand))]
-      .map((st) => [
-        st,
-        T.filter((t) => t.strand === st)
-          .flatMap(at)
-          .filter(([id]) => DATA.units?.[id] && !begun.some(([b]) => b === id)),
-      ])
-      .filter(([, L]) => L.length);
+    areaOf = (t) => (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(t.name))?.[0]) || t.strand,
+    topics = T.map((t) => [t, at(t).filter(([id]) => DATA.units?.[id] && !begun.some(([b]) => b === id))]).filter(
+      ([, L]) => L.length,
+    ),
+    order = (a) => (SCI_AREAS.findIndex(([n]) => n === a) + 99) % 99,
+    areas = [...new Set(topics.map(([t]) => areaOf(t)))].sort((a, b) => order(a) - order(b));
   const body = `<p class="xs muted">Level ${lv} is about Class ${DATA.levels?.[lv]?.cls || lv}. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}</p>
-   <section class="fxnew">${begun.length ? `<h3 class="fxsh">Started</h3>${fxUnitBtns(begun.map(([id]) => DATA.units[id]))}` : ""}${strands.map(([st, L]) => `<h3 class="fxsh">${esc(st)}</h3>${fxUnitBtns(L.map(([id]) => DATA.units[id]))}`).join("")}${all.length > have.length ? `<p class="sm muted">${all.length - have.length} more units are coming at Level ${lv}.</p>` : ""}${fxSongBtns()}</section>`;
+   <section class="fxnew">${begun.length ? `<h3 class="fxsh">Started</h3>${fxUnitBtns(begun.map(([id]) => DATA.units[id]))}` : ""}<div class="dkgrps">${areas
+     .map((a) => {
+       const here = topics.filter(([t]) => areaOf(t) === a);
+       return dkGroup(
+         a,
+         a,
+         here.reduce((n, [, L]) => n + L.length, 0),
+         `<section class="fxnew">${here.map(([t, L]) => dkGroup(a + "|" + t.name, t.name, L.length, `<section class="fxnew">${fxUnitBtns(L.map(([id]) => DATA.units[id]))}</section>`, "dkt")).join("")}</section>`,
+       );
+     })
+     .join(
+       "",
+     )}</div>${all.length > have.length ? `<p class="sm muted">${all.length - have.length} more units are coming at Level ${lv}.</p>` : ""}${fxSongBtns()}</section>`;
   return {
     ctl:
       dkViewPick(sj) +
@@ -1680,18 +1632,13 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
+  dkg(b) {
+    ui.dkopen = { ...ui.dkopen, [b.dataset.g]: !ui.dkopen?.[b.dataset.g] };
+    sfx("tap");
+    render();
+  },
   dkv(b) {
     ui.dkview = b.dataset.v;
-    sfx("tap");
-    render();
-  },
-  dka(b) {
-    ui.dka = b.dataset.a;
-    sfx("tap");
-    render();
-  },
-  dkl(b) {
-    ui.dkl = +b.dataset.l;
     sfx("tap");
     render();
   },
