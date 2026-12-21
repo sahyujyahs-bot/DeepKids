@@ -8924,7 +8924,7 @@ async function fxOpen(id, straightIn, from, part) {
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
-  if (FXSI < 0) tutOffer(u);
+  tutOffer(u); // also when Today sends the child straight into a part
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -66598,6 +66598,10 @@ function fxChat(about, photo, at = null, think = "") {
       if (b.dataset.cx === "x") d.close();
       if (b.dataset.cx === "plus") plusGo();
       if (b.dataset.cx === "send") fxSend();
+      if (b.dataset.cx === "teach") {
+        d.close();
+        fxTutor(FXU);
+      }
       if (b.dataset.cx === "pic") d.querySelector("input[type=file]").click();
       if (b.dataset.cx === "q") {
         d.querySelector("textarea").value = b.dataset.q;
@@ -66624,7 +66628,7 @@ function fxChat(about, photo, at = null, think = "") {
   d.dataset.where = at?.where || "";
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null;
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">${u ? "About: " + esc(u.title) : at ? "On " + esc(at.where) : "Any question, any subject"}</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
-    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
+    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
     <div class="fxcin"><button class="fxb" data-cx="pic" aria-label="Add a photo">📷</button><textarea rows="2" placeholder="${photo ? "Add a photo of the finished worksheet, then tap Send" : "Type a question…"}"></textarea><button class="fxb" data-cx="send">Send</button><input type="file" accept="image/*" capture="environment" hidden></div></div>`;
   d.querySelector("input[type=file]").onchange = (e) => {
     d._pic = e.target.files[0] || null;
