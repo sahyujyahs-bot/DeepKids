@@ -67615,6 +67615,14 @@ function tutReply(text) {
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
 }
+// the app counts, so IAm does not have to remember: a child who said no or can't twice running to the same part is not asked again
+const TUT_NO = /\b(no|nope|nahi|can'?t|cannot|don'?t have|do not have|not possible|unable|not now)\b/i;
+const tutStuck = (said) => {
+  const me = TUT.chat.filter((m) => m.r === "me" && m.part === TUT.part).map((m) => m.t);
+  if (said) me.push(said);
+  const last = me.slice(-2);
+  return last.length === 2 && last.every((t) => t.split(/\s+/).length <= 12 && TUT_NO.test(t));
+};
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
     u = T.u,
@@ -67654,6 +67662,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
       .join(" | ") || "none left"
   }`;
   const input = `It is now ${new Date().toLocaleString("en-IN", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })} where the child lives.${M.last ? ` The last sitting on this unit was on ${M.last}.` : ""} The child is about ${age} years old. ${tutKid()}
+${tutStuck(said) ? "\nThe child has now said no or can't twice running about this part. Do NOT ask about it again and do not repeat the question or the request. Say that is fine in a few words, then offer a different part of the same kind from the Optional list (or the next part) in this very reply." : ""}
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
