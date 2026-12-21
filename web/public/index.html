@@ -5104,6 +5104,10 @@ dialog .fxfab {
   background: var(--sunk);
   color: var(--ink);
 }
+.iamchap {
+  margin: 0;
+  padding: 8px 16px 0;
+}
 .fxmsgs {
   flex: 1;
   overflow-y: auto;
@@ -5133,7 +5137,28 @@ dialog .fxfab {
   opacity: 0.6;
 }
 .tutok {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
   max-width: 100%;
+  padding: 18px 16px;
+  text-align: center;
+}
+.tutok .btn {
+  width: 100%;
+}
+.tutnote,
+.tutvoice {
+  margin: 0;
+}
+.tutnote {
+  color: var(--muted);
+  font-size: var(--fs-small);
+  text-align: left;
+}
+.tutvoice {
+  display: grid;
+  gap: 2px;
 }
 .tutmic[aria-pressed="true"] {
   background: var(--peri);
@@ -9955,9 +9980,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="2fbff84ad21807848b";window.DK_APPV="2fbff84ad2";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=2fbff84ad21807848b"></script>
+<script>window.DK_BUILD="93cd556cab1807848b";window.DK_APPV="93cd556cab";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=93cd556cab1807848b"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=2fbff84ad21807848b"></script>
+<script src="/platform.js?v=93cd556cab1807848b"></script>
 </body>
 </html>
