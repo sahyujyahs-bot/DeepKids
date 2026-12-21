@@ -5091,8 +5091,7 @@ dialog .fxfab {
 }
 .tuttitle {
   margin: 0;
-  font-size: var(--fs-head);
-  line-height: 1.3;
+  font: var(--t-subheading);
 }
 .tutok .btn {
   width: 100%;

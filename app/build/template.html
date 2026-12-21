@@ -21,6 +21,18 @@
   --lh-head: 1.3;
   --lh-body: 1.5;
   --lh-read: 1.6;
+  /* the text roles: each is one whole font setting. Every rule that sets text uses one: font: var(--t-body). Table in DESIGN.md. */
+  --t-title: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  --t-heading: 400 var(--fs-head) / var(--lh-title) var(--poster);
+  --t-subheading: 700 var(--fs-head) / var(--lh-head) var(--body);
+  --t-subtitle: 700 var(--fs-body) / var(--lh-head) var(--body);
+  --t-body: 400 var(--fs-body) / var(--lh-body) var(--body);
+  --t-reading: 400 var(--fs-head) / var(--lh-read) var(--body);
+  --t-label: 600 var(--fs-body) / var(--lh-head) var(--body);
+  --t-caption: 400 var(--fs-small) / var(--lh-body) var(--body);
+  --t-tag: 700 var(--fs-small) / var(--lh-body) var(--body);
+  --t-figure: 700 var(--fs-title) / 1 var(--body);
+  --t-display: 700 var(--fs-display) / 1 var(--body);
   --tangD: #d9661a;
   --forestD: #3f8559;
   --skyA: #cfefe0;
@@ -75,7 +87,7 @@
 html,
 body {
   -webkit-font-smoothing: antialiased;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body); /* body */
+  font: var(--t-body); /* body */
   color: var(--ink);
   background: var(--bg);
   overflow-x: hidden;
@@ -107,20 +119,20 @@ h4 {
 }
 /* the text roles: DESIGN.md "Type". title and heading are the only Rozha One; everything else is Mukta. */
 h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster); /* title */
+  font: var(--t-title); /* title */
   letter-spacing: 0.005em;
 }
 h2 {
-  font: 400 var(--fs-head) / var(--lh-title) var(--poster); /* heading */
+  font: var(--t-heading); /* heading */
   letter-spacing: 0.005em;
 }
 h3,
 .heading {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body); /* subheading, item titles */
+  font: var(--t-subheading); /* subheading, item titles */
 }
 h4,
 .subtitle {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body); /* subtitle */
+  font: var(--t-subtitle); /* subtitle */
 }
 b,
 strong {
@@ -306,9 +318,8 @@ p {
   padding-block: 10px;
 }
 .hello b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   display: block;
-  line-height: var(--lh-title);
 }
 .hello span {
   display: block;
@@ -470,8 +481,7 @@ main {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
   color: var(--muted);
 }
 .donecard {
@@ -522,10 +532,9 @@ main {
   align-items: center;
 }
 .tr .t {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
   text-align: right;
-  line-height: var(--lh-title);
   white-space: nowrap;
 }
 .tr .t small {
@@ -541,12 +550,11 @@ main {
   display: grid;
 }
 .tcard .m b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .tcard .m span {
-  font-size: var(--fs-small);
+  font: var(--t-tag);
   color: var(--muted);
-  font-weight: 700;
 }
 .tr.done .tcard {
   background: var(--surface);
@@ -572,9 +580,8 @@ main {
   content: "🌿 ";
 }
 .brkline {
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
   color: var(--muted);
-  font-weight: 700;
   padding: 4px 14px;
   border-radius: 999px;
   border: 2px dashed var(--line);
@@ -626,11 +633,10 @@ main {
   transform: rotate(2.5deg);
 }
 .joke .q {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .joke .tap {
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
   opacity: 0.75;
 }
 .joke .eyebrow {
@@ -655,7 +661,7 @@ main {
   box-shadow: var(--lift);
 }
 .daybadge {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   width: 52px;
   height: 52px;
   border-radius: 16px;
@@ -668,14 +674,13 @@ main {
 }
 .daybadge small {
   display: block;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.06em;
 }
 textarea.inp {
   height: auto;
   min-height: 100px;
   padding: 12px 14px;
-  line-height: var(--lh-body);
   resize: vertical;
 }
 dialog.sheet {
@@ -847,8 +852,7 @@ dialog.sheet::backdrop {
   height: 130px;
 }
 .chero p {
-  font-size: var(--fs-body);
-  font-weight: 400;
+  font: var(--t-body);
   max-width: 68%;
 }
 .idea {
@@ -858,7 +862,7 @@ dialog.sheet::backdrop {
   align-items: start;
 }
 .idea .k {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   width: 38px;
   height: 38px;
   border-radius: 13px;
@@ -875,7 +879,6 @@ dialog.sheet::backdrop {
   height: auto;
   min-height: 44px;
   padding: 10px 16px;
-  line-height: var(--lh-head);
   white-space: normal;
   text-align: center;
 }
@@ -910,7 +913,7 @@ dialog.sheet::backdrop {
 }
 .voice .say b {
   display: block;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--c) 55%, var(--ink));
@@ -925,7 +928,7 @@ dialog.sheet::backdrop {
   gap: 4px;
 }
 .mission b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 /* the big ideas of a topic: a turmeric note, ink text */
 .oneness {
@@ -935,7 +938,7 @@ dialog.sheet::backdrop {
   color: var(--ink);
 }
 .oneness p {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body);
+  font: var(--t-subheading);
   margin-top: 6px;
 }
 .oneness .eyebrow {
@@ -978,8 +981,7 @@ dialog.sheet::backdrop {
   overflow-wrap: anywhere;
 }
 .shoprow b {
-  font-size: var(--fs-body);
-  line-height: var(--lh-head);
+  font: var(--t-subtitle);
 }
 /* a phone: the Shop button goes under the item's name, so the name has the full width */
 @media (max-width: 480px) {
@@ -1004,8 +1006,7 @@ dialog.sheet::backdrop {
   overflow-wrap: anywhere;
 }
 .taskrow b {
-  font-size: var(--fs-body);
-  line-height: var(--lh-head);
+  font: var(--t-subtitle);
 }
 .taskrow.done b {
   text-decoration: line-through;
@@ -1070,7 +1071,7 @@ dialog.sheet::backdrop {
   min-width: 100%;
 }
 .grid th {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: left;
   padding: 8px;
   background: var(--sunk);
@@ -1097,8 +1098,7 @@ dialog.sheet::backdrop {
   border-radius: 999px;
   background: var(--sunk);
   padding: 8px 14px;
-  font-weight: 700;
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
 }
 .token.sel {
   background: var(--sun);
@@ -1124,7 +1124,7 @@ dialog.sheet::backdrop {
 }
 .bucket b {
   width: 100%;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .pad {
   width: 100%;
@@ -1145,8 +1145,7 @@ dialog.sheet::backdrop {
   padding: 10px 12px;
   background: var(--sunk);
   text-align: left;
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
 }
 .mitem.sel {
   background: var(--sun);
@@ -1183,7 +1182,7 @@ dialog.sheet::backdrop {
   border-radius: 14px;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-title) var(--body);
+  font: var(--t-figure);
   background: var(--surface);
   box-shadow: inset 0 0 0 2px var(--line);
 }
@@ -1231,7 +1230,7 @@ dialog.sheet::backdrop {
   border-radius: 11px;
   background: var(--surface);
   box-shadow: 0 3px 0 var(--line);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   padding: 0 6px;
 }
 .kb button.hit {
@@ -1254,7 +1253,7 @@ dialog.sheet::backdrop {
   padding: 28px 22px;
   background: var(--aqua);
   color: #2b2340;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   text-align: center;
   min-height: 160px;
   display: grid;
@@ -1283,7 +1282,7 @@ dialog.sheet::backdrop {
   background: var(--bad);
 }
 .score {
-  font: 700 var(--fs-display) var(--body);
+  font: var(--t-display);
   text-align: center;
   color: var(--tang);
   line-height: 1;
@@ -1301,7 +1300,7 @@ dialog.sheet::backdrop {
   box-shadow:
     0 4px 0 var(--line),
     inset 0 0 0 2px var(--line);
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .oddgrid button.right {
   background: var(--good);
@@ -1326,11 +1325,11 @@ dialog.sheet::backdrop {
   display: grid;
   justify-items: center;
   gap: 2px;
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .day b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: var(--ink);
 }
 .day[aria-pressed="true"] {
@@ -1359,7 +1358,7 @@ dialog.sheet::backdrop {
   left: 0;
   right: 0;
   border-top: 2px dotted var(--line);
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
   padding: 2px 0 0 10px;
 }
@@ -1374,9 +1373,7 @@ dialog.sheet::backdrop {
   position: absolute;
   border-radius: 12px;
   padding: 3px 8px;
-  font-size: var(--fs-small);
-  font-weight: 700;
-  line-height: var(--lh-head);
+  font: var(--t-tag);
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -1407,7 +1404,7 @@ dialog.sheet::backdrop {
   border-radius: 12px;
   border: 0;
   background: var(--sunk);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .dpick button[aria-pressed="true"] {
   background: var(--c, var(--ink));
@@ -1419,7 +1416,7 @@ dialog.sheet::backdrop {
 }
 .field label,
 .field > span {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .fgrid {
@@ -1453,7 +1450,7 @@ dialog.sheet::backdrop {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   background: var(--surface);
   color: var(--ink);
   box-shadow:
@@ -1475,15 +1472,14 @@ dialog.sheet::backdrop {
   animation: bob 1.6s ease-in-out infinite;
 }
 .node .lbl {
-  font: 600 var(--fs-body) / var(--lh-title) var(--body);
+  font: var(--t-label);
   background: color-mix(in srgb, var(--bg) 85%, transparent);
   padding: 2px 6px;
   border-radius: 8px;
 }
 .node .sub {
-  font-size: var(--fs-small);
+  font: var(--t-tag);
   color: var(--muted);
-  font-weight: 700;
 }
 .unit {
   display: grid;
@@ -1499,7 +1495,7 @@ dialog.sheet::backdrop {
   box-shadow: var(--lift);
 }
 .unit .no {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   width: 44px;
   height: 44px;
   border-radius: 14px;
@@ -1547,10 +1543,10 @@ dialog.sheet::backdrop {
 }
 /* the light tiles: ink stars on a sunlit sky */
 .skyt b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .skyt em {
-  font: 700 var(--fs-title) / 1 var(--body);
+  font: var(--t-figure);
   font-style: normal;
   color: color-mix(in srgb, var(--c) 75%, #000);
 }
@@ -1565,10 +1561,10 @@ dialog.sheet::backdrop {
   margin: 2px 0 4px;
 }
 .skyt span {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .skyt small {
-  font: 400 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .skyt .ln line {
@@ -1710,7 +1706,7 @@ dialog.sheet::backdrop {
     cursor: pointer;
   }
   .trackcard b {
-    font: 700 var(--fs-head) / var(--lh-head) var(--body);
+    font: var(--t-subheading);
   }
   .trackcard span {
     font-size: var(--fs-body);
@@ -1738,7 +1734,7 @@ dialog.sheet::backdrop {
 }
 .choice b {
   display: block;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
+  font: var(--t-subheading) !important;
   color: var(--ink) !important;
 }
 .choice span {
@@ -1755,7 +1751,7 @@ dialog.sheet::backdrop {
   border-radius: var(--r-btn);
   border: 1.5px solid var(--rule);
   background: var(--surface);
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .ages button[aria-pressed="true"] {
   background: var(--ink);
@@ -1801,7 +1797,7 @@ dialog.mini::backdrop {
   color: var(--bg);
   padding: 12px 20px;
   border-radius: var(--r-btn);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: center;
   animation: rise 0.25s;
   max-width: calc(100% - 32px);
@@ -1823,7 +1819,7 @@ dialog.mini::backdrop {
 }
 /* a note: one quiet line on a soft track. Also what an empty list says */
 .note {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
   padding: 12px 14px;
   border-radius: 14px;
@@ -1935,7 +1931,7 @@ dialog.mini::backdrop {
 }
 .tag {
   display: inline-block;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-right: 6px;
@@ -1988,7 +1984,7 @@ dialog.mini::backdrop {
   );
 }
 .trkchip {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   padding: 3px 10px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--good) 16%, var(--surface));
@@ -2010,7 +2006,7 @@ dialog.mini::backdrop {
   gap: 8px;
 }
 .ys-top b {
-  font: 400 var(--fs-title) / 1 var(--poster);
+  font: var(--t-title);
 }
 .ysbar {
   position: relative;
@@ -2030,7 +2026,7 @@ dialog.mini::backdrop {
   position: relative;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   color: var(--ink);
   border-left: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
 }
@@ -2129,7 +2125,7 @@ dialog.mini::backdrop {
   background: linear-gradient(140deg, color-mix(in srgb, var(--peri) 35%, var(--surface)), var(--surface));
 }
 .nightbar b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .whos {
   display: flex;
@@ -2141,7 +2137,7 @@ dialog.mini::backdrop {
   border-radius: 999px;
   height: 38px;
   padding: 0 14px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: var(--sunk);
 }
 .whos button[aria-pressed="true"] {
@@ -2177,7 +2173,7 @@ dialog.mini::backdrop {
   border-radius: 18px;
   padding: 10px 14px;
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--ink);
   width: 100%;
 }
@@ -2218,7 +2214,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .mhead span {
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
   text-align: center;
 }
@@ -2239,7 +2235,7 @@ dialog.mini::backdrop {
   gap: 3px;
 }
 .mday b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .mday.out {
   opacity: 0.35;
@@ -2277,7 +2273,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .quote p {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .thumbs {
   display: grid;
@@ -2313,7 +2309,7 @@ dialog.mini::backdrop {
   gap: 2px;
 }
 .rcardj b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .webans {
   display: flex;
@@ -2386,7 +2382,7 @@ dialog.mini::backdrop {
   border-radius: 13px;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   background: color-mix(in srgb, var(--c) 14%, #fff);
   color: color-mix(in srgb, var(--c) 75%, #000);
 }
@@ -2419,7 +2415,7 @@ dialog.mini::backdrop {
   color: inherit;
 }
 .libcard b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .libcard .ico {
   width: 28px;
@@ -2464,7 +2460,7 @@ dialog.mini::backdrop {
   background: color-mix(in srgb, var(--c) 18%, var(--surface));
 }
 .qn {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: color-mix(in srgb, var(--c) 60%, var(--ink));
   text-align: center;
 }
@@ -2497,7 +2493,7 @@ dialog.mini::backdrop {
   border-radius: 18px;
   padding: 8px 14px;
   background: color-mix(in srgb, var(--peri) 22%, var(--surface));
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
 }
 .tt.compact {
@@ -2529,13 +2525,13 @@ dialog.mini::backdrop {
   font: inherit;
 }
 .morebtn span:first-of-type {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .morebtn .xs {
   grid-column: 2;
 }
 .menurow b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .sec > .menurow + .menurow {
   margin-top: -2px;
@@ -2617,8 +2613,7 @@ dialog.mini::backdrop {
 }
 .vst {
   justify-self: start;
-  font-size: var(--fs-small);
-  font-weight: 600;
+  font: var(--t-caption);
   padding: 3px 10px;
   border-radius: 99px;
   background: #eee;
@@ -2656,12 +2651,11 @@ dialog.mini::backdrop {
 }
 .calt {
   display: grid;
-  line-height: var(--lh-title);
   min-width: 92px;
   text-align: center;
 }
 .calt b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
@@ -2694,7 +2688,6 @@ dialog.mini::backdrop {
   min-height: 0;
   height: auto;
   text-align: left;
-  line-height: var(--lh-head);
 }
 .extras {
   display: grid;
@@ -2723,7 +2716,7 @@ dialog.mini::backdrop {
   display: none;
 }
 .hub summary b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .hub summary::after {
   content: "›";
@@ -2757,7 +2750,7 @@ dialog.mini::backdrop {
   border-radius: 99px;
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
 }
 .secchip .n {
@@ -2770,7 +2763,7 @@ dialog.mini::backdrop {
   font-size: var(--fs-small);
 }
 .secchip small {
-  font: 400 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .secchip.on {
@@ -2791,7 +2784,7 @@ dialog.mini::backdrop {
 }
 .hrow .t {
   min-width: 64px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .src {
@@ -2802,7 +2795,7 @@ dialog.mini::backdrop {
   margin-bottom: 10px;
 }
 .src b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .src span {
   font-size: var(--fs-body);
@@ -2825,7 +2818,7 @@ dialog.mini::backdrop {
   background: var(--surface);
 }
 .spent b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .readbtn {
   margin-left: auto;
@@ -2833,11 +2826,11 @@ dialog.mini::backdrop {
   border-radius: 99px;
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
 }
 .stage .kind {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: color-mix(in srgb, var(--c) 55%, var(--ink));
   display: flex;
   align-items: center;
@@ -2863,7 +2856,7 @@ dialog #voxbar {
   bottom: 20px;
 }
 #voxbar .vt {
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   padding: 0 6px;
   white-space: nowrap;
   min-width: 0; /* on a narrow screen the label gives way, never the buttons */
@@ -2891,7 +2884,6 @@ dialog #voxbar {
 .pts li {
   position: relative;
   padding-left: 30px;
-  line-height: var(--lh-body);
   display: grid;
   gap: 4px;
 }
@@ -2904,10 +2896,9 @@ dialog #voxbar {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: var(--fs-small);
+  font: var(--t-tag);
   content: "•";
   background: var(--sunk);
-  font-weight: 700;
 }
 .pts li.p-ask::before {
   content: "?";
@@ -3026,7 +3017,6 @@ table.ftab th {
   padding: 10px 14px;
   border-radius: 18px;
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
 }
 .bub.cl {
   background: #e6e8f6;
@@ -3083,8 +3073,7 @@ table.ftab th {
   display: grid;
   place-items: center;
   background: rgba(43, 35, 64, 0.06);
-  font-weight: 700;
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
   color: inherit;
   text-decoration: none;
 }
@@ -3102,7 +3091,7 @@ table.ftab th {
   gap: 2px;
 }
 .tile b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .tile span {
   font-size: var(--fs-small);
@@ -3205,7 +3194,6 @@ table.ftab th {
   background: #2b2340;
   color: #fff;
   font-size: var(--fs-small);
-  line-height: var(--lh-body);
   padding: 8px 10px;
   border-radius: 10px;
   white-space: pre;
@@ -3252,7 +3240,7 @@ table.rtab th {
   color: rgba(43, 35, 64, 0.65);
 }
 .grade {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   padding: 4px 12px;
   border-radius: 99px;
   background: #fff0c9;
@@ -3279,7 +3267,7 @@ table.rtab th {
   gap: 12px;
 }
 .exqt {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 4px 0;
 }
 .exopt {
@@ -3335,7 +3323,6 @@ table.rtab th {
 }
 .ask.exp {
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
 }
 .zrow {
   display: flex;
@@ -3370,7 +3357,7 @@ table.rtab th {
   color: inherit;
 }
 .iopt b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .iopt span {
   font-size: var(--fs-body);
@@ -3565,7 +3552,6 @@ button.card:active,
   max-height: 240px;
   padding: 8px;
   font-size: var(--fs-head);
-  line-height: var(--lh-body);
 }
 .composer .cbtn,
 .composer .send {
@@ -3634,7 +3620,7 @@ button.card:active,
   border-radius: 999px;
   background: linear-gradient(90deg, #ece8fb, #f7f3e8);
   color: var(--peri);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: left;
   cursor: pointer;
 }
@@ -3651,8 +3637,7 @@ button.card:active,
   border-radius: 999px;
   background: var(--sun);
   color: var(--onbright);
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
 }
 /* Add by hand: a grid of kinds, then only the fields that kind needs */
 .addbox {
@@ -3706,7 +3691,7 @@ button.card:active,
   z-index: 9999;
   pointer-events: none;
   transform: translate(-50%, -50%);
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--forest);
   background: #fff;
   padding: 6px 12px;
@@ -3809,7 +3794,7 @@ button.card:active,
 .mfold > summary b {
   flex: 1;
   min-width: 0;
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 .mfold > summary .ico {
   flex: none;
@@ -3826,7 +3811,7 @@ button.card:active,
   border-radius: 999px;
   background: var(--surface);
   color: var(--muted);
-  font: 600 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   text-align: center;
 }
 .mfold .mfold .mcount {
@@ -3844,7 +3829,7 @@ button.card:active,
   justify-items: start;
 }
 .mbhead h3 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   overflow-wrap: anywhere;
 }
 .mbusy {
@@ -3853,7 +3838,7 @@ button.card:active,
   padding: 12px 14px;
   border-radius: 14px;
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  font: 600 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-label);
 }
 .mbusy span {
   display: flex;
@@ -3873,7 +3858,7 @@ button.card:active,
   animation-delay: 0.3s;
 }
 .mbusy small {
-  font: 400 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .irow {
@@ -3896,7 +3881,7 @@ button.card:active,
   gap: 2px;
 }
 .lrow b {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 @media (min-width: 700px) {
   .shelfgrid {
@@ -3941,7 +3926,7 @@ button.card:active,
   text-shadow: 0 1px 4px #0008;
 }
 .upfile {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--muted);
 }
 .foldhead {
@@ -3959,7 +3944,7 @@ button.card:active,
   display: none;
 }
 .sgrp summary b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .sgrp summary::after {
   content: "›";
@@ -4053,7 +4038,7 @@ button.card:active,
   background: var(--surface);
 }
 .trow b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .tic {
   font-size: var(--fs-head);
@@ -4074,7 +4059,7 @@ button.card:active,
   transition: box-shadow 0.15s;
 }
 .qrow2 b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .qtitle {
   min-width: 0;
@@ -4158,7 +4143,7 @@ button.card:active,
   background: 0 0;
   border: 0;
   padding: 6px 0 0;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink, #2b2340);
   opacity: 0.7;
   cursor: pointer;
@@ -4291,7 +4276,7 @@ button.card:active,
   border-top: 1px solid var(--line);
 }
 .pws b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .wsframe {
   width: 100%;
@@ -4302,19 +4287,18 @@ button.card:active,
   margin-top: 8px;
 }
 .story h2 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 0 0 10px;
 }
 .story p {
-  font: 400 var(--fs-body) / var(--lh-read) var(--body);
+  font: var(--t-body);
   margin: 0 0 12px;
 }
 .story p.first::first-letter {
   float: left;
-  font-size: var(--fs-display);
+  font: var(--t-display);
   line-height: 1;
   padding: 4px 6px 0 0;
-  font-weight: 700;
 }
 .storyask {
   border-top: 1px solid var(--line);
@@ -4385,7 +4369,7 @@ button.card:active,
   border: 0;
   border-radius: 999px;
   padding: 10px 14px;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   background: #2b2340;
   color: #fff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
@@ -4430,7 +4414,7 @@ button.card:active,
 .dked textarea {
   width: 100%;
   box-sizing: border-box;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   border: 2px solid #e6dfd2;
   border-radius: 12px;
   padding: 10px;
@@ -4447,7 +4431,7 @@ html:has(.fxdlg[open]) {
   border-radius: 50%;
   background: var(--sunk);
   color: var(--ink);
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   flex: none;
 }
 .fximg {
@@ -4488,7 +4472,6 @@ html:has(.fxdlg[open]) {
   max-width: 100%;
   padding: 2px 8px;
   font-size: var(--fs-small);
-  line-height: var(--lh-body);
   color: #fff;
   background: #0008;
   border-top-left-radius: 8px;
@@ -4510,20 +4493,12 @@ html:has(.fxdlg[open]) {
   gap: 12px;
   align-content: start;
 }
-.fxtxt h1 {
-  font-size: var(--fs-title);
-}
-.fxtxt h2 {
-  font-size: var(--fs-head);
-}
 .fxtxt h3 {
-  font-size: var(--fs-head);
   margin-top: 6px;
 }
 .fxtxt p,
 .fxtxt li {
   font-size: var(--fs-head);
-  line-height: var(--lh-body);
 }
 .fxtxt ul {
   margin: 0;
@@ -4543,10 +4518,10 @@ html:has(.fxdlg[open]) {
   text-align: center;
 }
 .fxstory p {
-  font: 400 var(--fs-head) / var(--lh-read) var(--body);
+  font: var(--t-reading);
 }
 .fxkid {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body);
+  font: var(--t-subheading);
 }
 .fxpo {
   background: var(--sunk);
@@ -4576,7 +4551,7 @@ html:has(.fxdlg[open]) {
   border-radius: var(--r-btn);
   background: var(--margin);
   color: #fff;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   text-decoration: none;
 }
 .fxb[aria-pressed="false"] {
@@ -4627,7 +4602,6 @@ html:has(.fxdlg[open]) {
   display: grid;
   gap: 4px;
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
 }
 .fxcats {
   display: flex;
@@ -4656,7 +4630,7 @@ html:has(.fxdlg[open]) {
   list-style: upper-alpha;
 }
 .fxlook summary {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--aqua);
   cursor: pointer;
 }
@@ -4713,7 +4687,7 @@ html:has(.fxdlg[open]) {
 }
 .fxjoke .fxbk2 {
   display: none;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: var(--tangD);
 }
 .fxjoke.on .fxbk2 {
@@ -4727,7 +4701,7 @@ html:has(.fxdlg[open]) {
   gap: 8px;
 }
 .fxqq {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body) !important;
+  font: var(--t-subheading) !important;
 }
 .fxopt {
   text-align: left;
@@ -4735,7 +4709,7 @@ html:has(.fxdlg[open]) {
   background: var(--surface);
   border-radius: var(--r-lg);
   padding: 11px 14px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .fxopt.ok {
   border-color: var(--good);
@@ -4754,7 +4728,7 @@ input.fxin {
   border: 1.5px solid var(--rule);
   border-radius: var(--r);
   padding: 11px 14px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: var(--surface);
   box-shadow: none;
   flex: none;
@@ -4795,7 +4769,7 @@ input.fxin {
   position: absolute;
   margin: 0 4px 4px;
   color: #fff;
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   pointer-events: none;
   white-space: nowrap;
 }
@@ -4852,7 +4826,7 @@ input.fxin {
   background: var(--surface);
   color: var(--ink);
   box-shadow: var(--lift);
-  font: 700 var(--fs-body) / 1 var(--body);
+  font: var(--t-subtitle);
   cursor: pointer;
 }
 .fxfab.lift .iam {
@@ -4890,7 +4864,7 @@ body.ai-locked .fxfab .iam::after {
 .iamtag {
   background: var(--ink);
   color: #fff;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   border-radius: 999px;
   padding: 1px 10px;
 }
@@ -5068,7 +5042,6 @@ dialog .fxfab {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  line-height: var(--lh-head);
   white-space: nowrap;
 }
 .fxchead .tutcr b {
@@ -5095,7 +5068,6 @@ dialog .fxfab {
   padding: 10px 14px;
   border-radius: 18px;
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
   white-space: pre-wrap;
 }
 .fxm.ai {
@@ -5113,10 +5085,22 @@ dialog .fxfab {
 .tutok {
   display: grid;
   justify-items: center;
-  gap: 12px;
-  max-width: 100%;
-  padding: 18px 16px;
+  gap: 14px;
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 8px 8px 24px;
+  background: none;
+  box-shadow: none;
   text-align: center;
+}
+.tutok .iam.hero {
+  width: 190px;
+  margin: 0;
+}
+.tuttitle {
+  margin: 0;
+  font: var(--t-subheading);
 }
 .tutok .btn {
   width: 100%;
@@ -5128,11 +5112,29 @@ dialog .fxfab {
 .tutnote {
   color: var(--muted);
   font-size: var(--fs-small);
-  text-align: left;
 }
 .tutvoice {
   display: grid;
   gap: 2px;
+}
+/* the lesson takes the whole screen; on a wide screen the talk stays in a readable column */
+#fxTutor {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: 100dvh;
+  margin: 0;
+}
+#fxTutor .fxcbox {
+  height: 100dvh;
+  border-radius: 0;
+}
+#fxTutor .fxchead,
+#fxTutor .iamchap,
+#fxTutor .fxmsgs,
+#fxTutor .fxcin,
+#fxTutor .tutboard {
+  padding-inline: max(16px, calc((100% - 760px) / 2));
 }
 .tutmic[aria-pressed="true"] {
   background: var(--peri);
@@ -5156,7 +5158,7 @@ body:has(#fxTutor[open]) #fxFab {
   border-radius: 16px;
   padding: 10px 12px;
   resize: none;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: var(--surface);
 }
 .fxcin .fxb {
@@ -5198,7 +5200,7 @@ body:has(#fxTutor[open]) #fxFab {
   min-height: 96px;
   border-radius: 14px;
   padding: 10px;
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
@@ -5249,7 +5251,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxclab {
   min-width: 64px;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--muted);
 }
 .fxcdots {
@@ -5326,7 +5328,7 @@ body:has(#fxTutor[open]) #fxFab {
   fill: var(--sun);
 }
 .fxbtxt {
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   fill: var(--muted);
 }
 .fxwork {
@@ -5334,7 +5336,7 @@ body:has(#fxTutor[open]) #fxFab {
   min-width: 120px;
   padding: 10px 18px;
   text-align: right;
-  font: 700 var(--fs-title) var(--body);
+  font: var(--t-figure);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.12em;
   background: var(--sunk);
@@ -5347,7 +5349,7 @@ body:has(#fxTutor[open]) #fxFab {
   color: var(--good);
 }
 .fxct {
-  font: 700 var(--fs-body) var(--body) !important;
+  font: var(--t-subtitle) !important;
   margin-bottom: 6px;
 }
 .fxsvgw {
@@ -5486,11 +5488,11 @@ body:has(#fxTutor[open]) #fxFab {
   fill: var(--sun);
 }
 .fxnt {
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   fill: var(--ink);
 }
 .fxmt {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   fill: var(--ink);
 }
 .fxe {
@@ -5504,11 +5506,11 @@ body:has(#fxTutor[open]) #fxFab {
   stroke-width: 2;
 }
 .fxop {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: var(--muted);
 }
 .fxmove {
-  font: 700 var(--fs-small) / var(--lh-head) var(--body);
+  font: var(--t-tag);
   color: var(--muted);
   max-width: 90px;
   text-align: center;
@@ -5518,7 +5520,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxeqf {
   margin: 0;
-  font: 700 var(--fs-head) / var(--lh-body) var(--body);
+  font: var(--t-subheading);
   color: var(--ink);
 }
 .fxaudio {
@@ -5537,11 +5539,11 @@ body:has(#fxTutor[open]) #fxFab {
   box-shadow: var(--lift);
 }
 .fxsec p {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body) !important;
+  font: var(--t-subheading) !important;
 }
 .fxchd {
   display: block;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--tangD);
 }
 .fxsheet {
@@ -5597,13 +5599,13 @@ body:has(#fxTutor[open]) #fxFab {
   max-height: none;
 }
 .fxsetrow figcaption {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .fxrefn {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
   border-radius: 12px;
   padding: 9px 12px;
-  font: 700 var(--fs-body) var(--body) !important;
+  font: var(--t-subtitle) !important;
 }
 .fxrefn.ok {
   background: color-mix(in srgb, var(--good) 18%, var(--surface));
@@ -5616,7 +5618,7 @@ body:has(#fxTutor[open]) #fxFab {
   border-radius: 999px;
   background: color-mix(in srgb, var(--kc) 16%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   white-space: nowrap;
 }
 .fxroots .fxvoice b {
@@ -5641,7 +5643,7 @@ body.ai-locked [data-fx="photo"]::after {
 }
 .eyebrow,
 .fxeb {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body) !important;
+  font: var(--t-label) !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
   color: var(--muted) !important;
@@ -5708,7 +5710,7 @@ body.ai-locked [data-fx="photo"]::after {
 }
 .tr .t,
 .tr .num {
-  font: 400 var(--fs-body) var(--body) !important;
+  font: var(--t-body) !important;
   color: var(--muted);
 }
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
@@ -5721,13 +5723,12 @@ body.ai-locked [data-fx="photo"]::after {
   gap: 8px;
   min-height: 50px;
   padding: 6px 24px;
-  line-height: var(--lh-head);
   text-align: center;
   border: 0;
   color: #fff;
   border-radius: var(--r-btn) !important;
   box-shadow: none !important;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
+  font: var(--t-subheading) !important;
   letter-spacing: 0.01em;
   background: var(--margin);
   transition:
@@ -5769,7 +5770,7 @@ body.ai-locked [data-fx="photo"]::after {
   background: 0 0;
   border: 0;
   padding: 0;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--aqua);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -5782,7 +5783,7 @@ body.ai-locked [data-fx="photo"]::after {
   white-space: nowrap;
   max-width: 100%;
   border-radius: 999px !important;
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
   background: var(--surface) !important;
   border: 1.5px solid var(--rule);
   color: var(--ink);
@@ -5795,7 +5796,7 @@ body.ai-locked [data-fx="photo"]::after {
   color: var(--muted);
   white-space: nowrap;
   border-radius: 999px !important;
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
 }
 .pill.completed {
   background: var(--aqua) !important;
@@ -5823,7 +5824,7 @@ body.ai-locked [data-fx="photo"]::after {
   padding: 0 16px;
   white-space: nowrap;
   border-radius: 11px !important;
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
   border: 0 !important;
   box-shadow: none !important;
   background: 0 0 !important;
@@ -5846,10 +5847,9 @@ body.ai-locked [data-fx="photo"]::after {
   height: 50px;
   padding: 0 14px;
   background: var(--surface);
-  font-weight: 700;
+  font: var(--t-reading) !important;
   border-radius: var(--r) !important;
   border: 1.5px solid var(--rule) !important;
-  font: 400 var(--fs-head) var(--body) !important;
 }
 .inp:focus {
   outline: 2.5px solid var(--sun);
@@ -5883,7 +5883,7 @@ header.top .iconbtn {
   border-radius: 0 !important;
 }
 .nav button {
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
   border-radius: 0 !important;
   background: 0 0 !important;
 }
@@ -5922,7 +5922,6 @@ header.top .iconbtn {
   padding: 4px 0 4px 10px;
   border-left: 3px solid var(--rule);
   font-weight: 600;
-  line-height: var(--lh-body);
 }
 .fxtruth {
   padding: 8px 12px;
@@ -5932,19 +5931,17 @@ header.top .iconbtn {
   border-radius: 4px !important;
 }
 .fxtruth h2 {
-  font-family: var(--poster);
+  font: var(--t-heading);
 }
 header.top .hello b {
-  font-family: var(--poster) !important;
-  font-weight: 400 !important;
-  font-size: var(--fs-head) !important;
+  font: var(--t-heading) !important;
 }
 .tcard b,
 .menurow b,
 .tabmenulist button b,
 .bkgrid .card b,
 .strmcard b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
+  font: var(--t-subheading) !important;
 }
 .menurow .ic {
   background: var(--sunbg) !important;
@@ -5986,7 +5983,7 @@ header.top .hello b {
   gap: 3px;
 }
 .fxcont b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxbar {
   flex: 1;
@@ -6097,7 +6094,7 @@ header.top #snd {
 .fxempty p {
   margin: 0;
   padding: 10px 12px;
-  font: 400 var(--fs-body) var(--body) !important;
+  font: var(--t-body) !important;
   color: var(--muted);
 }
 .ob .choice {
@@ -6159,13 +6156,13 @@ header.top #snd {
   border-left: 1.5px solid color-mix(in srgb, var(--sun) 55%, transparent);
 }
 .fxpts b {
-  font: 700 var(--fs-small) / var(--lh-head) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--tang);
 }
 .fxpts span {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--ink);
 }
 .fxdots {
@@ -6215,7 +6212,7 @@ header.top .wrap {
   margin-top: 10px;
 }
 .pickl {
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
@@ -6225,7 +6222,7 @@ header.top .wrap {
   margin-top: 0;
 }
 .fxsh {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 22px 0 4px;
 }
 .fxfold {
@@ -6234,19 +6231,11 @@ header.top .wrap {
   padding: 12px 14px;
   background: #fff;
 }
-.fxfold summary {
-  cursor: pointer;
-  list-style: none;
-}
-.fxfold summary::after {
-  content: " ▾";
-  color: var(--muted);
-}
 #fxlogo {
   border: 0;
   background: 0 0;
   padding: 6px 4px;
-  font: 400 var(--fs-head) / 1 var(--poster);
+  font: var(--t-heading);
   white-space: nowrap;
   color: var(--ink);
   cursor: pointer;
@@ -6325,7 +6314,7 @@ header.top #backTop {
   border-radius: 9px;
   background: var(--tang);
   color: #fff;
-  font: 700 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-tag);
   text-align: center;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -6357,7 +6346,7 @@ header.top #backTop {
   height: 26px;
   border: 2px solid var(--ink);
   border-radius: 50%;
-  font: 700 var(--fs-body) / 1 var(--body);
+  font: var(--t-subtitle);
   color: var(--ink);
 }
 #guide {
@@ -6374,7 +6363,7 @@ header.top #backTop {
   pointer-events: none;
 }
 #guide .gbub b {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 #guide .gbub p {
   margin: 0;
@@ -6419,7 +6408,7 @@ header.top #backTop {
   color: #e6e1f5;
 }
 .rshead h2 {
-  font: 400 var(--fs-title) var(--poster);
+  font: var(--t-title);
   color: #fff;
 }
 .rsgrid {
@@ -6453,7 +6442,7 @@ header.top #backTop {
   padding: 12px 14px 14px;
 }
 .rsbody b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .rstop {
   display: grid;
@@ -6467,7 +6456,7 @@ header.top #backTop {
   border-radius: var(--r-lg);
 }
 .rstop h2 {
-  font: 400 var(--fs-head) / var(--lh-head) var(--poster);
+  font: var(--t-heading);
 }
 .rsdots {
   display: flex;
@@ -6498,7 +6487,6 @@ header.top #backTop {
 }
 .rsflash p {
   font-size: var(--fs-head);
-  line-height: var(--lh-body);
 }
 .rsflash.rs-found,
 .rsflash.rs-think {
@@ -6735,16 +6723,16 @@ header.top #backTop {
   border-radius: 14px;
   background: var(--peri);
   color: #fff;
-  font: 400 var(--fs-title) var(--poster);
+  font: var(--t-title);
   cursor: pointer;
 }
 .memcard.up {
   background: var(--surface);
   color: var(--ink);
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 .memcard.up.word {
-  font: 400 var(--fs-head) / var(--lh-title) var(--poster);
+  font: var(--t-heading);
 }
 .memcard.got {
   background: color-mix(in srgb, var(--good) 22%, var(--surface));
@@ -6762,7 +6750,7 @@ header.top #backTop {
   border-radius: 6px;
   background: var(--sunk);
   color: var(--ink);
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   cursor: pointer;
 }
 .wsgrid button.hit {
@@ -6783,7 +6771,7 @@ header.top #backTop {
   color: var(--muted);
 }
 .pzwin {
-  font: 400 var(--fs-title) var(--poster);
+  font: var(--t-title);
   text-align: center;
 }
 
@@ -6793,7 +6781,7 @@ header.top #backTop {
 .ptitle {
   width: 100%;
   min-width: 0;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
   background: transparent;
   border: 0;
@@ -6881,7 +6869,7 @@ header.top #backTop {
   padding: 84px 18px 16px;
 }
 .thero h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  font: var(--t-title);
   color: var(--ink);
 }
 /* the day's line: who, which day, how much is done, each on its own small tag, so a line that wraps still looks tidy */
@@ -6890,7 +6878,7 @@ header.top #backTop {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 10px;
-  font: 700 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-tag);
   color: var(--ink);
 }
 .thero p > span {
@@ -6921,7 +6909,7 @@ header.top #backTop {
 .calhead {
   grid-template-columns: 58px 1fr 1fr;
   padding-right: 10px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: center;
   color: var(--muted);
   display: flex;
@@ -6957,7 +6945,7 @@ header.top #backTop {
 }
 .tt.compact .tr .t {
   color: var(--ink);
-  font: 700 var(--fs-body) var(--body) !important;
+  font: var(--t-subtitle) !important;
 }
 .tt.compact .tr .t small {
   color: var(--muted);
@@ -7061,7 +7049,7 @@ header.top #backTop {
 }
 
 .fxsum {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: color-mix(in srgb, var(--ink) 85%, var(--bg));
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7075,7 +7063,7 @@ header.top #backTop {
 .fxlab {
   display: block;
   margin-top: 10px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .fxlens {
@@ -7095,7 +7083,7 @@ header.top #backTop {
   margin-bottom: 12px;
 }
 .jnyb h3 {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 .jnyb p {
   margin: 0;
@@ -7103,7 +7091,7 @@ header.top #backTop {
 .jnysteps {
   display: grid;
   gap: 10px;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   margin: 0;
   padding-left: 22px;
 }
@@ -7118,7 +7106,7 @@ header.top #backTop {
   padding: 8px 10px;
   border: 1px solid var(--line);
   border-radius: var(--r-card);
-  font: 400 var(--fs-body) var(--body);
+  font: var(--t-body);
   color: var(--ink);
   background: var(--surface);
 }
@@ -7191,7 +7179,7 @@ header.top #backTop {
   grid-template-columns: 1fr minmax(0, 1.4fr) auto;
   align-items: center;
   gap: 8px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .morow input[type="range"] {
   width: 100%;
@@ -7201,7 +7189,7 @@ header.top #backTop {
   min-width: 3ch;
 }
 .mosay {
-  font: 600 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .mospin,
@@ -7236,7 +7224,7 @@ header.top #backTop {
   padding-left: 22px;
   display: grid;
   gap: 8px;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
 }
 .fxlearn li::marker {
   color: var(--margin);
@@ -7246,7 +7234,7 @@ header.top #backTop {
   display: inline-block;
   padding: 1px 8px;
   border-radius: 999px;
-  font: 700 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-tag);
   font-style: normal;
   border: 1px solid var(--line);
   color: var(--muted);
@@ -7286,7 +7274,7 @@ header.top #backTop {
   min-height: 32px;
   cursor: pointer;
   list-style: none;
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-subheading);
 }
 .fxfold summary::-webkit-details-marker {
   display: none;
@@ -7295,7 +7283,7 @@ header.top #backTop {
   content: "+";
   flex: none;
   color: var(--muted);
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxfold[open] summary::after {
   content: "\2212";
@@ -7306,7 +7294,7 @@ header.top #backTop {
   list-style: none;
   display: grid;
   gap: 8px;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
 }
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
@@ -7450,10 +7438,10 @@ header.top #backTop {
   min-width: 0;
 }
 .fxuc b {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .fxgist {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7468,10 +7456,10 @@ header.top #backTop {
   border-radius: 999px;
   background: var(--aquabg);
   color: var(--aqua);
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
 }
 .fxfacts {
-  font: 400 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .fxfacts b {
@@ -7497,7 +7485,7 @@ header.top #backTop {
   text-align: left;
 }
 .fxfoot .link {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 
@@ -7519,7 +7507,6 @@ header.top #backTop {
   background: var(--bg);
   color: var(--ink);
   overflow: hidden;
-  font-family: var(--body);
 }
 .fxdlg::backdrop {
   background: var(--bg);
@@ -7543,8 +7530,7 @@ header.top #backTop {
   min-height: var(--clock);
   padding: 6px 12px;
   text-align: center;
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   color: var(--muted);
   background: var(--surface);
   border-bottom: 1px solid var(--rule);
@@ -7597,20 +7583,20 @@ header.top #backTop {
   padding: 18px 16px 0;
 }
 .fxeb2 {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
   color: var(--margin);
 }
 .fxeb2::first-letter {
   text-transform: uppercase;
 }
 .fxtitle h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  font: var(--t-title);
 }
 .fxtitle > .link {
   margin-top: -8px;
 }
 .fxmeta {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .fxtiles {
@@ -7628,11 +7614,11 @@ header.top #backTop {
   border-radius: 16px;
   background: var(--surface);
   box-shadow: var(--shadow);
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .fxtiles b {
-  font: 400 var(--fs-title) / 1 var(--poster);
+  font: var(--t-title);
   color: var(--ink);
 }
 .fxstar {
@@ -7732,7 +7718,7 @@ header.top #backTop {
   border: 1.5px solid var(--rule);
   border-radius: 999px;
   background: var(--surface);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .fxjump .ico {
   width: 18px;
@@ -7757,7 +7743,7 @@ header.top #backTop {
   align-items: center;
   gap: 8px;
   margin: 12px 0 10px;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxgroup h2 .ico {
   width: 24px;
@@ -7765,7 +7751,7 @@ header.top #backTop {
 }
 .fxgroup h2 span {
   margin-left: auto;
-  font: 400 var(--fs-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .fxstages {
@@ -7793,7 +7779,7 @@ header.top #backTop {
   border-radius: 999px;
   background: color-mix(in srgb, var(--kc) 18%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   white-space: nowrap;
 }
 .fxstage {
@@ -7802,7 +7788,7 @@ header.top #backTop {
   gap: 6px;
   margin: 20px 0 8px;
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7822,7 +7808,7 @@ header.top #backTop {
 }
 .fxlinked > h2 {
   margin: 0 0 2px;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxlinked > p {
   margin: 0 0 12px;
@@ -7832,7 +7818,7 @@ header.top #backTop {
 .fxlinked h3 {
   margin: 14px 0 6px;
   color: var(--muted);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7893,7 +7879,7 @@ header.top #backTop {
   gap: 2px;
 }
 .fxpt b {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .fxph > .ico {
   flex: none;
@@ -7996,8 +7982,7 @@ header.top #backTop {
 }
 .fxc .fxtxt h1,
 .fxc .fxtxt h2 {
-  font-family: var(--poster);
-  font-weight: 400;
+  font: var(--t-heading);
 }
 .fxlead {
   text-align: center;
@@ -8017,7 +8002,7 @@ header.top #backTop {
   border-radius: 14px;
 }
 .fxwhat b {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--sunink);
 }
 .fxwhat p {
@@ -8032,7 +8017,7 @@ header.top #backTop {
   vertical-align: 2px;
   border-radius: 50%;
   background: color-mix(in srgb, var(--kc, var(--sun)) 22%, var(--surface));
-  font: 700 var(--fs-body) / 1 var(--body);
+  font: var(--t-subtitle);
 }
 .fxscene {
   overflow: hidden;
@@ -8049,7 +8034,7 @@ header.top #backTop {
   display: none;
 }
 .fxplan h2 {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 .fxplan ol {
   list-style: none;
@@ -8070,7 +8055,7 @@ header.top #backTop {
   border-radius: 12px;
   background: none;
   text-align: left;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
 }
 .fxplan button.now {
   background: var(--sunbg);
@@ -8083,7 +8068,7 @@ header.top #backTop {
   border-radius: 50%;
   background: color-mix(in srgb, var(--kc) 16%, #fff);
   color: var(--kd);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
 }
 .fxplan .done i {
   background: var(--good);
@@ -8095,7 +8080,7 @@ header.top #backTop {
   white-space: nowrap;
 }
 .fxplan em {
-  font: 400 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 /* a song or a refresher: its name and a close button on a slim bar */
@@ -8111,7 +8096,7 @@ header.top #backTop {
   box-shadow: var(--shadow);
 }
 .fxsolo b {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 @media (min-width: 700px) {
   .fxhd {
@@ -8471,7 +8456,7 @@ header.top #backTop {
 /* History (Progress → History): a day heading, then a soft card per finished part with the lesson's picture */
 .hday {
   margin: 16px 0 6px;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--muted);
@@ -8514,7 +8499,7 @@ header.top #backTop {
   min-width: 0;
 }
 .hrow b {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 
 /* the shortcuts at the top of "More for today": a small soft square with an icon */
@@ -8589,7 +8574,7 @@ header.top #backTop {
 .stag {
   padding: 3px 10px;
   border-radius: 99px;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   background: var(--c, var(--muted));
@@ -8609,11 +8594,11 @@ header.top #backTop {
 }
 .lline {
   margin: 0;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .tcard .lline b {
-  font: 700 var(--fs-small) var(--body) !important;
+  font: var(--t-tag) !important;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink);
@@ -8675,12 +8660,10 @@ select.inp {
   height: auto;
   padding: 8px 10px;
   justify-content: center;
-  line-height: var(--lh-head);
   border-radius: 10px !important;
 }
 .lvlchip small {
-  font-weight: 400;
-  font-size: var(--fs-small);
+  font: var(--t-caption);
 }
 .lvrow > .xs {
   grid-column: 3;
@@ -8714,7 +8697,7 @@ select.inp {
   width: 100%;
   padding: 4px 0;
   text-align: left;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: none;
   border: 0;
   box-shadow: none;
@@ -8732,7 +8715,7 @@ select.inp {
   border-radius: 8px;
   background: #fff;
   color: #fff;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
 }
 .subjtick[aria-pressed="true"] {
   background: var(--forest);
@@ -8755,8 +8738,7 @@ select.inp {
 }
 .substate {
   white-space: nowrap;
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   padding: 1px 8px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--sun) 22%, var(--surface));
@@ -8788,15 +8770,15 @@ select.inp {
   padding-bottom: 24px;
 }
 .cp h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  font: var(--t-title);
   margin: 4px 0 0;
 }
 .cp h2 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 0 0 10px;
 }
 .cp h3 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 4px 0;
 }
 .cp .fxcover {
@@ -8822,8 +8804,7 @@ select.inp {
 }
 .cpread summary {
   cursor: pointer;
-  font-weight: 700;
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
   color: var(--aqua);
 }
 .cpread[open] summary {
@@ -8861,8 +8842,7 @@ select.inp {
   white-space: nowrap;
   padding: 1px 9px;
   border-radius: 999px;
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   color: var(--aqua);
   background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
 }
@@ -8940,16 +8920,14 @@ select.inp {
   justify-content: space-between;
 }
 .cpk {
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--c, var(--sky));
 }
 .cpq {
   margin: 6px 0;
-  font-size: var(--fs-head);
-  font-weight: 700;
+  font: var(--t-subheading);
 }
 .cprow {
   margin: 3px 0;
@@ -8981,8 +8959,7 @@ select.inp {
 .cpcheck {
   margin: 0;
   padding-left: 22px;
-  font-size: var(--fs-body);
-  font-weight: 600;
+  font: var(--t-label);
 }
 .cpunits {
   display: grid;
@@ -9133,7 +9110,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
 }
 .uw b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .uw-unit {
   position: relative;
@@ -9682,8 +9659,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   stroke: var(--bad);
 }
 .cdt {
-  font-size: var(--fs-head);
-  font-weight: 700;
+  font: var(--t-subheading);
   fill: var(--ink);
 }
 .cdlab {
@@ -19106,12 +19082,8 @@ const fxStageRuns = (SL, parts) =>
     else runs.push({ st, parts: [s] });
     return runs;
   }, []);
-function fxHowTo(u, SL, TR) {
-  const line = (t, what) => {
-    const L = SL.filter((s) => TR[s.id] === t);
-    return `<li><i class="fxtier" data-t="${t}">${FXTIER[t]}</i> ${what} <span class="fxsm">${L.length} part${L.length === 1 ? "" : "s"} · ${L.reduce((n, s) => n + s.mins, 0)} min</span></li>`;
-  };
-  return `<details class="fxway fxfold"><summary>You don't have to do everything</summary><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p></details>`;
+function fxHowTo() {
+  return `<details class="fxway fxfold"><summary>How to use this unit</summary><ul><li><b>Main flow.</b> Start here. Do these parts in order and you have learned the unit.</li><li><b>Optional.</b> More to explore: activities, games, videos, stories and more. Pick what you enjoy or need.</li></ul></details>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -19176,7 +19148,7 @@ function fxDraw(open, cards) {
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${main.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
-    <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
+    <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo()}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
     <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
@@ -69395,7 +69367,7 @@ function itemDetail(it, date, upNext) {
       });
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
-    ${prep.length ? `<div class="sm"><b style="font-family:var(--body)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
+    ${prep.length ? `<div class="sm"><b>Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
     <div class="row">${isT && it.done ? `<button class="btn sm" data-act="play" data-id="${it.id}">Open it</button>` : ""}${!it.done && !it.bonus ? `<button class="btn soft sm" data-act="swap" data-s="${it.s}">Swap topic</button>` : ""}${isT && !it.done ? (it.bonus ? `<button class="btn line sm" data-act="less" data-s="${it.s}">Not now</button>` : `<button class="btn line sm" data-act="skip" data-s="${it.s}">Not today</button>`) : ""}</div>`;
   }
   if (it.kind === "prep") {
@@ -77414,7 +77386,8 @@ const tutPicHtml = (n) => {
         .join("")}</div>`;
 };
 // the pictures and equations IAm has shown, in order; the board above the chat holds one at a time, with arrows to go back
-const tutBoardList = () => [...new Set(TUT.chat.flatMap((m) => m.show || []))];
+// only those from the part being taught now: a new part starts with a clear board
+const tutBoardList = () => [...new Set(TUT.chat.filter((m) => m.part === TUT.part).flatMap((m) => m.show || []))];
 function tutBoardDraw() {
   const L = tutBoardList(),
     board = document.querySelector("#fxTutor .tutboard");
@@ -77452,6 +77425,25 @@ function tutFlow(u) {
 const tutDone = (id, s) => !!(fxSt().done[id]?.["man:" + s.id] || fxSt().done[id]?.["sec:" + s.id]);
 const tutAllDone = () => TUT.flow.main.every((s) => tutDone(TUT.u.id, s));
 const tutSec = (id) => FXALL.sections.find((s) => s.id === id);
+// what IAm writes for a part may be its id, its title or its number in the Main flow: find the part either way
+function tutPartRef(str) {
+  const t = String(str || "")
+      .trim()
+      .toLowerCase(),
+    all = [...TUT.flow.main, ...TUT.flow.opt];
+  if (!t) return null;
+  return (
+    all.find((x) => x.id.toLowerCase() === t.split(/\s/)[0]) ||
+    all.find((x) => x.title.toLowerCase() === t || t.includes(x.title.toLowerCase())) ||
+    (/^(part\s*)?\d+$/.test(t) ? TUT.flow.main[parseInt(t.replace(/\D/g, ""), 10) - 1] : null) ||
+    null
+  );
+}
+// he is now on this part: the chapter line and the board follow, and the child has met it
+function tutAt(sec) {
+  TUT.part = sec.id;
+  (TUT.met ||= new Set()).add(sec.id);
+}
 const TUT_STOP = new Set(
   "that this what with have from they them then than were will would could should about there their which when where your into just like also some more very much been does done make made want know tell".split(
     " ",
@@ -77516,12 +77508,21 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
 - Every time you move to a new part, say its name and what kind of part it is, in a warm sentence, before you teach it, and say when a part is only an offer. Like this: "Before we begin, let's do an activity." "Let's think about some questions." "Do you want to hear a story now?" "Let's learn some core ideas now." "Do you want to try a 3D simulation?" "Let's do an experiment next." "Do you want to learn how we found out?" "We could play a game if you want, with a parent, a friend or a sibling to play with, or we can do that later and carry on with the next part." "Now the next part, thinking: this section is Roots." "And now some big questions for you to think about." Use the part's own title as well, and say it each time, not only the first.
 - When you reach the last part, the quiz (or if the unit has none, when every Main flow part is done), say plainly: "That's the end of our unit." Then say there is a short quiz to see how much they have grasped, and run it: ask the unit's quiz questions one at a time, wait for each answer, tell them kindly if it is right, and give the answer with its reason if not. At the end say how they did.
+- Words marked "by microphone" were typed by a phone that often mishears children, especially Indian accents ("run and go" came out as "rann ko"). If such words don't fit what you just asked, don't build on them: kindly check what they meant with a guess from your question ("Did you say run and go?"), then carry on with their answer.
+- Know the time. You are told the day and time where the child is: use it. Don't suggest what doesn't fit the hour (birds at noon or at night, stars in daylight, a market that is shut); say when would be better, and for anything that takes several days, keep count of which day they are on and say it ("Day 2 of your bird diary"), and put it in SUM.
+- If they can't do a Main flow activity, experiment or game (no materials, no one to play with, not the right place or time), offer another of the same kind from the Optional parts list straight away, naming it and what it is, and teach that one instead. When they have done it, put both ids in DONE, the replacement and the one it stood in for, so the unit can still be finished. If there is no other of that kind, say so, set it aside for later, and carry on.
+- "Maybe", "I don't know" and "not sure" are answers too, even to a yes-or-no question. Take them kindly, give a small clue or simply tell them, and go on to the next question. Never ask the question again.
+- If the child interrupts you, deal with what they said in a sentence or two, then go back to exactly where you were (your own POS note) and carry on from there, not from the start of the part. When you have set a part aside, go on to the next part in the list, never back to the one you left.
+- Never ask the same question more than twice. If they can't or won't do something after the second try ("no birds near me", "I don't have that"), accept it kindly, remember it in NOTES, and move on straight away: offer another part or the same thing for later. Never keep pushing the same activity.
 - Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart), [equation N: the equations] or [3D scene N: its name]. A 3D scene is a live picture the child can turn and change with sliders: put it on their screen when the idea is something to try, and invite them to play with it ("slide it and tell me what you see"). When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
 const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
 SHOW: the number of a [picture N], [equation N] or [3D scene N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
+PART: the id (like a1 or e2, as written before each part's title) of the part you are teaching in this reply. Begin every reply with it, and change it the moment you move to another part.
+POS: where you are inside that part, in at most 15 words, and what comes next ("asked question 2 of 4; next: question 3"). Give it in every reply: it is how you find your place again after the child interrupts.
+SKIP: the ids of parts you are setting aside for now, not teaching (the child can't do it, doesn't want it, or you chose to leave it). Leave out when none.
 SAY: what you say aloud. It can run over several sentences and can include quotation marks.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
@@ -77529,7 +77530,7 @@ SUM: at most 25 words for next time: what you covered, what they understood, wha
 LIKES: new things they like or are curious about, separated by semicolons.
 HARD: new things they found hard, separated by semicolons.
 STYLE: a short phrase about how they like to learn.
-NOTES: anything else worth remembering, separated by semicolons.
+NOTES: anything else worth remembering, separated by semicolons. Facts about their life and surroundings go here at once, in a few words ("no birds near home", "lives in a flat", "has a younger sister").
 LIKES, HARD, STYLE and NOTES: only NEW things you learned about this child in this turn. Leave the lines out if there is nothing.`;
 // a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
 // the part of a half-written reply that IAm says: after SAY: and before the next label
@@ -77539,7 +77540,9 @@ function tutSaying(text) {
   const lines = [];
   let started = false;
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|POS|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
     started = true;
@@ -77562,7 +77565,9 @@ function tutReply(text) {
   }
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|POS|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
     else pre += line + "\n";
@@ -77577,12 +77582,31 @@ function tutReply(text) {
     say: (tag.say?.trim() || pre.trim()).replace(/^\*+|\*+$/g, "").trim(),
     done,
     show: tag.show,
+    part: String(tag.part || "").trim(),
+    pos: String(tag.pos || "")
+      .trim()
+      .slice(0, 200),
+    skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
 }
-function tutPrompt(said, start, carry) {
+// the app counts, so IAm does not have to remember: a child who said no or can't twice running to the same part is not asked again
+const TUT_NO = /\b(no|nope|nahi|can'?t|cannot|don'?t have|do not have|not possible|unable|not now)\b/i;
+const tutStuck = (said) => {
+  const me = TUT.chat.filter((m) => m.r === "me" && m.part === TUT.part).map((m) => m.t);
+  if (said) me.push(said);
+  const last = me.slice(-2);
+  return last.length === 2 && last.every((t) => t.split(/\s+/).length <= 12 && TUT_NO.test(t));
+};
+// the child knows only the parts already taught or begun: the rest of the unit, above all its story, is still new to them
+function tutMetLine() {
+  const T = TUT,
+    met = [...T.flow.main, ...T.flow.opt].filter((x) => tutDone(T.u.id, x) || T.met?.has(x.id));
+  return `The child has so far met only these parts: ${met.map((x) => x.title).join("; ") || "none yet"}. Everything else in the unit is still new to them. Never quote, name or use anything from a part they haven't met (above all a story, its characters, or the answer to a later question), except to say what is coming.`;
+}
+function tutPrompt(said, start, carry, mic) {
   const T = TUT,
     u = T.u,
     id = u.id,
@@ -77591,9 +77615,11 @@ function tutPrompt(said, start, carry) {
     hits = said ? tutFits(said) : [],
     talk = T.chat
       .slice(-TUTOR_TURNS)
-      .map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t)
+      .map((m) => (m.r === "me" ? (m.mic ? "Child (by microphone): " : "Child: ") : "You: ") + m.t)
       .join("\n"),
-    next = T.flow.main.find((x) => !tutDone(id, x)),
+    // a part he set aside comes last, so he moves on to the next one instead of going back to it
+    open = T.flow.main.filter((x) => !tutDone(id, x)),
+    next = open.find((x) => !T.skipped?.has(x.id)) || open[0],
     // the whole Main flow in order, in full; a part already done is only named
     main = T.flow.main
       .map((x, i) => {
@@ -77620,16 +77646,20 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
       .map((x) => tutLine(x, true))
       .join(" | ") || "none left"
   }`;
-  const input = `The child is about ${age} years old. ${tutKid()}
+  const input = `It is now ${new Date().toLocaleString("en-IN", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })} where the child lives.${M.last ? ` The last sitting on this unit was on ${M.last}.` : ""} The child is about ${age} years old. ${tutKid()}
+${tutStuck(said) ? "\nThe child has now said no or can't twice running about this part. Do NOT ask about it again and do not repeat the question or the request. Say that is fine in a few words, then offer a different part of the same kind from the Optional list (or the next part) in this very reply." : ""}
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
+${T.skipped?.size ? `\nSet aside for now, not to be taught unless the child asks: ${[...T.skipped].map((i) => tutSec(i)?.title).join(", ")}.` : ""}
+${T.pos ? `\nWhere you were, in your own words from your last reply: ${T.pos}. If the child just interrupted with a question, answer it briefly and then go back to exactly there.` : ""}
+${tutMetLine()}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}${T.cut ? `\n(You were cut off. You had said: "${T.cut.said}". You had not yet said: "${T.cut.rest}". Answer what the child says now, then pick up again from where you stopped, without repeating what you already said.)` : ""}
-${said ? `Child: ${said}` : ""}
+${said ? `Child${mic ? " (by microphone)" : ""}: ${said}` : ""}
 
 ${TUT_FORMAT}`;
   return [context, input];
@@ -77663,7 +77693,7 @@ function tutRemember(r) {
   M.turns = (M.turns || 0) + 1;
 }
 
-async function tutTurn(said, start = false, carry = false) {
+async function tutTurn(said, start = false, carry = false, mic = false) {
   const T = TUT,
     d = document.getElementById("fxTutor");
   if (!T || (T.busy && !said)) return;
@@ -77676,11 +77706,11 @@ async function tutTurn(said, start = false, carry = false) {
   if (said) tutCut(T.say || T.held);
   T.held = T.paused = null;
   tutStopTalk();
-  if (said) T.chat.push({ r: "me", t: said });
+  if (said) T.chat.push({ r: "me", t: said, mic });
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
-    const [context, input] = tutPrompt(said, start, carry);
+    const [context, input] = tutPrompt(said, start, carry, mic);
     T.cut = null;
     // the AI now and then answers with nothing; ask once more before giving up
     let r;
@@ -77708,7 +77738,16 @@ async function tutTurn(said, start = false, carry = false) {
     if (T.live) T.chat[T.live.i].t = r.say.trim();
     else T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
+    const at = tutPartRef(r.part);
+    if (at) tutAt(at);
+    if (r.pos) T.pos = r.pos;
+    (String(r.skip || "").match(/[\w.-]+/g) || [])
+      .map(tutSec)
+      .filter(Boolean)
+      .forEach((x) => (T.skipped ||= new Set()).add(x.id));
+    T.chat[spoken].part = T.part;
     T.chat[spoken].show = tutShowIds(r.show, spoken);
+    tutCredits();
     save();
   } catch (e) {
     if (turn !== T.turn) return;
@@ -77749,6 +77788,13 @@ function tutLive(text) {
     tutDraw();
   }
   T.chat[T.live.i].t = say;
+  // the part he says he is on comes first in the reply: the chapter line and the board follow it at once
+  const at = tutPartRef(text.match(/^\s*\W{0,3}PART\W{0,3}\s*:\s*(.*)$/im)?.[1]);
+  if (at && at.id !== T.part) {
+    tutAt(at);
+    tutCredits();
+  }
+  T.chat[T.live.i].part = T.part;
   const show = tutShowIds(tutShowing(text), T.live.i);
   if (show.join() !== T.chat[T.live.i].show.join()) {
     T.chat[T.live.i].show = show;
@@ -77803,8 +77849,8 @@ function tutDraw() {
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
-  box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
   tutBoardDraw();
+  box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
   tutPauseDraw();
@@ -77875,7 +77921,8 @@ function tutVisible() {
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
-  iamChapter(document.getElementById("fxTutor"), TUT.flow.main.find((x) => !tutDone(TUT.u.id, x))?.title);
+  // the chapter line shows once the lesson has begun, not on the first card
+  iamChapter(document.getElementById("fxTutor"), TUT.begun ? (tutSec(TUT.part)?.title ?? "") : "");
   const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
@@ -77893,9 +77940,11 @@ function tutSend() {
   if (!q) return;
   clearTimeout(TUT.grace);
   TUT.said = "";
+  const mic = !!TUT.mic;
+  TUT.mic = false;
   ta.value = "";
   d.querySelector(".fxmsgs").dataset.up = "0";
-  tutTurn(q);
+  tutTurn(q, false, false, mic);
 }
 
 /* Voice. IAm says each reply aloud in the phone's voice and the words show as he says them, so a child who can't read
@@ -78222,6 +78271,7 @@ function tutListen() {
   r.onresult = (e) => {
     heard = [...e.results].map((x) => x[0].transcript).join(" ");
     clearTimeout(T.grace); // still talking
+    T.mic = true;
     ta.value = [T.said, heard].filter(Boolean).join(" ");
   };
   r.onend = () => {
@@ -78352,7 +78402,7 @@ function tutOffer(u, focus = null) {
   if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
   ui.tutFocus = focus;
-  const what = focus ? `this ${FXKC[fxGroup(focus.kind)][0].toLowerCase()}` : "this lesson",
+  const what = focus ? `“${focus.title}”` : "this lesson",
     say = tutSt().units[u.id]?.ts
       ? `Welcome back! Shall we carry on with ${what}?`
       : `Hello! Shall I teach you ${what}?`,
@@ -78414,7 +78464,7 @@ function fxTutor(u, focus = null) {
   T0.intro = (T0.intro || 0) + 1;
   save();
   d.querySelector(".fxmsgs").innerHTML =
-    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : `IAm will teach “${esc(u.title)}”.`}</b>
+    `<div class="fxm ai tutok">${iamFace("hero")}<h2 class="tuttitle">${M?.ts ? `Welcome back! Let's carry on with “${esc(u.title)}”.` : `IAm will teach “${esc(u.title)}”.`}</h2>
     <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name. The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
     <button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
@@ -78426,6 +78476,7 @@ function fxTutor(u, focus = null) {
   d.showModal();
 }
 function tutBegin() {
+  TUT.begun = true;
   tutUnlock();
   tutTurn("", true);
 }
