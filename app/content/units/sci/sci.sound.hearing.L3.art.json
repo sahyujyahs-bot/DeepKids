@@ -1,314 +1,710 @@
 {
  "expl.0": {
   "src": "media/img/sci.sound.hearing.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.0362,
+   0.0625,
+   0.9275,
+   0.79
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.sound.hearing.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.986,
+  "crop": [
+   0.0375,
+   0.0288,
+   0.885,
+   0.8975
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.sound.hearing.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.sound.hearing.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.093,
+  "crop": [
+   0.0775,
+   0.0525,
+   0.8938,
+   0.8175
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.sound.hearing.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.0988,
+   0.135,
+   0.825,
+   0.6625
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.sound.hearing.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.434,
+  "crop": [
+   0.0075,
+   0.1562,
+   0.9838,
+   0.6862
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.sound.hearing.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.0838,
+   0.0,
+   0.8975,
+   0.7862
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.sound.hearing.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.sound.hearing.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.sound.hearing.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.0562,
+   0.1512,
+   0.835,
+   0.8138
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sound.hearing.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.2738,
+   0.8775,
+   0.5888
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sound.hearing.L3/flow.a3.webp",
-  "credit": "Devika M B, CC BY, via iNaturalist"
+  "credit": "Devika M B, CC BY, via iNaturalist",
+  "ar": 0.974
  },
  "flow.a4": {
   "src": "media/img/sci.sound.hearing.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.014,
+  "crop": [
+   0.0488,
+   0.285,
+   0.8912,
+   0.4425
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.sound.hearing.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.sound.hearing.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.sound.hearing.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.0325,
+   0.2062,
+   0.9025,
+   0.7938
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.sound.hearing.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.733,
+  "crop": [
+   0.0138,
+   0.2362,
+   0.9725,
+   0.5612
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.sound.hearing.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.0188,
+   0.1212,
+   0.9625,
+   0.7762
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.sound.hearing.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.03,
+   0.1675,
+   0.9388,
+   0.8062
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.sound.hearing.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.93,
+  "crop": [
+   0.0375,
+   0.0188,
+   0.895,
+   0.9625
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sound.hearing.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "intro": {
   "src": "media/img/sci.sound.hearing.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.0,
+   0.1162,
+   1.0,
+   0.8838
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.sound.hearing.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.699,
+  "crop": [
+   0.1912,
+   0.0862,
+   0.6175,
+   0.8838
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.841,
+  "crop": [
+   0.1288,
+   0.0862,
+   0.7425,
+   0.8825
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0,
+   0.1462,
+   1.0,
+   0.8538
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.19,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.0688,
+   0.0575,
+   0.8612,
+   0.8675
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.235,
+  "crop": [
+   0.05,
+   0.06,
+   0.9012,
+   0.73
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.505,
+  "crop": [
+   0.015,
+   0.2912,
+   0.9088,
+   0.6038
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.209,
+  "crop": [
+   0.0,
+   0.0925,
+   0.985,
+   0.815
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.0,
+   0.1562,
+   1.0,
+   0.8438
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.851,
+  "crop": [
+   0.1475,
+   0.0812,
+   0.7638,
+   0.8975
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.657,
+  "crop": [
+   0.2037,
+   0.065,
+   0.595,
+   0.905
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0,
+   0.205,
+   1.0,
+   0.795
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.0,
+   0.2138,
+   1.0,
+   0.7862
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.sound.hearing.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0088,
+   0.175,
+   0.9825,
+   0.6312
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0,
+   0.2588,
+   1.0,
+   0.7412
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.sound.hearing.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.006,
+  "crop": [
+   0.025,
+   0.05,
+   0.8775,
+   0.8725
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.sound.hearing.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.sound.hearing.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.2": {
   "src": "media/img/sci.sound.hearing.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.798,
+  "crop": [
+   0.1475,
+   0.0688,
+   0.705,
+   0.8838
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sound.hearing.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.533,
+  "crop": [
+   0.0,
+   0.0,
+   0.9501,
+   0.8261
+  ]
  },
  "story.2": {
   "src": "media/img/sci.sound.hearing.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.433,
+  "crop": [
+   0.0,
+   0.0,
+   0.8887,
+   0.8261
+  ]
  },
  "story.3": {
   "src": "media/img/sci.sound.hearing.L3/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.sound.hearing.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.sound.hearing.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.395,
+  "crop": [
+   0.0307,
+   0.0742,
+   0.9693,
+   0.9258
+  ]
  },
  "summary": {
   "src": "media/img/sci.sound.hearing.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.0": {
   "src": "media/img/sci.sound.hearing.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.644,
+  "crop": [
+   0.04,
+   0.2138,
+   0.9412,
+   0.5725
+  ]
  },
  "term.1": {
   "src": "media/img/sci.sound.hearing.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sound.hearing.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.077,
+  "crop": [
+   0.0188,
+   0.0312,
+   0.9638,
+   0.895
+  ]
  },
  "term.11": {
   "src": "media/img/sci.sound.hearing.L3/term.11.webp",
-  "credit": "Hopeland, CC BY, via iNaturalist"
+  "credit": "Hopeland, CC BY, via iNaturalist",
+  "ar": 0.957
  },
  "term.12": {
   "src": "media/img/sci.sound.hearing.L3/term.12.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist"
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.13": {
   "src": "media/img/sci.sound.hearing.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.035,
+   0.1188,
+   0.9112,
+   0.7325
+  ]
  },
  "term.14": {
   "src": "media/img/sci.sound.hearing.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.394,
+  "crop": [
+   0.0375,
+   0.185,
+   0.9462,
+   0.6788
+  ]
  },
  "term.15": {
   "src": "media/img/sci.sound.hearing.L3/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.sound.hearing.L3/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.sound.hearing.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.sound.hearing.L3/term.18.webp",
-  "credit": "Hopeland, CC BY, via iNaturalist"
+  "credit": "Hopeland, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.2": {
   "src": "media/img/sci.sound.hearing.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.3": {
   "src": "media/img/sci.sound.hearing.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.399,
+  "crop": [
+   0.0,
+   0.285,
+   1.0,
+   0.715
+  ]
  },
  "term.4": {
   "src": "media/img/sci.sound.hearing.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.5": {
   "src": "media/img/sci.sound.hearing.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.6": {
   "src": "media/img/sci.sound.hearing.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.793,
+  "crop": [
+   0.0988,
+   0.1525,
+   0.5788,
+   0.73
+  ]
  },
  "term.7": {
   "src": "media/img/sci.sound.hearing.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.8": {
   "src": "media/img/sci.sound.hearing.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0838,
+   0.2138,
+   0.8975,
+   0.5725
+  ]
  },
  "term.9": {
   "src": "media/img/sci.sound.hearing.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.051,
+  "crop": [
+   0.055,
+   0.0462,
+   0.9238,
+   0.8788
+  ]
  }
 }

@@ -1,374 +1,851 @@
 {
  "expl.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.877,
+  "crop": [
+   0.17,
+   0.0,
+   0.6587,
+   1.0
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.0,
+   0.1015,
+   1.0,
+   0.8968
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.586,
+  "crop": [
+   0.045,
+   0.198,
+   0.91,
+   0.7637
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.13": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.13.webp",
-  "credit": "Agence de presse Meurisse, Public domain, via Wikimedia Commons"
+  "credit": "Agence de presse Meurisse, Public domain, via Wikimedia Commons",
+  "ar": 0.751
  },
  "expl.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.3": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.4": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.4.webp",
-  "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+  "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+  "ar": 0.815
  },
  "expl.5": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.5.webp",
-  "credit": "Jane V Thomas, CC BY, via iNaturalist"
+  "credit": "Jane V Thomas, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "expl.6": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.0675,
+   0.0549,
+   0.91,
+   0.9301
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.1362,
+   0.0998,
+   0.8612,
+   0.8702
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.0975,
+   0.0433,
+   0.7975,
+   0.9484
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0475,
+   0.02,
+   0.9175,
+   0.98
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.598,
+  "crop": [
+   0.0,
+   0.1217,
+   0.9788,
+   0.8167
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.488,
+  "crop": [
+   0.0175,
+   0.0683,
+   0.9725,
+   0.8717
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.434,
+  "crop": [
+   0.0275,
+   0.075,
+   0.9288,
+   0.8633
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.584,
+  "crop": [
+   0.0,
+   0.32,
+   0.99,
+   0.3683
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.901,
+  "crop": [
+   0.0662,
+   0.2733,
+   0.9138,
+   0.42
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.2,
+  "crop": [
+   0.0025,
+   0.3717,
+   0.9975,
+   0.3167
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.489,
+  "crop": [
+   0.0088,
+   0.0667,
+   0.9738,
+   0.8717
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0,
+   0.1912,
+   1.0,
+   0.7525
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0,
+   0.15,
+   1.0,
+   0.7762
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.128,
+  "crop": [
+   0.0,
+   0.4375,
+   1.0,
+   0.47
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.566,
+  "crop": [
+   0.0,
+   0.315,
+   1.0,
+   0.6388
+  ]
  },
  "intro": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.956,
+  "crop": [
+   0.0,
+   0.3062,
+   1.0,
+   0.5112
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.138,
+  "crop": [
+   0.0,
+   0.1212,
+   1.0,
+   0.8788
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.231,
+  "crop": [
+   0.0,
+   0.1875,
+   1.0,
+   0.8125
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.01,
+   0.035,
+   0.98,
+   0.8
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.133,
+  "crop": [
+   0.0,
+   0.1175,
+   1.0,
+   0.8825
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.0,
+   0.2275,
+   1.0,
+   0.7725
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.1538,
+   1.0,
+   0.8462
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.0,
+   0.1288,
+   1.0,
+   0.8712
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.959,
+  "crop": [
+   0.0912,
+   0.065,
+   0.8162,
+   0.8512
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a6.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c1.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c1.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.513,
+  "crop": [
+   0.0575,
+   0.05,
+   0.885,
+   0.9
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c2.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c2.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.707,
+  "crop": [
+   0.0312,
+   0.0808,
+   0.9112,
+   0.8212
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.402,
+  "crop": [
+   0.0138,
+   0.2962,
+   0.9788,
+   0.4075
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.0,
+   0.175,
+   0.935,
+   0.7812
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.609,
+  "crop": [
+   0.0375,
+   0.1488,
+   0.9575,
+   0.595
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.133,
+  "crop": [
+   0.0,
+   0.1,
+   0.905,
+   0.7988
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.0875,
+   0.0888,
+   0.8175,
+   0.81
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.0812,
+   0.1988,
+   0.84,
+   0.7
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.925,
+  "crop": [
+   0.0375,
+   0.0475,
+   0.7712,
+   0.8338
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.791,
+  "crop": [
+   0.0288,
+   0.35,
+   0.9425,
+   0.5262
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.991,
+  "crop": [
+   0.1225,
+   0.0962,
+   0.8112,
+   0.8188
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.0475,
+   0.055,
+   0.905,
+   0.83
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.019,
+  "crop": [
+   0.07,
+   0.0925,
+   0.825,
+   0.81
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.769,
+  "crop": [
+   0.0213,
+   0.0135,
+   0.9575,
+   0.8327
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.17,
+   0.1077,
+   0.66,
+   0.8269
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.02,
+  "crop": [
+   0.0,
+   0.2385,
+   1.0,
+   0.7615
+  ]
  },
  "story.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.416,
+  "crop": [
+   0.0729,
+   0.1279,
+   0.9271,
+   0.8721
+  ]
  },
  "story.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.485,
+  "crop": [
+   0.025,
+   0.1253,
+   0.975,
+   0.8747
+  ]
  },
  "story.3": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.523,
+  "crop": [
+   0.0,
+   0.1253,
+   1.0,
+   0.8747
+  ]
  },
  "story.4": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.433,
+  "crop": [
+   0.0,
+   0.1202,
+   0.9463,
+   0.8798
+  ]
  },
  "story.5": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.0,
+   0.2075,
+   1.0,
+   0.6612
+  ]
  },
  "term.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.774,
+  "crop": [
+   0.0,
+   0.3562,
+   1.0,
+   0.5638
+  ]
  },
  "term.1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.09,
+   1.0,
+   0.88
+  ]
  },
  "term.10": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.421,
+  "crop": [
+   0.0,
+   0.1338,
+   1.0,
+   0.7038
+  ]
  },
  "term.11": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.0,
+   0.0725,
+   1.0,
+   0.8875
+  ]
  },
  "term.12": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.0438,
+   0.1013,
+   0.78,
+   0.7575
+  ]
  },
  "term.13": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.82,
+  "crop": [
+   0.1288,
+   0.0,
+   0.795,
+   0.97
+  ]
  },
  "term.14": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0,
+   0.045,
+   1.0,
+   0.8425
+  ]
  },
  "term.15": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.375,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.7275
+  ]
  },
  "term.16": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.17": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0,
+   0.0862,
+   1.0,
+   0.8088
+  ]
  },
  "term.2": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0,
+   0.0488,
+   1.0,
+   0.8338
+  ]
  },
  "term.3": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.971,
+  "crop": [
+   0.085,
+   0.0775,
+   0.83,
+   0.855
+  ]
  },
  "term.4": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.966,
+  "crop": [
+   0.0,
+   0.0362,
+   0.91,
+   0.9425
+  ]
  },
  "term.5": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0,
+   0.0662,
+   1.0,
+   0.855
+  ]
  },
  "term.6": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.0,
+   0.2588,
+   1.0,
+   0.6988
+  ]
  },
  "term.7": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.0,
+   0.0675,
+   1.0,
+   0.8562
+  ]
  },
  "term.8": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.196,
+  "crop": [
+   0.0,
+   0.0588,
+   1.0,
+   0.8362
+  ]
  },
  "term.9": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/term.9.webp",
-  "credit": "Collier Sparks, CC0, via iNaturalist"
+  "credit": "Collier Sparks, CC0, via iNaturalist",
+  "ar": 1.197
  }
 }

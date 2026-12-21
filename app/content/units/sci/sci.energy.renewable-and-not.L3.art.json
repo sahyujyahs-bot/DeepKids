@@ -1,390 +1,895 @@
 {
  "expl.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.517,
+  "crop": [
+   0.0,
+   0.1209,
+   1.0,
+   0.8791
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.1075,
+   0.035,
+   0.7712,
+   0.7933
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.0312,
+   0.0333,
+   0.9338,
+   0.9233
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.078,
+  "crop": [
+   0.0,
+   0.3583,
+   1.0,
+   0.6417
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.13": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.447,
+  "crop": [
+   0.0362,
+   0.0333,
+   0.9638,
+   0.8883
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.105,
+   0.0333,
+   0.8262,
+   0.8717
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.518,
+  "crop": [
+   0.085,
+   0.0333,
+   0.905,
+   0.795
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.18": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.12,
+   0.0333,
+   0.835,
+   0.9233
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.396,
+  "crop": [
+   0.0422,
+   0.1739,
+   0.8522,
+   0.8133
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.505,
+  "crop": [
+   0.035,
+   0.0333,
+   0.935,
+   0.8283
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.21": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.62,
+  "crop": [
+   0.0138,
+   0.0333,
+   0.9862,
+   0.8117
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.437,
+  "crop": [
+   0.0575,
+   0.27,
+   0.885,
+   0.3433
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.5": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.624,
+  "crop": [
+   0.0075,
+   0.0983,
+   0.9925,
+   0.815
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.1162,
+   0.0333,
+   0.7675,
+   0.9283
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.0288,
+   0.035,
+   0.8838,
+   0.9267
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0825,
+   0.035,
+   0.8725,
+   0.925
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.339,
+  "crop": [
+   0.0488,
+   0.0333,
+   0.9275,
+   0.9233
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.0288,
+   0.035,
+   0.7638,
+   0.8917
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.energy.renewable-and-not.L3/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.374,
+  "crop": [
+   0.0403,
+   0.0,
+   0.9597,
+   0.9309
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.208,
+  "crop": [
+   0.0,
+   0.0179,
+   0.8906,
+   0.9821
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.267,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.8538,
+   0.8983
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.0588,
+   0.0783,
+   0.8825,
+   0.9167
+  ]
  },
  "story.3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.energy.renewable-and-not.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.energy.renewable-and-not.L3/summary.webp",
-  "credit": "Amcyrus2012 · CC BY 4.0 · Wikimedia Commons"
+  "credit": "Amcyrus2012 · CC BY 4.0 · Wikimedia Commons",
+  "ar": 1.36,
+  "crop": [
+   0.15,
+   0.0616,
+   0.85,
+   0.9384
+  ]
  },
  "term.0": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.41,
+  "crop": [
+   0.0,
+   0.0,
+   0.9309,
+   0.8798
+  ]
  },
  "term.1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.241,
+  "crop": [
+   0.1713,
+   0.1133,
+   0.5988,
+   0.6433
+  ]
  },
  "term.10": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.2412,
+   0.1133,
+   0.5162,
+   0.6167
+  ]
  },
  "term.11": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.315,
+  "crop": [
+   0.145,
+   0.41,
+   0.6975,
+   0.4017
+  ]
  },
  "term.12": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.1075,
+   0.1133,
+   0.785,
+   0.78
+  ]
  },
  "term.14": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.885,
+   0.7133
+  ]
  },
  "term.15": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.207,
+  "crop": [
+   0.14,
+   0.035,
+   0.7588,
+   0.8383
+  ]
  },
  "term.18": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.036,
+  "crop": [
+   0.1388,
+   0.0333,
+   0.7163,
+   0.9217
+  ]
  },
  "term.19": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.07,
+   0.11,
+   0.8225,
+   0.845
+  ]
  },
  "term.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.841,
+  "crop": [
+   0.2575,
+   0.1133,
+   0.4838,
+   0.7667
+  ]
  },
  "term.20": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.032,
+  "crop": [
+   0.1,
+   0.0833,
+   0.68,
+   0.8783
+  ]
  },
  "term.21": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.826,
+  "crop": [
+   0.26,
+   0.0817,
+   0.48,
+   0.775
+  ]
  },
  "term.22": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0825,
+   0.0283,
+   0.8738,
+   0.9333
+  ]
  },
  "term.23": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.321,
+  "crop": [
+   0.1075,
+   0.1133,
+   0.735,
+   0.7417
+  ]
  },
  "term.24": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.25": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.25.webp",
-  "credit": "OpenStax, University Physics Volume 1 (2016), CC BY 4.0, Figure 10.10"
+  "credit": "OpenStax, University Physics Volume 1 (2016), CC BY 4.0, Figure 10.10",
+  "ar": 0.791
  },
  "term.26": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.17,
+   0.1133,
+   0.675,
+   0.6933
+  ]
  },
  "term.27": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.36,
+  "crop": [
+   0.0,
+   0.1433,
+   0.8738,
+   0.8567
+  ]
  },
  "term.29": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.137,
+  "crop": [
+   0.0,
+   0.575,
+   1.0,
+   0.425
+  ]
  },
  "term.3": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.051,
+  "crop": [
+   0.0,
+   0.0467,
+   1.0,
+   0.65
+  ]
  },
  "term.30": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.31": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.576,
+  "crop": [
+   0.3375,
+   0.1767,
+   0.325,
+   0.7517
+  ]
  },
  "term.32": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.579,
+  "crop": [
+   0.0,
+   0.156,
+   1.0,
+   0.844
+  ]
  },
  "term.33": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.69,
+  "crop": [
+   0.0712,
+   0.1133,
+   0.8575,
+   0.425
+  ]
  },
  "term.35": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.378,
+  "crop": [
+   0.2112,
+   0.1133,
+   0.725,
+   0.7017
+  ]
  },
  "term.36": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.17,
+   0.115,
+   0.7912,
+   0.7
+  ]
  },
  "term.37": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.38": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.39": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.40": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.41": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.285,
+  "crop": [
+   0.02,
+   0.035,
+   0.925,
+   0.96
+  ]
  },
  "term.42": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.686,
+  "crop": [
+   0.1075,
+   0.165,
+   0.86,
+   0.68
+  ]
  },
  "term.43": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.44": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.8417
+  ]
  },
  "term.45": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.905,
+  "crop": [
+   0.1125,
+   0.2617,
+   0.7762,
+   0.5433
+  ]
  },
  "term.46": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.807,
+  "crop": [
+   0.285,
+   0.115,
+   0.4288,
+   0.7083
+  ]
  },
  "term.47": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.48": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.17,
+   0.1133,
+   0.66,
+   0.7933
+  ]
  },
  "term.49": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0325,
+   0.035,
+   0.925,
+   0.82
+  ]
  },
  "term.5": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.6": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.076,
+  "crop": [
+   0.1325,
+   0.035,
+   0.7475,
+   0.9267
+  ]
  },
  "term.9": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.145,
+   0.46,
+   0.7062,
+   0.4283
+  ]
  }
 }

@@ -1,374 +1,827 @@
 {
  "expl.0": {
   "src": "media/img/sci.india.national-identity.L5/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.india.national-identity.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.061,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.765,
+   0.9617
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.india.national-identity.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.india.national-identity.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.94,
+   0.7783
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.india.national-identity.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.91
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.india.national-identity.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.216,
+  "crop": [
+   0.0338,
+   0.035,
+   0.9612,
+   0.5783
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.india.national-identity.L5/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.15": {
   "src": "media/img/sci.india.national-identity.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.114,
+  "crop": [
+   0.02,
+   0.1767,
+   0.9725,
+   0.6133
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.india.national-identity.L5/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.india.national-identity.L5/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.india.national-identity.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.india.national-identity.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.364,
+  "crop": [
+   0.0538,
+   0.2267,
+   0.8925,
+   0.5033
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.india.national-identity.L5/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.india.national-identity.L5/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.4": {
   "src": "media/img/sci.india.national-identity.L5/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.5": {
   "src": "media/img/sci.india.national-identity.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.316,
+  "crop": [
+   0.02,
+   0.0333,
+   0.935,
+   0.5383
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.india.national-identity.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.91,
+   0.9033
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.india.national-identity.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.05,
+   0.0333,
+   0.79,
+   0.9267
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.india.national-identity.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.411,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.91,
+   0.86
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.india.national-identity.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.india.national-identity.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.328,
+  "crop": [
+   0.0388,
+   0.0333,
+   0.8762,
+   0.88
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.india.national-identity.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.709,
+  "crop": [
+   0.0,
+   0.22,
+   1.0,
+   0.78
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.india.national-identity.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.india.national-identity.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.india.national-identity.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.0388,
+   0.035,
+   0.8775,
+   0.9117
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.india.national-identity.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.79,
+  "crop": [
+   0.0,
+   0.255,
+   1.0,
+   0.745
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.india.national-identity.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "intro": {
   "src": "media/img/sci.india.national-identity.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.india.national-identity.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a2.1": {
   "src": "media/img/sci.india.national-identity.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.india.national-identity.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.india.national-identity.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.india.national-identity.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.0,
+   0.0,
+   0.9425,
+   0.8567
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.india.national-identity.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.1": {
   "src": "media/img/sci.india.national-identity.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.732,
+  "crop": [
+   0.295,
+   0.0767,
+   0.41,
+   0.7467
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.india.national-identity.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.india.national-identity.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.0,
+   0.1017,
+   1.0,
+   0.8983
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.india.national-identity.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238
  },
  "setup.e1.2": {
   "src": "media/img/sci.india.national-identity.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.india.national-identity.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.india.national-identity.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.706,
+  "crop": [
+   0.0,
+   0.2183,
+   1.0,
+   0.7817
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.india.national-identity.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.india.national-identity.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.78
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.india.national-identity.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.india.national-identity.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.78
+  ]
  },
  "spot.1": {
   "src": "media/img/sci.india.national-identity.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.767,
+  "crop": [
+   0.0825,
+   0.26,
+   0.835,
+   0.63
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.india.national-identity.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.31,
+   1.0,
+   0.69
+  ]
  },
  "story.0": {
   "src": "media/img/sci.india.national-identity.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.india.national-identity.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.india.national-identity.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.india.national-identity.L5/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.964,
+  "crop": [
+   0.17,
+   0.0433,
+   0.66,
+   0.9133
+  ]
  },
  "summary": {
   "src": "media/img/sci.india.national-identity.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.india.national-identity.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.458,
+  "crop": [
+   0.0,
+   0.0,
+   0.9347,
+   0.8542
+  ]
  },
  "term.1": {
   "src": "media/img/sci.india.national-identity.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.803,
+  "crop": [
+   0.205,
+   0.02,
+   0.59,
+   0.98
+  ]
  },
  "term.10": {
   "src": "media/img/sci.india.national-identity.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.959,
+  "crop": [
+   0.2075,
+   0.0933,
+   0.585,
+   0.8133
+  ]
  },
  "term.11": {
   "src": "media/img/sci.india.national-identity.L5/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.india.national-identity.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.899,
+  "crop": [
+   0.2,
+   0.0333,
+   0.6038,
+   0.895
+  ]
  },
  "term.13": {
   "src": "media/img/sci.india.national-identity.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.905,
+  "crop": [
+   0.0,
+   0.3,
+   1.0,
+   0.7
+  ]
  },
  "term.14": {
   "src": "media/img/sci.india.national-identity.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.214,
+  "crop": [
+   0.0038,
+   0.0588,
+   0.8503,
+   0.9335
+  ]
  },
  "term.15": {
   "src": "media/img/sci.india.national-identity.L5/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 0.811,
+  "crop": [
+   0.2131,
+   0.0512,
+   0.5777,
+   0.9488
+  ]
  },
  "term.17": {
   "src": "media/img/sci.india.national-identity.L5/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.18": {
   "src": "media/img/sci.india.national-identity.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.962,
+  "crop": [
+   0.1825,
+   0.06,
+   0.635,
+   0.88
+  ]
  },
  "term.19": {
   "src": "media/img/sci.india.national-identity.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.0975,
+   0.035,
+   0.7075,
+   0.935
+  ]
  },
  "term.2": {
   "src": "media/img/sci.india.national-identity.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.135,
+   0.0333,
+   0.6988,
+   0.9283
+  ]
  },
  "term.20": {
   "src": "media/img/sci.india.national-identity.L5/term.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.21": {
   "src": "media/img/sci.india.national-identity.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.915,
+  "crop": [
+   0.1075,
+   0.2267,
+   0.785,
+   0.5467
+  ]
  },
  "term.22": {
   "src": "media/img/sci.india.national-identity.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.908,
+  "crop": [
+   0.16,
+   0.0333,
+   0.6325,
+   0.9283
+  ]
  },
  "term.23": {
   "src": "media/img/sci.india.national-identity.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.1075,
+   0.16,
+   0.785,
+   0.6717
+  ]
  },
  "term.25": {
   "src": "media/img/sci.india.national-identity.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.854,
+  "crop": [
+   0.2075,
+   0.0433,
+   0.585,
+   0.9133
+  ]
  },
  "term.26": {
   "src": "media/img/sci.india.national-identity.L5/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.27": {
   "src": "media/img/sci.india.national-identity.L5/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.28": {
   "src": "media/img/sci.india.national-identity.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "term.29": {
   "src": "media/img/sci.india.national-identity.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.30": {
   "src": "media/img/sci.india.national-identity.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.0512,
+   0.0,
+   0.8975,
+   1.0
+  ]
  },
  "term.31": {
   "src": "media/img/sci.india.national-identity.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.0512,
+   0.0,
+   0.8975,
+   1.0
+  ]
  },
  "term.32": {
   "src": "media/img/sci.india.national-identity.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.945,
+  "crop": [
+   0.1275,
+   0.21,
+   0.8025,
+   0.55
+  ]
  },
  "term.33": {
   "src": "media/img/sci.india.national-identity.L5/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.34": {
   "src": "media/img/sci.india.national-identity.L5/term.34.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.35": {
   "src": "media/img/sci.india.national-identity.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.885,
+   0.7133
+  ]
  },
  "term.36": {
   "src": "media/img/sci.india.national-identity.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.856,
+  "crop": [
+   0.055,
+   0.2517,
+   0.9012,
+   0.3117
+  ]
  },
  "term.37": {
   "src": "media/img/sci.india.national-identity.L5/term.37.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.38": {
   "src": "media/img/sci.india.national-identity.L5/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.39": {
   "src": "media/img/sci.india.national-identity.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.india.national-identity.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.647,
+  "crop": [
+   0.0825,
+   0.2267,
+   0.84,
+   0.68
+  ]
  },
  "term.40": {
   "src": "media/img/sci.india.national-identity.L5/term.40.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.41": {
   "src": "media/img/sci.india.national-identity.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.621,
+  "crop": [
+   0.295,
+   0.0933,
+   0.41,
+   0.88
+  ]
  },
  "term.42": {
   "src": "media/img/sci.india.national-identity.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.678,
+  "crop": [
+   0.07,
+   0.0767,
+   0.86,
+   0.6833
+  ]
  },
  "term.43": {
   "src": "media/img/sci.india.national-identity.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.216,
+  "crop": [
+   0.1512,
+   0.315,
+   0.7075,
+   0.2933
+  ]
  },
  "term.5": {
   "src": "media/img/sci.india.national-identity.L5/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.417,
+  "crop": [
+   0.0,
+   0.0,
+   0.9136,
+   0.8593
+  ]
  },
  "term.6": {
   "src": "media/img/sci.india.national-identity.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.2767,
+   1.0,
+   0.7233
+  ]
  },
  "term.7": {
   "src": "media/img/sci.india.national-identity.L5/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.india.national-identity.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.039,
+  "crop": [
+   0.17,
+   0.0767,
+   0.66,
+   0.8467
+  ]
  },
  "term.9": {
   "src": "media/img/sci.india.national-identity.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

@@ -1,186 +1,328 @@
 {
  "expl.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.0,
+   0.1032,
+   1.0,
+   0.8968
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.559,
+  "crop": [
+   0.0,
+   0.1464,
+   1.0,
+   0.8536
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.572,
+  "crop": [
+   0.0,
+   0.1531,
+   1.0,
+   0.8469
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/expl.3.webp",
-  "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+  "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+  "ar": 1.006
  },
  "flow.a1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.e1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.g1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.p1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.0238,
+   0.12,
+   0.785,
+   0.71
+  ]
  },
  "intro": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "roots.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.467,
+  "crop": [
+   0.0,
+   0.0,
+   0.9942,
+   0.9028
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0,
+   0.1225,
+   1.0,
+   0.8775
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.607,
+  "crop": [
+   0.015,
+   0.2812,
+   0.97,
+   0.6038
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.074,
+  "crop": [
+   0.0475,
+   0.1575,
+   0.905,
+   0.8425
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.73,
+  "crop": [
+   0.065,
+   0.0,
+   0.73,
+   1.0
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.99,
+  "crop": [
+   0.1575,
+   0.1025,
+   0.7725,
+   0.78
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.0562,
+   0.0488,
+   0.9075,
+   0.9325
+  ]
  },
  "story.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "summary": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.449,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.69
+  ]
  },
  "term.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0275,
+   0.11,
+   0.945,
+   0.77
+  ]
  },
  "term.2": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0388,
+   0.2438,
+   0.9112,
+   0.7562
+  ]
  },
  "term.4": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.4.webp",
-  "credit": "Government of Odisha, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Government of Odisha, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.778
  },
  "term.5": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.1538,
+   1.0,
+   0.8462
+  ]
  },
  "term.7": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

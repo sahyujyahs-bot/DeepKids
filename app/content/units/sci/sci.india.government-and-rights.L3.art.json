@@ -1,326 +1,617 @@
 {
  "expl.0": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.518,
+  "crop": [
+   0.0,
+   0.3412,
+   1.0,
+   0.6587
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.1.webp",
-  "credit": "Sohel Patel, CC0, via Wikimedia Commons"
+  "credit": "Sohel Patel, CC0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "expl.10": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.11": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.14": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.2.webp",
-  "credit": "McKay Savage from London, UK, CC BY 2.0, via Wikimedia Commons"
+  "credit": "McKay Savage from London, UK, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "expl.3": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.3.webp",
-  "credit": "SuSanA Secretariat, CC BY 2.0, via Wikimedia Commons"
+  "credit": "SuSanA Secretariat, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "expl.4": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.991,
+  "crop": [
+   0.0638,
+   0.055,
+   0.9362,
+   0.945
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25
  },
  "expl.7": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.291,
+  "crop": [
+   0.0675,
+   0.094,
+   0.8925,
+   0.812
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.09,
+   0.2072,
+   0.8188,
+   0.7138
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.873,
+  "crop": [
+   0.045,
+   0.11,
+   0.885,
+   0.63
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0,
+   0.23,
+   1.0,
+   0.77
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.047,
+  "crop": [
+   0.0775,
+   0.1013,
+   0.8375,
+   0.8
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0,
+   0.1462,
+   1.0,
+   0.8538
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c2": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.065,
+   0.1662,
+   0.9162,
+   0.7012
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.849,
+  "crop": [
+   0.1675,
+   0.085,
+   0.6912,
+   0.8138
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.1562,
+   0.165,
+   0.78,
+   0.6312
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.india.government-and-rights.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.0462,
+   0.0825,
+   0.9262,
+   0.795
+  ]
  },
  "intro": {
   "src": "media/img/sci.india.government-and-rights.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.india.government-and-rights.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a1.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a2.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a2.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a3.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a3.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a4.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a4.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a5.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a5.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.c1.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.95,
+  "crop": [
+   0.0475,
+   0.0475,
+   0.905,
+   0.9525
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.907,
+  "crop": [
+   0.065,
+   0.0262,
+   0.88,
+   0.97
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.0462,
+   0.1138,
+   0.9075,
+   0.7837
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.956,
+  "crop": [
+   0.185,
+   0.0925,
+   0.815,
+   0.8525
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.065,
+   0.1562,
+   0.895,
+   0.8112
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.0175,
+   0.055,
+   0.965,
+   0.89
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.1062,
+   0.1088,
+   0.7887,
+   0.6912
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.0175,
+   0.1475,
+   0.95,
+   0.765
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.2": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.1857,
+   1.0,
+   0.8143
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.97,
+  "crop": [
+   0.0,
+   0.2383,
+   1.0,
+   0.7617
+  ]
  },
  "setup.g2.2": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.2": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.india.government-and-rights.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.india.government-and-rights.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.india.government-and-rights.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.india.government-and-rights.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.india.government-and-rights.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.india.government-and-rights.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.india.government-and-rights.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.india.government-and-rights.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.688,
+  "crop": [
+   0.0,
+   0.4075,
+   1.0,
+   0.5925
+  ]
  },
  "term.10": {
   "src": "media/img/sci.india.government-and-rights.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.11": {
   "src": "media/img/sci.india.government-and-rights.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.278,
+  "crop": [
+   0.055,
+   0.2037,
+   0.89,
+   0.6962
+  ]
  },
  "term.12": {
   "src": "media/img/sci.india.government-and-rights.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.971,
+  "crop": [
+   0.11,
+   0.0738,
+   0.8475,
+   0.8725
+  ]
  },
  "term.13": {
   "src": "media/img/sci.india.government-and-rights.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.14": {
   "src": "media/img/sci.india.government-and-rights.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.0188,
+   0.2588,
+   0.9625,
+   0.7012
+  ]
  },
  "term.15": {
   "src": "media/img/sci.india.government-and-rights.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.india.government-and-rights.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.818,
+  "crop": [
+   0.0,
+   0.45,
+   1.0,
+   0.55
+  ]
  },
  "term.17": {
   "src": "media/img/sci.india.government-and-rights.L3/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.18": {
   "src": "media/img/sci.india.government-and-rights.L3/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.4,
+  "crop": [
+   0.0,
+   0.0793,
+   0.9674,
+   0.9207
+  ]
  },
  "term.2": {
   "src": "media/img/sci.india.government-and-rights.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0925,
+   0.2125,
+   0.815,
+   0.73
+  ]
  },
  "term.20": {
   "src": "media/img/sci.india.government-and-rights.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.india.government-and-rights.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.0,
+   0.35,
+   1.0,
+   0.65
+  ]
  },
  "term.4": {
   "src": "media/img/sci.india.government-and-rights.L3/term.4.webp",
-  "credit": "Windrain, CC0, via Wikimedia Commons"
+  "credit": "Windrain, CC0, via Wikimedia Commons",
+  "ar": 2.319
  },
  "term.5": {
   "src": "media/img/sci.india.government-and-rights.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.india.government-and-rights.L3/term.6.webp",
-  "credit": "Monito - Money Transfer Comparison, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Monito - Money Transfer Comparison, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "term.7": {
   "src": "media/img/sci.india.government-and-rights.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.0,
+   0.28,
+   1.0,
+   0.72
+  ]
  },
  "term.8": {
   "src": "media/img/sci.india.government-and-rights.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.668,
+  "crop": [
+   0.2088,
+   0.025,
+   0.6262,
+   0.9375
+  ]
  },
  "term.9": {
   "src": "media/img/sci.india.government-and-rights.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0,
+   0.2888,
+   1.0,
+   0.7113
+  ]
  }
 }

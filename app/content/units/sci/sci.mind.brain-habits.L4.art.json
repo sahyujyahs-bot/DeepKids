@@ -1,290 +1,632 @@
 {
  "expl.0": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9667
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7325,
+   0.895
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.14": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.16": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.9617
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.366,
+  "crop": [
+   0.0325,
+   0.035,
+   0.9238,
+   0.9017
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.052,
+  "crop": [
+   0.1338,
+   0.0333,
+   0.7325,
+   0.9283
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.756,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.71
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.78,
+  "crop": [
+   0.02,
+   0.0333,
+   0.9725,
+   0.7283
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.492,
+  "crop": [
+   0.0,
+   0.0333,
+   0.9925,
+   0.8867
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.mind.brain-habits.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.mind.brain-habits.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.mind.brain-habits.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.mind.brain-habits.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.945
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.566,
+  "crop": [
+   0.0312,
+   0.035,
+   0.8925,
+   0.76
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.mind.brain-habits.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.409,
+  "crop": [
+   0.0288,
+   0.0,
+   0.9712,
+   0.9182
+  ]
  },
  "story.2": {
   "src": "media/img/sci.mind.brain-habits.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.9067
+  ]
  },
  "summary": {
   "src": "media/img/sci.mind.brain-habits.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.mind.brain-habits.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.mind.brain-habits.L4/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.mind.brain-habits.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.0738,
+   0.0333,
+   0.6812,
+   0.8717
+  ]
  },
  "term.11": {
   "src": "media/img/sci.mind.brain-habits.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.mind.brain-habits.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.732,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.8725,
+   0.6717
+  ]
  },
  "term.13": {
   "src": "media/img/sci.mind.brain-habits.L4/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.mind.brain-habits.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.081,
+  "crop": [
+   0.1438,
+   0.035,
+   0.7175,
+   0.885
+  ]
  },
  "term.15": {
   "src": "media/img/sci.mind.brain-habits.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.mind.brain-habits.L4/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.mind.brain-habits.L4/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.18": {
   "src": "media/img/sci.mind.brain-habits.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.2188,
+   0.0333,
+   0.6012,
+   0.895
+  ]
  },
  "term.19": {
   "src": "media/img/sci.mind.brain-habits.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.104,
+  "crop": [
+   0.1825,
+   0.0333,
+   0.635,
+   0.7667
+  ]
  },
  "term.2": {
   "src": "media/img/sci.mind.brain-habits.L4/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.20": {
   "src": "media/img/sci.mind.brain-habits.L4/term.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.317,
+  "crop": [
+   0.0883,
+   0.0793,
+   0.9098,
+   0.9207
+  ]
  },
  "term.21": {
   "src": "media/img/sci.mind.brain-habits.L4/term.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.475,
+  "crop": [
+   0.0,
+   0.0486,
+   0.9482,
+   0.8568
+  ]
  },
  "term.22": {
   "src": "media/img/sci.mind.brain-habits.L4/term.22.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.424,
+  "crop": [
+   0.0,
+   0.0946,
+   0.9674,
+   0.9054
+  ]
  },
  "term.23": {
   "src": "media/img/sci.mind.brain-habits.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.1438,
+   0.035,
+   0.7,
+   0.8817
+  ]
  },
  "term.24": {
   "src": "media/img/sci.mind.brain-habits.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.1812,
+   0.0333,
+   0.6375,
+   0.8283
+  ]
  },
  "term.25": {
   "src": "media/img/sci.mind.brain-habits.L4/term.25.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.379,
+  "crop": [
+   0.0499,
+   0.0563,
+   0.9501,
+   0.9182
+  ]
  },
  "term.26": {
   "src": "media/img/sci.mind.brain-habits.L4/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.341,
+  "crop": [
+   0.0557,
+   0.0665,
+   0.8906,
+   0.8849
+  ]
  },
  "term.27": {
   "src": "media/img/sci.mind.brain-habits.L4/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.035,
+  "crop": [
+   0.0422,
+   0.0256,
+   0.7332,
+   0.9437
+  ]
  },
  "term.28": {
   "src": "media/img/sci.mind.brain-habits.L4/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.42,
+  "crop": [
+   0.0,
+   0.0767,
+   0.9482,
+   0.89
+  ]
  },
  "term.29": {
   "src": "media/img/sci.mind.brain-habits.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0,
+   0.035,
+   1.0,
+   0.8933
+  ]
  },
  "term.3": {
   "src": "media/img/sci.mind.brain-habits.L4/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.30": {
   "src": "media/img/sci.mind.brain-habits.L4/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.mind.brain-habits.L4/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.266,
+  "crop": [
+   0.096,
+   0.0,
+   0.904,
+   0.9514
+  ]
  },
  "term.32": {
   "src": "media/img/sci.mind.brain-habits.L4/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.08,
+  "crop": [
+   0.1017,
+   0.0,
+   0.8042,
+   0.9923
+  ]
  },
  "term.33": {
   "src": "media/img/sci.mind.brain-habits.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.6388,
+   0.8583
+  ]
  },
  "term.34": {
   "src": "media/img/sci.mind.brain-habits.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.mind.brain-habits.L4/term.35.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.36": {
   "src": "media/img/sci.mind.brain-habits.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.844,
+  "crop": [
+   0.2,
+   0.0333,
+   0.595,
+   0.94
+  ]
  },
  "term.4": {
   "src": "media/img/sci.mind.brain-habits.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9925,
+   0.8633
+  ]
  },
  "term.5": {
   "src": "media/img/sci.mind.brain-habits.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.1562,
+   0.0333,
+   0.6875,
+   0.8667
+  ]
  },
  "term.6": {
   "src": "media/img/sci.mind.brain-habits.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.541,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.8612,
+   0.745
+  ]
  },
  "term.8": {
   "src": "media/img/sci.mind.brain-habits.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.087,
+  "crop": [
+   0.1338,
+   0.0333,
+   0.7325,
+   0.8983
+  ]
  },
  "term.9": {
   "src": "media/img/sci.mind.brain-habits.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.8617
+  ]
  }
 }

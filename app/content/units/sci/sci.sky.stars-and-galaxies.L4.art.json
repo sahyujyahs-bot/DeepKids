@@ -1,358 +1,639 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.535,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9862,
+   0.8567
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.312,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9088,
+   0.9233
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.14": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.015,
+   0.0333,
+   0.965,
+   0.8917
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.095,
+   0.0333,
+   0.8712,
+   0.8617
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.20": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0075,
+   0.035,
+   0.91,
+   0.8933
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.6": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.1525,
+   0.0333,
+   0.7638,
+   0.9233
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.0562,
+   0.035,
+   0.925,
+   0.9433
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.0012,
+   0.0333,
+   0.9038,
+   0.945
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0362,
+   0.1033,
+   0.86,
+   0.84
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "roots.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.656,
+  "crop": [
+   0.2638,
+   0.0317,
+   0.4738,
+   0.9633
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.668,
+  "crop": [
+   0.075,
+   0.0467,
+   0.8862,
+   0.7083
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.12,
+   0.08,
+   0.76,
+   0.8817
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.459,
+  "crop": [
+   0.0825,
+   0.165,
+   0.835,
+   0.7633
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.3": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.372,
+  "crop": [
+   0.0,
+   0.0,
+   0.9424,
+   0.9156
+  ]
  },
  "story.2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/summary.webp",
-  "credit": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarte… · Public domain · Wikimedia Commons"
+  "credit": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarte… · Public domain · Wikimedia Commons",
+  "ar": 1.211
  },
  "term.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.22,
+   0.1633,
+   0.56,
+   0.8333
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.1013,
+   0.0383,
+   0.84,
+   0.9617
+  ]
  },
  "term.12": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.08,
+   0.0417,
+   0.8262,
+   0.935
+  ]
  },
  "term.13": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.897,
+  "crop": [
+   0.195,
+   0.0933,
+   0.61,
+   0.9067
+  ]
  },
  "term.15": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.15.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.087
  },
  "term.16": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.18.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.23.webp",
-  "credit": "NASA/JPL/Space Science Institute, public domain"
+  "credit": "NASA/JPL/Space Science Institute, public domain",
+  "ar": 1.229
  },
  "term.24": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.868,
+  "crop": [
+   0.195,
+   0.0633,
+   0.61,
+   0.9367
+  ]
  },
  "term.26": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.26.webp",
-  "credit": "NASA/JPL/California Institute of Technology, public domain"
+  "credit": "NASA/JPL/California Institute of Technology, public domain",
+  "ar": 1.0
  },
  "term.27": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.27.webp",
-  "credit": "P. Horálek/ESO, CC BY 4.0, via Wikimedia Commons"
+  "credit": "P. Horálek/ESO, CC BY 4.0, via Wikimedia Commons",
+  "ar": 2.273
  },
  "term.28": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.1075,
+   0.0533,
+   0.8725,
+   0.835
+  ]
  },
  "term.32": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.33": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.37.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "term.38": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.39": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.40": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.41": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.647,
+  "crop": [
+   0.0825,
+   0.275,
+   0.84,
+   0.68
+  ]
  },
  "term.42": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0075,
+   0.115,
+   0.9925,
+   0.8733
+  ]
  },
  "term.43": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.43.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.44": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.45": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0825,
+   0.1033,
+   0.8288,
+   0.8817
+  ]
  },
  "term.7": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.112,
+  "crop": [
+   0.2325,
+   0.1433,
+   0.6838,
+   0.82
+  ]
  },
  "term.8": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.344,
+  "crop": [
+   0.0441,
+   0.0793,
+   0.929,
+   0.9207
+  ]
  },
  "term.9": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

@@ -1,230 +1,461 @@
 {
  "expl.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.065,
+   0.0532,
+   0.87,
+   0.8935
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0075,
+   0.0649,
+   0.985,
+   0.8702
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0062,
+   0.0649,
+   0.9862,
+   0.8702
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.4": {
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.0649,
+   1.0,
+   0.8719
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.5.webp",
-  "credit": "avocat, CC BY, via iNaturalist"
+  "credit": "avocat, CC BY, via iNaturalist",
+  "ar": 1.22
  },
  "flow.a1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.638,
+  "crop": [
+   0.0838,
+   0.28,
+   0.8738,
+   0.4417
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.a2.webp",
-  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist",
+  "ar": 1.22
  },
  "flow.a3": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.a3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.323,
+  "crop": [
+   0.0,
+   0.0,
+   0.9443,
+   0.9514
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.219,
+  "crop": [
+   0.1388,
+   0.28,
+   0.735,
+   0.4417
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.354,
+  "crop": [
+   0.035,
+   0.0467,
+   0.9225,
+   0.9083
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.53,
+  "crop": [
+   0.0,
+   0.1298,
+   1.0,
+   0.8702
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.e2.webp",
-  "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "flow.old1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.old1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.p1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.717,
+  "crop": [
+   0.0575,
+   0.28,
+   0.9,
+   0.4417
+  ]
  },
  "intro": {
   "src": "media/img/sci.what-is-real.consciousness.L2/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.0,
+   0.2075,
+   1.0,
+   0.7925
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.072,
+  "crop": [
+   0.015,
+   0.0588,
+   0.97,
+   0.905
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.0,
+   0.2075,
+   1.0,
+   0.7925
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0,
+   0.1662,
+   1.0,
+   0.8338
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.02,
+  "crop": [
+   0.0213,
+   0.0612,
+   0.9575,
+   0.9388
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.825
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.96,
+  "crop": [
+   0.0462,
+   0.0238,
+   0.9075,
+   0.945
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.0262,
+   0.125,
+   0.9588,
+   0.8025
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.135,
+   1.0,
+   0.865
+  ]
  },
  "setup.old1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.old1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.old1.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.old1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.273,
+  "crop": [
+   0.0,
+   0.0486,
+   0.904,
+   0.9463
+  ]
  },
  "setup.old1.2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.old1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.p1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.157,
+  "crop": [
+   0.06,
+   0.021,
+   0.7,
+   0.8476
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.049,
+  "crop": [
+   0.1675,
+   0.0228,
+   0.665,
+   0.8879
+  ]
  },
  "story.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/story.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "story.2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.what-is-real.consciousness.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.what-is-real.consciousness.L2/story.4.webp",
-  "credit": "R K, CC BY, via iNaturalist"
+  "credit": "R K, CC BY, via iNaturalist",
+  "ar": 0.562
  },
  "story.5": {
   "src": "media/img/sci.what-is-real.consciousness.L2/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.what-is-real.consciousness.L2/summary.webp",
-  "credit": "Robert Fludd · Public domain · Wikimedia Commons"
+  "credit": "Robert Fludd · Public domain · Wikimedia Commons",
+  "ar": 0.688
  },
  "term.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.0.webp",
-  "credit": "Vaishnav K V, CC BY, via iNaturalist"
+  "credit": "Vaishnav K V, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.0,
+   0.1362,
+   1.0,
+   0.8638
+  ]
  },
  "term.3": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.075,
+   0.1488,
+   0.8412,
+   0.7762
+  ]
  },
  "term.4": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0975,
+   0.175,
+   0.7762,
+   0.6375
+  ]
  },
  "term.5": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.0612,
+   0.0462,
+   0.8775,
+   0.8475
+  ]
  },
  "term.6": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0188,
+   0.1662,
+   0.9625,
+   0.7788
+  ]
  },
  "term.7": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.8": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.303,
+  "crop": [
+   0.0845,
+   0.0,
+   0.9155,
+   0.9361
+  ]
  }
 }

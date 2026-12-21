@@ -1,186 +1,400 @@
 {
  "expl.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.372,
+  "crop": [
+   0.0,
+   0.215,
+   1.0,
+   0.7288
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.368,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.7312
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/expl.3.webp",
-  "credit": "葉子, CC0, via iNaturalist"
+  "credit": "葉子, CC0, via iNaturalist",
+  "ar": 0.75
  },
  "flow.a1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.064,
+  "crop": [
+   0.0462,
+   0.0838,
+   0.935,
+   0.8788
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.0825,
+   0.26,
+   0.8388,
+   0.6138
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.065,
+   0.0638,
+   0.935,
+   0.8625
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.395,
+   1.0,
+   0.605
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.e1.webp",
-  "credit": "JohnLEE Brothers, CC0, via Wikimedia Commons"
+  "credit": "JohnLEE Brothers, CC0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "flow.g1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.16,
+  "crop": [
+   0.0462,
+   0.04,
+   0.9175,
+   0.7912
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.p1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "intro": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.223,
+  "crop": [
+   0.0595,
+   0.0256,
+   0.8733,
+   0.9514
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.07,
+   0.0464,
+   0.8725,
+   0.9054
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.416,
+  "crop": [
+   0.0575,
+   0.0018,
+   0.8725,
+   0.8804
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.712,
+  "crop": [
+   0.0325,
+   0.175,
+   0.935,
+   0.7804
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.485,
+  "crop": [
+   0.21,
+   0.0804,
+   0.7462,
+   0.7179
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.508,
+  "crop": [
+   0.0325,
+   0.0696,
+   0.935,
+   0.8857
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.602,
+  "crop": [
+   0.0325,
+   0.1214,
+   0.935,
+   0.8339
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0325,
+   0.1036,
+   0.935,
+   0.8518
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.02,
+  "crop": [
+   0.0,
+   0.4138,
+   1.0,
+   0.495
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.0,
+   0.1938,
+   1.0,
+   0.8062
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.0,
+   0.2138,
+   1.0,
+   0.7862
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.04,
+  "crop": [
+   0.05,
+   0.0825,
+   0.9,
+   0.865
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.05,
+   0.2537,
+   0.805,
+   0.685
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.0775,
+   0.1462,
+   0.9088,
+   0.7912
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.0912,
+   0.13,
+   0.8162,
+   0.73
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.232,
+  "crop": [
+   0.0912,
+   0.1925,
+   0.8162,
+   0.6625
+  ]
  },
  "story.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.081,
+  "crop": [
+   0.0838,
+   0.12,
+   0.8325,
+   0.77
+  ]
  },
  "term.1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.0738,
+   0.2138,
+   0.8638,
+   0.6338
+  ]
  },
  "term.2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.231,
+  "crop": [
+   0.0,
+   0.1875,
+   1.0,
+   0.8125
+  ]
  },
  "term.3": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0912,
+   0.0688,
+   0.8162,
+   0.62
+  ]
  },
  "term.5": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.materials.what-is-it-made-of.L1/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

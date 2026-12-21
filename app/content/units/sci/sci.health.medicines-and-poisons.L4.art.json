@@ -1,330 +1,754 @@
 {
  "expl.0": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.935,
+   0.8967
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.86,
+   0.93
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.375,
+  "crop": [
+   0.0538,
+   0.0317,
+   0.89,
+   0.8633
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.885,
+   0.9417
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0112,
+   0.0317,
+   0.9588,
+   0.9233
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.08,
+   0.0317,
+   0.8125,
+   0.9467
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.659,
+  "crop": [
+   0.0325,
+   0.1767,
+   0.935,
+   0.7517
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.16": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.11,
+  "crop": [
+   0.045,
+   0.0317,
+   0.7688,
+   0.9233
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.629,
+  "crop": [
+   0.0,
+   0.0672,
+   1.0,
+   0.8177
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.1375,
+   0.0317,
+   0.84,
+   0.9217
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.21": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0825,
+   0.0317,
+   0.9175,
+   0.9383
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.5": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.246,
+  "crop": [
+   0.0892,
+   0.025,
+   0.9108,
+   0.975
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0362,
+   0.0317,
+   0.9188,
+   0.9683
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.0825,
+   0.0317,
+   0.9175,
+   0.8967
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.234,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.8775,
+   0.9483
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.512,
+  "crop": [
+   0.0,
+   0.156,
+   0.9578,
+   0.844
+  ]
  },
  "story.2": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.526,
+  "crop": [
+   0.0038,
+   0.0537,
+   0.9962,
+   0.8696
+  ]
  },
  "summary": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.5,
+  "crop": [
+   0.0,
+   0.2174,
+   0.881,
+   0.7826
+  ]
  },
  "term.1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.145,
+   0.0317,
+   0.7188,
+   0.8233
+  ]
  },
  "term.10": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.019,
+  "crop": [
+   0.17,
+   0.0317,
+   0.66,
+   0.8633
+  ]
  },
  "term.11": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.049,
+  "crop": [
+   0.1286,
+   0.0077,
+   0.7812,
+   0.9923
+  ]
  },
  "term.13": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.422,
+  "crop": [
+   0.023,
+   0.0844,
+   0.977,
+   0.9156
+  ]
  },
  "term.15": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.93,
+  "crop": [
+   0.0975,
+   0.0317,
+   0.6675,
+   0.9567
+  ]
  },
  "term.16": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.099,
+  "crop": [
+   0.0625,
+   0.0317,
+   0.7875,
+   0.955
+  ]
  },
  "term.17": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.052,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.76,
+   0.9633
+  ]
  },
  "term.18": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.894,
+  "crop": [
+   0.1825,
+   0.0317,
+   0.635,
+   0.9467
+  ]
  },
  "term.2": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.065,
+   0.0317,
+   0.87,
+   0.8967
+  ]
  },
  "term.20": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.072,
+  "crop": [
+   0.1325,
+   0.0317,
+   0.7475,
+   0.93
+  ]
  },
  "term.21": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.21.webp",
-  "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+  "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+  "ar": 0.8
  },
  "term.22": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0825,
+   0.0317,
+   0.8875,
+   0.9467
+  ]
  },
  "term.23": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.877,
+  "crop": [
+   0.1912,
+   0.0317,
+   0.6175,
+   0.9383
+  ]
  },
  "term.24": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.107,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.7862,
+   0.9467
+  ]
  },
  "term.26": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.659,
+  "crop": [
+   0.0,
+   0.179,
+   1.0,
+   0.8031
+  ]
  },
  "term.27": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.261,
+  "crop": [
+   0.1425,
+   0.035,
+   0.75,
+   0.7933
+  ]
  },
  "term.28": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.877,
+  "crop": [
+   0.19,
+   0.0317,
+   0.6212,
+   0.945
+  ]
  },
  "term.29": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.055,
+   0.0317,
+   0.7938,
+   0.8733
+  ]
  },
  "term.3": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.014,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.7075,
+   0.93
+  ]
  },
  "term.30": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.0825,
+   0.0317,
+   0.7725,
+   0.7967
+  ]
  },
  "term.31": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.1125,
+   0.0317,
+   0.74,
+   0.83
+  ]
  },
  "term.32": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.104,
+  "crop": [
+   0.095,
+   0.0317,
+   0.77,
+   0.93
+  ]
  },
  "term.33": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.34": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.924,
+  "crop": [
+   0.195,
+   0.0317,
+   0.61,
+   0.88
+  ]
  },
  "term.35": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.235,
+   0.0317,
+   0.6575,
+   0.9633
+  ]
  },
  "term.37": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.546,
+  "crop": [
+   0.3075,
+   0.0317,
+   0.385,
+   0.94
+  ]
  },
  "term.38": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.0788,
+   0.0317,
+   0.8425,
+   0.9483
+  ]
  },
  "term.39": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331,
+  "crop": [
+   0.0,
+   0.0317,
+   0.905,
+   0.9067
+  ]
  },
  "term.4": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.21,
+   0.0317,
+   0.755,
+   0.8967
+  ]
  },
  "term.40": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.958,
+  "crop": [
+   0.1825,
+   0.0317,
+   0.6862,
+   0.955
+  ]
  },
  "term.41": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.41.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.42": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.441,
+  "crop": [
+   0.0,
+   0.0946,
+   0.9789,
+   0.9054
+  ]
  },
  "term.5": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.1662,
+   0.0317,
+   0.6675,
+   0.93
+  ]
  },
  "term.6": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.83,
+  "crop": [
+   0.2225,
+   0.0317,
+   0.5538,
+   0.89
+  ]
  },
  "term.7": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.53,
+  "crop": [
+   0.0825,
+   0.0317,
+   0.8475,
+   0.7383
+  ]
  },
  "term.9": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.824,
+  "crop": [
+   0.2138,
+   0.0317,
+   0.5738,
+   0.9283
+  ]
  }
 }

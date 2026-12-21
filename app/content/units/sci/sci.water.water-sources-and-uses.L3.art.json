@@ -1,439 +1,782 @@
 {
  "expl.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.10": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.10.webp",
-  "credit": "NASA JPL/Caltech, public domain"
+  "credit": "NASA JPL/Caltech, public domain",
+  "ar": 0.928,
+  "crop": [
+   0.1388,
+   0.0235,
+   0.7375,
+   0.9339
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.12": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.13": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.0462,
+   0.0838,
+   0.8838,
+   0.9162
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.14.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.15": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.15.webp",
-  "credit": "NASA/JPL/Space Science Institute, public domain"
+  "credit": "NASA/JPL/Space Science Institute, public domain",
+  "ar": 1.648
  },
  "expl.16": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.015,
+  "crop": [
+   0.0225,
+   0.12,
+   0.8475,
+   0.835
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.116,
+  "crop": [
+   0.1669,
+   0.0,
+   0.8331,
+   0.9962
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.382,
+  "crop": [
+   0.01,
+   0.13,
+   0.985,
+   0.7125
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.5": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.908,
+  "crop": [
+   0.0275,
+   0.0175,
+   0.8925,
+   0.9825
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.0262,
+   0.045,
+   0.9475,
+   0.855
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a5": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a6": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.a6.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "flow.c1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.636,
+  "crop": [
+   0.0,
+   0.3888,
+   1.0,
+   0.6112
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.795,
+  "crop": [
+   0.0462,
+   0.0,
+   0.7412,
+   0.9325
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.16,
+  "crop": [
+   0.0175,
+   0.0012,
+   0.9775,
+   0.8425
+  ]
  },
  "flow.e4": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.e4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.0562,
+   0.0,
+   0.9338,
+   0.8938
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.995,
+  "crop": [
+   0.0362,
+   0.0312,
+   0.9275,
+   0.9325
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.499,
+  "crop": [
+   0.0175,
+   0.1662,
+   0.9462,
+   0.6312
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.0,
+   0.0,
+   0.9812,
+   0.8762
+  ]
  },
  "intro": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.133,
+  "crop": [
+   0.0,
+   0.1075,
+   1.0,
+   0.8825
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8612
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.0,
+   0.1112,
+   1.0,
+   0.8888
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8612
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a6.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c2.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c2.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c2.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.03,
+   0.18,
+   0.955,
+   0.8125
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.618,
+  "crop": [
+   0.305,
+   0.2275,
+   0.4562,
+   0.7388
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.939,
+  "crop": [
+   0.0575,
+   0.0,
+   0.9075,
+   0.9662
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.549,
+  "crop": [
+   0.3062,
+   0.0025,
+   0.5288,
+   0.9638
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.531,
+  "crop": [
+   0.0038,
+   0.2688,
+   0.98,
+   0.64
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.756,
+  "crop": [
+   0.0812,
+   0.0825,
+   0.65,
+   0.86
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.412,
+  "crop": [
+   0.135,
+   0.3375,
+   0.865,
+   0.6125
+  ]
  },
  "setup.e4.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.094,
+  "crop": [
+   0.0425,
+   0.0638,
+   0.9575,
+   0.875
+  ]
  },
  "setup.e4.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e4.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.e4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.0,
+   0.0475,
+   1.0,
+   0.8888
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0,
+   0.0475,
+   1.0,
+   0.8962
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.p1.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.p1.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "story.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": "media/img/sci.water.water-sources-and-uses.L3/summary.webp",
  "term.0": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.0,
+   0.155,
+   1.0,
+   0.6775
+  ]
  },
  "term.1": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.935,
+  "crop": [
+   0.13,
+   0.0,
+   0.8138,
+   0.87
+  ]
  },
  "term.10": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.11": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0,
+   0.2475,
+   1.0,
+   0.7525
+  ]
  },
  "term.13": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.13.webp",
-  "credit": "Kasyap, CC0, via Wikimedia Commons"
+  "credit": "Kasyap, CC0, via Wikimedia Commons",
+  "ar": 0.45
  },
  "term.14": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.15": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0,
+   0.2325,
+   1.0,
+   0.7675
+  ]
  },
  "term.17": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.908,
+  "crop": [
+   0.12,
+   0.08,
+   0.8175,
+   0.9
+  ]
  },
  "term.18": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.19": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.20": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0,
+   0.1662,
+   1.0,
+   0.8338
+  ]
  },
  "term.21": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.1362,
+   0.2912,
+   0.7275,
+   0.6625
+  ]
  },
  "term.22": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0,
+   0.23,
+   1.0,
+   0.77
+  ]
  },
  "term.23": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.087,
+  "crop": [
+   0.1288,
+   0.0317,
+   0.7525,
+   0.9233
+  ]
  },
  "term.3": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.8": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.9": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

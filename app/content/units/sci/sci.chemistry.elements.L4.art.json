@@ -1,302 +1,743 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.elements.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.1288,
+   0.0317,
+   0.7887,
+   0.91
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.elements.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.elements.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.095,
+   0.0333,
+   0.835,
+   0.8567
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.elements.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.489,
+  "crop": [
+   0.02,
+   0.0317,
+   0.9662,
+   0.865
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.elements.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.615,
+  "crop": [
+   0.0525,
+   0.0333,
+   0.9025,
+   0.745
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.elements.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.elements.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.0225,
+   0.0383,
+   0.9575,
+   0.8869
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.elements.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.196,
+  "crop": [
+   0.09,
+   0.0316,
+   0.8525,
+   0.9484
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.chemistry.elements.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.536,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.8117
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.elements.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.elements.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.elements.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.elements.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry.elements.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.elements.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.chemistry.elements.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.elements.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.chemistry.elements.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.0825,
+   0.0682,
+   0.8575,
+   0.9168
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.elements.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.0488,
+   0.0162,
+   0.9038,
+   0.9362
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.0162,
+   0.0162,
+   0.94,
+   0.735
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0162,
+   0.0188,
+   0.9275,
+   0.7325
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.0213,
+   0.0512,
+   0.9575,
+   0.85
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.087,
+  "crop": [
+   0.1238,
+   0.05,
+   0.8238,
+   0.7575
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.0025,
+   0.0575,
+   0.995,
+   0.8275
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.816,
+  "crop": [
+   0.1325,
+   0.0225,
+   0.7362,
+   0.9025
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.99,
+  "crop": [
+   0.0262,
+   0.0213,
+   0.895,
+   0.9038
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.077,
+  "crop": [
+   0.0262,
+   0.0213,
+   0.9738,
+   0.9038
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.98,
+  "crop": [
+   0.0,
+   0.3261,
+   1.0,
+   0.6722
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.0,
+   0.1398,
+   1.0,
+   0.8602
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.747,
+  "crop": [
+   0.0,
+   0.2113,
+   1.0,
+   0.7621
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.0438,
+   0.0838,
+   0.875,
+   0.8675
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.966,
+  "crop": [
+   0.045,
+   0.0262,
+   0.9,
+   0.9312
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.02,
+   0.0575,
+   0.9475,
+   0.9275
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.0438,
+   0.125,
+   0.915,
+   0.7538
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.927,
+  "crop": [
+   0.165,
+   0.0325,
+   0.7962,
+   0.8588
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.0788,
+   0.0438,
+   0.88,
+   0.8475
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.chemistry.elements.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.0462,
+   0.0412,
+   0.8938,
+   0.8588
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.151,
+  "crop": [
+   0.0,
+   0.1312,
+   1.0,
+   0.8688
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.81,
+  "crop": [
+   0.1438,
+   0.0375,
+   0.71,
+   0.8762
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.elements.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.704,
+  "crop": [
+   0.0775,
+   0.0,
+   0.9225,
+   0.7205
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.elements.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.122,
+  "crop": [
+   0.065,
+   0.0,
+   0.825,
+   0.9784
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.elements.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.015,
+   0.0333,
+   0.97,
+   0.8985
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.chemistry.elements.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.1362,
+   0.0,
+   0.7538,
+   0.9784
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.chemistry.elements.L4/spot.2.webp",
-  "credit": "Wilson Hui, CC BY 2.0, via Flickr"
+  "credit": "Wilson Hui, CC BY 2.0, via Flickr",
+  "ar": 1.331
  },
  "spot.5": {
   "src": "media/img/sci.chemistry.elements.L4/spot.5.webp",
-  "credit": "Includovate, CC BY 2.0, via Flickr"
+  "credit": "Includovate, CC BY 2.0, via Flickr",
+  "ar": 1.331
  },
  "story.0": {
   "src": "media/img/sci.chemistry.elements.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.elements.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.chemistry.elements.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.chemistry.elements.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.chemistry.elements.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.414,
+  "crop": [
+   0.0888,
+   0.0998,
+   0.8375,
+   0.7887
+  ]
  },
  "term.0": {
   "src": "media/img/sci.chemistry.elements.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.047,
+  "crop": [
+   0.03,
+   0.0538,
+   0.8888,
+   0.8488
+  ]
  },
  "term.1": {
   "src": "media/img/sci.chemistry.elements.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.936,
+  "crop": [
+   0.0812,
+   0.0538,
+   0.8175,
+   0.8738
+  ]
  },
  "term.10": {
   "src": "media/img/sci.chemistry.elements.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.1062,
+   0.0512,
+   0.7875,
+   0.8325
+  ]
  },
  "term.11": {
   "src": "media/img/sci.chemistry.elements.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.02,
+  "crop": [
+   0.065,
+   0.0525,
+   0.8262,
+   0.81
+  ]
  },
  "term.12": {
   "src": "media/img/sci.chemistry.elements.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0275,
+   0.0525,
+   0.9212,
+   0.7912
+  ]
  },
  "term.13": {
   "src": "media/img/sci.chemistry.elements.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.025,
+   0.0538,
+   0.9125,
+   0.7938
+  ]
  },
  "term.14": {
   "src": "media/img/sci.chemistry.elements.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.735,
+  "crop": [
+   0.0512,
+   0.105,
+   0.835,
+   0.6417
+  ]
  },
  "term.15": {
   "src": "media/img/sci.chemistry.elements.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.321,
+  "crop": [
+   0.1312,
+   0.0867,
+   0.7362,
+   0.7433
+  ]
  },
  "term.16": {
   "src": "media/img/sci.chemistry.elements.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.251,
+  "crop": [
+   0.2462,
+   0.0867,
+   0.6988,
+   0.745
+  ]
  },
  "term.17": {
   "src": "media/img/sci.chemistry.elements.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.534,
+  "crop": [
+   0.1625,
+   0.1867,
+   0.7688,
+   0.6683
+  ]
  },
  "term.18": {
   "src": "media/img/sci.chemistry.elements.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.27,
+   0.255,
+   0.46,
+   0.4283
+  ]
  },
  "term.2": {
   "src": "media/img/sci.chemistry.elements.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.06,
+  "crop": [
+   0.0325,
+   0.0525,
+   0.9275,
+   0.875
+  ]
  },
  "term.3": {
   "src": "media/img/sci.chemistry.elements.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.0375,
+   0.05,
+   0.9262,
+   0.89
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.elements.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.0375,
+   0.0525,
+   0.9288,
+   0.7775
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry.elements.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0038,
+   0.0538,
+   0.9688,
+   0.8275
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.elements.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.0812,
+   0.0538,
+   0.8762,
+   0.8275
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.elements.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.054,
+  "crop": [
+   0.1025,
+   0.0512,
+   0.8288,
+   0.7862
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.elements.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.654,
+  "crop": [
+   0.2037,
+   0.0538,
+   0.6038,
+   0.9238
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry.elements.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.086,
+  "crop": [
+   0.03,
+   0.0538,
+   0.9475,
+   0.8725
+  ]
  }
 }

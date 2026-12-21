@@ -1,366 +1,763 @@
 {
  "expl.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.0088,
+   0.1013,
+   0.9912,
+   0.7975
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.11": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.12": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0,
+   0.09,
+   1.0,
+   0.875
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0,
+   0.3425,
+   1.0,
+   0.6575
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.337,
+  "crop": [
+   0.0038,
+   0.1288,
+   0.9925,
+   0.7425
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.217,
+  "crop": [
+   0.0038,
+   0.0925,
+   0.9938,
+   0.8162
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.0012,
+   0.1288,
+   0.9962,
+   0.7425
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.9": {
   "src": "media/img/sci.basic-needs.my-house.L1/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.0012,
+   0.1013,
+   0.9962,
+   0.7975
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.basic-needs.my-house.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.346,
+  "crop": [
+   0.055,
+   0.0733,
+   0.89,
+   0.8817
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.basic-needs.my-house.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.0425,
+   0.0667,
+   0.9225,
+   0.8883
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.basic-needs.my-house.L1/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0225,
+   0.1,
+   0.9412,
+   0.825
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.basic-needs.my-house.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.399,
+  "crop": [
+   0.025,
+   0.0783,
+   0.92,
+   0.8767
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.basic-needs.my-house.L1/flow.e2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.p1": {
   "src": "media/img/sci.basic-needs.my-house.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.204,
+  "crop": [
+   0.115,
+   0.0733,
+   0.79,
+   0.875
+  ]
  },
  "intro": {
   "src": "media/img/sci.basic-needs.my-house.L1/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.0,
+   0.1112,
+   1.0,
+   0.8662
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8875
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.7325
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.895
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.441,
+  "crop": [
+   0.0,
+   0.3062,
+   1.0,
+   0.6938
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.ch1.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.0,
+   0.255,
+   1.0,
+   0.745
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.ch1.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0,
+   0.22,
+   1.0,
+   0.78
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.717,
+  "crop": [
+   0.0,
+   0.4175,
+   1.0,
+   0.5825
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.717,
+  "crop": [
+   0.0,
+   0.4175,
+   1.0,
+   0.5825
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.3325,
+   1.0,
+   0.6675
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.394,
+  "crop": [
+   0.0,
+   0.25,
+   1.0,
+   0.7175
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.0762,
+   0.1212,
+   0.8788,
+   0.7975
+  ]
  },
  "story.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.basic-needs.my-house.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.basic-needs.my-house.L1/summary.webp",
-  "credit": "The original uploader was Arpingstone at English Wikipedia. · Public domain · Wikimedia Commons"
+  "credit": "The original uploader was Arpingstone at English Wikipedia. · Public domain · Wikimedia Commons",
+  "ar": 1.399
  },
  "term.0": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.1425,
+   0.0067,
+   0.715,
+   0.7533
+  ]
  },
  "term.10": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.11": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.203,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8312
+  ]
  },
  "term.12": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.13": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0,
+   0.315,
+   1.0,
+   0.685
+  ]
  },
  "term.14": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.15": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.15.webp",
-  "credit": "Surya, CC0, via iNaturalist"
+  "credit": "Surya, CC0, via iNaturalist",
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.001,
+  "crop": [
+   0.1025,
+   0.085,
+   0.84,
+   0.8388
+  ]
  },
  "term.17": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.977,
+  "crop": [
+   0.02,
+   0.31,
+   0.96,
+   0.43
+  ]
  },
  "term.18": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.19": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "term.2": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "term.20": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.895
+  ]
  },
  "term.21": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.446,
+  "crop": [
+   0.05,
+   0.1433,
+   0.88,
+   0.8117
+  ]
  },
  "term.22": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.0,
+   0.1562,
+   1.0,
+   0.8438
+  ]
  },
  "term.23": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.458,
+  "crop": [
+   0.0,
+   0.2733,
+   0.98,
+   0.5317
+  ]
  },
  "term.24": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "term.26": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "term.27": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.28": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.707,
+  "crop": [
+   0.17,
+   0.3433,
+   0.83,
+   0.6483
+  ]
  },
  "term.29": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0,
+   0.2312,
+   1.0,
+   0.7688
+  ]
  },
  "term.3": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0925,
+   0.0733,
+   0.7762,
+   0.905
+  ]
  },
  "term.30": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.30.webp",
-  "credit": "Parth Kansara, CC BY, via iNaturalist"
+  "credit": "Parth Kansara, CC BY, via iNaturalist",
+  "ar": 0.801
  },
  "term.31": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.32": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.145,
+   0.12,
+   0.7575,
+   0.7
+  ]
  },
  "term.33": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.0,
+   0.1075,
+   1.0,
+   0.8925
+  ]
  },
  "term.34": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.237,
+  "crop": [
+   0.17,
+   0.2433,
+   0.66,
+   0.7117
+  ]
  },
  "term.35": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.22,
+   0.31,
+   0.56,
+   0.6617
+  ]
  },
  "term.36": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.37": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.38": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.0,
+   0.1938,
+   1.0,
+   0.8062
+  ]
  },
  "term.39": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0,
+   0.0925,
+   1.0,
+   0.7625
+  ]
  },
  "term.40": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.1013,
+   0.3412,
+   0.8988,
+   0.5675
+  ]
  },
  "term.41": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.107,
+  "crop": [
+   0.1325,
+   0.11,
+   0.735,
+   0.885
+  ]
  },
  "term.6": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.0,
+   0.1362,
+   1.0,
+   0.6988
+  ]
  },
  "term.8": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.784,
+  "crop": [
+   0.0325,
+   0.0817,
+   0.9475,
+   0.7083
+  ]
  },
  "term.9": {
   "src": "media/img/sci.basic-needs.my-house.L1/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.0,
+   0.2662,
+   1.0,
+   0.7338
+  ]
  }
 }

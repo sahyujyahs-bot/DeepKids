@@ -1,290 +1,650 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.546,
+  "crop": [
+   0.045,
+   0.035,
+   0.91,
+   0.785
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.037,
+  "crop": [
+   0.2138,
+   0.035,
+   0.695,
+   0.8933
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.8617
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.1325,
+   0.1567,
+   0.7362,
+   0.7667
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0325,
+   0.035,
+   0.91,
+   0.91
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.0,
+   0.035,
+   0.8512,
+   0.9267
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.408,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.8325,
+   0.7883
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.801,
+  "crop": [
+   0.2325,
+   0.0333,
+   0.5337,
+   0.8883
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.735,
+   0.8883
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.0825,
+   0.285,
+   0.7338,
+   0.5988
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.005,
+   0.13,
+   0.995,
+   0.8412
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.707,
+  "crop": [
+   0.0138,
+   0.5375,
+   0.9575,
+   0.3538
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.359,
+  "crop": [
+   0.0,
+   0.2025,
+   0.97,
+   0.7138
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.0175,
+   0.2037,
+   0.9662,
+   0.74
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0375,
+   0.1862,
+   0.93,
+   0.745
+  ]
  },
  "intro": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.468,
+  "crop": [
+   0.0,
+   0.3188,
+   1.0,
+   0.6812
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.1475,
+   1.0,
+   0.675
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.588,
+  "crop": [
+   0.0562,
+   0.03,
+   0.8875,
+   0.745
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.0425,
+   0.2475,
+   0.9375,
+   0.6762
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.0375,
+   0.1888,
+   0.7788,
+   0.69
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.758,
+  "crop": [
+   0.3525,
+   0.3638,
+   0.3912,
+   0.5162
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0462,
+   0.3425,
+   0.81,
+   0.6212
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.494,
+  "crop": [
+   0.0425,
+   0.2775,
+   0.9338,
+   0.625
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.952,
+  "crop": [
+   0.1737,
+   0.2525,
+   0.5975,
+   0.6275
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.636,
+  "crop": [
+   0.1388,
+   0.3962,
+   0.7875,
+   0.4812
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.479,
+  "crop": [
+   0.035,
+   0.26,
+   0.95,
+   0.6425
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.728,
+  "crop": [
+   0.0,
+   0.1313,
+   1.0,
+   0.8687
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.1312,
+   0.03,
+   0.7375,
+   0.835
+  ]
  },
  "story.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/summary.webp",
-  "credit": "Alvy16 · CC BY 4.0 · Wikimedia Commons"
+  "credit": "Alvy16 · CC BY 4.0 · Wikimedia Commons",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0375,
+   0.08,
+   0.925,
+   0.5562
+  ]
  },
  "term.1": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.685,
+   0.7867
+  ]
  },
  "term.10": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.631,
+  "crop": [
+   0.3425,
+   0.26,
+   0.395,
+   0.6262
+  ]
  },
  "term.11": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.781,
+  "crop": [
+   0.0525,
+   0.3638,
+   0.8838,
+   0.4962
+  ]
  },
  "term.12": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.1075,
+   0.1433,
+   0.785,
+   0.78
+  ]
  },
  "term.14": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.285,
+  "crop": [
+   0.0575,
+   0.07,
+   0.885,
+   0.9183
+  ]
  },
  "term.15": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.47,
+  "crop": [
+   0.1238,
+   0.1533,
+   0.7738,
+   0.7017
+  ]
  },
  "term.16": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.1238,
+   0.1533,
+   0.7875,
+   0.6617
+  ]
  },
  "term.17": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.779,
+  "crop": [
+   0.2825,
+   0.21,
+   0.435,
+   0.745
+  ]
  },
  "term.18": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.552,
+  "crop": [
+   0.0562,
+   0.1283,
+   0.9138,
+   0.785
+  ]
  },
  "term.19": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.2675,
+   0.1183,
+   0.6375,
+   0.6933
+  ]
  },
  "term.2": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.7283
+  ]
  },
  "term.3": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.0925,
+   0.3562,
+   0.8512,
+   0.6112
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.572,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9175,
+   0.7783
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.416,
+  "crop": [
+   0.045,
+   0.0333,
+   0.91,
+   0.8567
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.1062,
+   0.1367,
+   0.7462,
+   0.85
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.397,
+  "crop": [
+   0.025,
+   0.12,
+   0.8838,
+   0.8433
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.1325,
+   0.1267,
+   0.735,
+   0.73
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry.acids-and-bases.L4/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

@@ -1,302 +1,743 @@
 {
  "expl.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0362,
+   0.0317,
+   0.9275,
+   0.9333
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.035,
+   0.0317,
+   0.91,
+   0.8967
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.444,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.935,
+   0.8633
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.371,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9475,
+   0.9217
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.935,
+   0.925
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.0638,
+   0.0333,
+   0.8725,
+   0.9217
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.339,
+  "crop": [
+   0.02,
+   0.0317,
+   0.9225,
+   0.9183
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.798,
+  "crop": [
+   0.0075,
+   0.05,
+   0.9912,
+   0.882
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.9617
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.8675,
+   0.9117
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.1362,
+   0.0317,
+   0.7238,
+   0.905
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0,
+   0.035,
+   0.9175,
+   0.9483
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.428,
+  "crop": [
+   0.0912,
+   0.068,
+   0.8175,
+   0.916
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.765,
+  "crop": [
+   0.2238,
+   0.0317,
+   0.5525,
+   0.9633
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.854,
+  "crop": [
+   0.0,
+   0.128,
+   0.9362,
+   0.808
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.636,
+  "crop": [
+   0.0,
+   0.1637,
+   0.9827,
+   0.8005
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.718,
+  "crop": [
+   0.245,
+   0.0333,
+   0.51,
+   0.9467
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.93,
+  "crop": [
+   0.1825,
+   0.0767,
+   0.635,
+   0.91
+  ]
  },
  "term.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.1475,
+   0.0317,
+   0.6525,
+   0.78
+  ]
  },
  "term.1": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.075,
+  "crop": [
+   0.2325,
+   0.0317,
+   0.535,
+   0.6633
+  ]
  },
  "term.10": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.743,
+  "crop": [
+   0.2662,
+   0.0317,
+   0.4688,
+   0.8417
+  ]
  },
  "term.11": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.1013,
+   0.0317,
+   0.7975,
+   0.78
+  ]
  },
  "term.12": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.36,
+  "crop": [
+   0.1013,
+   0.0317,
+   0.7975,
+   0.7817
+  ]
  },
  "term.13": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.191,
+  "crop": [
+   0.1525,
+   0.0333,
+   0.74,
+   0.8283
+  ]
  },
  "term.14": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.998,
+  "crop": [
+   0.245,
+   0.0317,
+   0.7188,
+   0.96
+  ]
  },
  "term.15": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.702,
+  "crop": [
+   0.245,
+   0.0317,
+   0.51,
+   0.9683
+  ]
  },
  "term.16": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0912,
+   0.0317,
+   0.7938,
+   0.8917
+  ]
  },
  "term.17": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.956,
+  "crop": [
+   0.2075,
+   0.0317,
+   0.6788,
+   0.9467
+  ]
  },
  "term.18": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.788,
+  "crop": [
+   0.33,
+   0.0317,
+   0.4738,
+   0.8017
+  ]
  },
  "term.19": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.541,
+  "crop": [
+   0.135,
+   0.0317,
+   0.73,
+   0.6317
+  ]
  },
  "term.2": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.934,
+  "crop": [
+   0.2138,
+   0.0317,
+   0.5662,
+   0.8083
+  ]
  },
  "term.20": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.764,
+  "crop": [
+   0.2312,
+   0.0317,
+   0.5375,
+   0.9383
+  ]
  },
  "term.21": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.02,
+  "crop": [
+   0.11,
+   0.0317,
+   0.695,
+   0.9083
+  ]
  },
  "term.22": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.84,
+  "crop": [
+   0.195,
+   0.0317,
+   0.61,
+   0.9683
+  ]
  },
  "term.23": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.938,
+  "crop": [
+   0.1812,
+   0.0317,
+   0.6388,
+   0.9083
+  ]
  },
  "term.24": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.923,
+  "crop": [
+   0.215,
+   0.0317,
+   0.57,
+   0.8233
+  ]
  },
  "term.25": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.935,
+   0.9417
+  ]
  },
  "term.26": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0562,
+   0.0317,
+   0.8875,
+   0.8933
+  ]
  },
  "term.27": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.095,
+   0.0333,
+   0.81,
+   0.8617
+  ]
  },
  "term.28": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.721,
+  "crop": [
+   0.0075,
+   0.0183,
+   0.985,
+   0.7633
+  ]
  },
  "term.3": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.848,
+  "crop": [
+   0.2325,
+   0.0317,
+   0.535,
+   0.8417
+  ]
  },
  "term.30": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.1575,
+   0.0317,
+   0.7288,
+   0.8583
+  ]
  },
  "term.31": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.2525,
+   0.0317,
+   0.6662,
+   0.6967
+  ]
  },
  "term.32": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.741,
+  "crop": [
+   0.28,
+   0.0317,
+   0.44,
+   0.7917
+  ]
  },
  "term.34": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.1475,
+   0.0317,
+   0.705,
+   0.6217
+  ]
  },
  "term.35": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.769,
+  "crop": [
+   0.245,
+   0.0317,
+   0.5325,
+   0.9233
+  ]
  },
  "term.36": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.659,
+  "crop": [
+   0.0012,
+   0.0317,
+   0.9562,
+   0.7683
+  ]
  },
  "term.37": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.806,
+  "crop": [
+   0.2162,
+   0.0317,
+   0.5675,
+   0.9383
+  ]
  },
  "term.39": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.1825,
+   0.0317,
+   0.635,
+   0.8567
+  ]
  },
  "term.40": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.203,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.8675,
+   0.9617
+  ]
  },
  "term.41": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.42": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.008,
+  "crop": [
+   0.1675,
+   0.0317,
+   0.665,
+   0.88
+  ]
  },
  "term.5": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.895
+  ]
  },
  "term.6": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.1512,
+   0.0317,
+   0.7088,
+   0.8633
+  ]
  },
  "term.7": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.1988,
+   0.0317,
+   0.6025,
+   0.8967
+  ]
  },
  "term.8": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.1988,
+   0.0317,
+   0.6025,
+   0.8967
+  ]
  },
  "term.9": {
   "src": "media/img/sci.magnets.compass-and-earth.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.778,
+  "crop": [
+   0.2812,
+   0.0317,
+   0.4388,
+   0.7517
+  ]
  }
 }

@@ -1,362 +1,788 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.0.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "expl.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.561,
+  "crop": [
+   0.02,
+   0.1267,
+   0.96,
+   0.82
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1825,
+   0.0767,
+   0.635,
+   0.8467
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0738,
+   0.015,
+   0.8525,
+   0.975
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.134,
+  "crop": [
+   0.1725,
+   0.115,
+   0.655,
+   0.77
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.504
  },
  "expl.3": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.3.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.4.webp",
-  "credit": "NASA/GSFC/LaRC/JPL, MISR Team, public domain"
+  "credit": "NASA/GSFC/LaRC/JPL, MISR Team, public domain",
+  "ar": 0.602
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.742,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.9188,
+   0.7033
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.41,
+  "crop": [
+   0.095,
+   0.065,
+   0.8725,
+   0.825
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.922,
+  "crop": [
+   0.1612,
+   0.015,
+   0.6775,
+   0.98
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.36,
+  "crop": [
+   0.0575,
+   0.2233,
+   0.885,
+   0.5
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.38,
+  "crop": [
+   0.155,
+   0.26,
+   0.69,
+   0.6667
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.804,
+  "crop": [
+   0.295,
+   0.2267,
+   0.41,
+   0.68
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.548,
+  "crop": [
+   0.0,
+   0.4767,
+   1.0,
+   0.5233
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.502,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.86,
+   0.7633
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.107,
+  "crop": [
+   0.0575,
+   0.1967,
+   0.885,
+   0.56
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.1462,
+   0.1767,
+   0.7212,
+   0.7817
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.17,
+   0.1267,
+   0.66,
+   0.78
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.91,
+   0.8467
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.561,
+  "crop": [
+   0.0825,
+   0.1433,
+   0.835,
+   0.7133
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.8,
+   0.8983
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.095,
+  "crop": [
+   0.0575,
+   0.31,
+   0.885,
+   0.5633
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.234,
+  "crop": [
+   0.17,
+   0.1433,
+   0.66,
+   0.7133
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.046,
+  "crop": [
+   0.0575,
+   0.28,
+   0.885,
+   0.5767
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.e1.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.459,
+  "crop": [
+   0.0338,
+   0.0154,
+   0.91,
+   0.9596
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.721,
+  "crop": [
+   0.0,
+   0.51,
+   1.0,
+   0.49
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.673,
+  "crop": [
+   0.045,
+   0.11,
+   0.895,
+   0.7133
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.107,
+  "crop": [
+   0.0575,
+   0.2967,
+   0.885,
+   0.56
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0575,
+   0.11,
+   0.86,
+   0.89
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.859,
+  "crop": [
+   0.025,
+   0.31,
+   0.955,
+   0.33
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.598,
+  "crop": [
+   0.1325,
+   0.2933,
+   0.735,
+   0.6133
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.1425,
+   0.31,
+   0.725,
+   0.6483
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/spot.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.516,
+  "crop": [
+   0.0,
+   0.47,
+   1.0,
+   0.53
+  ]
  },
  "story.4": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/summary.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.778
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.15,
+   0.0333,
+   0.7,
+   0.9333
+  ]
  },
  "term.11": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.145,
+   0.13,
+   0.7125,
+   0.775
+  ]
  },
  "term.13": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.31,
+   1.0,
+   0.69
+  ]
  },
  "term.14": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.17,
+   0.06,
+   0.66,
+   0.88
+  ]
  },
  "term.15": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1825,
+   0.0767,
+   0.635,
+   0.8467
+  ]
  },
  "term.16": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "term.17": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.26,
+  "crop": [
+   0.0,
+   0.41,
+   1.0,
+   0.59
+  ]
  },
  "term.21": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.195,
+   0.0933,
+   0.61,
+   0.8133
+  ]
  },
  "term.22": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.113,
+  "crop": [
+   0.0075,
+   0.3017,
+   0.985,
+   0.6217
+  ]
  },
  "term.23": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.536,
+  "crop": [
+   0.1062,
+   0.1083,
+   0.8638,
+   0.75
+  ]
  },
  "term.26": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.953,
+  "crop": [
+   0.0825,
+   0.1933,
+   0.835,
+   0.57
+  ]
  },
  "term.27": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.339,
+  "crop": [
+   0.0,
+   0.43,
+   1.0,
+   0.57
+  ]
  },
  "term.28": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.623,
+  "crop": [
+   0.1325,
+   0.5433,
+   0.7475,
+   0.38
+  ]
  },
  "term.29": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.1938,
+   0.0933,
+   0.615,
+   0.8267
+  ]
  },
  "term.3": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.0575,
+   0.075,
+   0.885,
+   0.8483
+  ]
  },
  "term.30": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.079,
+  "crop": [
+   0.2425,
+   0.26,
+   0.515,
+   0.6367
+  ]
  },
  "term.31": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.361,
+  "crop": [
+   0.03,
+   0.2267,
+   0.915,
+   0.5167
+  ]
  },
  "term.33": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.975,
+  "crop": [
+   0.0575,
+   0.4933,
+   0.885,
+   0.3967
+  ]
  },
  "term.34": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 8.238,
+  "crop": [
+   0.0325,
+   0.43,
+   0.865,
+   0.14
+  ]
  },
  "term.35": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.748,
+  "crop": [
+   0.1362,
+   0.3367,
+   0.695,
+   0.53
+  ]
  },
  "term.36": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.917,
+  "crop": [
+   0.0825,
+   0.3067,
+   0.81,
+   0.5633
+  ]
  },
  "term.37": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.2775,
+   0.36,
+   0.445,
+   0.3367
+  ]
  },
  "term.4": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.195,
+   0.0933,
+   0.61,
+   0.8133
+  ]
  },
  "term.8": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.758,
+  "crop": [
+   0.0,
+   0.2417,
+   1.0,
+   0.7583
+  ]
  },
  "term.9": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.124,
+  "crop": [
+   0.0,
+   0.6767,
+   1.0,
+   0.3233
+  ]
  }
 }

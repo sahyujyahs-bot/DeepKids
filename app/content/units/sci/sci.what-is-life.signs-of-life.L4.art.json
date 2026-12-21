@@ -1,310 +1,645 @@
 {
  "expl.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.614,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9362,
+   0.7733
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.1212,
+   0.0333,
+   0.7925,
+   0.945
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.826,
+  "crop": [
+   0.0,
+   0.1689,
+   1.0,
+   0.7294
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.0688,
+   0.035,
+   0.8988,
+   0.9267
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.521,
+  "crop": [
+   0.0374,
+   0.119,
+   0.9324,
+   0.8177
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.905
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.029,
+  "crop": [
+   0.0,
+   0.2092,
+   1.0,
+   0.6564
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.7,
+  "crop": [
+   0.02,
+   0.035,
+   0.9475,
+   0.7433
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.93
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.313,
+  "crop": [
+   0.07,
+   0.0333,
+   0.86,
+   0.8733
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.895
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8625
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.0575,
+   0.0912,
+   0.8838,
+   0.75
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.4": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.105,
+  "crop": [
+   0.025,
+   0.115,
+   0.95,
+   0.86
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.4": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.966,
+  "crop": [
+   0.0612,
+   0.02,
+   0.8912,
+   0.9225
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.077,
+  "crop": [
+   0.0262,
+   0.0425,
+   0.9488,
+   0.8812
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.4": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.e3.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.05,
+   0.0312,
+   0.8925,
+   0.925
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.38,
+   1.0,
+   0.62
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.1475,
+   1.0,
+   0.8525
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0,
+   0.3475,
+   1.0,
+   0.6525
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "story.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.1325,
+   0.0767,
+   0.75,
+   0.8633
+  ]
  },
  "term.11": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.1025,
+   0.0333,
+   0.84,
+   0.9217
+  ]
  },
  "term.12": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.462,
+  "crop": [
+   0.0762,
+   0.1433,
+   0.9175,
+   0.8367
+  ]
  },
  "term.13": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0575,
+   0.035,
+   0.89,
+   0.9383
+  ]
  },
  "term.14": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.307,
+  "crop": [
+   0.0,
+   0.0,
+   0.9232,
+   0.9412
+  ]
  },
  "term.16": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.1575,
+   0.0783,
+   0.6862,
+   0.9083
+  ]
  },
  "term.2": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.895
+  ]
  },
  "term.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.51,
+  "crop": [
+   0.0,
+   0.0844,
+   1.0,
+   0.8824
+  ]
  },
  "term.4": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.107,
+  "crop": [
+   0.165,
+   0.0133,
+   0.7875,
+   0.9483
+  ]
  },
  "term.6": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.546,
+  "crop": [
+   0.0,
+   0.0997,
+   1.0,
+   0.8619
+  ]
  },
  "term.7": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.04,
+   0.0317,
+   0.8475,
+   0.8733
+  ]
  },
  "term.9": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.922,
+  "crop": [
+   0.27,
+   0.16,
+   0.5775,
+   0.835
+  ]
  }
 }

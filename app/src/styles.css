@@ -4425,11 +4425,14 @@ html:has(.fxdlg[open]) {
   font: var(--t-subtitle);
   flex: none;
 }
+/* a picture sits in a box of its own shape (--ar, set from the trimmed picture), so it fills the box whole */
 .fximg {
+  --mh: 46dvh;
+  --ar: 1.333;
   flex: none;
-  width: 100%;
-  aspect-ratio: 4/3;
-  max-height: 46dvh;
+  width: min(100%, calc(var(--mh) * var(--ar)));
+  aspect-ratio: var(--ar);
+  margin: 0 auto;
   overflow: hidden;
   background: var(--sunk);
   position: relative;
@@ -4440,16 +4443,18 @@ html:has(.fxdlg[open]) {
   object-fit: contain;
   display: block;
 }
+.fximg img.trim {
+  position: absolute;
+  max-width: none;
+}
 .fximg.fxhero {
-  aspect-ratio: 3/4;
-  max-height: 52dvh;
+  --mh: 52dvh;
+  --ar: 0.75;
 }
 .fximg.fxsq {
-  aspect-ratio: 1;
-  max-height: 44dvh;
+  --mh: 44dvh;
+  --ar: 1;
   border-radius: 18px;
-  width: auto;
-  margin: 0 auto;
 }
 .fximg.free {
   background: #fff;
@@ -5663,8 +5668,8 @@ body:has(#fxTutor[open]) #fxFab {
   display: block;
 }
 .fxsetrow .fximg {
+  --mh: 100dvh;
   border-radius: 12px;
-  max-height: none;
 }
 .fxsetrow figcaption {
   font: var(--t-subtitle);
@@ -7630,9 +7635,7 @@ header.top #backTop {
   padding: calc(env(safe-area-inset-top, 0) + 12px) 16px 0;
 }
 .fxcover .fximg.fxhero {
-  /* the picture sets its own height, so it fills the frame whole */
-  aspect-ratio: auto;
-  max-height: none;
+  --mh: 62dvh;
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }

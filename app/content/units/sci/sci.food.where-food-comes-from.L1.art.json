@@ -1,174 +1,277 @@
 {
  "expl.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/expl.0.webp",
-  "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
+  "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "expl.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/expl.1.webp",
-  "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+  "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "expl.2": {
   "src": "media/img/sci.food.where-food-comes-from.L1/expl.2.webp",
-  "credit": "Mattia Menchetti, CC BY, via iNaturalist"
+  "credit": "Mattia Menchetti, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "expl.3": {
   "src": "media/img/sci.food.where-food-comes-from.L1/expl.3.webp",
-  "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+  "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "expl.4": {
   "src": "media/img/sci.food.where-food-comes-from.L1/expl.4.webp",
-  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist"
+  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "expl.5": {
   "src": "media/img/sci.food.where-food-comes-from.L1/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/flow.a1.webp",
-  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+  "ar": 0.665
  },
  "flow.a2": {
   "src": "media/img/sci.food.where-food-comes-from.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0375,
+   0.1238,
+   0.9262,
+   0.82
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.food.where-food-comes-from.L1/flow.a3.webp",
-  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.c1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/flow.c1.webp",
-  "credit": "renjus box, CC BY, via iNaturalist"
+  "credit": "renjus box, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "flow.e1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.953,
+  "crop": [
+   0.0638,
+   0.0,
+   0.9188,
+   0.9638
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.939,
+  "crop": [
+   0.0825,
+   0.0925,
+   0.8525,
+   0.9075
+  ]
  },
  "intro": {
   "src": "media/img/sci.food.where-food-comes-from.L1/intro.webp",
-  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist"
+  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.0,
+   0.075,
+   1.0,
+   0.8938
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.1083,
+   1.0,
+   0.8917
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.065,
+   0.3012,
+   0.74,
+   0.485
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.0375,
+   0.0,
+   0.9262,
+   0.89
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.768,
+  "crop": [
+   0.07,
+   0.3275,
+   0.8975,
+   0.5075
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.g1.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.g1.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g2.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g2.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.p1.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.p1.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0312,
+   0.0667,
+   0.9125,
+   0.9017
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.food.where-food-comes-from.L1/spot.4.webp",
-  "credit": "Dr. Alexey Yakovlev, CC BY, via iNaturalist"
+  "credit": "Dr. Alexey Yakovlev, CC BY, via iNaturalist",
+  "ar": 1.399
  },
  "story.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.food.where-food-comes-from.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.food.where-food-comes-from.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.4": {
   "src": "media/img/sci.food.where-food-comes-from.L1/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.food.where-food-comes-from.L1/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.food.where-food-comes-from.L1/summary.webp",
-  "credit": "Shyavan Sridhar, CC BY, via iNaturalist"
+  "credit": "Shyavan Sridhar, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.0": {
   "src": "media/img/sci.food.where-food-comes-from.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.261,
+  "crop": [
+   0.075,
+   0.2088,
+   0.8025,
+   0.6362
+  ]
  },
  "term.1": {
   "src": "media/img/sci.food.where-food-comes-from.L1/term.1.webp",
-  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.2": {
   "src": "media/img/sci.food.where-food-comes-from.L1/term.2.webp",
-  "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
+  "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.3": {
   "src": "media/img/sci.food.where-food-comes-from.L1/term.3.webp",
-  "credit": "Name, CC BY, via iNaturalist"
+  "credit": "Name, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.food.where-food-comes-from.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

@@ -1,174 +1,271 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.stargazing.L1/expl.0.webp",
-  "credit": "NASA/Ben Smegelsky, public domain"
+  "credit": "NASA/Ben Smegelsky, public domain",
+  "ar": 1.501
  },
  "expl.1": {
   "src": "media/img/sci.sky.stargazing.L1/expl.1.webp",
-  "credit": "NASA/JPL, public domain"
+  "credit": "NASA/JPL, public domain",
+  "ar": 0.685
  },
  "expl.2": {
   "src": "media/img/sci.sky.stargazing.L1/expl.2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 0.991
  },
  "expl.3": {
   "src": "media/img/sci.sky.stargazing.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.sky.stargazing.L1/flow.a1.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.sky.stargazing.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.sky.stargazing.L1/flow.a3.webp",
-  "credit": "Jaya Rakesh, CC0, via iNaturalist"
+  "credit": "Jaya Rakesh, CC0, via iNaturalist",
+  "ar": 1.278
  },
  "flow.c1": {
   "src": "media/img/sci.sky.stargazing.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "flow.e1": {
   "src": "media/img/sci.sky.stargazing.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.sky.stargazing.L1/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.p1": {
   "src": "media/img/sci.sky.stargazing.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "intro": {
   "src": "media/img/sci.sky.stargazing.L1/intro.webp",
-  "credit": "NASA/Kim Shiflett, public domain"
+  "credit": "NASA/Kim Shiflett, public domain",
+  "ar": 1.501
  },
  "roots.0": {
   "src": "media/img/sci.sky.stargazing.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.417,
+  "crop": [
+   0.0,
+   0.0921,
+   0.9655,
+   0.9079
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.062,
+  "crop": [
+   0.0,
+   0.515,
+   1.0,
+   0.485
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.0,
+   0.165,
+   1.0,
+   0.835
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.0,
+   0.3438,
+   1.0,
+   0.6562
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.stargazing.L1/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0738,
+   0.1162,
+   0.9062,
+   0.8838
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.stargazing.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.stargazing.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.sky.stargazing.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.stargazing.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.3": {
   "src": "media/img/sci.sky.stargazing.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.311,
+  "crop": [
+   0.0,
+   0.0365,
+   0.9294,
+   0.9443
+  ]
  },
  "story.4": {
   "src": "media/img/sci.sky.stargazing.L1/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.515,
+  "crop": [
+   0.0331,
+   0.0,
+   0.9669,
+   0.8503
+  ]
  },
  "summary": {
   "src": "media/img/sci.sky.stargazing.L1/summary.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.0": {
   "src": "media/img/sci.sky.stargazing.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.0438,
+   0.04,
+   0.9088,
+   0.9189
+  ]
  },
  "term.1": {
   "src": "media/img/sci.sky.stargazing.L1/term.1.webp",
-  "credit": "NASA/SDO/AIA, public domain"
+  "credit": "NASA/SDO/AIA, public domain",
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.sky.stargazing.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.528,
+  "crop": [
+   0.04,
+   0.1973,
+   0.9225,
+   0.603
+  ]
  },
  "term.3": {
   "src": "media/img/sci.sky.stargazing.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

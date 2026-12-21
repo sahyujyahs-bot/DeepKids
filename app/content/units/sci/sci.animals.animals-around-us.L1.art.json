@@ -1,166 +1,279 @@
 {
  "expl.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/expl.1.webp",
-  "credit": "Shyavan Sridhar, CC BY, via iNaturalist"
+  "credit": "Shyavan Sridhar, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "expl.2": {
   "src": "media/img/sci.animals.animals-around-us.L1/expl.2.webp",
-  "credit": "Daniel S. Katz, CC BY, via iNaturalist"
+  "credit": "Daniel S. Katz, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.animals.animals-around-us.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.animals.animals-around-us.L1/expl.4.webp",
-  "credit": "Hopeland, CC BY, via iNaturalist"
+  "credit": "Hopeland, CC BY, via iNaturalist",
+  "ar": 0.741
  },
  "flow.a1": {
   "src": "media/img/sci.animals.animals-around-us.L1/flow.a1.webp",
-  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+  "ar": 1.178
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animals-around-us.L1/flow.a2.webp",
-  "credit": "Barbara Terhal, CC0, via iNaturalist"
+  "credit": "Barbara Terhal, CC0, via iNaturalist",
+  "ar": 1.331
  },
  "flow.a3": {
   "src": "media/img/sci.animals.animals-around-us.L1/flow.a3.webp",
-  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+  "ar": 0.847
  },
  "flow.c1": {
   "src": "media/img/sci.animals.animals-around-us.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.0075,
+   0.0749,
+   0.9825,
+   0.9135
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.animals.animals-around-us.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.98,
+  "crop": [
+   0.075,
+   0.0488,
+   0.865,
+   0.8825
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animals-around-us.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.325,
+   1.0,
+   0.675
+  ]
  },
  "intro": {
   "src": "media/img/sci.animals.animals-around-us.L1/intro.webp",
-  "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+  "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+  "ar": 1.778
  },
  "roots.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.a1.1.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.a2.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.0562,
+   0.1188,
+   0.8875,
+   0.6962
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.c1.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.c1.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0,
+   0.1038,
+   1.0,
+   0.8962
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.73,
+  "crop": [
+   0.1662,
+   0.065,
+   0.6587,
+   0.9025
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.203,
+  "crop": [
+   0.075,
+   0.1838,
+   0.88,
+   0.7312
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.048,
+  "crop": [
+   0.0875,
+   0.0725,
+   0.9038,
+   0.8625
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.p1.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.p1.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.animals.animals-around-us.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.animals.animals-around-us.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.504,
+  "crop": [
+   0.0038,
+   0.1176,
+   0.9962,
+   0.8824
+  ]
  },
  "story.4": {
   "src": "media/img/sci.animals.animals-around-us.L1/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.5": {
   "src": "media/img/sci.animals.animals-around-us.L1/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.animals.animals-around-us.L1/summary.webp",
-  "credit": "Chandu Bandi, CC BY, via iNaturalist"
+  "credit": "Chandu Bandi, CC BY, via iNaturalist",
+  "ar": 0.87
  },
  "term.0": {
   "src": "media/img/sci.animals.animals-around-us.L1/term.0.webp",
-  "credit": "Piyush Marwadi, CC BY, via iNaturalist"
+  "credit": "Piyush Marwadi, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.1": {
   "src": "media/img/sci.animals.animals-around-us.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.289,
+  "crop": [
+   0.01,
+   0.0662,
+   0.9862,
+   0.765
+  ]
  },
  "term.2": {
   "src": "media/img/sci.animals.animals-around-us.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.0825,
+   0.9625,
+   0.8375
+  ]
  },
  "term.3": {
   "src": "media/img/sci.animals.animals-around-us.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.337,
+  "crop": [
+   0.095,
+   0.1975,
+   0.8088,
+   0.605
+  ]
  },
  "term.4": {
   "src": "media/img/sci.animals.animals-around-us.L1/term.4.webp",
-  "credit": "Aparna Shyam, CC BY, via iNaturalist"
+  "credit": "Aparna Shyam, CC BY, via iNaturalist",
+  "ar": 1.199
  }
 }

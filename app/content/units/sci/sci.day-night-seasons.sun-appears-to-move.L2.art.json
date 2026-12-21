@@ -1,246 +1,415 @@
 {
  "expl.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/expl.1.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0088,
+   0.0188,
+   0.9825,
+   0.8712
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.5": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/expl.5.webp",
-  "credit": "Manav Dhamani, CC BY, via iNaturalist"
+  "credit": "Manav Dhamani, CC BY, via iNaturalist",
+  "ar": 0.562
  },
  "flow.a1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.157,
+  "crop": [
+   0.17,
+   0.0267,
+   0.6988,
+   0.805
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0,
+   0.18,
+   1.0,
+   0.82
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.339,
+  "crop": [
+   0.065,
+   0.05,
+   0.8288,
+   0.825
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6,
+  "crop": [
+   0.0,
+   0.3738,
+   1.0,
+   0.625
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8762
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.01,
+   0.065,
+   0.9512,
+   0.8688
+  ]
  },
  "intro": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "roots.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/roots.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.a1.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a1.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.333
  },
  "setup.a1.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a1.2.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0388,
+   0.1725,
+   0.9612,
+   0.7975
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.0888,
+   0.11,
+   0.8238,
+   0.8025
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0888,
+   0.11,
+   0.8225,
+   0.8025
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.1475,
+   1.0,
+   0.8525
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.987,
+  "crop": [
+   0.0825,
+   0.0738,
+   0.8862,
+   0.8975
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.887,
+  "crop": [
+   0.0,
+   0.47,
+   1.0,
+   0.53
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8588
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.865
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.814,
+  "crop": [
+   0.0,
+   0.1726,
+   1.0,
+   0.8274
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.5": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/summary.webp",
-  "credit": "NASA/SDO/AIA, public domain"
+  "credit": "NASA/SDO/AIA, public domain",
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.0.webp",
-  "credit": "NASA/Ben Smegelsky, public domain"
+  "credit": "NASA/Ben Smegelsky, public domain",
+  "ar": 0.667
  },
  "term.1": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.1.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.10": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.10.webp",
-  "credit": "Parth Kansara, CC BY, via iNaturalist"
+  "credit": "Parth Kansara, CC BY, via iNaturalist",
+  "ar": 0.801
  },
  "term.11": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0375,
+   0.0625,
+   0.925,
+   0.9025
+  ]
  },
  "term.7": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.995,
+  "crop": [
+   0.0,
+   0.295,
+   1.0,
+   0.5012
+  ]
  },
  "term.8": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.9": {
   "src": "media/img/sci.day-night-seasons.sun-appears-to-move.L2/term.9.webp",
-  "credit": "Singlespeedfahrer, CC0, via Wikimedia Commons"
+  "credit": "Singlespeedfahrer, CC0, via Wikimedia Commons",
+  "ar": 1.501
  }
 }

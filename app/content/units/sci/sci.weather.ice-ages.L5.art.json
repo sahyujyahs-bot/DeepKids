@@ -1,330 +1,706 @@
 {
  "expl.0": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.875,
+  "crop": [
+   0.1737,
+   0.0317,
+   0.6325,
+   0.9633
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.10": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.8362,
+   0.9667
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.91,
+   0.93
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.045,
+   0.0317,
+   0.91,
+   0.905
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.045,
+   0.0317,
+   0.9225,
+   0.9067
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.446,
+  "crop": [
+   0.0075,
+   0.0317,
+   0.9725,
+   0.8967
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.20": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.0438,
+   0.0317,
+   0.9112,
+   0.79
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.4": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.661,
+  "crop": [
+   0.0575,
+   0.165,
+   0.9425,
+   0.7567
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.44,
+  "crop": [
+   0.0225,
+   0.11,
+   0.92,
+   0.8517
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.8": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.002,
+  "crop": [
+   0.215,
+   0.0317,
+   0.7238,
+   0.9633
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.weather.ice-ages.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.1212,
+   0.0317,
+   0.8338,
+   0.9467
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.601,
+  "crop": [
+   0.03,
+   0.1083,
+   0.9225,
+   0.7683
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.049,
+  "crop": [
+   0.0562,
+   0.31,
+   0.8538,
+   0.3733
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.381,
+  "crop": [
+   0.0738,
+   0.1083,
+   0.8375,
+   0.8083
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.761,
+  "crop": [
+   0.0188,
+   0.145,
+   0.9662,
+   0.7317
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.608,
+  "crop": [
+   0.035,
+   0.1383,
+   0.9388,
+   0.7783
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.381,
+  "crop": [
+   0.03,
+   0.055,
+   0.9325,
+   0.9
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.weather.ice-ages.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.834,
+  "crop": [
+   0.0062,
+   0.3817,
+   0.9488,
+   0.2617
+  ]
  },
  "intro": {
   "src": "media/img/sci.weather.ice-ages.L5/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.weather.ice-ages.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.weather.ice-ages.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.weather.ice-ages.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.1325,
+   0.0933,
+   0.735,
+   0.8617
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.weather.ice-ages.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.weather.ice-ages.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.weather.ice-ages.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.weather.ice-ages.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.weather.ice-ages.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.weather.ice-ages.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.weather.ice-ages.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.weather.ice-ages.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.weather.ice-ages.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.648,
+  "crop": [
+   0.02,
+   0.1133,
+   0.96,
+   0.7767
+  ]
  },
  "term.11": {
   "src": "media/img/sci.weather.ice-ages.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2812,
+   0.2083,
+   0.4375,
+   0.5833
+  ]
  },
  "term.12": {
   "src": "media/img/sci.weather.ice-ages.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.724,
+  "crop": [
+   0.2312,
+   0.01,
+   0.5375,
+   0.99
+  ]
  },
  "term.13": {
   "src": "media/img/sci.weather.ice-ages.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.724,
+  "crop": [
+   0.2312,
+   0.01,
+   0.5375,
+   0.99
+  ]
  },
  "term.14": {
   "src": "media/img/sci.weather.ice-ages.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.869,
+  "crop": [
+   0.1975,
+   0.0333,
+   0.605,
+   0.9283
+  ]
  },
  "term.15": {
   "src": "media/img/sci.weather.ice-ages.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.075,
+   0.065,
+   0.8175,
+   0.7917
+  ]
  },
  "term.16": {
   "src": "media/img/sci.weather.ice-ages.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.05,
+  "crop": [
+   0.07,
+   0.26,
+   0.9225,
+   0.6
+  ]
  },
  "term.17": {
   "src": "media/img/sci.weather.ice-ages.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.252,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8875,
+   0.945
+  ]
  },
  "term.18": {
   "src": "media/img/sci.weather.ice-ages.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.1875,
+   0.0833,
+   0.625,
+   0.905
+  ]
  },
  "term.19": {
   "src": "media/img/sci.weather.ice-ages.L5/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.weather.ice-ages.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.914,
+  "crop": [
+   0.1875,
+   0.0833,
+   0.625,
+   0.9117
+  ]
  },
  "term.20": {
   "src": "media/img/sci.weather.ice-ages.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.weather.ice-ages.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.115,
+   0.035,
+   0.775,
+   0.9267
+  ]
  },
  "term.22": {
   "src": "media/img/sci.weather.ice-ages.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.weather.ice-ages.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.2075,
+   0.0867,
+   0.6688,
+   0.8567
+  ]
  },
  "term.24": {
   "src": "media/img/sci.weather.ice-ages.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0788,
+   0.0333,
+   0.8425,
+   0.8967
+  ]
  },
  "term.25": {
   "src": "media/img/sci.weather.ice-ages.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.783,
+  "crop": [
+   0.2512,
+   0.0817,
+   0.4975,
+   0.8467
+  ]
  },
  "term.26": {
   "src": "media/img/sci.weather.ice-ages.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.095,
+   0.035,
+   0.81,
+   0.86
+  ]
  },
  "term.27": {
   "src": "media/img/sci.weather.ice-ages.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.07,
+   0.0333,
+   0.8475,
+   0.7883
+  ]
  },
  "term.28": {
   "src": "media/img/sci.weather.ice-ages.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.9425,
+   0.895
+  ]
  },
  "term.29": {
   "src": "media/img/sci.weather.ice-ages.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.weather.ice-ages.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.1875,
+   0.0833,
+   0.625,
+   0.905
+  ]
  },
  "term.30": {
   "src": "media/img/sci.weather.ice-ages.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.821,
+  "crop": [
+   0.2025,
+   0.0333,
+   0.595,
+   0.9667
+  ]
  },
  "term.31": {
   "src": "media/img/sci.weather.ice-ages.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.weather.ice-ages.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.12,
+   0.0333,
+   0.7525,
+   0.9483
+  ]
  },
  "term.33": {
   "src": "media/img/sci.weather.ice-ages.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.876,
+  "crop": [
+   0.1825,
+   0.0333,
+   0.635,
+   0.9667
+  ]
  },
  "term.34": {
   "src": "media/img/sci.weather.ice-ages.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.721,
+  "crop": [
+   0.0075,
+   0.0183,
+   0.985,
+   0.7633
+  ]
  },
  "term.35": {
   "src": "media/img/sci.weather.ice-ages.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.914,
+  "crop": [
+   0.1875,
+   0.0833,
+   0.625,
+   0.9117
+  ]
  },
  "term.36": {
   "src": "media/img/sci.weather.ice-ages.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.weather.ice-ages.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.weather.ice-ages.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.105,
+   0.0333,
+   0.8125,
+   0.8717
+  ]
  },
  "term.39": {
   "src": "media/img/sci.weather.ice-ages.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.weather.ice-ages.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.914,
+  "crop": [
+   0.1875,
+   0.0833,
+   0.625,
+   0.9117
+  ]
  },
  "term.40": {
   "src": "media/img/sci.weather.ice-ages.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.105,
+   0.035,
+   0.815,
+   0.87
+  ]
  },
  "term.41": {
   "src": "media/img/sci.weather.ice-ages.L5/term.41.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.42": {
   "src": "media/img/sci.weather.ice-ages.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.43": {
   "src": "media/img/sci.weather.ice-ages.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.12,
+   0.0333,
+   0.76,
+   0.9283
+  ]
  },
  "term.44": {
   "src": "media/img/sci.weather.ice-ages.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.599,
+  "crop": [
+   0.1325,
+   0.165,
+   0.6975,
+   0.5817
+  ]
  },
  "term.5": {
   "src": "media/img/sci.weather.ice-ages.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.135,
+  "crop": [
+   0.0575,
+   0.215,
+   0.8912,
+   0.5567
+  ]
  },
  "term.6": {
   "src": "media/img/sci.weather.ice-ages.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.563,
+  "crop": [
+   0.0075,
+   0.0183,
+   0.985,
+   0.84
+  ]
  },
  "term.7": {
   "src": "media/img/sci.weather.ice-ages.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.weather.ice-ages.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.weather.ice-ages.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

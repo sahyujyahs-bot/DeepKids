@@ -1,286 +1,507 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.1.webp",
-  "credit": "High Contrast, CC BY 3.0 de, via Wikimedia Commons"
+  "credit": "High Contrast, CC BY 3.0 de, via Wikimedia Commons",
+  "ar": 0.677
  },
  "expl.2": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.757,
+  "crop": [
+   0.1737,
+   0.0738,
+   0.7012,
+   0.9262
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.3.webp",
-  "credit": "NASA/Bill Ingalls, public domain"
+  "credit": "NASA/Bill Ingalls, public domain",
+  "ar": 0.667
  },
  "expl.4": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.4.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.502
  },
  "expl.5": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.5.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "expl.6": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.6.webp",
-  "credit": "James Blair - NASA - JSC, public domain"
+  "credit": "James Blair - NASA - JSC, public domain",
+  "ar": 1.46
  },
  "expl.7": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.732,
+  "crop": [
+   0.0,
+   0.3262,
+   1.0,
+   0.5775
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.sky.exploring-space.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0775,
+   0.14,
+   0.8275,
+   0.7362
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.a2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.34
  },
  "flow.a3": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0188,
+   0.1025,
+   0.9675,
+   0.7738
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.628,
+  "crop": [
+   0.0238,
+   0.2875,
+   0.9525,
+   0.585
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.a5.webp",
-  "credit": "NASA/Kim Shiflett, public domain"
+  "credit": "NASA/Kim Shiflett, public domain",
+  "ar": 1.501
  },
  "flow.c1": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.c1.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.34
  },
  "flow.c2": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e1": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.e1.webp",
-  "credit": "derivative work: Forrestjunky Candle-flame-and-reflection.jpg: Richard W.M. Jone, Public domain, via Wikimedia Commons"
+  "credit": "derivative work: Forrestjunky Candle-flame-and-reflection.jpg: Richard W.M. Jone, Public domain, via Wikimedia Commons",
+  "ar": 1.175
  },
  "flow.e2": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.e2.webp",
-  "credit": "The original uploader was Mis306 at English Wikibooks., Public domain, via Wikimedia Commons"
+  "credit": "The original uploader was Mis306 at English Wikibooks., Public domain, via Wikimedia Commons",
+  "ar": 1.521,
+  "crop": [
+   0.029,
+   0.1164,
+   0.9516,
+   0.8362
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.e3.webp",
-  "credit": "NASA/JPL/USGS, public domain"
+  "credit": "NASA/JPL/USGS, public domain",
+  "ar": 1.0
  },
  "flow.p1": {
   "src": "media/img/sci.sky.exploring-space.L3/flow.p1.webp",
-  "credit": "NASA/Bill Ingalls, public domain"
+  "credit": "NASA/Bill Ingalls, public domain",
+  "ar": 1.59
  },
  "intro": {
   "src": "media/img/sci.sky.exploring-space.L3/intro.webp",
-  "credit": "NASA/Bill Ingalls, public domain"
+  "credit": "NASA/Bill Ingalls, public domain",
+  "ar": 0.815
  },
  "roots.0": {
   "src": "media/img/sci.sky.exploring-space.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.951,
+  "crop": [
+   0.0,
+   0.3408,
+   1.0,
+   0.6592
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.593,
+  "crop": [
+   0.02,
+   0.0756,
+   0.98,
+   0.791
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a3.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0788,
+   0.0225,
+   0.865,
+   0.9486
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.0738,
+   0.0498,
+   0.8462,
+   0.9051
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.475,
+  "crop": [
+   0.0262,
+   0.0498,
+   0.9738,
+   0.8489
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a5.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.a5.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286
  },
  "setup.c1.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.0,
+   0.1265,
+   1.0,
+   0.8735
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.72,
+  "crop": [
+   0.0,
+   0.2263,
+   1.0,
+   0.7737
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.516,
+  "crop": [
+   0.0412,
+   0.1775,
+   0.9588,
+   0.6325
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.11,
+   0.0075,
+   0.89,
+   0.915
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.11,
+   0.0,
+   0.89,
+   0.9225
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0,
+   0.0088,
+   1.0,
+   0.8425
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0,
+   0.0088,
+   1.0,
+   0.8425
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0,
+   0.1412,
+   1.0,
+   0.8588
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.1131,
+   1.0,
+   0.8869
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.exploring-space.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.1115,
+   1.0,
+   0.8885
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sky.exploring-space.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.exploring-space.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.sky.exploring-space.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.sky.exploring-space.L3/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.sky.exploring-space.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.sky.exploring-space.L3/summary.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.504
  },
  "term.0": {
   "src": "media/img/sci.sky.exploring-space.L3/term.0.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.778
  },
  "term.1": {
   "src": "media/img/sci.sky.exploring-space.L3/term.1.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.509
  },
  "term.10": {
   "src": "media/img/sci.sky.exploring-space.L3/term.10.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "term.11": {
   "src": "media/img/sci.sky.exploring-space.L3/term.11.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.014
  },
  "term.12": {
   "src": "media/img/sci.sky.exploring-space.L3/term.12.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 0.998
  },
  "term.13": {
   "src": "media/img/sci.sky.exploring-space.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.0188,
+   0.045,
+   0.9625,
+   0.9238
+  ]
  },
  "term.2": {
   "src": "media/img/sci.sky.exploring-space.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.879,
+  "crop": [
+   0.0962,
+   0.0788,
+   0.7438,
+   0.8462
+  ]
  },
  "term.3": {
   "src": "media/img/sci.sky.exploring-space.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.0188,
+   0.1025,
+   0.9125,
+   0.7725
+  ]
  },
  "term.4": {
   "src": "media/img/sci.sky.exploring-space.L3/term.4.webp",
-  "credit": "NASA/Bill Ingalls, public domain"
+  "credit": "NASA/Bill Ingalls, public domain",
+  "ar": 0.665
  },
  "term.5": {
   "src": "media/img/sci.sky.exploring-space.L3/term.5.webp",
-  "credit": "NASA/Bill Ingalls, public domain"
+  "credit": "NASA/Bill Ingalls, public domain",
+  "ar": 0.684
  },
  "term.6": {
   "src": "media/img/sci.sky.exploring-space.L3/term.6.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.7": {
   "src": "media/img/sci.sky.exploring-space.L3/term.7.webp",
-  "credit": "NASA/Robert Markowitz, public domain"
+  "credit": "NASA/Robert Markowitz, public domain",
+  "ar": 1.501
  },
  "term.8": {
   "src": "media/img/sci.sky.exploring-space.L3/term.8.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.331
  },
  "term.9": {
   "src": "media/img/sci.sky.exploring-space.L3/term.9.webp",
-  "credit": "Tomomarusan, CC BY 2.5, via Wikimedia Commons"
+  "credit": "Tomomarusan, CC BY 2.5, via Wikimedia Commons",
+  "ar": 0.631
  }
 }

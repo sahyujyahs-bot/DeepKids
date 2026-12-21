@@ -1,262 +1,567 @@
 {
  "expl.0": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.0,
+   0.32,
+   1.0,
+   0.68
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.0362,
+   0.12,
+   0.9312,
+   0.75
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.731,
+  "crop": [
+   0.0175,
+   0.2212,
+   0.965,
+   0.5575
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.12": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.13": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.045,
+   0.045,
+   0.9112,
+   0.9175
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.19,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.135,
+   1.0,
+   0.865
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.615,
+  "crop": [
+   0.0,
+   0.3838,
+   0.995,
+   0.6162
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.food.caring-for-food.L1/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.food.caring-for-food.L1/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.1262,
+   0.0733,
+   0.7512,
+   0.8817
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.food.caring-for-food.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.791,
+  "crop": [
+   0.0438,
+   0.3,
+   0.8825,
+   0.4217
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.food.caring-for-food.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0625,
+   0.0783,
+   0.8788,
+   0.87
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.food.caring-for-food.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.573,
+  "crop": [
+   0.0162,
+   0.0983,
+   0.9675,
+   0.82
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.food.caring-for-food.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.04,
+   0.0983,
+   0.9275,
+   0.8267
+  ]
  },
  "intro": {
   "src": "media/img/sci.food.caring-for-food.L1/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.food.caring-for-food.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.969,
+  "crop": [
+   0.065,
+   0.05,
+   0.8725,
+   0.9
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.0,
+   0.1888,
+   1.0,
+   0.8062
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0,
+   0.145,
+   1.0,
+   0.855
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.156,
+  "crop": [
+   0.0,
+   0.5362,
+   1.0,
+   0.4638
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.964,
+  "crop": [
+   0.0725,
+   0.0188,
+   0.8588,
+   0.8912
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.027,
+  "crop": [
+   0.0362,
+   0.1112,
+   0.905,
+   0.8812
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.156,
+  "crop": [
+   0.0,
+   0.5362,
+   1.0,
+   0.4638
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.food.caring-for-food.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.995,
+  "crop": [
+   0.0462,
+   0.045,
+   0.9125,
+   0.9175
+  ]
  },
  "story.0": {
   "src": "media/img/sci.food.caring-for-food.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.food.caring-for-food.L1/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.food.caring-for-food.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.4": {
   "src": "media/img/sci.food.caring-for-food.L1/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.food.caring-for-food.L1/summary.webp",
-  "credit": "Bill Stafford · Public domain · Wikimedia Commons"
+  "credit": "Bill Stafford · Public domain · Wikimedia Commons",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.food.caring-for-food.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0,
+   0.0912,
+   1.0,
+   0.8862
+  ]
  },
  "term.1": {
   "src": "media/img/sci.food.caring-for-food.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.399,
+  "crop": [
+   0.0,
+   0.285,
+   1.0,
+   0.715
+  ]
  },
  "term.10": {
   "src": "media/img/sci.food.caring-for-food.L1/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.345,
+   1.0,
+   0.655
+  ]
  },
  "term.11": {
   "src": "media/img/sci.food.caring-for-food.L1/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.0,
+   0.1162,
+   1.0,
+   0.8838
+  ]
  },
  "term.12": {
   "src": "media/img/sci.food.caring-for-food.L1/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.111,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.9
+  ]
  },
  "term.13": {
   "src": "media/img/sci.food.caring-for-food.L1/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.14": {
   "src": "media/img/sci.food.caring-for-food.L1/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.3325,
+   1.0,
+   0.6675
+  ]
  },
  "term.15": {
   "src": "media/img/sci.food.caring-for-food.L1/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.food.caring-for-food.L1/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.77
+  ]
  },
  "term.17": {
   "src": "media/img/sci.food.caring-for-food.L1/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.food.caring-for-food.L1/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.0,
+   0.2925,
+   1.0,
+   0.7075
+  ]
  },
  "term.19": {
   "src": "media/img/sci.food.caring-for-food.L1/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "term.2": {
   "src": "media/img/sci.food.caring-for-food.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.20": {
   "src": "media/img/sci.food.caring-for-food.L1/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.076,
+  "crop": [
+   0.0462,
+   0.075,
+   0.9162,
+   0.8512
+  ]
  },
  "term.21": {
   "src": "media/img/sci.food.caring-for-food.L1/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.2925,
+   1.0,
+   0.665
+  ]
  },
  "term.22": {
   "src": "media/img/sci.food.caring-for-food.L1/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.1238,
+   0.2512,
+   0.7512,
+   0.5038
+  ]
  },
  "term.23": {
   "src": "media/img/sci.food.caring-for-food.L1/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.926,
+  "crop": [
+   0.1362,
+   0.0288,
+   0.8388,
+   0.9062
+  ]
  },
  "term.3": {
   "src": "media/img/sci.food.caring-for-food.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.food.caring-for-food.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.595,
+  "crop": [
+   0.2962,
+   0.2312,
+   0.4575,
+   0.7688
+  ]
  },
  "term.5": {
   "src": "media/img/sci.food.caring-for-food.L1/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.food.caring-for-food.L1/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.7712
+  ]
  },
  "term.7": {
   "src": "media/img/sci.food.caring-for-food.L1/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.346,
+  "crop": [
+   0.0,
+   0.5738,
+   1.0,
+   0.4262
+  ]
  },
  "term.8": {
   "src": "media/img/sci.food.caring-for-food.L1/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0,
+   0.1562,
+   1.0,
+   0.8012
+  ]
  },
  "term.9": {
   "src": "media/img/sci.food.caring-for-food.L1/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0,
+   0.0938,
+   1.0,
+   0.885
+  ]
  }
 }

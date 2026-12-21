@@ -1,278 +1,677 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.0175,
+   0.0662,
+   0.95,
+   0.8675
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.055,
+  "crop": [
+   0.1288,
+   0.0312,
+   0.8662,
+   0.8212
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.0238,
+   0.0138,
+   0.9762,
+   0.7375
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0238,
+   0.0138,
+   0.9512,
+   0.7375
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0362,
+   0.0399,
+   0.9312,
+   0.8918
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.539,
+  "crop": [
+   0.0088,
+   0.1032,
+   0.9812,
+   0.8486
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/expl.6.webp",
-  "credit": "Philipp Hoenle, CC0, via iNaturalist"
+  "credit": "Philipp Hoenle, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.019,
+  "crop": [
+   0.0188,
+   0.0662,
+   0.8838,
+   0.8675
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.8575
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0462,
+   0.065,
+   0.915,
+   0.8925
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.031,
+  "crop": [
+   0.0188,
+   0.055,
+   0.9625,
+   0.9338
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.0562,
+   0.0562,
+   0.895,
+   0.8912
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.971,
+  "crop": [
+   0.12,
+   0.0162,
+   0.7488,
+   0.7712
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.067,
+  "crop": [
+   0.0462,
+   0.0638,
+   0.9538,
+   0.8938
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.122,
+  "crop": [
+   0.01,
+   0.02,
+   0.98,
+   0.8738
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0062,
+   0.145,
+   0.985,
+   0.765
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0238,
+   0.0138,
+   0.9512,
+   0.7375
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.0,
+   0.0462,
+   1.0,
+   0.7962
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0462,
+   0.055,
+   0.915,
+   0.8925
+  ]
  },
  "intro": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.367,
+  "crop": [
+   0.0,
+   0.3659,
+   1.0,
+   0.6341
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.041,
+  "crop": [
+   0.0,
+   0.2645,
+   1.0,
+   0.7355
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a2.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.414,
+  "crop": [
+   0.085,
+   0.0263,
+   0.8925,
+   0.9475
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.08,
+   0.0713,
+   0.84,
+   0.8593
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.544,
+  "crop": [
+   0.0262,
+   0.0394,
+   0.9475,
+   0.9212
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.798,
+  "crop": [
+   0.0,
+   0.1651,
+   1.0,
+   0.8349
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.184,
+  "crop": [
+   0.085,
+   0.0394,
+   0.7488,
+   0.9493
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.865,
+  "crop": [
+   0.0,
+   0.1951,
+   1.0,
+   0.8049
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.544,
+  "crop": [
+   0.0262,
+   0.0394,
+   0.9475,
+   0.9212
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.1462,
+   0.0882,
+   0.7075,
+   0.8255
+  ]
  },
  "setup.a6.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.1462,
+   0.0882,
+   0.7075,
+   0.8255
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.152,
+  "crop": [
+   0.0588,
+   0.1038,
+   0.9262,
+   0.8038
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.0525,
+   0.1475,
+   0.895,
+   0.7837
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.0525,
+   0.085,
+   0.895,
+   0.865
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.263,
+  "crop": [
+   0.0588,
+   0.115,
+   0.8825,
+   0.6988
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.0038,
+   0.0275,
+   0.9338,
+   0.93
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.939,
+  "crop": [
+   0.06,
+   0.0075,
+   0.88,
+   0.9375
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.06,
+   0.0062,
+   0.88,
+   0.745
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0888,
+   0.33,
+   0.7912,
+   0.5638
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.502,
+  "crop": [
+   0.1038,
+   0.0763,
+   0.7925,
+   0.8474
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606
  },
  "setup.g2.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0525,
+   0.0241,
+   0.765,
+   0.9056
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.954,
+  "crop": [
+   0.06,
+   0.1606,
+   0.9112,
+   0.749
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.0312,
+   0.2925,
+   0.9175,
+   0.7012
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.0475,
+   0.1038,
+   0.9038,
+   0.805
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.035,
+   0.2037,
+   0.93,
+   0.7962
+  ]
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.031,
+  "crop": [
+   0.0825,
+   0.1025,
+   0.8425,
+   0.8175
+  ]
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.0562,
+   0.0825,
+   0.895,
+   0.8562
+  ]
  },
  "term.1": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.888,
+  "crop": [
+   0.0662,
+   0.0,
+   0.8638,
+   0.9725
+  ]
  },
  "term.10": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.11": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.006,
+  "crop": [
+   0.0562,
+   0.0562,
+   0.8962,
+   0.8912
+  ]
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.8775
+  ]
  },
  "term.3": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.998,
+  "crop": [
+   0.125,
+   0.1238,
+   0.75,
+   0.7512
+  ]
  },
  "term.4": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0,
+   0.0912,
+   1.0,
+   0.795
+  ]
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.961,
+  "crop": [
+   0.13,
+   0.1062,
+   0.74,
+   0.77
+  ]
  },
  "term.6": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.019,
+  "crop": [
+   0.0262,
+   0.035,
+   0.9475,
+   0.93
+  ]
  },
  "term.7": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.044,
+  "crop": [
+   0.055,
+   0.0738,
+   0.89,
+   0.8525
+  ]
  },
  "term.8": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0375,
+   0.0562,
+   0.9325,
+   0.91
+  ]
  },
  "term.9": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.1188,
+   0.0938,
+   0.7875,
+   0.8225
+  ]
  }
 }

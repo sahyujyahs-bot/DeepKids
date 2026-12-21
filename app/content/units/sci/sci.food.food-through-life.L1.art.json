@@ -1,446 +1,1031 @@
 {
  "expl.0": {
   "src": "media/img/sci.food.food-through-life.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.0,
+   0.1238,
+   1.0,
+   0.8762
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.food.food-through-life.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.10": {
   "src": "media/img/sci.food.food-through-life.L1/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.577,
+  "crop": [
+   0.0325,
+   0.2138,
+   0.9225,
+   0.585
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.food.food-through-life.L1/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.16,
+  "crop": [
+   0.01,
+   0.37,
+   0.9612,
+   0.445
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.food.food-through-life.L1/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.13": {
   "src": "media/img/sci.food.food-through-life.L1/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.674,
+  "crop": [
+   0.23,
+   0.0213,
+   0.6325,
+   0.9388
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.food.food-through-life.L1/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.385,
+   1.0,
+   0.615
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.food.food-through-life.L1/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.16": {
   "src": "media/img/sci.food.food-through-life.L1/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.453,
+  "crop": [
+   0.0488,
+   0.015,
+   0.9262,
+   0.9568
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.food.food-through-life.L1/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.18": {
   "src": "media/img/sci.food.food-through-life.L1/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.2925,
+   1.0,
+   0.6175
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.food.food-through-life.L1/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.87
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.food.food-through-life.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.045,
+   0.0862,
+   0.9488,
+   0.9138
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.food.food-through-life.L1/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.0,
+   0.2225,
+   1.0,
+   0.7775
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.food.food-through-life.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.798,
+  "crop": [
+   0.0,
+   0.1651,
+   1.0,
+   0.8349
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.food.food-through-life.L1/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.5": {
   "src": "media/img/sci.food.food-through-life.L1/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.185,
+   0.9925,
+   0.63
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.food.food-through-life.L1/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.755
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.food.food-through-life.L1/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.3325,
+   1.0,
+   0.6675
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.food.food-through-life.L1/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.885,
+  "crop": [
+   0.1062,
+   0.0762,
+   0.7875,
+   0.89
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.food.food-through-life.L1/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0,
+   0.23,
+   1.0,
+   0.77
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.food.food-through-life.L1/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.503,
+  "crop": [
+   0.0,
+   0.0967,
+   0.9338,
+   0.8283
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.food.food-through-life.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.675,
+  "crop": [
+   0.055,
+   0.28,
+   0.8862,
+   0.4417
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.food.food-through-life.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.407,
+  "crop": [
+   0.0712,
+   0.075,
+   0.9288,
+   0.88
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.food.food-through-life.L1/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.035,
+   0.0683,
+   0.9062,
+   0.8867
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.food.food-through-life.L1/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.055,
+   0.0833,
+   0.8712,
+   0.8717
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.food.food-through-life.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.394,
+  "crop": [
+   0.0475,
+   0.1,
+   0.8938,
+   0.855
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.food.food-through-life.L1/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.1462,
+   0.0833,
+   0.735,
+   0.8717
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.food.food-through-life.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0175,
+   0.12,
+   0.95,
+   0.7983
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.food.food-through-life.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.11,
+  "crop": [
+   0.1588,
+   0.0683,
+   0.7325,
+   0.88
+  ]
  },
  "flow.p2": {
   "src": "media/img/sci.food.food-through-life.L1/flow.p2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.1,
+  "crop": [
+   0.13,
+   0.0467,
+   0.7438,
+   0.9017
+  ]
  },
  "intro": {
   "src": "media/img/sci.food.food-through-life.L1/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.food.food-through-life.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.0,
+   0.295,
+   1.0,
+   0.705
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.3575,
+   1.0,
+   0.6425
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.3825,
+   1.0,
+   0.6175
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0,
+   0.25,
+   1.0,
+   0.75
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.194,
+  "crop": [
+   0.0,
+   0.1625,
+   1.0,
+   0.8375
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.995,
+  "crop": [
+   0.0,
+   0.4988,
+   1.0,
+   0.5012
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.819,
+  "crop": [
+   0.19,
+   0.1025,
+   0.735,
+   0.8975
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.032,
+  "crop": [
+   0.0275,
+   0.25,
+   0.945,
+   0.465
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.354,
+  "crop": [
+   0.0,
+   0.2612,
+   1.0,
+   0.7388
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.485,
+  "crop": [
+   0.075,
+   0.16,
+   0.8425,
+   0.5675
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.263,
+  "crop": [
+   0.0,
+   0.2112,
+   0.9962,
+   0.7887
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.food.food-through-life.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.75,
+  "crop": [
+   0.125,
+   0.0,
+   0.75,
+   1.0
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.3575,
+   1.0,
+   0.6425
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.0,
+   0.35,
+   1.0,
+   0.65
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.49,
+  "crop": [
+   0.2875,
+   0.0,
+   0.49,
+   1.0
+  ]
  },
  "setup.p2.0": {
   "src": "media/img/sci.food.food-through-life.L1/setup.p2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.0,
+   0.295,
+   1.0,
+   0.705
+  ]
  },
  "setup.p2.1": {
   "src": "media/img/sci.food.food-through-life.L1/setup.p2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.011,
+  "crop": [
+   0.0775,
+   0.0975,
+   0.9125,
+   0.9025
+  ]
  },
  "story.0": {
   "src": "media/img/sci.food.food-through-life.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.food.food-through-life.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.3": {
   "src": "media/img/sci.food.food-through-life.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.food.food-through-life.L1/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.food.food-through-life.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.065,
+   1.0,
+   0.815
+  ]
  },
  "term.1": {
   "src": "media/img/sci.food.food-through-life.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.3137,
+   1.0,
+   0.6012
+  ]
  },
  "term.10": {
   "src": "media/img/sci.food.food-through-life.L1/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.1762,
+   0.0817,
+   0.6475,
+   0.6967
+  ]
  },
  "term.11": {
   "src": "media/img/sci.food.food-through-life.L1/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.food.food-through-life.L1/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.138,
+  "crop": [
+   0.0962,
+   0.0875,
+   0.7962,
+   0.7
+  ]
  },
  "term.13": {
   "src": "media/img/sci.food.food-through-life.L1/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.14": {
   "src": "media/img/sci.food.food-through-life.L1/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0,
+   0.2062,
+   1.0,
+   0.6238
+  ]
  },
  "term.15": {
   "src": "media/img/sci.food.food-through-life.L1/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.517,
+  "crop": [
+   0.2775,
+   0.0575,
+   0.445,
+   0.8612
+  ]
  },
  "term.16": {
   "src": "media/img/sci.food.food-through-life.L1/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.67,
+  "crop": [
+   0.0,
+   0.2037,
+   1.0,
+   0.5988
+  ]
  },
  "term.17": {
   "src": "media/img/sci.food.food-through-life.L1/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.food.food-through-life.L1/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.19": {
   "src": "media/img/sci.food.food-through-life.L1/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.12,
+   0.08,
+   0.76,
+   0.7317
+  ]
  },
  "term.2": {
   "src": "media/img/sci.food.food-through-life.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0,
+   0.1462,
+   1.0,
+   0.7938
+  ]
  },
  "term.20": {
   "src": "media/img/sci.food.food-through-life.L1/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.2088,
+   0.08,
+   0.6312,
+   0.7467
+  ]
  },
  "term.21": {
   "src": "media/img/sci.food.food-through-life.L1/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.22": {
   "src": "media/img/sci.food.food-through-life.L1/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.0,
+  "crop": [
+   0.0888,
+   0.5383,
+   0.82,
+   0.2733
+  ]
  },
  "term.23": {
   "src": "media/img/sci.food.food-through-life.L1/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.145,
+   0.0817,
+   0.685,
+   0.78
+  ]
  },
  "term.24": {
   "src": "media/img/sci.food.food-through-life.L1/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.995,
+  "crop": [
+   0.0,
+   0.4988,
+   1.0,
+   0.5012
+  ]
  },
  "term.25": {
   "src": "media/img/sci.food.food-through-life.L1/term.25.webp",
-  "credit": "Samuel Vernon, Porringer, The Metropolitan Museum of Art, public domain (CC0)"
+  "credit": "Samuel Vernon, Porringer, The Metropolitan Museum of Art, public domain (CC0)",
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.food.food-through-life.L1/term.26.webp",
-  "credit": "Unknown maker, Bowl, The Metropolitan Museum of Art, public domain (CC0)"
+  "credit": "Unknown maker, Bowl, The Metropolitan Museum of Art, public domain (CC0)",
+  "ar": 1.432
  },
  "term.27": {
   "src": "media/img/sci.food.food-through-life.L1/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.1762,
+   0.08,
+   0.6475,
+   0.6983
+  ]
  },
  "term.28": {
   "src": "media/img/sci.food.food-through-life.L1/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "term.29": {
   "src": "media/img/sci.food.food-through-life.L1/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.0,
+   0.065,
+   1.0,
+   0.85
+  ]
  },
  "term.3": {
   "src": "media/img/sci.food.food-through-life.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.915,
+  "crop": [
+   0.2325,
+   0.0783,
+   0.6062,
+   0.8833
+  ]
  },
  "term.30": {
   "src": "media/img/sci.food.food-through-life.L1/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.02,
+  "crop": [
+   0.0712,
+   0.1312,
+   0.8862,
+   0.8688
+  ]
  },
  "term.31": {
   "src": "media/img/sci.food.food-through-life.L1/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.9,
+  "crop": [
+   0.0912,
+   0.0912,
+   0.8175,
+   0.9088
+  ]
  },
  "term.32": {
   "src": "media/img/sci.food.food-through-life.L1/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.873,
+  "crop": [
+   0.0538,
+   0.0225,
+   0.8538,
+   0.9775
+  ]
  },
  "term.33": {
   "src": "media/img/sci.food.food-through-life.L1/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.75,
+  "crop": [
+   0.125,
+   0.0,
+   0.75,
+   1.0
+  ]
  },
  "term.34": {
   "src": "media/img/sci.food.food-through-life.L1/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.35": {
   "src": "media/img/sci.food.food-through-life.L1/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.36": {
   "src": "media/img/sci.food.food-through-life.L1/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.31,
+  "crop": [
+   0.0,
+   0.24,
+   0.935,
+   0.7138
+  ]
  },
  "term.37": {
   "src": "media/img/sci.food.food-through-life.L1/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.914,
+  "crop": [
+   0.0,
+   0.4775,
+   1.0,
+   0.5225
+  ]
  },
  "term.38": {
   "src": "media/img/sci.food.food-through-life.L1/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.39": {
   "src": "media/img/sci.food.food-through-life.L1/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.food.food-through-life.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "term.40": {
   "src": "media/img/sci.food.food-through-life.L1/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.0,
+   0.0712,
+   1.0,
+   0.8638
+  ]
  },
  "term.41": {
   "src": "media/img/sci.food.food-through-life.L1/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.825
+  ]
  },
  "term.42": {
   "src": "media/img/sci.food.food-through-life.L1/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0,
+   0.245,
+   1.0,
+   0.755
+  ]
  },
  "term.43": {
   "src": "media/img/sci.food.food-through-life.L1/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.28,
+   1.0,
+   0.63
+  ]
  },
  "term.44": {
   "src": "media/img/sci.food.food-through-life.L1/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.0,
+   0.2612,
+   1.0,
+   0.6562
+  ]
  },
  "term.45": {
   "src": "media/img/sci.food.food-through-life.L1/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.782,
+  "crop": [
+   0.0,
+   0.4388,
+   1.0,
+   0.5612
+  ]
  },
  "term.46": {
   "src": "media/img/sci.food.food-through-life.L1/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.434,
+  "crop": [
+   0.0,
+   0.1575,
+   1.0,
+   0.6975
+  ]
  },
  "term.47": {
   "src": "media/img/sci.food.food-through-life.L1/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.919,
+  "crop": [
+   0.0075,
+   0.3312,
+   0.985,
+   0.3375
+  ]
  },
  "term.5": {
   "src": "media/img/sci.food.food-through-life.L1/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.817,
+  "crop": [
+   0.1312,
+   0.07,
+   0.7375,
+   0.9025
+  ]
  },
  "term.6": {
   "src": "media/img/sci.food.food-through-life.L1/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.79,
+  "crop": [
+   0.2938,
+   0.0817,
+   0.4512,
+   0.7617
+  ]
  },
  "term.7": {
   "src": "media/img/sci.food.food-through-life.L1/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.473,
+  "crop": [
+   0.3713,
+   0.08,
+   0.2588,
+   0.73
+  ]
  },
  "term.8": {
   "src": "media/img/sci.food.food-through-life.L1/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.204,
+  "crop": [
+   0.22,
+   0.08,
+   0.56,
+   0.62
+  ]
  },
  "term.9": {
   "src": "media/img/sci.food.food-through-life.L1/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

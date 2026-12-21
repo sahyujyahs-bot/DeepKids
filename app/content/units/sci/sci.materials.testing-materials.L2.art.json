@@ -1,182 +1,353 @@
 {
  "expl.0": {
   "src": "media/img/sci.materials.testing-materials.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.1": {
   "src": "media/img/sci.materials.testing-materials.L2/expl.1.webp",
-  "credit": "JustMaiko, CC BY 3.0, via Wikimedia Commons"
+  "credit": "JustMaiko, CC BY 3.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "expl.2": {
   "src": "media/img/sci.materials.testing-materials.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0225,
+   0.0033,
+   0.955,
+   0.8636
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.materials.testing-materials.L2/expl.3.webp",
-  "credit": "Olga Aleksandra, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Olga Aleksandra, CC BY 4.0, via Wikimedia Commons",
+  "ar": 0.75
  },
  "expl.4": {
   "src": "media/img/sci.materials.testing-materials.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a1": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.506,
+  "crop": [
+   0.0,
+   0.0649,
+   0.9488,
+   0.8386
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.1181,
+   1.0,
+   0.8819
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.607,
+  "crop": [
+   0.0138,
+   0.11,
+   0.9725,
+   0.8067
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.c1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.e1": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.e1.webp",
-  "credit": "Dean Hochman, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Dean Hochman, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.59
  },
  "flow.e2": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.g1": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.0238,
+   0.1198,
+   0.9188,
+   0.8436
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.materials.testing-materials.L2/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "intro": {
   "src": "media/img/sci.materials.testing-materials.L2/intro.webp",
-  "credit": "Zachary Crespin, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Zachary Crespin, CC BY 4.0, via Wikimedia Commons",
+  "ar": 0.75
  },
  "roots.0": {
   "src": "media/img/sci.materials.testing-materials.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.038,
+  "crop": [
+   0.0325,
+   0.0482,
+   0.935,
+   0.6554
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.609,
+  "crop": [
+   0.0162,
+   0.0518,
+   0.9612,
+   0.8536
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.0325,
+   0.0625,
+   0.935,
+   0.8929
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.0,
+   0.1518,
+   1.0,
+   0.8482
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.677,
+  "crop": [
+   0.0,
+   0.1482,
+   1.0,
+   0.8518
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.946,
+  "crop": [
+   0.0012,
+   0.0786,
+   0.9975,
+   0.7321
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.164,
+  "crop": [
+   0.0538,
+   0.1716,
+   0.8925,
+   0.5779
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.616,
+  "crop": [
+   0.0,
+   0.1331,
+   1.0,
+   0.8669
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.831,
+  "crop": [
+   0.0538,
+   0.1716,
+   0.92,
+   0.704
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.301,
+  "crop": [
+   0.0312,
+   0.2242,
+   0.9375,
+   0.5709
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.656,
+  "crop": [
+   0.0,
+   0.1541,
+   1.0,
+   0.8459
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1349,
+   1.0,
+   0.8651
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.materials.testing-materials.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.materials.testing-materials.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.materials.testing-materials.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.396,
+  "crop": [
+   0.0384,
+   0.0818,
+   0.9616,
+   0.9182
+  ]
  },
  "summary": {
   "src": "media/img/sci.materials.testing-materials.L2/summary.webp",
-  "credit": "Stiller Beobachter from Ansbach, Germany, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Stiller Beobachter from Ansbach, Germany, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.441
  },
  "term.0": {
   "src": "media/img/sci.materials.testing-materials.L2/term.0.webp",
-  "credit": "Мария Павлуша, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Мария Павлуша, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "term.1": {
   "src": "media/img/sci.materials.testing-materials.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.0,
+   0.09,
+   1.0,
+   0.85
+  ]
  },
  "term.2": {
   "src": "media/img/sci.materials.testing-materials.L2/term.2.webp",
-  "credit": "Dean Hochman, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Dean Hochman, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.59
  },
  "term.3": {
   "src": "media/img/sci.materials.testing-materials.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.044,
+  "crop": [
+   0.0362,
+   0.0562,
+   0.9262,
+   0.8875
+  ]
  },
  "term.4": {
   "src": "media/img/sci.materials.testing-materials.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0262,
+   0.2138,
+   0.9475,
+   0.7688
+  ]
  },
  "term.5": {
   "src": "media/img/sci.materials.testing-materials.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.materials.testing-materials.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.materials.testing-materials.L2/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

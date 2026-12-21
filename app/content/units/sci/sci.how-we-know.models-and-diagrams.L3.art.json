@@ -1,354 +1,705 @@
 {
  "expl.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.811,
+  "crop": [
+   0.1075,
+   0.1433,
+   0.86,
+   0.6333
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.11": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0475,
+   0.0507,
+   0.9212,
+   0.8818
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.611,
+  "crop": [
+   0.04,
+   0.0244,
+   0.92,
+   0.8574
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.12,
+   0.0183,
+   0.7738,
+   0.8783
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.358,
+  "crop": [
+   0.0537,
+   0.0281,
+   0.9463,
+   0.9284
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.17": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.037,
+  "crop": [
+   0.1275,
+   0.2267,
+   0.8275,
+   0.5417
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.5": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "expl.6": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.6.webp",
+  "drawn": true,
+  "ar": 0.922,
+  "crop": [
+   0.25,
+   0.015,
+   0.6625,
+   0.9583
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.563,
+  "crop": [
+   0.0173,
+   0.1382,
+   0.9827,
+   0.8388
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "roots.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.328,
+  "crop": [
+   0.1075,
+   0.21,
+   0.785,
+   0.7883
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.458,
+  "crop": [
+   0.023,
+   0.1074,
+   0.977,
+   0.8926
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.245,
+   0.0367,
+   0.755,
+   0.9633
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.956,
+  "crop": [
+   0.0,
+   0.3183,
+   1.0,
+   0.6817
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e3.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.47,
+  "crop": [
+   0.0461,
+   0.1355,
+   0.9539,
+   0.8645
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e3.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.401,
+  "crop": [
+   0.023,
+   0.0946,
+   0.952,
+   0.9054
+  ]
  },
  "story.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.84,
+  "crop": [
+   0.2612,
+   0.0817,
+   0.4775,
+   0.7583
+  ]
  },
  "term.1": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.633,
+  "crop": [
+   0.2838,
+   0.2367,
+   0.6775,
+   0.5533
+  ]
  },
  "term.10": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.17,
+   0.0817,
+   0.66,
+   0.6917
+  ]
  },
  "term.11": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.002,
+  "crop": [
+   0.2262,
+   0.08,
+   0.5462,
+   0.7267
+  ]
  },
  "term.12": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.121,
+  "crop": [
+   0.17,
+   0.1433,
+   0.66,
+   0.785
+  ]
  },
  "term.13": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.589,
+  "crop": [
+   0.33,
+   0.0483,
+   0.34,
+   0.77
+  ]
  },
  "term.14": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.868,
+  "crop": [
+   0.1312,
+   0.1133,
+   0.7612,
+   0.5433
+  ]
  },
  "term.15": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.18": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.081,
+  "crop": [
+   0.1325,
+   0.0933,
+   0.735,
+   0.9067
+  ]
  },
  "term.19": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.20": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.21": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.349,
+  "crop": [
+   0.0312,
+   0.325,
+   0.875,
+   0.4967
+  ]
  },
  "term.22": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.008,
+  "crop": [
+   0.1875,
+   0.0467,
+   0.625,
+   0.8267
+  ]
  },
  "term.23": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.856,
+  "crop": [
+   0.0825,
+   0.08,
+   0.8725,
+   0.6267
+  ]
  },
  "term.24": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.012,
+  "crop": [
+   0.1075,
+   0.2767,
+   0.81,
+   0.5367
+  ]
  },
  "term.25": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.1325,
+   0.0467,
+   0.735,
+   0.7267
+  ]
  },
  "term.26": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.28": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.777,
+  "crop": [
+   0.2325,
+   0.0767,
+   0.535,
+   0.9183
+  ]
  },
  "term.29": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.742,
+  "crop": [
+   0.2112,
+   0.26,
+   0.725,
+   0.555
+  ]
  },
  "term.3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.893,
+  "crop": [
+   0.2162,
+   0.2967,
+   0.7262,
+   0.5117
+  ]
  },
  "term.30": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.2325,
+   0.0633,
+   0.5988,
+   0.715
+  ]
  },
  "term.31": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.852,
+  "crop": [
+   0.2575,
+   0.0467,
+   0.56,
+   0.8767
+  ]
  },
  "term.32": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.33": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.34": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.1075,
+   0.1133,
+   0.785,
+   0.7467
+  ]
  },
  "term.35": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.293,
+  "crop": [
+   0.095,
+   0.115,
+   0.8225,
+   0.4783
+  ]
  },
  "term.36": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.36.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.37": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.494,
+  "crop": [
+   0.2,
+   0.24,
+   0.6425,
+   0.5733
+  ]
  },
  "term.38": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.085,
+  "crop": [
+   0.095,
+   0.1133,
+   0.7975,
+   0.51
+  ]
  },
  "term.39": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.39.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.4": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.2812,
+   0.08,
+   0.5387,
+   0.6133
+  ]
  },
  "term.40": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.405,
+  "crop": [
+   0.1025,
+   0.1717,
+   0.7938,
+   0.7533
+  ]
  },
  "term.41": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.2725,
+   0.2417,
+   0.44,
+   0.62
+  ]
  },
  "term.42": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.44": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.44.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.387,
+  "crop": [
+   0.0441,
+   0.0818,
+   0.9559,
+   0.9182
+  ]
  },
  "term.45": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.2462,
+   0.0817,
+   0.5725,
+   0.7
+  ]
  },
  "term.6": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.287,
+  "crop": [
+   0.1075,
+   0.11,
+   0.785,
+   0.8133
+  ]
  }
 }

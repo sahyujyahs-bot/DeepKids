@@ -1,414 +1,913 @@
 {
  "expl.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.155,
+  "crop": [
+   0.0662,
+   0.035,
+   0.8275,
+   0.955
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.0912,
+   0.0333,
+   0.7312,
+   0.9467
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.983,
+  "crop": [
+   0.2325,
+   0.0333,
+   0.6562,
+   0.89
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8888,
+   0.9233
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.727,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.7217
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.1162,
+   0.0333,
+   0.7975,
+   0.78
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.585,
+  "crop": [
+   0.0562,
+   0.0817,
+   0.8875,
+   0.7467
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.887,
+  "crop": [
+   0.2188,
+   0.0133,
+   0.6562,
+   0.9867
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.0,
+   0.1088,
+   1.0,
+   0.8912
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.855,
+  "crop": [
+   0.195,
+   0.035,
+   0.6188,
+   0.965
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.734,
+  "crop": [
+   0.015,
+   0.1295,
+   0.9688,
+   0.8386
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0312,
+   0.0333,
+   0.9375,
+   0.9533
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.9": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "flow.a1": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a7": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.a7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.ch2": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.ch3": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.ch3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p2": {
   "src": "media/img/sci.forces.everyday-forces.L4/flow.p2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "intro": {
   "src": "media/img/sci.forces.everyday-forces.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e3.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.455,
+  "crop": [
+   0.0825,
+   0.1933,
+   0.88,
+   0.8067
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e3.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e3.2": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0,
+   0.2033,
+   1.0,
+   0.7967
+  ]
  },
  "story.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.forces.everyday-forces.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.forces.everyday-forces.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.forces.everyday-forces.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.forces.everyday-forces.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.1075,
+   0.0817,
+   0.785,
+   0.8183
+  ]
  },
  "term.11": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.1075,
+   0.08,
+   0.785,
+   0.8733
+  ]
  },
  "term.13": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.655,
+  "crop": [
+   0.2988,
+   0.0367,
+   0.4562,
+   0.9283
+  ]
  },
  "term.15": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.912,
+  "crop": [
+   0.17,
+   0.035,
+   0.66,
+   0.965
+  ]
  },
  "term.18": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.862,
+  "crop": [
+   0.17,
+   0.0333,
+   0.7262,
+   0.52
+  ]
  },
  "term.19": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.763,
+  "crop": [
+   0.3575,
+   0.06,
+   0.5112,
+   0.8933
+  ]
  },
  "term.2": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.20": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.1038,
+   0.1133,
+   0.7912,
+   0.8083
+  ]
  },
  "term.21": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.947,
+  "crop": [
+   0.17,
+   0.03,
+   0.6262,
+   0.8817
+  ]
  },
  "term.23": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.614,
+  "crop": [
+   0.0312,
+   0.235,
+   0.92,
+   0.76
+  ]
  },
  "term.24": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.207,
+  "crop": [
+   0.1325,
+   0.0817,
+   0.735,
+   0.8117
+  ]
  },
  "term.25": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.26": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.371,
+  "crop": [
+   0.08,
+   0.0633,
+   0.85,
+   0.8267
+  ]
  },
  "term.27": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.78,
+  "crop": [
+   0.245,
+   0.11,
+   0.5088,
+   0.87
+  ]
  },
  "term.28": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.24,
+   0.16,
+   0.5188,
+   0.6183
+  ]
  },
  "term.29": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.503,
+  "crop": [
+   0.1825,
+   0.165,
+   0.635,
+   0.5633
+  ]
  },
  "term.3": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.30.webp",
-  "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 22.5"
+  "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 22.5",
+  "ar": 1.078
  },
  "term.31": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.914,
+  "crop": [
+   0.0575,
+   0.1133,
+   0.885,
+   0.6167
+  ]
  },
  "term.32": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.855,
+  "crop": [
+   0.2575,
+   0.0333,
+   0.51,
+   0.795
+  ]
  },
  "term.33": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.831,
+  "crop": [
+   0.245,
+   0.16,
+   0.51,
+   0.8183
+  ]
  },
  "term.34": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.1825,
+   0.0817,
+   0.645,
+   0.7233
+  ]
  },
  "term.35": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.094,
+  "crop": [
+   0.1525,
+   0.0817,
+   0.695,
+   0.8467
+  ]
  },
  "term.36": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.888,
+  "crop": [
+   0.0575,
+   0.21,
+   0.7975,
+   0.5633
+  ]
  },
  "term.38": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.7433
+  ]
  },
  "term.39": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.8225,
+   0.8617
+  ]
  },
  "term.4": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.954,
+  "crop": [
+   0.2325,
+   0.0767,
+   0.6162,
+   0.8617
+  ]
  },
  "term.40": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.40.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.638,
+  "crop": [
+   0.0,
+   0.1535,
+   1.0,
+   0.8133
+  ]
  },
  "term.41": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.1312,
+   0.0333,
+   0.7612,
+   0.7883
+  ]
  },
  "term.42": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.055,
+   0.08,
+   0.8862,
+   0.8983
+  ]
  },
  "term.43": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.1375,
+   0.0817,
+   0.6925,
+   0.6967
+  ]
  },
  "term.44": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.44.webp",
-  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 11.2"
+  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 11.2",
+  "ar": 1.268
  },
  "term.45": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.45.webp",
-  "credit": "OpenStax, University Physics Volume 3 (2016), CC BY 4.0, Figure 8.18"
+  "credit": "OpenStax, University Physics Volume 3 (2016), CC BY 4.0, Figure 8.18",
+  "ar": 1.104
  },
  "term.46": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.714,
+  "crop": [
+   0.0062,
+   0.1333,
+   0.9812,
+   0.7633
+  ]
  },
  "term.47": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.47.webp",
-  "credit": "OpenStax, University Physics Volume 2 (2016), CC BY 4.0, Figure 12.27"
+  "credit": "OpenStax, University Physics Volume 2 (2016), CC BY 4.0, Figure 12.27",
+  "ar": 1.569
  },
  "term.48": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.7562,
+   0.895
+  ]
  },
  "term.49": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.772,
+  "crop": [
+   0.12,
+   0.275,
+   0.7288,
+   0.5483
+  ]
  },
  "term.50": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.50.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.371,
+  "crop": [
+   0.1325,
+   0.1133,
+   0.735,
+   0.715
+  ]
  },
  "term.51": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.51.webp",
-  "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 11.14"
+  "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 11.14",
+  "ar": 1.392
  },
  "term.6": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.1662,
+   0.0817,
+   0.6675,
+   0.7417
+  ]
  },
  "term.7": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.1288,
+   0.0133,
+   0.8275,
+   0.9183
+  ]
  },
  "term.8": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.186,
+  "crop": [
+   0.1575,
+   0.08,
+   0.765,
+   0.86
+  ]
  }
 }

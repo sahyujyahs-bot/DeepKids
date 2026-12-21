@@ -1,202 +1,342 @@
 {
  "expl.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.0.webp",
-  "credit": "NRAO/AUI/NSF/NASA, public domain"
+  "credit": "NRAO/AUI/NSF/NASA, public domain",
+  "ar": 1.766
  },
  "expl.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.223,
+  "crop": [
+   0.0,
+   0.0912,
+   1.0,
+   0.8175
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.3.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.78
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.5.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "expl.6": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/expl.6.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.389
  },
  "flow.a1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.38,
+   1.0,
+   0.62
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/flow.a2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.p1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.0,
+   0.2138,
+   1.0,
+   0.7862
+  ]
  },
  "intro": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/intro.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "roots.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.276,
+  "crop": [
+   0.0,
+   0.2162,
+   1.0,
+   0.7837
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0,
+   0.2875,
+   1.0,
+   0.7125
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.2675,
+   1.0,
+   0.7325
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.971,
+  "crop": [
+   0.2037,
+   0.2037,
+   0.7538,
+   0.7762
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.997,
+  "crop": [
+   0.2037,
+   0.2037,
+   0.7738,
+   0.7762
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.c1.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.e1.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.p1.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.0575,
+   0.0375,
+   0.8675,
+   0.8946
+  ]
  },
  "story.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.247,
+  "crop": [
+   0.1574,
+   0.0997,
+   0.8426,
+   0.9003
+  ]
  },
  "story.6": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0575,
+   0.06,
+   0.885,
+   0.88
+  ]
  },
  "story.7": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/story.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/summary.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.501
  },
  "term.0": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.10.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "term.2": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.222,
+  "crop": [
+   0.0838,
+   0.2462,
+   0.8325,
+   0.6812
+  ]
  },
  "term.3": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.03,
+   0.0112,
+   0.9138,
+   0.8162
+  ]
  },
  "term.4": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.0112,
+   0.0112,
+   0.9325,
+   0.8162
+  ]
  },
  "term.5": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.6.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.331
  },
  "term.7": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.8": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.9": {
   "src": "media/img/sci.story-of-universe.black-holes.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

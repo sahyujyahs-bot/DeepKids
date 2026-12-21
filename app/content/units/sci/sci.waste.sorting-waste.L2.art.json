@@ -1,190 +1,399 @@
 {
  "expl.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.2": {
   "src": "media/img/sci.waste.sorting-waste.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.11,
+   0.0017,
+   0.775,
+   0.9967
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.waste.sorting-waste.L2/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a1": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a2": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.0625,
+   0.0467,
+   0.87,
+   0.9083
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.c1": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.e1": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.e2": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.1125,
+   0.02,
+   0.7788,
+   0.8902
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.waste.sorting-waste.L2/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.32,
+  "crop": [
+   0.0312,
+   0.0266,
+   0.9375,
+   0.9451
+  ]
  },
  "intro": {
   "src": "media/img/sci.waste.sorting-waste.L2/intro.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.0857,
+   1.0,
+   0.8857
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a2.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a2.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.511,
+  "crop": [
+   0.0162,
+   0.0464,
+   0.9538,
+   0.9018
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.0,
+   0.1125,
+   1.0,
+   0.8875
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.1107,
+   1.0,
+   0.8893
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.3312,
+   1.0,
+   0.6688
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0,
+   0.1412,
+   1.0,
+   0.8588
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.278,
+  "crop": [
+   0.0,
+   0.065,
+   1.0,
+   0.7825
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0,
+   0.2,
+   1.0,
+   0.8
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.608,
+  "crop": [
+   0.0,
+   0.0614,
+   1.0,
+   0.8286
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.532,
+  "crop": [
+   0.0,
+   0.0026,
+   1.0,
+   0.8696
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.911,
+  "crop": [
+   0.0175,
+   0.035,
+   0.8788,
+   0.965
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8625
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0,
+   0.1737,
+   1.0,
+   0.8262
+  ]
  },
  "spot.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "spot.2": {
   "src": "media/img/sci.waste.sorting-waste.L2/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "spot.4": {
   "src": "media/img/sci.waste.sorting-waste.L2/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.0582,
+   1.0,
+   0.8003
+  ]
  },
  "story.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/story.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "story.2": {
   "src": "media/img/sci.waste.sorting-waste.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.447,
+  "crop": [
+   0.025,
+   0.0,
+   0.975,
+   0.8977
+  ]
  },
  "summary": {
   "src": "media/img/sci.waste.sorting-waste.L2/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "term.0": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.713,
+  "crop": [
+   0.0,
+   0.4162,
+   1.0,
+   0.5838
+  ]
  },
  "term.1": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.1.webp",
-  "credit": "Simon Speed, CC0, via Wikimedia Commons"
+  "credit": "Simon Speed, CC0, via Wikimedia Commons",
+  "ar": 1.203
  },
  "term.10": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0,
+   0.1737,
+   1.0,
+   0.7412
+  ]
  },
  "term.2": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.0,
+   0.0612,
+   1.0,
+   0.7925
+  ]
  },
  "term.3": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0,
+   0.0588,
+   1.0,
+   0.795
+  ]
  },
  "term.4": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.8462
+  ]
  },
  "term.5": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.5.webp",
-  "credit": "R K, CC BY, via iNaturalist"
+  "credit": "R K, CC BY, via iNaturalist",
+  "ar": 0.562
  },
  "term.6": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.7625
+  ]
  },
  "term.7": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.0,
+   0.0725,
+   1.0,
+   0.8038
+  ]
  },
  "term.8": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.07,
+   1.0,
+   0.87
+  ]
  },
  "term.9": {
   "src": "media/img/sci.waste.sorting-waste.L2/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

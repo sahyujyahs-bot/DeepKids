@@ -1,238 +1,423 @@
 {
  "expl.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.1475,
+   0.0333,
+   0.705,
+   0.7833
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.006,
+  "crop": [
+   0.21,
+   0.0333,
+   0.6338,
+   0.84
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0862,
+   0.035,
+   0.8088,
+   0.885
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.535,
+  "crop": [
+   0.0325,
+   0.035,
+   0.9462,
+   0.8217
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.082,
+  "crop": [
+   0.24,
+   0.0333,
+   0.6738,
+   0.83
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.05,
+   0.0333,
+   0.905,
+   0.895
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7488,
+   0.865
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.9112,
+   0.9183
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.ecology.levels-of-life.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.509,
+  "crop": [
+   0.32,
+   0.0567,
+   0.36,
+   0.9433
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.02,
+   0.0367,
+   0.96,
+   0.9367
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a6": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e3": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.ecology.levels-of-life.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.095,
+   0.0333,
+   0.785,
+   0.8017
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.631,
+  "crop": [
+   0.095,
+   0.0333,
+   0.8725,
+   0.7133
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e3.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e3.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e3.1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e3.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e3.2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/setup.e3.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.ecology.levels-of-life.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.ecology.levels-of-life.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.ecology.levels-of-life.L5/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.701,
+  "crop": [
+   0.245,
+   0.03,
+   0.51,
+   0.97
+  ]
  },
  "story.6": {
   "src": "media/img/sci.ecology.levels-of-life.L5/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.ecology.levels-of-life.L5/summary.webp",
-  "credit": "explorebiology · CC BY 4.0 · Wikimedia Commons"
+  "credit": "explorebiology · CC BY 4.0 · Wikimedia Commons",
+  "ar": 1.502
  },
  "term.0": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.0.webp",
-  "credit": "avocat, CC BY, via iNaturalist"
+  "credit": "avocat, CC BY, via iNaturalist",
+  "ar": 1.218
  },
  "term.1": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.895,
+  "crop": [
+   0.0,
+   0.2148,
+   1.0,
+   0.7033
+  ]
  },
  "term.10": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.373,
+  "crop": [
+   0.0653,
+   0.1023,
+   0.9251,
+   0.8977
+  ]
  },
  "term.13": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.94,
+  "crop": [
+   0.22,
+   0.035,
+   0.5913,
+   0.8383
+  ]
  },
  "term.16": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.98,
+  "crop": [
+   0.1788,
+   0.1467,
+   0.6275,
+   0.8533
+  ]
  },
  "term.17": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.942,
+  "crop": [
+   0.1575,
+   0.03,
+   0.685,
+   0.97
+  ]
  },
  "term.2": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.4": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.688,
+  "crop": [
+   0.2738,
+   0.035,
+   0.4525,
+   0.8767
+  ]
  },
  "term.6": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.139,
+  "crop": [
+   0.1675,
+   0.0333,
+   0.6775,
+   0.7933
+  ]
  },
  "term.8": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.ecology.levels-of-life.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.388,
+  "crop": [
+   0.0,
+   0.1228,
+   0.9136,
+   0.8772
+  ]
  }
 }

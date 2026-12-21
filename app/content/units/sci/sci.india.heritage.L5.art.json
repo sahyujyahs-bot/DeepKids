@@ -1,386 +1,961 @@
 {
  "expl.0": {
   "src": "media/img/sci.india.heritage.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.0,
+   0.0,
+   0.8788,
+   0.835
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.india.heritage.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.india.heritage.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.india.heritage.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.716,
+  "crop": [
+   0.07,
+   0.16,
+   0.8988,
+   0.6983
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.india.heritage.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.02,
+   0.0767,
+   0.96,
+   0.8467
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.india.heritage.L5/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.14": {
   "src": "media/img/sci.india.heritage.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.151,
+  "crop": [
+   0.0,
+   0.38,
+   1.0,
+   0.62
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.india.heritage.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.133,
+  "crop": [
+   0.0,
+   0.375,
+   1.0,
+   0.625
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.india.heritage.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.india.heritage.L5/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.472,
+  "crop": [
+   0.0,
+   0.0,
+   0.9568,
+   0.8656
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.india.heritage.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.india.heritage.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.767,
+  "crop": [
+   0.0825,
+   0.2233,
+   0.835,
+   0.63
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.india.heritage.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.20": {
   "src": "media/img/sci.india.heritage.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.346,
+  "crop": [
+   0.0,
+   0.4317,
+   1.0,
+   0.5683
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.india.heritage.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.747,
+  "crop": [
+   0.0825,
+   0.2267,
+   0.8475,
+   0.6467
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.india.heritage.L5/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.471,
+  "crop": [
+   0.0274,
+   0.0,
+   0.9726,
+   0.881
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.india.heritage.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.083,
+  "crop": [
+   0.0,
+   0.36,
+   1.0,
+   0.64
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.india.heritage.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.7": {
+  "src": "media/img/sci.india.heritage.L5/expl.7.webp",
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0,
+   0.015,
+   0.9325,
+   0.9583
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.india.heritage.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.915,
+  "crop": [
+   0.1075,
+   0.31,
+   0.785,
+   0.5467
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.india.heritage.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8567
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.india.heritage.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.885,
+   0.8133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.india.heritage.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.9
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.india.heritage.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.8867
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.india.heritage.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0575,
+   0.065,
+   0.885,
+   0.8083
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.india.heritage.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.368,
+  "crop": [
+   0.0325,
+   0.31,
+   0.96,
+   0.38
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.india.heritage.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.69,
+  "crop": [
+   0.1325,
+   0.1767,
+   0.735,
+   0.58
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.india.heritage.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.814,
+  "crop": [
+   0.0,
+   0.265,
+   1.0,
+   0.735
+  ]
  },
  "intro": {
   "src": "media/img/sci.india.heritage.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.006,
+  "crop": [
+   0.0638,
+   0.1383,
+   0.8975,
+   0.5967
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.india.heritage.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.0": {
   "src": "media/img/sci.india.heritage.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.409,
+  "crop": [
+   0.0825,
+   0.1267,
+   0.835,
+   0.79
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.india.heritage.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.708,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.935,
+   0.73
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.india.heritage.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.92
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.india.heritage.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.92
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.india.heritage.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.909,
+  "crop": [
+   0.1325,
+   0.36,
+   0.735,
+   0.5133
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.india.heritage.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.374,
+  "crop": [
+   0.1325,
+   0.16,
+   0.735,
+   0.7133
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.india.heritage.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.53,
+  "crop": [
+   0.3562,
+   0.06,
+   0.3738,
+   0.94
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.india.heritage.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.11,
+   0.0038,
+   0.7675,
+   0.9885
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.india.heritage.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.553,
+  "crop": [
+   0.0,
+   0.1417,
+   1.0,
+   0.8583
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.india.heritage.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.105
  },
  "setup.g1.0": {
   "src": "media/img/sci.india.heritage.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.309,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.8475,
+   0.8633
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.india.heritage.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.145,
+   0.0767,
+   0.71,
+   0.9233
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.india.heritage.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.015,
+  "crop": [
+   0.0,
+   0.3383,
+   1.0,
+   0.6617
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.india.heritage.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.india.heritage.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.578,
+  "crop": [
+   0.0,
+   0.155,
+   1.0,
+   0.845
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.india.heritage.L5/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.964,
+  "crop": [
+   0.17,
+   0.0433,
+   0.66,
+   0.9133
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.india.heritage.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.124,
+  "crop": [
+   0.0,
+   0.6767,
+   1.0,
+   0.3233
+  ]
  },
  "spot.1": {
   "src": "media/img/sci.india.heritage.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.india.heritage.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.015,
+  "crop": [
+   0.0,
+   0.3383,
+   1.0,
+   0.6617
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.india.heritage.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.india.heritage.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "story.0": {
   "src": "media/img/sci.india.heritage.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.825,
+  "crop": [
+   0.0575,
+   0.2817,
+   0.885,
+   0.6467
+  ]
  },
  "story.2": {
   "src": "media/img/sci.india.heritage.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "story.3": {
   "src": "media/img/sci.india.heritage.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.india.heritage.L5/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.india.heritage.L5/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.553,
+  "crop": [
+   0.17,
+   0.3233,
+   0.66,
+   0.5667
+  ]
  },
  "summary": {
   "src": "media/img/sci.india.heritage.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.189,
+  "crop": [
+   0.0325,
+   0.1767,
+   0.9412,
+   0.5733
+  ]
  },
  "term.0": {
   "src": "media/img/sci.india.heritage.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.885,
+   0.7133
+  ]
  },
  "term.1": {
   "src": "media/img/sci.india.heritage.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.1812,
+   0.3017,
+   0.55,
+   0.5617
+  ]
  },
  "term.10": {
   "src": "media/img/sci.india.heritage.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.837,
+  "crop": [
+   0.295,
+   0.2433,
+   0.41,
+   0.6533
+  ]
  },
  "term.11": {
   "src": "media/img/sci.india.heritage.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.438,
+  "crop": [
+   0.1062,
+   0.2233,
+   0.7262,
+   0.6733
+  ]
  },
  "term.12": {
   "src": "media/img/sci.india.heritage.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.923,
+  "crop": [
+   0.245,
+   0.1933,
+   0.51,
+   0.7367
+  ]
  },
  "term.13": {
   "src": "media/img/sci.india.heritage.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.1575,
+   0.1433,
+   0.685,
+   0.7133
+  ]
  },
  "term.14": {
   "src": "media/img/sci.india.heritage.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.548,
+  "crop": [
+   0.0,
+   0.4767,
+   1.0,
+   0.5233
+  ]
  },
  "term.15": {
   "src": "media/img/sci.india.heritage.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.581,
+  "crop": [
+   0.0825,
+   0.305,
+   0.66,
+   0.5567
+  ]
  },
  "term.16": {
   "src": "media/img/sci.india.heritage.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.2325,
+   0.21,
+   0.5475,
+   0.63
+  ]
  },
  "term.17": {
   "src": "media/img/sci.india.heritage.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.713,
+  "crop": [
+   0.0575,
+   0.1,
+   0.865,
+   0.6733
+  ]
  },
  "term.18": {
   "src": "media/img/sci.india.heritage.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.1075,
+   0.2267,
+   0.6225,
+   0.7367
+  ]
  },
  "term.19": {
   "src": "media/img/sci.india.heritage.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.971,
+  "crop": [
+   0.12,
+   0.4433,
+   0.7725,
+   0.3467
+  ]
  },
  "term.2": {
   "src": "media/img/sci.india.heritage.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.553,
+  "crop": [
+   0.1425,
+   0.2733,
+   0.765,
+   0.6567
+  ]
  },
  "term.20": {
   "src": "media/img/sci.india.heritage.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.612,
+  "crop": [
+   0.22,
+   0.21,
+   0.685,
+   0.5667
+  ]
  },
  "term.21": {
   "src": "media/img/sci.india.heritage.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.india.heritage.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.344,
+  "crop": [
+   0.095,
+   0.1933,
+   0.81,
+   0.8033
+  ]
  },
  "term.23": {
   "src": "media/img/sci.india.heritage.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.061,
+  "crop": [
+   0.2188,
+   0.2383,
+   0.5238,
+   0.6583
+  ]
  },
  "term.24": {
   "src": "media/img/sci.india.heritage.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.204,
+  "crop": [
+   0.1425,
+   0.2833,
+   0.5538,
+   0.6133
+  ]
  },
  "term.25": {
   "src": "media/img/sci.india.heritage.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.404,
+  "crop": [
+   0.1575,
+   0.36,
+   0.685,
+   0.38
+  ]
  },
  "term.26": {
   "src": "media/img/sci.india.heritage.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0,
+   0.0,
+   0.805,
+   0.8233
+  ]
  },
  "term.27": {
   "src": "media/img/sci.india.heritage.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.1075,
+   0.1767,
+   0.8225,
+   0.7633
+  ]
  },
  "term.28": {
   "src": "media/img/sci.india.heritage.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.166,
+  "crop": [
+   0.1075,
+   0.2967,
+   0.785,
+   0.4833
+  ]
  },
  "term.29": {
   "src": "media/img/sci.india.heritage.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.0,
+  "crop": [
+   0.1325,
+   0.3733,
+   0.75,
+   0.5
+  ]
  },
  "term.3": {
   "src": "media/img/sci.india.heritage.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.165,
+   0.1817,
+   0.6525,
+   0.7983
+  ]
  },
  "term.30": {
   "src": "media/img/sci.india.heritage.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.441,
+  "crop": [
+   0.1325,
+   0.11,
+   0.735,
+   0.68
+  ]
  },
  "term.31": {
   "src": "media/img/sci.india.heritage.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.india.heritage.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.2325,
+   0.3433,
+   0.435,
+   0.4733
+  ]
  },
  "term.33": {
   "src": "media/img/sci.india.heritage.L5/term.33.webp",
-  "credit": "P Jeganathan, CC BY, via iNaturalist"
+  "credit": "P Jeganathan, CC BY, via iNaturalist",
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.india.heritage.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.india.heritage.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.839,
+  "crop": [
+   0.095,
+   0.36,
+   0.8062,
+   0.28
+  ]
  },
  "term.36": {
   "src": "media/img/sci.india.heritage.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.31,
+  "crop": [
+   0.0,
+   0.0,
+   0.7925,
+   0.8067
+  ]
  },
  "term.37": {
   "src": "media/img/sci.india.heritage.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.214,
+  "crop": [
+   0.1438,
+   0.4767,
+   0.7113,
+   0.4283
+  ]
  },
  "term.38": {
   "src": "media/img/sci.india.heritage.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.321,
+  "crop": [
+   0.0575,
+   0.315,
+   0.885,
+   0.5083
+  ]
  },
  "term.39": {
   "src": "media/img/sci.india.heritage.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.india.heritage.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.1125,
+   0.25,
+   0.705,
+   0.7133
+  ]
  },
  "term.5": {
   "src": "media/img/sci.india.heritage.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.572,
+  "crop": [
+   0.1312,
+   0.2517,
+   0.8,
+   0.6783
+  ]
  },
  "term.6": {
   "src": "media/img/sci.india.heritage.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.2588,
+   0.2633,
+   0.5038,
+   0.63
+  ]
  },
  "term.7": {
   "src": "media/img/sci.india.heritage.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.17,
+   0.2433,
+   0.66,
+   0.7367
+  ]
  },
  "term.8": {
   "src": "media/img/sci.india.heritage.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.205,
+  "crop": [
+   0.0825,
+   0.3933,
+   0.835,
+   0.505
+  ]
  },
  "term.9": {
   "src": "media/img/sci.india.heritage.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.908,
+  "crop": [
+   0.0762,
+   0.305,
+   0.7488,
+   0.5233
+  ]
  }
 }

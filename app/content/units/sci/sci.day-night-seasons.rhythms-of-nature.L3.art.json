@@ -1,306 +1,616 @@
 {
  "expl.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.997,
+  "crop": [
+   0.0475,
+   0.0462,
+   0.905,
+   0.9075
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.105,
+  "crop": [
+   0.1288,
+   0.03,
+   0.8688,
+   0.7862
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.087,
+  "crop": [
+   0.115,
+   0.0688,
+   0.7688,
+   0.7075
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.11,
+   0.0925,
+   0.7925,
+   0.8025
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.5.webp",
-  "credit": "Vijay Vanaparthy, CC BY, via iNaturalist"
+  "credit": "Vijay Vanaparthy, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "expl.6": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.7": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.0375,
+   0.1112,
+   0.9538,
+   0.7638
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.8.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.9": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/expl.9.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "flow.a1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.97,
+  "crop": [
+   0.0238,
+   0.0412,
+   0.9025,
+   0.93
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.951,
+  "crop": [
+   0.0838,
+   0.0925,
+   0.8188,
+   0.8612
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.037,
+  "crop": [
+   0.065,
+   0.0738,
+   0.875,
+   0.8438
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.a4.webp",
-  "credit": "S.MORE, CC0, via iNaturalist"
+  "credit": "S.MORE, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "flow.a5": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.a5.webp",
-  "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+  "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.a6": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.a6.webp",
-  "credit": "sunnyjosef, CC BY, via iNaturalist"
+  "credit": "sunnyjosef, CC BY, via iNaturalist",
+  "ar": 1.416
  },
  "flow.c1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.113,
+  "crop": [
+   0.0075,
+   0.0362,
+   0.9838,
+   0.8838
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.e1.webp",
-  "credit": "Katrin Simon, CC BY, via iNaturalist"
+  "credit": "Katrin Simon, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.e2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.093,
+  "crop": [
+   0.01,
+   0.0125,
+   0.98,
+   0.8962
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.e3.webp",
-  "credit": "Daniel Z, CC BY, via iNaturalist"
+  "credit": "Daniel Z, CC BY, via iNaturalist",
+  "ar": 0.753
  },
  "flow.p1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.021,
+  "crop": [
+   0.0462,
+   0.03,
+   0.8975,
+   0.8788
+  ]
  },
  "intro": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/intro.webp",
-  "credit": "Codrin Bucur, CC BY, via iNaturalist"
+  "credit": "Codrin Bucur, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "roots.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.832,
+  "crop": [
+   0.105,
+   0.045,
+   0.795,
+   0.955
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.211,
+  "crop": [
+   0.0213,
+   0.14,
+   0.9488,
+   0.7837
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.849,
+  "crop": [
+   0.14,
+   0.14,
+   0.725,
+   0.8538
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.421,
+  "crop": [
+   0.0,
+   0.2512,
+   1.0,
+   0.7038
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.0112,
+   0.125,
+   0.9175,
+   0.815
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.0,
+   0.0062,
+   1.0,
+   0.8812
+  ]
  },
  "setup.a6.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.0,
+   0.1075,
+   1.0,
+   0.7875
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.339,
+  "crop": [
+   0.0462,
+   0.1825,
+   0.9088,
+   0.6788
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0,
+   0.2238,
+   1.0,
+   0.7762
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.1025,
+   0.1925,
+   0.795,
+   0.6525
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.473,
+  "crop": [
+   0.0,
+   0.2188,
+   1.0,
+   0.6788
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.025,
+   1.0,
+   0.88
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.147,
+  "crop": [
+   0.0175,
+   0.045,
+   0.9638,
+   0.84
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.923,
+  "crop": [
+   0.11,
+   0.0362,
+   0.89,
+   0.9638
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.065,
+   0.0462,
+   0.8712,
+   0.9212
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.899,
+  "crop": [
+   0.0,
+   0.3988,
+   0.945,
+   0.4975
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.815,
+  "crop": [
+   0.085,
+   0.06,
+   0.7662,
+   0.94
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.03,
+   0.16,
+   0.945,
+   0.84
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.323,
+  "crop": [
+   0.0729,
+   0.0,
+   0.9271,
+   0.9335
+  ]
  },
  "story.5": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.392,
+  "crop": [
+   0.0384,
+   0.0,
+   0.9616,
+   0.9207
+  ]
  },
  "summary": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/summary.webp",
-  "credit": "Tejas M, CC BY, via iNaturalist"
+  "credit": "Tejas M, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.0": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.792,
+  "crop": [
+   0.1713,
+   0.0638,
+   0.6575,
+   0.83
+  ]
  },
  "term.1": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0188,
+   0.0825,
+   0.9625,
+   0.8562
+  ]
  },
  "term.10": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.10.webp",
-  "credit": "Prashanth N S, CC BY, via iNaturalist"
+  "credit": "Prashanth N S, CC BY, via iNaturalist",
+  "ar": 0.925
  },
  "term.11": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.582,
+  "crop": [
+   0.0462,
+   0.2812,
+   0.9075,
+   0.5738
+  ]
  },
  "term.12": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.12.webp",
-  "credit": "ringedinlaurel, CC0, via iNaturalist"
+  "credit": "ringedinlaurel, CC0, via iNaturalist",
+  "ar": 1.331
  },
  "term.13": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.012,
+  "crop": [
+   0.0112,
+   0.0,
+   0.9512,
+   0.94
+  ]
  },
  "term.14": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.0375,
+   0.0838,
+   0.925,
+   0.8425
+  ]
  },
  "term.2": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.2.webp",
-  "credit": "Haneesh K M, CC0, via iNaturalist"
+  "credit": "Haneesh K M, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "term.3": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.878,
+  "crop": [
+   0.185,
+   0.195,
+   0.63,
+   0.7175
+  ]
  },
  "term.4": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.43,
+  "crop": [
+   0.07,
+   0.2338,
+   0.835,
+   0.5838
+  ]
  },
  "term.5": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.5.webp",
-  "credit": "Tejas M, CC BY, via iNaturalist"
+  "credit": "Tejas M, CC BY, via iNaturalist",
+  "ar": 1.447
  },
  "term.6": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.6.webp",
-  "credit": "John Brew, CC BY, via iNaturalist"
+  "credit": "John Brew, CC BY, via iNaturalist",
+  "ar": 1.205
  },
  "term.7": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.7.webp",
-  "credit": "renjus box, CC BY, via iNaturalist"
+  "credit": "renjus box, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.8": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.872,
+  "crop": [
+   0.2088,
+   0.14,
+   0.6812,
+   0.7812
+  ]
  },
  "term.9": {
   "src": "media/img/sci.day-night-seasons.rhythms-of-nature.L3/term.9.webp",
-  "credit": "Theivaprakasham Hari, CC BY, via iNaturalist"
+  "credit": "Theivaprakasham Hari, CC BY, via iNaturalist",
+  "ar": 1.501
  }
 }

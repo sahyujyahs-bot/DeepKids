@@ -1,278 +1,635 @@
 {
  "expl.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.0312,
+   0.11,
+   0.9088,
+   0.6562
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.877,
+  "crop": [
+   0.0425,
+   0.285,
+   0.915,
+   0.4875
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.195,
+   0.205,
+   0.61,
+   0.59
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.3.webp",
-  "credit": "Alexey Kljatov, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Alexey Kljatov, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "expl.4": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.4.webp",
-  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "expl.5": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.5.webp",
-  "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+  "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.526,
+  "crop": [
+   0.3,
+   0.1013,
+   0.4425,
+   0.8412
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.065,
+   0.1575,
+   0.87,
+   0.8238
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.617,
+  "crop": [
+   0.1075,
+   0.235,
+   0.8325,
+   0.515
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.065,
+   0.075,
+   0.885,
+   0.85
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.12,
+   0.2762,
+   0.815,
+   0.5712
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.a4.webp",
-  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist"
+  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist",
+  "ar": 1.327
  },
  "flow.a5": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.76,
+  "crop": [
+   0.165,
+   0.0912,
+   0.67,
+   0.8812
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.01,
+   0.0825,
+   0.98,
+   0.75
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.89,
+  "crop": [
+   0.0262,
+   0.0775,
+   0.7712,
+   0.8662
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.847,
+  "crop": [
+   0.12,
+   0.045,
+   0.7612,
+   0.8988
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.955,
+  "crop": [
+   0.13,
+   0.1112,
+   0.7738,
+   0.81
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0375,
+   0.2037,
+   0.93,
+   0.6162
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.003,
+  "crop": [
+   0.0912,
+   0.0912,
+   0.8188,
+   0.8162
+  ]
  },
  "intro": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/intro.webp",
-  "credit": "Ajay, CC BY, via iNaturalist"
+  "credit": "Ajay, CC BY, via iNaturalist",
+  "ar": 0.997
  },
  "roots.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a1.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a2.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.134,
+  "crop": [
+   0.1825,
+   0.052,
+   0.635,
+   0.896
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.134,
+  "crop": [
+   0.1825,
+   0.052,
+   0.635,
+   0.896
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.715,
+  "crop": [
+   0.02,
+   0.084,
+   0.9638,
+   0.568
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.531,
+  "crop": [
+   0.1325,
+   0.124,
+   0.76,
+   0.794
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.1825,
+   0.112,
+   0.635,
+   0.822
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.914,
+  "crop": [
+   0.0,
+   0.164,
+   1.0,
+   0.836
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.367,
+  "crop": [
+   0.0,
+   0.324,
+   1.0,
+   0.676
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.0825,
+   0.032,
+   0.84,
+   0.948
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.09,
+   0.1812,
+   0.8125,
+   0.6538
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.031,
+  "crop": [
+   0.1588,
+   0.3875,
+   0.6225,
+   0.6038
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0262,
+   0.1388,
+   0.915,
+   0.75
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.03,
+   0.0962,
+   0.94,
+   0.8075
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.012,
+  "crop": [
+   0.0375,
+   0.0812,
+   0.9162,
+   0.905
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.903,
+  "crop": [
+   0.0375,
+   0.0,
+   0.9,
+   0.9962
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0375,
+   0.285,
+   0.9625,
+   0.6925
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.065,
+   0.0325,
+   0.935,
+   0.895
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.075,
+  "crop": [
+   0.0812,
+   0.0888,
+   0.8038,
+   0.7475
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.873,
+  "crop": [
+   0.08,
+   0.0275,
+   0.8488,
+   0.9725
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606
  },
  "setup.g1.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606
  },
  "setup.g2.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.16,
+   0.0261,
+   0.68,
+   0.9478
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.16,
+   0.0261,
+   0.68,
+   0.9478
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.994,
+  "crop": [
+   0.0588,
+   0.1038,
+   0.8825,
+   0.8875
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.335,
+  "crop": [
+   0.0262,
+   0.2037,
+   0.9475,
+   0.71
+  ]
  },
  "story.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0325,
+   0.0767,
+   0.935,
+   0.88
+  ]
  },
  "story.5": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/summary.webp",
-  "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
+  "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.853,
+  "crop": [
+   0.1762,
+   0.1138,
+   0.6675,
+   0.7825
+  ]
  },
  "term.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.1638,
+   0.1462,
+   0.7312,
+   0.7075
+  ]
  },
  "term.10": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.10.webp",
-  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.11.webp",
-  "credit": "Stephanie Tran, CC BY, via iNaturalist"
+  "credit": "Stephanie Tran, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.12": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.13": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.347,
+  "crop": [
+   0.0,
+   0.6017,
+   1.0,
+   0.3983
+  ]
  },
  "term.15": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.0725,
+   0.1662,
+   0.8262,
+   0.6675
+  ]
  },
  "term.3": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.2312,
+   0.165,
+   0.57,
+   0.6362
+  ]
  },
  "term.4": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.561,
+  "crop": [
+   0.06,
+   0.3288,
+   0.87,
+   0.5575
+  ]
  },
  "term.5": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.868,
+  "crop": [
+   0.2075,
+   0.1575,
+   0.6025,
+   0.6938
+  ]
  },
  "term.6": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.2425,
+   0.2338,
+   0.515,
+   0.4962
+  ]
  },
  "term.7": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.922,
+  "crop": [
+   0.145,
+   0.1088,
+   0.7525,
+   0.8162
+  ]
  },
  "term.8": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.47,
+  "crop": [
+   0.055,
+   0.185,
+   0.8712,
+   0.5925
+  ]
  },
  "term.9": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/term.9.webp",
-  "credit": "Harshad Sharma, CC BY, via iNaturalist"
+  "credit": "Harshad Sharma, CC BY, via iNaturalist",
+  "ar": 1.501
  }
 }

@@ -1,270 +1,571 @@
 {
  "expl.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.655,
+  "crop": [
+   0.0138,
+   0.0333,
+   0.9662,
+   0.7783
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.54,
+  "crop": [
+   0.025,
+   0.035,
+   0.955,
+   0.8267
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.395,
+  "crop": [
+   0.1,
+   0.035,
+   0.9,
+   0.86
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.5": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.425,
+  "crop": [
+   0.015,
+   0.0317,
+   0.9725,
+   0.91
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.053,
+  "crop": [
+   0.1025,
+   0.2025,
+   0.8175,
+   0.7762
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.042,
+  "crop": [
+   0.0188,
+   0.3062,
+   0.9625,
+   0.4712
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.449,
+  "crop": [
+   0.0562,
+   0.2138,
+   0.9112,
+   0.6288
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.0,
+   0.125,
+   1.0,
+   0.705
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.113,
+  "crop": [
+   0.0,
+   0.4188,
+   1.0,
+   0.3212
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.133,
+  "crop": [
+   0.0,
+   0.0375,
+   1.0,
+   0.8825
+  ]
  },
  "intro": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/intro.webp",
-  "credit": "R K, CC BY, via iNaturalist"
+  "credit": "R K, CC BY, via iNaturalist",
+  "ar": 0.753
  },
  "roots.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.229,
+  "crop": [
+   0.0921,
+   0.0,
+   0.9079,
+   0.9847
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a1.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a1.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.56,
+  "crop": [
+   0.07,
+   0.1357,
+   0.86,
+   0.7875
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a2.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.475,
+  "crop": [
+   0.0325,
+   0.0536,
+   0.935,
+   0.9054
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a2.2.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.695,
+  "crop": [
+   0.0,
+   0.1571,
+   1.0,
+   0.8429
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.522,
+  "crop": [
+   0.0575,
+   0.1,
+   0.9188,
+   0.8625
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a4.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a4.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.502,
+  "crop": [
+   0.0325,
+   0.0821,
+   0.8975,
+   0.8536
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.1013,
+   0.0549,
+   0.7988,
+   0.9035
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.677,
+  "crop": [
+   0.0,
+   0.2063,
+   1.0,
+   0.7937
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.1747,
+   1.0,
+   0.8253
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.468,
+  "crop": [
+   0.0,
+   0.1488,
+   1.0,
+   0.6812
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.766,
+  "crop": [
+   0.0,
+   0.3238,
+   1.0,
+   0.5662
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667,
+  "crop": [
+   0.0,
+   0.195,
+   1.0,
+   0.6
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.0275,
+   0.0638,
+   0.9725,
+   0.8962
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.676,
+  "crop": [
+   0.0,
+   0.4725,
+   1.0,
+   0.3738
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0425,
+   0.1662,
+   0.9075,
+   0.5662
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.0,
+   0.1662,
+   0.985,
+   0.7338
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.019,
+  "crop": [
+   0.0,
+   0.4188,
+   1.0,
+   0.3312
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.861,
+  "crop": [
+   0.01,
+   0.3787,
+   0.98,
+   0.3425
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0,
+   0.1481,
+   1.0,
+   0.8519
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.754,
+  "crop": [
+   0.0,
+   0.2413,
+   1.0,
+   0.7587
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.43,
+  "crop": [
+   0.0112,
+   0.0,
+   0.9725,
+   0.9052
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1148,
+   1.0,
+   0.8852
+  ]
  },
  "story.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/summary.webp",
-  "credit": "NIAID · Public domain · Wikimedia Commons"
+  "credit": "NIAID · Public domain · Wikimedia Commons",
+  "ar": 1.189
  },
  "term.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.3688,
+   1.0,
+   0.6312
+  ]
  },
  "term.1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.1625,
+   0.035,
+   0.675,
+   0.87
+  ]
  },
  "term.11": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.0238,
+   0.0333,
+   0.8812,
+   0.8617
+  ]
  },
  "term.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.095,
+   0.0333,
+   0.8112,
+   0.9533
+  ]
  },
  "term.4": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.1775,
+   0.0333,
+   0.7125,
+   0.745
+  ]
  },
  "term.6": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.045,
+   0.035,
+   0.7925,
+   0.8933
+  ]
  }
 }

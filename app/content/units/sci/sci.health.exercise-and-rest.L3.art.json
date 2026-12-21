@@ -1,294 +1,601 @@
 {
  "expl.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.337,
+  "crop": [
+   0.0075,
+   0.1275,
+   0.9475,
+   0.7088
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.98,
+  "crop": [
+   0.0325,
+   0.0375,
+   0.9062,
+   0.925
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 0.684
  },
  "expl.3": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.4.webp",
-  "credit": "Alessandro Zangrilli, Public domain, via Wikimedia Commons"
+  "credit": "Alessandro Zangrilli, Public domain, via Wikimedia Commons",
+  "ar": 1.331
  },
  "expl.5": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0,
+   0.18,
+   1.0,
+   0.82
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.9": {
   "src": "media/img/sci.health.exercise-and-rest.L3/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.601,
+  "crop": [
+   0.0,
+   0.2225,
+   0.8988,
+   0.5612
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.a2.webp",
-  "credit": "jodukrae, CC BY 2.0, via Wikimedia Commons"
+  "credit": "jodukrae, CC BY 2.0, via Wikimedia Commons",
+  "ar": 0.667
  },
  "flow.a3": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0562,
+   0.1575,
+   0.885,
+   0.6812
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.383,
+  "crop": [
+   0.0462,
+   0.1375,
+   0.9075,
+   0.6562
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.0,
+   0.1662,
+   0.9212,
+   0.7088
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.e1.webp",
-  "credit": "Сергей Михель, CC0, via Wikimedia Commons"
+  "credit": "Сергей Михель, CC0, via Wikimedia Commons",
+  "ar": 0.563
  },
  "flow.e2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e3": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0,
+   0.1662,
+   1.0,
+   0.8338
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0,
+   0.1412,
+   1.0,
+   0.8588
+  ]
  },
  "intro": {
   "src": "media/img/sci.health.exercise-and-rest.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.113,
+  "crop": [
+   0.0,
+   0.1013,
+   1.0,
+   0.8988
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.95,
+  "crop": [
+   0.0075,
+   0.19,
+   0.985,
+   0.808
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.946,
+  "crop": [
+   0.0075,
+   0.19,
+   0.985,
+   0.81
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a2.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.497,
+  "crop": [
+   0.0575,
+   0.044,
+   0.885,
+   0.946
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.99,
+  "crop": [
+   0.0075,
+   0.144,
+   0.985,
+   0.792
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.636,
+  "crop": [
+   0.055,
+   0.04,
+   0.8875,
+   0.868
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.13,
+   0.022,
+   0.825,
+   0.978
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a4.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a5.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.775,
+  "crop": [
+   0.0075,
+   0.112,
+   0.985,
+   0.888
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.1075,
+   0.016,
+   0.785,
+   0.962
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.0925,
+   0.1225,
+   0.815,
+   0.7425
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.862,
+  "crop": [
+   0.015,
+   0.3038,
+   0.98,
+   0.5262
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.1262,
+   0.2488,
+   0.82,
+   0.6062
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.064,
+  "crop": [
+   0.0238,
+   0.1225,
+   0.9338,
+   0.8775
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.335,
+   1.0,
+   0.665
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.0762,
+   0.21,
+   0.9112,
+   0.79
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.34,
+   1.0,
+   0.66
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.97,
+  "crop": [
+   0.0338,
+   0.1188,
+   0.8362,
+   0.8625
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.015,
+   0.0518,
+   0.7988,
+   0.8964
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.g2.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.1,
+  "crop": [
+   0.0,
+   0.3196,
+   1.0,
+   0.6804
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.p1.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.001,
+  "crop": [
+   0.0362,
+   0.0475,
+   0.9275,
+   0.9262
+  ]
  },
  "story.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.health.exercise-and-rest.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.health.exercise-and-rest.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.health.exercise-and-rest.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.0.webp",
-  "credit": "Henry Vandyke Carter, Public domain, via Wikimedia Commons"
+  "credit": "Henry Vandyke Carter, Public domain, via Wikimedia Commons",
+  "ar": 1.032
  },
  "term.1": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.0362,
+   0.11,
+   0.8388,
+   0.7412
+  ]
  },
  "term.10": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.11": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.76,
+  "crop": [
+   0.1512,
+   0.0812,
+   0.6412,
+   0.8438
+  ]
  },
  "term.13": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.2112,
+   0.0967,
+   0.7438,
+   0.9033
+  ]
  },
  "term.2": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.491,
+  "crop": [
+   0.24,
+   0.0462,
+   0.4275,
+   0.8712
+  ]
  },
  "term.3": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.761,
+  "crop": [
+   0.0,
+   0.2675,
+   0.8762,
+   0.4975
+  ]
  },
  "term.4": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0,
+   0.1138,
+   1.0,
+   0.8862
+  ]
  },
  "term.5": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.5.webp",
-  "credit": "Mester Jagels (Jasper van't Veen), CC BY 2.0, via Wikimedia Commons"
+  "credit": "Mester Jagels (Jasper van't Veen), CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.356
  },
  "term.6": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.0,
+   0.1588,
+   1.0,
+   0.8412
+  ]
  },
  "term.7": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0,
+   0.2988,
+   1.0,
+   0.7012
+  ]
  },
  "term.8": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.8.webp",
-  "credit": "jodukrae, CC BY 2.0, via Wikimedia Commons"
+  "credit": "jodukrae, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "term.9": {
   "src": "media/img/sci.health.exercise-and-rest.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.0,
+   0.1562,
+   1.0,
+   0.8438
+  ]
  }
 }

@@ -1,334 +1,825 @@
 {
  "expl.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.643,
+  "crop": [
+   0.2875,
+   0.0333,
+   0.4238,
+   0.8783
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.8575,
+   0.86
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.53,
+  "crop": [
+   0.0875,
+   0.0333,
+   0.9125,
+   0.795
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.151,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.715,
+   0.8283
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.02,
+   0.0333,
+   0.9,
+   0.9533
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.04,
+   0.0333,
+   0.9025,
+   0.7617
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.18": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.1975,
+   0.0333,
+   0.7113,
+   0.9283
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.075,
+   0.0333,
+   0.9062,
+   0.895
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.848,
+  "crop": [
+   0.2412,
+   0.0333,
+   0.5162,
+   0.8117
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.489,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.955,
+   0.855
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.612,
+  "crop": [
+   0.285,
+   0.03,
+   0.43,
+   0.9367
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.1062,
+   0.0333,
+   0.7938,
+   0.825
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.9233
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.11,
+  "crop": [
+   0.105,
+   0.0333,
+   0.745,
+   0.895
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.the-very-small.molecules.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.0038,
+   0.0333,
+   0.785,
+   0.9467
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.the-very-small.molecules.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.the-very-small.molecules.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.27,
+  "crop": [
+   0.0845,
+   0.1867,
+   0.7754,
+   0.8133
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.0238,
+   0.06,
+   0.9438,
+   0.8967
+  ]
  },
  "story.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.the-very-small.molecules.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.the-very-small.molecules.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.the-very-small.molecules.L4/summary.webp",
-  "credit": "Kota Iwata et al. · CC BY 4.0 · Wikimedia Commons"
+  "credit": "Kota Iwata et al. · CC BY 4.0 · Wikimedia Commons",
+  "ar": 1.003
  },
  "term.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.1362,
+   0.035,
+   0.8125,
+   0.92
+  ]
  },
  "term.1": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.0775,
+   0.0333,
+   0.8188,
+   0.795
+  ]
  },
  "term.10": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.913,
+  "crop": [
+   0.2325,
+   0.035,
+   0.51,
+   0.745
+  ]
  },
  "term.11": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.955,
+  "crop": [
+   0.1975,
+   0.0333,
+   0.605,
+   0.845
+  ]
  },
  "term.12": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.949,
+  "crop": [
+   0.0425,
+   0.265,
+   0.765,
+   0.5233
+  ]
  },
  "term.13": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.772,
+  "crop": [
+   0.235,
+   0.0333,
+   0.5288,
+   0.9133
+  ]
  },
  "term.14": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.1025,
+   0.015,
+   0.795,
+   0.8967
+  ]
  },
  "term.15": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8025,
+   0.9283
+  ]
  },
  "term.16": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.1983,
+   1.0,
+   0.8017
+  ]
  },
  "term.17": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.1638,
+   0.0317,
+   0.57,
+   0.6783
+  ]
  },
  "term.18": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.9417
+  ]
  },
  "term.19": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.19.webp",
-  "credit": "edenpictures, CC BY, via Openverse (flickr)"
+  "credit": "edenpictures, CC BY, via Openverse (flickr)",
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.91,
+   0.825
+  ]
  },
  "term.20": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.0,
+   0.035,
+   0.8625,
+   0.9367
+  ]
  },
  "term.23": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.896,
+  "crop": [
+   0.0,
+   0.2967,
+   1.0,
+   0.7033
+  ]
  },
  "term.24": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.24.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.367,
+  "crop": [
+   0.0,
+   0.1228,
+   0.9002,
+   0.8772
+  ]
  },
  "term.25": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.19,
+   0.0333,
+   0.7275,
+   0.895
+  ]
  },
  "term.27": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.586,
+  "crop": [
+   0.0362,
+   0.0333,
+   0.9475,
+   0.7967
+  ]
  },
  "term.28": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.1112,
+   0.0333,
+   0.7875,
+   0.8633
+  ]
  },
  "term.29": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.1225,
+   0.0333,
+   0.695,
+   0.855
+  ]
  },
  "term.3": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.1088,
+   0.1367,
+   0.77,
+   0.76
+  ]
  },
  "term.30": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.954,
+  "crop": [
+   0.2862,
+   0.0367,
+   0.6688,
+   0.935
+  ]
  },
  "term.31": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.636,
+  "crop": [
+   0.0738,
+   0.0333,
+   0.8938,
+   0.7283
+  ]
  },
  "term.32": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.12,
+   0.12,
+   0.76,
+   0.8583
+  ]
  },
  "term.33": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.251,
+  "crop": [
+   0.0825,
+   0.023,
+   0.9175,
+   0.977
+  ]
  },
  "term.34": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.776,
+  "crop": [
+   0.0325,
+   0.26,
+   0.8925,
+   0.67
+  ]
  },
  "term.35": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.085,
+   0.0333,
+   0.79,
+   0.9367
+  ]
  },
  "term.36": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.0312,
+   0.0367,
+   0.9612,
+   0.8917
+  ]
  },
  "term.37": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.094,
+  "crop": [
+   0.12,
+   0.035,
+   0.76,
+   0.9267
+  ]
  },
  "term.38": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.0862,
+   0.035,
+   0.7738,
+   0.7933
+  ]
  },
  "term.39": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0,
+   0.1683,
+   1.0,
+   0.8317
+  ]
  },
  "term.4": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.17,
+   0.1767,
+   0.6725,
+   0.785
+  ]
  },
  "term.40": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.1225,
+   0.0317,
+   0.7538,
+   0.8633
+  ]
  },
  "term.41": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.1575,
+   0.035,
+   0.7088,
+   0.8933
+  ]
  },
  "term.5": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.955,
+  "crop": [
+   0.345,
+   0.035,
+   0.5337,
+   0.745
+  ]
  },
  "term.6": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.652,
+  "crop": [
+   0.2912,
+   0.035,
+   0.405,
+   0.8283
+  ]
  },
  "term.7": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.1488,
+   0.035,
+   0.7712,
+   0.7867
+  ]
  },
  "term.8": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.1312,
+   0.035,
+   0.7738,
+   0.795
+  ]
  },
  "term.9": {
   "src": "media/img/sci.the-very-small.molecules.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.967,
+  "crop": [
+   0.245,
+   0.0333,
+   0.62,
+   0.855
+  ]
  }
 }

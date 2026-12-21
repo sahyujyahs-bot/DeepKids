@@ -1,390 +1,787 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "expl.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.7467
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.10.webp",
-  "credit": "Varun Shiv Kapur from New Delhi, India, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Varun Shiv Kapur from New Delhi, India, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.14": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.934,
+  "crop": [
+   0.2425,
+   0.0267,
+   0.6675,
+   0.9533
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9667
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.045,
+   0.035,
+   0.85,
+   0.9533
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.506,
+  "crop": [
+   0.0325,
+   0.2183,
+   0.8338,
+   0.7383
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.1325,
+   0.1483,
+   0.735,
+   0.6917
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.087,
+  "crop": [
+   0.0325,
+   0.2433,
+   0.96,
+   0.6133
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.2767,
+   1.0,
+   0.7233
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.632,
+  "crop": [
+   0.0,
+   0.4933,
+   1.0,
+   0.5067
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.279,
+  "crop": [
+   0.0,
+   0.415,
+   1.0,
+   0.585
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.057,
+  "crop": [
+   0.0,
+   0.3517,
+   1.0,
+   0.6483
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.025,
+  "crop": [
+   0.0,
+   0.3417,
+   1.0,
+   0.6583
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.145,
+   0.1267,
+   0.71,
+   0.8733
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3433,
+   1.0,
+   0.6567
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.12,
+   0.16,
+   0.76,
+   0.68
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.548,
+  "crop": [
+   0.0,
+   0.4767,
+   1.0,
+   0.5233
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.279,
+  "crop": [
+   0.0,
+   0.415,
+   1.0,
+   0.585
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.524,
+  "crop": [
+   0.0,
+   0.4717,
+   1.0,
+   0.5283
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.444,
+  "crop": [
+   0.0575,
+   0.0115,
+   0.895,
+   0.9538
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.966,
+  "crop": [
+   0.0,
+   0.3217,
+   1.0,
+   0.6783
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.548,
+  "crop": [
+   0.0,
+   0.4767,
+   1.0,
+   0.5233
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.928,
+  "crop": [
+   0.0,
+   0.3083,
+   1.0,
+   0.6917
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.094,
+  "crop": [
+   0.0,
+   0.3633,
+   1.0,
+   0.6367
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.279,
+  "crop": [
+   0.0,
+   0.415,
+   1.0,
+   0.585
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.2325,
+   0.14,
+   0.6138,
+   0.7167
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.17,
+   0.2133,
+   0.66,
+   0.6267
+  ]
  },
  "term.11": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.707,
+  "crop": [
+   0.1075,
+   0.1933,
+   0.785,
+   0.6133
+  ]
  },
  "term.12": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.794,
+  "crop": [
+   0.02,
+   0.1433,
+   0.96,
+   0.7133
+  ]
  },
  "term.13": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.15.webp",
-  "credit": "NASA/GSFC/Solar Dynamics Observatory, public domain"
+  "credit": "NASA/GSFC/Solar Dynamics Observatory, public domain",
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.336,
+  "crop": [
+   0.395,
+   0.0567,
+   0.21,
+   0.8333
+  ]
  },
  "term.17": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.2075,
+   0.13,
+   0.585,
+   0.76
+  ]
  },
  "term.18": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.975,
+  "crop": [
+   0.2575,
+   0.2267,
+   0.485,
+   0.6633
+  ]
  },
  "term.19": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.19.webp",
-  "credit": "This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, via Wikimedia Commons"
+  "credit": "This image was taken by Vyacheslav Argenberg If you have any questions, comments, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "term.2": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.22,
+   0.1267,
+   0.56,
+   0.7467
+  ]
  },
  "term.20": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.20.webp",
-  "credit": "NASA/Bill Ingalls, public domain"
+  "credit": "NASA/Bill Ingalls, public domain",
+  "ar": 1.24
  },
  "term.21": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.22": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.921,
+  "crop": [
+   0.1512,
+   0.3267,
+   0.6975,
+   0.3183
+  ]
  },
  "term.23": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.23.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.24": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.251,
+  "crop": [
+   0.12,
+   0.15,
+   0.585,
+   0.6233
+  ]
  },
  "term.25": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.2325,
+   0.0733,
+   0.6637,
+   0.7567
+  ]
  },
  "term.26": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.1825,
+   0.1767,
+   0.66,
+   0.6633
+  ]
  },
  "term.27": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.235,
+   0.1883,
+   0.5938,
+   0.75
+  ]
  },
  "term.28": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.0,
+   0.3933,
+   1.0,
+   0.6067
+  ]
  },
  "term.29": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.789,
+  "crop": [
+   0.205,
+   0.0883,
+   0.4875,
+   0.8233
+  ]
  },
  "term.30": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.32": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.892,
+  "crop": [
+   0.0825,
+   0.2683,
+   0.835,
+   0.5883
+  ]
  },
  "term.33": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.064,
+  "crop": [
+   0.195,
+   0.16,
+   0.5425,
+   0.68
+  ]
  },
  "term.34": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.34.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.35": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 7.893,
+  "crop": [
+   0.295,
+   0.4533,
+   0.5525,
+   0.0933
+  ]
  },
  "term.36": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.3325,
+   0.2767,
+   0.345,
+   0.4467
+  ]
  },
  "term.37": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.3162,
+   0.2083,
+   0.5212,
+   0.5967
+  ]
  },
  "term.4": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.891,
+  "crop": [
+   0.195,
+   0.0433,
+   0.61,
+   0.9133
+  ]
  },
  "term.6": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.894,
+  "crop": [
+   0.07,
+   0.2267,
+   0.8475,
+   0.5967
+  ]
  },
  "term.8": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.872,
+  "crop": [
+   0.1575,
+   0.2567,
+   0.6788,
+   0.4833
+  ]
  },
  "term.9": {
   "src": "media/img/sci.sky.history-of-astronomy.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

@@ -1,298 +1,612 @@
 {
  "expl.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.0075,
+   0.011,
+   0.8862,
+   0.9689
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.844,
+  "crop": [
+   0.0,
+   0.1324,
+   1.0,
+   0.7236
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.578
  },
  "expl.13": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.8567
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0075,
+   0.035,
+   0.7925,
+   0.9267
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.662,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.79
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.512,
+  "crop": [
+   0.0,
+   0.0672,
+   1.0,
+   0.881
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.461,
+  "crop": [
+   0.0325,
+   0.0131,
+   0.935,
+   0.9606
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.208,
+  "crop": [
+   0.1312,
+   0.035,
+   0.835,
+   0.9217
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.motion.physics-of-sport.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.8567
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "intro": {
   "src": "media/img/sci.motion.physics-of-sport.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.81
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.0812,
+   0.0056,
+   0.7875,
+   0.9944
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.323,
+  "crop": [
+   0.0,
+   0.0,
+   0.9271,
+   0.9335
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.8862,
+   0.9133
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.e2.1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.8233
+  ]
  },
  "story.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.301,
+  "crop": [
+   0.0,
+   0.0486,
+   0.929,
+   0.9514
+  ]
  },
  "story.3": {
   "src": "media/img/sci.motion.physics-of-sport.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.344,
+  "crop": [
+   0.048,
+   0.0,
+   0.952,
+   0.9437
+  ]
  },
  "summary": {
   "src": "media/img/sci.motion.physics-of-sport.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.291,
+  "crop": [
+   0.07,
+   0.035,
+   0.86,
+   0.8883
+  ]
  },
  "term.10": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.088,
+  "crop": [
+   0.1038,
+   0.0333,
+   0.7887,
+   0.9667
+  ]
  },
  "term.13": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.15,
+   0.035,
+   0.745,
+   0.8717
+  ]
  },
  "term.14": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.208,
+  "crop": [
+   0.0988,
+   0.035,
+   0.79,
+   0.8717
+  ]
  },
  "term.15": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.821,
+  "crop": [
+   0.125,
+   0.0333,
+   0.5375,
+   0.8733
+  ]
  },
  "term.16": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.958,
+  "crop": [
+   0.2725,
+   0.0333,
+   0.6275,
+   0.8733
+  ]
  },
  "term.17": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.83,
+  "crop": [
+   0.2838,
+   0.0333,
+   0.5325,
+   0.855
+  ]
  },
  "term.18": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.581,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.7883
+  ]
  },
  "term.21": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.662,
+  "crop": [
+   0.3025,
+   0.0333,
+   0.47,
+   0.9467
+  ]
  },
  "term.23": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.65,
+  "crop": [
+   0.3012,
+   0.0333,
+   0.4712,
+   0.9667
+  ]
  },
  "term.24": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.9383
+  ]
  },
  "term.27": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.036,
+  "crop": [
+   0.2025,
+   0.0333,
+   0.6788,
+   0.8733
+  ]
  },
  "term.28": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.939,
+  "crop": [
+   0.25,
+   0.0333,
+   0.63,
+   0.895
+  ]
  },
  "term.29": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.345,
+  "crop": [
+   0.0488,
+   0.0333,
+   0.7462,
+   0.74
+  ]
  },
  "term.30": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.33": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.145,
+   0.0367,
+   0.735,
+   0.925
+  ]
  },
  "term.6": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.motion.physics-of-sport.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0812,
+   0.0333,
+   0.8388,
+   0.895
+  ]
  }
 }

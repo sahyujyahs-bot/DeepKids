@@ -1,374 +1,845 @@
 {
  "expl.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.983,
+  "crop": [
+   0.1325,
+   0.2783,
+   0.7438,
+   0.5
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.947,
+  "crop": [
+   0.1688,
+   0.0433,
+   0.6637,
+   0.935
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0762,
+   0.0333,
+   0.8288,
+   0.9667
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.1167,
+   1.0,
+   0.8833
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.2767,
+   1.0,
+   0.7233
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.474,
+  "crop": [
+   0.1038,
+   0.2033,
+   0.7662,
+   0.6933
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.345,
+  "crop": [
+   0.0138,
+   0.0467,
+   0.8912,
+   0.8833
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.94,
+   0.8783
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.424,
+  "crop": [
+   0.3175,
+   0.0662,
+   0.365,
+   0.8612
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.0,
+   0.1112,
+   1.0,
+   0.8888
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.3775,
+   1.0,
+   0.6225
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.34,
+   1.0,
+   0.66
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.786,
+  "crop": [
+   0.0,
+   0.44,
+   1.0,
+   0.56
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.0,
+   0.3262,
+   1.0,
+   0.6738
+  ]
  },
  "flow.e4": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.e4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0188,
+   0.1188,
+   0.9625,
+   0.7612
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0,
+   0.25,
+   1.0,
+   0.75
+  ]
  },
  "intro": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.748,
+  "crop": [
+   0.0575,
+   0.2717,
+   0.885,
+   0.675
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.639,
+  "crop": [
+   0.0,
+   0.39,
+   1.0,
+   0.61
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.424,
+  "crop": [
+   0.3175,
+   0.0662,
+   0.365,
+   0.8612
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.0,
+   0.1362,
+   1.0,
+   0.8638
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.852,
+  "crop": [
+   0.0,
+   0.165,
+   1.0,
+   0.54
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.0,
+   0.035,
+   1.0,
+   0.845
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.0,
+   0.0975,
+   1.0,
+   0.8075
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.3775,
+   1.0,
+   0.6225
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0,
+   0.1812,
+   1.0,
+   0.8188
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.113,
+  "crop": [
+   0.0,
+   0.1013,
+   1.0,
+   0.8988
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.0,
+   0.2275,
+   1.0,
+   0.7725
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.597,
+  "crop": [
+   0.0,
+   0.3738,
+   1.0,
+   0.6262
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0,
+   0.125,
+   1.0,
+   0.875
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.0,
+   0.545,
+   1.0,
+   0.455
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0,
+   0.3425,
+   1.0,
+   0.6575
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.7325
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.0,
+   0.3262,
+   1.0,
+   0.6738
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e4.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.774,
+  "crop": [
+   0.0,
+   0.4362,
+   1.0,
+   0.5638
+  ]
  },
  "setup.e4.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0188,
+   0.1188,
+   0.9625,
+   0.7612
+  ]
  },
  "setup.e4.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.671,
+  "crop": [
+   0.2088,
+   0.1175,
+   0.5925,
+   0.8825
+  ]
  },
  "setup.e4.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e4.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.0,
+   0.275,
+   1.0,
+   0.725
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.0,
+   0.2462,
+   1.0,
+   0.7538
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.0,
+   0.2462,
+   1.0,
+   0.7538
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.362,
+  "crop": [
+   0.14,
+   0.3787,
+   0.7662,
+   0.5625
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0,
+   0.25,
+   1.0,
+   0.75
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.1262,
+   0.1375,
+   0.8538,
+   0.6712
+  ]
  },
  "story.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.739,
+  "crop": [
+   0.0,
+   0.2333,
+   1.0,
+   0.7667
+  ]
  },
  "story.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.639,
+  "crop": [
+   0.0,
+   0.1867,
+   1.0,
+   0.8133
+  ]
  },
  "story.4": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.77,
+  "crop": [
+   0.1225,
+   0.2567,
+   0.7612,
+   0.5733
+  ]
  },
  "term.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.3825,
+   1.0,
+   0.6175
+  ]
  },
  "term.10": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.409,
+  "crop": [
+   0.1175,
+   0.06,
+   0.7875,
+   0.745
+  ]
  },
  "term.11": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.81,
+  "crop": [
+   0.0,
+   0.2633,
+   1.0,
+   0.7367
+  ]
  },
  "term.12": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.924,
+  "crop": [
+   0.2037,
+   0.145,
+   0.5925,
+   0.855
+  ]
  },
  "term.15": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.2075,
+   0.0467,
+   0.585,
+   0.815
+  ]
  },
  "term.16": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.506,
+  "crop": [
+   0.105,
+   0.0817,
+   0.8075,
+   0.715
+  ]
  },
  "term.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.474,
+  "crop": [
+   0.1038,
+   0.2033,
+   0.7662,
+   0.6933
+  ]
  },
  "term.3": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.378,
+  "crop": [
+   0.0975,
+   0.1733,
+   0.82,
+   0.7933
+  ]
  },
  "term.5": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.37,
+  "crop": [
+   0.0762,
+   0.165,
+   0.8188,
+   0.7967
+  ]
  },
  "term.6": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.135,
+   0.295,
+   0.76,
+   0.6767
+  ]
  },
  "term.8": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.1225,
+   0.34,
+   0.7375,
+   0.6467
+  ]
  },
  "term.9": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.852,
+  "crop": [
+   0.0,
+   0.28,
+   1.0,
+   0.72
+  ]
  }
 }

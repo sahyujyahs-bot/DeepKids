@@ -1,166 +1,351 @@
 {
  "expl.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.399,
+  "crop": [
+   0.11,
+   0.022,
+   0.78,
+   0.892
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.535,
+  "crop": [
+   0.0262,
+   0.0838,
+   0.9538,
+   0.6212
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.499,
+  "crop": [
+   0.0688,
+   0.018,
+   0.8638,
+   0.922
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.792,
+  "crop": [
+   0.1175,
+   0.0338,
+   0.765,
+   0.9662
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.929,
+  "crop": [
+   0.0,
+   0.0,
+   0.8962,
+   0.965
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.005,
+   0.2625,
+   0.9762,
+   0.7375
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0538,
+   0.1067,
+   0.8462,
+   0.8517
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.e1.webp",
-  "credit": "Shobha Tai Gaydhane, CC0, via Wikimedia Commons"
+  "credit": "Shobha Tai Gaydhane, CC0, via Wikimedia Commons",
+  "ar": 1.274
  },
  "flow.e2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.346,
+  "crop": [
+   0.0175,
+   0.2838,
+   0.9638,
+   0.7163
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.209,
+  "crop": [
+   0.11,
+   0.2075,
+   0.8112,
+   0.6712
+  ]
  },
  "intro": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/intro.webp",
-  "credit": "SUBHASHGHULE, CC0, via iNaturalist"
+  "credit": "SUBHASHGHULE, CC0, via iNaturalist",
+  "ar": 0.755
  },
  "roots.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.938,
+  "crop": [
+   0.0475,
+   0.035,
+   0.905,
+   0.965
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.706,
+  "crop": [
+   0.235,
+   0.1038,
+   0.5288,
+   0.7488
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.105,
+  "crop": [
+   0.0475,
+   0.1475,
+   0.935,
+   0.8462
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.445,
+  "crop": [
+   0.0188,
+   0.2138,
+   0.9625,
+   0.6662
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.0375,
+   0.23,
+   0.795,
+   0.6625
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.063,
+  "crop": [
+   0.2138,
+   0.2312,
+   0.7212,
+   0.6788
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.763,
+  "crop": [
+   0.0275,
+   0.2212,
+   0.9388,
+   0.5325
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.18,
+  "crop": [
+   0.11,
+   0.2138,
+   0.835,
+   0.7075
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.922,
+  "crop": [
+   0.11,
+   0.0638,
+   0.8438,
+   0.915
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.g2.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.g2.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.1857,
+   1.0,
+   0.8143
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.739,
+  "crop": [
+   0.2588,
+   0.1362,
+   0.505,
+   0.6838
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/summary.webp",
-  "credit": "Jeff Clark, CC BY, via iNaturalist"
+  "credit": "Jeff Clark, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.979,
+  "crop": [
+   0.2025,
+   0.1238,
+   0.765,
+   0.7812
+  ]
  },
  "term.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.044,
+  "crop": [
+   0.04,
+   0.0512,
+   0.89,
+   0.8525
+  ]
  },
  "term.2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.842,
+  "crop": [
+   0.2088,
+   0.1362,
+   0.6975,
+   0.8288
+  ]
  },
  "term.3": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.0662,
+   0.115,
+   0.8675,
+   0.775
+  ]
  }
 }
