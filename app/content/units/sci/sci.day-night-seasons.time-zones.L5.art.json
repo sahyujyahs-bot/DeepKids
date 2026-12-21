@@ -1,318 +1,717 @@
 {
  "expl.0": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.632,
+  "crop": [
+   0.3137,
+   0.035,
+   0.4438,
+   0.9367
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.0988,
+   0.025,
+   0.7912,
+   0.9633
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.231,
+  "crop": [
+   0.055,
+   0.02,
+   0.905,
+   0.98
+  ]
+ },
+ "expl.14": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.14.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.02,
+   0.035,
+   0.96,
+   0.7933
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.579,
+  "crop": [
+   0.0075,
+   0.0417,
+   0.985,
+   0.8317
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.20": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.21": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.131,
+  "crop": [
+   0.0675,
+   0.0217,
+   0.83,
+   0.9783
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.045,
+   0.025,
+   0.9162,
+   0.9033
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.0488,
+   0.025,
+   0.9038,
+   0.9233
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.067,
+  "crop": [
+   0.0862,
+   0.0233,
+   0.7612,
+   0.9517
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.0,
+   0.0333,
+   0.8988,
+   0.8783
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch2": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.8483
+  ]
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e1.2.webp",
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.085,
+   0.0133,
+   0.8038,
+   0.9267
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.793,
+  "crop": [
+   0.27,
+   0.0333,
+   0.46,
+   0.7733
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.356,
+  "crop": [
+   0.0,
+   0.0,
+   0.9501,
+   0.9335
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.815,
+   0.895
+  ]
  },
  "story.0": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.376,
+  "crop": [
+   0.0384,
+   0.0,
+   0.9616,
+   0.9309
+  ]
  },
  "summary": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.851,
+  "crop": [
+   0.1988,
+   0.0233,
+   0.6012,
+   0.9417
+  ]
  },
  "term.1": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.669,
+  "crop": [
+   0.32,
+   0.0333,
+   0.4375,
+   0.8717
+  ]
  },
  "term.10": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.911,
+  "crop": [
+   0.1812,
+   0.025,
+   0.6362,
+   0.9317
+  ]
+ },
+ "term.11": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.11.webp",
+  "drawn": true,
+  "ar": 0.849,
+  "crop": [
+   0.19,
+   0.02,
+   0.6175,
+   0.97
+  ]
  },
  "term.12": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.907,
+  "crop": [
+   0.1825,
+   0.0233,
+   0.635,
+   0.9333
+  ]
  },
  "term.13": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.1825,
+   0.025,
+   0.635,
+   0.9317
+  ]
  },
  "term.14": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.748,
+  "crop": [
+   0.2325,
+   0.0333,
+   0.535,
+   0.9533
+  ]
  },
  "term.16": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.586,
+  "crop": [
+   0.0325,
+   0.0933,
+   0.9475,
+   0.7967
+  ]
  },
  "term.17": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.1825,
+   0.025,
+   0.635,
+   0.9317
+  ]
  },
  "term.19": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.648,
+  "crop": [
+   0.27,
+   0.0333,
+   0.46,
+   0.9467
+  ]
  },
  "term.2": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.861,
+  "crop": [
+   0.195,
+   0.0333,
+   0.61,
+   0.945
+  ]
  },
  "term.20": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.907,
+  "crop": [
+   0.1825,
+   0.0233,
+   0.635,
+   0.9333
+  ]
  },
  "term.21": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.22": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.1825,
+   0.025,
+   0.635,
+   0.9317
+  ]
  },
  "term.23": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.1825,
+   0.025,
+   0.635,
+   0.9317
+  ]
  },
  "term.24": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.1825,
+   0.025,
+   0.635,
+   0.9317
+  ]
  },
  "term.27": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.1075,
+   0.035,
+   0.81,
+   0.9283
+  ]
  },
  "term.28": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.167,
+  "crop": [
+   0.0462,
+   0.0333,
+   0.8212,
+   0.9383
+  ]
  },
  "term.31": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.32": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.895
+  ]
  },
  "term.33": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.704,
+  "crop": [
+   0.2462,
+   0.0333,
+   0.5075,
+   0.9617
+  ]
  },
  "term.34": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.589,
+  "crop": [
+   0.0075,
+   0.0467,
+   0.985,
+   0.8267
+  ]
  },
  "term.35": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.925,
+  "crop": [
+   0.0825,
+   0.2267,
+   0.835,
+   0.5783
+  ]
+ },
+ "term.36": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.36.webp",
+  "drawn": true,
+  "ar": 0.873,
+  "crop": [
+   0.19,
+   0.0133,
+   0.6175,
+   0.9433
+  ]
  },
  "term.37": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.894,
+  "crop": [
+   0.0138,
+   0.2433,
+   0.9162,
+   0.645
+  ]
  },
  "term.39": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.39.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.252
  },
  "term.4": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.907,
+  "crop": [
+   0.1825,
+   0.0233,
+   0.635,
+   0.9333
+  ]
  },
  "term.41": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.8617
+  ]
  },
  "term.42": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.43": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.43.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.147,
+  "crop": [
+   0.0,
+   0.023,
+   0.8215,
+   0.954
+  ]
  },
  "term.44": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.695,
+  "crop": [
+   0.2675,
+   0.0333,
+   0.4662,
+   0.895
+  ]
  },
  "term.45": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.45.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.46": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.46.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.47": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.1312,
+   0.035,
+   0.7438,
+   0.8867
+  ]
  },
  "term.48": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.096,
+  "crop": [
+   0.095,
+   0.035,
+   0.57,
+   0.6933
+  ]
  },
  "term.49": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.50": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.50.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.7225,
+   0.825
+  ]
  },
  "term.6": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.1825,
+   0.025,
+   0.635,
+   0.9317
+  ]
  },
  "term.7": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.911,
+  "crop": [
+   0.1812,
+   0.025,
+   0.6362,
+   0.9317
+  ]
  },
  "term.8": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.778,
+  "crop": [
+   0.27,
+   0.035,
+   0.46,
+   0.7883
+  ]
  },
  "term.9": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.14,
+   0.0333,
+   0.84,
+   0.8733
+  ]
  }
 }

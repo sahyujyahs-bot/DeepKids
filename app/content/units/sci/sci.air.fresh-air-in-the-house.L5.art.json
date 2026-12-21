@@ -1,354 +1,748 @@
 {
  "expl.0": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.637,
+  "crop": [
+   0.1075,
+   0.1317,
+   0.7938,
+   0.6467
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.8688,
+   0.84
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.869,
+  "crop": [
+   0.0575,
+   0.2267,
+   0.89,
+   0.635
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.0575,
+   0.17,
+   0.885,
+   0.7917
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.1075,
+   0.1433,
+   0.785,
+   0.845
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.9162,
+   0.9667
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.826,
+  "crop": [
+   0.0538,
+   0.2267,
+   0.8925,
+   0.6517
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.954,
+  "crop": [
+   0.0788,
+   0.2433,
+   0.855,
+   0.5833
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.5": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.0662,
+   0.1217,
+   0.78,
+   0.84
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.7": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.636,
+  "crop": [
+   0.065,
+   0.21,
+   0.8812,
+   0.7183
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.51,
+  "crop": [
+   0.0575,
+   0.08,
+   0.885,
+   0.7817
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.ch2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.384,
+  "crop": [
+   0.0,
+   0.0,
+   0.9539,
+   0.9182
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.0": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.36,
+  "crop": [
+   0.0912,
+   0.1133,
+   0.8075,
+   0.7917
+  ]
  },
  "term.0": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.668,
+  "crop": [
+   0.295,
+   0.1433,
+   0.41,
+   0.8183
+  ]
  },
  "term.10": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.264,
+  "crop": [
+   0.0662,
+   0.31,
+   0.88,
+   0.5183
+  ]
  },
  "term.12": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.582,
+  "crop": [
+   0.0912,
+   0.2267,
+   0.805,
+   0.6783
+  ]
  },
  "term.13": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.885,
+   0.8133
+  ]
  },
  "term.16": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.844,
+  "crop": [
+   0.1462,
+   0.0767,
+   0.58,
+   0.9167
+  ]
  },
  "term.17": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.1575,
+   0.075,
+   0.685,
+   0.8867
+  ]
  },
  "term.18": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.19": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.105,
+   0.055,
+   0.7887,
+   0.7567
+  ]
  },
  "term.2": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.07,
+   0.0333,
+   0.8538,
+   0.8567
+  ]
  },
  "term.20": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.477,
+  "crop": [
+   0.0575,
+   0.035,
+   0.91,
+   0.8217
+  ]
  },
  "term.21": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0575,
+   0.0,
+   0.885,
+   0.955
+  ]
  },
  "term.22": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.607,
+  "crop": [
+   0.295,
+   0.0783,
+   0.41,
+   0.9
+  ]
  },
  "term.23": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.845
+  ]
  },
  "term.24": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.24.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.343,
+  "crop": [
+   0.0614,
+   0.0691,
+   0.9386,
+   0.9309
+  ]
  },
  "term.25": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.683,
+  "crop": [
+   0.27,
+   0.08,
+   0.46,
+   0.8983
+  ]
  },
  "term.26": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.776,
+  "crop": [
+   0.095,
+   0.3933,
+   0.735,
+   0.5517
+  ]
  },
  "term.27": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.9283
+  ]
  },
  "term.28": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.2362,
+   0.2667,
+   0.5275,
+   0.645
+  ]
  },
  "term.29": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.179,
+  "crop": [
+   0.0518,
+   0.0,
+   0.8848,
+   1.0
+  ]
  },
  "term.30": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.87,
+   0.9217
+  ]
  },
  "term.33": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.1,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.9517
+  ]
  },
  "term.34": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.387,
+  "crop": [
+   0.0,
+   0.0633,
+   0.9088,
+   0.8733
+  ]
  },
  "term.35": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.735,
+   0.825
+  ]
  },
  "term.36": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.099,
+  "crop": [
+   0.145,
+   0.11,
+   0.71,
+   0.8617
+  ]
  },
  "term.37": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.1075,
+   0.1767,
+   0.785,
+   0.8233
+  ]
  },
  "term.39": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.40": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.075,
+   0.0333,
+   0.8175,
+   0.8883
+  ]
  },
  "term.41": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.42": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.43": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.697,
+  "crop": [
+   0.1075,
+   0.3433,
+   0.785,
+   0.6167
+  ]
  },
  "term.44": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.45": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9667
+  ]
  },
  "term.5": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.17,
+   0.0333,
+   0.66,
+   0.93
+  ]
  },
  "term.8": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.735,
+  "crop": [
+   0.0662,
+   0.2267,
+   0.8675,
+   0.6667
+  ]
  },
  "term.9": {
   "src": "media/img/sci.air.fresh-air-in-the-house.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.05,
+   0.0333,
+   0.8925,
+   0.7067
+  ]
  }
 }

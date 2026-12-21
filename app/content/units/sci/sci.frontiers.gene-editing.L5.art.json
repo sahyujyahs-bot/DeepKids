@@ -1,386 +1,896 @@
 {
  "expl.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.964,
+  "crop": [
+   0.0162,
+   0.1233,
+   0.965,
+   0.655
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.662,
+  "crop": [
+   0.02,
+   0.11,
+   0.9725,
+   0.78
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.895,
+  "crop": [
+   0.0138,
+   0.21,
+   0.9662,
+   0.68
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.9288,
+   0.8617
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.065,
+   0.0333,
+   0.8375,
+   0.8283
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.16": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0575,
+   0.01,
+   0.8975,
+   0.8817
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.0438,
+   0.035,
+   0.8662,
+   0.925
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.936,
+  "crop": [
+   0.045,
+   0.1633,
+   0.835,
+   0.575
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0325,
+   0.1183,
+   0.7775,
+   0.6533
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.959,
+  "crop": [
+   0.0925,
+   0.02,
+   0.705,
+   0.98
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.7": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.597,
+  "crop": [
+   0.0825,
+   0.225,
+   0.8362,
+   0.6983
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.645,
+  "crop": [
+   0.0538,
+   0.1433,
+   0.8388,
+   0.68
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.frontiers.gene-editing.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0,
+   0.2033,
+   1.0,
+   0.7967
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.31,
+   1.0,
+   0.69
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.frontiers.gene-editing.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.394,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.8467
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.885,
+   0.8133
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.492,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.91,
+   0.8133
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.885,
+   0.93
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.885,
+   0.93
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.885,
+   0.93
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.18,
+   1.0,
+   0.82
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.878
  },
  "setup.e1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.1075,
+   0.06,
+   0.785,
+   0.88
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.frontiers.gene-editing.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.2767,
+   1.0,
+   0.7233
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.frontiers.gene-editing.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.frontiers.gene-editing.L5/spot.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "story.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.481,
+  "crop": [
+   0.0134,
+   0.1125,
+   0.9866,
+   0.8875
+  ]
  },
  "story.3": {
   "src": "media/img/sci.frontiers.gene-editing.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.frontiers.gene-editing.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.391,
+  "crop": [
+   0.0,
+   0.0716,
+   0.9693,
+   0.9284
+  ]
  },
  "summary": {
   "src": "media/img/sci.frontiers.gene-editing.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.45,
+  "crop": [
+   0.03,
+   0.39,
+   0.94,
+   0.5117
+  ]
  },
  "term.1": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.797,
+  "crop": [
+   0.0538,
+   0.1833,
+   0.8538,
+   0.6333
+  ]
  },
  "term.10": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.424,
+  "crop": [
+   0.12,
+   0.1433,
+   0.7975,
+   0.7467
+  ]
  },
  "term.12": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.116,
+  "crop": [
+   0.0,
+   0.37,
+   1.0,
+   0.63
+  ]
  },
  "term.14": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3433,
+   1.0,
+   0.6567
+  ]
  },
  "term.15": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.989,
+  "crop": [
+   0.1262,
+   0.11,
+   0.5788,
+   0.78
+  ]
  },
  "term.16": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0,
+   0.1467,
+   1.0,
+   0.8533
+  ]
  },
  "term.17": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.99,
+  "crop": [
+   0.3575,
+   0.135,
+   0.6425,
+   0.865
+  ]
  },
  "term.19": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.031,
+  "crop": [
+   0.0075,
+   0.1767,
+   0.985,
+   0.6467
+  ]
  },
  "term.2": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.895,
+  "crop": [
+   0.095,
+   0.1317,
+   0.77,
+   0.5417
+  ]
  },
  "term.20": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2075,
+   0.11,
+   0.585,
+   0.78
+  ]
  },
  "term.22": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.774,
+  "crop": [
+   0.1138,
+   0.1933,
+   0.8162,
+   0.6133
+  ]
  },
  "term.23": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.532,
+  "crop": [
+   0.1075,
+   0.4267,
+   0.785,
+   0.4133
+  ]
  },
  "term.24": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.121,
+  "crop": [
+   0.105,
+   0.09,
+   0.765,
+   0.91
+  ]
  },
  "term.25": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.25.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.569,
+  "crop": [
+   0.0,
+   0.1509,
+   1.0,
+   0.8491
+  ]
  },
  "term.26": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.835,
+  "crop": [
+   0.0,
+   0.1467,
+   1.0,
+   0.7267
+  ]
  },
  "term.27": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.363,
+  "crop": [
+   0.048,
+   0.0691,
+   0.952,
+   0.9309
+  ]
  },
  "term.28": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.1483,
+   1.0,
+   0.8414
+  ]
  },
  "term.29": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.035,
+   0.1433,
+   0.845,
+   0.8133
+  ]
  },
  "term.3": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.583,
+  "crop": [
+   0.0538,
+   0.11,
+   0.8925,
+   0.7517
+  ]
  },
  "term.30": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.692,
+  "crop": [
+   0.045,
+   0.36,
+   0.9138,
+   0.33
+  ]
  },
  "term.31": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.32": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.789,
+  "crop": [
+   0.0938,
+   0.0683,
+   0.8362,
+   0.6233
+  ]
  },
  "term.33": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.167,
+  "crop": [
+   0.0,
+   0.34,
+   1.0,
+   0.32
+  ]
  },
  "term.34": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.69,
+  "crop": [
+   0.0575,
+   0.1183,
+   0.885,
+   0.6983
+  ]
  },
  "term.35": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.894,
+  "crop": [
+   0.0738,
+   0.3283,
+   0.8525,
+   0.6
+  ]
  },
  "term.4": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.709,
+  "crop": [
+   0.0512,
+   0.3067,
+   0.8975,
+   0.4417
+  ]
  },
  "term.5": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.368,
+  "crop": [
+   0.0325,
+   0.1433,
+   0.8525,
+   0.48
+  ]
  },
  "term.6": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 8.043,
+  "crop": [
+   0.045,
+   0.41,
+   0.925,
+   0.1533
+  ]
  },
  "term.7": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.197,
+  "crop": [
+   0.0325,
+   0.2267,
+   0.935,
+   0.39
+  ]
  },
  "term.8": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.195,
+   0.2067,
+   0.805,
+   0.7233
+  ]
  },
  "term.9": {
   "src": "media/img/sci.frontiers.gene-editing.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.55,
+  "crop": [
+   0.0538,
+   0.2867,
+   0.9275,
+   0.485
+  ]
  }
 }

@@ -1,174 +1,403 @@
 {
  "expl.0": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.572,
+  "crop": [
+   0.0038,
+   0.0333,
+   0.9962,
+   0.845
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.611,
+  "crop": [
+   0.0312,
+   0.0619,
+   0.9362,
+   0.8724
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.456,
+  "crop": [
+   0.045,
+   0.0619,
+   0.91,
+   0.9381
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.816,
+  "crop": [
+   0.0488,
+   0.1876,
+   0.9512,
+   0.7861
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.445,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.97,
+   0.895
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.304,
+  "crop": [
+   0.0965,
+   0.0825,
+   0.8458,
+   0.8637
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.03,
+   0.0333,
+   0.94,
+   0.9283
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.922,
+  "crop": [
+   0.0125,
+   0.19,
+   0.9825,
+   0.6817
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.62,
+  "crop": [
+   0.025,
+   0.1351,
+   0.9338,
+   0.8649
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.677,
+  "crop": [
+   0.0,
+   0.205,
+   1.0,
+   0.795
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.1533,
+   1.0,
+   0.8467
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.368,
+  "crop": [
+   0.0,
+   0.0767,
+   0.9482,
+   0.9233
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.16,
+   0.065,
+   0.68,
+   0.7933
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.392,
+  "crop": [
+   0.0,
+   0.0742,
+   0.9674,
+   0.9258
+  ]
  },
  "story.3": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.018,
+  "crop": [
+   0.1425,
+   0.0333,
+   0.69,
+   0.9033
+  ]
  },
  "term.1": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.017,
+  "crop": [
+   0.1425,
+   0.0333,
+   0.6888,
+   0.9033
+  ]
  },
  "term.10": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.857,
+  "crop": [
+   0.3075,
+   0.0333,
+   0.585,
+   0.91
+  ]
  },
  "term.11": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.645,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.7783
+  ]
  },
  "term.13": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.0538,
+   0.035,
+   0.9038,
+   0.965
+  ]
  },
  "term.3": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.846,
+  "crop": [
+   0.195,
+   0.0333,
+   0.61,
+   0.9617
+  ]
  },
  "term.4": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.1675,
+   0.0333,
+   0.6388,
+   0.7433
+  ]
  },
  "term.5": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.0,
+   0.035,
+   0.8325,
+   0.8017
+  ]
  },
  "term.6": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.2288,
+   0.0333,
+   0.7025,
+   0.83
+  ]
  },
  "term.7": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.722,
+  "crop": [
+   0.305,
+   0.0333,
+   0.5238,
+   0.9667
+  ]
  },
  "term.8": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.814,
+  "crop": [
+   0.2275,
+   0.0333,
+   0.59,
+   0.9667
+  ]
  },
  "term.9": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

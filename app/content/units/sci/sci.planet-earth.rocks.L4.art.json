@@ -1,354 +1,706 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.8125,
+   0.9467
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.045,
+   0.035,
+   0.9225,
+   0.8767
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.548,
+  "crop": [
+   0.0075,
+   0.035,
+   0.96,
+   0.8267
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.0575,
+   0.03,
+   0.835,
+   0.9467
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.07,
+   0.035,
+   0.86,
+   0.9517
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.336,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.9333
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0788,
+   0.0333,
+   0.815,
+   0.9617
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.462,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9612,
+   0.8767
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.06,
+   0.0333,
+   0.895,
+   0.7783
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9788,
+   0.8283
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.20": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.497,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.855
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.545,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.96,
+   0.8283
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.045,
+   0.0333,
+   0.91,
+   0.795
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.6": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.162,
+  "crop": [
+   0.17,
+   0.0333,
+   0.825,
+   0.9467
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.565,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9725,
+   0.8283
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a7": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a8": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.a8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.planet-earth.rocks.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.planet-earth.rocks.L4/intro.webp",
-  "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "roots.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.344,
+  "crop": [
+   0.0518,
+   0.0716,
+   0.9367,
+   0.9284
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.planet-earth.rocks.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.629,
+  "crop": [
+   0.0,
+   0.1817,
+   1.0,
+   0.8183
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.rocks.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.786,
+  "crop": [
+   0.0,
+   0.2533,
+   1.0,
+   0.7467
+  ]
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.planet-earth.rocks.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.rocks.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.planet-earth.rocks.L4/summary.webp",
-  "credit": "Yogendra Joshi · CC BY 2.0 · Wikimedia Commons"
+  "credit": "Yogendra Joshi · CC BY 2.0 · Wikimedia Commons",
+  "ar": 1.508
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.59,
+  "crop": [
+   0.06,
+   0.1933,
+   0.92,
+   0.7717
+  ]
  },
  "term.1": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.715,
+  "crop": [
+   0.0825,
+   0.21,
+   0.9175,
+   0.7133
+  ]
  },
  "term.10": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.208,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.9767
+  ]
  },
  "term.12": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.563,
+  "crop": [
+   0.02,
+   0.1767,
+   0.965,
+   0.8233
+  ]
  },
  "term.15": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.16.webp",
-  "credit": "Nessa Eull, CC0, via Wikimedia Commons"
+  "credit": "Nessa Eull, CC0, via Wikimedia Commons",
+  "ar": 1.301
  },
  "term.17": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.17.webp",
-  "credit": "r-z, CC BY, via Openverse (flickr)"
+  "credit": "r-z, CC BY, via Openverse (flickr)",
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.4,
+  "crop": [
+   0.0325,
+   0.0483,
+   0.9325,
+   0.8883
+  ]
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.2.webp",
-  "credit": "James St. John, CC BY, via Openverse (flickr)"
+  "credit": "James St. John, CC BY, via Openverse (flickr)",
+  "ar": 1.501
  },
  "term.20": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 0.963,
+  "crop": [
+   0.1036,
+   0.0,
+   0.6468,
+   0.8951
+  ]
  },
  "term.21": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.0325,
+   0.0667,
+   0.8725,
+   0.9317
+  ]
  },
  "term.23": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.633,
+  "crop": [
+   0.0,
+   0.1833,
+   1.0,
+   0.8167
+  ]
  },
  "term.25": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.26.webp",
-  "credit": "pellaea, CC BY, via Openverse (flickr)"
+  "credit": "pellaea, CC BY, via Openverse (flickr)",
+  "ar": 1.498
  },
  "term.27": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.409,
+  "crop": [
+   0.0388,
+   0.0333,
+   0.93,
+   0.88
+  ]
  },
  "term.28": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.0562,
+   0.0283,
+   0.8362,
+   0.9467
+  ]
  },
  "term.3": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.015,
+   0.02,
+   0.9275,
+   0.9467
+  ]
  },
  "term.30": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.722,
+  "crop": [
+   0.245,
+   0.0333,
+   0.51,
+   0.9417
+  ]
  },
  "term.31": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.3025,
+   0.04,
+   0.6825,
+   0.85
+  ]
  },
  "term.33": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.1062,
+   0.0667,
+   0.875,
+   0.865
+  ]
  },
  "term.36": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.39": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.40": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0612,
+   0.0333,
+   0.8575,
+   0.925
+  ]
  },
  "term.41": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.41.webp",
-  "credit": "nicos_fotowelt, via Pixabay"
+  "credit": "nicos_fotowelt, via Pixabay",
+  "ar": 1.6
  },
  "term.42": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.265,
+  "crop": [
+   0.0,
+   0.2148,
+   1.0,
+   0.5882
+  ]
  },
  "term.43": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.43.webp",
-  "credit": "joakant, via Pixabay"
+  "credit": "joakant, via Pixabay",
+  "ar": 1.463
  },
  "term.44": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.107,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.7875,
+   0.9483
+  ]
  },
  "term.45": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.08,
+   0.0283,
+   0.8475,
+   0.91
+  ]
  },
  "term.46": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.47": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.539,
+  "crop": [
+   0.0075,
+   0.11,
+   0.985,
+   0.8533
+  ]
  },
  "term.6": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.7.webp",
-  "credit": "WikiImages, via Pixabay"
+  "credit": "WikiImages, via Pixabay",
+  "ar": 1.501
  },
  "term.8": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.8.webp",
-  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons"
+  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.504
  },
  "term.9": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

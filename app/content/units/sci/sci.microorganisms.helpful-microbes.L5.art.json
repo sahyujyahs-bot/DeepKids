@@ -1,366 +1,846 @@
 {
  "expl.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.87,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.6667
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.02,
+   0.035,
+   0.9475,
+   0.8383
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.48,
+  "crop": [
+   0.0512,
+   0.0333,
+   0.91,
+   0.82
+  ]
+ },
+ "expl.12": {
+  "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 0.873,
+  "crop": [
+   0.19,
+   0.0133,
+   0.6175,
+   0.9433
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0125,
+   0.0333,
+   0.9738,
+   0.8783
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.0788,
+   0.035,
+   0.9212,
+   0.9183
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0388,
+   0.0333,
+   0.9225,
+   0.9117
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.9112,
+   0.9467
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.82,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.5863,
+   0.9533
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.237,
+  "crop": [
+   0.08,
+   0.0333,
+   0.81,
+   0.8733
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.681,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.7617
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.405,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.9012,
+   0.855
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.c1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.c2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "intro": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.011,
+  "crop": [
+   0.025,
+   0.0238,
+   0.9488,
+   0.9388
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.0925,
+   0.1038,
+   0.8738,
+   0.8225
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.0475,
+   0.1038,
+   0.9488,
+   0.8688
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.652,
+  "crop": [
+   0.2438,
+   0.0875,
+   0.5125,
+   0.7862
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.021,
+  "crop": [
+   0.07,
+   0.0925,
+   0.9,
+   0.8812
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.0,
+   0.2112,
+   1.0,
+   0.7887
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.025,
+   0.025,
+   0.975,
+   0.8712
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.867,
+  "crop": [
+   0.1275,
+   0.0138,
+   0.7338,
+   0.8462
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.968,
+  "crop": [
+   0.085,
+   0.055,
+   0.915,
+   0.945
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0338,
+   0.0712,
+   0.9238,
+   0.8188
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.848,
+  "crop": [
+   0.1475,
+   0.07,
+   0.755,
+   0.89
+  ]
  },
  "setup.a5.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.1475,
+   0.07,
+   0.8262,
+   0.8488
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.633,
+  "crop": [
+   0.0,
+   0.1847,
+   1.0,
+   0.8153
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.0,
+  "crop": [
+   0.0,
+   0.3344,
+   1.0,
+   0.6656
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.846,
+  "crop": [
+   0.065,
+   0.2646,
+   0.87,
+   0.6273
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.0962,
+   0.0,
+   0.8262,
+   0.9151
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.314,
+  "crop": [
+   0.0,
+   0.0538,
+   1.0,
+   0.7612
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0,
+   0.055,
+   1.0,
+   0.795
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.0188,
+   0.0,
+   0.9625,
+   0.93
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0,
+   0.145,
+   1.0,
+   0.855
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.02,
+   0.05,
+   0.96,
+   0.8
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.728,
+  "crop": [
+   0.0,
+   0.2296,
+   1.0,
+   0.7704
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3444,
+   1.0,
+   0.6556
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.425,
+  "crop": [
+   0.0412,
+   0.1098,
+   0.8888,
+   0.8303
+  ]
  },
  "story.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.389,
+  "crop": [
+   0.0537,
+   0.0921,
+   0.9463,
+   0.9079
+  ]
  },
  "summary": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/summary.webp",
-  "credit": "Masur · Public domain · Wikimedia Commons"
+  "credit": "Masur · Public domain · Wikimedia Commons",
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.8975,
+   0.8533
+  ]
  },
  "term.1": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.441,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9225,
+   0.8533
+  ]
  },
  "term.10": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.8462,
+   0.9367
+  ]
  },
  "term.11": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.68,
+  "crop": [
+   0.02,
+   0.0333,
+   0.9725,
+   0.7717
+  ]
  },
  "term.13": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.095,
+   0.0333,
+   0.7138,
+   0.7617
+  ]
  },
  "term.14": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.314,
+  "crop": [
+   0.0825,
+   0.035,
+   0.8475,
+   0.86
+  ]
  },
  "term.15": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.925,
+  "crop": [
+   0.2362,
+   0.035,
+   0.66,
+   0.9517
+  ]
  },
  "term.16": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.548,
+  "crop": [
+   0.02,
+   0.035,
+   0.96,
+   0.8267
+  ]
  },
  "term.17": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.423,
+  "crop": [
+   0.025,
+   0.0,
+   0.975,
+   0.913
+  ]
  },
  "term.18": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.2075,
+   0.035,
+   0.71,
+   0.805
+  ]
  },
  "term.19": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.2588,
+   0.0333,
+   0.7075,
+   0.8067
+  ]
  },
  "term.20": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.787,
+  "crop": [
+   0.24,
+   0.0333,
+   0.5188,
+   0.8783
+  ]
  },
  "term.3": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.1075,
+   0.035,
+   0.86,
+   0.865
+  ]
  },
  "term.4": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.095,
+   0.0333,
+   0.8325,
+   0.8617
+  ]
  },
  "term.5": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.8867
+  ]
  },
  "term.6": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.0925,
+   0.0333,
+   0.825,
+   0.9283
+  ]
  },
  "term.8": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.84
+  ]
  },
  "term.9": {
   "src": "media/img/sci.microorganisms.helpful-microbes.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.285,
+   0.035,
+   0.6862,
+   0.8883
+  ]
  }
 }

@@ -1,238 +1,489 @@
 {
  "expl.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.372,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.83,
+   0.8067
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.828,
+  "crop": [
+   0.3125,
+   0.0333,
+   0.555,
+   0.8933
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0825,
+   0.035,
+   0.7975,
+   0.9133
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.864,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9925,
+   0.71
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.13": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.14": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.462,
+  "crop": [
+   0.03,
+   0.0333,
+   0.9375,
+   0.855
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.91,
+   0.795
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.8617
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0525,
+   0.0333,
+   0.8938,
+   0.8733
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.593,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.91,
+   0.7617
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.036,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.8575,
+   0.5617
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "intro": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.634,
+  "crop": [
+   0.0025,
+   0.0333,
+   0.995,
+   0.8117
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.1825,
+   0.0333,
+   0.635,
+   0.895
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.948,
+  "crop": [
+   0.1825,
+   0.035,
+   0.635,
+   0.8933
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/summary.webp",
-  "credit": "Photo by Eric Erbe, digital colorization by Christopher P… · Public domain · Wikimedia Commons"
+  "credit": "Photo by Eric Erbe, digital colorization by Christopher P… · Public domain · Wikimedia Commons",
+  "ar": 1.376
  },
  "term.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.362,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8975,
+   0.8783
+  ]
  },
  "term.1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.9383
+  ]
  },
  "term.10": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.295,
+  "crop": [
+   0.05,
+   0.035,
+   0.9,
+   0.9267
+  ]
  },
  "term.11": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.11,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.9433
+  ]
  },
  "term.13": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.7975,
+   0.8883
+  ]
  },
  "term.14": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0575,
+   0.035,
+   0.9375,
+   0.8767
+  ]
  },
  "term.16": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.023,
+  "crop": [
+   0.1362,
+   0.0333,
+   0.7362,
+   0.96
+  ]
  },
  "term.18": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.19": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.52,
+  "crop": [
+   0.0862,
+   0.0333,
+   0.9062,
+   0.795
+  ]
  },
  "term.2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.397,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.81,
+   0.7733
+  ]
  },
  "term.3": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.4": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.843,
+  "crop": [
+   0.195,
+   0.035,
+   0.61,
+   0.965
+  ]
  },
  "term.5": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.7862,
+   0.8067
+  ]
  },
  "term.8": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.045,
+   0.0333,
+   0.935,
+   0.9117
+  ]
  }
 }

@@ -1,270 +1,661 @@
 {
  "expl.0": {
   "src": "media/img/sci.food.nutrients.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.0888,
+   0.0317,
+   0.6612,
+   0.9683
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.food.nutrients.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.935,
+  "crop": [
+   0.17,
+   0.0317,
+   0.66,
+   0.9417
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.food.nutrients.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.672,
+  "crop": [
+   0.0,
+   0.2035,
+   1.0,
+   0.7965
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.food.nutrients.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.399,
+  "crop": [
+   0.0,
+   0.0806,
+   0.9654,
+   0.9194
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.food.nutrients.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.369,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.935
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.food.nutrients.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.085,
+   0.0317,
+   0.795,
+   0.8967
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.food.nutrients.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.157,
+  "crop": [
+   0.0888,
+   0.0317,
+   0.8288,
+   0.955
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.food.nutrients.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.483,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.8633
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.food.nutrients.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.186,
+  "crop": [
+   0.095,
+   0.035,
+   0.8538,
+   0.96
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.food.nutrients.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.1112,
+   0.0333,
+   0.7775,
+   0.9067
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.food.nutrients.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.57,
+  "crop": [
+   0.0288,
+   0.0333,
+   0.8888,
+   0.755
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.food.nutrients.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.food.nutrients.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.134,
+  "crop": [
+   0.0588,
+   0.135,
+   0.8862,
+   0.7812
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.food.nutrients.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.065,
+   0.2688,
+   0.8938,
+   0.6375
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.food.nutrients.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.98,
+  "crop": [
+   0.0838,
+   0.0838,
+   0.84,
+   0.8575
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.food.nutrients.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.food.nutrients.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.826,
+  "crop": [
+   0.185,
+   0.0312,
+   0.8,
+   0.9688
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.food.nutrients.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.589,
+  "crop": [
+   0.1162,
+   0.3338,
+   0.8162,
+   0.5138
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.food.nutrients.L4/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.286,
+  "crop": [
+   0.0,
+   0.5225,
+   1.0,
+   0.4375
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.food.nutrients.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.1,
+  "crop": [
+   0.0762,
+   0.1662,
+   0.8962,
+   0.815
+  ]
  },
  "intro": {
   "src": "media/img/sci.food.nutrients.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.51,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.885,
+   0.7817
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.food.nutrients.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.0,
+   0.235,
+   1.0,
+   0.765
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0,
+   0.1038,
+   1.0,
+   0.8962
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.1475,
+   1.0,
+   0.8525
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.133,
+  "crop": [
+   0.0,
+   0.1175,
+   1.0,
+   0.8825
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.a3.1.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.333
  },
  "setup.c1.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.975,
+  "crop": [
+   0.0,
+   0.2402,
+   1.0,
+   0.7598
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.462,
+  "crop": [
+   0.0738,
+   0.0488,
+   0.8938,
+   0.9174
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.025,
+  "crop": [
+   0.0,
+   0.2589,
+   1.0,
+   0.7411
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.417,
+  "crop": [
+   0.065,
+   0.575,
+   0.9225,
+   0.27
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.1112,
+   0.26,
+   0.8038,
+   0.64
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.923,
+  "crop": [
+   0.0912,
+   0.0312,
+   0.8938,
+   0.9688
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.food.nutrients.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.2062,
+   0.1638,
+   0.7038,
+   0.6862
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.682,
+  "crop": [
+   0.0462,
+   0.5262,
+   0.9288,
+   0.3462
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.3,
+   1.0,
+   0.675
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.318,
+  "crop": [
+   0.065,
+   0.495,
+   0.875,
+   0.3775
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.food.nutrients.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.606,
+  "crop": [
+   0.0,
+   0.424,
+   1.0,
+   0.576
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.food.nutrients.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.036,
+  "crop": [
+   0.0,
+   0.2627,
+   1.0,
+   0.7373
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.food.nutrients.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.222,
+  "crop": [
+   0.0,
+   0.3246,
+   1.0,
+   0.6754
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.food.nutrients.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.19,
+   0.0356,
+   0.745,
+   0.9437
+  ]
  },
  "story.0": {
   "src": "media/img/sci.food.nutrients.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.food.nutrients.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.food.nutrients.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.food.nutrients.L4/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.food.nutrients.L4/summary.webp",
-  "credit": "→AzaToth · Public domain · Wikimedia Commons"
+  "credit": "→AzaToth · Public domain · Wikimedia Commons",
+  "ar": 0.938,
+  "crop": [
+   0.0385,
+   0.032,
+   0.8998,
+   0.948
+  ]
  },
  "term.0": {
   "src": "media/img/sci.food.nutrients.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.1325,
+   0.0317,
+   0.7288,
+   0.94
+  ]
  },
  "term.1": {
   "src": "media/img/sci.food.nutrients.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.1038,
+   0.0317,
+   0.8675,
+   0.93
+  ]
  },
  "term.10": {
   "src": "media/img/sci.food.nutrients.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.07,
+   0.0333,
+   0.7938,
+   0.9667
+  ]
  },
  "term.11": {
   "src": "media/img/sci.food.nutrients.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.881,
+  "crop": [
+   0.1938,
+   0.0317,
+   0.6112,
+   0.925
+  ]
  },
  "term.12": {
   "src": "media/img/sci.food.nutrients.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.435,
+  "crop": [
+   0.0525,
+   0.0317,
+   0.9038,
+   0.84
+  ]
  },
  "term.13": {
   "src": "media/img/sci.food.nutrients.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.1013,
+   0.0317,
+   0.7938,
+   0.9083
+  ]
  },
  "term.14": {
   "src": "media/img/sci.food.nutrients.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.045,
+   0.0317,
+   0.9425,
+   0.93
+  ]
  },
  "term.2": {
   "src": "media/img/sci.food.nutrients.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.959,
+  "crop": [
+   0.0925,
+   0.4075,
+   0.8425,
+   0.43
+  ]
  },
  "term.3": {
   "src": "media/img/sci.food.nutrients.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.1025,
+   0.1438,
+   0.79,
+   0.6225
+  ]
  },
  "term.4": {
   "src": "media/img/sci.food.nutrients.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.817,
+  "crop": [
+   0.2088,
+   0.1388,
+   0.6025,
+   0.7375
+  ]
  },
  "term.5": {
   "src": "media/img/sci.food.nutrients.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.1013,
+   0.0317,
+   0.8288,
+   0.925
+  ]
  },
  "term.6": {
   "src": "media/img/sci.food.nutrients.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.449,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.9112,
+   0.8383
+  ]
  },
  "term.7": {
   "src": "media/img/sci.food.nutrients.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.139,
+  "crop": [
+   0.12,
+   0.0317,
+   0.79,
+   0.925
+  ]
  },
  "term.8": {
   "src": "media/img/sci.food.nutrients.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.7988,
+   0.88
+  ]
  },
  "term.9": {
   "src": "media/img/sci.food.nutrients.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.405,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.91,
+   0.8633
+  ]
  }
 }

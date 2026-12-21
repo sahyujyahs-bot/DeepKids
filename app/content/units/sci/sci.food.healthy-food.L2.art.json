@@ -1,194 +1,386 @@
 {
  "expl.0": {
   "src": "media/img/sci.food.healthy-food.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.974,
+  "crop": [
+   0.0825,
+   0.0825,
+   0.8362,
+   0.8588
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.food.healthy-food.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.0375,
+   0.0575,
+   0.9212,
+   0.9288
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.food.healthy-food.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.7325
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.food.healthy-food.L2/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.877,
+  "crop": [
+   0.1025,
+   0.0462,
+   0.8188,
+   0.9338
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.food.healthy-food.L2/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.5": {
   "src": "media/img/sci.food.healthy-food.L2/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.food.healthy-food.L2/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.food.healthy-food.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0188,
+   0.1488,
+   0.9712,
+   0.775
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.food.healthy-food.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.0,
+   0.1488,
+   1.0,
+   0.7562
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.food.healthy-food.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.0,
+   0.0412,
+   1.0,
+   0.8888
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.food.healthy-food.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.065,
+   0.065,
+   0.9262,
+   0.8775
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.food.healthy-food.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0,
+   0.0638,
+   1.0,
+   0.7362
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.food.healthy-food.L2/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0562,
+   0.1525,
+   0.8888,
+   0.6587
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.food.healthy-food.L2/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.974,
+  "crop": [
+   0.0812,
+   0.0812,
+   0.8362,
+   0.8588
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.food.healthy-food.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.219,
+  "crop": [
+   0.065,
+   0.1238,
+   0.9188,
+   0.7538
+  ]
  },
  "intro": {
   "src": "media/img/sci.food.healthy-food.L2/intro.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.food.healthy-food.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0,
+   0.2888,
+   1.0,
+   0.7113
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.316,
+  "crop": [
+   0.0312,
+   0.0417,
+   0.9375,
+   0.95
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.food.healthy-food.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.food.healthy-food.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.1167,
+   1.0,
+   0.8833
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g2.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.food.healthy-food.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.0312,
+   0.0417,
+   0.9375,
+   0.9167
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.food.healthy-food.L2/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.516,
+  "crop": [
+   0.0312,
+   0.1,
+   0.94,
+   0.8267
+  ]
  },
  "story.0": {
   "src": "media/img/sci.food.healthy-food.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.food.healthy-food.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.3": {
   "src": "media/img/sci.food.healthy-food.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.food.healthy-food.L2/summary.webp",
-  "credit": "روتانا · CC BY 4.0 · Wikimedia Commons"
+  "credit": "روتانا · CC BY 4.0 · Wikimedia Commons",
+  "ar": 1.049
  },
  "term.0": {
   "src": "media/img/sci.food.healthy-food.L2/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.food.healthy-food.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.046,
+  "crop": [
+   0.0,
+   0.4162,
+   1.0,
+   0.4888
+  ]
  },
  "term.2": {
   "src": "media/img/sci.food.healthy-food.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.416,
+  "crop": [
+   0.0,
+   0.2037,
+   1.0,
+   0.7062
+  ]
  },
  "term.3": {
   "src": "media/img/sci.food.healthy-food.L2/term.3.webp",
-  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+  "ar": 1.504
  },
  "term.4": {
   "src": "media/img/sci.food.healthy-food.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.194,
+  "crop": [
+   0.0412,
+   0.0962,
+   0.9312,
+   0.78
+  ]
  },
  "term.5": {
   "src": "media/img/sci.food.healthy-food.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.815
+  ]
  },
  "term.6": {
   "src": "media/img/sci.food.healthy-food.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429,
+  "crop": [
+   0.0,
+   0.23,
+   1.0,
+   0.7
+  ]
  },
  "term.7": {
   "src": "media/img/sci.food.healthy-food.L2/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.food.healthy-food.L2/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.22,
+   0.1433,
+   0.56,
+   0.8333
+  ]
  }
 }

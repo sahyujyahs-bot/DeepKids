@@ -1,398 +1,707 @@
 {
  "expl.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481
  },
  "expl.15": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.12,
+   0.0933,
+   0.7975,
+   0.86
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.995,
+  "crop": [
+   0.0,
+   0.3317,
+   1.0,
+   0.6683
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.1583,
+   1.0,
+   0.8417
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.083,
+  "crop": [
+   0.0,
+   0.36,
+   1.0,
+   0.64
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3433,
+   1.0,
+   0.6567
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.887,
+  "crop": [
+   0.0,
+   0.2933,
+   1.0,
+   0.7067
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "intro": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.82,
+  "crop": [
+   0.07,
+   0.1933,
+   0.86,
+   0.63
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.88
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.633,
+  "crop": [
+   0.0,
+   0.1833,
+   1.0,
+   0.8167
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.005,
+  "crop": [
+   0.0,
+   0.335,
+   1.0,
+   0.665
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.966,
+  "crop": [
+   0.0,
+   0.3217,
+   1.0,
+   0.6783
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.728,
+  "crop": [
+   0.0,
+   0.2283,
+   1.0,
+   0.7717
+  ]
  },
  "setup.a2.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.874,
+  "crop": [
+   0.0,
+   0.2883,
+   1.0,
+   0.7117
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3433,
+   1.0,
+   0.6567
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0,
+   0.2033,
+   1.0,
+   0.7967
+  ]
  },
  "setup.a3.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.a3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.0,
+   0.3933,
+   1.0,
+   0.6067
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.083,
+  "crop": [
+   0.0,
+   0.36,
+   1.0,
+   0.64
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.817,
+  "crop": [
+   0.0,
+   0.5267,
+   1.0,
+   0.4733
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.02,
+   0.0096,
+   0.96,
+   0.9212
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.g1.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3433,
+   1.0,
+   0.6567
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.688,
+  "crop": [
+   0.0,
+   0.21,
+   1.0,
+   0.79
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.0.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.148
  },
  "term.1": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.174,
+  "crop": [
+   0.05,
+   0.26,
+   0.8912,
+   0.5467
+  ]
  },
  "term.10": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.13.webp",
-  "credit": "NASA/ESA/Yale, public domain"
+  "credit": "NASA/ESA/Yale, public domain",
+  "ar": 1.0
  },
  "term.14": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.805,
+  "crop": [
+   0.0825,
+   0.2083,
+   0.835,
+   0.6167
+  ]
  },
  "term.16": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.18.webp",
-  "credit": "NASA/ESA/STScI, public domain"
+  "credit": "NASA/ESA/STScI, public domain",
+  "ar": 0.897
  },
  "term.19": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.358,
+  "crop": [
+   0.12,
+   0.3433,
+   0.81,
+   0.3217
+  ]
  },
  "term.20": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.20.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.21": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.973,
+  "crop": [
+   0.1325,
+   0.3767,
+   0.735,
+   0.2467
+  ]
  },
  "term.30": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.623,
+  "crop": [
+   0.0575,
+   0.2683,
+   0.7975,
+   0.655
+  ]
  },
  "term.31": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.86,
+  "crop": [
+   0.2075,
+   0.0933,
+   0.585,
+   0.9067
+  ]
  },
  "term.33": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.5.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.6.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.014
  },
  "term.7": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.7.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.015
  },
  "term.8": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.story-of-universe.galaxies.L5/term.9.webp",
-  "credit": "NASA/JPL-Caltech/Harvard-Smithsonian CfA/NOAO/AURA, public domain"
+  "credit": "NASA/JPL-Caltech/Harvard-Smithsonian CfA/NOAO/AURA, public domain",
+  "ar": 1.0
  }
 }

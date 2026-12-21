@@ -1,330 +1,652 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.0512,
+   0.0333,
+   0.8962,
+   0.8283
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.463,
+  "crop": [
+   0.045,
+   0.0333,
+   0.92,
+   0.8383
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7475,
+   0.9533
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.919,
+  "crop": [
+   0.2688,
+   0.0333,
+   0.6662,
+   0.9667
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9512,
+   0.8617
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.20": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.747,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9912,
+   0.7567
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.694,
+  "crop": [
+   0.0462,
+   0.0333,
+   0.9462,
+   0.745
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.101,
+  "crop": [
+   0.095,
+   0.0217,
+   0.57,
+   0.69
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.03,
+   0.0217,
+   0.8838,
+   0.89
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.0838,
+   0.02,
+   0.8262,
+   0.885
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/intro.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "roots.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.368,
+  "crop": [
+   0.0,
+   0.0793,
+   0.9424,
+   0.9182
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.67,
+  "crop": [
+   0.0575,
+   0.215,
+   0.885,
+   0.7067
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/summary.webp",
-  "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons"
+  "credit": "NASA/JPL-Caltech · Public domain · Wikimedia Commons",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.0512,
+   0.0883,
+   0.9038,
+   0.7383
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.731,
+  "crop": [
+   0.2825,
+   0.1467,
+   0.435,
+   0.7933
+  ]
  },
  "term.11": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.543,
+  "crop": [
+   0.07,
+   0.1433,
+   0.8238,
+   0.7117
+  ]
  },
  "term.12": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.347,
+  "crop": [
+   0.0,
+   0.2404,
+   1.0,
+   0.5678
+  ]
  },
  "term.14": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.903,
+  "crop": [
+   0.0075,
+   0.0483,
+   0.985,
+   0.69
+  ]
  },
  "term.16": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.461,
+  "crop": [
+   0.0575,
+   0.1033,
+   0.935,
+   0.8533
+  ]
  },
  "term.17": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.1362,
+   0.0317,
+   0.7538,
+   0.86
+  ]
  },
  "term.19": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.12,
+   0.07,
+   0.7525,
+   0.8933
+  ]
  },
  "term.21": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.0575,
+   0.065,
+   0.835,
+   0.8967
+  ]
  },
  "term.3": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.785,
+  "crop": [
+   0.245,
+   0.1267,
+   0.5125,
+   0.87
+  ]
  },
  "term.30": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.902,
+  "crop": [
+   0.0488,
+   0.0633,
+   0.9012,
+   0.6317
+  ]
  },
  "term.31": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.602,
+  "crop": [
+   0.095,
+   0.1433,
+   0.755,
+   0.6283
+  ]
  },
  "term.32": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.09,
+   0.16,
+   0.8525,
+   0.8183
+  ]
  },
  "term.33": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.03,
+   0.08,
+   0.875,
+   0.715
+  ]
  },
  "term.34": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.1075,
+   0.0467,
+   0.735,
+   0.81
+  ]
  },
  "term.35": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.1,
+  "crop": [
+   0.0725,
+   0.0317,
+   0.7675,
+   0.93
+  ]
  },
  "term.36": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.0,
+  "crop": [
+   0.06,
+   0.1933,
+   0.88,
+   0.5867
+  ]
  },
  "term.38": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.92,
+  "crop": [
+   0.0788,
+   0.0633,
+   0.9,
+   0.625
+  ]
  },
  "term.39": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.39.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.4": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.0788,
+   0.0483,
+   0.8762,
+   0.9133
+  ]
  },
  "term.40": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.257,
+  "crop": [
+   0.1412,
+   0.065,
+   0.7762,
+   0.8233
+  ]
  },
  "term.5": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.14,
+   0.1483,
+   0.7,
+   0.8117
+  ]
  },
  "term.7": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.175,
+  "crop": [
+   0.095,
+   0.3933,
+   0.8075,
+   0.495
+  ]
  },
  "term.9": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0575,
+   0.0467,
+   0.8412,
+   0.8683
+  ]
  }
 }

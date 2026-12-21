@@ -1,310 +1,687 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.08,
+  "crop": [
+   0.0375,
+   0.0562,
+   0.9588,
+   0.8875
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.802,
+  "crop": [
+   0.1388,
+   0.065,
+   0.675,
+   0.8412
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.0175,
+   0.065,
+   0.8362,
+   0.815
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.816,
+  "crop": [
+   0.1488,
+   0.0375,
+   0.71,
+   0.87
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.005,
+   0.1013,
+   0.9675,
+   0.815
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.5.webp",
-  "credit": "S k y r, CC BY 4.0, via Wikimedia Commons"
+  "credit": "S k y r, CC BY 4.0, via Wikimedia Commons",
+  "ar": 0.625
  },
  "expl.6": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.05,
+  "crop": [
+   0.1675,
+   0.0062,
+   0.8188,
+   0.78
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.7.webp",
-  "credit": "NASA/SDO/AIA, public domain"
+  "credit": "NASA/SDO/AIA, public domain",
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.003,
+  "crop": [
+   0.1675,
+   0.22,
+   0.7362,
+   0.7338
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.356,
+  "crop": [
+   0.1112,
+   0.19,
+   0.8712,
+   0.6425
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.1062,
+   0.195,
+   0.8475,
+   0.735
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.943,
+  "crop": [
+   0.0988,
+   0.0525,
+   0.8125,
+   0.8612
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.372,
+  "crop": [
+   0.01,
+   0.1688,
+   0.9875,
+   0.72
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.a5.webp",
-  "credit": "Unknown, Public domain, via Wikimedia Commons"
+  "credit": "Unknown, Public domain, via Wikimedia Commons",
+  "ar": 0.353
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.913,
+  "crop": [
+   0.12,
+   0.0838,
+   0.6838,
+   0.7488
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0462,
+   0.1675,
+   0.8512,
+   0.545
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.996,
+  "crop": [
+   0.075,
+   0.0462,
+   0.8762,
+   0.88
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0,
+   0.17,
+   0.9538,
+   0.72
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.055,
+   0.0825,
+   0.895,
+   0.7338
+  ]
  },
  "intro": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/intro.webp",
-  "credit": "Yuliiaoleksii, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Yuliiaoleksii, CC BY 4.0, via Wikimedia Commons",
+  "ar": 0.563
  },
  "roots.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.1475,
+   1.0,
+   0.8525
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0,
+   0.2262,
+   1.0,
+   0.7738
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.325,
+   1.0,
+   0.675
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0,
+   0.125,
+   1.0,
+   0.875
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.677,
+  "crop": [
+   0.0,
+   0.2688,
+   1.0,
+   0.5962
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.167,
+   1.0,
+   0.833
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.044,
+  "crop": [
+   0.0425,
+   0.0825,
+   0.9575,
+   0.9175
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.362,
+  "crop": [
+   0.0375,
+   0.265,
+   0.9538,
+   0.7
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0462,
+   0.1662,
+   0.9538,
+   0.8338
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.3038,
+   1.0,
+   0.6012
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.251,
+  "crop": [
+   0.0388,
+   0.0538,
+   0.9288,
+   0.7425
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.22,
+   1.0,
+   0.6675
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.089,
+  "crop": [
+   0.0288,
+   0.1112,
+   0.92,
+   0.845
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.0188,
+   0.25,
+   0.9625,
+   0.7113
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.923,
+  "crop": [
+   0.0,
+   0.2195,
+   1.0,
+   0.7805
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.923,
+  "crop": [
+   0.0,
+   0.2195,
+   1.0,
+   0.7805
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0488,
+   0.0732,
+   0.9025,
+   0.8537
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.247,
+  "crop": [
+   0.0488,
+   0.0188,
+   0.815,
+   0.9812
+  ]
  },
  "story.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332,
+  "crop": [
+   0.0845,
+   0.0,
+   0.9155,
+   0.9156
+  ]
  },
  "story.3": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.419,
+  "crop": [
+   0.025,
+   0.0,
+   0.975,
+   0.9156
+  ]
  },
  "story.4": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.342,
+  "crop": [
+   0.0,
+   0.0,
+   0.9271,
+   0.9207
+  ]
  },
  "summary": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/summary.webp",
-  "credit": "S k y r, CC BY 4.0, via Wikimedia Commons"
+  "credit": "S k y r, CC BY 4.0, via Wikimedia Commons",
+  "ar": 0.625
  },
  "term.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.869,
+  "crop": [
+   0.1612,
+   0.0038,
+   0.8388,
+   0.965
+  ]
  },
  "term.1": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 5.103,
+  "crop": [
+   0.0375,
+   0.41,
+   0.925,
+   0.1812
+  ]
  },
  "term.10": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.10.webp",
-  "credit": "Chemicalinterest, Public domain, via Wikimedia Commons"
+  "credit": "Chemicalinterest, Public domain, via Wikimedia Commons",
+  "ar": 1.331
  },
  "term.11": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.003,
+  "crop": [
+   0.0912,
+   0.1388,
+   0.7775,
+   0.775
+  ]
  },
  "term.12": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.054,
+  "crop": [
+   0.0638,
+   0.0525,
+   0.8725,
+   0.8275
+  ]
  },
  "term.13": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.14": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.064,
+  "crop": [
+   0.0062,
+   0.0138,
+   0.9338,
+   0.8775
+  ]
  },
  "term.20": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0375,
+   0.1875,
+   0.9488,
+   0.6825
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.658,
+  "crop": [
+   0.2962,
+   0.0638,
+   0.5675,
+   0.8625
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.545,
+  "crop": [
+   0.2775,
+   0.0825,
+   0.45,
+   0.825
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.06,
+   0.065,
+   0.88,
+   0.8475
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.747,
+  "crop": [
+   0.23,
+   0.1575,
+   0.5525,
+   0.74
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.018,
+  "crop": [
+   0.0362,
+   0.0462,
+   0.9362,
+   0.92
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.423,
+  "crop": [
+   0.0175,
+   0.2212,
+   0.9638,
+   0.6775
+  ]
  }
 }

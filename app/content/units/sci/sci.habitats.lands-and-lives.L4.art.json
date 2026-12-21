@@ -1,342 +1,673 @@
 {
  "expl.0": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.131,
+  "crop": [
+   0.095,
+   0.0317,
+   0.81,
+   0.955
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.0,
+   0.035,
+   0.9975,
+   0.8717
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.825,
+  "crop": [
+   0.0262,
+   0.0333,
+   0.9512,
+   0.695
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.09,
+   0.0333,
+   0.8338,
+   0.8617
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.17": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.20": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.93,
+  "crop": [
+   0.0262,
+   0.0333,
+   0.9338,
+   0.645
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.0317,
+   0.9925,
+   0.88
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.8": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.9217
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.89
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a7": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a8": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.a8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.p1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "intro": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.685,
+  "crop": [
+   0.0,
+   0.5033,
+   1.0,
+   0.4967
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/summary.webp",
-  "credit": "ProfessorX · Public domain · Wikimedia Commons"
+  "credit": "ProfessorX · Public domain · Wikimedia Commons",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.837,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.6967
+  ]
  },
  "term.1": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "term.12": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.1612,
+   0.0283,
+   0.7062,
+   0.935
+  ]
  },
  "term.15": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.923,
+  "crop": [
+   0.0,
+   0.3067,
+   1.0,
+   0.6933
+  ]
  },
  "term.17": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.766,
+  "crop": [
+   0.0,
+   0.245,
+   1.0,
+   0.755
+  ]
  },
  "term.18": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.455,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.88
+  ]
  },
  "term.19": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0,
+   0.0317,
+   0.9925,
+   0.8633
+  ]
  },
  "term.20": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "term.21": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "term.22": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.1075,
+   0.1267,
+   0.785,
+   0.8
+  ]
  },
  "term.23": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.1075,
+   0.0267,
+   0.6938,
+   0.8367
+  ]
  },
  "term.25": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.948,
+  "crop": [
+   0.17,
+   0.0333,
+   0.66,
+   0.9283
+  ]
  },
  "term.26": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.9317
+  ]
  },
  "term.27": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.153,
+  "crop": [
+   0.0262,
+   0.0333,
+   0.9338,
+   0.5783
+  ]
  },
  "term.28": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.269,
+  "crop": [
+   0.0845,
+   0.0153,
+   0.906,
+   0.9514
+  ]
  },
  "term.29": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.885,
+   0.8633
+  ]
  },
  "term.32": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.782,
+  "crop": [
+   0.0,
+   0.2517,
+   1.0,
+   0.7483
+  ]
  },
  "term.33": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.06,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.685,
+   0.8617
+  ]
  },
  "term.35": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.019,
+  "crop": [
+   0.0,
+   0.5583,
+   1.0,
+   0.4417
+  ]
  },
  "term.36": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.39": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.799,
+  "crop": [
+   0.2325,
+   0.0317,
+   0.535,
+   0.8933
+  ]
  },
  "term.4": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.40": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.40.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.41": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.483,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.8633
+  ]
  },
  "term.5": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

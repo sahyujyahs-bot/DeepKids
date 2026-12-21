@@ -1,250 +1,582 @@
 {
  "expl.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.74,
+  "crop": [
+   0.0,
+   0.426,
+   1.0,
+   0.4859
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.1348,
+   1.0,
+   0.8003
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.05,
+   0.0,
+   0.7938,
+   0.9684
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.8,
+  "crop": [
+   0.2325,
+   0.0483,
+   0.5337,
+   0.8885
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.115,
+   0.2712,
+   0.77,
+   0.7105
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.0562,
+   0.0998,
+   0.8875,
+   0.7338
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.583,
+  "crop": [
+   0.0775,
+   0.2346,
+   0.835,
+   0.7022
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.0582,
+   1.0,
+   0.8869
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.616,
+  "crop": [
+   0.0,
+   0.0616,
+   1.0,
+   0.8236
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.c1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.c2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.145,
+  "crop": [
+   0.0,
+   0.2995,
+   1.0,
+   0.6206
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.116,
+  "crop": [
+   0.0,
+   0.3078,
+   1.0,
+   0.629
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.0375,
+   0.0765,
+   0.925,
+   0.807
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.643,
+  "crop": [
+   0.065,
+   0.0998,
+   0.8525,
+   0.6905
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.485,
+  "crop": [
+   0.0362,
+   0.0865,
+   0.9075,
+   0.8136
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.688,
+  "crop": [
+   0.0,
+   0.1581,
+   1.0,
+   0.7887
+  ]
  },
  "intro": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/intro.webp",
-  "credit": "Rashid Idrees Rana, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Rashid Idrees Rana, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.778
  },
  "roots.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.07,
+   0.0607,
+   0.86,
+   0.8571
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.162,
+  "crop": [
+   0.2412,
+   0.1536,
+   0.6888,
+   0.8464
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.624,
+  "crop": [
+   0.0738,
+   0.2125,
+   0.895,
+   0.7875
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.742,
+  "crop": [
+   0.07,
+   0.25,
+   0.86,
+   0.7054
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a3.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.a3.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a4.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.469,
+  "crop": [
+   0.11,
+   0.1107,
+   0.8375,
+   0.8143
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.492,
+  "crop": [
+   0.03,
+   0.0536,
+   0.91,
+   0.8714
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.319,
+  "crop": [
+   0.0,
+   0.5688,
+   1.0,
+   0.4312
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.465,
+  "crop": [
+   0.0,
+   0.3175,
+   1.0,
+   0.6825
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.3988,
+   1.0,
+   0.6012
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.758,
+  "crop": [
+   0.0,
+   0.4312,
+   1.0,
+   0.5688
+  ]
  },
  "setup.c2.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.895
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.0,
+   0.1938,
+   1.0,
+   0.8062
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0,
+   0.225,
+   1.0,
+   0.775
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.34,
+  "crop": [
+   0.0,
+   0.2537,
+   1.0,
+   0.7462
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.0,
+   0.1675,
+   1.0,
+   0.8325
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.0425,
+   0.07,
+   0.875,
+   0.8288
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.34,
+  "crop": [
+   0.0,
+   0.2537,
+   1.0,
+   0.7462
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.0338,
+   0.085,
+   0.93,
+   0.8338
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.3": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.g2.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.g2.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.553,
+  "crop": [
+   0.0,
+   0.3562,
+   1.0,
+   0.6438
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.0,
+   0.4062,
+   1.0,
+   0.5938
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.203,
+  "crop": [
+   0.0,
+   0.1688,
+   1.0,
+   0.8312
+  ]
  },
  "story.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/story.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "story.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/story.1.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "story.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/summary.webp",
-  "credit": "Lenore Edman from Sunnyvale, CA, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Lenore Edman from Sunnyvale, CA, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "term.0": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.424,
+  "crop": [
+   0.0,
+   0.475,
+   1.0,
+   0.4125
+  ]
  },
  "term.1": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.187,
+  "crop": [
+   0.0,
+   0.575,
+   1.0,
+   0.3137
+  ]
  },
  "term.2": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.0,
+   0.0938,
+   1.0,
+   0.7188
+  ]
  },
  "term.3": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0,
+   0.3188,
+   1.0,
+   0.64
+  ]
  },
  "term.4": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.203,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.8312
+  ]
  },
  "term.5": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.353,
+  "crop": [
+   0.0,
+   0.3962,
+   1.0,
+   0.425
+  ]
  },
  "term.6": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0,
+   0.0875,
+   1.0,
+   0.8262
+  ]
  },
  "term.7": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.285,
+   1.0,
+   0.605
+  ]
  },
  "term.8": {
   "src": "media/img/sci.states.melting-and-solidifying.L2/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.046,
+  "crop": [
+   0.0,
+   0.3612,
+   1.0,
+   0.4888
+  ]
  }
 }

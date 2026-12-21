@@ -1,362 +1,902 @@
 {
  "expl.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.309,
+  "crop": [
+   0.07,
+   0.0533,
+   0.885,
+   0.9017
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.689,
+  "crop": [
+   0.0262,
+   0.0631,
+   0.9312,
+   0.8698
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.184,
+  "crop": [
+   0.0187,
+   0.0,
+   0.889,
+   1.0
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.642,
+  "crop": [
+   0.0288,
+   0.0631,
+   0.9625,
+   0.925
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.13": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.611,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9725,
+   0.805
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0,
+   0.1467,
+   1.0,
+   0.8533
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0388,
+   0.035,
+   0.8925,
+   0.905
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.274,
+  "crop": [
+   0.0838,
+   0.0333,
+   0.8788,
+   0.92
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.517,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9788,
+   0.86
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.492,
+  "crop": [
+   0.0725,
+   0.0138,
+   0.9062,
+   0.9586
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.211,
+  "crop": [
+   0.075,
+   0.11,
+   0.7887,
+   0.8683
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.5": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.095,
+   0.1267,
+   0.82,
+   0.81
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.662,
+  "crop": [
+   0.0325,
+   0.1767,
+   0.935,
+   0.75
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.337,
+  "crop": [
+   0.0225,
+   0.0333,
+   0.9075,
+   0.905
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.changes.chemical-reactions.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.555,
+  "crop": [
+   0.0,
+   0.0806,
+   0.9813,
+   0.8407
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.0462,
+   0.1117,
+   0.9038,
+   0.835
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.1562,
+   0.0917,
+   0.7175,
+   0.855
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.1375,
+   0.1183,
+   0.72,
+   0.8283
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.05,
+   0.035,
+   0.915,
+   0.955
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0412,
+   0.035,
+   0.9338,
+   0.955
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.489,
+  "crop": [
+   0.0312,
+   0.0833,
+   0.9625,
+   0.8617
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0175,
+   0.05,
+   0.9425,
+   0.895
+  ]
  },
  "intro": {
   "src": "media/img/sci.changes.chemical-reactions.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.651,
+  "crop": [
+   0.0012,
+   0.36,
+   0.9975,
+   0.5017
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.647,
+  "crop": [
+   0.0825,
+   0.1933,
+   0.8175,
+   0.6617
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.1825,
+   0.1933,
+   0.66,
+   0.695
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.961,
+  "crop": [
+   0.095,
+   0.3433,
+   0.76,
+   0.5167
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.1825,
+   0.2017,
+   0.61,
+   0.6533
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.458,
+  "crop": [
+   0.12,
+   0.1933,
+   0.76,
+   0.695
+  ]
  },
  "story.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.changes.chemical-reactions.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.changes.chemical-reactions.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0075,
+   0.035,
+   0.905,
+   0.965
+  ]
  },
  "term.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.749,
+  "crop": [
+   0.295,
+   0.1983,
+   0.41,
+   0.73
+  ]
  },
  "term.1": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.1,
+   0.035,
+   0.6225,
+   0.86
+  ]
  },
  "term.10": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.1275,
+   0.0333,
+   0.8575,
+   0.895
+  ]
  },
  "term.11": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.73,
+  "crop": [
+   0.2738,
+   0.0333,
+   0.4525,
+   0.8267
+  ]
  },
  "term.12": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0325,
+   0.1267,
+   0.8725,
+   0.8017
+  ]
  },
  "term.13": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.819,
+  "crop": [
+   0.2362,
+   0.0367,
+   0.5275,
+   0.8583
+  ]
  },
  "term.14": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.321,
+  "crop": [
+   0.0768,
+   0.0435,
+   0.9232,
+   0.9309
+  ]
  },
  "term.15": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.632,
+  "crop": [
+   0.3325,
+   0.035,
+   0.4312,
+   0.91
+  ]
  },
  "term.16": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.745,
+  "crop": [
+   0.255,
+   0.035,
+   0.5088,
+   0.91
+  ]
  },
  "term.17": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.968,
+  "crop": [
+   0.2575,
+   0.2933,
+   0.485,
+   0.6683
+  ]
  },
  "term.18": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.38,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.8067
+  ]
  },
  "term.19": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.139,
+  "crop": [
+   0.0725,
+   0.0333,
+   0.8075,
+   0.945
+  ]
  },
  "term.2": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.207,
+  "crop": [
+   0.1325,
+   0.1983,
+   0.685,
+   0.7567
+  ]
  },
  "term.21": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.642,
+  "crop": [
+   0.0862,
+   0.15,
+   0.7738,
+   0.6283
+  ]
  },
  "term.22": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.07,
+   0.0333,
+   0.87,
+   0.7567
+  ]
  },
  "term.24": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.195,
+   0.21,
+   0.61,
+   0.7017
+  ]
  },
  "term.25": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.25.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.356,
+  "crop": [
+   0.0902,
+   0.0,
+   0.8695,
+   0.8542
+  ]
  },
  "term.26": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.13,
+   0.0333,
+   0.87,
+   0.845
+  ]
  },
  "term.27": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.436,
+  "crop": [
+   0.0525,
+   0.0333,
+   0.9012,
+   0.8367
+  ]
  },
  "term.28": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.27,
+   0.3383,
+   0.46,
+   0.5567
+  ]
  },
  "term.29": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0912,
+   0.035,
+   0.7262,
+   0.7933
+  ]
  },
  "term.3": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.803,
+  "crop": [
+   0.2438,
+   0.0333,
+   0.5588,
+   0.9283
+  ]
  },
  "term.30": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.919,
+  "crop": [
+   0.295,
+   0.3,
+   0.41,
+   0.595
+  ]
  },
  "term.31": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.83,
+  "crop": [
+   0.2138,
+   0.075,
+   0.555,
+   0.8917
+  ]
  },
  "term.32": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 0.913,
+  "crop": [
+   0.3263,
+   0.0256,
+   0.6679,
+   0.9744
+  ]
  },
  "term.33": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.752,
+  "crop": [
+   0.255,
+   0.0867,
+   0.49,
+   0.8683
+  ]
  },
  "term.34": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.751,
+  "crop": [
+   0.2775,
+   0.0333,
+   0.445,
+   0.79
+  ]
  },
  "term.35": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.16,
+   0.1233,
+   0.68,
+   0.805
+  ]
  },
  "term.37": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.359,
+  "crop": [
+   0.055,
+   0.035,
+   0.87,
+   0.8533
+  ]
  },
  "term.38": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.17,
+   0.0333,
+   0.6875,
+   0.9133
+  ]
  },
  "term.39": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.207,
+  "crop": [
+   0.3075,
+   0.0333,
+   0.685,
+   0.7567
+  ]
  },
  "term.40": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.7475,
+   0.805
+  ]
  },
  "term.41": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.0825,
+   0.035,
+   0.71,
+   0.82
+  ]
  },
  "term.42": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.703,
+  "crop": [
+   0.0775,
+   0.0333,
+   0.845,
+   0.6617
+  ]
  },
  "term.43": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.065,
+   0.0333,
+   0.7938,
+   0.7383
+  ]
  },
  "term.44": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.967,
+  "crop": [
+   0.245,
+   0.16,
+   0.5812,
+   0.8017
+  ]
  },
  "term.45": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.953,
+  "crop": [
+   0.26,
+   0.1083,
+   0.4788,
+   0.67
+  ]
  },
  "term.46": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.785,
+  "crop": [
+   0.2988,
+   0.2133,
+   0.4025,
+   0.6833
+  ]
  },
  "term.47": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.776,
+  "crop": [
+   0.1175,
+   0.29,
+   0.7638,
+   0.5733
+  ]
  },
  "term.48": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.076,
+  "crop": [
+   0.27,
+   0.2933,
+   0.46,
+   0.57
+  ]
  },
  "term.49": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.79,
+  "crop": [
+   0.2975,
+   0.2133,
+   0.405,
+   0.6833
+  ]
  },
  "term.5": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.50": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.50.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.705,
+  "crop": [
+   0.0625,
+   0.25,
+   0.8375,
+   0.655
+  ]
  },
  "term.6": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.145,
+   0.035,
+   0.71,
+   0.7883
+  ]
  },
  "term.7": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.917,
+  "crop": [
+   0.2375,
+   0.0333,
+   0.5925,
+   0.8617
+  ]
  },
  "term.8": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.1988,
+   0.3,
+   0.6362,
+   0.595
+  ]
  },
  "term.9": {
   "src": "media/img/sci.changes.chemical-reactions.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.336,
+  "crop": [
+   0.1228,
+   0.0358,
+   0.8772,
+   0.8747
+  ]
  }
 }

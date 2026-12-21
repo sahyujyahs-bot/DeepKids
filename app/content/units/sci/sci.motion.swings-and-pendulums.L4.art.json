@@ -1,306 +1,730 @@
 {
  "expl.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.448,
+  "crop": [
+   0.0088,
+   0.0317,
+   0.9825,
+   0.905
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.1688,
+   0.0317,
+   0.6612,
+   0.8467
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.8438,
+   0.8533
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.07,
+   0.0317,
+   0.8662,
+   0.8867
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.05,
+  "crop": [
+   0.2688,
+   0.0333,
+   0.7312,
+   0.9283
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.7": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.1325,
+   0.0317,
+   0.735,
+   0.8983
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.694,
+  "crop": [
+   0.0,
+   0.4988,
+   1.0,
+   0.3713
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.496,
+  "crop": [
+   0.3125,
+   0.035,
+   0.4612,
+   0.93
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0,
+   0.2662,
+   1.0,
+   0.7125
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8625
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8575
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8538
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.g1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.005,
+  "crop": [
+   0.0,
+   0.4638,
+   1.0,
+   0.4988
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "intro": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.021,
+  "crop": [
+   0.135,
+   0.04,
+   0.73,
+   0.9533
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.279,
+  "crop": [
+   0.0,
+   0.4312,
+   1.0,
+   0.4388
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.694,
+  "crop": [
+   0.0,
+   0.4988,
+   1.0,
+   0.3713
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.645,
+  "crop": [
+   0.3488,
+   0.2462,
+   0.4438,
+   0.6875
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.488,
+  "crop": [
+   0.3488,
+   0.035,
+   0.425,
+   0.8712
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.77,
+  "crop": [
+   0.3075,
+   0.2562,
+   0.485,
+   0.63
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0,
+   0.2638,
+   1.0,
+   0.7362
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0,
+   0.2638,
+   1.0,
+   0.7163
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8625
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8625
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.035,
+   0.0416,
+   0.805,
+   0.7304
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.336,
+  "crop": [
+   0.1,
+   0.0283,
+   0.8,
+   0.797
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8575
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8512
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8512
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8512
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8512
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8562
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.1375,
+   1.0,
+   0.8525
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8562
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8612
+  ]
  },
  "setup.e2.4": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.96,
+  "crop": [
+   0.0825,
+   0.065,
+   0.835,
+   0.87
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8512
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.065,
+   0.12,
+   0.8712,
+   0.76
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.067,
+  "crop": [
+   0.0912,
+   0.0912,
+   0.8112,
+   0.76
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.865
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.094,
+  "crop": [
+   0.0,
+   0.4638,
+   1.0,
+   0.4775
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.078,
+  "crop": [
+   0.0,
+   0.4638,
+   1.0,
+   0.4812
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.348,
+  "crop": [
+   0.0,
+   0.0818,
+   0.929,
+   0.9182
+  ]
  },
  "story.4": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.279,
+  "crop": [
+   0.094,
+   0.0563,
+   0.906,
+   0.9437
+  ]
  },
  "story.5": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8512
+  ]
  },
  "term.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.067,
+  "crop": [
+   0.1325,
+   0.045,
+   0.735,
+   0.9183
+  ]
  },
  "term.10": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.461,
+  "crop": [
+   0.0462,
+   0.0633,
+   0.9112,
+   0.8317
+  ]
  },
  "term.11": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.0425,
+   0.09,
+   0.89,
+   0.8967
+  ]
  },
  "term.13": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.537,
+  "crop": [
+   0.1588,
+   0.27,
+   0.8412,
+   0.73
+  ]
  },
  "term.14": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.12,
+   0.1983,
+   0.76,
+   0.7083
+  ]
  },
  "term.15": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.147,
+  "crop": [
+   0.0825,
+   0.023,
+   0.8388,
+   0.9744
+  ]
  },
  "term.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.1475,
+   0.0933,
+   0.6462,
+   0.755
+  ]
  },
  "term.3": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.1275,
+   0.09,
+   0.8112,
+   0.8
+  ]
  },
  "term.4": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.633,
+  "crop": [
+   0.355,
+   0.0733,
+   0.395,
+   0.8317
+  ]
  },
  "term.5": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.609,
+  "crop": [
+   0.0575,
+   0.24,
+   0.885,
+   0.7333
+  ]
  },
  "term.7": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.372,
+  "crop": [
+   0.0325,
+   0.0483,
+   0.935,
+   0.9083
+  ]
  },
  "term.8": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.17,
+   0.1017,
+   0.66,
+   0.8283
+  ]
  },
  "term.9": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.0112,
+   0.1317,
+   0.8938,
+   0.765
+  ]
  }
 }

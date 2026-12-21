@@ -1,286 +1,513 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.solar-system.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.sky.solar-system.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.sky.solar-system.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.sky.solar-system.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0162,
+   0.3025,
+   0.905,
+   0.615
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.sky.solar-system.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.729,
+  "crop": [
+   0.0,
+   0.21,
+   0.9812,
+   0.5675
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.sky.solar-system.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.sky.solar-system.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.7": {
   "src": "media/img/sci.sky.solar-system.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.sky.solar-system.L3/expl.8.webp",
-  "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute, public domain"
+  "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute, public domain",
+  "ar": 1.778
  },
  "expl.9": {
   "src": "media/img/sci.sky.solar-system.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.sky.solar-system.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.509,
+  "crop": [
+   0.0,
+   0.4875,
+   1.0,
+   0.285
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.solar-system.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.835,
+  "crop": [
+   0.1462,
+   0.0375,
+   0.7712,
+   0.9238
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sky.solar-system.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.sky.solar-system.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0188,
+   0.2325,
+   0.9512,
+   0.6112
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.sky.solar-system.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.881,
+  "crop": [
+   0.0912,
+   0.11,
+   0.7837,
+   0.89
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.sky.solar-system.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c2": {
   "src": "media/img/sci.sky.solar-system.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e1": {
   "src": "media/img/sci.sky.solar-system.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.979,
+  "crop": [
+   0.05,
+   0.1462,
+   0.7113,
+   0.7262
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.sky.solar-system.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.131,
+  "crop": [
+   0.065,
+   0.1762,
+   0.69,
+   0.61
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.solar-system.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0462,
+   0.2037,
+   0.9075,
+   0.7962
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.solar-system.L3/intro.webp",
-  "credit": "NASA/JPL/ASU, public domain"
+  "credit": "NASA/JPL/ASU, public domain",
+  "ar": 1.272
  },
  "roots.0": {
   "src": "media/img/sci.sky.solar-system.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.94,
+  "crop": [
+   0.0262,
+   0.0262,
+   0.915,
+   0.9738
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.2": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.077,
+  "crop": [
+   0.0638,
+   0.0812,
+   0.8775,
+   0.815
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.0825,
+   0.0536,
+   0.7288,
+   0.8107
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.609,
+  "crop": [
+   0.0325,
+   0.1179,
+   0.9475,
+   0.8411
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.751,
+  "crop": [
+   0.0075,
+   0.0464,
+   0.985,
+   0.8036
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.448,
+  "crop": [
+   0.07,
+   0.0821,
+   0.865,
+   0.8536
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.solar-system.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.solar-system.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.0475,
+   0.115,
+   0.9162,
+   0.885
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.867,
+  "crop": [
+   0.0875,
+   0.0038,
+   0.8638,
+   0.9962
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.solar-system.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.091,
+  "crop": [
+   0.0325,
+   0.2393,
+   0.9225,
+   0.6304
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.solar-system.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.095,
+   0.0643,
+   0.81,
+   0.8946
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.sky.solar-system.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.616,
+  "crop": [
+   0.0325,
+   0.1643,
+   0.935,
+   0.8268
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sky.solar-system.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.solar-system.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.383,
+  "crop": [
+   0.0576,
+   0.0921,
+   0.9424,
+   0.9079
+  ]
  },
  "story.3": {
   "src": "media/img/sci.sky.solar-system.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.452,
+  "crop": [
+   0.0134,
+   0.0946,
+   0.9866,
+   0.9054
+  ]
  },
  "story.4": {
   "src": "media/img/sci.sky.solar-system.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.391,
+  "crop": [
+   0.0,
+   0.0972,
+   0.9424,
+   0.9028
+  ]
  },
  "story.5": {
   "src": "media/img/sci.sky.solar-system.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.387,
+  "crop": [
+   0.0,
+   0.0946,
+   0.9424,
+   0.9054
+  ]
  },
  "summary": {
   "src": "media/img/sci.sky.solar-system.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.sky.solar-system.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.sky.solar-system.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.528,
+  "crop": [
+   0.04,
+   0.1973,
+   0.9225,
+   0.603
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sky.solar-system.L3/term.10.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.11": {
   "src": "media/img/sci.sky.solar-system.L3/term.11.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.521
  },
  "term.12": {
   "src": "media/img/sci.sky.solar-system.L3/term.12.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.13": {
   "src": "media/img/sci.sky.solar-system.L3/term.13.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.sky.solar-system.L3/term.2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.sky.solar-system.L3/term.3.webp",
-  "credit": "NASA/Lunar and Planetary Institute, public domain"
+  "credit": "NASA/Lunar and Planetary Institute, public domain",
+  "ar": 0.888
  },
  "term.4": {
   "src": "media/img/sci.sky.solar-system.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.sky.solar-system.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.346,
+  "crop": [
+   0.0412,
+   0.1575,
+   0.9588,
+   0.7125
+  ]
  },
  "term.6": {
   "src": "media/img/sci.sky.solar-system.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.sky.solar-system.L3/term.7.webp",
-  "credit": "NASA/JPL, public domain"
+  "credit": "NASA/JPL, public domain",
+  "ar": 1.29
  },
  "term.8": {
   "src": "media/img/sci.sky.solar-system.L3/term.8.webp",
-  "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute, public domain"
+  "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute, public domain",
+  "ar": 1.778
  },
  "term.9": {
   "src": "media/img/sci.sky.solar-system.L3/term.9.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.461
  }
 }

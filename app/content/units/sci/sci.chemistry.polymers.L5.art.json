@@ -1,418 +1,906 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.906,
+  "crop": [
+   0.045,
+   0.2267,
+   0.91,
+   0.6367
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.455,
+  "crop": [
+   0.0075,
+   0.1933,
+   0.985,
+   0.535
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.806,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.9075,
+   0.67
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.784,
+  "crop": [
+   0.035,
+   0.065,
+   0.9075,
+   0.6783
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.0575,
+   0.1217,
+   0.8175,
+   0.7833
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.07,
+  "crop": [
+   0.02,
+   0.2433,
+   0.96,
+   0.6183
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.7,
+  "crop": [
+   0.02,
+   0.1467,
+   0.9475,
+   0.7433
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.31,
+   1.0,
+   0.69
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.1117,
+   1.0,
+   0.8883
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.516,
+  "crop": [
+   0.0575,
+   0.1183,
+   0.9,
+   0.7917
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.756,
+  "crop": [
+   0.015,
+   0.17,
+   0.755,
+   0.5733
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.885,
+   0.7467
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.29,
+   0.22,
+   0.42,
+   0.56
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.624,
+  "crop": [
+   0.0638,
+   0.1867,
+   0.8038,
+   0.66
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.8962,
+   0.8633
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.polymers.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.g1": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.polymers.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.chemistry.polymers.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.223,
+  "crop": [
+   0.1888,
+   0.0767,
+   0.7412,
+   0.8083
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.polymers.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.741,
+  "crop": [
+   0.145,
+   0.26,
+   0.8225,
+   0.63
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0575,
+   0.0173,
+   0.8888,
+   0.9423
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0575,
+   0.0173,
+   0.9162,
+   0.9442
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.polymers.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.0": {
   "src": "media/img/sci.chemistry.polymers.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.chemistry.polymers.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.chemistry.polymers.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.chemistry.polymers.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.chemistry.polymers.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.chemistry.polymers.L5/spot.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.chemistry.polymers.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.polymers.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.251,
+  "crop": [
+   0.145,
+   0.2317,
+   0.71,
+   0.7567
+  ]
  },
  "story.3": {
   "src": "media/img/sci.chemistry.polymers.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.873,
+  "crop": [
+   0.0575,
+   0.16,
+   0.885,
+   0.63
+  ]
  },
  "summary": {
   "src": "media/img/sci.chemistry.polymers.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "term.0": {
   "src": "media/img/sci.chemistry.polymers.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.687,
+  "crop": [
+   0.1288,
+   0.2217,
+   0.8012,
+   0.6333
+  ]
  },
  "term.1": {
   "src": "media/img/sci.chemistry.polymers.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.295,
+   0.36,
+   0.41,
+   0.5617
+  ]
  },
  "term.10": {
   "src": "media/img/sci.chemistry.polymers.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.612,
+  "crop": [
+   0.265,
+   0.27,
+   0.395,
+   0.3267
+  ]
  },
  "term.11": {
   "src": "media/img/sci.chemistry.polymers.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.17,
+   0.2267,
+   0.66,
+   0.5983
+  ]
  },
  "term.12": {
   "src": "media/img/sci.chemistry.polymers.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.416,
+  "crop": [
+   0.3662,
+   0.0717,
+   0.2675,
+   0.8567
+  ]
  },
  "term.13": {
   "src": "media/img/sci.chemistry.polymers.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.535,
+  "crop": [
+   0.0362,
+   0.1133,
+   0.7962,
+   0.6917
+  ]
  },
  "term.14": {
   "src": "media/img/sci.chemistry.polymers.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.704,
+  "crop": [
+   0.09,
+   0.0,
+   0.72,
+   0.5633
+  ]
  },
  "term.15": {
   "src": "media/img/sci.chemistry.polymers.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2175,
+   0.1233,
+   0.565,
+   0.7533
+  ]
  },
  "term.16": {
   "src": "media/img/sci.chemistry.polymers.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.795,
+  "crop": [
+   0.0362,
+   0.215,
+   0.79,
+   0.5867
+  ]
  },
  "term.17": {
   "src": "media/img/sci.chemistry.polymers.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.209,
+  "crop": [
+   0.215,
+   0.0967,
+   0.71,
+   0.7833
+  ]
  },
  "term.18": {
   "src": "media/img/sci.chemistry.polymers.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.245,
+   0.16,
+   0.51,
+   0.68
+  ]
  },
  "term.19": {
   "src": "media/img/sci.chemistry.polymers.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2788,
+   0.205,
+   0.4425,
+   0.59
+  ]
  },
  "term.2": {
   "src": "media/img/sci.chemistry.polymers.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.625,
+  "crop": [
+   0.045,
+   0.3783,
+   0.955,
+   0.485
+  ]
  },
  "term.20": {
   "src": "media/img/sci.chemistry.polymers.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.145,
+   0.19,
+   0.7312,
+   0.6517
+  ]
  },
  "term.21": {
   "src": "media/img/sci.chemistry.polymers.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.38,
+  "crop": [
+   0.14,
+   0.2983,
+   0.72,
+   0.4033
+  ]
  },
  "term.22": {
   "src": "media/img/sci.chemistry.polymers.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.105,
+  "crop": [
+   0.0575,
+   0.31,
+   0.885,
+   0.38
+  ]
  },
  "term.23": {
   "src": "media/img/sci.chemistry.polymers.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.522,
+  "crop": [
+   0.1325,
+   0.22,
+   0.7725,
+   0.6767
+  ]
  },
  "term.24": {
   "src": "media/img/sci.chemistry.polymers.L5/term.24.webp",
-  "credit": "Alabama Extension, CC0, via Wikimedia Commons"
+  "credit": "Alabama Extension, CC0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "term.25": {
   "src": "media/img/sci.chemistry.polymers.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.245,
+   0.2267,
+   0.725,
+   0.6333
+  ]
  },
  "term.26": {
   "src": "media/img/sci.chemistry.polymers.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.174,
+  "crop": [
+   0.0588,
+   0.26,
+   0.7962,
+   0.4883
+  ]
  },
  "term.27": {
   "src": "media/img/sci.chemistry.polymers.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.1925,
+   0.1567,
+   0.6775,
+   0.62
+  ]
  },
  "term.28": {
   "src": "media/img/sci.chemistry.polymers.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.183,
+  "crop": [
+   0.0825,
+   0.2967,
+   0.835,
+   0.51
+  ]
  },
  "term.29": {
   "src": "media/img/sci.chemistry.polymers.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.chemistry.polymers.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.485,
+  "crop": [
+   0.1175,
+   0.4033,
+   0.8538,
+   0.3267
+  ]
  },
  "term.30": {
   "src": "media/img/sci.chemistry.polymers.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.685,
+  "crop": [
+   0.0438,
+   0.27,
+   0.9362,
+   0.465
+  ]
  },
  "term.31": {
   "src": "media/img/sci.chemistry.polymers.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0375,
+   0.0883,
+   0.8275,
+   0.795
+  ]
  },
  "term.32": {
   "src": "media/img/sci.chemistry.polymers.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.788,
+  "crop": [
+   0.0575,
+   0.2183,
+   0.8225,
+   0.6133
+  ]
  },
  "term.33": {
   "src": "media/img/sci.chemistry.polymers.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.0825,
+   0.215,
+   0.835,
+   0.7567
+  ]
  },
  "term.34": {
   "src": "media/img/sci.chemistry.polymers.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.713,
+  "crop": [
+   0.07,
+   0.3433,
+   0.8725,
+   0.3133
+  ]
  },
  "term.35": {
   "src": "media/img/sci.chemistry.polymers.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1713,
+   0.0617,
+   0.6575,
+   0.8767
+  ]
  },
  "term.36": {
   "src": "media/img/sci.chemistry.polymers.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 8.091,
+  "crop": [
+   0.055,
+   0.4267,
+   0.89,
+   0.1467
+  ]
  },
  "term.37": {
   "src": "media/img/sci.chemistry.polymers.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.289,
+  "crop": [
+   0.2325,
+   0.3367,
+   0.535,
+   0.5533
+  ]
  },
  "term.38": {
   "src": "media/img/sci.chemistry.polymers.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.152,
+  "crop": [
+   0.195,
+   0.1383,
+   0.625,
+   0.7233
+  ]
  },
  "term.39": {
   "src": "media/img/sci.chemistry.polymers.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.281,
+  "crop": [
+   0.175,
+   0.31,
+   0.65,
+   0.38
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.polymers.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.406,
+  "crop": [
+   0.3075,
+   0.41,
+   0.385,
+   0.2133
+  ]
  },
  "term.40": {
   "src": "media/img/sci.chemistry.polymers.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.64,
+  "crop": [
+   0.2725,
+   0.04,
+   0.455,
+   0.9483
+  ]
  },
  "term.41": {
   "src": "media/img/sci.chemistry.polymers.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.085,
+   0.0867,
+   0.8062,
+   0.8017
+  ]
  },
  "term.42": {
   "src": "media/img/sci.chemistry.polymers.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.746,
+  "crop": [
+   0.13,
+   0.1983,
+   0.74,
+   0.565
+  ]
  },
  "term.43": {
   "src": "media/img/sci.chemistry.polymers.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.6,
+  "crop": [
+   0.2825,
+   0.0317,
+   0.4338,
+   0.9633
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry.polymers.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.694,
+  "crop": [
+   0.0825,
+   0.26,
+   0.61,
+   0.48
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.polymers.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.729,
+  "crop": [
+   0.345,
+   0.3267,
+   0.235,
+   0.43
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.polymers.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.919,
+  "crop": [
+   0.11,
+   0.22,
+   0.71,
+   0.4933
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.polymers.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.075,
+  "crop": [
+   0.0812,
+   0.2933,
+   0.7988,
+   0.5133
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry.polymers.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.114,
+  "crop": [
+   0.05,
+   0.4333,
+   0.8875,
+   0.38
+  ]
  }
 }

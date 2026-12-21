@@ -1,430 +1,849 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.32,
+  "crop": [
+   0.0575,
+   0.0633,
+   0.8775,
+   0.8867
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.641,
+  "crop": [
+   0.02,
+   0.0767,
+   0.96,
+   0.78
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.885,
+   0.7133
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "expl.3": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.503,
+  "crop": [
+   0.12,
+   0.1433,
+   0.81,
+   0.7183
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.02,
+   0.0767,
+   0.96,
+   0.8467
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.634,
+  "crop": [
+   0.0125,
+   0.32,
+   0.9712,
+   0.4917
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.836,
+  "crop": [
+   0.1075,
+   0.21,
+   0.785,
+   0.57
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.885,
+   0.7133
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.548,
+  "crop": [
+   0.0,
+   0.4767,
+   1.0,
+   0.5233
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.361,
+  "crop": [
+   0.0,
+   0.6033,
+   1.0,
+   0.3967
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.247,
+  "crop": [
+   0.0,
+   0.4067,
+   1.0,
+   0.5933
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3433,
+   1.0,
+   0.6567
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.817,
+  "crop": [
+   0.0,
+   0.5267,
+   1.0,
+   0.4733
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.17,
+   0.0433,
+   0.6725,
+   0.89
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.193,
+  "crop": [
+   0.0975,
+   0.1933,
+   0.695,
+   0.7767
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.544,
+  "crop": [
+   0.0,
+   0.1367,
+   1.0,
+   0.8633
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481
  },
  "setup.e1.3": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.354,
+  "crop": [
+   0.07,
+   0.0767,
+   0.86,
+   0.8467
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.695,
+  "crop": [
+   0.0,
+   0.2133,
+   1.0,
+   0.7867
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.073,
+  "crop": [
+   0.1325,
+   0.0433,
+   0.735,
+   0.9133
+  ]
  },
  "summary": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.706,
+  "crop": [
+   0.0625,
+   0.4267,
+   0.82,
+   0.295
+  ]
  },
  "term.1": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.195,
+   0.1933,
+   0.61,
+   0.6133
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.791,
+  "crop": [
+   0.4088,
+   0.0867,
+   0.4362,
+   0.735
+  ]
  },
  "term.12": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.2,
+  "crop": [
+   0.1488,
+   0.4017,
+   0.84,
+   0.2667
+  ]
  },
  "term.13": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.13.webp",
-  "credit": "Collier Sparks, CC0, via iNaturalist"
+  "credit": "Collier Sparks, CC0, via iNaturalist",
+  "ar": 1.199
  },
  "term.14": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.312,
+  "crop": [
+   0.1212,
+   0.095,
+   0.6838,
+   0.695
+  ]
  },
  "term.15": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.575,
+  "crop": [
+   0.045,
+   0.3317,
+   0.885,
+   0.4583
+  ]
  },
  "term.17": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.17.webp",
-  "credit": "NOAA Vents Program, Public domain, via Wikimedia Commons"
+  "credit": "NOAA Vents Program, Public domain, via Wikimedia Commons",
+  "ar": 1.778
  },
  "term.18": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.027,
+  "crop": [
+   0.17,
+   0.0667,
+   0.66,
+   0.8567
+  ]
  },
  "term.19": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.496,
+  "crop": [
+   0.3588,
+   0.0933,
+   0.2825,
+   0.76
+  ]
  },
  "term.20": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.779,
+  "crop": [
+   0.0825,
+   0.31,
+   0.8475,
+   0.4067
+  ]
  },
  "term.23": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.2162,
+   0.2433,
+   0.5675,
+   0.5467
+  ]
  },
  "term.24": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.695,
+  "crop": [
+   0.3575,
+   0.1433,
+   0.285,
+   0.5467
+  ]
  },
  "term.25": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2325,
+   0.1433,
+   0.535,
+   0.7133
+  ]
  },
  "term.26": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.26.webp",
-  "credit": "NASA/JPL/Space Science Institute, public domain"
+  "credit": "NASA/JPL/Space Science Institute, public domain",
+  "ar": 1.62
  },
  "term.27": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.975,
+  "crop": [
+   0.21,
+   0.23,
+   0.48,
+   0.6567
+  ]
  },
  "term.30": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "term.32": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.33": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.868,
+  "crop": [
+   0.0575,
+   0.125,
+   0.885,
+   0.6317
+  ]
  },
  "term.35": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.934,
+  "crop": [
+   0.2525,
+   0.1933,
+   0.4412,
+   0.63
+  ]
  },
  "term.36": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.52,
+  "crop": [
+   0.0825,
+   0.09,
+   0.8362,
+   0.7333
+  ]
  },
  "term.37": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.134,
+  "crop": [
+   0.1075,
+   0.2767,
+   0.715,
+   0.4467
+  ]
  },
  "term.38": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 6.682,
+  "crop": [
+   0.1325,
+   0.4267,
+   0.735,
+   0.1467
+  ]
  },
  "term.39": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.22,
+   0.1267,
+   0.6,
+   0.7467
+  ]
  },
  "term.4": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.1475,
+   0.0967,
+   0.705,
+   0.8083
+  ]
  },
  "term.40": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.861,
+  "crop": [
+   0.0825,
+   0.385,
+   0.7975,
+   0.3717
+  ]
  },
  "term.41": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.805,
+  "crop": [
+   0.1075,
+   0.2267,
+   0.785,
+   0.58
+  ]
  },
  "term.42": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 7.524,
+  "crop": [
+   0.0738,
+   0.4367,
+   0.7712,
+   0.1367
+  ]
  },
  "term.43": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.807,
+  "crop": [
+   0.2862,
+   0.205,
+   0.4275,
+   0.7067
+  ]
  },
  "term.44": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.082,
+  "crop": [
+   0.3325,
+   0.2767,
+   0.3625,
+   0.4467
+  ]
  },
  "term.45": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.097,
+  "crop": [
+   0.0712,
+   0.3367,
+   0.8338,
+   0.53
+  ]
  },
  "term.46": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.507,
+  "crop": [
+   0.3575,
+   0.1383,
+   0.285,
+   0.75
+  ]
  },
  "term.5": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.545,
+  "crop": [
+   0.3575,
+   0.1267,
+   0.285,
+   0.6967
+  ]
  },
  "term.6": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.406,
+  "crop": [
+   0.3075,
+   0.3933,
+   0.385,
+   0.2133
+  ]
  },
  "term.7": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.72,
+  "crop": [
+   0.0,
+   0.225,
+   1.0,
+   0.775
+  ]
  },
  "term.8": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "term.9": {
   "src": "media/img/sci.sky.life-beyond-earth.L5/term.9.webp",
-  "credit": "Gnangarra, CC BY 2.5 au, via Wikimedia Commons"
+  "credit": "Gnangarra, CC BY 2.5 au, via Wikimedia Commons",
+  "ar": 1.504
  }
 }

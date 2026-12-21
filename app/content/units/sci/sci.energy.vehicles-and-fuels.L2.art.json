@@ -1,418 +1,767 @@
 {
  "expl.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.11": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9012,
+   0.9533
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9062,
+   0.9217
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
+ },
+ "expl.20": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.20.webp",
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0075,
+   0.0583,
+   0.9862,
+   0.815
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.22": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.22.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.5": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.6": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.0933,
+   1.0,
+   0.8067
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.945
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0825,
+   0.0283,
+   0.8575,
+   0.945
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.095,
+   0.0267,
+   0.7475,
+   0.8717
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.069,
+  "crop": [
+   0.1375,
+   0.0267,
+   0.7525,
+   0.9383
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.a5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.ch1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.387,
+  "crop": [
+   0.105,
+   0.0267,
+   0.8375,
+   0.805
+  ]
  },
  "flow.ch2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.319,
+  "crop": [
+   0.12,
+   0.0267,
+   0.8112,
+   0.82
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0388,
+   0.0333,
+   0.9038,
+   0.8633
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.529,
+  "crop": [
+   0.045,
+   0.0267,
+   0.9038,
+   0.7883
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.1325,
+   0.0267,
+   0.785,
+   0.8617
+  ]
  },
  "intro": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/intro.webp",
-  "credit": "Sudhamshu, CC BY, via Openverse (flickr)"
+  "credit": "Sudhamshu, CC BY, via Openverse (flickr)",
+  "ar": 1.498
  },
  "roots.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.062,
+  "crop": [
+   0.0,
+   0.3533,
+   1.0,
+   0.6467
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8525
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.224,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.855
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/summary.webp",
-  "credit": "Burger · Public domain · Wikimedia Commons"
+  "credit": "Burger · Public domain · Wikimedia Commons",
+  "ar": 0.75
  },
  "term.0": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.314,
+  "crop": [
+   0.0312,
+   0.1333,
+   0.8375,
+   0.85
+  ]
  },
  "term.12": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.156,
+  "crop": [
+   0.0325,
+   0.345,
+   0.935,
+   0.395
+  ]
  },
  "term.13": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.452,
+  "crop": [
+   0.245,
+   0.4433,
+   0.51,
+   0.4683
+  ]
  },
  "term.14": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.1325,
+   0.065,
+   0.5788,
+   0.8483
+  ]
  },
  "term.18": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.2225,
+   0.0817,
+   0.6062,
+   0.8883
+  ]
  },
  "term.2": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.706,
+  "crop": [
+   0.0,
+   0.2183,
+   1.0,
+   0.7817
+  ]
  },
  "term.20": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.84,
+  "crop": [
+   0.2475,
+   0.1267,
+   0.505,
+   0.8017
+  ]
  },
  "term.21": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "term.22": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.1533,
+   1.0,
+   0.8467
+  ]
  },
  "term.24": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.1075,
+   0.0817,
+   0.785,
+   0.8917
+  ]
  },
  "term.26": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.30": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.1075,
+   0.1133,
+   0.735,
+   0.7433
+  ]
  },
  "term.32": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.139,
+  "crop": [
+   0.1825,
+   0.08,
+   0.635,
+   0.7433
+  ]
  },
  "term.33": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.13,
+   0.0983,
+   0.765,
+   0.63
+  ]
  },
  "term.34": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.39": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.1733,
+   1.0,
+   0.8267
+  ]
  },
  "term.40": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.40.webp",
-  "credit": "OpenStax, Microbiology (2016), CC BY 4.0, Figure 26.20"
+  "credit": "OpenStax, Microbiology (2016), CC BY 4.0, Figure 26.20",
+  "ar": 1.818
  },
  "term.41": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.41.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.42": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.43": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.44": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.44.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.45": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.46": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.46.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.47": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.47.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.48": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "term.49": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.577,
+  "crop": [
+   0.3038,
+   0.0767,
+   0.3925,
+   0.9067
+  ]
  },
  "term.5": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.473,
+  "crop": [
+   0.0,
+   0.0716,
+   0.9923,
+   0.8977
+  ]
  },
  "term.50": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.50.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.51": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.51.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "term.52": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.52.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.53": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.53.webp",
-  "credit": "OpenStax, University Physics Volume 1 (2016), CC BY 4.0, Figure 6.8"
+  "credit": "OpenStax, University Physics Volume 1 (2016), CC BY 4.0, Figure 6.8",
+  "ar": 2.847
  },
  "term.54": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.54.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.638,
+  "crop": [
+   0.0,
+   0.1509,
+   1.0,
+   0.8133
+  ]
  },
  "term.55": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.55.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.56": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.56.webp",
-  "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 10.10"
+  "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 10.10",
+  "ar": 1.13
  },
  "term.57": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.57.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.1425,
+   0.175,
+   0.715,
+   0.6675
+  ]
  },
  "term.58": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.58.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.59": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.59.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.56,
+  "crop": [
+   0.0,
+   0.0895,
+   1.0,
+   0.8542
+  ]
  },
  "term.6": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.528,
+  "crop": [
+   0.0,
+   0.0921,
+   1.0,
+   0.8721
+  ]
  },
  "term.9": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

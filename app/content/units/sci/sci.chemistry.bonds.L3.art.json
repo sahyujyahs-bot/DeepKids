@@ -1,314 +1,680 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.0975,
+   0.0749,
+   0.8038,
+   0.9002
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.0562,
+   0.0499,
+   0.9262,
+   0.8569
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667,
+  "crop": [
+   0.0038,
+   0.0383,
+   0.9938,
+   0.7937
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.408,
+  "crop": [
+   0.0238,
+   0.0682,
+   0.97,
+   0.9168
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.5.webp",
-  "credit": "Unknown authorUnknown author / U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  "credit": "Unknown authorUnknown author / U.S. Geological Survey, Public domain, via Wikimedia Commons",
+  "ar": 1.324
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.bonds.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.492,
+  "crop": [
+   0.0,
+   0.0399,
+   0.9925,
+   0.8852
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.0383,
+   1.0,
+   0.8869
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.574,
+  "crop": [
+   0.02,
+   0.0449,
+   0.98,
+   0.8286
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.a3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a4": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.a4.webp",
-  "credit": "Original uploader was Dmgerman at en.wikipedia, CC BY 3.0, via Wikimedia Commons"
+  "credit": "Original uploader was Dmgerman at en.wikipedia, CC BY 3.0, via Wikimedia Commons",
+  "ar": 1.503,
+  "crop": [
+   0.0,
+   0.0,
+   0.8667,
+   0.865
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.c2": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.1025,
+   0.0333,
+   0.84,
+   0.9534
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.345,
+  "crop": [
+   0.0125,
+   0.2037,
+   0.975,
+   0.725
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.699,
+  "crop": [
+   0.06,
+   0.3338,
+   0.93,
+   0.5475
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.bonds.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.219,
+  "crop": [
+   0.0312,
+   0.1737,
+   0.9688,
+   0.795
+  ]
  },
  "intro": {
   "src": "media/img/sci.chemistry.bonds.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.2412,
+   0.1625,
+   0.705,
+   0.6988
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.bonds.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.0138,
+   0.145,
+   0.9862,
+   0.855
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.0912,
+   0.0367,
+   0.8175,
+   0.855
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.54,
+  "crop": [
+   0.0312,
+   0.03,
+   0.9375,
+   0.8117
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.08,
+   0.03,
+   0.8562,
+   0.8667
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.1662,
+   0.2638,
+   0.8338,
+   0.695
+  ]
  },
  "setup.e1.0.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e1.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0262,
+   0.1238,
+   0.9012,
+   0.7388
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.636,
+  "crop": [
+   0.2325,
+   0.035,
+   0.575,
+   0.9038
+  ]
  },
  "setup.e1.1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e1.1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.796,
+  "crop": [
+   0.2325,
+   0.2225,
+   0.5612,
+   0.705
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.065,
+   0.235,
+   0.8638,
+   0.7188
+  ]
  },
  "setup.e1.2.2": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e1.2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.0788,
+   0.1638,
+   0.8175,
+   0.7725
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.819,
+  "crop": [
+   0.1525,
+   0.0262,
+   0.705,
+   0.8612
+  ]
  },
  "setup.e2.0.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e2.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.926,
+  "crop": [
+   0.0838,
+   0.0462,
+   0.86,
+   0.9288
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.065,
+   0.2988,
+   0.925,
+   0.525
+  ]
  },
  "setup.e2.1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e2.1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.005,
+   0.2312,
+   0.995,
+   0.7688
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.046,
+  "crop": [
+   0.0462,
+   0.035,
+   0.9388,
+   0.8975
+  ]
  },
  "setup.e2.2.2": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e2.2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.927,
+  "crop": [
+   0.0838,
+   0.0462,
+   0.8612,
+   0.9288
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.0238,
+   0.1525,
+   0.9762,
+   0.7887
+  ]
  },
  "setup.e3.0.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e3.0.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.0238,
+   0.2288,
+   0.9762,
+   0.6637
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.325,
+   1.0,
+   0.6225
+  ]
  },
  "setup.e3.1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.e3.1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0225,
+   0.125,
+   0.9725,
+   0.865
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.896,
+  "crop": [
+   0.0,
+   0.2083,
+   1.0,
+   0.7917
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.0562,
+   0.0317,
+   0.8875,
+   0.9267
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.bonds.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8875,
+   0.8783
+  ]
  },
  "story.0": {
   "src": "media/img/sci.chemistry.bonds.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.bonds.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.308,
+  "crop": [
+   0.0403,
+   0.046,
+   0.9367,
+   0.954
+  ]
  },
  "story.3": {
   "src": "media/img/sci.chemistry.bonds.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.chemistry.bonds.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.15,
+   0.24,
+   0.7,
+   0.5988
+  ]
  },
  "term.0": {
   "src": "media/img/sci.chemistry.bonds.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "term.1": {
   "src": "media/img/sci.chemistry.bonds.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.0,
+   0.0799,
+   1.0,
+   0.7903
+  ]
  },
  "term.10": {
   "src": "media/img/sci.chemistry.bonds.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.651,
+  "crop": [
+   0.0638,
+   0.2047,
+   0.8938,
+   0.7205
+  ]
  },
  "term.11": {
   "src": "media/img/sci.chemistry.bonds.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.0238,
+   0.0399,
+   0.9525,
+   0.8852
+  ]
  },
  "term.12": {
   "src": "media/img/sci.chemistry.bonds.L3/term.12.webp",
-  "credit": "Juliancolton, Public domain, via Wikimedia Commons"
+  "credit": "Juliancolton, Public domain, via Wikimedia Commons",
+  "ar": 1.368
  },
  "term.13": {
   "src": "media/img/sci.chemistry.bonds.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.chemistry.bonds.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.chemistry.bonds.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.chemistry.bonds.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.chemistry.bonds.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.594,
+  "crop": [
+   0.0638,
+   0.203,
+   0.9225,
+   0.7704
+  ]
  },
  "term.3": {
   "src": "media/img/sci.chemistry.bonds.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.1562,
+   0.1764,
+   0.6562,
+   0.7537
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.bonds.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.851,
+  "crop": [
+   0.2788,
+   0.3062,
+   0.4438,
+   0.6938
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry.bonds.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.0762,
+   0.0449,
+   0.8375,
+   0.9484
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.bonds.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.1175,
+   0.1048,
+   0.765,
+   0.8469
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.bonds.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.1025,
+   0.1048,
+   0.7938,
+   0.8469
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.bonds.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.766,
+  "crop": [
+   0.22,
+   0.0266,
+   0.56,
+   0.9734
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry.bonds.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  }
 }

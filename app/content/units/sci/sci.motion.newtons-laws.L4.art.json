@@ -1,290 +1,620 @@
 {
  "expl.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.0038,
+   0.0317,
+   0.9925,
+   0.8967
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.676,
+  "crop": [
+   0.0,
+   0.0787,
+   1.0,
+   0.7946
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0075,
+   0.0317,
+   0.985,
+   0.905
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.motion.newtons-laws.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.1238,
+   0.0317,
+   0.8188,
+   0.93
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.8262
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.0,
+   0.2688,
+   1.0,
+   0.6988
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.208,
+  "crop": [
+   0.0,
+   0.1175,
+   1.0,
+   0.8275
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.34,
+  "crop": [
+   0.0,
+   0.2188,
+   1.0,
+   0.7462
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.motion.newtons-laws.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.536,
+  "crop": [
+   0.0,
+   0.3137,
+   1.0,
+   0.6512
+  ]
  },
  "intro": {
   "src": "media/img/sci.motion.newtons-laws.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.2675,
+   1.0,
+   0.7325
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.2675,
+   1.0,
+   0.7325
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.8088
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.8088
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.8088
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0,
+   0.2688,
+   1.0,
+   0.7012
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.0,
+   0.2688,
+   1.0,
+   0.6988
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.0,
+   0.235,
+   1.0,
+   0.7212
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.0738,
+   0.1488,
+   0.8988,
+   0.7638
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.774,
+  "crop": [
+   0.0,
+   0.2496,
+   1.0,
+   0.7504
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.803,
+  "crop": [
+   0.0,
+   0.2745,
+   0.9825,
+   0.7255
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.0,
+   0.2213,
+   0.955,
+   0.7787
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.2725,
+   1.0,
+   0.6725
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.595,
+  "crop": [
+   0.16,
+   0.0,
+   0.5612,
+   0.9438
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.0,
+   0.1488,
+   1.0,
+   0.8225
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.2738,
+   1.0,
+   0.6712
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.936,
+  "crop": [
+   0.0462,
+   0.0112,
+   0.9075,
+   0.97
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.694,
+  "crop": [
+   0.0,
+   0.5738,
+   1.0,
+   0.3713
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.276,
+  "crop": [
+   0.0,
+   0.1862,
+   1.0,
+   0.7837
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.572,
+  "crop": [
+   0.0,
+   0.3088,
+   1.0,
+   0.6362
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.26,
+  "crop": [
+   0.0,
+   0.4775,
+   1.0,
+   0.4425
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.928,
+  "crop": [
+   0.0,
+   0.435,
+   1.0,
+   0.5188
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.18,
+  "crop": [
+   0.0,
+   0.4862,
+   1.0,
+   0.4588
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.597,
+  "crop": [
+   0.0,
+   0.56,
+   1.0,
+   0.385
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.346,
+  "crop": [
+   0.0,
+   0.5188,
+   1.0,
+   0.4262
+  ]
  },
  "story.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.motion.newtons-laws.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.motion.newtons-laws.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.motion.newtons-laws.L4/summary.webp",
-  "credit": "Godfrey Kneller · Public domain · Wikimedia Commons"
+  "credit": "Godfrey Kneller · Public domain · Wikimedia Commons",
+  "ar": 0.831
  },
  "term.0": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.507,
+  "crop": [
+   0.025,
+   0.1381,
+   0.975,
+   0.8619
+  ]
  },
  "term.11": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.854,
+  "crop": [
+   0.265,
+   0.0983,
+   0.49,
+   0.765
+  ]
  },
  "term.13": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "term.14": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.15": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.786,
+  "crop": [
+   0.0,
+   0.2533,
+   1.0,
+   0.7467
+  ]
  },
  "term.4": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.458,
+  "crop": [
+   0.0096,
+   0.0946,
+   0.9904,
+   0.9054
+  ]
  },
  "term.6": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.439,
+  "crop": [
+   0.0,
+   0.4533,
+   1.0,
+   0.5467
+  ]
  },
  "term.9": {
   "src": "media/img/sci.motion.newtons-laws.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

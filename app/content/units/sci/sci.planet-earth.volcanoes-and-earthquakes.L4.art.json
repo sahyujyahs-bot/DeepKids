@@ -1,178 +1,387 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.411,
+  "crop": [
+   0.09,
+   0.0319,
+   0.91,
+   0.9681
+  ]
+ },
+ "expl.1": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.1.webp",
+  "drawn": true,
+  "ar": 1.623,
+  "crop": [
+   0.0075,
+   0.0633,
+   0.9862,
+   0.81
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.3": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.9217
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.669,
+  "crop": [
+   0.015,
+   0.0338,
+   0.97,
+   0.8724
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
+ },
+ "expl.6": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.6.webp",
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0062,
+   0.0467,
+   0.9875,
+   0.8817
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.687,
+  "crop": [
+   0.0012,
+   0.0333,
+   0.9975,
+   0.7883
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.471
  },
  "roots.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.826,
+  "crop": [
+   0.0,
+   0.27,
+   1.0,
+   0.73
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0,
+   0.2033,
+   1.0,
+   0.7967
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.814,
+  "crop": [
+   0.0,
+   0.265,
+   1.0,
+   0.735
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.216,
+  "crop": [
+   0.0,
+   0.3983,
+   1.0,
+   0.6017
+  ]
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/summary.webp",
-  "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons"
+  "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.0438,
+   0.0383,
+   0.7362,
+   0.885
+  ]
  },
  "term.1": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.04,
+  "crop": [
+   0.0338,
+   0.035,
+   0.7525,
+   0.965
+  ]
  },
  "term.10": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.959,
+  "crop": [
+   0.2575,
+   0.035,
+   0.6662,
+   0.9267
+  ]
  },
  "term.11": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.9283
+  ]
  },
  "term.12": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.13.webp",
-  "credit": "WikiImages, via Pixabay"
+  "credit": "WikiImages, via Pixabay",
+  "ar": 1.501
  },
  "term.14": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0588,
+   0.035,
+   0.8612,
+   0.92
+  ]
+ },
+ "term.3": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.3.webp",
+  "drawn": true,
+  "ar": 0.899,
+  "crop": [
+   0.1888,
+   0.0233,
+   0.6238,
+   0.925
+  ]
  },
  "term.4": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.424,
+  "crop": [
+   0.02,
+   0.0333,
+   0.9525,
+   0.8917
+  ]
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.96
+  ]
  },
  "term.6": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L4/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.14,
+  "crop": [
+   0.0058,
+   0.2225,
+   0.9942,
+   0.6189
+  ]
  }
 }

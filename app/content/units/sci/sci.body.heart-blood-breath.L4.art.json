@@ -1,326 +1,761 @@
 {
  "expl.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.0672,
+   1.0,
+   0.8829
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.309,
+  "crop": [
+   0.0588,
+   0.0333,
+   0.9112,
+   0.9283
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0388,
+   0.0317,
+   0.9338,
+   0.9217
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.875,
+  "crop": [
+   0.34,
+   0.0333,
+   0.5625,
+   0.8567
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.208,
+  "crop": [
+   0.1475,
+   0.035,
+   0.8212,
+   0.9067
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.848,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.7217
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.416,
+  "crop": [
+   0.065,
+   0.0333,
+   0.915,
+   0.8617
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.945,
+  "crop": [
+   0.025,
+   0.0712,
+   0.8775,
+   0.9288
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.636,
+  "crop": [
+   0.0438,
+   0.3833,
+   0.9562,
+   0.275
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.52,
+  "crop": [
+   0.0862,
+   0.36,
+   0.8712,
+   0.33
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a5": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.01,
+  "crop": [
+   0.065,
+   0.065,
+   0.875,
+   0.8662
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.0375,
+   0.0738,
+   0.9362,
+   0.8338
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.254,
+  "crop": [
+   0.0,
+   0.2025,
+   1.0,
+   0.7975
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.257,
+  "crop": [
+   0.0438,
+   0.3683,
+   0.9312,
+   0.2917
+  ]
  },
  "intro": {
   "src": "media/img/sci.body.heart-blood-breath.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0,
+   0.2325,
+   1.0,
+   0.7675
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0,
+   0.2325,
+   1.0,
+   0.7675
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0,
+   0.2325,
+   1.0,
+   0.7675
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.856,
+  "crop": [
+   0.0,
+   0.4612,
+   1.0,
+   0.5387
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0912,
+   0.195,
+   0.8625,
+   0.6812
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.028,
+  "crop": [
+   0.0738,
+   0.0925,
+   0.8588,
+   0.835
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.518,
+  "crop": [
+   0.0,
+   0.3412,
+   1.0,
+   0.6587
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.0,
+   0.1438,
+   1.0,
+   0.8562
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0,
+   0.2312,
+   1.0,
+   0.7688
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0,
+   0.1812,
+   1.0,
+   0.8188
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0,
+   0.1812,
+   1.0,
+   0.8188
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.702,
+  "crop": [
+   0.0,
+   0.4125,
+   1.0,
+   0.5875
+  ]
  },
  "setup.a6.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.702,
+  "crop": [
+   0.0,
+   0.4125,
+   1.0,
+   0.5875
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.c1.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.067,
+  "crop": [
+   0.0,
+   0.2739,
+   1.0,
+   0.7261
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.5,
+  "crop": [
+   0.0825,
+   0.1614,
+   0.795,
+   0.7955
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.42,
+   1.0,
+   0.58
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0,
+   0.1812,
+   1.0,
+   0.8188
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.18,
+  "crop": [
+   0.0,
+   0.1525,
+   1.0,
+   0.8475
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.38,
+   1.0,
+   0.62
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.125,
+   0.1662,
+   0.8388,
+   0.62
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.754,
+  "crop": [
+   0.08,
+   0.1625,
+   0.6312,
+   0.8375
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.861,
+  "crop": [
+   0.1312,
+   0.1838,
+   0.7025,
+   0.8162
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.193,
+  "crop": [
+   0.0462,
+   0.1662,
+   0.805,
+   0.675
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.0,
+   0.3388,
+   1.0,
+   0.6612
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.7925
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.0,
+   0.28,
+   1.0,
+   0.72
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.254,
+  "crop": [
+   0.0,
+   0.2025,
+   1.0,
+   0.7975
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.418,
+  "crop": [
+   0.0,
+   0.295,
+   1.0,
+   0.705
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.075,
+   0.1575,
+   0.8562,
+   0.6275
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.028,
+  "crop": [
+   0.0738,
+   0.0925,
+   0.8588,
+   0.835
+  ]
  },
  "story.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.body.heart-blood-breath.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.body.heart-blood-breath.L4/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.body.heart-blood-breath.L4/summary.webp",
-  "credit": "Jerm · CC BY 2.5 · Wikimedia Commons"
+  "credit": "Jerm · CC BY 2.5 · Wikimedia Commons",
+  "ar": 0.662
  },
  "term.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.672,
+  "crop": [
+   0.0,
+   0.23,
+   0.9612,
+   0.575
+  ]
  },
  "term.1": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.1488,
+   0.0367,
+   0.6888,
+   0.655
+  ]
  },
  "term.10": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.10.webp",
-  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 20.7"
+  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 20.7",
+  "ar": 0.739
  },
  "term.11": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.831,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.7283
+  ]
  },
  "term.12": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.698,
+  "crop": [
+   0.2138,
+   0.0,
+   0.62,
+   0.8888
+  ]
  },
  "term.13": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.13.webp",
-  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 22.10"
+  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 22.10",
+  "ar": 1.309
  },
  "term.14": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.209,
+  "crop": [
+   0.095,
+   0.0333,
+   0.81,
+   0.8933
+  ]
  },
  "term.15": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.473,
+  "crop": [
+   0.0,
+   0.3212,
+   1.0,
+   0.6788
+  ]
  },
  "term.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.307,
+  "crop": [
+   0.0,
+   0.0,
+   0.8829,
+   0.9003
+  ]
  },
  "term.3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.4": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.0475,
+   0.0625,
+   0.9288,
+   0.8238
+  ]
  },
  "term.6": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.983,
+  "crop": [
+   0.17,
+   0.0333,
+   0.66,
+   0.895
+  ]
  },
  "term.7": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.738,
+  "crop": [
+   0.2262,
+   0.11,
+   0.5925,
+   0.8025
+  ]
  },
  "term.8": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.8.webp",
-  "credit": "OpenStax, Biology (2013), CC BY 4.0, Figure 40.8"
+  "credit": "OpenStax, Biology (2013), CC BY 4.0, Figure 40.8",
+  "ar": 1.869
  },
  "term.9": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.464,
+  "crop": [
+   0.025,
+   0.1125,
+   0.975,
+   0.8875
+  ]
  }
 }

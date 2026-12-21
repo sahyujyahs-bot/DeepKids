@@ -1,186 +1,382 @@
 {
  "expl.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.681,
+  "crop": [
+   0.0,
+   0.1069,
+   1.0,
+   0.8931
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/expl.2.webp",
-  "credit": "S.MORE, CC0, via iNaturalist"
+  "credit": "S.MORE, CC0, via iNaturalist",
+  "ar": 0.75
  },
  "expl.3": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.4": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.494,
+  "crop": [
+   0.0,
+   0.0413,
+   0.8962,
+   0.9006
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "flow.a2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "flow.a3": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.a3.webp",
-  "credit": "Joss Carr, CC BY, via iNaturalist"
+  "credit": "Joss Carr, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "flow.c1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.768,
+  "crop": [
+   0.0,
+   0.4578,
+   1.0,
+   0.5422
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.e1.webp",
-  "credit": "yoppy from Kawasaki, Kanagawa, Japan, CC BY 2.0, via Wikimedia Commons"
+  "credit": "yoppy from Kawasaki, Kanagawa, Japan, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.504
  },
  "flow.e2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "flow.g1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.83,
+  "crop": [
+   0.0112,
+   0.1051,
+   0.9838,
+   0.8068
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.g2.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "flow.p1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/flow.p1.webp",
-  "credit": "Nico Hernandez, CC BY, via iNaturalist"
+  "credit": "Nico Hernandez, CC BY, via iNaturalist",
+  "ar": 1.509
  },
  "intro": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/intro.webp",
-  "credit": "yoppy from Kawasaki, Kanagawa, Japan, CC BY 2.0, via Wikimedia Commons"
+  "credit": "yoppy from Kawasaki, Kanagawa, Japan, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.504
  },
  "roots.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0,
+   0.1038,
+   1.0,
+   0.8962
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8212
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.0,
+   0.1388,
+   1.0,
+   0.8612
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.19,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.07,
+   0.0833,
+   0.86,
+   0.8333
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.18,
+  "crop": [
+   0.0,
+   0.0503,
+   1.0,
+   0.6372
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.581,
+  "crop": [
+   0.0,
+   0.3675,
+   1.0,
+   0.6325
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.0,
+   0.35,
+   1.0,
+   0.65
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.3775,
+   1.0,
+   0.6225
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0,
+   0.3762,
+   1.0,
+   0.6238
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.1762,
+   1.0,
+   0.6725
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.2412,
+   1.0,
+   0.5175
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.739,
+  "crop": [
+   0.0,
+   0.2412,
+   1.0,
+   0.575
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0,
+   0.1788,
+   1.0,
+   0.8212
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389
  },
  "story.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.398,
+  "crop": [
+   0.0,
+   0.0742,
+   0.9712,
+   0.9258
+  ]
  },
  "story.3": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.423,
+  "crop": [
+   0.0,
+   0.2975,
+   1.0,
+   0.7025
+  ]
  },
  "term.1": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.965,
+  "crop": [
+   0.0062,
+   0.5567,
+   0.9862,
+   0.3317
+  ]
  },
  "term.2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.07,
+   0.0988,
+   0.86,
+   0.7925
+  ]
  },
  "term.3": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0,
+   0.2675,
+   1.0,
+   0.7325
+  ]
  },
  "term.4": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6,
+  "crop": [
+   0.0,
+   0.375,
+   1.0,
+   0.625
+  ]
  },
  "term.5": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

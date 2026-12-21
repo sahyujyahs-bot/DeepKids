@@ -1,442 +1,774 @@
 {
  "expl.0": {
   "src": "media/img/sci.water.water-cycle.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.water.water-cycle.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0,
+   0.2375,
+   1.0,
+   0.7625
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.water.water-cycle.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.0038,
+   0.105,
+   0.9112,
+   0.8775
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.water.water-cycle.L3/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.12": {
   "src": "media/img/sci.water.water-cycle.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.027,
+  "crop": [
+   0.0588,
+   0.0475,
+   0.9012,
+   0.8775
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.water.water-cycle.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.14": {
   "src": "media/img/sci.water.water-cycle.L3/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.15": {
   "src": "media/img/sci.water.water-cycle.L3/expl.15.webp",
-  "credit": "NASA/JPL/Space Science Institute, public domain"
+  "credit": "NASA/JPL/Space Science Institute, public domain",
+  "ar": 1.0
  },
  "expl.16": {
   "src": "media/img/sci.water.water-cycle.L3/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.water.water-cycle.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.0,
+   0.2862,
+   1.0,
+   0.7138
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.water.water-cycle.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.water.water-cycle.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.04,
+   0.1425,
+   0.9562,
+   0.8288
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.water.water-cycle.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.903,
+  "crop": [
+   0.115,
+   0.1475,
+   0.77,
+   0.8525
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.water.water-cycle.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.145,
+  "crop": [
+   0.015,
+   0.115,
+   0.97,
+   0.8475
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.water.water-cycle.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.water.water-cycle.L3/expl.8.webp",
-  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "expl.9": {
   "src": "media/img/sci.water.water-cycle.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.water.water-cycle.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.891,
+  "crop": [
+   0.115,
+   0.02,
+   0.865,
+   0.9712
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.water.water-cycle.L3/flow.a2.webp",
-  "credit": "Rosendahl, Public domain, via Wikimedia Commons"
+  "credit": "Rosendahl, Public domain, via Wikimedia Commons",
+  "ar": 1.331
  },
  "flow.a3": {
   "src": "media/img/sci.water.water-cycle.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.964,
+  "crop": [
+   0.115,
+   0.015,
+   0.8712,
+   0.9038
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.water.water-cycle.L3/flow.a4.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "flow.a5": {
   "src": "media/img/sci.water.water-cycle.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.0,
+   0.2862,
+   1.0,
+   0.7138
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.water.water-cycle.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0238,
+   0.225,
+   0.9525,
+   0.76
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.water.water-cycle.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c2": {
   "src": "media/img/sci.water.water-cycle.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.827,
+  "crop": [
+   0.0062,
+   0.0538,
+   0.7288,
+   0.8812
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.water.water-cycle.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.09,
+   0.025,
+   0.8575,
+   0.81
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.water.water-cycle.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e3": {
   "src": "media/img/sci.water.water-cycle.L3/flow.e3.webp",
-  "credit": "Santhosh T, CC BY, via iNaturalist"
+  "credit": "Santhosh T, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.e4": {
   "src": "media/img/sci.water.water-cycle.L3/flow.e4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.81,
+  "crop": [
+   0.0,
+   0.2537,
+   1.0,
+   0.5525
+  ]
  },
  "flow.e5": {
   "src": "media/img/sci.water.water-cycle.L3/flow.e5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.025,
+   0.0075,
+   0.975,
+   0.8225
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.water.water-cycle.L3/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.g2": {
   "src": "media/img/sci.water.water-cycle.L3/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0262,
+   0.105,
+   0.9475,
+   0.8338
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.water.water-cycle.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.735,
+  "crop": [
+   0.2138,
+   0.0925,
+   0.5962,
+   0.8112
+  ]
  },
  "intro": {
   "src": "media/img/sci.water.water-cycle.L3/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.water.water-cycle.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.825
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a3.1.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.a3.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.263,
+  "crop": [
+   0.02,
+   0.07,
+   0.96,
+   0.76
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a5.2.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.a6.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a6.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c2.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c2.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.0838,
+   0.0775,
+   0.9162,
+   0.8162
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0188,
+   0.0225,
+   0.9388,
+   0.835
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0075,
+   0.2025,
+   0.985,
+   0.765
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.05,
+  "crop": [
+   0.0,
+   0.0838,
+   0.9625,
+   0.9162
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.3": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.023,
+  "crop": [
+   0.0162,
+   0.065,
+   0.9462,
+   0.925
+  ]
  },
  "setup.e4.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.3475,
+   1.0,
+   0.5675
+  ]
  },
  "setup.e4.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.758,
+  "crop": [
+   0.0,
+   0.3262,
+   1.0,
+   0.5688
+  ]
  },
  "setup.e4.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e5.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.0,
+   0.14,
+   1.0,
+   0.745
+  ]
  },
  "setup.e5.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.001,
+  "crop": [
+   0.025,
+   0.0275,
+   0.9475,
+   0.9462
+  ]
  },
  "setup.e5.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.0238,
+   0.0638,
+   0.9738,
+   0.8925
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": {
   "src": "media/img/sci.water.water-cycle.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.p1.1": {
   "src": "media/img/sci.water.water-cycle.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "story.0": {
   "src": "media/img/sci.water.water-cycle.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.water.water-cycle.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.water.water-cycle.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.308,
+  "crop": [
+   0.0864,
+   0.0691,
+   0.9136,
+   0.9309
+  ]
  },
  "story.4": {
   "src": "media/img/sci.water.water-cycle.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.water.water-cycle.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.water.water-cycle.L3/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.7": {
   "src": "media/img/sci.water.water-cycle.L3/story.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.water.water-cycle.L3/summary.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.003
  },
  "term.0": {
   "src": "media/img/sci.water.water-cycle.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.944,
+  "crop": [
+   0.16,
+   0.1025,
+   0.8025,
+   0.85
+  ]
  },
  "term.1": {
   "src": "media/img/sci.water.water-cycle.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.water.water-cycle.L3/term.10.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.011
  },
  "term.11": {
   "src": "media/img/sci.water.water-cycle.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0038,
+   0.1488,
+   0.9962,
+   0.7875
+  ]
  },
  "term.12": {
   "src": "media/img/sci.water.water-cycle.L3/term.12.webp",
-  "credit": "Shixart1985, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Shixart1985, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.501
  },
  "term.13": {
   "src": "media/img/sci.water.water-cycle.L3/term.13.webp",
-  "credit": "Sameer Kulkarni, CC BY, via iNaturalist"
+  "credit": "Sameer Kulkarni, CC BY, via iNaturalist",
+  "ar": 1.401
  },
  "term.14": {
   "src": "media/img/sci.water.water-cycle.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.125,
+   0.1362,
+   0.8275,
+   0.7362
+  ]
  },
  "term.15": {
   "src": "media/img/sci.water.water-cycle.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.water.water-cycle.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.17": {
   "src": "media/img/sci.water.water-cycle.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.water.water-cycle.L3/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.19": {
   "src": "media/img/sci.water.water-cycle.L3/term.19.webp",
-  "credit": "Dey.sandip, CC BY 3.0, via Wikimedia Commons"
+  "credit": "Dey.sandip, CC BY 3.0, via Wikimedia Commons",
+  "ar": 1.504
  },
  "term.2": {
   "src": "media/img/sci.water.water-cycle.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.963,
+  "crop": [
+   0.1138,
+   0.115,
+   0.7712,
+   0.8012
+  ]
  },
  "term.20": {
   "src": "media/img/sci.water.water-cycle.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.21": {
   "src": "media/img/sci.water.water-cycle.L3/term.21.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.07
  },
  "term.3": {
   "src": "media/img/sci.water.water-cycle.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.967,
+  "crop": [
+   0.1013,
+   0.0925,
+   0.7962,
+   0.8238
+  ]
  },
  "term.4": {
   "src": "media/img/sci.water.water-cycle.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.water.water-cycle.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.water.water-cycle.L3/term.6.webp",
-  "credit": "Shardayyy Photography, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Shardayyy Photography, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.504
  },
  "term.7": {
   "src": "media/img/sci.water.water-cycle.L3/term.7.webp",
-  "credit": "Sakib8785, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Sakib8785, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.327
  },
  "term.8": {
   "src": "media/img/sci.water.water-cycle.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.003,
+  "crop": [
+   0.0725,
+   0.07,
+   0.84,
+   0.8375
+  ]
  },
  "term.9": {
   "src": "media/img/sci.water.water-cycle.L3/term.9.webp",
-  "credit": "Staffan Enbom from Finland, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Staffan Enbom from Finland, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  }
 }

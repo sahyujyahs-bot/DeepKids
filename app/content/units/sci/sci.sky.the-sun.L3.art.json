@@ -1,302 +1,551 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.the-sun.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.834,
+  "crop": [
+   0.1662,
+   0.0,
+   0.8338,
+   1.0
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.sky.the-sun.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.sky.the-sun.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.452,
+  "crop": [
+   0.0,
+   0.175,
+   0.9438,
+   0.65
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.sky.the-sun.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.sky.the-sun.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.0462,
+   0.0875,
+   0.9088,
+   0.8525
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.sky.the-sun.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.791,
+  "crop": [
+   0.0462,
+   0.0662,
+   0.71,
+   0.8975
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.sky.the-sun.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.7": {
   "src": "media/img/sci.sky.the-sun.L3/expl.7.webp",
-  "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+  "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+  "ar": 1.46
  },
  "expl.8": {
   "src": "media/img/sci.sky.the-sun.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.232,
+  "crop": [
+   0.0088,
+   0.1013,
+   0.9825,
+   0.7975
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.sky.the-sun.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.sky.the-sun.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.sky.the-sun.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.sky.the-sun.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0,
+   0.2575,
+   1.0,
+   0.7425
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.sky.the-sun.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.01,
+   0.0,
+   0.9388,
+   0.9188
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.sky.the-sun.L3/flow.c2.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "flow.e1": {
   "src": "media/img/sci.sky.the-sun.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.sky.the-sun.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0275,
+   0.0,
+   0.9588,
+   0.8238
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.the-sun.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.0462,
+   0.0,
+   0.8988,
+   0.95
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.the-sun.L3/intro.webp",
-  "credit": "NASA/SDO/AIA, public domain"
+  "credit": "NASA/SDO/AIA, public domain",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.sky.the-sun.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.837,
+  "crop": [
+   0.1575,
+   0.1262,
+   0.685,
+   0.8188
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.151,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8688
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.0262,
+   0.0262,
+   0.9475,
+   0.9475
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.0262,
+   0.0262,
+   0.9475,
+   0.9475
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.7875
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0,
+   0.1314,
+   1.0,
+   0.8686
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.86
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.86
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.86
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.the-sun.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.the-sun.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.2": {
   "src": "media/img/sci.sky.the-sun.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "story.0": {
   "src": "media/img/sci.sky.the-sun.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.the-sun.L3/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.sky.the-sun.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.sky.the-sun.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.sky.the-sun.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.sky.the-sun.L3/summary.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.sky.the-sun.L3/term.0.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.356
  },
  "term.1": {
   "src": "media/img/sci.sky.the-sun.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.0547,
+   0.0483,
+   0.883,
+   0.8893
+  ]
  },
  "term.10": {
   "src": "media/img/sci.sky.the-sun.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.047,
+  "crop": [
+   0.0362,
+   0.2238,
+   0.9238,
+   0.4512
+  ]
  },
  "term.11": {
   "src": "media/img/sci.sky.the-sun.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0138,
+   0.2212,
+   0.8288,
+   0.5562
+  ]
  },
  "term.12": {
   "src": "media/img/sci.sky.the-sun.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.088,
+  "crop": [
+   0.0362,
+   0.0,
+   0.9275,
+   0.8525
+  ]
  },
  "term.13": {
   "src": "media/img/sci.sky.the-sun.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.947,
+  "crop": [
+   0.0,
+   0.0888,
+   0.8625,
+   0.9112
+  ]
  },
  "term.14": {
   "src": "media/img/sci.sky.the-sun.L3/term.14.webp",
-  "credit": "Manav Dhamani, CC BY, via iNaturalist"
+  "credit": "Manav Dhamani, CC BY, via iNaturalist",
+  "ar": 0.562
  },
  "term.15": {
   "src": "media/img/sci.sky.the-sun.L3/term.15.webp",
-  "credit": "Siya ul haque, CC BY, via iNaturalist"
+  "credit": "Siya ul haque, CC BY, via iNaturalist",
+  "ar": 1.25
  },
  "term.16": {
   "src": "media/img/sci.sky.the-sun.L3/term.16.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "term.17": {
   "src": "media/img/sci.sky.the-sun.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.996,
+  "crop": [
+   0.0625,
+   0.04,
+   0.875,
+   0.8788
+  ]
  },
  "term.18": {
   "src": "media/img/sci.sky.the-sun.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.899,
+  "crop": [
+   0.07,
+   0.0,
+   0.8988,
+   1.0
+  ]
  },
  "term.2": {
   "src": "media/img/sci.sky.the-sun.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.sky.the-sun.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.015,
+   0.0,
+   0.855,
+   0.8612
+  ]
  },
  "term.4": {
   "src": "media/img/sci.sky.the-sun.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.sky.the-sun.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.sky.the-sun.L3/term.6.webp",
-  "credit": "The original uploader was Mis306 at English Wikibooks., Public domain, via Wikimedia Commons"
+  "credit": "The original uploader was Mis306 at English Wikibooks., Public domain, via Wikimedia Commons",
+  "ar": 1.521,
+  "crop": [
+   0.029,
+   0.1164,
+   0.9516,
+   0.8362
+  ]
  },
  "term.7": {
   "src": "media/img/sci.sky.the-sun.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.66,
+  "crop": [
+   0.0062,
+   0.295,
+   0.9875,
+   0.595
+  ]
  },
  "term.8": {
   "src": "media/img/sci.sky.the-sun.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.94,
+  "crop": [
+   0.11,
+   0.11,
+   0.78,
+   0.83
+  ]
  },
  "term.9": {
   "src": "media/img/sci.sky.the-sun.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

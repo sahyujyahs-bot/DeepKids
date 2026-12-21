@@ -1,322 +1,696 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.593,
+  "crop": [
+   0.0162,
+   0.1098,
+   0.9738,
+   0.8136
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0238,
+   0.1165,
+   0.9575,
+   0.7953
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.449,
+  "crop": [
+   0.0312,
+   0.0749,
+   0.9438,
+   0.8669
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.1088,
+   0.0333,
+   0.7462,
+   0.845
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0438,
+   0.0317,
+   0.9125,
+   0.8967
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/expl.9.webp",
-  "credit": "ComputerHotline, CC BY 2.0, via Flickr"
+  "credit": "ComputerHotline, CC BY 2.0, via Flickr",
+  "ar": 0.664
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8983
+  ]
  },
  "intro": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.0425,
+   1.0,
+   0.8738
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.356,
+  "crop": [
+   0.0,
+   0.2625,
+   1.0,
+   0.7375
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.1,
+  "crop": [
+   0.0275,
+   0.07,
+   0.9188,
+   0.835
+  ]
  },
  "setup.a1.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.0,
+   0.045,
+   1.0,
+   0.805
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0,
+   0.04,
+   1.0,
+   0.7113
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.076,
+  "crop": [
+   0.045,
+   0.045,
+   0.925,
+   0.86
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.0762,
+   0.0425,
+   0.8462,
+   0.8425
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.0288,
+   1.0,
+   0.8462
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.0812,
+   0.0338,
+   0.8562,
+   0.9412
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.0812,
+   0.0338,
+   0.8562,
+   0.9412
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.895
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.0,
+   0.255,
+   1.0,
+   0.745
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.0,
+   0.1162,
+   1.0,
+   0.8838
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.223,
+  "crop": [
+   0.0,
+   0.1825,
+   1.0,
+   0.8175
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.1538,
+   1.0,
+   0.8462
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.0,
+   0.2338,
+   1.0,
+   0.7662
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.1538,
+   1.0,
+   0.8462
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.135,
+   1.0,
+   0.865
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0,
+   0.18,
+   1.0,
+   0.82
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0,
+   0.1248,
+   1.0,
+   0.8752
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.g1.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0812,
+   0.0499,
+   0.8925,
+   0.9384
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.295,
+  "crop": [
+   0.0375,
+   0.0349,
+   0.9275,
+   0.9534
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/spot.0.webp",
-  "credit": "Ankur Panchbudhe, CC BY 2.0, via Flickr"
+  "credit": "Ankur Panchbudhe, CC BY 2.0, via Flickr",
+  "ar": 1.501
  },
  "spot.4": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/spot.4.webp",
-  "credit": "Dhinal Chheda, CC BY 2.0, via Flickr"
+  "credit": "Dhinal Chheda, CC BY 2.0, via Flickr",
+  "ar": 0.907
  },
  "spot.5": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/spot.5.webp",
-  "credit": "Christine und Hagen Graf, CC BY 2.0, via Flickr"
+  "credit": "Christine und Hagen Graf, CC BY 2.0, via Flickr",
+  "ar": 1.501
  },
  "story.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.536,
+  "crop": [
+   0.0,
+   0.1331,
+   1.0,
+   0.8669
+  ]
  },
  "term.0": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.877,
+  "crop": [
+   0.2325,
+   0.1433,
+   0.545,
+   0.8283
+  ]
  },
  "term.17": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.995,
+  "crop": [
+   0.0557,
+   0.2532,
+   0.8273,
+   0.5524
+  ]
  },
  "term.18": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.029,
+  "crop": [
+   0.1662,
+   0.055,
+   0.6688,
+   0.8667
+  ]
  },
  "term.19": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.2588,
+   0.0867,
+   0.6862,
+   0.73
+  ]
  },
  "term.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.958,
+  "crop": [
+   0.0825,
+   0.4033,
+   0.81,
+   0.5517
+  ]
  },
  "term.20": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.853,
+  "crop": [
+   0.1088,
+   0.2783,
+   0.755,
+   0.5433
+  ]
  },
  "term.21": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.27,
+   0.255,
+   0.46,
+   0.4283
+  ]
  },
  "term.3": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.097,
+  "crop": [
+   0.0462,
+   0.0688,
+   0.8875,
+   0.8088
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0375,
+   0.0775,
+   0.9312,
+   0.7262
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.0375,
+   0.0762,
+   0.9312,
+   0.7275
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.042,
+  "crop": [
+   0.0475,
+   0.2633,
+   0.725,
+   0.4733
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.1238,
+   0.065,
+   0.7512,
+   0.7883
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.345,
+   0.0817,
+   0.5775,
+   0.725
+  ]
  }
 }

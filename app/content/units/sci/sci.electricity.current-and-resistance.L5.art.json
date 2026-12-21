@@ -1,314 +1,751 @@
 {
  "expl.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.408,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.8383
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.631,
+  "crop": [
+   0.03,
+   0.0333,
+   0.9275,
+   0.7583
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.567,
+  "crop": [
+   0.0075,
+   0.035,
+   0.985,
+   0.8383
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.459,
+  "crop": [
+   0.0288,
+   0.035,
+   0.9412,
+   0.86
+  ]
+ },
+ "expl.12": {
+  "src": "media/img/sci.electricity.current-and-resistance.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 0.898,
+  "crop": [
+   0.1825,
+   0.0133,
+   0.635,
+   0.9433
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.0288,
+   0.035,
+   0.9412,
+   0.8767
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.563,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.84
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.0333,
+   0.9925,
+   0.84
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.372,
+  "crop": [
+   0.0088,
+   0.0333,
+   0.9212,
+   0.895
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.366,
+  "crop": [
+   0.0088,
+   0.035,
+   0.9238,
+   0.9017
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8875,
+   0.895
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.0325,
+   0.035,
+   0.91,
+   0.8433
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0138,
+   0.0333,
+   0.9162,
+   0.9217
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.623
  },
  "expl.5": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.332,
+  "crop": [
+   0.0538,
+   0.0333,
+   0.8925,
+   0.8933
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.38,
+  "crop": [
+   0.055,
+   0.035,
+   0.89,
+   0.86
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0138,
+   0.0077,
+   0.9325,
+   0.9577
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.22,
+  "crop": [
+   0.0979,
+   0.11,
+   0.81,
+   0.8849
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.1675,
+   0.035,
+   0.665,
+   0.8933
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.095,
+   0.0333,
+   0.81,
+   0.9367
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.095,
+   0.0333,
+   0.81,
+   0.9367
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.994,
+  "crop": [
+   0.1675,
+   0.035,
+   0.665,
+   0.8917
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.994,
+  "crop": [
+   0.1675,
+   0.0333,
+   0.6662,
+   0.8933
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.996,
+  "crop": [
+   0.1675,
+   0.035,
+   0.6662,
+   0.8917
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.994,
+  "crop": [
+   0.1675,
+   0.0333,
+   0.6662,
+   0.8933
+  ]
  },
  "story.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.845
+  ]
  },
  "term.1": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.788,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.66
+  ]
  },
  "term.10": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.1675,
+   0.0333,
+   0.6662,
+   0.7483
+  ]
  },
  "term.11": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.12,
+   0.0333,
+   0.71,
+   0.6617
+  ]
  },
  "term.12": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.503,
+  "crop": [
+   0.3375,
+   0.0333,
+   0.325,
+   0.8617
+  ]
  },
  "term.13": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.0138,
+   0.035,
+   0.9238,
+   0.86
+  ]
  },
  "term.14": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.928,
+  "crop": [
+   0.22,
+   0.035,
+   0.56,
+   0.805
+  ]
  },
  "term.15": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.274,
+  "crop": [
+   0.09,
+   0.0333,
+   0.82,
+   0.8583
+  ]
  },
  "term.16": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.529,
+  "crop": [
+   0.3362,
+   0.035,
+   0.3575,
+   0.9017
+  ]
  },
  "term.17": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.816,
+  "crop": [
+   0.055,
+   0.035,
+   0.89,
+   0.6533
+  ]
  },
  "term.18": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.1675,
+   0.0333,
+   0.6662,
+   0.815
+  ]
  },
  "term.19": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.1675,
+   0.035,
+   0.6975,
+   0.8133
+  ]
  },
  "term.2": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.624,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.7267
+  ]
  },
  "term.20": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.712,
+  "crop": [
+   0.055,
+   0.0333,
+   0.89,
+   0.6933
+  ]
  },
  "term.21": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.555,
+  "crop": [
+   0.055,
+   0.0333,
+   0.89,
+   0.7633
+  ]
  },
  "term.22": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.514,
+  "crop": [
+   0.08,
+   0.0333,
+   0.84,
+   0.74
+  ]
  },
  "term.23": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.1662,
+   0.035,
+   0.6662,
+   0.7967
+  ]
  },
  "term.24": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.79,
+  "crop": [
+   0.255,
+   0.035,
+   0.49,
+   0.8267
+  ]
  },
  "term.25": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.055,
+   0.0333,
+   0.89,
+   0.6883
+  ]
  },
  "term.26": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.27.webp",
-  "credit": "Matthew Henry, Unsplash"
+  "credit": "Matthew Henry, Unsplash",
+  "ar": 1.498
  },
  "term.28": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.763,
+  "crop": [
+   0.245,
+   0.0367,
+   0.51,
+   0.8917
+  ]
  },
  "term.29": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.539,
+  "crop": [
+   0.32,
+   0.035,
+   0.3612,
+   0.8933
+  ]
  },
  "term.3": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.705
+  ]
  },
  "term.30": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.319,
+  "crop": [
+   0.0288,
+   0.0307,
+   0.8964,
+   0.9054
+  ]
  },
  "term.31": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.873,
+  "crop": [
+   0.1612,
+   0.035,
+   0.6025,
+   0.92
+  ]
  },
  "term.33": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.17,
+   0.0333,
+   0.7725,
+   0.7783
+  ]
  },
  "term.35": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667,
+  "crop": [
+   0.015,
+   0.0333,
+   0.9525,
+   0.7617
+  ]
  },
  "term.36": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.477,
+  "crop": [
+   0.0788,
+   0.0333,
+   0.8438,
+   0.7617
+  ]
  },
  "term.37": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.664,
+  "crop": [
+   0.2688,
+   0.0333,
+   0.4625,
+   0.9283
+  ]
  },
  "term.39": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.549,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.7617
+  ]
  },
  "term.4": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.987,
+  "crop": [
+   0.27,
+   0.0333,
+   0.4675,
+   0.6317
+  ]
  },
  "term.5": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.17,
+   0.0333,
+   0.6175,
+   0.705
+  ]
  },
  "term.6": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.17,
+   0.0333,
+   0.6725,
+   0.6617
+  ]
  },
  "term.7": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.888,
+  "crop": [
+   0.2325,
+   0.035,
+   0.535,
+   0.8033
+  ]
  },
  "term.8": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0575,
+   0.035,
+   0.7275,
+   0.7867
+  ]
  },
  "term.9": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.816,
+  "crop": [
+   0.055,
+   0.035,
+   0.89,
+   0.6533
+  ]
  }
 }

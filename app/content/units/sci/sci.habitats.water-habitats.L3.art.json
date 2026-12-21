@@ -1,290 +1,578 @@
 {
  "expl.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.0.webp",
-  "credit": "Vijay Barve, CC0, via iNaturalist"
+  "credit": "Vijay Barve, CC0, via iNaturalist",
+  "ar": 1.331
  },
  "expl.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.0238,
+   0.2075,
+   0.9762,
+   0.6225
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.2.webp",
-  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+  "ar": 1.547
  },
  "expl.3": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.4.webp",
-  "credit": "Haneesh K M, CC0, via iNaturalist"
+  "credit": "Haneesh K M, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "expl.5": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.5.webp",
-  "credit": "Aditya Rao, CC BY, via iNaturalist"
+  "credit": "Aditya Rao, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "expl.6": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.6.webp",
-  "credit": "Luka S. (someplant), CC0, via iNaturalist"
+  "credit": "Luka S. (someplant), CC0, via iNaturalist",
+  "ar": 1.331
  },
  "expl.7": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.01,
+   0.11,
+   0.98,
+   0.78
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.152,
+  "crop": [
+   0.01,
+   0.0738,
+   0.9825,
+   0.8525
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.habitats.water-habitats.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.261,
+  "crop": [
+   0.1013,
+   0.0641,
+   0.8812,
+   0.8734
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.a1.webp",
-  "credit": "Ashwin A, CC BY, via iNaturalist"
+  "credit": "Ashwin A, CC BY, via iNaturalist",
+  "ar": 0.751
  },
  "flow.a2": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.a2.webp",
-  "credit": "Subash Jeyan, CC0, via iNaturalist"
+  "credit": "Subash Jeyan, CC0, via iNaturalist",
+  "ar": 1.495
  },
  "flow.a3": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.843,
+  "crop": [
+   0.2875,
+   0.0712,
+   0.7125,
+   0.845
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377
  },
  "flow.a5": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.a5.webp",
-  "credit": "S.MORE, CC0, via iNaturalist"
+  "credit": "S.MORE, CC0, via iNaturalist",
+  "ar": 0.562
  },
  "flow.c1": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.747,
+  "crop": [
+   0.19,
+   0.06,
+   0.6575,
+   0.88
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0688,
+   0.24,
+   0.8362,
+   0.6938
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.051,
+  "crop": [
+   0.0462,
+   0.3725,
+   0.9075,
+   0.4425
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.e2.webp",
-  "credit": "Patricia Rose, CC BY, via iNaturalist"
+  "credit": "Patricia Rose, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.e3": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.247,
+  "crop": [
+   0.0425,
+   0.15,
+   0.9162,
+   0.735
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.habitats.water-habitats.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.0188,
+   0.0912,
+   0.9625,
+   0.8175
+  ]
  },
  "intro": {
   "src": "media/img/sci.habitats.water-habitats.L3/intro.webp",
-  "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+  "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0,
+   0.2062,
+   1.0,
+   0.7938
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.886,
+  "crop": [
+   0.0812,
+   0.0475,
+   0.8375,
+   0.945
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.962,
+  "crop": [
+   0.0362,
+   0.0,
+   0.9275,
+   0.9638
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.962,
+  "crop": [
+   0.0362,
+   0.0,
+   0.9275,
+   0.9638
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.088,
+  "crop": [
+   0.0,
+   0.0075,
+   0.975,
+   0.8962
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0,
+   0.33,
+   1.0,
+   0.67
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.138,
+  "crop": [
+   0.0,
+   0.1212,
+   1.0,
+   0.8788
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.408,
+  "crop": [
+   0.0,
+   0.29,
+   1.0,
+   0.71
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.59,
+  "crop": [
+   0.0,
+   0.3713,
+   1.0,
+   0.6288
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0,
+   0.3762,
+   1.0,
+   0.6238
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.693,
+  "crop": [
+   0.0188,
+   0.17,
+   0.925,
+   0.5462
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.36,
+  "crop": [
+   0.0188,
+   0.0712,
+   0.9625,
+   0.7075
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.969,
+  "crop": [
+   0.0,
+   0.1838,
+   0.6612,
+   0.6825
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.06,
+  "crop": [
+   0.0188,
+   0.51,
+   0.9812,
+   0.4762
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0,
+   0.3362,
+   1.0,
+   0.6637
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.045,
+   0.0464,
+   0.91,
+   0.9071
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.045,
+   0.0464,
+   0.91,
+   0.9536
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.g2.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.1214,
+   1.0,
+   0.8786
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0088,
+   0.1038,
+   0.9762,
+   0.7762
+  ]
  },
  "story.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.habitats.water-habitats.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.habitats.water-habitats.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.habitats.water-habitats.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.habitats.water-habitats.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.habitats.water-habitats.L3/summary.webp",
-  "credit": "sunnyjosef, CC BY, via iNaturalist"
+  "credit": "sunnyjosef, CC BY, via iNaturalist",
+  "ar": 0.667
  },
  "term.0": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.0375,
+   0.235,
+   0.925,
+   0.6812
+  ]
  },
  "term.1": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.1.webp",
-  "credit": "Hopeland, CC BY, via iNaturalist"
+  "credit": "Hopeland, CC BY, via iNaturalist",
+  "ar": 1.17
  },
  "term.10": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.11": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.11.webp",
-  "credit": "Vijay Barve, CC0, via iNaturalist"
+  "credit": "Vijay Barve, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "term.12": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.977,
+  "crop": [
+   0.12,
+   0.12,
+   0.7925,
+   0.8112
+  ]
  },
  "term.13": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.409,
+  "crop": [
+   0.0,
+   0.23,
+   0.9812,
+   0.6962
+  ]
  },
  "term.14": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.14.webp",
-  "credit": "Utain Pummarin, CC BY, via iNaturalist"
+  "credit": "Utain Pummarin, CC BY, via iNaturalist",
+  "ar": 1.495
  },
  "term.2": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.0188,
+   0.0375,
+   0.9625,
+   0.8875
+  ]
  },
  "term.4": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.726,
+  "crop": [
+   0.075,
+   0.27,
+   0.9062,
+   0.525
+  ]
  },
  "term.6": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.06,
+   0.1388,
+   0.9312,
+   0.7962
+  ]
  },
  "term.7": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.7.webp",
-  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+  "ar": 1.401
  },
  "term.8": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.8.webp",
-  "credit": "Kathy Richardson, CC BY, via iNaturalist"
+  "credit": "Kathy Richardson, CC BY, via iNaturalist",
+  "ar": 1.227
  },
  "term.9": {
   "src": "media/img/sci.habitats.water-habitats.L3/term.9.webp",
-  "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+  "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+  "ar": 1.331
  }
 }

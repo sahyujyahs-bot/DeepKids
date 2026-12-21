@@ -1,354 +1,634 @@
 {
  "expl.0": {
   "src": "media/img/sci.body.organs-inside.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.186
  },
  "expl.1": {
   "src": "media/img/sci.body.organs-inside.L5/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.10": {
   "src": "media/img/sci.body.organs-inside.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.14,
+   0.0333,
+   0.695,
+   0.9033
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.body.organs-inside.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.043,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.735,
+   0.94
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.body.organs-inside.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.62,
+  "crop": [
+   0.0,
+   0.0333,
+   0.98,
+   0.8067
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.body.organs-inside.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.0088,
+   0.0175,
+   0.9,
+   0.9825
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.body.organs-inside.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "expl.4": {
   "src": "media/img/sci.body.organs-inside.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "expl.5": {
   "src": "media/img/sci.body.organs-inside.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "expl.6": {
   "src": "media/img/sci.body.organs-inside.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.739
  },
  "expl.7": {
   "src": "media/img/sci.body.organs-inside.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.449,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9675,
+   0.89
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.body.organs-inside.L5/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.066,
+  "crop": [
+   0.1996,
+   0.0,
+   0.8004,
+   1.0
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.body.organs-inside.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.body.organs-inside.L5/flow.a1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a2": {
   "src": "media/img/sci.body.organs-inside.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.body.organs-inside.L5/flow.a3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.c1": {
   "src": "media/img/sci.body.organs-inside.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.body.organs-inside.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.organs-inside.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e3": {
   "src": "media/img/sci.body.organs-inside.L5/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.organs-inside.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.body.organs-inside.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.body.organs-inside.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.912,
+  "crop": [
+   0.0838,
+   0.025,
+   0.8888,
+   0.975
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.874,
+  "crop": [
+   0.0925,
+   0.0262,
+   0.8512,
+   0.9738
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.839,
+  "crop": [
+   0.0862,
+   0.0275,
+   0.8162,
+   0.9725
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.834,
+  "crop": [
+   0.1212,
+   0.0275,
+   0.7925,
+   0.95
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.8,
+  "crop": [
+   0.0925,
+   0.025,
+   0.7488,
+   0.9362
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.795,
+  "crop": [
+   0.0925,
+   0.0262,
+   0.7488,
+   0.9412
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.c1.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.3": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e3.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e3.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.g1.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.7125
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.body.organs-inside.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.1988,
+   0.0105,
+   0.8012,
+   0.944
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.body.organs-inside.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0462,
+   0.007,
+   0.9438,
+   0.9475
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.body.organs-inside.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.1013,
+   0.0088,
+   0.8575,
+   0.9912
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.body.organs-inside.L5/spot.3.webp",
-  "credit": "MIKI Yoshihito, CC BY 2.0, via Flickr"
+  "credit": "MIKI Yoshihito, CC BY 2.0, via Flickr",
+  "ar": 1.778
  },
  "story.0": {
   "src": "media/img/sci.body.organs-inside.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.body.organs-inside.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.body.organs-inside.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.body.organs-inside.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.body.organs-inside.L5/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.body.organs-inside.L5/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.7": {
   "src": "media/img/sci.body.organs-inside.L5/story.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.body.organs-inside.L5/summary.webp",
-  "credit": "Mikael Häggström.\nWhen using this image in external works… · Public domain · Wikimedia Commons"
+  "credit": "Mikael Häggström.\nWhen using this image in external works… · Public domain · Wikimedia Commons",
+  "ar": 1.125
  },
  "term.0": {
   "src": "media/img/sci.body.organs-inside.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.045,
+   0.07,
+   0.9125,
+   0.8625
+  ]
  },
  "term.1": {
   "src": "media/img/sci.body.organs-inside.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.0312,
+   0.1225,
+   0.9512,
+   0.8212
+  ]
  },
  "term.10": {
   "src": "media/img/sci.body.organs-inside.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.923,
+  "crop": [
+   0.0175,
+   0.0262,
+   0.8988,
+   0.9738
+  ]
  },
  "term.11": {
   "src": "media/img/sci.body.organs-inside.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.901,
+  "crop": [
+   0.0388,
+   0.055,
+   0.8512,
+   0.945
+  ]
  },
  "term.12": {
   "src": "media/img/sci.body.organs-inside.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.926,
+  "crop": [
+   0.04,
+   0.0338,
+   0.8438,
+   0.9112
+  ]
  },
  "term.13": {
   "src": "media/img/sci.body.organs-inside.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.916,
+  "crop": [
+   0.0475,
+   0.0325,
+   0.8362,
+   0.9125
+  ]
  },
  "term.14": {
   "src": "media/img/sci.body.organs-inside.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.98,
+  "crop": [
+   0.0262,
+   0.03,
+   0.9088,
+   0.9275
+  ]
  },
  "term.15": {
   "src": "media/img/sci.body.organs-inside.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.82
+  ]
  },
  "term.16": {
   "src": "media/img/sci.body.organs-inside.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.0125,
+   0.0825,
+   0.9525,
+   0.9175
+  ]
  },
  "term.17": {
   "src": "media/img/sci.body.organs-inside.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.body.organs-inside.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.19": {
   "src": "media/img/sci.body.organs-inside.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.411,
+  "crop": [
+   0.03,
+   0.1262,
+   0.97,
+   0.6875
+  ]
  },
  "term.2": {
   "src": "media/img/sci.body.organs-inside.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.20": {
   "src": "media/img/sci.body.organs-inside.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.21": {
   "src": "media/img/sci.body.organs-inside.L5/term.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.body.organs-inside.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.0,
+   0.0875,
+   0.9638,
+   0.8538
+  ]
  },
  "term.4": {
   "src": "media/img/sci.body.organs-inside.L5/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.body.organs-inside.L5/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.body.organs-inside.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.body.organs-inside.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0162,
+   0.0025,
+   0.9775,
+   0.855
+  ]
  },
  "term.8": {
   "src": "media/img/sci.body.organs-inside.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.71,
+  "crop": [
+   0.1662,
+   0.0362,
+   0.6675,
+   0.94
+  ]
  },
  "term.9": {
   "src": "media/img/sci.body.organs-inside.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0,
+   0.1625,
+   1.0,
+   0.67
+  ]
  }
 }

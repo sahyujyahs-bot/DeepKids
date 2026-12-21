@@ -1,242 +1,494 @@
 {
  "expl.0": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.795,
+  "crop": [
+   0.2162,
+   0.0333,
+   0.5688,
+   0.9533
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.7212,
+   0.9533
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.11": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.438,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.8667
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.0612,
+   0.0333,
+   0.7862,
+   0.8967
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.116,
+  "crop": [
+   0.1281,
+   0.0192,
+   0.8,
+   0.9559
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.997,
+  "crop": [
+   0.1412,
+   0.035,
+   0.7175,
+   0.96
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 0.806,
+  "crop": [
+   0.1916,
+   0.0422,
+   0.5793,
+   0.9578
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.549,
+  "crop": [
+   0.0,
+   0.0653,
+   1.0,
+   0.8599
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.evolution.inheritance.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.4,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.7825,
+   0.745
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.0612,
+   0.035,
+   0.8938,
+   0.7967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1488,
+   0.0333,
+   0.695,
+   0.7983
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0788,
+   0.0333,
+   0.8325,
+   0.9517
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.evolution.inheritance.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.617,
+  "crop": [
+   0.0338,
+   0.0333,
+   0.93,
+   0.7667
+  ]
  },
  "intro": {
   "src": "media/img/sci.evolution.inheritance.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.evolution.inheritance.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.4": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.87,
+   0.9467
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.949,
+  "crop": [
+   0.0675,
+   0.0333,
+   0.6738,
+   0.9467
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.045,
+   0.0333,
+   0.91,
+   0.9533
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0325,
+   0.12,
+   0.935,
+   0.8467
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.848,
+  "crop": [
+   0.2075,
+   0.035,
+   0.585,
+   0.92
+  ]
  },
  "setup.e2.4": {
   "src": "media/img/sci.evolution.inheritance.L5/setup.e2.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.evolution.inheritance.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.evolution.inheritance.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.evolution.inheritance.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.evolution.inheritance.L5/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.evolution.inheritance.L5/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.evolution.inheritance.L5/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.7": {
   "src": "media/img/sci.evolution.inheritance.L5/story.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.evolution.inheritance.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.evolution.inheritance.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9225,
+   0.9533
+  ]
  },
  "term.1": {
   "src": "media/img/sci.evolution.inheritance.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.1325,
+   0.035,
+   0.735,
+   0.9517
+  ]
  },
  "term.10": {
   "src": "media/img/sci.evolution.inheritance.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.evolution.inheritance.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.07,
+   0.0333,
+   0.8,
+   0.9533
+  ]
  },
  "term.12": {
   "src": "media/img/sci.evolution.inheritance.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.974,
+  "crop": [
+   0.0575,
+   0.035,
+   0.695,
+   0.9517
+  ]
  },
  "term.13": {
   "src": "media/img/sci.evolution.inheritance.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.841,
+  "crop": [
+   0.1988,
+   0.0333,
+   0.6012,
+   0.9533
+  ]
  },
  "term.14": {
   "src": "media/img/sci.evolution.inheritance.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.191,
+  "crop": [
+   0.045,
+   0.0333,
+   0.77,
+   0.8617
+  ]
  },
  "term.15": {
   "src": "media/img/sci.evolution.inheritance.L5/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.evolution.inheritance.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.evolution.inheritance.L5/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.18": {
   "src": "media/img/sci.evolution.inheritance.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.456,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9225,
+   0.845
+  ]
  },
  "term.2": {
   "src": "media/img/sci.evolution.inheritance.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.0575,
+   0.035,
+   0.91,
+   0.9517
+  ]
  },
  "term.3": {
   "src": "media/img/sci.evolution.inheritance.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.087,
+  "crop": [
+   0.0362,
+   0.0333,
+   0.7775,
+   0.9533
+  ]
  },
  "term.4": {
   "src": "media/img/sci.evolution.inheritance.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.976,
+  "crop": [
+   0.0812,
+   0.0333,
+   0.6975,
+   0.9533
+  ]
  },
  "term.5": {
   "src": "media/img/sci.evolution.inheritance.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.0838,
+   0.0333,
+   0.8412,
+   0.9533
+  ]
  },
  "term.6": {
   "src": "media/img/sci.evolution.inheritance.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.718,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.745
+  ]
  },
  "term.7": {
   "src": "media/img/sci.evolution.inheritance.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.8125,
+   0.9467
+  ]
  },
  "term.8": {
   "src": "media/img/sci.evolution.inheritance.L5/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.evolution.inheritance.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.203,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.86,
+   0.9533
+  ]
  }
 }

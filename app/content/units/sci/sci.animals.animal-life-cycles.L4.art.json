@@ -1,278 +1,575 @@
 {
  "expl.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.647,
+  "crop": [
+   0.0,
+   0.0787,
+   1.0,
+   0.81
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.11": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.518,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.8783
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0362,
+   0.0367,
+   0.9025,
+   0.8667
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.649,
+  "crop": [
+   0.0,
+   0.0333,
+   0.9975,
+   0.8067
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.693,
+  "crop": [
+   0.0,
+   0.1344,
+   1.0,
+   0.7869
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.795,
+  "crop": [
+   0.2138,
+   0.0333,
+   0.5638,
+   0.945
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0538,
+   0.035,
+   0.8775,
+   0.965
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.89
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.381,
+  "crop": [
+   0.02,
+   0.035,
+   0.96,
+   0.9267
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0788,
+   0.06,
+   0.9212,
+   0.8988
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.0375,
+   0.0375,
+   0.9325,
+   0.94
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.346,
+  "crop": [
+   0.185,
+   0.2388,
+   0.7688,
+   0.5712
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.196,
+  "crop": [
+   0.0,
+   0.1638,
+   1.0,
+   0.8362
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.395,
+  "crop": [
+   0.0375,
+   0.325,
+   0.9275,
+   0.665
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.67,
+  "crop": [
+   0.0,
+   0.2775,
+   1.0,
+   0.5988
+  ]
  },
  "intro": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.0333,
+   1.0,
+   0.895
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a1.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a2.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a2.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a3.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a3.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a4.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.a4.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.06,
+   0.0,
+   0.8188,
+   1.0
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.835,
+  "crop": [
+   0.0,
+   0.2745,
+   1.0,
+   0.7255
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.589,
+  "crop": [
+   0.0175,
+   0.1215,
+   0.9812,
+   0.822
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0188,
+   0.2212,
+   0.9688,
+   0.7438
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.014,
+  "crop": [
+   0.0825,
+   0.0925,
+   0.84,
+   0.8288
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.936,
+  "crop": [
+   0.185,
+   0.0962,
+   0.765,
+   0.8175
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.11,
+  "crop": [
+   0.0738,
+   0.12,
+   0.8588,
+   0.7738
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.e1.4.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0612,
+   0.1015,
+   0.8862,
+   0.7138
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.728,
+  "crop": [
+   0.0612,
+   0.1764,
+   0.8988,
+   0.6922
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.503,
+  "crop": [
+   0.0612,
+   0.1048,
+   0.9338,
+   0.827
+  ]
  },
  "story.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0325,
+   0.0267,
+   0.935,
+   0.9467
+  ]
  },
  "story.4": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/summary.webp",
-  "credit": "Clinton & Charles Robertson from Del Rio, Texas & College… · CC BY 2.0 · Wikimedia Commons"
+  "credit": "Clinton & Charles Robertson from Del Rio, Texas & College… · CC BY 2.0 · Wikimedia Commons",
+  "ar": 0.856
  },
  "term.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.1912,
+   0.0333,
+   0.77,
+   0.8867
+  ]
  },
  "term.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0275,
+   0.1788,
+   0.9725,
+   0.765
+  ]
  },
  "term.13": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.035,
+   0.9975,
+   0.755
+  ]
  },
  "term.15": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.525,
+  "crop": [
+   0.0,
+   0.0639,
+   0.9539,
+   0.8338
+  ]
  },
  "term.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.26,
+  "crop": [
+   0.0,
+   0.3438,
+   1.0,
+   0.4425
+  ]
  },
  "term.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.388,
+  "crop": [
+   0.0,
+   0.385,
+   1.0,
+   0.4188
+  ]
  },
  "term.4": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.573,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.885,
+   0.75
+  ]
  },
  "term.5": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0788,
+   0.0317,
+   0.705,
+   0.8317
+  ]
  },
  "term.6": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.1586,
+   1.0,
+   0.8414
+  ]
  },
  "term.8": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.0,
+   0.0333,
+   0.9975,
+   0.8717
+  ]
  },
  "term.9": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.9.webp",
-  "credit": "Donald Hobern, CC BY, via iNaturalist"
+  "credit": "Donald Hobern, CC BY, via iNaturalist",
+  "ar": 1.333
  }
 }

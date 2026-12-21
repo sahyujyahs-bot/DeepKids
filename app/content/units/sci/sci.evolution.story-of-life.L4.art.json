@@ -1,318 +1,709 @@
 {
  "expl.0": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.41,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9288,
+   0.8783
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.10": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.766,
+  "crop": [
+   0.0,
+   0.19,
+   1.0,
+   0.7543
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.699,
+  "crop": [
+   0.0,
+   0.1843,
+   1.0,
+   0.785
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.605,
+  "crop": [
+   0.0362,
+   0.07,
+   0.9288,
+   0.926
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.18": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0938,
+   0.035,
+   0.8812,
+   0.9433
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.20": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.21": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.252,
+  "crop": [
+   0.055,
+   0.0333,
+   0.9075,
+   0.9667
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.12,
+   0.0317,
+   0.7638,
+   0.89
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.1013,
+   0.0333,
+   0.8662,
+   0.8467
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.594,
+  "crop": [
+   0.0388,
+   0.018,
+   0.9188,
+   0.922
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.evolution.story-of-life.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.315,
+  "crop": [
+   0.025,
+   0.326,
+   0.975,
+   0.674
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.evolution.story-of-life.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.evolution.story-of-life.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.evolution.story-of-life.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.evolution.story-of-life.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.evolution.story-of-life.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.evolution.story-of-life.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "intro": {
   "src": "media/img/sci.evolution.story-of-life.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.evolution.story-of-life.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.417,
+  "crop": [
+   0.0,
+   0.0,
+   0.9463,
+   0.89
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.story-of-life.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.412,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.9038,
+   0.8533
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.evolution.story-of-life.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.evolution.story-of-life.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.evolution.story-of-life.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.evolution.story-of-life.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.evolution.story-of-life.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.evolution.story-of-life.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.452,
+  "crop": [
+   0.0075,
+   0.0317,
+   0.9762,
+   0.8967
+  ]
  },
  "term.0": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.914,
+  "crop": [
+   0.2112,
+   0.0333,
+   0.6538,
+   0.9533
+  ]
  },
  "term.1": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0475,
+   0.0333,
+   0.8775,
+   0.795
+  ]
  },
  "term.10": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.15,
+   0.0333,
+   0.7,
+   0.7617
+  ]
  },
  "term.11": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.872,
+  "crop": [
+   0.21,
+   0.0333,
+   0.585,
+   0.895
+  ]
  },
  "term.12": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.447,
+  "crop": [
+   0.055,
+   0.0333,
+   0.89,
+   0.82
+  ]
  },
  "term.13": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.639,
+  "crop": [
+   0.2962,
+   0.0333,
+   0.405,
+   0.845
+  ]
  },
  "term.14": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.935,
+  "crop": [
+   0.2212,
+   0.0333,
+   0.6688,
+   0.9533
+  ]
  },
  "term.15": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.598,
+  "crop": [
+   0.2925,
+   0.0333,
+   0.4162,
+   0.9283
+  ]
  },
  "term.16": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9338,
+   0.7783
+  ]
  },
  "term.20": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.073,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7488,
+   0.93
+  ]
  },
  "term.21": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8688,
+   0.795
+  ]
  },
  "term.23": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.859,
+  "crop": [
+   0.195,
+   0.0333,
+   0.61,
+   0.9467
+  ]
  },
  "term.24": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.17,
+   0.0333,
+   0.66,
+   0.8867
+  ]
  },
  "term.25": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.787,
+  "crop": [
+   0.2275,
+   0.0333,
+   0.5575,
+   0.945
+  ]
  },
  "term.27": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.559,
+  "crop": [
+   0.045,
+   0.0333,
+   0.91,
+   0.7783
+  ]
  },
  "term.28": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.021,
+  "crop": [
+   0.2025,
+   0.0333,
+   0.5975,
+   0.78
+  ]
  },
  "term.30": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.095,
+   0.0333,
+   0.7862,
+   0.855
+  ]
  },
  "term.31": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.829,
+  "crop": [
+   0.2037,
+   0.0333,
+   0.5925,
+   0.9533
+  ]
  },
  "term.32": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.778,
+  "crop": [
+   0.295,
+   0.0333,
+   0.5225,
+   0.895
+  ]
  },
  "term.33": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.691,
+  "crop": [
+   0.2888,
+   0.0333,
+   0.4812,
+   0.9283
+  ]
  },
  "term.34": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.929,
+  "crop": [
+   0.2725,
+   0.035,
+   0.6538,
+   0.9383
+  ]
  },
  "term.35": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.99,
+  "crop": [
+   0.1,
+   0.0333,
+   0.7075,
+   0.9533
+  ]
  },
  "term.36": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8862,
+   0.9367
+  ]
  },
  "term.37": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.9017
+  ]
  },
  "term.38": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.39": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.11,
+   0.0333,
+   0.74,
+   0.9467
+  ]
  },
  "term.4": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.942,
+  "crop": [
+   0.2262,
+   0.0333,
+   0.5512,
+   0.78
+  ]
  },
  "term.40": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.41": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0412,
+   0.0333,
+   0.9175,
+   0.9283
+  ]
  },
  "term.42": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.225,
+  "crop": [
+   0.0,
+   0.0128,
+   0.9079,
+   0.9872
+  ]
  },
  "term.5": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.425,
+  "crop": [
+   0.045,
+   0.035,
+   0.955,
+   0.8933
+  ]
  },
  "term.6": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.241,
+  "crop": [
+   0.0688,
+   0.035,
+   0.8625,
+   0.9267
+  ]
  },
  "term.7": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.548,
+  "crop": [
+   0.0362,
+   0.035,
+   0.855,
+   0.7367
+  ]
  },
  "term.8": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.1312,
+   0.0333,
+   0.8238,
+   0.845
+  ]
  },
  "term.9": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.0925,
+   0.035,
+   0.8125,
+   0.7267
+  ]
  }
 }

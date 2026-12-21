@@ -1,274 +1,582 @@
 {
  "expl.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.456,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.6862,
+   0.6283
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.224,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.805,
+   0.8767
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.895
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.055,
+   0.035,
+   0.88,
+   0.92
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.361,
+  "crop": [
+   0.0512,
+   0.0333,
+   0.8912,
+   0.8733
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.energy.energy-around-us.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.633,
+  "crop": [
+   0.0,
+   0.3875,
+   1.0,
+   0.6125
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.0,
+   0.2188,
+   1.0,
+   0.7812
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0,
+   0.2775,
+   1.0,
+   0.7225
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.p1": {
   "src": "media/img/sci.energy.energy-around-us.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.015,
+  "crop": [
+   0.105,
+   0.0975,
+   0.83,
+   0.8175
+  ]
  },
  "intro": {
   "src": "media/img/sci.energy.energy-around-us.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.489,
+  "crop": [
+   0.0058,
+   0.11,
+   0.9942,
+   0.89
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.335,
+   1.0,
+   0.665
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0,
+   0.1788,
+   1.0,
+   0.8212
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0,
+   0.22,
+   1.0,
+   0.78
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.594,
+  "crop": [
+   0.0,
+   0.3725,
+   1.0,
+   0.6275
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.597,
+  "crop": [
+   0.0,
+   0.0283,
+   1.0,
+   0.8336
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0,
+   0.0549,
+   1.0,
+   0.7953
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0,
+   0.2988,
+   1.0,
+   0.7012
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.005,
+  "crop": [
+   0.105,
+   0.1312,
+   0.7812,
+   0.7775
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.0875,
+   0.1062,
+   0.8238,
+   0.7425
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.7,
+  "crop": [
+   0.2488,
+   0.1188,
+   0.5475,
+   0.7825
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.3": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.225,
+  "crop": [
+   0.0838,
+   0.145,
+   0.87,
+   0.71
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.677,
+  "crop": [
+   0.0,
+   0.2047,
+   1.0,
+   0.7937
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.332,
+  "crop": [
+   0.0412,
+   0.0416,
+   0.9175,
+   0.9168
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.1814,
+   1.0,
+   0.8186
+  ]
  },
  "story.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.energy.energy-around-us.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.energy.energy-around-us.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.energy.energy-around-us.L4/summary.webp",
-  "credit": "Dirk Jansen · CC BY 2.0 · Wikimedia Commons"
+  "credit": "Dirk Jansen · CC BY 2.0 · Wikimedia Commons",
+  "ar": 1.502
  },
  "term.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.7212
+  ]
  },
  "term.1": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.456,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.6862,
+   0.6283
+  ]
  },
  "term.10": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.1812,
+   0.0333,
+   0.7113,
+   0.7533
+  ]
  },
  "term.11": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.898,
+  "crop": [
+   0.1238,
+   0.0333,
+   0.625,
+   0.9283
+  ]
  },
  "term.12": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.055,
+   0.0333,
+   0.88,
+   0.9217
+  ]
  },
  "term.13": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.0475,
+   0.035,
+   0.9262,
+   0.96
+  ]
  },
  "term.2": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.1202,
+   1.0,
+   0.8798
+  ]
  },
  "term.3": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.893,
+  "crop": [
+   0.2075,
+   0.0333,
+   0.585,
+   0.8733
+  ]
  },
  "term.4": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.011,
+  "crop": [
+   0.16,
+   0.0333,
+   0.6662,
+   0.8783
+  ]
  },
  "term.5": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "term.6": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.1938,
+   0.0333,
+   0.6488,
+   0.8967
+  ]
  },
  "term.7": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.739,
+  "crop": [
+   0.0,
+   0.035,
+   0.9675,
+   0.7417
+  ]
  },
  "term.8": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.energy.energy-around-us.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.1325,
+   0.035,
+   0.735,
+   0.8767
+  ]
  }
 }

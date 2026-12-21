@@ -1,386 +1,914 @@
 {
  "expl.0": {
   "src": "media/img/sci.light.light-tricks.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.7975,
+   0.9133
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.light.light-tricks.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.438,
+  "crop": [
+   0.0075,
+   0.0433,
+   0.985,
+   0.9133
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.light.light-tricks.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0325,
+   0.0933,
+   0.8175,
+   0.8433
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.light.light-tricks.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.922,
+  "crop": [
+   0.16,
+   0.1233,
+   0.5738,
+   0.83
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.light.light-tricks.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.856,
+  "crop": [
+   0.0425,
+   0.0767,
+   0.9,
+   0.6467
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.light.light-tricks.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.161,
+  "crop": [
+   0.02,
+   0.1933,
+   0.9725,
+   0.6
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.light.light-tricks.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.586,
+  "crop": [
+   0.0325,
+   0.3333,
+   0.905,
+   0.4667
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.light.light-tricks.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.53,
+  "crop": [
+   0.0575,
+   0.0167,
+   0.7725,
+   0.6733
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.light.light-tricks.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.514,
+  "crop": [
+   0.07,
+   0.1433,
+   0.81,
+   0.7133
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.light.light-tricks.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.07,
+   0.0333,
+   0.86,
+   0.79
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.light.light-tricks.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1938,
+   0.0917,
+   0.6125,
+   0.8167
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.light.light-tricks.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.2075,
+   0.0433,
+   0.7788,
+   0.9133
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.light.light-tricks.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.838,
+  "crop": [
+   0.055,
+   0.1233,
+   0.855,
+   0.4017
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.light.light-tricks.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.276,
+  "crop": [
+   0.045,
+   0.0767,
+   0.81,
+   0.8467
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.light.light-tricks.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.577,
+  "crop": [
+   0.0575,
+   0.075,
+   0.885,
+   0.7483
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.light.light-tricks.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.05,
+   0.3133,
+   0.8025,
+   0.6867
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.light.light-tricks.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.628,
+  "crop": [
+   0.1825,
+   0.075,
+   0.635,
+   0.52
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.light.light-tricks.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.1062,
+   0.1433,
+   0.8362,
+   0.8567
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.light.light-tricks.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.68,
+  "crop": [
+   0.0788,
+   0.1433,
+   0.8988,
+   0.7133
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.light.light-tricks.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.463,
+  "crop": [
+   0.07,
+   0.0767,
+   0.9288,
+   0.8467
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.light.light-tricks.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.446,
+  "crop": [
+   0.0575,
+   0.1267,
+   0.7375,
+   0.68
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.light.light-tricks.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.light.light-tricks.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.light.light-tricks.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.837,
+  "crop": [
+   0.0975,
+   0.1567,
+   0.9,
+   0.6533
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.light.light-tricks.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.g1": {
   "src": "media/img/sci.light.light-tricks.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.17,
+   0.1767,
+   0.66,
+   0.5467
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.light.light-tricks.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.light.light-tricks.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.1075,
+   0.0767,
+   0.785,
+   0.8467
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.light.light-tricks.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1938,
+   0.0917,
+   0.6125,
+   0.8167
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.57,
+  "crop": [
+   0.1275,
+   0.1433,
+   0.84,
+   0.7133
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.463,
+  "crop": [
+   0.07,
+   0.0767,
+   0.9288,
+   0.8467
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.07,
+   0.0767,
+   0.8975,
+   0.8467
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.1825,
+   0.0933,
+   0.7525,
+   0.8417
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.8467
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.562,
+  "crop": [
+   0.3075,
+   0.0433,
+   0.385,
+   0.9133
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.0575,
+   0.0,
+   0.8975,
+   0.9962
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.055,
+   0.0,
+   0.8888,
+   0.9919
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.139,
+  "crop": [
+   0.0,
+   0.3767,
+   1.0,
+   0.6233
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.083,
+  "crop": [
+   0.0,
+   0.36,
+   1.0,
+   0.64
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.light.light-tricks.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.083,
+  "crop": [
+   0.0,
+   0.36,
+   1.0,
+   0.64
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.light.light-tricks.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.light.light-tricks.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.8467
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.light.light-tricks.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.light.light-tricks.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.171,
+  "crop": [
+   0.0575,
+   0.31,
+   0.89,
+   0.5467
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.light.light-tricks.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.light.light-tricks.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.light.light-tricks.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.light.light-tricks.L5/spot.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.095,
+   0.0933,
+   0.81,
+   0.83
+  ]
  },
  "story.0": {
   "src": "media/img/sci.light.light-tricks.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.light.light-tricks.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.225,
+   0.1333,
+   0.55,
+   0.7333
+  ]
  },
  "story.3": {
   "src": "media/img/sci.light.light-tricks.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.7512,
+   0.9233
+  ]
  },
  "summary": {
   "src": "media/img/sci.light.light-tricks.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.97,
+  "crop": [
+   0.1862,
+   0.2483,
+   0.7438,
+   0.5033
+  ]
  },
  "term.0": {
   "src": "media/img/sci.light.light-tricks.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.095,
+   0.1767,
+   0.6975,
+   0.7467
+  ]
  },
  "term.1": {
   "src": "media/img/sci.light.light-tricks.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.104,
+  "crop": [
+   0.055,
+   0.1617,
+   0.8888,
+   0.5633
+  ]
  },
  "term.10": {
   "src": "media/img/sci.light.light-tricks.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.light.light-tricks.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.441,
+  "crop": [
+   0.0575,
+   0.41,
+   0.885,
+   0.4833
+  ]
  },
  "term.12": {
   "src": "media/img/sci.light.light-tricks.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2112,
+   0.115,
+   0.5775,
+   0.77
+  ]
  },
  "term.13": {
   "src": "media/img/sci.light.light-tricks.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.1275,
+   0.1167,
+   0.815,
+   0.8833
+  ]
  },
  "term.14": {
   "src": "media/img/sci.light.light-tricks.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.33,
+  "crop": [
+   0.0112,
+   0.07,
+   0.9275,
+   0.93
+  ]
  },
  "term.15": {
   "src": "media/img/sci.light.light-tricks.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.074,
+  "crop": [
+   0.17,
+   0.2767,
+   0.7725,
+   0.4967
+  ]
  },
  "term.16": {
   "src": "media/img/sci.light.light-tricks.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.145,
+   0.1433,
+   0.76,
+   0.755
+  ]
  },
  "term.17": {
   "src": "media/img/sci.light.light-tricks.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.22,
+   0.26,
+   0.5225,
+   0.48
+  ]
  },
  "term.18": {
   "src": "media/img/sci.light.light-tricks.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.543,
+  "crop": [
+   0.145,
+   0.1933,
+   0.71,
+   0.6133
+  ]
  },
  "term.19": {
   "src": "media/img/sci.light.light-tricks.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1825,
+   0.0767,
+   0.635,
+   0.8467
+  ]
  },
  "term.2": {
   "src": "media/img/sci.light.light-tricks.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.058,
+  "crop": [
+   0.055,
+   0.2733,
+   0.8875,
+   0.575
+  ]
  },
  "term.20": {
   "src": "media/img/sci.light.light-tricks.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.061,
+  "crop": [
+   0.11,
+   0.0717,
+   0.655,
+   0.8233
+  ]
  },
  "term.21": {
   "src": "media/img/sci.light.light-tricks.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.8467
+  ]
  },
  "term.22": {
   "src": "media/img/sci.light.light-tricks.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.516,
+  "crop": [
+   0.1312,
+   0.1433,
+   0.8112,
+   0.7133
+  ]
  },
  "term.23": {
   "src": "media/img/sci.light.light-tricks.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.855,
+  "crop": [
+   0.3525,
+   0.2783,
+   0.295,
+   0.46
+  ]
  },
  "term.24": {
   "src": "media/img/sci.light.light-tricks.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.982,
+  "crop": [
+   0.0825,
+   0.31,
+   0.85,
+   0.38
+  ]
  },
  "term.25": {
   "src": "media/img/sci.light.light-tricks.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.321,
+  "crop": [
+   0.145,
+   0.1733,
+   0.71,
+   0.7167
+  ]
  },
  "term.26": {
   "src": "media/img/sci.light.light-tricks.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.097,
+  "crop": [
+   0.145,
+   0.0633,
+   0.735,
+   0.8933
+  ]
  },
  "term.27": {
   "src": "media/img/sci.light.light-tricks.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2188,
+   0.125,
+   0.5625,
+   0.75
+  ]
  },
  "term.28": {
   "src": "media/img/sci.light.light-tricks.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.982,
+  "crop": [
+   0.395,
+   0.2217,
+   0.41,
+   0.5567
+  ]
  },
  "term.29": {
   "src": "media/img/sci.light.light-tricks.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.17,
+   0.11,
+   0.66,
+   0.78
+  ]
  },
  "term.3": {
   "src": "media/img/sci.light.light-tricks.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.391,
+  "crop": [
+   0.055,
+   0.23,
+   0.8875,
+   0.495
+  ]
  },
  "term.30": {
   "src": "media/img/sci.light.light-tricks.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.766,
+  "crop": [
+   0.0575,
+   0.3,
+   0.885,
+   0.3133
+  ]
  },
  "term.31": {
   "src": "media/img/sci.light.light-tricks.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.647,
+  "crop": [
+   0.0562,
+   0.09,
+   0.8875,
+   0.7183
+  ]
  },
  "term.4": {
   "src": "media/img/sci.light.light-tricks.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.511,
+  "crop": [
+   0.0575,
+   0.3767,
+   0.885,
+   0.47
+  ]
  },
  "term.5": {
   "src": "media/img/sci.light.light-tricks.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.light.light-tricks.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.light.light-tricks.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.959,
+  "crop": [
+   0.055,
+   0.155,
+   0.8888,
+   0.605
+  ]
  },
  "term.8": {
   "src": "media/img/sci.light.light-tricks.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.28,
+  "crop": [
+   0.1575,
+   0.1433,
+   0.685,
+   0.7133
+  ]
  },
  "term.9": {
   "src": "media/img/sci.light.light-tricks.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.2325,
+   0.0667,
+   0.535,
+   0.7067
+  ]
  }
 }

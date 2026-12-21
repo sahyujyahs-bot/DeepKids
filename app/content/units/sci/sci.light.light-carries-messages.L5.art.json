@@ -1,398 +1,953 @@
 {
  "expl.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.10": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.8,
+  "crop": [
+   0.0325,
+   0.1717,
+   0.9675,
+   0.7167
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0975,
+   0.0933,
+   0.82,
+   0.7533
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.747,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.7633
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.2325,
+   0.0433,
+   0.67,
+   0.8633
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.17.webp",
-  "credit": "Collier Sparks, CC0, via iNaturalist"
+  "credit": "Collier Sparks, CC0, via iNaturalist",
+  "ar": 0.75
  },
  "expl.18": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.19": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "expl.3": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0575,
+   0.11,
+   0.885,
+   0.7967
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.914,
+  "crop": [
+   0.195,
+   0.065,
+   0.61,
+   0.89
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.022,
+  "crop": [
+   0.0325,
+   0.1517,
+   0.935,
+   0.6167
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.291,
+  "crop": [
+   0.1075,
+   0.3683,
+   0.8475,
+   0.2633
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.75,
+  "crop": [
+   0.0325,
+   0.3933,
+   0.935,
+   0.4533
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.08,
+   0.14,
+   0.865,
+   0.8383
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.935,
+  "crop": [
+   0.0562,
+   0.32,
+   0.8512,
+   0.5867
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.105,
+  "crop": [
+   0.0,
+   0.3667,
+   1.0,
+   0.6333
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.424,
+  "crop": [
+   0.0,
+   0.45,
+   1.0,
+   0.55
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.312,
+  "crop": [
+   0.1325,
+   0.1433,
+   0.735,
+   0.7467
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.26,
+  "crop": [
+   0.0,
+   0.41,
+   1.0,
+   0.59
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.0,
+   0.1333,
+   1.0,
+   0.8667
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.g1": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.083,
+  "crop": [
+   0.0,
+   0.36,
+   1.0,
+   0.64
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.light.light-carries-messages.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "intro": {
   "src": "media/img/sci.light.light-carries-messages.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.299,
+  "crop": [
+   0.0,
+   0.42,
+   1.0,
+   0.58
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.062,
+  "crop": [
+   0.0,
+   0.3533,
+   1.0,
+   0.6467
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2338,
+   0.095,
+   0.6325,
+   0.8433
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.894,
+  "crop": [
+   0.2338,
+   0.0117,
+   0.6325,
+   0.9433
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.31,
+   1.0,
+   0.69
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.0175,
+   0.0767,
+   0.925,
+   0.8467
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.835,
+   0.8467
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.0,
+   0.3933,
+   1.0,
+   0.6067
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.2767,
+   1.0,
+   0.7233
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.0,
+   0.3933,
+   1.0,
+   0.6067
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.0612,
+   0.0,
+   0.855,
+   0.9385
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.81,
+  "crop": [
+   0.0,
+   0.2633,
+   1.0,
+   0.7367
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.743,
+  "crop": [
+   0.0,
+   0.235,
+   1.0,
+   0.765
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.932,
+  "crop": [
+   0.0,
+   0.31,
+   1.0,
+   0.69
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.1075,
+   0.11,
+   0.785,
+   0.7133
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
  },
  "spot.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.198,
+  "crop": [
+   0.0,
+   0.3933,
+   1.0,
+   0.6067
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.light.light-carries-messages.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.light.light-carries-messages.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
  },
  "story.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.light.light-carries-messages.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.light.light-carries-messages.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.644,
+  "crop": [
+   0.3,
+   0.0983,
+   0.4,
+   0.8283
+  ]
  },
  "term.1": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.683,
+  "crop": [
+   0.0825,
+   0.1767,
+   0.9088,
+   0.72
+  ]
  },
  "term.10": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.214,
+  "crop": [
+   0.0575,
+   0.36,
+   0.885,
+   0.28
+  ]
  },
  "term.11": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.357,
+  "crop": [
+   0.0575,
+   0.23,
+   0.8988,
+   0.5083
+  ]
  },
  "term.12": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.159,
+  "crop": [
+   0.0538,
+   0.3117,
+   0.8925,
+   0.3767
+  ]
  },
  "term.13": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.222,
+  "crop": [
+   0.0538,
+   0.2933,
+   0.6888,
+   0.4133
+  ]
  },
  "term.14": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.136,
+  "crop": [
+   0.0575,
+   0.31,
+   0.8938,
+   0.38
+  ]
  },
  "term.15": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.88,
+  "crop": [
+   0.225,
+   0.2333,
+   0.55,
+   0.39
+  ]
  },
  "term.16": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.571,
+  "crop": [
+   0.0562,
+   0.1267,
+   0.8875,
+   0.7533
+  ]
  },
  "term.17": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.85,
+  "crop": [
+   0.145,
+   0.31,
+   0.71,
+   0.5117
+  ]
  },
  "term.18": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 6.741,
+  "crop": [
+   0.0575,
+   0.3767,
+   0.91,
+   0.18
+  ]
  },
  "term.19": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.823,
+  "crop": [
+   0.0625,
+   0.2933,
+   0.875,
+   0.4133
+  ]
  },
  "term.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.539,
+  "crop": [
+   0.1075,
+   0.2267,
+   0.785,
+   0.68
+  ]
  },
  "term.20": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.147,
+  "crop": [
+   0.1388,
+   0.16,
+   0.7225,
+   0.84
+  ]
  },
  "term.22": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.333,
+  "crop": [
+   0.0,
+   0.6,
+   1.0,
+   0.4
+  ]
  },
  "term.23": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.551,
+  "crop": [
+   0.1075,
+   0.36,
+   0.785,
+   0.23
+  ]
  },
  "term.24": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.989,
+  "crop": [
+   0.34,
+   0.2817,
+   0.3238,
+   0.4367
+  ]
  },
  "term.25": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.89,
+  "crop": [
+   0.2575,
+   0.1633,
+   0.485,
+   0.7267
+  ]
  },
  "term.26": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.17,
+   0.0767,
+   0.585,
+   0.8467
+  ]
  },
  "term.27": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 5.4,
+  "crop": [
+   0.095,
+   0.4,
+   0.81,
+   0.2
+  ]
  },
  "term.28": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.724,
+  "crop": [
+   0.1075,
+   0.36,
+   0.8425,
+   0.3017
+  ]
  },
  "term.29": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.32,
+   0.2267,
+   0.36,
+   0.3467
+  ]
  },
  "term.3": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.1075,
+   0.2267,
+   0.7887,
+   0.68
+  ]
  },
  "term.30": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.676,
+  "crop": [
+   0.0825,
+   0.3433,
+   0.8638,
+   0.3133
+  ]
  },
  "term.31": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.479,
+  "crop": [
+   0.17,
+   0.2933,
+   0.66,
+   0.595
+  ]
  },
  "term.4": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 7.633,
+  "crop": [
+   0.0325,
+   0.4183,
+   0.935,
+   0.1633
+  ]
  },
  "term.5": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.094,
+  "crop": [
+   0.0575,
+   0.1967,
+   0.7225,
+   0.46
+  ]
  },
  "term.6": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.1438,
+   0.1033,
+   0.7775,
+   0.7533
+  ]
  },
  "term.7": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 9.59,
+  "crop": [
+   0.0325,
+   0.435,
+   0.935,
+   0.13
+  ]
  },
  "term.8": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 7.396,
+  "crop": [
+   0.0562,
+   0.42,
+   0.8875,
+   0.16
+  ]
  },
  "term.9": {
   "src": "media/img/sci.light.light-carries-messages.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 5.333,
+  "crop": [
+   0.02,
+   0.4683,
+   0.98,
+   0.245
+  ]
  }
 }

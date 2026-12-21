@@ -1,250 +1,540 @@
 {
  "expl.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.03,
+   1.0,
+   0.895
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.10": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.095,
+   0.0333,
+   0.8562,
+   0.8533
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8875,
+   0.8783
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.47,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.86,
+   0.78
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.799,
+  "crop": [
+   0.0188,
+   0.0333,
+   0.8838,
+   0.655
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.035,
+   1.0,
+   0.8883
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.125,
+   0.0333,
+   0.75,
+   0.795
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.83
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.9,
+  "crop": [
+   0.0,
+   0.4238,
+   1.0,
+   0.5262
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0,
+   0.2138,
+   1.0,
+   0.7762
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8983
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.806,
+  "crop": [
+   0.0,
+   0.3912,
+   1.0,
+   0.5538
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.34,
+  "crop": [
+   0.0,
+   0.1988,
+   1.0,
+   0.7462
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.21,
+   1.0,
+   0.665
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.316,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.76
+  ]
  },
  "intro": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/intro.webp",
-  "credit": "Prathamesh Khedwan, CC BY, via iNaturalist"
+  "credit": "Prathamesh Khedwan, CC BY, via iNaturalist",
+  "ar": 2.156
  },
  "roots.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.486,
+  "crop": [
+   0.0,
+   0.1049,
+   0.9981,
+   0.8951
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.055,
+  "crop": [
+   0.0362,
+   0.1075,
+   0.9138,
+   0.8662
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.85,
+  "crop": [
+   0.0962,
+   0.0262,
+   0.8088,
+   0.9512
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.121,
+  "crop": [
+   0.0175,
+   0.1312,
+   0.9738,
+   0.8688
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0462,
+   0.0738,
+   0.9075,
+   0.8125
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.89,
+  "crop": [
+   0.1388,
+   0.0825,
+   0.7462,
+   0.8388
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.882,
+  "crop": [
+   0.0,
+   0.4238,
+   1.0,
+   0.5312
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.956,
+  "crop": [
+   0.0,
+   0.4312,
+   1.0,
+   0.5112
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.774,
+  "crop": [
+   0.0,
+   0.3912,
+   1.0,
+   0.5638
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.985,
+  "crop": [
+   0.0825,
+   0.0738,
+   0.835,
+   0.8475
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.0538,
+   0.12,
+   0.8962,
+   0.6862
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.2825,
+   1.0,
+   0.6675
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.999,
+  "crop": [
+   0.0612,
+   0.06,
+   0.8788,
+   0.88
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8675
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.989,
+  "crop": [
+   0.0688,
+   0.0588,
+   0.9312,
+   0.9412
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.848,
+  "crop": [
+   0.0912,
+   0.0188,
+   0.8162,
+   0.9625
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0175,
+   0.0462,
+   0.9625,
+   0.8562
+  ]
  },
  "story.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/summary.webp",
-  "credit": "Ian Kirk from Broadstone, Dorset, UK · CC BY 2.0 · Wikimedia Commons"
+  "credit": "Ian Kirk from Broadstone, Dorset, UK · CC BY 2.0 · Wikimedia Commons",
+  "ar": 0.938
  },
  "term.0": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0,
+   0.07,
+   1.0,
+   0.755
+  ]
  },
  "term.10": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.362,
+  "crop": [
+   0.07,
+   0.0333,
+   0.86,
+   0.8417
+  ]
  },
  "term.2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.464,
+  "crop": [
+   0.0,
+   0.1023,
+   0.9866,
+   0.8977
+  ]
  },
  "term.3": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.327,
+  "crop": [
+   0.0576,
+   0.0537,
+   0.9424,
+   0.9463
+  ]
  },
  "term.4": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0,
+   0.1962,
+   1.0,
+   0.755
+  ]
  },
  "term.8": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.8.webp",
-  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 12.27"
+  "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 12.27",
+  "ar": 1.081
  },
  "term.9": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L4/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

@@ -16,6 +16,7 @@ A homeschool app for Indian families with children aged 6 to 10 (app.deepkids.in
 
 ## Build, check, ship
 ```
+python3 app/build/trim_art.py          # after adding unit pictures: measures them so the app shows each whole, without margins
 python3 app/build/combined/build.py   # content -> data.json (after changing units)
 python3 app/build/build_app.py        # app/src -> app/index.html + app/build/template.html
 python3 web/build_web.py              # -> web/public (deployed to app.deepkids.in on push)

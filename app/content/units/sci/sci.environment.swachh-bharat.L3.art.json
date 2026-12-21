@@ -1,374 +1,719 @@
 {
  "expl.0": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.488,
+  "crop": [
+   0.0612,
+   0.06,
+   0.9225,
+   0.9306
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.11": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.14": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.17": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.339,
+  "crop": [
+   0.0,
+   0.43,
+   1.0,
+   0.57
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.4": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.12,
+   0.0717,
+   0.7725,
+   0.84
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.6": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.7": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.8": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.environment.swachh-bharat.L3/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.a1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.a2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.ch3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.ch3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.e1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.e2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.p1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.p2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/flow.p2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.environment.swachh-bharat.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.0,
+   0.0,
+   0.8675,
+   1.0
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.environment.swachh-bharat.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.443,
+  "crop": [
+   0.0307,
+   0.0,
+   0.9693,
+   0.8951
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.43,
+  "crop": [
+   0.0575,
+   0.16,
+   0.86,
+   0.8017
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.environment.swachh-bharat.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.environment.swachh-bharat.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.856,
+  "crop": [
+   0.0,
+   0.2817,
+   1.0,
+   0.7183
+  ]
  },
  "term.10": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.1175,
+   0.0467,
+   0.6888,
+   0.8617
+  ]
  },
  "term.11": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.629,
+  "crop": [
+   0.0,
+   0.1817,
+   1.0,
+   0.8183
+  ]
  },
  "term.12": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "term.13": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.051,
+  "crop": [
+   0.0,
+   0.35,
+   1.0,
+   0.65
+  ]
  },
  "term.15": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.632,
+  "crop": [
+   0.0,
+   0.4933,
+   1.0,
+   0.5067
+  ]
  },
  "term.18": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.19": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0738,
+   0.0467,
+   0.8512,
+   0.9317
+  ]
  },
  "term.20": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.22.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.368,
+  "crop": [
+   0.0441,
+   0.0691,
+   0.9559,
+   0.9309
+  ]
  },
  "term.23": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.1075,
+   0.07,
+   0.785,
+   0.8917
+  ]
  },
  "term.25": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.536,
+  "crop": [
+   0.0575,
+   0.12,
+   0.885,
+   0.7683
+  ]
  },
  "term.26": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0,
+   0.1067,
+   1.0,
+   0.8933
+  ]
  },
  "term.27": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.249,
+  "crop": [
+   0.0499,
+   0.0639,
+   0.8772,
+   0.9361
+  ]
  },
  "term.29": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.253,
+  "crop": [
+   0.0,
+   0.0588,
+   0.8848,
+   0.9412
+  ]
  },
  "term.3": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.30": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0,
+   0.1467,
+   1.0,
+   0.8533
+  ]
  },
  "term.32": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.33": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.917,
+  "crop": [
+   0.0675,
+   0.2933,
+   0.865,
+   0.6017
+  ]
  },
  "term.34": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.35.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.36": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.36.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.37": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.37.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.38": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.39": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.39.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.251,
+  "crop": [
+   0.0902,
+   0.0,
+   0.9098,
+   0.9693
+  ]
  },
  "term.4": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.369,
+  "crop": [
+   0.1512,
+   0.3,
+   0.6962,
+   0.6783
+  ]
  },
  "term.40": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.41": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.41.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.456,
+  "crop": [
+   0.0,
+   0.0614,
+   0.9866,
+   0.9028
+  ]
  },
  "term.42": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.42.webp",
-  "credit": "desertnaturalist, CC BY, via iNaturalist"
+  "credit": "desertnaturalist, CC BY, via iNaturalist",
+  "ar": 1.594
  },
  "term.43": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.43.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.424,
+  "crop": [
+   0.0,
+   0.0588,
+   0.8964,
+   0.8389
+  ]
  },
  "term.44": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.44.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.45": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "term.46": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.1083,
+   1.0,
+   0.8917
+  ]
  },
  "term.47": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.47.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.48": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.452,
+  "crop": [
+   0.02,
+   0.115,
+   0.935,
+   0.5083
+  ]
  },
  "term.49": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.032,
+  "crop": [
+   0.0825,
+   0.0133,
+   0.76,
+   0.9817
+  ]
  },
  "term.5": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.975,
+  "crop": [
+   0.2312,
+   0.2433,
+   0.5375,
+   0.735
+  ]
  },
  "term.6": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.987,
+  "crop": [
+   0.2175,
+   0.2133,
+   0.5662,
+   0.765
+  ]
  },
  "term.7": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.065,
+  "crop": [
+   0.1925,
+   0.2067,
+   0.6162,
+   0.7717
+  ]
  },
  "term.8": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.455,
+  "crop": [
+   0.0,
+   0.0486,
+   0.9693,
+   0.8875
+  ]
  },
  "term.9": {
   "src": "media/img/sci.environment.swachh-bharat.L3/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

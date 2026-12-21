@@ -1,198 +1,373 @@
 {
  "expl.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/expl.1.webp",
-  "credit": "Laura Liedtke, CC BY, via iNaturalist"
+  "credit": "Laura Liedtke, CC BY, via iNaturalist",
+  "ar": 1.242
  },
  "expl.2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/expl.2.webp",
-  "credit": "M. B., CC0, via iNaturalist"
+  "credit": "M. B., CC0, via iNaturalist",
+  "ar": 0.75
  },
  "expl.3": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/expl.3.webp",
-  "credit": "Devika M B, CC BY, via iNaturalist"
+  "credit": "Devika M B, CC BY, via iNaturalist",
+  "ar": 0.974
  },
  "expl.4": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.5": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/expl.5.webp",
-  "credit": "🪶🐾☘️Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
+  "credit": "🪶🐾☘️Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist",
+  "ar": 1.26
  },
  "flow.a1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.078,
+  "crop": [
+   0.1038,
+   0.1688,
+   0.8962,
+   0.8312
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.0612,
+   0.2162,
+   0.9112,
+   0.7088
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.a3.webp",
-  "credit": "Ramnarayan K, CC BY, via iNaturalist"
+  "credit": "Ramnarayan K, CC BY, via iNaturalist",
+  "ar": 0.562
  },
  "flow.c1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.c1.webp",
-  "credit": "Kostas Zontanos, CC BY, via iNaturalist"
+  "credit": "Kostas Zontanos, CC BY, via iNaturalist",
+  "ar": 1.071
  },
  "flow.e1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.e2.webp",
-  "credit": "Maya Lodhiyal, CC BY, via iNaturalist"
+  "credit": "Maya Lodhiyal, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "flow.p1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.111,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.9
+  ]
  },
  "intro": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/intro.webp",
-  "credit": "M. B., CC0, via iNaturalist"
+  "credit": "M. B., CC0, via iNaturalist",
+  "ar": 0.75
  },
  "roots.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.265,
+  "crop": [
+   0.0,
+   0.0,
+   0.9079,
+   0.9565
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.78,
+  "crop": [
+   0.1412,
+   0.085,
+   0.7138,
+   0.915
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.0,
+   0.1762,
+   1.0,
+   0.8238
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.0262,
+   0.13,
+   0.9738,
+   0.815
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.825
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.0,
+   0.15,
+   1.0,
+   0.85
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.0,
+   0.1338,
+   1.0,
+   0.8662
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.234,
+  "crop": [
+   0.035,
+   0.11,
+   0.9488,
+   0.7688
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.863,
+  "crop": [
+   0.1025,
+   0.0,
+   0.765,
+   0.8862
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.972,
+  "crop": [
+   0.0462,
+   0.1013,
+   0.8738,
+   0.8988
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.19,
+   1.0,
+   0.6625
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.0,
+   0.065,
+   1.0,
+   0.7875
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.0,
+   0.1762,
+   1.0,
+   0.8238
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.0,
+   0.1275,
+   1.0,
+   0.8725
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.235,
+  "crop": [
+   0.0362,
+   0.0688,
+   0.9275,
+   0.7512
+  ]
  },
  "story.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.3": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "summary": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/summary.webp",
-  "credit": "Devika M B, CC BY, via iNaturalist"
+  "credit": "Devika M B, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.0": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.0,
+   0.3787,
+   1.0,
+   0.6212
+  ]
  },
  "term.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.1.webp",
-  "credit": "Siya ul haque, CC BY, via iNaturalist"
+  "credit": "Siya ul haque, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.2.webp",
-  "credit": "avocat, CC BY, via iNaturalist"
+  "credit": "avocat, CC BY, via iNaturalist",
+  "ar": 1.22
  },
  "term.3": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.3.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist"
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.515
  },
  "term.4": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.4.webp",
-  "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+  "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.5.webp",
-  "credit": "Ramnarayan K, CC BY, via iNaturalist"
+  "credit": "Ramnarayan K, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.049,
+  "crop": [
+   0.0188,
+   0.0388,
+   0.9675,
+   0.9225
+  ]
  },
  "term.7": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L2/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.435,
+  "crop": [
+   0.0175,
+   0.2025,
+   0.9325,
+   0.65
+  ]
  }
 }

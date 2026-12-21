@@ -1,314 +1,644 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.10": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.027,
+  "crop": [
+   0.0112,
+   0.0262,
+   0.9538,
+   0.9288
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.337,
+  "crop": [
+   0.0262,
+   0.0333,
+   0.9412,
+   0.9383
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.8667
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8983
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.0675,
+   1.0,
+   0.895
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.382,
+  "crop": [
+   0.0,
+   0.0588,
+   1.0,
+   0.7238
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0,
+   0.0588,
+   1.0,
+   0.8775
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.c1.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0,
+   0.0625,
+   1.0,
+   0.8775
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0738,
+   0.0575,
+   0.865,
+   0.8438
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.0925,
+   0.11,
+   0.8825,
+   0.7738
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.055,
+  "crop": [
+   0.0562,
+   0.0612,
+   0.8862,
+   0.84
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0,
+   0.0838,
+   1.0,
+   0.8462
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0,
+   0.055,
+   1.0,
+   0.875
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.3": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.0,
+   0.1275,
+   1.0,
+   0.8725
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.0188,
+   0.0375,
+   0.9625,
+   0.9212
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.96,
+  "crop": [
+   0.0375,
+   0.0562,
+   0.8138,
+   0.8475
+  ]
  },
  "setup.g2.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.072,
+  "crop": [
+   0.0188,
+   0.0188,
+   0.9638,
+   0.8988
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.111,
+  "crop": [
+   0.1062,
+   0.0133,
+   0.7875,
+   0.945
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.096,
+  "crop": [
+   0.0188,
+   0.0525,
+   0.9812,
+   0.895
+  ]
  },
  "term.1": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.254,
+  "crop": [
+   0.0,
+   0.0725,
+   1.0,
+   0.7975
+  ]
  },
  "term.10": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.04,
+   1.0,
+   0.88
+  ]
  },
  "term.11": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.158,
+  "crop": [
+   0.0,
+   0.0638,
+   1.0,
+   0.8638
+  ]
  },
  "term.13": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.0,
+   0.06,
+   1.0,
+   0.875
+  ]
  },
  "term.14": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.15": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.924,
+  "crop": [
+   0.1962,
+   0.095,
+   0.6075,
+   0.8767
+  ]
  },
  "term.17": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.638,
+  "crop": [
+   0.34,
+   0.2867,
+   0.32,
+   0.6683
+  ]
  },
  "term.18": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.863,
+  "crop": [
+   0.2362,
+   0.1533,
+   0.5188,
+   0.8017
+  ]
  },
  "term.19": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.321,
+  "crop": [
+   0.1312,
+   0.0867,
+   0.7362,
+   0.7433
+  ]
  },
  "term.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.0,
+   0.0538,
+   1.0,
+   0.8612
+  ]
  },
  "term.20": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.334,
+  "crop": [
+   0.2512,
+   0.1383,
+   0.6938,
+   0.6933
+  ]
  },
  "term.21": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.792,
+  "crop": [
+   0.2388,
+   0.0817,
+   0.5225,
+   0.88
+  ]
  },
  "term.22": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.27,
+   0.255,
+   0.46,
+   0.4283
+  ]
  },
  "term.23": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.971,
+  "crop": [
+   0.0988,
+   0.2867,
+   0.84,
+   0.5683
+  ]
  },
  "term.24": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.04,
+   0.0483,
+   0.9225,
+   0.9133
+  ]
  },
  "term.3": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0,
+   0.0638,
+   1.0,
+   0.8112
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.122,
+  "crop": [
+   0.0,
+   0.0575,
+   1.0,
+   0.8912
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.0,
+   0.0912,
+   1.0,
+   0.8388
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.07,
+   1.0,
+   0.865
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.9": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.0238,
+   0.0588,
+   0.9525,
+   0.8612
+  ]
  }
 }

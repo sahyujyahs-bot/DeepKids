@@ -1,242 +1,446 @@
 {
  "expl.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.955
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.291,
+  "crop": [
+   0.0325,
+   0.035,
+   0.92,
+   0.95
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9738,
+   0.805
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.415,
+  "crop": [
+   0.0688,
+   0.0333,
+   0.9075,
+   0.855
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.951,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.7692
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.1075,
+   0.0525,
+   0.8425,
+   0.9381
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.511,
+  "crop": [
+   0.0288,
+   0.075,
+   0.9312,
+   0.925
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.7": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.9533
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "flow.a1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/intro.webp",
-  "credit": "neotrigonia, CC0, via iNaturalist"
+  "credit": "neotrigonia, CC0, via iNaturalist",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.8933
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9283
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.541,
+  "crop": [
+   0.0325,
+   0.035,
+   0.8975,
+   0.7767
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.8225,
+   0.8617
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.3": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.4": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/setup.e2.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.7": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.8": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/story.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.714,
+  "crop": [
+   0.0,
+   0.1074,
+   1.0,
+   0.7775
+  ]
  },
  "term.1": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 4.102,
+  "crop": [
+   0.0,
+   0.3964,
+   1.0,
+   0.3248
+  ]
  },
  "term.10": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0575,
+   0.035,
+   0.86,
+   0.9517
+  ]
  },
  "term.13": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.642,
+  "crop": [
+   0.0211,
+   0.1969,
+   0.9789,
+   0.4936
+  ]
  },
  "term.14": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.309,
+  "crop": [
+   0.0,
+   0.0,
+   0.9347,
+   0.9514
+  ]
  },
  "term.17": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0812,
+   0.0333,
+   0.84,
+   0.8683
+  ]
  },
  "term.2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.0844,
+   1.0,
+   0.8414
+  ]
  },
  "term.4": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.125,
+   0.0333,
+   0.785,
+   0.925
+  ]
  },
  "term.5": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.8583
+  ]
  },
  "term.6": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.1075,
+   0.035,
+   0.8188,
+   0.94
+  ]
  },
  "term.7": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.425,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8283
+  ]
  },
  "term.9": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.265,
+  "crop": [
+   0.0,
+   0.243,
+   1.0,
+   0.5882
+  ]
  }
 }

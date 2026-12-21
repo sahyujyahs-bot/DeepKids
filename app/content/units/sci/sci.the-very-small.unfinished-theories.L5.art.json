@@ -1,302 +1,701 @@
 {
  "expl.0": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.438,
+  "crop": [
+   0.0112,
+   0.0333,
+   0.9062,
+   0.84
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.628,
+  "crop": [
+   0.03,
+   0.0333,
+   0.9625,
+   0.7883
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9283
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.712,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.7283
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.172,
+  "crop": [
+   0.095,
+   0.0333,
+   0.81,
+   0.9217
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.885,
+   0.9283
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.247,
+  "crop": [
+   0.0338,
+   0.0333,
+   0.8912,
+   0.9533
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.1162,
+   0.0333,
+   0.8475,
+   0.855
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.07,
+   0.0333,
+   0.86,
+   0.8283
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.0662,
+   0.0333,
+   0.93,
+   0.895
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.901,
+  "crop": [
+   0.1825,
+   0.0333,
+   0.635,
+   0.94
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.278,
+  "crop": [
+   0.045,
+   0.0333,
+   0.89,
+   0.9283
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.4": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.07,
+   0.035,
+   0.8975,
+   0.8883
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.217,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.86
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.065,
+   0.0333,
+   0.84,
+   0.9033
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.1212,
+   0.035,
+   0.7712,
+   0.79
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.9
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0325,
+   0.02,
+   0.9125,
+   0.9033
+  ]
  },
  "story.0": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.0": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.95,
+  "crop": [
+   0.255,
+   0.0333,
+   0.4712,
+   0.6617
+  ]
  },
  "term.11": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.722,
+  "crop": [
+   0.2775,
+   0.0333,
+   0.4475,
+   0.8267
+  ]
  },
  "term.12": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.995,
+  "crop": [
+   0.2075,
+   0.035,
+   0.6912,
+   0.9267
+  ]
  },
  "term.13": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.853,
+  "crop": [
+   0.2212,
+   0.0333,
+   0.5575,
+   0.8717
+  ]
  },
  "term.14": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8888,
+   0.8283
+  ]
  },
  "term.15": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.8388,
+   0.8283
+  ]
  },
  "term.16": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.1212,
+   0.035,
+   0.7712,
+   0.79
+  ]
  },
  "term.17": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.599,
+  "crop": [
+   0.0588,
+   0.0333,
+   0.8712,
+   0.7267
+  ]
  },
  "term.18": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.618,
+  "crop": [
+   0.0538,
+   0.0333,
+   0.8638,
+   0.7117
+  ]
  },
  "term.19": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.9267
+  ]
  },
  "term.2": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.222,
+  "crop": [
+   0.105,
+   0.0333,
+   0.79,
+   0.8617
+  ]
  },
  "term.20": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.436,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8217
+  ]
  },
  "term.21": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.1162,
+   0.0333,
+   0.7688,
+   0.7783
+  ]
  },
  "term.22": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.7067
+  ]
  },
  "term.23": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.649,
+  "crop": [
+   0.2912,
+   0.0333,
+   0.4175,
+   0.8583
+  ]
  },
  "term.24": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.539,
+  "crop": [
+   0.3262,
+   0.035,
+   0.3475,
+   0.86
+  ]
  },
  "term.25": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.936,
+  "crop": [
+   0.17,
+   0.0333,
+   0.66,
+   0.94
+  ]
  },
  "term.26": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.875,
+  "crop": [
+   0.2638,
+   0.0333,
+   0.4738,
+   0.7217
+  ]
  },
  "term.27": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7038,
+   0.84
+  ]
  },
  "term.28": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.162,
+  "crop": [
+   0.1612,
+   0.0333,
+   0.7438,
+   0.8533
+  ]
  },
  "term.3": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.12,
+   0.035,
+   0.7975,
+   0.965
+  ]
  },
  "term.30": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.12,
+   0.0333,
+   0.7675,
+   0.7583
+  ]
  },
  "term.31": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.07,
+   0.035,
+   0.815,
+   0.92
+  ]
  },
  "term.33": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.335,
+  "crop": [
+   0.1438,
+   0.035,
+   0.6725,
+   0.6717
+  ]
  },
  "term.34": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.411,
+  "crop": [
+   0.045,
+   0.0333,
+   0.9225,
+   0.8717
+  ]
  },
  "term.35": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331,
+  "crop": [
+   0.045,
+   0.035,
+   0.9038,
+   0.905
+  ]
  },
  "term.36": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.057,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7362,
+   0.9283
+  ]
  },
  "term.37": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.19,
+   0.035,
+   0.6188,
+   0.8617
+  ]
  },
  "term.38": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.685,
+   0.8283
+  ]
  },
  "term.39": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.155,
+   0.0333,
+   0.695,
+   0.895
+  ]
  },
  "term.4": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.339,
+  "crop": [
+   0.07,
+   0.0333,
+   0.86,
+   0.8567
+  ]
  },
  "term.5": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.795,
+  "crop": [
+   0.2325,
+   0.0333,
+   0.5337,
+   0.895
+  ]
  },
  "term.6": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.17,
+   0.035,
+   0.7138,
+   0.77
+  ]
  },
  "term.7": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.1013,
+   0.0333,
+   0.7975,
+   0.9217
+  ]
  },
  "term.8": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.7975,
+   0.74
+  ]
  },
  "term.9": {
   "src": "media/img/sci.the-very-small.unfinished-theories.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.752,
+  "crop": [
+   0.2475,
+   0.0333,
+   0.505,
+   0.895
+  ]
  }
 }

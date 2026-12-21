@@ -1,290 +1,692 @@
 {
  "expl.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.19,
+   0.0333,
+   0.7388,
+   0.945
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.567,
+  "crop": [
+   0.0075,
+   0.035,
+   0.985,
+   0.8383
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.1312,
+   0.035,
+   0.7612,
+   0.7433
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.0012,
+   0.0333,
+   0.9525,
+   0.7783
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8875,
+   0.8733
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.368,
+  "crop": [
+   0.07,
+   0.035,
+   0.86,
+   0.8383
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.8725,
+   0.8633
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.627,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8888,
+   0.7283
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.86
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.208,
+  "crop": [
+   0.0275,
+   0.2762,
+   0.955,
+   0.4325
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.721,
+  "crop": [
+   0.1662,
+   0.0375,
+   0.6675,
+   0.9262
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.541,
+  "crop": [
+   0.0,
+   0.2488,
+   1.0,
+   0.6488
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.8012
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.316,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.76
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0738,
+   0.195,
+   0.88,
+   0.7612
+  ]
  },
  "intro": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.117,
+  "crop": [
+   0.1228,
+   0.0844,
+   0.7678,
+   0.9156
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.899,
+  "crop": [
+   0.0912,
+   0.0462,
+   0.8162,
+   0.9075
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.021,
+  "crop": [
+   0.0375,
+   0.0462,
+   0.9262,
+   0.9075
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.793,
+  "crop": [
+   0.0825,
+   0.1462,
+   0.825,
+   0.7077
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.506,
+  "crop": [
+   0.0588,
+   0.0404,
+   0.9075,
+   0.9269
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.67,
+  "crop": [
+   0.0575,
+   0.1462,
+   0.885,
+   0.8154
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.649,
+  "crop": [
+   0.0,
+   0.1988,
+   1.0,
+   0.6062
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.766,
+  "crop": [
+   0.065,
+   0.35,
+   0.885,
+   0.5012
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.452,
+  "crop": [
+   0.0,
+   0.1725,
+   1.0,
+   0.6888
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.1713,
+   1.0,
+   0.615
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.465,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.6825
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.314,
+  "crop": [
+   0.0,
+   0.1188,
+   1.0,
+   0.7612
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.22,
+   1.0,
+   0.66
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.0,
+   0.1625,
+   1.0,
+   0.7538
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.408,
+  "crop": [
+   0.0,
+   0.1512,
+   1.0,
+   0.71
+  ]
  },
  "setup.e2.4": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0,
+   0.1425,
+   1.0,
+   0.7738
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0,
+   0.065,
+   1.0,
+   0.7588
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.814,
+  "crop": [
+   0.0,
+   0.2912,
+   1.0,
+   0.5512
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.639,
+  "crop": [
+   0.0,
+   0.27,
+   1.0,
+   0.61
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.88
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.534,
+  "crop": [
+   0.045,
+   0.0558,
+   0.9225,
+   0.925
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.p1.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1825,
+   0.0038,
+   0.635,
+   0.9769
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0325,
+   0.0769,
+   0.9325,
+   0.9038
+  ]
  },
  "story.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.095,
+   0.035,
+   0.7975,
+   0.965
+  ]
  },
  "term.1": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.08,
+  "crop": [
+   0.145,
+   0.04,
+   0.76,
+   0.9383
+  ]
  },
  "term.10": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0612,
+   0.0367,
+   0.8025,
+   0.9417
+  ]
  },
  "term.11": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.769,
+  "crop": [
+   0.1675,
+   0.24,
+   0.825,
+   0.6217
+  ]
  },
  "term.12": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.225,
+   0.1533,
+   0.635,
+   0.775
+  ]
  },
  "term.13": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.0825,
+   0.11,
+   0.835,
+   0.8517
+  ]
  },
  "term.14": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.599,
+  "crop": [
+   0.1438,
+   0.22,
+   0.8012,
+   0.6683
+  ]
  },
  "term.15": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.1025,
+   0.035,
+   0.795,
+   0.9367
+  ]
  },
  "term.2": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.0425,
+   0.0333,
+   0.9262,
+   0.8617
+  ]
  },
  "term.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0438,
+   0.0367,
+   0.9125,
+   0.9417
+  ]
  },
  "term.4": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.057,
+  "crop": [
+   0.1275,
+   0.035,
+   0.7475,
+   0.9433
+  ]
  },
  "term.5": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.927,
+  "crop": [
+   0.0162,
+   0.26,
+   0.9175,
+   0.635
+  ]
  },
  "term.6": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.604,
+  "crop": [
+   0.08,
+   0.0333,
+   0.86,
+   0.715
+  ]
  },
  "term.7": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.452,
+  "crop": [
+   0.0562,
+   0.2183,
+   0.8075,
+   0.7417
+  ]
  },
  "term.8": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.111,
+  "crop": [
+   0.0388,
+   0.375,
+   0.9288,
+   0.5867
+  ]
  },
  "term.9": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.9288,
+   0.795
+  ]
  }
 }

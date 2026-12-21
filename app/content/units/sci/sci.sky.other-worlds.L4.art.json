@@ -1,326 +1,563 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.631,
+  "crop": [
+   0.02,
+   0.1767,
+   0.96,
+   0.785
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0612,
+   0.16,
+   0.8812,
+   0.795
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.145
  },
  "expl.13": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.20": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.713
  },
  "expl.4": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.465,
+  "crop": [
+   0.0525,
+   0.0122,
+   0.89,
+   0.9858
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.188,
+  "crop": [
+   0.0075,
+   0.3933,
+   0.96,
+   0.585
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.sky.other-worlds.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.789,
+  "crop": [
+   0.025,
+   0.0617,
+   0.975,
+   0.7267
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.other-worlds.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.other-worlds.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.sky.other-worlds.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.other-worlds.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.18,
+   1.0,
+   0.82
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.other-worlds.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0,
+   0.18,
+   1.0,
+   0.82
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.other-worlds.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.414,
+  "crop": [
+   0.0562,
+   0.0917,
+   0.8875,
+   0.8367
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.other-worlds.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0,
+   0.1467,
+   1.0,
+   0.8533
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.other-worlds.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0825,
+   0.0933,
+   0.835,
+   0.8683
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.other-worlds.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.464,
+  "crop": [
+   0.07,
+   0.1083,
+   0.86,
+   0.7833
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sky.other-worlds.L4/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.sky.other-worlds.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.sky.other-worlds.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.sky.other-worlds.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.0838,
+   0.1067,
+   0.805,
+   0.83
+  ]
  },
  "term.0": {
   "src": "media/img/sci.sky.other-worlds.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.sky.other-worlds.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.10": {
   "src": "media/img/sci.sky.other-worlds.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.801,
+  "crop": [
+   0.0825,
+   0.3467,
+   0.835,
+   0.6183
+  ]
  },
  "term.11": {
   "src": "media/img/sci.sky.other-worlds.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.16,
+  "crop": [
+   0.145,
+   0.4733,
+   0.71,
+   0.4383
+  ]
  },
  "term.12": {
   "src": "media/img/sci.sky.other-worlds.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.sky.other-worlds.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.sky.other-worlds.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.1075,
+   0.1267,
+   0.785,
+   0.8017
+  ]
  },
  "term.15": {
   "src": "media/img/sci.sky.other-worlds.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.sky.other-worlds.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.781,
+  "crop": [
+   0.0825,
+   0.3033,
+   0.835,
+   0.625
+  ]
  },
  "term.17": {
   "src": "media/img/sci.sky.other-worlds.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.sky.other-worlds.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.sky.other-worlds.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.sky.other-worlds.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.sky.other-worlds.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.sky.other-worlds.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.sky.other-worlds.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.sky.other-worlds.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.sky.other-worlds.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.sky.other-worlds.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.07,
+   0.215,
+   0.8475,
+   0.7683
+  ]
  },
  "term.26": {
   "src": "media/img/sci.sky.other-worlds.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.827,
+  "crop": [
+   0.195,
+   0.0133,
+   0.61,
+   0.9833
+  ]
  },
  "term.27": {
   "src": "media/img/sci.sky.other-worlds.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.sky.other-worlds.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.sky.other-worlds.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.sky.other-worlds.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.sky.other-worlds.L4/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.sky.other-worlds.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.sky.other-worlds.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.33": {
   "src": "media/img/sci.sky.other-worlds.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.1075,
+   0.1467,
+   0.785,
+   0.815
+  ]
  },
  "term.34": {
   "src": "media/img/sci.sky.other-worlds.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.sky.other-worlds.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.sky.other-worlds.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.sky.other-worlds.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.919,
+  "crop": [
+   0.195,
+   0.0933,
+   0.61,
+   0.885
+  ]
  },
  "term.38": {
   "src": "media/img/sci.sky.other-worlds.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.39": {
   "src": "media/img/sci.sky.other-worlds.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.sky.other-worlds.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.40": {
   "src": "media/img/sci.sky.other-worlds.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.sky.other-worlds.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.6": {
   "src": "media/img/sci.sky.other-worlds.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.sky.other-worlds.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.sky.other-worlds.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.sky.other-worlds.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

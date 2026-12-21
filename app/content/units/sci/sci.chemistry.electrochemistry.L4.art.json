@@ -1,346 +1,804 @@
 {
  "expl.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.10": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.054,
+  "crop": [
+   0.0,
+   0.0317,
+   0.735,
+   0.93
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.219,
+  "crop": [
+   0.0412,
+   0.0333,
+   0.8225,
+   0.9
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.441,
+  "crop": [
+   0.045,
+   0.0317,
+   0.8788,
+   0.8133
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.5": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.705,
+  "crop": [
+   0.2562,
+   0.035,
+   0.51,
+   0.965
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0188,
+   0.0516,
+   0.9775,
+   0.9185
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.586,
+  "crop": [
+   0.0138,
+   0.0533,
+   0.9612,
+   0.8083
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "roots.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.0488,
+   0.0388,
+   0.8812,
+   0.8625
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0588,
+   0.055,
+   0.8712,
+   0.71
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.02,
+  "crop": [
+   0.0925,
+   0.0475,
+   0.815,
+   0.7988
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.01,
+   0.04,
+   0.9812,
+   0.855
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.12,
+   0.0213,
+   0.84,
+   0.8125
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.047,
+  "crop": [
+   0.0662,
+   0.0575,
+   0.8688,
+   0.83
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0312,
+   0.0538,
+   0.9388,
+   0.6875
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.0275,
+   0.0538,
+   0.8912,
+   0.8362
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.054,
+  "crop": [
+   0.0662,
+   0.0575,
+   0.8762,
+   0.8312
+  ]
  },
  "setup.a3.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.0762,
+   0.0425,
+   0.9175,
+   0.8462
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.894,
+  "crop": [
+   0.09,
+   0.0125,
+   0.8338,
+   0.9325
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.074,
+  "crop": [
+   0.0075,
+   0.015,
+   0.9462,
+   0.8812
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.015,
+   0.01,
+   0.97,
+   0.8838
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.698,
+  "crop": [
+   0.1538,
+   0.2263,
+   0.8238,
+   0.6456
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.0262,
+   0.0333,
+   0.9425,
+   0.9118
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.075,
+   0.0333,
+   0.9012,
+   0.9268
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.138,
+  "crop": [
+   0.0,
+   0.1212,
+   1.0,
+   0.8788
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.231,
+  "crop": [
+   0.0,
+   0.1825,
+   1.0,
+   0.8125
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0,
+   0.2225,
+   1.0,
+   0.7525
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.857,
+  "crop": [
+   0.1162,
+   0.0412,
+   0.7462,
+   0.8712
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.0,
+   0.2212,
+   1.0,
+   0.7788
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.0,
+   0.2788,
+   1.0,
+   0.7212
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.0838,
+   0.1575,
+   0.8638,
+   0.7538
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0088,
+   0.1375,
+   0.9912,
+   0.8625
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0,
+   0.1138,
+   1.0,
+   0.8862
+  ]
  },
  "setup.e3.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e3.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0,
+   0.1988,
+   1.0,
+   0.8012
+  ]
  },
  "setup.e3.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.e3.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0,
+   0.1138,
+   1.0,
+   0.8862
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.0,
+   0.1275,
+   1.0,
+   0.8725
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.722,
+  "crop": [
+   0.1662,
+   0.0375,
+   0.6675,
+   0.925
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.065,
+   0.0449,
+   0.6975,
+   0.8453
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.713,
+  "crop": [
+   0.0,
+   0.1963,
+   1.0,
+   0.777
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/spot.4.webp",
-  "credit": "juggadery, CC BY 2.0, via Flickr"
+  "credit": "juggadery, CC BY 2.0, via Flickr",
+  "ar": 0.898,
+  "crop": [
+   0.0,
+   0.165,
+   1.0,
+   0.835
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/spot.5.webp",
-  "credit": "Nithi clicks, CC BY 2.0, via Flickr"
+  "credit": "Nithi clicks, CC BY 2.0, via Flickr",
+  "ar": 1.536
  },
  "story.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.395,
+  "crop": [
+   0.0,
+   0.0742,
+   0.9693,
+   0.9258
+  ]
  },
  "story.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.569,
+  "crop": [
+   0.0,
+   0.1514,
+   1.0,
+   0.8486
+  ]
  },
  "term.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.0562,
+   0.0425,
+   0.8875,
+   0.805
+  ]
  },
  "term.1": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.10.webp",
-  "credit": "jasonbolonski, CC BY 2.0, via Flickr"
+  "credit": "jasonbolonski, CC BY 2.0, via Flickr",
+  "ar": 1.501
  },
  "term.11": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.162,
+  "crop": [
+   0.0,
+   0.3833,
+   1.0,
+   0.6167
+  ]
  },
  "term.12": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.1033,
+   1.0,
+   0.8967
+  ]
  },
  "term.13": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.049,
+  "crop": [
+   0.1662,
+   0.1217,
+   0.6688,
+   0.85
+  ]
  },
  "term.14": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.063,
+  "crop": [
+   0.2425,
+   0.1033,
+   0.6925,
+   0.8683
+  ]
  },
  "term.15": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.27,
+   0.255,
+   0.46,
+   0.4283
+  ]
  },
  "term.2": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.035,
+   0.0412,
+   0.965,
+   0.9238
+  ]
  },
  "term.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.0275,
+   0.0425,
+   0.9462,
+   0.9112
+  ]
  },
  "term.4": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.025,
+   0.0412,
+   0.97,
+   0.895
+  ]
  },
  "term.5": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.065,
+   0.0425,
+   0.895,
+   0.7825
+  ]
  },
  "term.6": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0425,
+   0.04,
+   0.9212,
+   0.825
+  ]
  },
  "term.7": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.75,
+  "crop": [
+   0.26,
+   0.0338,
+   0.7188,
+   0.9588
+  ]
  },
  "term.8": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.871,
+  "crop": [
+   0.0862,
+   0.0412,
+   0.8188,
+   0.94
+  ]
  },
  "term.9": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

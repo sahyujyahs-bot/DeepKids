@@ -1,363 +1,633 @@
 {
  "expl.0": {
   "src": "media/img/sci.habitats.habitats.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.habitats.habitats.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0375,
+   0.0213,
+   0.8975,
+   0.7988
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.habitats.habitats.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.0213,
+   0.1975,
+   0.9662,
+   0.78
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.habitats.habitats.L3/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.habitats.habitats.L3/expl.12.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 1.778
  },
  "expl.13": {
   "src": "media/img/sci.habitats.habitats.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.399,
+  "crop": [
+   0.0,
+   0.285,
+   1.0,
+   0.715
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.habitats.habitats.L3/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.habitats.habitats.L3/expl.2.webp",
-  "credit": "Tom Field, CC BY, via iNaturalist"
+  "credit": "Tom Field, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "expl.3": {
   "src": "media/img/sci.habitats.habitats.L3/expl.3.webp",
-  "credit": "Aditya Rao, CC BY, via iNaturalist"
+  "credit": "Aditya Rao, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "expl.4": {
   "src": "media/img/sci.habitats.habitats.L3/expl.4.webp",
-  "credit": "Subash Jeyan, CC0, via iNaturalist"
+  "credit": "Subash Jeyan, CC0, via iNaturalist",
+  "ar": 1.495
  },
  "expl.5": {
   "src": "media/img/sci.habitats.habitats.L3/expl.5.webp",
-  "credit": "habitat_institute_ecotourism_centre, CC BY, via iNaturalist"
+  "credit": "habitat_institute_ecotourism_centre, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "expl.6": {
   "src": "media/img/sci.habitats.habitats.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.0375,
+   0.0562,
+   0.925,
+   0.8875
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.habitats.habitats.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.0175,
+   0.0738,
+   0.9638,
+   0.8538
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.habitats.habitats.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.9": {
   "src": "media/img/sci.habitats.habitats.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.habitats.habitats.L3/flow.a1.webp",
-  "credit": "Joshua S. Martin, CC0, via iNaturalist"
+  "credit": "Joshua S. Martin, CC0, via iNaturalist",
+  "ar": 1.331
  },
  "flow.a2": {
   "src": "media/img/sci.habitats.habitats.L3/flow.a2.webp",
-  "credit": "renjus box, CC BY, via iNaturalist"
+  "credit": "renjus box, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.habitats.habitats.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.0788,
+   0.105,
+   0.86,
+   0.65
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.habitats.habitats.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.098,
+  "crop": [
+   0.075,
+   0.0912,
+   0.8812,
+   0.8025
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.habitats.habitats.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.213,
+  "crop": [
+   0.0562,
+   0.0825,
+   0.8888,
+   0.7325
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.habitats.habitats.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c2": {
   "src": "media/img/sci.habitats.habitats.L3/flow.c2.webp",
-  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.e2": {
   "src": "media/img/sci.habitats.habitats.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.0312,
+   0.0675,
+   0.9375,
+   0.7925
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.habitats.habitats.L3/flow.e3.webp",
-  "credit": "Tejas M, CC BY, via iNaturalist"
+  "credit": "Tejas M, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "flow.e4": {
   "src": "media/img/sci.habitats.habitats.L3/flow.e4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.828,
+  "crop": [
+   0.0262,
+   0.2875,
+   0.9412,
+   0.515
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.habitats.habitats.L3/flow.p1.webp",
-  "credit": "sunnyjosef, CC BY, via iNaturalist"
+  "credit": "sunnyjosef, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "intro": {
   "src": "media/img/sci.habitats.habitats.L3/intro.webp",
-  "credit": "University of Washington; NOAA/OAR/OER., Public domain, via Wikimedia Commons"
+  "credit": "University of Washington; NOAA/OAR/OER., Public domain, via Wikimedia Commons",
+  "ar": 0.776
  },
  "roots.0": {
   "src": "media/img/sci.habitats.habitats.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.0375,
+   0.0262,
+   0.925,
+   0.9588
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.05,
+   0.0399,
+   0.9,
+   0.9201
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.05,
+   0.0399,
+   0.9,
+   0.9185
+  ]
  },
  "setup.c2.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.e2.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.113,
+  "crop": [
+   0.0,
+   0.19,
+   0.9012,
+   0.81
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.814,
+  "crop": [
+   0.0988,
+   0.0138,
+   0.8025,
+   0.9862
+  ]
  },
  "setup.e4.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.18,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8475
+  ]
  },
  "setup.e4.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e4.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.0,
+   0.09,
+   0.9875,
+   0.91
+  ]
  },
  "setup.e4.3": {
   "src": "media/img/sci.habitats.habitats.L3/setup.e4.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.986,
+  "crop": [
+   0.0538,
+   0.065,
+   0.9025,
+   0.915
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0,
+   0.2162,
+   1.0,
+   0.7688
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.821,
+  "crop": [
+   0.0762,
+   0.045,
+   0.7388,
+   0.9
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.0,
+   0.1988,
+   1.0,
+   0.6862
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.1": {
   "src": "media/img/sci.habitats.habitats.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.0,
+   0.1198,
+   1.0,
+   0.8802
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.habitats.habitats.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.05,
+   0.0416,
+   0.9,
+   0.9318
+  ]
  },
  "story.0": {
   "src": "media/img/sci.habitats.habitats.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.habitats.habitats.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.habitats.habitats.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.habitats.habitats.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.habitats.habitats.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.habitats.habitats.L3/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": "media/img/sci.habitats.habitats.L3/summary.webp",
  "term.0": {
   "src": "media/img/sci.habitats.habitats.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.habitats.habitats.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.981,
+  "crop": [
+   0.0375,
+   0.0188,
+   0.925,
+   0.9425
+  ]
  },
  "term.10": {
   "src": "media/img/sci.habitats.habitats.L3/term.10.webp",
-  "credit": "Rohit Naniwadekar, CC BY, via iNaturalist"
+  "credit": "Rohit Naniwadekar, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.11": {
   "src": "media/img/sci.habitats.habitats.L3/term.11.webp",
-  "credit": "Designed in Canva"
+  "credit": "Designed in Canva",
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.habitats.habitats.L3/term.12.webp",
-  "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+  "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+  "ar": 0.875
  },
  "term.13": {
   "src": "media/img/sci.habitats.habitats.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.968,
+  "crop": [
+   0.1013,
+   0.12,
+   0.8338,
+   0.8612
+  ]
  },
  "term.14": {
   "src": "media/img/sci.habitats.habitats.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.506,
+  "crop": [
+   0.065,
+   0.2225,
+   0.87,
+   0.5775
+  ]
  },
  "term.15": {
   "src": "media/img/sci.habitats.habitats.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.habitats.habitats.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.17": {
   "src": "media/img/sci.habitats.habitats.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.habitats.habitats.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.0462,
+   0.1238,
+   0.9225,
+   0.6688
+  ]
  },
  "term.2": {
   "src": "media/img/sci.habitats.habitats.L3/term.2.webp",
-  "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+  "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.3": {
   "src": "media/img/sci.habitats.habitats.L3/term.3.webp",
-  "credit": "sam-rajnikant, CC BY, via iNaturalist"
+  "credit": "sam-rajnikant, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.4": {
   "src": "media/img/sci.habitats.habitats.L3/term.4.webp",
-  "credit": "Subhadra Devi, CC BY, via iNaturalist"
+  "credit": "Subhadra Devi, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.5": {
   "src": "media/img/sci.habitats.habitats.L3/term.5.webp",
-  "credit": "SUBHASHGHULE, CC0, via iNaturalist"
+  "credit": "SUBHASHGHULE, CC0, via iNaturalist",
+  "ar": 1.182
  },
  "term.6": {
   "src": "media/img/sci.habitats.habitats.L3/term.6.webp",
-  "credit": "🪶🐾☘️Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
+  "credit": "🪶🐾☘️Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "term.7": {
   "src": "media/img/sci.habitats.habitats.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.649,
+  "crop": [
+   0.0,
+   0.3938,
+   1.0,
+   0.6062
+  ]
  },
  "term.8": {
   "src": "media/img/sci.habitats.habitats.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.0,
+   0.1162,
+   1.0,
+   0.8838
+  ]
  },
  "term.9": {
   "src": "media/img/sci.habitats.habitats.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

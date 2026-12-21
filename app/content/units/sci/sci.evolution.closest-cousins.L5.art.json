@@ -1,238 +1,423 @@
 {
  "expl.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.291,
+  "crop": [
+   0.0688,
+   0.0333,
+   0.8988,
+   0.9283
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9133
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.97,
+   0.8733
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.383,
+  "crop": [
+   0.0432,
+   0.0653,
+   0.9568,
+   0.9213
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.13": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.1512,
+   0.0333,
+   0.7725,
+   0.825
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.5": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.7": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.795,
+  "crop": [
+   0.205,
+   0.0333,
+   0.5337,
+   0.895
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.1175,
+   0.035,
+   0.85,
+   0.86
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.evolution.closest-cousins.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.639,
+  "crop": [
+   0.0213,
+   0.0333,
+   0.9425,
+   0.7667
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0512,
+   0.035,
+   0.8725,
+   0.7967
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.0538,
+   0.035,
+   0.8938,
+   0.765
+  ]
  },
  "intro": {
   "src": "media/img/sci.evolution.closest-cousins.L5/intro.webp",
-  "credit": "Wairambar Rainforest, CC BY, via iNaturalist"
+  "credit": "Wairambar Rainforest, CC BY, via iNaturalist",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.45,
+  "crop": [
+   0.0,
+   0.1125,
+   0.9655,
+   0.8875
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8783
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.541,
+  "crop": [
+   0.31,
+   0.035,
+   0.3825,
+   0.9433
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.4": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e1.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.312,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.95
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.3": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.evolution.closest-cousins.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.evolution.closest-cousins.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.evolution.closest-cousins.L5/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.evolution.closest-cousins.L5/story.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.8233
+  ]
  },
  "summary": {
   "src": "media/img/sci.evolution.closest-cousins.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.05,
+  "crop": [
+   0.1325,
+   0.0233,
+   0.735,
+   0.9333
+  ]
  },
  "term.12": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.15": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.17.webp",
-  "credit": "Jim Moore (Maryland), CC BY, via iNaturalist"
+  "credit": "Jim Moore (Maryland), CC BY, via iNaturalist",
+  "ar": 1.394
  },
  "term.2": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.969,
+  "crop": [
+   0.2462,
+   0.0333,
+   0.6938,
+   0.955
+  ]
  },
  "term.4": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.2525,
+   0.0333,
+   0.69,
+   0.9617
+  ]
  },
  "term.5": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.0362,
+   0.035,
+   0.9225,
+   0.8933
+  ]
  },
  "term.6": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.11,
+   0.0333,
+   0.84,
+   0.8783
+  ]
  },
  "term.7": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.382,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8238,
+   0.795
+  ]
  },
  "term.9": {
   "src": "media/img/sci.evolution.closest-cousins.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

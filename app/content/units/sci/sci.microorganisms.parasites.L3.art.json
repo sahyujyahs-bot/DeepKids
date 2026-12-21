@@ -1,278 +1,581 @@
 {
  "expl.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.0749,
+   1.0,
+   0.8552
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.1.webp",
-  "credit": "stli_, CC BY, via iNaturalist"
+  "credit": "stli_, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.167,
+  "crop": [
+   0.0838,
+   0.1462,
+   0.89,
+   0.7625
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.3.webp",
-  "credit": "Ludivine Lamare, CC BY, via iNaturalist"
+  "credit": "Ludivine Lamare, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.4.webp",
-  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "expl.5": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.523,
+  "crop": [
+   0.01,
+   0.01,
+   0.975,
+   0.8519
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.6.webp",
-  "credit": "Rodolfo Salinas Villarreal, CC BY, via iNaturalist"
+  "credit": "Rodolfo Salinas Villarreal, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "expl.7": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.1225,
+   0.2562,
+   0.7362,
+   0.7062
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0,
+   0.1638,
+   1.0,
+   0.67
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.microorganisms.parasites.L3/expl.9.webp",
-  "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+  "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.0375,
+   0.1062,
+   0.925,
+   0.7088
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.56,
+  "crop": [
+   0.0075,
+   0.23,
+   0.9925,
+   0.6362
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.a3.webp",
-  "credit": "Sayee Girdhari, CC BY, via iNaturalist"
+  "credit": "Sayee Girdhari, CC BY, via iNaturalist",
+  "ar": 0.999
  },
  "flow.a4": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.055,
+   0.0888,
+   0.89,
+   0.7638
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.695
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.a6.webp",
-  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+  "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.931,
+  "crop": [
+   0.0912,
+   0.055,
+   0.795,
+   0.8538
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.2112,
+   1.0,
+   0.6225
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.045,
+  "crop": [
+   0.0362,
+   0.0438,
+   0.9388,
+   0.8988
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.p1": {
   "src": "media/img/sci.microorganisms.parasites.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.0462,
+   0.0962,
+   0.94,
+   0.805
+  ]
  },
  "intro": {
   "src": "media/img/sci.microorganisms.parasites.L3/intro.webp",
-  "credit": "Rupert Lees, CC BY, via iNaturalist"
+  "credit": "Rupert Lees, CC BY, via iNaturalist",
+  "ar": 1.485,
+  "crop": [
+   0.0,
+   0.179,
+   0.93,
+   0.501
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.156,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.865
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.96,
+  "crop": [
+   0.0925,
+   0.0238,
+   0.8775,
+   0.9138
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.917,
+  "crop": [
+   0.015,
+   0.025,
+   0.8938,
+   0.975
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.917,
+  "crop": [
+   0.115,
+   0.0762,
+   0.77,
+   0.84
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.025,
+   0.0338,
+   0.95,
+   0.74
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.0,
+   0.1238,
+   1.0,
+   0.8762
+  ]
  },
  "setup.a6.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0,
+   0.2088,
+   1.0,
+   0.7912
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c1.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.03,
+  "crop": [
+   0.0,
+   0.3444,
+   1.0,
+   0.6556
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.53,
+  "crop": [
+   0.0,
+   0.1298,
+   1.0,
+   0.8702
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.932,
+  "crop": [
+   0.12,
+   0.075,
+   0.7762,
+   0.8325
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.97,
+  "crop": [
+   0.0738,
+   0.0375,
+   0.8612,
+   0.8875
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.0,
+   0.1788,
+   0.9975,
+   0.7662
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.949,
+  "crop": [
+   0.015,
+   0.1362,
+   0.965,
+   0.495
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.997,
+  "crop": [
+   0.0462,
+   0.0462,
+   0.9162,
+   0.9188
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.023,
+  "crop": [
+   0.165,
+   0.0649,
+   0.6725,
+   0.8752
+  ]
  },
  "story.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.microorganisms.parasites.L3/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.microorganisms.parasites.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.microorganisms.parasites.L3/summary.webp",
-  "credit": "Ashwin Viswanathan, CC BY, via iNaturalist"
+  "credit": "Ashwin Viswanathan, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.898,
+  "crop": [
+   0.1488,
+   0.0262,
+   0.8162,
+   0.9088
+  ]
  },
  "term.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.067,
+  "crop": [
+   0.075,
+   0.045,
+   0.8538,
+   0.8
+  ]
  },
  "term.10": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.0,
+   0.185,
+   0.97,
+   0.79
+  ]
  },
  "term.11": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.0,
+   0.0362,
+   0.9462,
+   0.8462
+  ]
  },
  "term.12": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0,
+   0.22,
+   1.0,
+   0.78
+  ]
  },
  "term.13": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0075,
+   0.1512,
+   0.9825,
+   0.78
+  ]
  },
  "term.2": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.2.webp",
-  "credit": "stli_, CC BY, via iNaturalist"
+  "credit": "stli_, CC BY, via iNaturalist",
+  "ar": 0.999
  },
  "term.3": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.959,
+  "crop": [
+   0.0562,
+   0.0562,
+   0.8875,
+   0.925
+  ]
  },
  "term.4": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.4.webp",
-  "credit": "Justin Williams, CC BY, via iNaturalist"
+  "credit": "Justin Williams, CC BY, via iNaturalist",
+  "ar": 1.569,
+  "crop": [
+   0.275,
+   0.2472,
+   0.5238,
+   0.5038
+  ]
  },
  "term.5": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.5.webp",
-  "credit": "@dineshphotography7797, CC BY, via iNaturalist"
+  "credit": "@dineshphotography7797, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.6": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.6.webp",
-  "credit": "chiragmunje, CC BY, via iNaturalist"
+  "credit": "chiragmunje, CC BY, via iNaturalist",
+  "ar": 1.394
  },
  "term.7": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.7.webp",
-  "credit": "Sandra H Statner, CC BY, via iNaturalist"
+  "credit": "Sandra H Statner, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.8": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.0,
+   0.0712,
+   0.9462,
+   0.8725
+  ]
  },
  "term.9": {
   "src": "media/img/sci.microorganisms.parasites.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.0738,
+   0.0975,
+   0.87,
+   0.785
+  ]
  }
 }

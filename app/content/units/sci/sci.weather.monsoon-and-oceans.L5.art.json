@@ -1,230 +1,556 @@
 {
  "expl.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.0575,
+   0.0317,
+   0.9425,
+   0.905
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.487,
+  "crop": [
+   0.0101,
+   0.0345,
+   0.9899,
+   0.8868
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.591,
+  "crop": [
+   0.0075,
+   0.0183,
+   0.9925,
+   0.8317
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.425,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8283
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.0688,
+   0.0333,
+   0.8738,
+   0.8783
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.3": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.461,
+  "crop": [
+   0.0425,
+   0.0059,
+   0.915,
+   0.9785
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0825,
+   0.0055,
+   0.8338,
+   0.9945
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0325,
+   0.0317,
+   0.935,
+   0.8417
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.9": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562
  },
  "flow.a1": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.858,
+  "crop": [
+   0.1862,
+   0.33,
+   0.555,
+   0.3983
+  ]
  },
  "intro": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/intro.webp",
-  "credit": "NASA/JPL Ocean Surface Topography Team, public domain"
+  "credit": "NASA/JPL Ocean Surface Topography Team, public domain",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.812,
+  "crop": [
+   0.0488,
+   0.2739,
+   0.9138,
+   0.4878
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.407,
+  "crop": [
+   0.0,
+   0.1202,
+   0.929,
+   0.8798
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.179,
+  "crop": [
+   0.0488,
+   0.2214,
+   0.915,
+   0.6304
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.623,
+  "crop": [
+   0.0,
+   0.1783,
+   1.0,
+   0.8217
+  ]
  },
  "story.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.1662,
+   0.02,
+   0.6662,
+   0.9283
+  ]
+ },
+ "term.0": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.0.webp",
+  "drawn": true,
+  "ar": 1.068,
+  "crop": [
+   0.125,
+   0.02,
+   0.75,
+   0.9367
+  ]
+ },
+ "term.1": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.1.webp",
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.1288,
+   0.0133,
+   0.8138,
+   0.96
+  ]
  },
  "term.10": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.0438,
+   0.0333,
+   0.8988,
+   0.9517
+  ]
  },
  "term.11": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.406,
+  "crop": [
+   0.0633,
+   0.1125,
+   0.9367,
+   0.8875
+  ]
  },
  "term.13": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.1425,
+   0.0333,
+   0.7138,
+   0.9283
+  ]
  },
  "term.14": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.1733,
+   1.0,
+   0.8267
+  ]
  },
  "term.16": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.734,
+  "crop": [
+   0.245,
+   0.035,
+   0.51,
+   0.9267
+  ]
  },
  "term.17": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0438,
+   0.0333,
+   0.91,
+   0.9467
+  ]
  },
  "term.18": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.0438,
+   0.035,
+   0.925,
+   0.945
+  ]
  },
  "term.19": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0438,
+   0.0333,
+   0.8988,
+   0.9467
+  ]
+ },
+ "term.2": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.2.webp",
+  "drawn": true,
+  "ar": 0.858,
+  "crop": [
+   0.17,
+   0.015,
+   0.6338,
+   0.985
+  ]
  },
  "term.20": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0438,
+   0.0333,
+   0.8988,
+   0.9467
+  ]
  },
  "term.21": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.319,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.945
+  ]
  },
  "term.22": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.657,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9675,
+   0.7783
+  ]
+ },
+ "term.23": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.23.webp",
+  "drawn": true,
+  "ar": 1.803,
+  "crop": [
+   0.0075,
+   0.0633,
+   0.985,
+   0.7283
+  ]
+ },
+ "term.24": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.24.webp",
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.0062,
+   0.0317,
+   0.8362,
+   0.9583
+  ]
  },
  "term.26": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.86,
+   0.8783
+  ]
  },
  "term.27": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.281,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.86,
+   0.895
+  ]
  },
  "term.28": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.9283
+  ]
  },
  "term.29": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.466,
+  "crop": [
+   0.0211,
+   0.11,
+   0.9789,
+   0.89
+  ]
  },
  "term.3": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.33": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.1788,
+   0.0333,
+   0.7725,
+   0.9617
+  ]
+ },
+ "term.34": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.34.webp",
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.0062,
+   0.0517,
+   0.9875,
+   0.8067
+  ]
  },
  "term.4": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.986,
+  "crop": [
+   0.145,
+   0.035,
+   0.6975,
+   0.9433
+  ]
  },
  "term.5": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.9533
+  ]
+ },
+ "term.8": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.8.webp",
+  "drawn": true,
+  "ar": 0.892,
+  "crop": [
+   0.1825,
+   0.025,
+   0.6288,
+   0.94
+  ]
  }
 }

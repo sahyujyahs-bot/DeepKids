@@ -1,322 +1,647 @@
 {
  "expl.0": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.191,
+  "crop": [
+   0.0725,
+   0.0333,
+   0.8588,
+   0.9617
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.95,
+   0.9333
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.522,
+  "crop": [
+   0.0188,
+   0.035,
+   0.9625,
+   0.8433
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.361,
+  "crop": [
+   0.0325,
+   0.035,
+   0.91,
+   0.8917
+  ]
+ },
+ "expl.12": {
+  "src": "media/img/sci.ecology.biodiversity.L4/expl.12.webp",
+  "drawn": true,
+  "ar": 0.896,
+  "crop": [
+   0.1588,
+   0.015,
+   0.6438,
+   0.9583
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.484,
+  "crop": [
+   0.025,
+   0.035,
+   0.9575,
+   0.86
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.9225,
+   0.9133
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.16": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.17": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.966,
+  "crop": [
+   0.0012,
+   0.035,
+   0.9975,
+   0.6767
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.485,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.8617
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.965
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.3": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.441,
+  "crop": [
+   0.0075,
+   0.02,
+   0.985,
+   0.9117
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.8162,
+   0.8233
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.463,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.875
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0138,
+   0.0333,
+   0.9238,
+   0.9117
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.ecology.biodiversity.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.ecology.biodiversity.L4/intro.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist"
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.498
  },
  "roots.0": {
   "src": "media/img/sci.ecology.biodiversity.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 0.874,
+  "crop": [
+   0.1843,
+   0.0281,
+   0.6372,
+   0.9719
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.095,
+   0.0333,
+   0.785,
+   0.8633
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.485,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.96,
+   0.8617
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.ecology.biodiversity.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.ecology.biodiversity.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.502,
+  "crop": [
+   0.02,
+   0.035,
+   0.9688,
+   0.86
+  ]
  },
  "story.3": {
   "src": "media/img/sci.ecology.biodiversity.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.ecology.biodiversity.L4/summary.webp",
-  "credit": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.c… · CC0 · Wikimedia Commons"
+  "credit": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.c… · CC0 · Wikimedia Commons",
+  "ar": 0.99
  },
  "term.0": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.8383
+  ]
  },
  "term.10": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.10.webp",
-  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+  "ar": 1.043
  },
  "term.13": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.16": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.065,
+   0.0333,
+   0.87,
+   0.9217
+  ]
  },
  "term.17": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.045,
+   0.0333,
+   0.91,
+   0.9283
+  ]
  },
  "term.19": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.19.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist"
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.498
  },
  "term.2": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.9283
+  ]
  },
  "term.20": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.767,
+  "crop": [
+   0.245,
+   0.035,
+   0.51,
+   0.8867
+  ]
  },
  "term.21": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.255,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.86,
+   0.9133
+  ]
  },
  "term.22": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.22.webp",
-  "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+  "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.23.webp",
-  "credit": "Parth Kansara, CC BY, via iNaturalist"
+  "credit": "Parth Kansara, CC BY, via iNaturalist",
+  "ar": 1.498
  },
  "term.24": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.12,
+   0.035,
+   0.755,
+   0.9517
+  ]
  },
  "term.26": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.9283
+  ]
  },
  "term.28": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.641,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9375,
+   0.7617
+  ]
  },
  "term.29": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.0575,
+   0.035,
+   0.81,
+   0.9517
+  ]
  },
  "term.3": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.824,
+  "crop": [
+   0.2075,
+   0.0333,
+   0.585,
+   0.9467
+  ]
  },
  "term.30": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.33": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.35.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.36": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.36.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.37": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.8783
+  ]
  },
  "term.38": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.514,
+  "crop": [
+   0.0012,
+   0.0333,
+   0.9975,
+   0.8783
+  ]
  },
  "term.39": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.221,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9667
+  ]
  },
  "term.4": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.841,
+  "crop": [
+   0.195,
+   0.0333,
+   0.61,
+   0.9667
+  ]
  },
  "term.40": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.41": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.254,
+  "crop": [
+   0.0825,
+   0.035,
+   0.865,
+   0.92
+  ]
  },
  "term.43": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.43.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.493,
+  "crop": [
+   0.0,
+   0.1074,
+   1.0,
+   0.8926
+  ]
  },
  "term.44": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.7975,
+   0.8217
+  ]
  },
  "term.45": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.45.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.46": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.708,
+  "crop": [
+   0.02,
+   0.035,
+   0.9225,
+   0.72
+  ]
  },
  "term.47": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.47.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

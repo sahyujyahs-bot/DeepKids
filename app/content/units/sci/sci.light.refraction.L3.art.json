@@ -1,366 +1,781 @@
 {
  "expl.0": {
   "src": "media/img/sci.light.refraction.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.261,
+  "crop": [
+   0.1262,
+   0.2088,
+   0.8275,
+   0.6562
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.light.refraction.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.10": {
   "src": "media/img/sci.light.refraction.L3/expl.10.webp",
-  "credit": "Andrew Parker, CC BY, via iNaturalist"
+  "credit": "Andrew Parker, CC BY, via iNaturalist",
+  "ar": 1.569
  },
  "expl.11": {
   "src": "media/img/sci.light.refraction.L3/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 2.431,
+  "crop": [
+   0.0,
+   0.2199,
+   0.9424,
+   0.5166
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.light.refraction.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.107,
+  "crop": [
+   0.08,
+   0.12,
+   0.825,
+   0.745
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.light.refraction.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0088,
+   0.115,
+   0.9825,
+   0.8475
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.light.refraction.L3/expl.2.webp",
-  "credit": "Bugpower, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Bugpower, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.778
  },
  "expl.3": {
   "src": "media/img/sci.light.refraction.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.light.refraction.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.0,
+   0.13,
+   0.9738,
+   0.815
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.light.refraction.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0,
+   0.2412,
+   1.0,
+   0.7588
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.light.refraction.L3/expl.6.webp",
-  "credit": "Dreamora96x, CC BY 4.0, via Wikimedia Commons"
+  "credit": "Dreamora96x, CC BY 4.0, via Wikimedia Commons",
+  "ar": 0.75
  },
  "expl.7": {
   "src": "media/img/sci.light.refraction.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.light.refraction.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0,
+   0.2888,
+   1.0,
+   0.7113
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.light.refraction.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.light.refraction.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.67,
+  "crop": [
+   0.0188,
+   0.1812,
+   0.9625,
+   0.5762
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.light.refraction.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0375,
+   0.11,
+   0.9625,
+   0.76
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.light.refraction.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.864,
+  "crop": [
+   0.015,
+   0.2562,
+   0.9575,
+   0.5138
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.light.refraction.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a5": {
   "src": "media/img/sci.light.refraction.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.03,
+  "crop": [
+   0.0262,
+   0.12,
+   0.8112,
+   0.7875
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.light.refraction.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.light.refraction.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.058,
+  "crop": [
+   0.0475,
+   0.115,
+   0.905,
+   0.855
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.light.refraction.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.0762,
+   0.095,
+   0.7238,
+   0.7862
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.light.refraction.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.735,
+  "crop": [
+   0.21,
+   0.03,
+   0.6612,
+   0.9
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.light.refraction.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.927,
+  "crop": [
+   0.0375,
+   0.26,
+   0.925,
+   0.48
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.light.refraction.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.629,
+  "crop": [
+   0.0225,
+   0.1862,
+   0.945,
+   0.58
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.light.refraction.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.842,
+  "crop": [
+   0.0,
+   0.1125,
+   0.9625,
+   0.5225
+  ]
  },
  "intro": {
   "src": "media/img/sci.light.refraction.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.67,
+  "crop": [
+   0.2725,
+   0.1312,
+   0.535,
+   0.7988
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.light.refraction.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.light.refraction.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a1.1": {
   "src": "media/img/sci.light.refraction.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a1.2": {
   "src": "media/img/sci.light.refraction.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.1075,
+   0.062,
+   0.785,
+   0.912
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.light.refraction.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a2.1": {
   "src": "media/img/sci.light.refraction.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0575,
+   0.058,
+   0.885,
+   0.892
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.light.refraction.L3/setup.a2.2.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.light.refraction.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a3.1": {
   "src": "media/img/sci.light.refraction.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a4.0": {
   "src": "media/img/sci.light.refraction.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.565,
+  "crop": [
+   0.095,
+   0.0,
+   0.9,
+   0.92
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.light.refraction.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.a5.0": {
   "src": "media/img/sci.light.refraction.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.0,
+  "crop": [
+   0.0,
+   0.2,
+   1.0,
+   0.8
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.light.refraction.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.18,
+  "crop": [
+   0.0,
+   0.266,
+   1.0,
+   0.734
+  ]
  },
  "setup.a5.2": {
   "src": "media/img/sci.light.refraction.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.1075,
+   0.074,
+   0.785,
+   0.9
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.light.refraction.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.139,
+  "crop": [
+   0.0,
+   0.252,
+   1.0,
+   0.748
+  ]
  },
  "setup.a6.1": {
   "src": "media/img/sci.light.refraction.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.98,
+  "crop": [
+   0.0,
+   0.192,
+   1.0,
+   0.808
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.light.refraction.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.0,
+   0.1188,
+   1.0,
+   0.8812
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.light.refraction.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.2": {
   "src": "media/img/sci.light.refraction.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c2.0": {
   "src": "media/img/sci.light.refraction.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0,
+   0.1737,
+   1.0,
+   0.8262
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.light.refraction.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0,
+   0.1737,
+   1.0,
+   0.8262
+  ]
  },
  "setup.c2.2": {
   "src": "media/img/sci.light.refraction.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0,
+   0.1462,
+   1.0,
+   0.8538
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.light.refraction.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.019,
+  "crop": [
+   0.0,
+   0.2025,
+   0.7388,
+   0.725
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.light.refraction.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.0,
+   0.0,
+   0.9162,
+   0.9412
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.light.refraction.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.781,
+  "crop": [
+   0.2088,
+   0.0,
+   0.7462,
+   0.955
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.light.refraction.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0038,
+   0.1025,
+   0.9962,
+   0.8562
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.light.refraction.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.light.refraction.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.light.refraction.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.003,
+  "crop": [
+   0.1262,
+   0.0,
+   0.785,
+   0.7825
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.light.refraction.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.839,
+  "crop": [
+   0.0,
+   0.3787,
+   1.0,
+   0.5438
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.light.refraction.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.light.refraction.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.025,
+   0.0462,
+   0.9725,
+   0.85
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.light.refraction.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.096,
+  "crop": [
+   0.025,
+   0.0213,
+   0.9725,
+   0.8875
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.light.refraction.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0,
+   0.1662,
+   1.0,
+   0.8338
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.light.refraction.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.165,
+   0.1775,
+   0.7938,
+   0.6925
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.light.refraction.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.023,
+  "crop": [
+   0.0688,
+   0.1312,
+   0.7163,
+   0.7
+  ]
  },
  "setup.g2.2": {
   "src": "media/img/sci.light.refraction.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.965,
+  "crop": [
+   0.115,
+   0.0375,
+   0.8562,
+   0.8875
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.light.refraction.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.light.refraction.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.2": {
   "src": "media/img/sci.light.refraction.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.319,
+  "crop": [
+   0.0238,
+   0.2013,
+   0.9762,
+   0.74
+  ]
  },
  "story.0": {
   "src": "media/img/sci.light.refraction.L3/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.light.refraction.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.light.refraction.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.light.refraction.L3/story.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.5": {
   "src": "media/img/sci.light.refraction.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.light.refraction.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0975,
+   0.1775,
+   0.8962,
+   0.7125
+  ]
  },
  "term.0": {
   "src": "media/img/sci.light.refraction.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0038,
+   0.03,
+   0.9175,
+   0.7475
+  ]
  },
  "term.1": {
   "src": "media/img/sci.light.refraction.L3/term.1.webp",
-  "credit": "MarshyBoardwalk, CC0, via Wikimedia Commons"
+  "credit": "MarshyBoardwalk, CC0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "term.10": {
   "src": "media/img/sci.light.refraction.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.025,
+   0.1462,
+   0.9562,
+   0.7488
+  ]
  },
  "term.11": {
   "src": "media/img/sci.light.refraction.L3/term.11.webp",
-  "credit": "Phillips, R. J. (Richard Jones), Public domain, via Wikimedia Commons"
+  "credit": "Phillips, R. J. (Richard Jones), Public domain, via Wikimedia Commons",
+  "ar": 1.822
  },
  "term.12": {
   "src": "media/img/sci.light.refraction.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.015,
+   0.175,
+   0.8462,
+   0.6488
+  ]
  },
  "term.13": {
   "src": "media/img/sci.light.refraction.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.778,
+  "crop": [
+   0.1713,
+   0.0825,
+   0.6575,
+   0.845
+  ]
  },
  "term.14": {
   "src": "media/img/sci.light.refraction.L3/term.14.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.15": {
   "src": "media/img/sci.light.refraction.L3/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.light.refraction.L3/term.16.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.013
  },
  "term.17": {
   "src": "media/img/sci.light.refraction.L3/term.17.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "term.2": {
   "src": "media/img/sci.light.refraction.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.09,
+   0.15,
+   0.8188,
+   0.72
+  ]
  },
  "term.3": {
   "src": "media/img/sci.light.refraction.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.881,
+  "crop": [
+   0.0738,
+   0.0,
+   0.8812,
+   1.0
+  ]
  },
  "term.4": {
   "src": "media/img/sci.light.refraction.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.889,
+  "crop": [
+   0.2225,
+   0.19,
+   0.6325,
+   0.7113
+  ]
  },
  "term.5": {
   "src": "media/img/sci.light.refraction.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0075,
+   0.1838,
+   0.8962,
+   0.6912
+  ]
  },
  "term.6": {
   "src": "media/img/sci.light.refraction.L3/term.6.webp",
-  "credit": "The original uploader was Mis306 at English Wikibooks., Public domain, via Wikimedia Commons"
+  "credit": "The original uploader was Mis306 at English Wikibooks., Public domain, via Wikimedia Commons",
+  "ar": 1.521,
+  "crop": [
+   0.029,
+   0.1164,
+   0.9516,
+   0.8362
+  ]
  },
  "term.7": {
   "src": "media/img/sci.light.refraction.L3/term.7.webp",
-  "credit": "Heptagon, Public domain, via Wikimedia Commons"
+  "credit": "Heptagon, Public domain, via Wikimedia Commons",
+  "ar": 1.501
  },
  "term.8": {
   "src": "media/img/sci.light.refraction.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.015,
+   0.185,
+   0.815,
+   0.63
+  ]
  },
  "term.9": {
   "src": "media/img/sci.light.refraction.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

@@ -1,338 +1,842 @@
 {
  "expl.0": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.02,
+   0.035,
+   0.9738,
+   0.81
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.1,
+   0.0333,
+   0.8038,
+   0.845
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.8888,
+   0.8783
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.1125,
+   0.035,
+   0.7612,
+   0.8533
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.055,
+   0.0333,
+   0.91,
+   0.9067
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8788,
+   0.8667
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.368,
+  "crop": [
+   0.0175,
+   0.0333,
+   0.845,
+   0.8233
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.722,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8888,
+   0.6883
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.0325,
+   0.035,
+   0.81,
+   0.9583
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.193,
+  "crop": [
+   0.07,
+   0.035,
+   0.81,
+   0.905
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.682,
+  "crop": [
+   0.0075,
+   0.035,
+   0.98,
+   0.7767
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.565,
+  "crop": [
+   0.02,
+   0.035,
+   0.9312,
+   0.7933
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.7": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.055,
+   0.035,
+   0.875,
+   0.8533
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.055,
+   0.0333,
+   0.89,
+   0.8617
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.83,
+   0.9467
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.608,
+  "crop": [
+   0.0888,
+   0.165,
+   0.8762,
+   0.7267
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.603,
+  "crop": [
+   0.0412,
+   0.1233,
+   0.9238,
+   0.7683
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.304,
+  "crop": [
+   0.07,
+   0.3267,
+   0.8838,
+   0.3567
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.422,
+  "crop": [
+   0.0275,
+   0.065,
+   0.9388,
+   0.88
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.752,
+  "crop": [
+   0.015,
+   0.1333,
+   0.9788,
+   0.745
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.269,
+  "crop": [
+   0.0588,
+   0.3233,
+   0.8825,
+   0.36
+  ]
  },
  "intro": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.1": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8875,
+   0.8783
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.339,
+  "crop": [
+   0.048,
+   0.0205,
+   0.9328,
+   0.9284
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.912,
+  "crop": [
+   0.0688,
+   0.035,
+   0.6362,
+   0.93
+  ]
  },
  "summary": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.7988,
+   0.9467
+  ]
  },
  "term.0": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.011,
+  "crop": [
+   0.145,
+   0.0333,
+   0.71,
+   0.9367
+  ]
  },
  "term.1": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.768,
+  "crop": [
+   0.2325,
+   0.0333,
+   0.535,
+   0.9283
+  ]
  },
  "term.10": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.964,
+  "crop": [
+   0.245,
+   0.0333,
+   0.4738,
+   0.655
+  ]
  },
  "term.11": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.744,
+  "crop": [
+   0.2037,
+   0.0333,
+   0.53,
+   0.95
+  ]
  },
  "term.12": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.857,
+  "crop": [
+   0.2125,
+   0.0333,
+   0.575,
+   0.895
+  ]
  },
  "term.14": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.86,
+  "crop": [
+   0.265,
+   0.035,
+   0.47,
+   0.7283
+  ]
  },
  "term.15": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.1438,
+   0.0333,
+   0.5612,
+   0.69
+  ]
  },
  "term.16": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9283
+  ]
  },
  "term.17": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.846,
+  "crop": [
+   0.195,
+   0.0333,
+   0.61,
+   0.9617
+  ]
  },
  "term.18": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.105,
+   0.0333,
+   0.79,
+   0.8383
+  ]
  },
  "term.19": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0825,
+   0.035,
+   0.8625,
+   0.6383
+  ]
  },
  "term.2": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.991,
+  "crop": [
+   0.17,
+   0.0333,
+   0.66,
+   0.8883
+  ]
  },
  "term.20": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.725,
+  "crop": [
+   0.2475,
+   0.0333,
+   0.505,
+   0.9283
+  ]
  },
  "term.21": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.321,
+  "crop": [
+   0.0575,
+   0.035,
+   0.885,
+   0.8933
+  ]
  },
  "term.22": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.706,
+  "crop": [
+   0.3038,
+   0.035,
+   0.3938,
+   0.7433
+  ]
  },
  "term.23": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.839,
+  "crop": [
+   0.0312,
+   0.035,
+   0.9012,
+   0.6533
+  ]
  },
  "term.24": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.991,
+  "crop": [
+   0.1775,
+   0.0333,
+   0.6775,
+   0.9117
+  ]
  },
  "term.25": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.052,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.7062,
+   0.895
+  ]
  },
  "term.26": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.0562,
+   0.035,
+   0.8612,
+   0.8267
+  ]
  },
  "term.27": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.594,
+  "crop": [
+   0.055,
+   0.0333,
+   0.9025,
+   0.755
+  ]
  },
  "term.28": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.8567
+  ]
  },
  "term.29": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.685,
+  "crop": [
+   0.27,
+   0.0333,
+   0.46,
+   0.895
+  ]
  },
  "term.3": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.045,
+   0.035,
+   0.91,
+   0.8933
+  ]
  },
  "term.30": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.632,
+  "crop": [
+   0.2812,
+   0.0333,
+   0.4362,
+   0.92
+  ]
  },
  "term.31": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.165,
+   0.0333,
+   0.6512,
+   0.715
+  ]
  },
  "term.32": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.048,
+  "crop": [
+   0.145,
+   0.0333,
+   0.6512,
+   0.8283
+  ]
  },
  "term.33": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.887,
+  "crop": [
+   0.1825,
+   0.0333,
+   0.635,
+   0.955
+  ]
  },
  "term.34": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.387,
+  "crop": [
+   0.055,
+   0.035,
+   0.8875,
+   0.8533
+  ]
  },
  "term.35": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.676,
+  "crop": [
+   0.255,
+   0.0333,
+   0.49,
+   0.9667
+  ]
  },
  "term.36": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.949,
+  "crop": [
+   0.2312,
+   0.035,
+   0.5375,
+   0.755
+  ]
  },
  "term.37": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0375,
+   0.0333,
+   0.925,
+   0.8217
+  ]
  },
  "term.38": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.055,
+   0.035,
+   0.89,
+   0.7933
+  ]
  },
  "term.39": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.055,
+  "crop": [
+   0.0562,
+   0.0333,
+   0.8888,
+   0.5767
+  ]
  },
  "term.4": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.735,
+   0.895
+  ]
  },
  "term.40": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.798,
+  "crop": [
+   0.2575,
+   0.0333,
+   0.485,
+   0.81
+  ]
  },
  "term.41": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.686,
+  "crop": [
+   0.0262,
+   0.035,
+   0.9062,
+   0.7167
+  ]
  },
  "term.42": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.43": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.549,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.7617
+  ]
  },
  "term.44": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.8233
+  ]
  },
  "term.45": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.45.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.075,
+   0.035,
+   0.85,
+   0.8917
+  ]
  },
  "term.46": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.866,
+  "crop": [
+   0.2325,
+   0.035,
+   0.535,
+   0.8233
+  ]
  },
  "term.47": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.47.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.17,
+   0.0333,
+   0.6412,
+   0.7717
+  ]
  },
  "term.6": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.08,
+   0.035,
+   0.8388,
+   0.745
+  ]
  },
  "term.7": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.666,
+  "crop": [
+   0.16,
+   0.0333,
+   0.735,
+   0.5883
+  ]
  },
  "term.8": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.635,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.7217
+  ]
  },
  "term.9": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.245,
+   0.035,
+   0.45,
+   0.66
+  ]
  }
 }

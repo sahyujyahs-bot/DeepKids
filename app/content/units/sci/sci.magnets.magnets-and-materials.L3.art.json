@@ -4,146 +4,251 @@
  "expl.10": "media/img/sci.magnets.magnets-and-materials.L3/expl.10.svg",
  "expl.11": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/expl.11.webp",
-  "credit": "Nigel Voaden, CC BY, via iNaturalist"
+  "credit": "Nigel Voaden, CC BY, via iNaturalist",
+  "ar": 1.937,
+  "crop": [
+   0.0,
+   0.2251,
+   1.0,
+   0.7749
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.857,
+  "crop": [
+   0.1788,
+   0.1675,
+   0.6512,
+   0.76
+  ]
  },
  "expl.2": "media/img/sci.magnets.magnets-and-materials.L3/expl.2.svg",
  "expl.3": "media/img/sci.magnets.magnets-and-materials.L3/expl.3.svg",
  "expl.4": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.014,
+  "crop": [
+   0.1825,
+   0.2775,
+   0.625,
+   0.6162
+  ]
  },
  "expl.5": "media/img/sci.magnets.magnets-and-materials.L3/expl.5.svg",
  "expl.6": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/expl.6.webp",
-  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons"
+  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.619
  },
  "expl.7": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": "media/img/sci.magnets.magnets-and-materials.L3/expl.8.svg",
  "expl.9": "media/img/sci.magnets.magnets-and-materials.L3/expl.9.svg",
  "flow.a1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a2.webp",
-  "credit": "Alexander Wilmer Duff, Public domain, via Wikimedia Commons"
+  "credit": "Alexander Wilmer Duff, Public domain, via Wikimedia Commons",
+  "ar": 1.558
  },
  "flow.a3": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.606,
+  "crop": [
+   0.0,
+   0.2125,
+   1.0,
+   0.3838
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.923,
+  "crop": [
+   0.0438,
+   0.0338,
+   0.84,
+   0.91
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a5.webp",
-  "credit": "Sundar Lakshmanan, CC BY, via iNaturalist"
+  "credit": "Sundar Lakshmanan, CC BY, via iNaturalist",
+  "ar": 1.331
  },
  "flow.a6": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a6.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.504
  },
  "flow.a7": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.a7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.06,
+   0.2812,
+   0.925,
+   0.6788
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.953,
+  "crop": [
+   0.17,
+   0.3238,
+   0.64,
+   0.6712
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.562,
+  "crop": [
+   0.0375,
+   0.2875,
+   0.9625,
+   0.6162
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.0275,
+   0.1138,
+   0.925,
+   0.81
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.037,
+  "crop": [
+   0.05,
+   0.045,
+   0.9075,
+   0.875
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.e3.webp",
-  "credit": "Tatiana Gerus from Brisbane, Australia, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Tatiana Gerus from Brisbane, Australia, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.25
  },
  "flow.p1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.0375,
+   0.11,
+   0.925,
+   0.7938
+  ]
  },
  "intro": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/intro.webp",
-  "credit": "OpenStax, CC BY 4.0, via Wikimedia Commons"
+  "credit": "OpenStax, CC BY 4.0, via Wikimedia Commons",
+  "ar": 1.56
  },
  "roots.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": "media/img/sci.magnets.magnets-and-materials.L3/setup.a1.0.svg",
  "setup.a1.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": "media/img/sci.magnets.magnets-and-materials.L3/setup.a2.0.svg",
  "setup.a2.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.a2.2.svg",
  "setup.a3.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0,
+   0.2062,
+   1.0,
+   0.7938
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": "media/img/sci.magnets.magnets-and-materials.L3/setup.a4.1.svg",
  "setup.a5.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a7.0": "media/img/sci.magnets.magnets-and-materials.L3/setup.a7.0.svg",
  "setup.a7.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.a7.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c1.1": "media/img/sci.magnets.magnets-and-materials.L3/setup.c1.1.svg",
  "setup.c1.2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c2.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.c2.1": "media/img/sci.magnets.magnets-and-materials.L3/setup.c2.1.svg",
  "setup.e1.0": "media/img/sci.magnets.magnets-and-materials.L3/setup.e1.0.svg",
@@ -151,79 +256,126 @@
  "setup.e1.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.e1.2.svg",
  "setup.e2.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.306,
+  "crop": [
+   0.3975,
+   0.0425,
+   0.235,
+   0.7688
+  ]
  },
  "setup.e2.1": "media/img/sci.magnets.magnets-and-materials.L3/setup.e2.1.svg",
  "setup.e2.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.e2.2.svg",
  "setup.e3.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.848,
+  "crop": [
+   0.255,
+   0.1025,
+   0.6825,
+   0.805
+  ]
  },
  "setup.e3.1": "media/img/sci.magnets.magnets-and-materials.L3/setup.e3.1.svg",
  "setup.e3.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.e3.2.svg",
  "setup.g1.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.19,
+  "crop": [
+   0.0,
+   0.015,
+   1.0,
+   0.84
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.0,
+   0.1162,
+   1.0,
+   0.8838
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.g2.2.svg",
  "setup.p1.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.p1.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538
  },
  "setup.p1.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.p1.2.svg",
  "story.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.18,
+  "crop": [
+   0.0375,
+   0.11,
+   0.9025,
+   0.765
+  ]
  },
  "term.0": "media/img/sci.magnets.magnets-and-materials.L3/term.0.svg",
  "term.1": "media/img/sci.magnets.magnets-and-materials.L3/term.1.svg",
  "term.10": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.10.webp",
-  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons"
+  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons",
+  "ar": 0.841
  },
  "term.11": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.11.webp",
-  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons"
+  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons",
+  "ar": 0.943
  },
  "term.12": "media/img/sci.magnets.magnets-and-materials.L3/term.12.svg",
  "term.13": "media/img/sci.magnets.magnets-and-materials.L3/term.13.svg",
@@ -233,28 +385,51 @@
  "term.17": "media/img/sci.magnets.magnets-and-materials.L3/term.17.svg",
  "term.18": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.0462,
+   0.0962,
+   0.8925,
+   0.7025
+  ]
  },
  "term.19": "media/img/sci.magnets.magnets-and-materials.L3/term.19.svg",
  "term.2": "media/img/sci.magnets.magnets-and-materials.L3/term.2.svg",
  "term.20": "media/img/sci.magnets.magnets-and-materials.L3/term.20.svg",
  "term.21": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.21.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.22": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.22.webp",
-  "credit": "Codrin Bucur, CC BY, via iNaturalist"
+  "credit": "Codrin Bucur, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.3": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.83,
+  "crop": [
+   0.13,
+   0.0462,
+   0.7725,
+   0.9312
+  ]
  },
  "term.4": "media/img/sci.magnets.magnets-and-materials.L3/term.4.svg",
  "term.5": "media/img/sci.magnets.magnets-and-materials.L3/term.5.svg",
  "term.6": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.043,
+  "crop": [
+   0.0338,
+   0.0825,
+   0.88,
+   0.8438
+  ]
  },
  "term.7": "media/img/sci.magnets.magnets-and-materials.L3/term.7.svg",
  "term.8": "media/img/sci.magnets.magnets-and-materials.L3/term.8.svg",

@@ -1,246 +1,493 @@
 {
  "expl.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.38,
+  "crop": [
+   0.02,
+   0.0333,
+   0.9438,
+   0.9117
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.10": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.06,
+   0.0333,
+   0.8475,
+   0.9433
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.068,
+  "crop": [
+   0.1338,
+   0.0333,
+   0.77,
+   0.9617
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9283
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.045,
+   0.0333,
+   0.865,
+   0.8717
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.945
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.5": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.0812,
+   0.0333,
+   0.7588,
+   0.945
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9175,
+   0.8733
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.09,
+   0.035,
+   0.7312,
+   0.8933
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0462,
+   0.035,
+   0.9462,
+   0.935
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.914,
+  "crop": [
+   0.1862,
+   0.035,
+   0.6475,
+   0.945
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a5": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/intro.webp",
-  "credit": "Surya, CC0, via iNaturalist"
+  "credit": "Surya, CC0, via iNaturalist",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429,
+  "crop": [
+   0.0575,
+   0.035,
+   0.8488,
+   0.7917
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0325,
+   0.0433,
+   0.935,
+   0.88
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e1.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.035,
+   1.0,
+   0.8267
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.546,
+  "crop": [
+   0.045,
+   0.0367,
+   0.91,
+   0.785
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/setup.e2.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.89
+  ]
  },
  "story.6": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/summary.webp",
-  "credit": "Carl Linnaeus · Public domain · Wikimedia Commons"
+  "credit": "Carl Linnaeus · Public domain · Wikimedia Commons",
+  "ar": 0.798
  },
  "term.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.10": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0638,
+   0.035,
+   0.8738,
+   0.7867
+  ]
  },
  "term.11": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.658,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.7117
+  ]
  },
  "term.14": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.055,
+   0.0333,
+   0.8425,
+   0.7783
+  ]
  },
  "term.15": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.222,
+  "crop": [
+   0.055,
+   0.035,
+   0.8188,
+   0.8933
+  ]
  },
  "term.16": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.343,
+  "crop": [
+   0.0115,
+   0.0639,
+   0.9328,
+   0.9258
+  ]
  },
  "term.17": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.18": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.1062,
+   0.0333,
+   0.8212,
+   0.835
+  ]
  },
  "term.19": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.145,
+  "crop": [
+   0.145,
+   0.035,
+   0.71,
+   0.8267
+  ]
  },
  "term.2": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.20": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.581,
+  "crop": [
+   0.02,
+   0.035,
+   0.98,
+   0.8267
+  ]
  },
  "term.3": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.254,
+  "crop": [
+   0.1388,
+   0.0333,
+   0.7412,
+   0.7883
+  ]
  },
  "term.4": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.02,
+  "crop": [
+   0.1575,
+   0.0333,
+   0.685,
+   0.895
+  ]
  },
  "term.5": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.2325,
+   0.0333,
+   0.535,
+   0.745
+  ]
  },
  "term.6": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8188,
+   0.8783
+  ]
  },
  "term.7": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.2325,
+   0.035,
+   0.6975,
+   0.8933
+  ]
  },
  "term.8": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.935,
+   0.895
+  ]
  },
  "term.9": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.12,
+   0.035,
+   0.8288,
+   0.8867
+  ]
  }
 }

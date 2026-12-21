@@ -1,358 +1,669 @@
 {
  "expl.0": {
   "src": "media/img/sci.community.getting-around.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.826,
+  "crop": [
+   0.0,
+   0.2212,
+   1.0,
+   0.5475
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.community.getting-around.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.353,
+  "crop": [
+   0.0,
+   0.415,
+   1.0,
+   0.425
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.community.getting-around.L1/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.11": {
   "src": "media/img/sci.community.getting-around.L1/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.12": {
   "src": "media/img/sci.community.getting-around.L1/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.13": {
   "src": "media/img/sci.community.getting-around.L1/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.community.getting-around.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.community.getting-around.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.community.getting-around.L1/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.5": {
   "src": "media/img/sci.community.getting-around.L1/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.community.getting-around.L1/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.7": {
   "src": "media/img/sci.community.getting-around.L1/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.8": {
   "src": "media/img/sci.community.getting-around.L1/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.329,
+  "crop": [
+   0.0,
+   0.2475,
+   1.0,
+   0.7525
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.community.getting-around.L1/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.community.getting-around.L1/flow.a1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a2": {
   "src": "media/img/sci.community.getting-around.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.483,
+  "crop": [
+   0.0,
+   0.1267,
+   0.9212,
+   0.8283
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.community.getting-around.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.0588,
+   0.0833,
+   0.8825,
+   0.8717
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.community.getting-around.L1/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.414,
+  "crop": [
+   0.035,
+   0.105,
+   0.9012,
+   0.85
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.community.getting-around.L1/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.124,
+  "crop": [
+   0.0312,
+   0.3333,
+   0.91,
+   0.3883
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.community.getting-around.L1/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.739,
+  "crop": [
+   0.06,
+   0.3,
+   0.8662,
+   0.4217
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.community.getting-around.L1/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.576,
+  "crop": [
+   0.0438,
+   0.1383,
+   0.93,
+   0.7867
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.community.getting-around.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.1175,
+   0.0783,
+   0.7362,
+   0.8767
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.community.getting-around.L1/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.1262,
+   0.1217,
+   0.7388,
+   0.8267
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.community.getting-around.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.121,
+  "crop": [
+   0.1262,
+   0.0633,
+   0.7438,
+   0.885
+  ]
  },
  "intro": {
   "src": "media/img/sci.community.getting-around.L1/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.community.getting-around.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.695,
+  "crop": [
+   0.0,
+   0.3438,
+   1.0,
+   0.59
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.706,
+  "crop": [
+   0.0,
+   0.3462,
+   1.0,
+   0.5863
+  ]
  },
  "setup.a5.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.455,
+  "crop": [
+   0.0,
+   0.245,
+   1.0,
+   0.6875
+  ]
  },
  "setup.a6.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a6.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0,
+   0.1312,
+   1.0,
+   0.8088
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.ch1.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.431,
+  "crop": [
+   0.0,
+   0.3012,
+   1.0,
+   0.6988
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.0,
+   0.28,
+   1.0,
+   0.72
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.928,
+  "crop": [
+   0.0,
+   0.4812,
+   1.0,
+   0.5188
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.928,
+  "crop": [
+   0.0,
+   0.4812,
+   1.0,
+   0.5188
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.community.getting-around.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.community.getting-around.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "story.0": {
   "src": "media/img/sci.community.getting-around.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.community.getting-around.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.community.getting-around.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.community.getting-around.L1/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.community.getting-around.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.895
+  ]
  },
  "term.1": {
   "src": "media/img/sci.community.getting-around.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.community.getting-around.L1/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
  },
  "term.11": {
   "src": "media/img/sci.community.getting-around.L1/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.community.getting-around.L1/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.13": {
   "src": "media/img/sci.community.getting-around.L1/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.567,
+  "crop": [
+   0.0362,
+   0.35,
+   0.9088,
+   0.58
+  ]
  },
  "term.14": {
   "src": "media/img/sci.community.getting-around.L1/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.0188,
+   0.155,
+   0.9625,
+   0.7837
+  ]
  },
  "term.15": {
   "src": "media/img/sci.community.getting-around.L1/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.16": {
   "src": "media/img/sci.community.getting-around.L1/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.17": {
   "src": "media/img/sci.community.getting-around.L1/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.community.getting-around.L1/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.19": {
   "src": "media/img/sci.community.getting-around.L1/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0,
+   0.1425,
+   1.0,
+   0.8575
+  ]
  },
  "term.2": {
   "src": "media/img/sci.community.getting-around.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.20": {
   "src": "media/img/sci.community.getting-around.L1/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.775,
+  "crop": [
+   0.1737,
+   0.1075,
+   0.6538,
+   0.8438
+  ]
  },
  "term.21": {
   "src": "media/img/sci.community.getting-around.L1/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.22": {
   "src": "media/img/sci.community.getting-around.L1/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.173,
+  "crop": [
+   0.0,
+   0.1475,
+   1.0,
+   0.8525
+  ]
  },
  "term.23": {
   "src": "media/img/sci.community.getting-around.L1/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0,
+   0.1462,
+   1.0,
+   0.8538
+  ]
  },
  "term.24": {
   "src": "media/img/sci.community.getting-around.L1/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.0638,
+   0.0912,
+   0.8725,
+   0.8438
+  ]
  },
  "term.25": {
   "src": "media/img/sci.community.getting-around.L1/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.26": {
   "src": "media/img/sci.community.getting-around.L1/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.27": {
   "src": "media/img/sci.community.getting-around.L1/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.28": {
   "src": "media/img/sci.community.getting-around.L1/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.29": {
   "src": "media/img/sci.community.getting-around.L1/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.375,
+  "crop": [
+   0.0,
+   0.2725,
+   1.0,
+   0.7275
+  ]
  },
  "term.3": {
   "src": "media/img/sci.community.getting-around.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.30": {
   "src": "media/img/sci.community.getting-around.L1/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.community.getting-around.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.community.getting-around.L1/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.6": {
   "src": "media/img/sci.community.getting-around.L1/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0,
+   0.1138,
+   1.0,
+   0.8862
+  ]
  },
  "term.7": {
   "src": "media/img/sci.community.getting-around.L1/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.0,
+   0.2925,
+   1.0,
+   0.7075
+  ]
  },
  "term.8": {
   "src": "media/img/sci.community.getting-around.L1/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.0562,
+   1.0,
+   0.8975
+  ]
  },
  "term.9": {
   "src": "media/img/sci.community.getting-around.L1/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.057,
+  "crop": [
+   0.0,
+   0.3238,
+   1.0,
+   0.4862
+  ]
  }
 }

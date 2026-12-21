@@ -1,278 +1,497 @@
 {
  "expl.0": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.10": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.451,
+  "crop": [
+   0.0725,
+   0.1133,
+   0.8612,
+   0.7917
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.8883
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "expl.15": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.16": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.18": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.20": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.3": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "expl.5": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.646,
+  "crop": [
+   0.0762,
+   0.165,
+   0.86,
+   0.6967
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332,
+  "crop": [
+   0.0144,
+   0.0749,
+   0.9251,
+   0.9251
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.532,
+  "crop": [
+   0.0525,
+   0.0125,
+   0.9075,
+   0.9875
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.ch1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.468,
+  "crop": [
+   0.0,
+   0.0,
+   0.9693,
+   0.8798
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.1512,
+   0.0767,
+   0.6975,
+   0.9233
+  ]
  },
  "story.0": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.25,
+  "crop": [
+   0.0576,
+   0.0128,
+   0.8733,
+   0.9309
+  ]
  },
  "term.1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.313,
+  "crop": [
+   0.0,
+   0.0691,
+   0.9175,
+   0.9309
+  ]
  },
  "term.10": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.752,
+  "crop": [
+   0.17,
+   0.3383,
+   0.6875,
+   0.5233
+  ]
  },
  "term.12": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.635,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.7217
+  ]
  },
  "term.13": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.728,
+  "crop": [
+   0.0,
+   0.1662,
+   0.9981,
+   0.7698
+  ]
  },
  "term.14": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0075,
+   0.035,
+   0.985,
+   0.86
+  ]
  },
  "term.15": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.41,
+  "crop": [
+   0.1438,
+   0.1967,
+   0.7312,
+   0.6917
+  ]
  },
  "term.16": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.072,
+  "crop": [
+   0.1575,
+   0.0367,
+   0.685,
+   0.8517
+  ]
  },
  "term.18": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.067,
+  "crop": [
+   0.0,
+   0.355,
+   1.0,
+   0.645
+  ]
  },
  "term.2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.20": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.86
+  ]
  },
  "term.21": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.072,
+  "crop": [
+   0.105,
+   0.0333,
+   0.6925,
+   0.8617
+  ]
  },
  "term.22": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.23,
+  "crop": [
+   0.075,
+   0.32,
+   0.85,
+   0.5083
+  ]
  },
  "term.25": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.27": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.28": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.29": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.30": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.891,
+  "crop": [
+   0.26,
+   0.1767,
+   0.48,
+   0.7183
+  ]
  },
  "term.31": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.32": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.32.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.4": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.47,
+  "crop": [
+   0.0,
+   0.0972,
+   0.9962,
+   0.9028
+  ]
  },
  "term.5": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.185,
+  "crop": [
+   0.1516,
+   0.046,
+   0.8484,
+   0.954
+  ]
  },
  "term.6": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.983,
+  "crop": [
+   0.0762,
+   0.285,
+   0.86,
+   0.5783
+  ]
  }
 }

@@ -1,378 +1,838 @@
 {
  "expl.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.2138,
+   0.0317,
+   0.7638,
+   0.8917
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.654,
+  "crop": [
+   0.0325,
+   0.035,
+   0.9425,
+   0.76
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.7875,
+   0.8567
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0888,
+   0.065,
+   0.8162,
+   0.7633
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.335,
+  "crop": [
+   0.1325,
+   0.0817,
+   0.7475,
+   0.7467
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.525,
+  "crop": [
+   0.0216,
+   0.0825,
+   0.9582,
+   0.8369
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.927,
+  "crop": [
+   0.1762,
+   0.0333,
+   0.6475,
+   0.9317
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.16": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.398,
+  "crop": [
+   0.04,
+   0.065,
+   0.8788,
+   0.8383
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.18": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.19": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.493,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.835
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.0775,
+   0.0333,
+   0.87,
+   0.895
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.053,
+  "crop": [
+   0.2375,
+   0.035,
+   0.6738,
+   0.8533
+  ]
  },
  "expl.21": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.0729,
+   1.0,
+   0.8407
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.105,
+   0.0633,
+   0.7912,
+   0.8983
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.784,
+  "crop": [
+   0.0575,
+   0.0983,
+   0.91,
+   0.68
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.672,
+  "crop": [
+   0.0688,
+   0.0817,
+   0.93,
+   0.7417
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.571,
+  "crop": [
+   0.0345,
+   0.1708,
+   0.9496,
+   0.8061
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9662,
+   0.86
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.body.bones-and-joints.L5/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.295,
+  "crop": [
+   0.0662,
+   0.015,
+   0.8825,
+   0.9083
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch2": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.body.bones-and-joints.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.body.bones-and-joints.L5/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.589,
+  "crop": [
+   0.0825,
+   0.035,
+   0.8662,
+   0.7267
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.12,
+   0.0333,
+   0.76,
+   0.9283
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.12,
+   0.0333,
+   0.76,
+   0.84
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.162,
+  "crop": [
+   0.1325,
+   0.035,
+   0.735,
+   0.8433
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.46,
+  "crop": [
+   0.355,
+   0.0333,
+   0.2912,
+   0.845
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.body.bones-and-joints.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.body.bones-and-joints.L5/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.body.bones-and-joints.L5/summary.webp",
-  "credit": "Sklmsta · CC0 · Wikimedia Commons"
+  "credit": "Sklmsta · CC0 · Wikimedia Commons",
+  "ar": 0.596
  },
  "term.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9362,
+   0.7883
+  ]
  },
  "term.1": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.241,
+  "crop": [
+   0.0425,
+   0.0333,
+   0.8875,
+   0.9533
+  ]
  },
  "term.10": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.095,
+   0.0333,
+   0.8562,
+   0.8617
+  ]
  },
  "term.11": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.983,
+  "crop": [
+   0.2375,
+   0.0333,
+   0.6587,
+   0.8933
+  ]
  },
  "term.12": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.2375,
+   0.0333,
+   0.7075,
+   0.8933
+  ]
  },
  "term.13": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.082,
+  "crop": [
+   0.1875,
+   0.0333,
+   0.725,
+   0.8933
+  ]
  },
  "term.14": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.555,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.8017
+  ]
  },
  "term.15": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.447,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.935,
+   0.8617
+  ]
  },
  "term.16": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.725,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.91,
+   0.7033
+  ]
  },
  "term.17": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.065,
+   0.035,
+   0.87,
+   0.8267
+  ]
  },
  "term.18": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.19": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 0.928,
+  "crop": [
+   0.1075,
+   0.0,
+   0.6967,
+   1.0
+  ]
  },
  "term.20": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.0862,
+   0.0333,
+   0.8438,
+   0.9567
+  ]
  },
  "term.21": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.035,
+   0.0333,
+   0.93,
+   0.9667
+  ]
  },
  "term.22": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.22.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.23": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.354,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8717
+  ]
  },
  "term.24": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.392,
+  "crop": [
+   0.0625,
+   0.0333,
+   0.865,
+   0.8283
+  ]
  },
  "term.25": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.25.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.26": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.27": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.287,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8638,
+   0.895
+  ]
  },
  "term.28": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.031,
+  "crop": [
+   0.235,
+   0.035,
+   0.7462,
+   0.965
+  ]
  },
  "term.29": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.346,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.735,
+   0.7283
+  ]
  },
  "term.30": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.081,
+  "crop": [
+   0.1312,
+   0.0333,
+   0.7662,
+   0.945
+  ]
  },
  "term.31": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.205,
+   0.0333,
+   0.7088,
+   0.945
+  ]
  },
  "term.32": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.743,
+  "crop": [
+   0.2325,
+   0.04,
+   0.535,
+   0.96
+  ]
  },
  "term.33": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.34": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.09,
+   0.035,
+   0.7675,
+   0.82
+  ]
  },
  "term.35": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.9067
+  ]
  },
  "term.36": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.274,
+  "crop": [
+   0.0362,
+   0.035,
+   0.8538,
+   0.8933
+  ]
  },
  "term.37": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.19,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.8225,
+   0.9217
+  ]
  },
  "term.38": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.174,
+  "crop": [
+   0.0576,
+   0.0,
+   0.881,
+   1.0
+  ]
  },
  "term.39": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.1038,
+   0.0333,
+   0.75,
+   0.9667
+  ]
  },
  "term.4": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.207,
+  "crop": [
+   0.095,
+   0.0333,
+   0.81,
+   0.895
+  ]
  },
  "term.40": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.40.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.41": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.41.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.42": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.241,
+  "crop": [
+   0.07,
+   0.26,
+   0.86,
+   0.5117
+  ]
  },
  "term.43": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.43.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.44": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.44.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.9283
+  ]
  },
  "term.45": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.45.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.46": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.46.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.26,
+   0.0333,
+   0.6912,
+   0.9633
+  ]
  },
  "term.47": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.47.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.0912,
+   0.0333,
+   0.8175,
+   0.8933
+  ]
  },
  "term.48": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.48.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.68,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.84,
+   0.6667
+  ]
  },
  "term.49": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.49.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.962,
+  "crop": [
+   0.2412,
+   0.0333,
+   0.6888,
+   0.955
+  ]
  },
  "term.5": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.0825,
+   0.0333,
+   0.835,
+   0.855
+  ]
  },
  "term.6": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.1025,
+   0.0333,
+   0.8638,
+   0.83
+  ]
  },
  "term.7": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.987,
+  "crop": [
+   0.145,
+   0.0333,
+   0.6625,
+   0.895
+  ]
  },
  "term.8": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.body.bones-and-joints.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.07,
+   0.0333,
+   0.885,
+   0.895
+  ]
  }
 }

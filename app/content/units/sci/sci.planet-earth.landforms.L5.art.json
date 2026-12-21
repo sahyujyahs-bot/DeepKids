@@ -1,262 +1,529 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.1": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.541,
+  "crop": [
+   0.0612,
+   0.0333,
+   0.9188,
+   0.795
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.11": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.12": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 0.937,
+  "crop": [
+   0.2388,
+   0.015,
+   0.65,
+   0.925
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.17": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.17.webp",
+  "drawn": true,
+  "ar": 0.977,
+  "crop": [
+   0.13,
+   0.015,
+   0.7025,
+   0.9583
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.22": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
+ },
+ "expl.24": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.24.webp",
+  "drawn": true,
+  "ar": 0.859,
+  "crop": [
+   0.295,
+   0.015,
+   0.6175,
+   0.9583
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.995,
+  "crop": [
+   0.1212,
+   0.0233,
+   0.69,
+   0.925
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.0862,
+   0.01,
+   0.8275,
+   0.98
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.6": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.8": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.9": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.9.webp",
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.035,
+   0.02,
+   0.9012,
+   0.955
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.planet-earth.landforms.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.landforms.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.376,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.93
+  ]
  },
  "intro": {
   "src": "media/img/sci.planet-earth.landforms.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.498,
+  "crop": [
+   0.045,
+   0.035,
+   0.91,
+   0.81
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.planet-earth.landforms.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.5,
+  "crop": [
+   0.075,
+   0.0694,
+   0.8588,
+   0.8593
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.105,
+   0.0188,
+   0.8125,
+   0.9644
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.129,
+  "crop": [
+   0.1075,
+   0.035,
+   0.785,
+   0.9267
+  ]
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.landforms.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.planet-earth.landforms.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.landforms.L5/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.063,
+  "crop": [
+   0.1325,
+   0.035,
+   0.735,
+   0.9217
+  ]
  },
  "summary": {
   "src": "media/img/sci.planet-earth.landforms.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.9283
+  ]
  },
  "term.1": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
+ },
+ "term.10": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.10.webp",
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.1912,
+   0.0133,
+   0.6587,
+   0.9533
+  ]
+ },
+ "term.11": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.11.webp",
+  "drawn": true,
+  "ar": 1.005,
+  "crop": [
+   0.2075,
+   0.015,
+   0.7225,
+   0.9583
+  ]
+ },
+ "term.12": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.12.webp",
+  "drawn": true,
+  "ar": 0.844,
+  "crop": [
+   0.195,
+   0.0133,
+   0.6075,
+   0.96
+  ]
  },
  "term.13": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.15.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.16": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.985,
+   0.8883
+  ]
  },
  "term.18": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.20": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.20.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 0.993
  },
  "term.21": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.22": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.8175,
+   0.9067
+  ]
  },
  "term.25": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.27": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.29.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.011
  },
  "term.3": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.30.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.011
  },
  "term.31": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0062,
+   0.035,
+   0.9862,
+   0.8933
+  ]
  },
  "term.32": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.33": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.35.webp",
-  "credit": "portioid, CC BY, via iNaturalist"
+  "credit": "portioid, CC BY, via iNaturalist",
+  "ar": 0.901
  },
  "term.36": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.37": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.665,
+  "crop": [
+   0.0062,
+   0.0333,
+   0.9862,
+   0.79
+  ]
  },
  "term.38": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.38.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.666,
+  "crop": [
+   0.0075,
+   0.035,
+   0.985,
+   0.7883
+  ]
  },
  "term.39": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.40": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.105,
+   0.035,
+   0.855,
+   0.8867
+  ]
  },
  "term.6": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.945
+  ]
  },
  "term.7": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.0875,
+   0.0333,
+   0.8612,
+   0.84
+  ]
+ },
+ "term.8": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.8.webp",
+  "drawn": true,
+  "ar": 0.873,
+  "crop": [
+   0.19,
+   0.0133,
+   0.6175,
+   0.9433
+  ]
  }
 }

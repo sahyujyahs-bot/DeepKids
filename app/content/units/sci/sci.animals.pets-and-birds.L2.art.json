@@ -1,294 +1,535 @@
 {
  "expl.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.10": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.699,
+  "crop": [
+   0.0,
+   0.1651,
+   1.0,
+   0.785
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.5": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.7": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.8": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.animals.pets-and-birds.L2/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.543,
+  "crop": [
+   0.1575,
+   0.32,
+   0.7025,
+   0.3683
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.688,
+  "crop": [
+   0.1438,
+   0.32,
+   0.7525,
+   0.3733
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.597,
+  "crop": [
+   0.01,
+   0.12,
+   0.98,
+   0.8183
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.459,
+  "crop": [
+   0.025,
+   0.325,
+   0.9425,
+   0.3633
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.564,
+  "crop": [
+   0.01,
+   0.3283,
+   0.98,
+   0.3667
+  ]
  },
  "flow.a6": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.554,
+  "crop": [
+   0.005,
+   0.32,
+   0.995,
+   0.3733
+  ]
  },
  "flow.a7": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.a7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.399,
+  "crop": [
+   0.06,
+   0.3417,
+   0.8838,
+   0.3467
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.554,
+  "crop": [
+   0.005,
+   0.0933,
+   0.985,
+   0.845
+  ]
  },
  "flow.ch2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.ch2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.572,
+  "crop": [
+   0.0,
+   0.0933,
+   0.9962,
+   0.845
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.546,
+  "crop": [
+   0.0275,
+   0.12,
+   0.9488,
+   0.8183
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.514,
+  "crop": [
+   0.005,
+   0.075,
+   0.98,
+   0.8633
+  ]
  },
  "flow.p2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/flow.p2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0325,
+   0.07,
+   0.9525,
+   0.87
+  ]
  },
  "intro": {
   "src": "media/img/sci.animals.pets-and-birds.L2/intro.webp",
-  "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+  "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+  "ar": 1.248
  },
  "roots.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.688,
+  "crop": [
+   0.0,
+   0.21,
+   1.0,
+   0.79
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.animals.pets-and-birds.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.animals.pets-and-birds.L2/summary.webp",
-  "credit": "Karl Wagner · Public domain · Wikimedia Commons"
+  "credit": "Karl Wagner · Public domain · Wikimedia Commons",
+  "ar": 0.64
  },
  "term.0": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.1025,
+   0.0817,
+   0.7262,
+   0.7583
+  ]
  },
  "term.10": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.11": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.534,
+  "crop": [
+   0.1013,
+   0.0817,
+   0.7975,
+   0.6933
+  ]
  },
  "term.13": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.14": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.677,
+  "crop": [
+   0.0,
+   0.205,
+   1.0,
+   0.795
+  ]
  },
  "term.16": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.17": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.883,
+  "crop": [
+   0.0562,
+   0.345,
+   0.8238,
+   0.5833
+  ]
  },
  "term.20": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.46,
+  "crop": [
+   0.0575,
+   0.0483,
+   0.885,
+   0.8083
+  ]
  },
  "term.22": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.22.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.57,
+  "crop": [
+   0.2988,
+   0.015,
+   0.4025,
+   0.9417
+  ]
  },
  "term.24": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.619,
+  "crop": [
+   0.3425,
+   0.2333,
+   0.315,
+   0.6783
+  ]
  },
  "term.25": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.1075,
+   0.08,
+   0.785,
+   0.6767
+  ]
  },
  "term.26": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.915
+  ]
  },
  "term.27": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.32": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.16,
+   0.035,
+   0.7638,
+   0.8933
+  ]
  },
  "term.33": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.828,
+  "crop": [
+   0.245,
+   0.035,
+   0.51,
+   0.8217
+  ]
  },
  "term.35": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.35.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.4": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.5": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.798,
+  "crop": [
+   0.2562,
+   0.04,
+   0.4875,
+   0.815
+  ]
  },
  "term.6": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.animals.pets-and-birds.L2/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  }
 }

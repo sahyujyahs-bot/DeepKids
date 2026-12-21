@@ -1,322 +1,768 @@
 {
  "expl.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.112,
+  "crop": [
+   0.2138,
+   0.1933,
+   0.6462,
+   0.775
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.06,
+   0.1483,
+   0.8825,
+   0.845
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.09,
+   0.1267,
+   0.8512,
+   0.8733
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.624,
+  "crop": [
+   0.0312,
+   0.1483,
+   0.8688,
+   0.7133
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0925,
+   0.0933,
+   0.815,
+   0.9067
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.0438,
+   0.0333,
+   0.9125,
+   0.9667
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.718,
+  "crop": [
+   0.02,
+   0.035,
+   0.96,
+   0.745
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.229,
+  "crop": [
+   0.0025,
+   0.0333,
+   0.8912,
+   0.9667
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.529,
+  "crop": [
+   0.0575,
+   0.09,
+   0.925,
+   0.8067
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.12,
+   0.1983,
+   0.76,
+   0.7967
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.0075,
+   0.1267,
+   0.76,
+   0.835
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.forces.measuring-forces.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a1": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.466,
+  "crop": [
+   0.1062,
+   0.16,
+   0.8062,
+   0.7333
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.forces.measuring-forces.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "intro": {
   "src": "media/img/sci.forces.measuring-forces.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/roots.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.105,
+   0.1483,
+   0.79,
+   0.8467
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.0388,
+   0.0688,
+   0.9212,
+   0.8438
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.328,
+  "crop": [
+   0.0088,
+   0.175,
+   0.9775,
+   0.7362
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.605,
+  "crop": [
+   0.0375,
+   0.22,
+   0.935,
+   0.5825
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.048,
+  "crop": [
+   0.0388,
+   0.035,
+   0.8962,
+   0.855
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0375,
+   0.22,
+   0.935,
+   0.685
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.645,
+  "crop": [
+   0.0375,
+   0.22,
+   0.9625,
+   0.585
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.0,
+   0.2738,
+   1.0,
+   0.7262
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a5.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.87
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.0,
+   0.1675,
+   1.0,
+   0.8325
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0375,
+   0.0499,
+   0.925,
+   0.9468
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.036,
+  "crop": [
+   0.0,
+   0.3461,
+   1.0,
+   0.6539
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.0838,
+   0.0616,
+   0.8325,
+   0.8619
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0938,
+   0.021,
+   0.7912,
+   0.8266
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.3": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e1.4": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.0675,
+   0.021,
+   0.8062,
+   0.9089
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.576,
+  "crop": [
+   0.0425,
+   0.021,
+   0.9475,
+   0.8424
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e2.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e2.3": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401
  },
  "setup.e2.4": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.16,
+  "crop": [
+   0.1962,
+   0.021,
+   0.7438,
+   0.8984
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.104,
+  "crop": [
+   0.0375,
+   0.0812,
+   0.925,
+   0.8375
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.051,
+  "crop": [
+   0.0,
+   0.3511,
+   1.0,
+   0.6489
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.632,
+  "crop": [
+   0.0,
+   0.4942,
+   1.0,
+   0.5058
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.383,
+  "crop": [
+   0.0375,
+   0.0865,
+   0.8938,
+   0.8602
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.forces.measuring-forces.L4/setup.p1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.766,
+  "crop": [
+   0.0188,
+   0.2097,
+   0.9712,
+   0.7321
+  ]
  },
  "story.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.forces.measuring-forces.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.forces.measuring-forces.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.forces.measuring-forces.L4/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.forces.measuring-forces.L4/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.forces.measuring-forces.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.97,
+  "crop": [
+   0.0,
+   0.3233,
+   1.0,
+   0.6767
+  ]
  },
  "term.1": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.502,
+  "crop": [
+   0.0725,
+   0.2733,
+   0.8538,
+   0.455
+  ]
  },
  "term.10": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.918,
+  "crop": [
+   0.07,
+   0.2933,
+   0.8725,
+   0.6067
+  ]
  },
  "term.11": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.057,
+  "crop": [
+   0.0,
+   0.3517,
+   1.0,
+   0.6483
+  ]
  },
  "term.12": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.881,
+  "crop": [
+   0.2075,
+   0.11,
+   0.585,
+   0.885
+  ]
  },
  "term.13": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.881,
+  "crop": [
+   0.2075,
+   0.11,
+   0.585,
+   0.885
+  ]
  },
  "term.14": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0025,
+   0.1417,
+   0.8912,
+   0.8583
+  ]
  },
  "term.15": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0025,
+   0.1417,
+   0.8912,
+   0.8583
+  ]
  },
  "term.16": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.983,
+  "crop": [
+   0.0575,
+   0.3283,
+   0.885,
+   0.595
+  ]
  },
  "term.17": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0575,
+   0.3067,
+   0.7712,
+   0.6817
+  ]
  },
  "term.18": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.852,
+  "crop": [
+   0.0,
+   0.28,
+   1.0,
+   0.72
+  ]
  },
  "term.2": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.96,
+  "crop": [
+   0.07,
+   0.2267,
+   0.86,
+   0.585
+  ]
  },
  "term.3": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.235,
+  "crop": [
+   0.0,
+   0.4033,
+   1.0,
+   0.5967
+  ]
  },
  "term.4": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.287,
+  "crop": [
+   0.2138,
+   0.4267,
+   0.5162,
+   0.535
+  ]
  },
  "term.5": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.105,
+   0.2767,
+   0.79,
+   0.685
+  ]
  },
  "term.6": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.555,
+  "crop": [
+   0.0325,
+   0.1933,
+   0.935,
+   0.8017
+  ]
  },
  "term.7": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.937,
+  "crop": [
+   0.0,
+   0.3117,
+   1.0,
+   0.6883
+  ]
  },
  "term.8": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.626,
+  "crop": [
+   0.0325,
+   0.1217,
+   0.935,
+   0.7667
+  ]
  },
  "term.9": {
   "src": "media/img/sci.forces.measuring-forces.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.106,
+  "crop": [
+   0.0438,
+   0.4233,
+   0.9125,
+   0.3917
+  ]
  }
 }

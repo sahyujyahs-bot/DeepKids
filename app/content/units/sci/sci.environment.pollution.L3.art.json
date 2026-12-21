@@ -1,270 +1,571 @@
 {
  "expl.0": {
   "src": "media/img/sci.environment.pollution.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.186,
+  "crop": [
+   0.0775,
+   0.2088,
+   0.8612,
+   0.7262
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.environment.pollution.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.10": {
   "src": "media/img/sci.environment.pollution.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.853,
+  "crop": [
+   0.0575,
+   0.26,
+   0.885,
+   0.6367
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.environment.pollution.L3/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.081,
+  "crop": [
+   0.0325,
+   0.2433,
+   0.9675,
+   0.62
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.environment.pollution.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.3": {
   "src": "media/img/sci.environment.pollution.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.0062,
+   0.0662,
+   0.9525,
+   0.8788
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.environment.pollution.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.918,
+  "crop": [
+   0.0462,
+   0.0275,
+   0.8575,
+   0.9338
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.environment.pollution.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.environment.pollution.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.125,
+  "crop": [
+   0.0062,
+   0.075,
+   0.9762,
+   0.8675
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.environment.pollution.L3/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.8": {
   "src": "media/img/sci.environment.pollution.L3/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.environment.pollution.L3/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.environment.pollution.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.0638,
+   0.0812,
+   0.9362,
+   0.7812
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.environment.pollution.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.888,
+  "crop": [
+   0.1288,
+   0.065,
+   0.7738,
+   0.8712
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.environment.pollution.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.environment.pollution.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.0088,
+   0.185,
+   0.9712,
+   0.7425
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.environment.pollution.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c2": {
   "src": "media/img/sci.environment.pollution.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.0425,
+   0.1625,
+   0.915,
+   0.7438
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.environment.pollution.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.3,
+  "crop": [
+   0.0175,
+   0.12,
+   0.965,
+   0.7425
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.environment.pollution.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.0738,
+   0.3362,
+   0.8,
+   0.6462
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.environment.pollution.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.603,
+  "crop": [
+   0.2875,
+   0.1025,
+   0.53,
+   0.8788
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.environment.pollution.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.141,
+  "crop": [
+   0.0075,
+   0.065,
+   0.9838,
+   0.8625
+  ]
  },
  "intro": {
   "src": "media/img/sci.environment.pollution.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.938,
+  "crop": [
+   0.1025,
+   0.1488,
+   0.7988,
+   0.8512
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.environment.pollution.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.532,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8696
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a1.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a2.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a2.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a2.2": {
   "src": "media/img/sci.environment.pollution.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a3.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.a4.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.c1.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0175,
+   0.0962,
+   0.9638,
+   0.8238
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.0,
+   0.14,
+   1.0,
+   0.86
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.0375,
+   0.0375,
+   0.925,
+   0.925
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.1188,
+   0.195,
+   0.6725,
+   0.5925
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.0462,
+   0.1688,
+   0.9388,
+   0.6938
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.environment.pollution.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.316,
+  "crop": [
+   0.0,
+   0.045,
+   1.0,
+   0.76
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.environment.pollution.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0,
+   0.0688,
+   0.9512,
+   0.7012
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.235,
+  "crop": [
+   0.0838,
+   0.1575,
+   0.8862,
+   0.7175
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.07,
+   0.0662,
+   0.8925,
+   0.8575
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.environment.pollution.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.179,
+  "crop": [
+   0.0375,
+   0.1025,
+   0.93,
+   0.7887
+  ]
  },
  "setup.e3.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.72,
+  "crop": [
+   0.2912,
+   0.2488,
+   0.4725,
+   0.6562
+  ]
  },
  "setup.e3.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.658,
+  "crop": [
+   0.1938,
+   0.0125,
+   0.5875,
+   0.8925
+  ]
  },
  "setup.e3.2": {
   "src": "media/img/sci.environment.pollution.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.g1.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.environment.pollution.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0,
+   0.205,
+   1.0,
+   0.7912
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.environment.pollution.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.439,
+  "crop": [
+   0.0,
+   0.305,
+   1.0,
+   0.695
+  ]
  },
  "story.0": {
   "src": "media/img/sci.environment.pollution.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.environment.pollution.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.environment.pollution.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.environment.pollution.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.environment.pollution.L3/summary.webp",
-  "credit": "Unknown, Public domain, via Wikimedia Commons"
+  "credit": "Unknown, Public domain, via Wikimedia Commons",
+  "ar": 1.22
  },
  "term.0": {
   "src": "media/img/sci.environment.pollution.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.272,
+  "crop": [
+   0.0,
+   0.2138,
+   1.0,
+   0.7862
+  ]
  },
  "term.1": {
   "src": "media/img/sci.environment.pollution.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.environment.pollution.L3/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.environment.pollution.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.966,
+  "crop": [
+   0.2325,
+   0.1683,
+   0.535,
+   0.7383
+  ]
  },
  "term.2": {
   "src": "media/img/sci.environment.pollution.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.069,
+  "crop": [
+   0.065,
+   0.12,
+   0.8525,
+   0.7975
+  ]
  },
  "term.3": {
   "src": "media/img/sci.environment.pollution.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.369,
+  "crop": [
+   0.0175,
+   0.1475,
+   0.965,
+   0.705
+  ]
  },
  "term.4": {
   "src": "media/img/sci.environment.pollution.L3/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.244,
+  "crop": [
+   0.0,
+   0.285,
+   0.965,
+   0.43
+  ]
  },
  "term.5": {
   "src": "media/img/sci.environment.pollution.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.0388,
+   0.085,
+   0.9612,
+   0.8725
+  ]
  },
  "term.6": {
   "src": "media/img/sci.environment.pollution.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0,
+   0.2412,
+   1.0,
+   0.7588
+  ]
  },
  "term.7": {
   "src": "media/img/sci.environment.pollution.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.8": {
   "src": "media/img/sci.environment.pollution.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.608,
+  "crop": [
+   0.2125,
+   0.045,
+   0.5788,
+   0.9525
+  ]
  },
  "term.9": {
   "src": "media/img/sci.environment.pollution.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0162,
+   0.1275,
+   0.9662,
+   0.7438
+  ]
  }
 }

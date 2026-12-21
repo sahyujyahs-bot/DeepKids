@@ -1,418 +1,858 @@
 {
  "expl.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.597,
+  "crop": [
+   0.0325,
+   0.1767,
+   0.935,
+   0.48
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.581,
+  "crop": [
+   0.0288,
+   0.155,
+   0.9388,
+   0.485
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.733,
+  "crop": [
+   0.045,
+   0.2267,
+   0.91,
+   0.7
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.632,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.8525,
+   0.6967
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "expl.14": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.741,
+  "crop": [
+   0.0575,
+   0.2867,
+   0.79,
+   0.605
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.2825,
+   0.4067,
+   0.4675,
+   0.5883
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.91,
+   0.9283
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.51,
+  "crop": [
+   0.0325,
+   0.4833,
+   0.935,
+   0.4967
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.546,
+  "crop": [
+   0.0575,
+   0.11,
+   0.885,
+   0.7633
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.555,
+  "crop": [
+   0.055,
+   0.1267,
+   0.89,
+   0.7633
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0325,
+   0.1417,
+   0.935,
+   0.8383
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.411,
+  "crop": [
+   0.0575,
+   0.2267,
+   0.6738,
+   0.6367
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.631,
+  "crop": [
+   0.0575,
+   0.1433,
+   0.8725,
+   0.7133
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.567,
+  "crop": [
+   0.1262,
+   0.3517,
+   0.6912,
+   0.5883
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a3": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.a4": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.ch1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.703,
+  "crop": [
+   0.0,
+   0.5067,
+   1.0,
+   0.4933
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.g1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "intro": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.187,
+  "crop": [
+   0.0325,
+   0.41,
+   0.935,
+   0.57
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.267,
+  "crop": [
+   0.0422,
+   0.0,
+   0.9194,
+   0.9668
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a1.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a4.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a4.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a4.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch1.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.532,
+  "crop": [
+   0.0,
+   0.4733,
+   1.0,
+   0.5267
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.ch1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.738,
+  "crop": [
+   0.0,
+   0.6433,
+   1.0,
+   0.3567
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.706,
+  "crop": [
+   0.0,
+   0.2183,
+   1.0,
+   0.7817
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.481
  },
  "setup.e1.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  },
  "setup.g1.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.98,
+  "crop": [
+   0.0,
+   0.3267,
+   1.0,
+   0.6733
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/spot.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.577,
+  "crop": [
+   0.22,
+   0.2267,
+   0.56,
+   0.4733
+  ]
  },
  "term.1": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.766,
+  "crop": [
+   0.295,
+   0.1433,
+   0.41,
+   0.7133
+  ]
  },
  "term.10": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.335,
+  "crop": [
+   0.0518,
+   0.0,
+   0.9482,
+   0.9463
+  ]
  },
  "term.11": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.3512,
+   0.3017,
+   0.2988,
+   0.3967
+  ]
  },
  "term.13": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.764,
+  "crop": [
+   0.0325,
+   0.2733,
+   0.935,
+   0.7067
+  ]
  },
  "term.15": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.12,
+   0.0767,
+   0.76,
+   0.8467
+  ]
  },
  "term.16": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.22,
+   0.1267,
+   0.56,
+   0.7467
+  ]
  },
  "term.17": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.1825,
+   0.2433,
+   0.71,
+   0.5967
+  ]
  },
  "term.18": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.38,
+  "crop": [
+   0.2512,
+   0.41,
+   0.5913,
+   0.18
+  ]
  },
  "term.19": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.517,
+  "crop": [
+   0.35,
+   0.1517,
+   0.3,
+   0.7733
+  ]
  },
  "term.2": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.32,
+   0.2267,
+   0.36,
+   0.48
+  ]
  },
  "term.20": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.159,
+  "crop": [
+   0.0575,
+   0.2267,
+   0.885,
+   0.5467
+  ]
  },
  "term.21": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.312,
+  "crop": [
+   0.0,
+   0.0,
+   0.929,
+   0.9437
+  ]
  },
  "term.22": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.1825,
+   0.11,
+   0.635,
+   0.78
+  ]
  },
  "term.23": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.23.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.383,
+  "crop": [
+   0.0845,
+   0.1176,
+   0.9155,
+   0.8824
+  ]
  },
  "term.24": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.813,
+  "crop": [
+   0.1125,
+   0.3083,
+   0.655,
+   0.4817
+  ]
  },
  "term.25": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.12,
+   0.1267,
+   0.6975,
+   0.63
+  ]
  },
  "term.26": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.2288,
+   0.1383,
+   0.5425,
+   0.7233
+  ]
  },
  "term.27": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.345,
+  "crop": [
+   0.1325,
+   0.21,
+   0.585,
+   0.58
+  ]
  },
  "term.28": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.254,
+  "crop": [
+   0.2,
+   0.29,
+   0.71,
+   0.42
+  ]
  },
  "term.29": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.743,
+  "crop": [
+   0.095,
+   0.31,
+   0.7038,
+   0.5383
+  ]
  },
  "term.3": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.326,
+  "crop": [
+   0.0,
+   0.4267,
+   1.0,
+   0.5733
+  ]
  },
  "term.30": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.12,
+   0.16,
+   0.76,
+   0.68
+  ]
  },
  "term.31": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.103,
+  "crop": [
+   0.195,
+   0.41,
+   0.61,
+   0.3867
+  ]
  },
  "term.32": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.476,
+  "crop": [
+   0.355,
+   0.16,
+   0.2925,
+   0.82
+  ]
  },
  "term.33": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.023,
+  "crop": [
+   0.2088,
+   0.0433,
+   0.6212,
+   0.81
+  ]
  },
  "term.34": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.827,
+  "crop": [
+   0.27,
+   0.2083,
+   0.465,
+   0.75
+  ]
  },
  "term.35": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.35.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.44,
+  "crop": [
+   0.0518,
+   0.1228,
+   0.9482,
+   0.8772
+  ]
  },
  "term.36": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.295,
+   0.2267,
+   0.41,
+   0.5467
+  ]
  },
  "term.37": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.2825,
+   0.21,
+   0.435,
+   0.5133
+  ]
  },
  "term.38": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.38.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.39": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.697,
+  "crop": [
+   0.1288,
+   0.415,
+   0.4412,
+   0.3467
+  ]
  },
  "term.4": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.40": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.40.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "term.41": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.858,
+  "crop": [
+   0.1075,
+   0.1767,
+   0.785,
+   0.5633
+  ]
  },
  "term.42": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.42.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.679,
+  "crop": [
+   0.0,
+   0.243,
+   0.9539,
+   0.757
+  ]
  },
  "term.5": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.595,
+  "crop": [
+   0.355,
+   0.1767,
+   0.29,
+   0.65
+  ]
  },
  "term.6": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.8": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.9": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L5/term.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  }
 }

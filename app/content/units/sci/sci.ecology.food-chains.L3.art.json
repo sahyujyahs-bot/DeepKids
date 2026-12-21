@@ -1,406 +1,783 @@
 {
  "expl.0": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0275,
+   0.11,
+   0.945,
+   0.78
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.276,
+  "crop": [
+   0.04,
+   0.045,
+   0.9188,
+   0.72
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.0375,
+   0.0912,
+   0.9438,
+   0.7887
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.11.webp",
-  "credit": "S.MORE, CC0, via iNaturalist"
+  "credit": "S.MORE, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "expl.12": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.065,
+   0.0188,
+   0.8975,
+   0.9088
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.145,
+  "crop": [
+   0.07,
+   0.085,
+   0.93,
+   0.8125
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.065,
+  "crop": [
+   0.05,
+   0.035,
+   0.925,
+   0.8688
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.114,
+  "crop": [
+   0.0,
+   0.1025,
+   1.0,
+   0.8975
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.0975,
+   0.1288,
+   0.84,
+   0.745
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.641,
+  "crop": [
+   0.0175,
+   0.295,
+   0.9212,
+   0.5612
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.0375,
+   0.0925,
+   0.925,
+   0.815
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.111,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.9
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.0462,
+   0.065,
+   0.9075,
+   0.8512
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.266,
+  "crop": [
+   0.0188,
+   0.1025,
+   0.9625,
+   0.76
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.ecology.food-chains.L3/expl.9.webp",
-  "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+  "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "flow.a1": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.361,
+  "crop": [
+   0.0,
+   0.265,
+   1.0,
+   0.735
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a3": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a4": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a5": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.a6": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.c1": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.c1.webp",
-  "credit": "Ashwin Viswanathan, CC BY, via iNaturalist"
+  "credit": "Ashwin Viswanathan, CC BY, via iNaturalist",
+  "ar": 0.936
  },
  "flow.c2": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.c2.webp",
-  "credit": "Morten Ross, CC BY, via iNaturalist"
+  "credit": "Morten Ross, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "flow.e1": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.e1.webp",
-  "credit": "🪶🐾🍀Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
+  "credit": "🪶🐾🍀Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.568,
+  "crop": [
+   0.065,
+   0.3713,
+   0.87,
+   0.555
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.e3.webp",
-  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+  "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist",
+  "ar": 1.22
  },
  "flow.g1": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.g2": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "flow.p1": {
   "src": "media/img/sci.ecology.food-chains.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "intro": {
   "src": "media/img/sci.ecology.food-chains.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0325,
+   0.0738,
+   0.935,
+   0.7712
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.ecology.food-chains.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.544,
+  "crop": [
+   0.025,
+   0.1586,
+   0.975,
+   0.8414
+  ]
  },
  "setup.a1.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.386,
+  "crop": [
+   0.0525,
+   0.0268,
+   0.9288,
+   0.9571
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.1,
+   1.0,
+   0.9
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.941,
+  "crop": [
+   0.045,
+   0.1232,
+   0.91,
+   0.6696
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.758,
+  "crop": [
+   0.0,
+   0.1875,
+   1.0,
+   0.8125
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1179,
+   1.0,
+   0.8821
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.709,
+  "crop": [
+   0.0,
+   0.1643,
+   1.0,
+   0.8357
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a3.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.1143,
+   1.0,
+   0.8857
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a4.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a4.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a4.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a5.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a5.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a5.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a6.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a6.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a6.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a6.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a6.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.a6.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.0575,
+   0.1,
+   0.885,
+   0.8
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.0,
+   0.1398,
+   1.0,
+   0.8602
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.0412,
+   0.0549,
+   0.9175,
+   0.9035
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.0412,
+   0.0549,
+   0.9175,
+   0.9035
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.1013,
+   0.1098,
+   0.8575,
+   0.8203
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.c2.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.0875,
+   0.0938,
+   0.9125,
+   0.8825
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.456,
+  "crop": [
+   0.005,
+   0.2075,
+   0.9338,
+   0.6412
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.663,
+  "crop": [
+   0.0,
+   0.1201,
+   0.975,
+   0.8799
+  ]
  },
  "setup.g1.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.81,
+  "crop": [
+   0.0,
+   0.0675,
+   1.0,
+   0.8293
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.56,
+  "crop": [
+   0.0,
+   0.1051,
+   0.93,
+   0.8949
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.g2.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "setup.p1.0": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1448,
+   1.0,
+   0.8552
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.p1.2": {
   "src": "media/img/sci.ecology.food-chains.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.0312,
+   0.0416,
+   0.9375,
+   0.9151
+  ]
  },
  "story.0": {
   "src": "media/img/sci.ecology.food-chains.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.ecology.food-chains.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.ecology.food-chains.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.ecology.food-chains.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.ecology.food-chains.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.6": {
   "src": "media/img/sci.ecology.food-chains.L3/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.ecology.food-chains.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.978,
+  "crop": [
+   0.0375,
+   0.0262,
+   0.925,
+   0.9462
+  ]
  },
  "term.0": {
   "src": "media/img/sci.ecology.food-chains.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.738,
+  "crop": [
+   0.0,
+   0.3525,
+   1.0,
+   0.2675
+  ]
  },
  "term.1": {
   "src": "media/img/sci.ecology.food-chains.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.25,
+  "crop": [
+   0.0512,
+   0.285,
+   0.9225,
+   0.41
+  ]
  },
  "term.10": {
   "src": "media/img/sci.ecology.food-chains.L3/term.10.webp",
-  "credit": "Haneesh K M, CC0, via iNaturalist"
+  "credit": "Haneesh K M, CC0, via iNaturalist",
+  "ar": 1.501
  },
  "term.11": {
   "src": "media/img/sci.ecology.food-chains.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.185,
+  "crop": [
+   0.0,
+   0.1562,
+   1.0,
+   0.8438
+  ]
  },
  "term.12": {
   "src": "media/img/sci.ecology.food-chains.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.437,
+  "crop": [
+   0.0375,
+   0.265,
+   0.95,
+   0.6612
+  ]
  },
  "term.13": {
   "src": "media/img/sci.ecology.food-chains.L3/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.065,
+   0.0925,
+   0.87,
+   0.7975
+  ]
  },
  "term.14": {
   "src": "media/img/sci.ecology.food-chains.L3/term.14.webp",
-  "credit": "Mike Prince, CC BY, via iNaturalist"
+  "credit": "Mike Prince, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.15": {
   "src": "media/img/sci.ecology.food-chains.L3/term.15.webp",
-  "credit": "Mikko Heikkinen, CC BY, via iNaturalist"
+  "credit": "Mikko Heikkinen, CC BY, via iNaturalist",
+  "ar": 1.207
  },
  "term.16": {
   "src": "media/img/sci.ecology.food-chains.L3/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.744,
+  "crop": [
+   0.0562,
+   0.2588,
+   0.9112,
+   0.5225
+  ]
  },
  "term.17": {
   "src": "media/img/sci.ecology.food-chains.L3/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.18": {
   "src": "media/img/sci.ecology.food-chains.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.911,
+  "crop": [
+   0.0,
+   0.2312,
+   0.9912,
+   0.5188
+  ]
  },
  "term.19": {
   "src": "media/img/sci.ecology.food-chains.L3/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.32,
+  "crop": [
+   0.0,
+   0.2425,
+   1.0,
+   0.7575
+  ]
  },
  "term.2": {
   "src": "media/img/sci.ecology.food-chains.L3/term.2.webp",
-  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+  "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "term.20": {
   "src": "media/img/sci.ecology.food-chains.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.05,
+   0.04,
+   0.9225,
+   0.715
+  ]
  },
  "term.3": {
   "src": "media/img/sci.ecology.food-chains.L3/term.3.webp",
-  "credit": "Paul Asman, CC BY, via iNaturalist"
+  "credit": "Paul Asman, CC BY, via iNaturalist",
+  "ar": 1.501
  },
  "term.4": {
   "src": "media/img/sci.ecology.food-chains.L3/term.4.webp",
-  "credit": "wilderbombyx, CC0, via iNaturalist"
+  "credit": "wilderbombyx, CC0, via iNaturalist",
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.ecology.food-chains.L3/term.5.webp",
-  "credit": "Raja bandi, CC BY, via iNaturalist"
+  "credit": "Raja bandi, CC BY, via iNaturalist",
+  "ar": 1.547
  },
  "term.6": {
   "src": "media/img/sci.ecology.food-chains.L3/term.6.webp",
-  "credit": "Srivatsan Ramkumar, CC BY, via iNaturalist"
+  "credit": "Srivatsan Ramkumar, CC BY, via iNaturalist",
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.ecology.food-chains.L3/term.7.webp",
-  "credit": "Parth Kansara, CC BY, via iNaturalist"
+  "credit": "Parth Kansara, CC BY, via iNaturalist",
+  "ar": 0.8
  },
  "term.8": {
   "src": "media/img/sci.ecology.food-chains.L3/term.8.webp",
-  "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+  "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+  "ar": 0.606
  },
  "term.9": {
   "src": "media/img/sci.ecology.food-chains.L3/term.9.webp",
-  "credit": "Tejas M, CC BY, via iNaturalist"
+  "credit": "Tejas M, CC BY, via iNaturalist",
+  "ar": 1.447
  }
 }

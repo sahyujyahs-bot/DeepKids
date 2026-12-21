@@ -1,366 +1,835 @@
 {
  "expl.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.057,
+  "crop": [
+   0.2188,
+   0.1367,
+   0.6238,
+   0.7867
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.1325,
+   0.11,
+   0.735,
+   0.83
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.561,
+  "crop": [
+   0.0825,
+   0.1433,
+   0.835,
+   0.7133
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.1425,
+   0.19,
+   0.715,
+   0.71
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.15": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.16": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.455,
+  "crop": [
+   0.0325,
+   0.25,
+   0.9675,
+   0.3733
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.07,
+   0.1183,
+   0.8725,
+   0.7633
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.843,
+  "crop": [
+   0.0,
+   0.2767,
+   1.0,
+   0.7233
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.412,
+  "crop": [
+   0.0825,
+   0.3633,
+   0.835,
+   0.4617
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.20": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.21": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.3": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.947,
+  "crop": [
+   0.0388,
+   0.1717,
+   0.9175,
+   0.6283
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.525,
+  "crop": [
+   0.01,
+   0.135,
+   0.835,
+   0.73
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.204,
+  "crop": [
+   0.1312,
+   0.1417,
+   0.685,
+   0.7583
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.844,
+  "crop": [
+   0.0388,
+   0.1383,
+   0.8688,
+   0.6283
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.958,
+  "crop": [
+   0.0562,
+   0.255,
+   0.8875,
+   0.4
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "flow.a1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.26,
+  "crop": [
+   0.0,
+   0.41,
+   1.0,
+   0.59
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.435,
+  "crop": [
+   0.17,
+   0.1767,
+   0.66,
+   0.6133
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.374,
+  "crop": [
+   0.1325,
+   0.1267,
+   0.735,
+   0.7133
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.326,
+  "crop": [
+   0.0,
+   0.4267,
+   1.0,
+   0.5733
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.638,
+  "crop": [
+   0.115,
+   0.1533,
+   0.77,
+   0.6267
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.545,
+  "crop": [
+   0.1075,
+   0.0767,
+   0.7975,
+   0.6883
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.1325,
+   0.11,
+   0.735,
+   0.78
+  ]
  },
  "intro": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.1312,
+   0.1417,
+   0.8112,
+   0.7983
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.254,
+  "crop": [
+   0.0,
+   0.4083,
+   1.0,
+   0.5917
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.361,
+  "crop": [
+   0.17,
+   0.1433,
+   0.66,
+   0.6467
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.1075,
+   0.11,
+   0.785,
+   0.7467
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.1075,
+   0.0767,
+   0.785,
+   0.8633
+  ]
  },
  "setup.ch1.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.ch1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "setup.ch1.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.ch1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.285,
+  "crop": [
+   0.09,
+   0.01,
+   0.795,
+   0.99
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.298,
+  "crop": [
+   0.09,
+   0.008,
+   0.805,
+   0.992
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.1075,
+   0.01,
+   0.7975,
+   0.9467
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.653,
+  "crop": [
+   0.0,
+   0.1933,
+   1.0,
+   0.8067
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.145,
+   0.0767,
+   0.71,
+   0.8467
+  ]
  },
  "spot.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/spot.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0325,
+   0.0267,
+   0.935,
+   0.93
+  ]
  },
  "spot.1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/spot.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/spot.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.915,
+  "crop": [
+   0.1075,
+   0.2267,
+   0.785,
+   0.5467
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/spot.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "summary": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.9,
+  "crop": [
+   0.22,
+   0.0933,
+   0.56,
+   0.83
+  ]
  },
  "term.1": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.1988,
+   0.2383,
+   0.62,
+   0.57
+  ]
  },
  "term.10": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.87,
+  "crop": [
+   0.07,
+   0.1933,
+   0.86,
+   0.6133
+  ]
  },
  "term.11": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.12": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.83,
+  "crop": [
+   0.05,
+   0.3533,
+   0.9,
+   0.3133
+  ]
  },
  "term.14": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.14.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.432,
+  "crop": [
+   0.0,
+   0.0716,
+   0.9731,
+   0.9054
+  ]
  },
  "term.15": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.191,
+  "crop": [
+   0.0688,
+   0.3933,
+   0.7612,
+   0.4633
+  ]
  },
  "term.16": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.0838,
+   0.0717,
+   0.7962,
+   0.785
+  ]
  },
  "term.17": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.512,
+  "crop": [
+   0.02,
+   0.0767,
+   0.96,
+   0.8467
+  ]
  },
  "term.18": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.723,
+  "crop": [
+   0.03,
+   0.34,
+   0.94,
+   0.3367
+  ]
  },
  "term.19": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.2": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.0825,
+   0.11,
+   0.835,
+   0.78
+  ]
  },
  "term.20": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.21": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.255,
+  "crop": [
+   0.1162,
+   0.0633,
+   0.7862,
+   0.835
+  ]
  },
  "term.22": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.22.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.23": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.23.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.24": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.24.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.25": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 3.094,
+  "crop": [
+   0.0575,
+   0.25,
+   0.8662,
+   0.3733
+  ]
  },
  "term.26": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
  },
  "term.27": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.27.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.515,
+  "crop": [
+   0.0403,
+   0.156,
+   0.9597,
+   0.844
+  ]
  },
  "term.28": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.29": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.1739,
+   1.0,
+   0.8261
+  ]
  },
  "term.3": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.135,
+   0.13,
+   0.73,
+   0.7733
+  ]
  },
  "term.31": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.394,
+  "crop": [
+   0.0575,
+   0.0767,
+   0.885,
+   0.8467
+  ]
  },
  "term.32": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.56,
+  "crop": [
+   0.11,
+   0.1667,
+   0.78,
+   0.6667
+  ]
  },
  "term.33": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.379,
+  "crop": [
+   0.0,
+   0.1023,
+   0.929,
+   0.8977
+  ]
  },
  "term.34": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.205,
+   0.1067,
+   0.59,
+   0.7867
+  ]
  },
  "term.35": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.686,
+  "crop": [
+   0.295,
+   0.0933,
+   0.41,
+   0.7967
+  ]
  },
  "term.36": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.554,
+  "crop": [
+   0.0825,
+   0.1917,
+   0.8138,
+   0.6983
+  ]
  },
  "term.37": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.37.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.752,
+  "crop": [
+   0.025,
+   0.0256,
+   0.975,
+   0.7417
+  ]
  },
  "term.4": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.5": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.255,
+  "crop": [
+   0.1162,
+   0.0633,
+   0.7862,
+   0.835
+  ]
  },
  "term.7": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.921,
+  "crop": [
+   0.0962,
+   0.2283,
+   0.7925,
+   0.55
+  ]
  },
  "term.8": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.449,
+  "crop": [
+   0.0088,
+   0.17,
+   0.9825,
+   0.535
+  ]
  },
  "term.9": {
   "src": "media/img/sci.mind.brains-that-struggle.L5/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 4.253,
+  "crop": [
+   0.0588,
+   0.355,
+   0.8825,
+   0.2767
+  ]
  }
 }

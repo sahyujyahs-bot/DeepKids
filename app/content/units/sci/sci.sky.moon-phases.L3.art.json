@@ -1,382 +1,711 @@
 {
  "expl.0": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.10": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.11": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.11.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "expl.12": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.971,
+  "crop": [
+   0.0375,
+   0.0275,
+   0.9262,
+   0.9538
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.0375,
+   0.0262,
+   0.925,
+   0.9362
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.14.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.15": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.2": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.0738,
+   0.0738,
+   0.8562,
+   0.8662
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.4": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.4.webp",
-  "credit": "NASA/JPL, public domain"
+  "credit": "NASA/JPL, public domain",
+  "ar": 1.003
  },
  "expl.5": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.5.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "expl.6": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.6.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.014
  },
  "expl.7": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.7.webp",
-  "credit": "NASA/GRC/Jordan Cochran, public domain"
+  "credit": "NASA/GRC/Jordan Cochran, public domain",
+  "ar": 1.956
  },
  "expl.8": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.9": {
   "src": "media/img/sci.sky.moon-phases.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a1": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.14,
+   0.14,
+   0.72,
+   0.72
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.167,
+  "crop": [
+   0.0375,
+   0.1475,
+   0.925,
+   0.7925
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.88,
+  "crop": [
+   0.11,
+   0.025,
+   0.785,
+   0.8925
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.089,
+  "crop": [
+   0.0275,
+   0.065,
+   0.945,
+   0.8675
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.0175,
+   0.065,
+   0.9275,
+   0.8412
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.c2.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.011
  },
  "flow.e1": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.0,
+   0.0862,
+   0.9088,
+   0.8725
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.02,
+   0.065,
+   0.96,
+   0.87
+  ]
  },
  "flow.e3": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.e3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.0188,
+   0.1188,
+   0.9625,
+   0.7425
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.sky.moon-phases.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.1388,
+   0.1388,
+   0.7837,
+   0.7225
+  ]
  },
  "intro": {
   "src": "media/img/sci.sky.moon-phases.L3/intro.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "roots.0": {
   "src": "media/img/sci.sky.moon-phases.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.2462,
+   1.0,
+   0.6725
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.998,
+  "crop": [
+   0.1038,
+   0.1262,
+   0.7925,
+   0.7938
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.1038,
+   0.1262,
+   0.7925,
+   0.7925
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.05,
+  "crop": [
+   0.0262,
+   0.0488,
+   0.9475,
+   0.9025
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.0,
+   0.1588,
+   1.0,
+   0.8412
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.852,
+  "crop": [
+   0.115,
+   0.0475,
+   0.77,
+   0.9038
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0,
+   0.1425,
+   1.0,
+   0.8575
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a4.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0,
+   0.2125,
+   1.0,
+   0.7225
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.122,
+  "crop": [
+   0.0262,
+   0.0675,
+   0.9662,
+   0.8612
+  ]
  },
  "setup.a5.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0213,
+   0.0675,
+   0.9788,
+   0.8612
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.798,
+  "crop": [
+   0.0325,
+   0.2482,
+   0.935,
+   0.7429
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.145,
+   0.0804,
+   0.855,
+   0.8196
+  ]
  },
  "setup.c1.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0325,
+   0.0179,
+   0.935,
+   0.9625
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.938,
+  "crop": [
+   0.0325,
+   0.3018,
+   0.935,
+   0.6893
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.c2.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.c2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.e1.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e3.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.e3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.089,
+  "crop": [
+   0.0,
+   0.0825,
+   0.9662,
+   0.8875
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.0,
+   0.1512,
+   0.9575,
+   0.8062
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.024,
+  "crop": [
+   0.0,
+   0.1512,
+   0.8688,
+   0.8488
+  ]
  },
  "setup.g2.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.336,
+  "crop": [
+   0.0,
+   0.2512,
+   1.0,
+   0.7488
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.035,
+   0.0,
+   0.9088,
+   0.9518
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.285,
+  "crop": [
+   0.1138,
+   0.0446,
+   0.7938,
+   0.8821
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.sky.moon-phases.L3/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.458,
+  "crop": [
+   0.0225,
+   0.0321,
+   0.955,
+   0.9357
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sky.moon-phases.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.sky.moon-phases.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.sky.moon-phases.L3/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.sky.moon-phases.L3/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.sky.moon-phases.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.sky.moon-phases.L3/summary.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.0": {
   "src": "media/img/sci.sky.moon-phases.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.sky.moon-phases.L3/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.10": {
   "src": "media/img/sci.sky.moon-phases.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.0925,
+   0.0925,
+   0.815,
+   0.815
+  ]
  },
  "term.11": {
   "src": "media/img/sci.sky.moon-phases.L3/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.12": {
   "src": "media/img/sci.sky.moon-phases.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.13": {
   "src": "media/img/sci.sky.moon-phases.L3/term.13.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.14": {
   "src": "media/img/sci.sky.moon-phases.L3/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.15": {
   "src": "media/img/sci.sky.moon-phases.L3/term.15.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "term.16": {
   "src": "media/img/sci.sky.moon-phases.L3/term.16.webp",
-  "credit": "NASA/Carla Thomas, public domain"
+  "credit": "NASA/Carla Thomas, public domain",
+  "ar": 1.501
  },
  "term.17": {
   "src": "media/img/sci.sky.moon-phases.L3/term.17.webp",
-  "credit": "NASA/Jordan Cochran, public domain"
+  "credit": "NASA/Jordan Cochran, public domain",
+  "ar": 1.501
  },
  "term.18": {
   "src": "media/img/sci.sky.moon-phases.L3/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.19": {
   "src": "media/img/sci.sky.moon-phases.L3/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.sky.moon-phases.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.0438,
+   0.04,
+   0.9088,
+   0.9189
+  ]
  },
  "term.20": {
   "src": "media/img/sci.sky.moon-phases.L3/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.21": {
   "src": "media/img/sci.sky.moon-phases.L3/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.1025,
+   0.21,
+   0.7775,
+   0.6175
+  ]
  },
  "term.22": {
   "src": "media/img/sci.sky.moon-phases.L3/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.04,
+  "crop": [
+   0.0175,
+   0.0375,
+   0.9638,
+   0.9262
+  ]
  },
  "term.3": {
   "src": "media/img/sci.sky.moon-phases.L3/term.3.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.4": {
   "src": "media/img/sci.sky.moon-phases.L3/term.4.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.0
  },
  "term.5": {
   "src": "media/img/sci.sky.moon-phases.L3/term.5.webp",
-  "credit": "NASA, public domain"
+  "credit": "NASA, public domain",
+  "ar": 1.501
  },
  "term.6": {
   "src": "media/img/sci.sky.moon-phases.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.7": {
   "src": "media/img/sci.sky.moon-phases.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.8": {
   "src": "media/img/sci.sky.moon-phases.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.9": {
   "src": "media/img/sci.sky.moon-phases.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.0738,
+   0.0612,
+   0.8575,
+   0.8638
+  ]
  }
 }

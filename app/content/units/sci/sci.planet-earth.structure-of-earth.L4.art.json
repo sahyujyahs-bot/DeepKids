@@ -1,374 +1,795 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8838,
+   0.84
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.10": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.926,
+  "crop": [
+   0.22,
+   0.0333,
+   0.6712,
+   0.9667
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.12": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.672,
+  "crop": [
+   0.0325,
+   0.0333,
+   0.9488,
+   0.7567
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.822,
+  "crop": [
+   0.2138,
+   0.0333,
+   0.5725,
+   0.9283
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.15": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.15.webp",
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0525,
+   0.0417,
+   0.875,
+   0.895
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.545,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.96,
+   0.8283
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.687,
+  "crop": [
+   0.0012,
+   0.0333,
+   0.9975,
+   0.7883
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.19": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.807,
+  "crop": [
+   0.2075,
+   0.0333,
+   0.585,
+   0.9667
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.259,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.8875,
+   0.94
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.677,
+  "crop": [
+   0.0075,
+   0.0333,
+   0.9725,
+   0.7733
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.967,
+  "crop": [
+   0.2325,
+   0.035,
+   0.6962,
+   0.96
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.035,
+   0.0333,
+   0.9325,
+   0.9367
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.7": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.07,
+   0.035,
+   0.86,
+   0.965
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8733
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.81,
+  "crop": [
+   0.22,
+   0.0333,
+   0.56,
+   0.9217
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.0525,
+   0.035,
+   0.8962,
+   0.96
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0325,
+   0.06,
+   0.935,
+   0.8967
+  ]
  },
  "intro": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/intro.webp",
-  "credit": "NASA/JPL-Caltech, public domain"
+  "credit": "NASA/JPL-Caltech, public domain",
+  "ar": 2.759
  },
  "roots.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.778,
+  "crop": [
+   0.0,
+   0.52,
+   1.0,
+   0.48
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.252,
+  "crop": [
+   0.0,
+   0.0,
+   0.8964,
+   0.954
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.802,
+  "crop": [
+   0.0,
+   0.26,
+   1.0,
+   0.74
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.66,
+  "crop": [
+   0.0,
+   0.1967,
+   1.0,
+   0.8033
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e2.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.151,
+  "crop": [
+   0.1363,
+   0.0665,
+   0.8061,
+   0.9335
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/setup.e2.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.256,
+  "crop": [
+   0.0691,
+   0.11,
+   0.8388,
+   0.89
+  ]
  },
  "story.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/summary.webp",
-  "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons"
+  "credit": "Cyrus Read\nGeophysicist\nUSGS, Alaska Volcano Observatory\n… · Public domain · Wikimedia Commons",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.0438,
+   0.0383,
+   0.7362,
+   0.885
+  ]
  },
  "term.1": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.0225,
+   0.035,
+   0.7638,
+   0.8967
+  ]
  },
  "term.10": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.12,
+   0.035,
+   0.76,
+   0.8617
+  ]
  },
  "term.11": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.895
+  ]
  },
  "term.12": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.13.webp",
-  "credit": "WikiImages, via Pixabay"
+  "credit": "WikiImages, via Pixabay",
+  "ar": 1.501
  },
  "term.14": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.15": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.791,
+  "crop": [
+   0.2138,
+   0.035,
+   0.5725,
+   0.965
+  ]
  },
  "term.16": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.0875,
+   0.035,
+   0.855,
+   0.9267
+  ]
  },
  "term.17": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.407,
+  "crop": [
+   0.0412,
+   0.0367,
+   0.9588,
+   0.9083
+  ]
  },
  "term.18": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.52,
+  "crop": [
+   0.0288,
+   0.035,
+   0.9425,
+   0.8267
+  ]
  },
  "term.19": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.077,
+  "crop": [
+   0.0688,
+   0.0433,
+   0.7175,
+   0.8883
+  ]
  },
  "term.20": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.08,
+   0.0333,
+   0.865,
+   0.9617
+  ]
  },
  "term.21": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.17,
+   0.0333,
+   0.7825,
+   0.9283
+  ]
  },
  "term.22": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.24": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.25": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.26": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.28.webp",
-  "credit": "cygig, via Pixabay"
+  "credit": "cygig, via Pixabay",
+  "ar": 1.493
  },
  "term.29": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.29.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.3": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.995,
+  "crop": [
+   0.0812,
+   0.0383,
+   0.7175,
+   0.9617
+  ]
  },
  "term.30": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.095,
+   0.035,
+   0.81,
+   0.9267
+  ]
  },
  "term.32": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.32.webp",
-  "credit": "nicos_fotowelt, via Pixabay"
+  "credit": "nicos_fotowelt, via Pixabay",
+  "ar": 1.6
  },
  "term.33": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.34": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.36.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.097,
+  "crop": [
+   0.1575,
+   0.0383,
+   0.7325,
+   0.89
+  ]
  },
  "term.37": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.37.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.38": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.335,
+  "crop": [
+   0.0825,
+   0.0,
+   0.9175,
+   0.9156
+  ]
  },
  "term.39": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.843,
+  "crop": [
+   0.2325,
+   0.0433,
+   0.535,
+   0.8467
+  ]
  },
  "term.4": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.826,
+  "crop": [
+   0.2013,
+   0.035,
+   0.5975,
+   0.965
+  ]
  },
  "term.40": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.963,
+  "crop": [
+   0.1388,
+   0.0333,
+   0.6762,
+   0.9367
+  ]
  },
  "term.41": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.921,
+  "crop": [
+   0.1938,
+   0.1083,
+   0.6125,
+   0.8867
+  ]
  },
  "term.42": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.508,
+  "crop": [
+   0.0325,
+   0.035,
+   0.8975,
+   0.7933
+  ]
  },
  "term.43": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.145,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.7975,
+   0.9283
+  ]
  },
  "term.44": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.44.webp",
-  "credit": "wingsofcompassion, via Pixabay"
+  "credit": "wingsofcompassion, via Pixabay",
+  "ar": 1.501
+ },
+ "term.45": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.45.webp",
+  "drawn": true,
+  "ar": 1.68,
+  "crop": [
+   0.0075,
+   0.0583,
+   0.985,
+   0.7817
+  ]
  },
  "term.47": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.47.webp",
-  "credit": "r-z, CC BY, via Openverse (flickr)"
+  "credit": "r-z, CC BY, via Openverse (flickr)",
+  "ar": 1.0
  },
  "term.48": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.48.webp",
-  "credit": "r-z, CC BY, via Openverse (flickr)"
+  "credit": "r-z, CC BY, via Openverse (flickr)",
+  "ar": 1.0
  },
  "term.49": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.49.webp",
-  "credit": "WikiImages, via Pixabay"
+  "credit": "WikiImages, via Pixabay",
+  "ar": 1.501
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.50": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.50.webp",
-  "credit": "GetLostMIke, via Pixabay"
+  "credit": "GetLostMIke, via Pixabay",
+  "ar": 1.501
  },
  "term.51": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.51.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.53": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.53.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.941,
+  "crop": [
+   0.17,
+   0.0333,
+   0.6725,
+   0.9533
+  ]
  },
  "term.54": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.54.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.55": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.55.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.466,
+  "crop": [
+   0.0096,
+   0.0,
+   0.9904,
+   0.9003
+  ]
  },
  "term.56": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.56.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.406,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.8867
+  ]
  },
  "term.6": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.9.webp",
-  "credit": "MikeGoad, via Pixabay"
+  "credit": "MikeGoad, via Pixabay",
+  "ar": 1.493
  }
 }

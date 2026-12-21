@@ -1,306 +1,610 @@
 {
  "expl.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.0
  },
  "expl.1": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.655,
+  "crop": [
+   0.0,
+   0.1939,
+   1.0,
+   0.8061
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.088,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.9617
+  ]
  },
  "expl.11": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.11.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.5,
+  "crop": [
+   0.0675,
+   0.0083,
+   0.8925,
+   0.9917
+  ]
  },
  "expl.13": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.026,
+  "crop": [
+   0.1288,
+   0.035,
+   0.7388,
+   0.96
+  ]
  },
  "expl.14": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.15": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.428,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.8967
+  ]
  },
  "expl.16": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.17": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.61,
+  "crop": [
+   0.0,
+   0.1727,
+   1.0,
+   0.8273
+  ]
  },
  "expl.18": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.2": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.785,
+  "crop": [
+   0.0012,
+   0.0333,
+   0.9975,
+   0.745
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.4": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.874
  },
  "expl.5": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.0662,
+   0.0333,
+   0.78,
+   0.8283
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.02,
+   0.0317,
+   0.96,
+   0.8083
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.forces.how-toys-work.L4/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.523,
+  "crop": [
+   0.0075,
+   0.035,
+   0.9062,
+   0.7933
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.0638,
+   0.1133,
+   0.8012,
+   0.8683
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.ch1": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.ch1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.forces.how-toys-work.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.02,
+   0.0433,
+   0.96,
+   0.9133
+  ]
  },
  "intro": {
   "src": "media/img/sci.forces.how-toys-work.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.2": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.3": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.07,
+   0.0333,
+   0.86,
+   0.84
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.1": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.771,
+  "crop": [
+   0.32,
+   0.03,
+   0.4975,
+   0.86
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.07,
+   0.1117,
+   0.86,
+   0.8783
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.forces.how-toys-work.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.275,
+   0.0983,
+   0.6088,
+   0.7917
+  ]
  },
  "story.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.forces.how-toys-work.L4/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.forces.how-toys-work.L4/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.forces.how-toys-work.L4/summary.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "term.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.1": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.348,
+  "crop": [
+   0.0575,
+   0.035,
+   0.8862,
+   0.8767
+  ]
  },
  "term.10": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.611,
+  "crop": [
+   0.295,
+   0.0333,
+   0.41,
+   0.895
+  ]
  },
  "term.14": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.893,
+  "crop": [
+   0.2075,
+   0.0333,
+   0.585,
+   0.8733
+  ]
  },
  "term.15": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.16": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.688,
+  "crop": [
+   0.26,
+   0.0333,
+   0.4962,
+   0.9617
+  ]
  },
  "term.17": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.18": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.19": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.1075,
+   0.0333,
+   0.785,
+   0.8283
+  ]
  },
  "term.2": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.0788,
+   0.0333,
+   0.7438,
+   0.895
+  ]
  },
  "term.20": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.528,
+  "crop": [
+   0.0787,
+   0.2302,
+   0.8829,
+   0.7698
+  ]
  },
  "term.21": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.22": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.23": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.863,
+  "crop": [
+   0.2638,
+   0.035,
+   0.5525,
+   0.8533
+  ]
  },
  "term.24": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.12,
+  "crop": [
+   0.1388,
+   0.035,
+   0.7225,
+   0.86
+  ]
  },
  "term.25": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.12,
+   0.035,
+   0.795,
+   0.855
+  ]
  },
  "term.26": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.26.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.27": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.28.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.29": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.3": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.30": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.31": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.31.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.523,
+  "crop": [
+   0.0,
+   0.1688,
+   0.9443,
+   0.8261
+  ]
  },
  "term.32": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.993,
+  "crop": [
+   0.2425,
+   0.0333,
+   0.6788,
+   0.9117
+  ]
  },
  "term.33": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.33.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.34": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.34.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.35": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.35.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.249,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.945
+  ]
  },
  "term.4": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.0712,
+   0.0333,
+   0.7588,
+   0.795
+  ]
  },
  "term.5": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.6": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.7": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.8": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.11,
+   0.0333,
+   0.8075,
+   0.9033
+  ]
  },
  "term.9": {
   "src": "media/img/sci.forces.how-toys-work.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.916,
+  "crop": [
+   0.1812,
+   0.0333,
+   0.6375,
+   0.9283
+  ]
  }
 }

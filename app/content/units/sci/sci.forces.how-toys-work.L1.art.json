@@ -1,210 +1,388 @@
 {
  "expl.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.3": {
   "src": "media/img/sci.forces.how-toys-work.L1/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "expl.4": {
   "src": "media/img/sci.forces.how-toys-work.L1/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.1048,
+   1.0,
+   0.8952
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a3": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a4": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.c1": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0762,
+   0.065,
+   0.8475,
+   0.8933
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.e2": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.88,
+  "crop": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.forces.how-toys-work.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "intro": {
   "src": "media/img/sci.forces.how-toys-work.L1/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.1215,
+   1.0,
+   0.8785
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.953,
+  "crop": [
+   0.0325,
+   0.36,
+   0.935,
+   0.6383
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.891,
+  "crop": [
+   0.0,
+   0.295,
+   1.0,
+   0.705
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.796,
+  "crop": [
+   0.055,
+   0.2517,
+   0.88,
+   0.6533
+  ]
  },
  "setup.a2.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.609,
+  "crop": [
+   0.055,
+   0.2517,
+   0.7862,
+   0.6517
+  ]
  },
  "setup.a3.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.168,
+  "crop": [
+   0.0,
+   0.385,
+   1.0,
+   0.615
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.168,
+  "crop": [
+   0.0,
+   0.385,
+   1.0,
+   0.615
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.374,
+  "crop": [
+   0.0,
+   0.4383,
+   1.0,
+   0.5617
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.192,
+  "crop": [
+   0.0,
+   0.3917,
+   1.0,
+   0.6083
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.729,
+  "crop": [
+   0.0188,
+   0.2733,
+   0.9188,
+   0.7083
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.088,
+  "crop": [
+   0.0738,
+   0.12,
+   0.8662,
+   0.7962
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.4": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e2.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.88,
+  "crop": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.88,
+  "crop": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.88,
+  "crop": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.135,
+  "crop": [
+   0.0,
+   0.1188,
+   1.0,
+   0.8812
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.688,
+  "crop": [
+   0.0,
+   0.4075,
+   1.0,
+   0.5925
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.1083,
+   1.0,
+   0.8917
+  ]
  },
  "setup.p1.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/setup.p1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.515,
+  "crop": [
+   0.0,
+   0.12,
+   1.0,
+   0.88
+  ]
  },
  "spot.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/spot.2.webp",
-  "credit": "Chandan Singh from India, CC BY 2.0, via Wikimedia Commons"
+  "credit": "Chandan Singh from India, CC BY 2.0, via Wikimedia Commons",
+  "ar": 1.331
  },
  "spot.4": {
   "src": "media/img/sci.forces.how-toys-work.L1/spot.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "story.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.forces.how-toys-work.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.forces.how-toys-work.L1/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.forces.how-toys-work.L1/summary.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "term.0": {
   "src": "media/img/sci.forces.how-toys-work.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.1": {
   "src": "media/img/sci.forces.how-toys-work.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.2": {
   "src": "media/img/sci.forces.how-toys-work.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "term.3": {
   "src": "media/img/sci.forces.how-toys-work.L1/term.3.webp",
-  "credit": "Unknown, Public domain, via Wikimedia Commons"
+  "credit": "Unknown, Public domain, via Wikimedia Commons",
+  "ar": 0.931
  },
  "term.4": {
   "src": "media/img/sci.forces.how-toys-work.L1/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  }
 }

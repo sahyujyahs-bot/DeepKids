@@ -1,186 +1,376 @@
 {
  "expl.0": {
   "src": "media/img/sci.light.colour.L1/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.647,
+  "crop": [
+   0.0575,
+   0.018,
+   0.885,
+   0.86
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.light.colour.L1/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.566,
+  "crop": [
+   0.0,
+   0.2138,
+   1.0,
+   0.6388
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.light.colour.L1/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.702,
+  "crop": [
+   0.0138,
+   0.024,
+   0.9762,
+   0.918
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.light.colour.L1/expl.3.webp",
-  "credit": "Dashrath Gurjar, CC BY, via iNaturalist"
+  "credit": "Dashrath Gurjar, CC BY, via iNaturalist",
+  "ar": 1.778
  },
  "flow.a1": {
   "src": "media/img/sci.light.colour.L1/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.light.colour.L1/flow.a2.webp",
-  "credit": "Jacek Pietruszewski, CC BY, via iNaturalist"
+  "credit": "Jacek Pietruszewski, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.a3": {
   "src": "media/img/sci.light.colour.L1/flow.a3.webp",
-  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+  "ar": 1.08
  },
  "flow.c1": {
   "src": "media/img/sci.light.colour.L1/flow.c1.webp",
-  "credit": "haemanthus, CC BY, via iNaturalist"
+  "credit": "haemanthus, CC BY, via iNaturalist",
+  "ar": 0.75
  },
  "flow.e1": {
   "src": "media/img/sci.light.colour.L1/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.468,
+  "crop": [
+   0.1388,
+   0.3375,
+   0.7062,
+   0.4812
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.light.colour.L1/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.0375,
+   0.0375,
+   0.9338,
+   0.7688
+  ]
  },
  "flow.g1": {
   "src": "media/img/sci.light.colour.L1/flow.g1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.288,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.7762
+  ]
  },
  "flow.g2": {
   "src": "media/img/sci.light.colour.L1/flow.g2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.404,
+  "crop": [
+   0.0,
+   0.2125,
+   1.0,
+   0.7125
+  ]
  },
  "flow.p1": {
   "src": "media/img/sci.light.colour.L1/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.253,
+  "crop": [
+   0.0688,
+   0.1675,
+   0.8988,
+   0.7175
+  ]
  },
  "intro": {
   "src": "media/img/sci.light.colour.L1/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.887,
+  "crop": [
+   0.0,
+   0.152,
+   1.0,
+   0.848
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.light.colour.L1/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.light.colour.L1/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a1.1": {
   "src": "media/img/sci.light.colour.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.0": {
   "src": "media/img/sci.light.colour.L1/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.light.colour.L1/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.light.colour.L1/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.light.colour.L1/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.939,
+  "crop": [
+   0.0475,
+   0.035,
+   0.9062,
+   0.965
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.light.colour.L1/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.91,
+  "crop": [
+   0.115,
+   0.1038,
+   0.77,
+   0.8462
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.light.colour.L1/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.0,
+   0.1762,
+   1.0,
+   0.8238
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.light.colour.L1/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.1": {
   "src": "media/img/sci.light.colour.L1/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.e1.2": {
   "src": "media/img/sci.light.colour.L1/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.04,
+  "crop": [
+   0.065,
+   0.0838,
+   0.8788,
+   0.845
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.light.colour.L1/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.881,
+  "crop": [
+   0.1475,
+   0.0188,
+   0.7125,
+   0.8088
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.light.colour.L1/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.0375,
+   0.0562,
+   0.9338,
+   0.7988
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.light.colour.L1/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.116,
+  "crop": [
+   0.0738,
+   0.065,
+   0.8912,
+   0.7988
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.light.colour.L1/setup.g1.0.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "setup.g1.1": {
   "src": "media/img/sci.light.colour.L1/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.8738
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.light.colour.L1/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.0,
+   0.105,
+   1.0,
+   0.895
+  ]
  },
  "setup.g2.1": {
   "src": "media/img/sci.light.colour.L1/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.light.colour.L1/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.75,
+  "crop": [
+   0.255,
+   0.125,
+   0.53,
+   0.7062
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.light.colour.L1/setup.p1.1.webp",
-  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+  "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
+  "ar": 1.331
  },
  "story.0": {
   "src": "media/img/sci.light.colour.L1/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.2": {
   "src": "media/img/sci.light.colour.L1/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.0675,
+   0.0767,
+   0.8875,
+   0.905
+  ]
  },
  "story.3": {
   "src": "media/img/sci.light.colour.L1/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.4": {
   "src": "media/img/sci.light.colour.L1/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.5": {
   "src": "media/img/sci.light.colour.L1/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "story.6": {
   "src": "media/img/sci.light.colour.L1/story.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.light.colour.L1/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.046,
+  "crop": [
+   0.0,
+   0.218,
+   1.0,
+   0.782
+  ]
  },
  "term.0": {
   "src": "media/img/sci.light.colour.L1/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.807,
+  "crop": [
+   0.0,
+   0.3713,
+   1.0,
+   0.3562
+  ]
  },
  "term.1": {
   "src": "media/img/sci.light.colour.L1/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.1388,
+   0.3375,
+   0.7062,
+   0.54
+  ]
  },
  "term.2": {
   "src": "media/img/sci.light.colour.L1/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.0925,
+   0.1612,
+   0.8162,
+   0.7688
+  ]
  },
  "term.3": {
   "src": "media/img/sci.light.colour.L1/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6
  }
 }

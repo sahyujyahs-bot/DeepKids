@@ -1,346 +1,780 @@
 {
  "expl.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.02,
+   0.0333,
+   0.96,
+   0.84
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.7062,
+   0.8283
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.11": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.578,
+  "crop": [
+   0.0591,
+   0.1785,
+   0.9049,
+   0.7639
+  ]
  },
  "expl.12": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.13": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.369,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8617
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.707,
+  "crop": [
+   0.3312,
+   0.0333,
+   0.4988,
+   0.94
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.463,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.8067
+  ]
  },
  "expl.4": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.422,
+  "crop": [
+   0.023,
+   0.0844,
+   0.977,
+   0.9156
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.863,
+  "crop": [
+   0.0,
+   0.2841,
+   1.0,
+   0.7159
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.03,
+   0.0333,
+   0.705,
+   0.9367
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.8": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.1,
+   0.035,
+   0.8012,
+   0.9267
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.old1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.old1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.p1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
  },
  "intro": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/intro.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.333
  },
  "roots.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.806,
+  "crop": [
+   0.0,
+   0.2089,
+   1.0,
+   0.7911
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.363,
+  "crop": [
+   0.145,
+   0.1357,
+   0.8125,
+   0.8518
+  ]
  },
  "setup.a1.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.0575,
+   0.1,
+   0.885,
+   0.8
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a2.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.42,
+  "crop": [
+   0.0938,
+   0.0464,
+   0.875,
+   0.8804
+  ]
  },
  "setup.a2.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a3.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.727,
+  "crop": [
+   0.0562,
+   0.1,
+   0.9238,
+   0.7643
+  ]
  },
  "setup.a3.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.339,
+  "crop": [
+   0.0075,
+   0.0821,
+   0.86,
+   0.9179
+  ]
  },
  "setup.a3.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.17,
+   0.0643,
+   0.7438,
+   0.8536
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.708,
+  "crop": [
+   0.0675,
+   0.1179,
+   0.9225,
+   0.7714
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.12,
+   0.0821,
+   0.7712,
+   0.8357
+  ]
  },
  "setup.a4.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.381,
+  "crop": [
+   0.045,
+   0.0536,
+   0.91,
+   0.9411
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.429
  },
  "setup.a5.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.0825,
+   0.0821,
+   0.835,
+   0.8357
+  ]
  },
  "setup.a5.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a5.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.013,
+  "crop": [
+   0.1512,
+   0.0143,
+   0.6988,
+   0.9857
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.c1.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.c1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.124,
+  "crop": [
+   0.0,
+   0.11,
+   1.0,
+   0.89
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.156,
+  "crop": [
+   0.0,
+   0.3827,
+   1.0,
+   0.6173
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.e1.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.49,
+  "crop": [
+   0.0,
+   0.1065,
+   1.0,
+   0.8935
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.046,
+  "crop": [
+   0.0,
+   0.3494,
+   1.0,
+   0.6506
+  ]
  },
  "setup.e1.4": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e1.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.743,
+  "crop": [
+   0.0,
+   0.2363,
+   1.0,
+   0.7637
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.331
  },
  "setup.e2.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.61,
+  "crop": [
+   0.0,
+   0.173,
+   1.0,
+   0.827
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.739,
+  "crop": [
+   0.0,
+   0.2346,
+   1.0,
+   0.7654
+  ]
  },
  "setup.e2.3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e2.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.0912,
+   0.0416,
+   0.8288,
+   0.9185
+  ]
  },
  "setup.e2.4": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.e2.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.537,
+  "crop": [
+   0.0562,
+   0.0865,
+   0.8875,
+   0.7687
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g1.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
  },
  "setup.g1.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.g1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
  },
  "setup.g2.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g2.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
  },
  "setup.g2.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.6,
+  "crop": [
+   0.0,
+   0.1667,
+   1.0,
+   0.8333
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.05,
+  "crop": [
+   0.0688,
+   0.0712,
+   0.8625,
+   0.8212
+  ]
  },
  "story.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/story.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/story.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.927,
+  "crop": [
+   0.205,
+   0.11,
+   0.5875,
+   0.845
+  ]
  },
  "term.10": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.10.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.11": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.212,
+  "crop": [
+   0.1324,
+   0.0,
+   0.8676,
+   0.954
+  ]
  },
  "term.12": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.14": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.1312,
+   0.035,
+   0.6988,
+   0.8267
+  ]
  },
  "term.15": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.658,
+  "crop": [
+   0.0575,
+   0.0333,
+   0.885,
+   0.7117
+  ]
  },
  "term.16": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.605,
+  "crop": [
+   0.0325,
+   0.035,
+   0.935,
+   0.7767
+  ]
  },
  "term.17": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.17.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.159,
+  "crop": [
+   0.0825,
+   0.035,
+   0.7475,
+   0.86
+  ]
  },
  "term.18": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.12,
+   0.0933,
+   0.6725,
+   0.8617
+  ]
  },
  "term.3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0325,
+   0.1433,
+   0.935,
+   0.8167
+  ]
  },
  "term.4": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.1325,
+   0.035,
+   0.735,
+   0.7267
+  ]
  },
  "term.5": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.934,
+  "crop": [
+   0.2075,
+   0.0933,
+   0.585,
+   0.835
+  ]
  },
  "term.6": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.814,
+  "crop": [
+   0.3362,
+   0.0333,
+   0.5425,
+   0.8883
+  ]
  },
  "term.7": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.956,
+  "crop": [
+   0.1625,
+   0.035,
+   0.6825,
+   0.9517
+  ]
  },
  "term.8": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.9": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.453,
+  "crop": [
+   0.0662,
+   0.1533,
+   0.89,
+   0.8167
+  ]
  }
 }

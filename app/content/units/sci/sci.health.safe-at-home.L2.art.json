@@ -1,358 +1,789 @@
 {
  "expl.0": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.219,
+  "crop": [
+   0.1062,
+   0.0333,
+   0.8612,
+   0.9417
+  ]
  },
  "expl.1": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.10": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "expl.11": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.12": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.13": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.13.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.14": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.925,
+  "crop": [
+   0.1762,
+   0.035,
+   0.6488,
+   0.935
+  ]
  },
  "expl.15": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.15.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.16": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.16.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.776,
+  "crop": [
+   0.23,
+   0.0333,
+   0.54,
+   0.9283
+  ]
  },
  "expl.17": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.18": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.18.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.401,
+  "crop": [
+   0.0,
+   0.087,
+   0.9597,
+   0.913
+  ]
  },
  "expl.19": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.19.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.2": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.20": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.20.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.21": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.21.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.742,
+  "crop": [
+   0.0,
+   0.0614,
+   1.0,
+   0.7647
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.4": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.4.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.334
  },
  "expl.5": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.6": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.441,
+  "crop": [
+   0.0562,
+   0.0225,
+   0.8862,
+   0.9231
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.553,
+  "crop": [
+   0.0,
+   0.1083,
+   1.0,
+   0.8583
+  ]
  },
  "expl.8": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.856,
+  "crop": [
+   0.0,
+   0.142,
+   1.0,
+   0.7179
+  ]
  },
  "expl.9": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.9.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.438,
+  "crop": [
+   0.0,
+   0.0267,
+   0.985,
+   0.9133
+  ]
  },
  "flow.a2": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.319,
+  "crop": [
+   0.0575,
+   0.0267,
+   0.91,
+   0.92
+  ]
  },
  "flow.a3": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.06,
+   0.0267,
+   0.8812,
+   0.9067
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.588,
+  "crop": [
+   0.145,
+   0.0267,
+   0.8,
+   0.6717
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a6": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.1562,
+   0.0267,
+   0.75,
+   0.83
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.352,
+  "crop": [
+   0.1,
+   0.0267,
+   0.8312,
+   0.82
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.165,
+   0.0267,
+   0.765,
+   0.8717
+  ]
  },
  "flow.c3": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.c3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.434,
+  "crop": [
+   0.11,
+   0.0267,
+   0.875,
+   0.8133
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.34,
+  "crop": [
+   0.0075,
+   0.0267,
+   0.8862,
+   0.8817
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.1325,
+   0.0333,
+   0.735,
+   0.855
+  ]
  },
  "intro": {
   "src": "media/img/sci.health.safe-at-home.L2/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.501
  },
  "roots.0": {
   "src": "media/img/sci.health.safe-at-home.L2/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.569,
+  "crop": [
+   0.0,
+   0.0921,
+   1.0,
+   0.8491
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e1.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.1": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e1.1.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.2": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e1.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.0": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e2.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e2.1": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0,
+   0.115,
+   1.0,
+   0.885
+  ]
  },
  "story.0": {
   "src": "media/img/sci.health.safe-at-home.L2/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.health.safe-at-home.L2/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.health.safe-at-home.L2/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8875
+  ]
  },
  "summary": {
   "src": "media/img/sci.health.safe-at-home.L2/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.667
  },
  "term.0": {
   "src": "media/img/sci.health.safe-at-home.L2/term.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.1": {
   "src": "media/img/sci.health.safe-at-home.L2/term.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.052,
+  "crop": [
+   0.1575,
+   0.0817,
+   0.685,
+   0.445
+  ]
  },
  "term.10": {
   "src": "media/img/sci.health.safe-at-home.L2/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.066,
+  "crop": [
+   0.24,
+   0.1267,
+   0.665,
+   0.8317
+  ]
  },
  "term.11": {
   "src": "media/img/sci.health.safe-at-home.L2/term.11.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.12": {
   "src": "media/img/sci.health.safe-at-home.L2/term.12.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.13": {
   "src": "media/img/sci.health.safe-at-home.L2/term.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.17,
+   0.06,
+   0.66,
+   0.88
+  ]
  },
  "term.14": {
   "src": "media/img/sci.health.safe-at-home.L2/term.14.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.467,
+  "crop": [
+   0.0575,
+   0.485,
+   0.885,
+   0.4783
+  ]
  },
  "term.15": {
   "src": "media/img/sci.health.safe-at-home.L2/term.15.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.1388,
+   0.115,
+   0.7225,
+   0.88
+  ]
  },
  "term.16": {
   "src": "media/img/sci.health.safe-at-home.L2/term.16.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.17": {
   "src": "media/img/sci.health.safe-at-home.L2/term.17.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.305,
+  "crop": [
+   0.1248,
+   0.087,
+   0.8464,
+   0.8645
+  ]
  },
  "term.18": {
   "src": "media/img/sci.health.safe-at-home.L2/term.18.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.471,
+  "crop": [
+   0.0825,
+   0.16,
+   0.8475,
+   0.7683
+  ]
  },
  "term.19": {
   "src": "media/img/sci.health.safe-at-home.L2/term.19.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.1075,
+   0.0917,
+   0.8,
+   0.865
+  ]
  },
  "term.2": {
   "src": "media/img/sci.health.safe-at-home.L2/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.828,
+  "crop": [
+   0.1075,
+   0.08,
+   0.6762,
+   0.4933
+  ]
  },
  "term.20": {
   "src": "media/img/sci.health.safe-at-home.L2/term.20.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.074,
+  "crop": [
+   0.2262,
+   0.0817,
+   0.655,
+   0.8133
+  ]
  },
  "term.21": {
   "src": "media/img/sci.health.safe-at-home.L2/term.21.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.313,
+  "crop": [
+   0.2575,
+   0.0817,
+   0.4612,
+   0.4683
+  ]
  },
  "term.22": {
   "src": "media/img/sci.health.safe-at-home.L2/term.22.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.557,
+  "crop": [
+   0.1462,
+   0.0817,
+   0.6775,
+   0.58
+  ]
  },
  "term.23": {
   "src": "media/img/sci.health.safe-at-home.L2/term.23.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.673,
+  "crop": [
+   0.0575,
+   0.08,
+   0.8762,
+   0.6983
+  ]
  },
  "term.24": {
   "src": "media/img/sci.health.safe-at-home.L2/term.24.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.844,
+  "crop": [
+   0.17,
+   0.035,
+   0.5875,
+   0.9283
+  ]
  },
  "term.25": {
   "src": "media/img/sci.health.safe-at-home.L2/term.25.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.1412,
+   0.08,
+   0.6138,
+   0.6333
+  ]
  },
  "term.26": {
   "src": "media/img/sci.health.safe-at-home.L2/term.26.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.27": {
   "src": "media/img/sci.health.safe-at-home.L2/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.16,
+   0.0817,
+   0.6825,
+   0.74
+  ]
  },
  "term.28": {
   "src": "media/img/sci.health.safe-at-home.L2/term.28.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.375,
+  "crop": [
+   0.0499,
+   0.0793,
+   0.9501,
+   0.9207
+  ]
  },
  "term.29": {
   "src": "media/img/sci.health.safe-at-home.L2/term.29.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.052,
+  "crop": [
+   0.1036,
+   0.0102,
+   0.7812,
+   0.9898
+  ]
  },
  "term.3": {
   "src": "media/img/sci.health.safe-at-home.L2/term.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.30": {
   "src": "media/img/sci.health.safe-at-home.L2/term.30.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.231,
+  "crop": [
+   0.0576,
+   0.0997,
+   0.8177,
+   0.8849
+  ]
  },
  "term.31": {
   "src": "media/img/sci.health.safe-at-home.L2/term.31.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.51,
+  "crop": [
+   0.345,
+   0.19,
+   0.31,
+   0.81
+  ]
  },
  "term.32": {
   "src": "media/img/sci.health.safe-at-home.L2/term.32.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.36,
+  "crop": [
+   0.12,
+   0.08,
+   0.7975,
+   0.7817
+  ]
  },
  "term.33": {
   "src": "media/img/sci.health.safe-at-home.L2/term.33.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.34": {
   "src": "media/img/sci.health.safe-at-home.L2/term.34.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.0825,
+   0.115,
+   0.7812,
+   0.8467
+  ]
  },
  "term.35": {
   "src": "media/img/sci.health.safe-at-home.L2/term.35.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.314,
+  "crop": [
+   0.0672,
+   0.0537,
+   0.9328,
+   0.9463
+  ]
  },
  "term.36": {
   "src": "media/img/sci.health.safe-at-home.L2/term.36.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.33,
+  "crop": [
+   0.0614,
+   0.0691,
+   0.929,
+   0.9309
+  ]
  },
  "term.37": {
   "src": "media/img/sci.health.safe-at-home.L2/term.37.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.708,
+  "crop": [
+   0.0,
+   0.1714,
+   0.9866,
+   0.7698
+  ]
  },
  "term.38": {
   "src": "media/img/sci.health.safe-at-home.L2/term.38.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.104,
+  "crop": [
+   0.0173,
+   0.0205,
+   0.8119,
+   0.9795
+  ]
  },
  "term.39": {
   "src": "media/img/sci.health.safe-at-home.L2/term.39.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.286,
+  "crop": [
+   0.1075,
+   0.115,
+   0.81,
+   0.84
+  ]
  },
  "term.4": {
   "src": "media/img/sci.health.safe-at-home.L2/term.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.126,
+  "crop": [
+   0.1288,
+   0.0333,
+   0.7275,
+   0.8617
+  ]
  },
  "term.40": {
   "src": "media/img/sci.health.safe-at-home.L2/term.40.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.41": {
   "src": "media/img/sci.health.safe-at-home.L2/term.41.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.457,
+  "crop": [
+   0.1138,
+   0.0933,
+   0.805,
+   0.7367
+  ]
  },
  "term.42": {
   "src": "media/img/sci.health.safe-at-home.L2/term.42.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.1338,
+   0.0633,
+   0.7462,
+   0.865
+  ]
  },
  "term.43": {
   "src": "media/img/sci.health.safe-at-home.L2/term.43.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.402,
+  "crop": [
+   0.1325,
+   0.0817,
+   0.785,
+   0.7467
+  ]
  },
  "term.5": {
   "src": "media/img/sci.health.safe-at-home.L2/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.423,
+  "crop": [
+   0.095,
+   0.0817,
+   0.6438,
+   0.6033
+  ]
  },
  "term.6": {
   "src": "media/img/sci.health.safe-at-home.L2/term.6.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.7": {
   "src": "media/img/sci.health.safe-at-home.L2/term.7.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.456,
+  "crop": [
+   0.0192,
+   0.1023,
+   0.9808,
+   0.8977
+  ]
  },
  "term.8": {
   "src": "media/img/sci.health.safe-at-home.L2/term.8.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.809,
+  "crop": [
+   0.0,
+   0.1151,
+   1.0,
+   0.7366
+  ]
  },
  "term.9": {
   "src": "media/img/sci.health.safe-at-home.L2/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.552,
+  "crop": [
+   0.3362,
+   0.2083,
+   0.3275,
+   0.7917
+  ]
  }
 }

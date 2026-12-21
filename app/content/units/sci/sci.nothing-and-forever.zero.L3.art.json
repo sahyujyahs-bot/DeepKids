@@ -1,278 +1,629 @@
 {
  "expl.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.0275,
+   0.0638,
+   0.945,
+   0.895
+  ]
  },
  "expl.10": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.232,
+  "crop": [
+   0.0088,
+   0.0738,
+   0.9825,
+   0.7975
+  ]
  },
  "expl.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.055,
+   0.1562,
+   0.9212,
+   0.7062
+  ]
  },
  "expl.3": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.3.webp",
-  "credit": "National Geographic, Public domain, via Wikimedia Commons"
+  "credit": "National Geographic, Public domain, via Wikimedia Commons",
+  "ar": 2.465
  },
  "expl.4": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.037,
+  "crop": [
+   0.0675,
+   0.0213,
+   0.8688,
+   0.8375
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.281,
+  "crop": [
+   0.01,
+   0.035,
+   0.97,
+   0.7575
+  ]
  },
  "expl.6": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.289,
+  "crop": [
+   0.01,
+   0.1188,
+   0.9812,
+   0.7612
+  ]
  },
  "expl.7": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.7.webp",
-  "credit": "User:Nino Barbieri, CC BY 2.5, via Wikimedia Commons"
+  "credit": "User:Nino Barbieri, CC BY 2.5, via Wikimedia Commons",
+  "ar": 0.667
  },
  "expl.8": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "expl.9": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/expl.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.027,
+  "crop": [
+   0.05,
+   0.0462,
+   0.8988,
+   0.875
+  ]
  },
  "flow.a1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.a1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "flow.a2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.a2.webp",
-  "credit": "Manju Thilagavathi, CC0, via Wikimedia Commons"
+  "credit": "Manju Thilagavathi, CC0, via Wikimedia Commons",
+  "ar": 2.216
  },
  "flow.a3": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.a3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.307,
+  "crop": [
+   0.0,
+   0.1362,
+   1.0,
+   0.765
+  ]
  },
  "flow.a4": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.a4.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.772,
+  "crop": [
+   0.0262,
+   0.2037,
+   0.9638,
+   0.5438
+  ]
  },
  "flow.a5": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.a5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0,
+   0.13,
+   1.0,
+   0.78
+  ]
  },
  "flow.c1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.06,
+  "crop": [
+   0.0375,
+   0.1025,
+   0.9512,
+   0.8975
+  ]
  },
  "flow.c2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.c2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.055,
+   0.1562,
+   0.9125,
+   0.76
+  ]
  },
  "flow.e1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.996,
+  "crop": [
+   0.0375,
+   0.0638,
+   0.93,
+   0.9338
+  ]
  },
  "flow.e2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.846,
+  "crop": [
+   0.035,
+   0.315,
+   0.93,
+   0.5038
+  ]
  },
  "flow.old1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.old1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/flow.p1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.18,
+  "crop": [
+   0.0175,
+   0.1675,
+   0.9825,
+   0.8325
+  ]
  },
  "intro": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/intro.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.984,
+  "crop": [
+   0.06,
+   0.0562,
+   0.9,
+   0.915
+  ]
  },
  "roots.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/roots.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.a1.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.0,
+   0.2112,
+   1.0,
+   0.7887
+  ]
  },
  "setup.a1.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0375,
+   0.1475,
+   0.925,
+   0.7212
+  ]
  },
  "setup.a2.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a2.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a3.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a3.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.a3.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a3.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.751,
+  "crop": [
+   0.2312,
+   0.0738,
+   0.6888,
+   0.9175
+  ]
  },
  "setup.a4.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a4.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.928,
+  "crop": [
+   0.13,
+   0.12,
+   0.74,
+   0.7975
+  ]
  },
  "setup.a4.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.759,
+  "crop": [
+   0.26,
+   0.0188,
+   0.605,
+   0.7975
+  ]
  },
  "setup.a5.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a5.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.157,
+  "crop": [
+   0.0375,
+   0.3688,
+   0.925,
+   0.4288
+  ]
  },
  "setup.a5.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.a5.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.0375,
+   0.1762,
+   0.9262,
+   0.6212
+  ]
  },
  "setup.c1.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.c1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.715,
+  "crop": [
+   0.0588,
+   0.27,
+   0.8825,
+   0.325
+  ]
  },
  "setup.c1.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.c1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.01,
+  "crop": [
+   0.0475,
+   0.07,
+   0.905,
+   0.8962
+  ]
  },
  "setup.c2.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.c2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.972,
+  "crop": [
+   0.1038,
+   0.175,
+   0.7925,
+   0.815
+  ]
  },
  "setup.c2.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.c2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.986,
+  "crop": [
+   0.1038,
+   0.175,
+   0.8038,
+   0.815
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0125,
+   0.0388,
+   0.9812,
+   0.7488
+  ]
  },
  "setup.e1.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.025,
+  "crop": [
+   0.0025,
+   0.0062,
+   0.8225,
+   0.8025
+  ]
  },
  "setup.e1.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e1.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.0,
+   0.0675,
+   0.97,
+   0.83
+  ]
  },
  "setup.e1.3": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e1.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.035,
+   0.035,
+   0.945,
+   0.8275
+  ]
  },
  "setup.e2.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.634,
+  "crop": [
+   0.0462,
+   0.155,
+   0.9538,
+   0.5838
+  ]
  },
  "setup.e2.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.598,
+  "crop": [
+   0.0612,
+   0.185,
+   0.915,
+   0.5725
+  ]
  },
  "setup.e2.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.e2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.592,
+  "crop": [
+   0.065,
+   0.185,
+   0.9112,
+   0.5725
+  ]
  },
  "setup.g1.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.g1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g1.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.g1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.g2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.g2.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.g2.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.0
  },
  "setup.p1.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.594,
+  "crop": [
+   0.0588,
+   0.3262,
+   0.8825,
+   0.5538
+  ]
  },
  "setup.p1.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/setup.p1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.215,
+  "crop": [
+   0.0475,
+   0.17,
+   0.9038,
+   0.7438
+  ]
  },
  "story.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/story.0.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "story.3": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/story.3.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/summary.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.232,
+  "crop": [
+   0.0462,
+   0.1488,
+   0.9238,
+   0.75
+  ]
  },
  "term.0": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.526,
+  "crop": [
+   0.01,
+   0.1412,
+   0.99,
+   0.6488
+  ]
  },
  "term.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.1.webp",
-  "credit": "Augustus Hoernle (1841-1918), Public domain, via Wikimedia Commons"
+  "credit": "Augustus Hoernle (1841-1918), Public domain, via Wikimedia Commons",
+  "ar": 6.612
  },
  "term.10": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.10.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.905,
+  "crop": [
+   0.0,
+   0.1262,
+   1.0,
+   0.525
+  ]
  },
  "term.11": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.11.webp",
-  "credit": "Deinodactyla, CC0, via Wikimedia Commons"
+  "credit": "Deinodactyla, CC0, via Wikimedia Commons",
+  "ar": 0.75
  },
  "term.12": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.211,
+  "crop": [
+   0.1112,
+   0.1267,
+   0.7238,
+   0.7967
+  ]
  },
  "term.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.171,
+  "crop": [
+   0.0412,
+   0.0488,
+   0.875,
+   0.7475
+  ]
  },
  "term.3": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.3.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.743,
+  "crop": [
+   0.1988,
+   0.0438,
+   0.6025,
+   0.8112
+  ]
  },
  "term.4": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.4.webp",
-  "credit": "National Geographic, Public domain, via Wikimedia Commons"
+  "credit": "National Geographic, Public domain, via Wikimedia Commons",
+  "ar": 1.751
  },
  "term.5": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.5.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.105,
+  "crop": [
+   0.0,
+   0.0362,
+   0.9638,
+   0.8725
+  ]
  },
  "term.6": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.01,
+   0.0425,
+   0.9888,
+   0.84
+  ]
  },
  "term.7": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.626,
+  "crop": [
+   0.2125,
+   0.0175,
+   0.5975,
+   0.9538
+  ]
  },
  "term.8": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.8.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 2.798,
+  "crop": [
+   0.015,
+   0.285,
+   0.9688,
+   0.3462
+  ]
  },
  "term.9": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 0.859,
+  "crop": [
+   0.0975,
+   0.045,
+   0.8088,
+   0.9412
+  ]
  }
 }
