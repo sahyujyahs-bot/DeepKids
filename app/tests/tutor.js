@@ -434,6 +434,22 @@ const ID = "sci.food.healthy-food.L1";
         tutPicNote({ html: '<div class="fximg "><img alt="a girl and an octopus"></div>' }) === "a girl and an octopus",
     ),
   );
+  ok(
+    "two nos in a row to the same part are counted by the app, so he is not asked again",
+    await p.evaluate(() => {
+      const keep = TUT.chat.slice(),
+        was = TUT.part;
+      TUT.part = "zz";
+      TUT.chat = [{ r: "me", t: "no", part: "zz" }];
+      const r =
+        tutStuck("I can't") &&
+        !tutStuck("yes please") &&
+        /Do NOT ask about it again/.test(tutPrompt("I can't", false, false, false)[1]);
+      TUT.chat = keep;
+      TUT.part = was;
+      return r;
+    }),
+  );
   // the pictures sit on their own board: arrows go back and forth, and the chat can be scrolled without being pulled back down
   const board = await p.evaluate(() => {
     const keep = TUT.chat.slice(),
