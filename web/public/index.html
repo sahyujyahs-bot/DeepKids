@@ -5162,6 +5162,83 @@ dialog .fxfab {
 #fxTutor .tutboard {
   padding-inline: max(16px, calc((100% - 760px) / 2));
 }
+/* contents of the unit down the side, shown on wide screens only */
+.tutmap {
+  display: none;
+}
+.tutmap ol {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+}
+.tutmap li {
+  padding: 8px 10px;
+  border-radius: 12px;
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+.tutmap li.done {
+  color: var(--ink);
+}
+.tutmap li.now {
+  background: var(--sunk);
+  color: var(--ink);
+  font-weight: 800;
+  box-shadow: inset 3px 0 0 var(--peri);
+}
+/* wide screen: contents on the left, the picture or 3D play-ground in the middle at full height, the talk on the right */
+@media (min-width: 1000px) {
+  #fxTutor .fxcbox {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr) 420px;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+  }
+  #fxTutor .fxcbox:has(.tutboard[hidden]) {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+  #fxTutor .fxchead {
+    grid-column: 1 / -1;
+    padding-inline: 24px;
+  }
+  #fxTutor .tutmap {
+    display: block;
+    grid-column: 1;
+    grid-row: 2 / 5;
+    overflow-y: auto;
+    padding: 16px;
+    border-right: 1px solid var(--line);
+  }
+  #fxTutor .tutboard {
+    grid-column: 2;
+    grid-row: 2 / 5;
+    max-height: none;
+    border-bottom: 0;
+    padding: 16px 24px;
+  }
+  #fxTutor .iamchap,
+  #fxTutor .fxmsgs,
+  #fxTutor .fxcin {
+    grid-column: 3;
+    padding-inline: 16px;
+  }
+  #fxTutor .fxcbox:has(.tutboard[hidden]) :is(.iamchap, .fxmsgs, .fxcin) {
+    grid-column: 2;
+    width: 100%;
+    max-width: 760px;
+    justify-self: center;
+  }
+  #fxTutor .iamchap {
+    grid-row: 2;
+  }
+  #fxTutor .fxmsgs {
+    grid-row: 3;
+  }
+  #fxTutor .fxcin {
+    grid-row: 4;
+  }
+}
 .tutmic[aria-pressed="true"] {
   background: var(--peri);
   color: #fff;
@@ -9994,9 +10071,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="413ab8413a1807848b";window.DK_APPV="413ab8413a";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=413ab8413a1807848b"></script>
+<script>window.DK_BUILD="eb9f71e46a1807848b";window.DK_APPV="eb9f71e46a";window.DK_DATAV="1807a3c1db";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=eb9f71e46a1807848b"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=413ab8413a1807848b"></script>
+<script src="/platform.js?v=eb9f71e46a1807848b"></script>
 </body>
 </html>
