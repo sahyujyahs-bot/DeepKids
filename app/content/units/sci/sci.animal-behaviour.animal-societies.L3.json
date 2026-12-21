@@ -238,6 +238,32 @@
    "tier": "rec"
   },
   {
+   "concept": "The first life lived in crowds",
+   "status": "defined",
+   "definition": "The first living things were single cells, and they already lived together in crowds that shared space and signals.",
+   "description": "Animals are not the only ones who live in societies. The first living things were tiny single cells, and even they lived together. Some of the oldest fossils are stromatolites, layered stones built over thousands of years by crowds of cells living in sticky mats. Bacteria still do this today. They stick together in a slimy film called a biofilm, like the green-brown coating on a wet stone, and pass chemical signals so the whole crowd can act together. Some single cells, such as Volvox in ponds, live in balls of hundreds of cells that swim as one. Some scientists think the first animals began from crowds of cells like these, but nobody knows for sure.",
+   "examples": [
+    "A film of bacteria on a wet stone is a crowd of single cells living together and sending signals to each other.",
+    "A Volvox ball rolls through pond water, with its hundreds of cells beating their tiny hairs in step."
+   ],
+   "perspectives": [],
+   "art": "A wet stone with a green-brown film of bacteria beside a Volvox ball swimming in a pond, and a cut stromatolite with its thin layers.",
+   "tier": "rec"
+  },
+  {
+   "concept": "Your body is a team too",
+   "status": "defined",
+   "definition": "Your body is a team of billions of cells and trillions of bacteria, each doing a job that helps the others.",
+   "description": "The same teamwork is inside you. Your body is made of billions of cells, and each kind does a job for all the others. Trillions of bacteria also live in your gut, and they help to break down food that you cannot digest by yourself. Even inside each of your cells, the tiny parts called mitochondria, which make energy, were probably once bacteria that moved in and stayed. The scientist Lynn Margulis argued for this idea for years while many scientists said she was wrong. In the end the evidence showed she was right. So working together is not something only a few animals learned. It is as old as life.",
+   "examples": [
+    "Bacteria in your gut help to digest the fibre in dal, vegetables and fruit, and your body gives them a home and food.",
+    "The mitochondria in your cells were probably once free bacteria. Now your cells and they cannot live without each other."
+   ],
+   "perspectives": [],
+   "art": "A cut-away of a child's belly with gut bacteria among the body's cells, and one cell opened to show its mitochondria.",
+   "tier": "rec"
+  },
+  {
    "concept": "A wolf pack is a family",
    "status": "defined",
    "definition": "A wild wolf pack is usually a family: a mother and a father and their young from the last one to three years.",
