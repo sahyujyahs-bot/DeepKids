@@ -419,6 +419,7 @@ const ID = "sci.food.healthy-food.L1";
         TUT_METHOD.includes("by microphone") &&
         TUT_METHOD.includes("same question more than twice") &&
         TUT_METHOD.includes("Know the time") &&
+        TUT_METHOD.includes("another of the same kind") &&
         tutReply("PART: a1\nSAY: hi").part === "a1" &&
         TUT_METHOD.includes("wait until they say they have them"),
     ),
