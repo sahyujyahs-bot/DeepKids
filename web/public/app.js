@@ -2808,7 +2808,7 @@ function nudgeCard() {
     .filter((p) => p.m <= free)
     .slice(0, 2);
   if (!P.length) return "";
-  return `<section class="card nudge-card"><div class="row" style="flex-wrap:nowrap;gap:10px">${blob("var(--sun)", 6, "wow", "nb", 'width="40" height="40"')}<div><b class="h5">${free >= 120 ? "Free time now" : `${hmin(free)} free now`}. Finish one?</b><p class="xs muted">Nothing else is planned${free < 120 ? " until then" : ""}.</p></div></div>
+  return `<section class="card nudge-card"><div class="row" style="flex-wrap:nowrap;gap:10px">${blob("var(--sun)", 6, "wow", "nb", 'width="40" height="40"')}<div><b class="heading">${free >= 120 ? "Free time now" : `${hmin(free)} free now`}. Finish one?</b><p class="xs muted">Nothing else is planned${free < 120 ? " until then" : ""}.</p></div></div>
     ${P.map((p) => `<div class="row nrow"><div style="flex:1;min-width:0"><b class="sm">${esc(p.t)}</b><br><span class="xs muted">${esc(p.sub)} · ≈ ${hmin(p.m)}</span></div><button class="btn sm" ${p.act}>${p.go}</button></div>`).join("")}
     <div class="row" style="gap:16px"><button class="link sm" data-act="nudgeoff">Not now</button></div></section>`;
 }
@@ -2880,7 +2880,7 @@ function evpreView() {
   setSheetTitle(e ? e.title : "Plan");
   if (!e) return "";
   const day = date === today ? "today" : fmt(date);
-  return `<div class="exdone">${kidBlob("mascot")}<h2 class="fs6">${esc(e.title)}</h2><p>${e.start ? `Starts at <b>${clock(toMins(e.start))}</b> ${esc(day)}.` : ""} You can mark it done once it has started.</p><div class="col" style="gap:10px;width:100%"><button class="btn line" data-act="evcancel" data-id="${esc(id)}" data-date="${date}">Cancel it for ${esc(day)}</button><button class="btn" data-act="texit">Keep it</button></div><p class="xs muted">Cancelling frees the time for lessons that day. You can undo it.</p></div>`;
+  return `<div class="exdone">${kidBlob("mascot")}<h2 class="heading">${esc(e.title)}</h2><p>${e.start ? `Starts at <b>${clock(toMins(e.start))}</b> ${esc(day)}.` : ""} You can mark it done once it has started.</p><div class="col" style="gap:10px;width:100%"><button class="btn line" data-act="evcancel" data-id="${esc(id)}" data-date="${date}">Cancel it for ${esc(day)}</button><button class="btn" data-act="texit">Keep it</button></div><p class="xs muted">Cancelling frees the time for lessons that day. You can undo it.</p></div>`;
 }
 const MOODS = [
   ["great", "Went well"],
@@ -3469,11 +3469,11 @@ function calendarCard() {
   if (C.on) {
     const n = (C.ev || []).filter((e) => e.date >= today).length,
       L = C.list || [];
-    return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Google Calendar is linked</h3><p class="xs muted">${n} event${n === 1 ? "" : "s"} in the next 60 days${C.at ? " · updated " + new Date(C.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : ""}. It refreshes by itself while DeepKids is open, and the day plan works around it.</p></div></div>
+    return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="heading">Google Calendar is linked</h3><p class="xs muted">${n} event${n === 1 ? "" : "s"} in the next 60 days${C.at ? " · updated " + new Date(C.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : ""}. It refreshes by itself while DeepKids is open, and the day plan works around it.</p></div></div>
     ${L.length > 1 ? `<div class="col" style="gap:6px"><span class="xs muted">Calendars to show</span><div class="row">${L.map((c) => `<button class="chip" aria-pressed="${(C.cals || []).includes(c.id)}" data-act="gccal" data-id="${esc(c.id)}">${esc(c.name)}</button>`).join("")}</div></div>` : ""}
     ${err}<div class="row"><button class="btn soft sm" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Refreshing…" : "Refresh now"}</button><button class="link sm" data-act="gcoff">Unlink</button></div>${ics}</section>`;
   }
-  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids reads your calendar and only adds something when you tell it to.</p></div></div>
+  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="heading">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids reads your calendar and only adds something when you tell it to.</p></div></div>
     <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">${window.DK_PLATFORM?.name === "web" ? "Google asks once to let DeepKids read your calendar. After that it stays linked." : "First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it."}</p>${ics}</section>`;
 }
 const PREP_KW = [
@@ -3572,7 +3572,7 @@ async function prepBriefHtml(u, n, tot) {
         `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
     )
     .join(" · ");
-  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="h5">${esc(chT(u))}</b>
+  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="heading">${esc(chT(u))}</b>
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {
@@ -3624,7 +3624,7 @@ function prepView() {
         places
           .map(
             ([label, L]) =>
-              `<section class="card" style="gap:0"><div class="sech"><h3 class="fs5">${label}</h3><span class="pill">${L.length}</span></div>${L.map(row).join("")}</section>`,
+              `<section class="card" style="gap:0"><div class="sech"><h3 class="heading">${label}</h3><span class="pill">${L.length}</span></div>${L.map(row).join("")}</section>`,
           )
           .join("")
       : `<section class="card r-you"><p class="sm">Nothing to gather for ${when === "am" ? "today" : "tomorrow"}.</p></section>`) +
@@ -3781,8 +3781,8 @@ function combTabBasic(u, t) {
   if (t === "game") {
     const g = P.game,
       pr = P.project;
-    return `<section class="card"><span class="eyebrow">Printable ${g.kind === "cards" ? "card" : "board"} game · ${esc(g.players)} players</span><h3 class="fs6">${esc(g.title)}</h3><ol class="sm">${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>${g.need?.length ? `<p class="xs muted">You need: ${esc(g.need.join(", "))}</p>` : ""}<div class="row"><button class="btn sm accent" data-act="cgprint" data-k="${u.k}">🖨️ Print the game</button><button class="link sm" data-act="cgview" data-k="${u.k}">Preview</button></div></section>
-    <section class="card"><span class="eyebrow">Project${pr.days?.length ? ` · days ${pr.days.join(" and ")}` : ""}</span><h3 class="fs6">${esc(pr.title)}</h3><ol class="sm">${pr.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol><p class="xs muted">You end up with: ${esc(pr.outcome)}</p></section>`;
+    return `<section class="card"><span class="eyebrow">Printable ${g.kind === "cards" ? "card" : "board"} game · ${esc(g.players)} players</span><h3 class="heading">${esc(g.title)}</h3><ol class="sm">${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>${g.need?.length ? `<p class="xs muted">You need: ${esc(g.need.join(", "))}</p>` : ""}<div class="row"><button class="btn sm accent" data-act="cgprint" data-k="${u.k}">🖨️ Print the game</button><button class="link sm" data-act="cgview" data-k="${u.k}">Preview</button></div></section>
+    <section class="card"><span class="eyebrow">Project${pr.days?.length ? ` · days ${pr.days.join(" and ")}` : ""}</span><h3 class="heading">${esc(pr.title)}</h3><ol class="sm">${pr.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol><p class="xs muted">You end up with: ${esc(pr.outcome)}</p></section>`;
   }
   if (t === "books")
     return `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Books on this topic</span>${P.books.map((b) => `<a class="res" href="${esc(amz(b))}" target="_blank" rel="noopener"><div style="min-width:0"><b>${esc(b.title)}</b><span class="xs muted"> · ${esc(b.author)}</span><p class="xs">${esc(b.for[0].toUpperCase() + b.for.slice(1))} · ages ${esc(b.age)}. ${esc(b.why)}</p></div><span class="xs">amazon.in ↗</span></a>`).join("")}<p class="xs muted mt6">Links open an amazon.in search for the book. Many are also in libraries.</p></section>`;
@@ -3797,7 +3797,7 @@ function combTabWithBook(u, t) {
       w = L[i];
     if (w)
       h =
-        `<section class="card ${subjClass(u.subj)}"><span class="eyebrow">This lesson uses a Mission book</span><h3 class="fs6">${esc(w.title)}</h3><p class="sm">${esc(w.blurb || "")}</p><p class="xs muted">The day-by-day steps tell you which station to do. Print it before Day 1.</p><div class="row"><button class="btn sm accent" data-act="wsprint" data-k="${u.k}" data-i="${i}">🖨️ Print the book</button><button class="link sm" data-act="wsview" data-k="${u.k}" data-i="${i}">Preview</button></div></section>` +
+        `<section class="card ${subjClass(u.subj)}"><span class="eyebrow">This lesson uses a Mission book</span><h3 class="heading">${esc(w.title)}</h3><p class="sm">${esc(w.blurb || "")}</p><p class="xs muted">The day-by-day steps tell you which station to do. Print it before Day 1.</p><div class="row"><button class="btn sm accent" data-act="wsprint" data-k="${u.k}" data-i="${i}">🖨️ Print the book</button><button class="link sm" data-act="wsview" data-k="${u.k}" data-i="${i}">Preview</button></div></section>` +
         h;
   }
   return h;
@@ -3952,7 +3952,7 @@ function chapterHub(u) {
     c = u.c || {},
     res = resSort(resourcesFor(u)),
     shelf = shelfFor(u);
-  let h = `<div class="sech mt6"><h3 class="fs5">Everything for this chapter</h3></div>` + printSheets(u);
+  let h = `<div class="sech mt6"><h3 class="heading">Everything for this chapter</h3></div>` + printSheets(u);
   const ideas = [
     P ? `<p class="sm">${esc(P.summary)}</p>` : c.covers ? `<p class="sm">${esc(c.covers)}</p>` : "",
     P?.goals?.length
@@ -4622,7 +4622,7 @@ function chapterPage() {
   }
   if (t === "worksheet") {
     const q = x.wsd.reduce((a, s) => a + s[1].length, 0);
-    h += `<section class="card"><span class="eyebrow">Worksheet</span><h3 class="fs6">${x.wsd.length} sections, ${q} questions</h3><div class="col" style="gap:6px">${x.wsd.map(([t2, its]) => `<div class="row" style="justify-content:space-between"><span>${esc(t2)}</span><span class="xs muted">${its.length} questions</span></div>`).join("")}</div><button class="btn" data-act="ws" data-k="${u.k}">${taskDone(u.k, "ws") ? "Open again (finished)" : "Start the worksheet"}</button></section>`;
+    h += `<section class="card"><span class="eyebrow">Worksheet</span><h3 class="heading">${x.wsd.length} sections, ${q} questions</h3><div class="col" style="gap:6px">${x.wsd.map(([t2, its]) => `<div class="row" style="justify-content:space-between"><span>${esc(t2)}</span><span class="xs muted">${its.length} questions</span></div>`).join("")}</div><button class="btn" data-act="ws" data-k="${u.k}">${taskDone(u.k, "ws") ? "Open again (finished)" : "Start the worksheet"}</button></section>`;
   }
   if (t === "play")
     h += `<section class="qcard" style="background:var(--gum)"><span class="eyebrow">Chapter game</span><h2>${esc(c.game[0])}</h2><p>${esc(c.game[1])}</p></section><section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated from around the world</span>${x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b><span class="sm muted">${esc(how)}</span></a>`).join("")}</section>`;
@@ -6227,7 +6227,7 @@ function printSheetsOwn(u) {
   const row = (x) =>
     `<div class="pws"><div style="min-width:0;flex:1"><span class="eyebrow">${PLN[x.w.lvl || "core"]} · ${esc(WSKIND[x.w.kind] || "Worksheet")} · ${x.w.pages ? `${x.w.pages.filter((p) => p.station).length} stations · ${esc(x.w.hours || "")}` : `≈ ${x.w.mins || 20} min`}</span><b>${esc(x.w.title)}</b><p class="xs muted">${esc(x.w.blurb || "")}</p></div><div class="col" style="gap:6px"><button class="btn sm accent" data-act="wsprint" data-k="${u.k}" data-i="${x.i}">Print</button><button class="link xs" data-act="wsview" data-k="${u.k}" data-i="${x.i}">Preview</button></div></div>`;
   const topics = [...new Set(R.map((x) => x.w.topic))].map((t) => TWN()[t]?.title).filter(Boolean);
-  return `<section class="card"><div class="sech"><b class="h5">🖨️ Printable worksheets</b><span class="pill">${R.length}</span></div><p class="xs muted">About ${esc(topics.join(", "))}. No textbook needed. Each prints on A4 with an answer page for you.</p>
+  return `<section class="card"><div class="sech"><b class="heading">🖨️ Printable worksheets</b><span class="pill">${R.length}</span></div><p class="xs muted">About ${esc(topics.join(", "))}. No textbook needed. Each prints on A4 with an answer page for you.</p>
    ${mine.length ? `<span class="eyebrow">Best for ${esc(S.child || "your child")} · ${PLN[p.lvl]} · ${PDN[p.depth]}</span>${mine.map(row).join("")}` : ""}
    ${rest.length ? `<details${mine.length ? "" : " open"}><summary class="sm"><b>Other levels (${rest.length})</b></summary>${rest.map(row).join("")}</details>` : ""}
    ${C.length ? `<span class="eyebrow mt6">Also from official sources</span>${C.map((c) => `<div class="pws"><div style="min-width:0;flex:1"><b>${esc(c.title)}</b><p class="xs muted">${esc(c.src)}</p></div><a class="btn sm soft" href="${esc(c.url)}" target="_blank" rel="noopener">Open</a></div>`).join("")}` : ""}</section>`;
@@ -6240,7 +6240,7 @@ function printSheets(u) {
     `<a class="res" href="${esc(r.url)}" target="_blank" rel="noopener"><div style="min-width:0"><span class="eyebrow">${esc(CURT[r.type] || r.type)} · ${esc(r.source)} · ages ${r.ages[0]}–${r.ages[1]}${r.access !== "free" ? " · free account" : ""}</span><b>${esc(r.title)}</b><p class="xs">${esc(r.desc)}</p>${r.how ? `<p class="xs muted">${esc(r.how)}</p>` : ""}</div><span class="xs">open ↗</span></a>`;
   return (
     h +
-    `<section class="card" style="gap:0"><div class="sech"><b class="h5">⭐ The best from elsewhere</b><span class="pill">${R.length}</span></div><p class="xs muted" style="margin-bottom:6px">Free worksheets, hands-on activities, stories and lessons we checked and picked for this topic, best fit for ${esc(S.child || "your child")}'s age first.</p>${R.slice(0, 6).map(row).join("")}${R.length > 6 ? `<details><summary class="sm"><b>${R.length - 6} more</b></summary>${R.slice(6).map(row).join("")}</details>` : ""}</section>`
+    `<section class="card" style="gap:0"><div class="sech"><b class="heading">⭐ The best from elsewhere</b><span class="pill">${R.length}</span></div><p class="xs muted" style="margin-bottom:6px">Free worksheets, hands-on activities, stories and lessons we checked and picked for this topic, best fit for ${esc(S.child || "your child")}'s age first.</p>${R.slice(0, 6).map(row).join("")}${R.length > 6 ? `<details><summary class="sm"><b>${R.length - 6} more</b></summary>${R.slice(6).map(row).join("")}</details>` : ""}</section>`
   );
 }
 function wsViewSheet() {
@@ -6261,12 +6261,12 @@ function wfGuideView() {
     tbl = (rows, h) =>
       `<table class="wft">${h ? `<tr>${h.map((x) => `<th>${x}</th>`).join("")}</tr>` : ""}${rows.map((r) => `<tr>${r.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</table>`;
   return `<p>${esc(G.intro || "")}</p>
-   <section class="card"><b class="h5">What matters most</b>${(G.principles || []).map(([t, d]) => `<p class="sm"><b>${esc(t)}.</b> ${esc(d)}</p>`).join("")}</section>
-   <section class="card"><b class="h5">A Waldorf day at home</b>${tbl(G.day || [], ["", "Time", "What"])}<p class="xs muted">DeepKids plans the main lesson, Hindi and the arts each day from your Pace settings. Set times in Plan → Plan settings → Day times.</p></section>
-   <section class="card"><b class="h5">The week's arts rhythm</b>${tbl(G.week || [])}</section>
-   <section class="card"><b class="h5">The year and its festivals</b>${tbl(G.year || [])}<p class="xs muted">Keep a seasonal table: a cloth in the season's colour, and what you find outside.</p></section>
-   <section class="card"><b class="h5">What to get</b>${tbl(G.materials || [])}</section>
-   <section class="card"><b class="h5">Books</b><p class="sm"><b>For you:</b></p><ul class="sm">${(G.books?.parent || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${[1, 2, 3, 4, 5].map((c) => `<details${c === cls ? " open" : ""}><summary class="sm"><b>Class ${c}</b>${c === cls ? " (your class)" : ""}</summary><ul class="sm">${(G.books?.[c] || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")}</section>
+   <section class="card"><b class="heading">What matters most</b>${(G.principles || []).map(([t, d]) => `<p class="sm"><b>${esc(t)}.</b> ${esc(d)}</p>`).join("")}</section>
+   <section class="card"><b class="heading">A Waldorf day at home</b>${tbl(G.day || [], ["", "Time", "What"])}<p class="xs muted">DeepKids plans the main lesson, Hindi and the arts each day from your Pace settings. Set times in Plan → Plan settings → Day times.</p></section>
+   <section class="card"><b class="heading">The week's arts rhythm</b>${tbl(G.week || [])}</section>
+   <section class="card"><b class="heading">The year and its festivals</b>${tbl(G.year || [])}<p class="xs muted">Keep a seasonal table: a cloth in the season's colour, and what you find outside.</p></section>
+   <section class="card"><b class="heading">What to get</b>${tbl(G.materials || [])}</section>
+   <section class="card"><b class="heading">Books</b><p class="sm"><b>For you:</b></p><ul class="sm">${(G.books?.parent || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${[1, 2, 3, 4, 5].map((c) => `<details${c === cls ? " open" : ""}><summary class="sm"><b>Class ${c}</b>${c === cls ? " (your class)" : ""}</summary><ul class="sm">${(G.books?.[c] || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")}</section>
    <p class="xs muted">${esc(G.schools || "")}</p><p class="xs muted">This plan is written in the spirit of Waldorf education for Indian families. It is not an accredited Steiner curriculum; a trained Waldorf teacher near you can help you go deeper.</p>`;
 }
 const WKID = (id) => /^(e|a|exp|act)\d+$|^proj$|^st\d+_\d+$/.test(id);
@@ -6462,7 +6462,7 @@ function wsSheet() {
   setSheetTitle((pw ? pw.title : "Worksheet") + " · " + u.title);
   let qn = W.slice(0, si).reduce((a, s) => a + s[1].length, 0);
   const [title, items] = W[si];
-  return `<div class="segs ${subjClass(u.subj)}">${W.map((_, i) => `<i class="${i < si ? "ok" : i === si ? "on" : ""}"></i>`).join("")}</div><section class="card"><span class="eyebrow">${pw ? TIER[pw.tier] + " · " : ""}Section ${si + 1} of ${W.length}</span><h2 class="fs6">${esc(title.replace(/^[A-Z]\. /, ""))}</h2>${items.map((it, ii) => wsItem(k, si + "-" + ii, it, ++qn)).join("")}</section>
+  return `<div class="segs ${subjClass(u.subj)}">${W.map((_, i) => `<i class="${i < si ? "ok" : i === si ? "on" : ""}"></i>`).join("")}</div><section class="card"><span class="eyebrow">${pw ? TIER[pw.tier] + " · " : ""}Section ${si + 1} of ${W.length}</span><h2 class="heading">${esc(title.replace(/^[A-Z]\. /, ""))}</h2>${items.map((it, ii) => wsItem(k, si + "-" + ii, it, ++qn)).join("")}</section>
    <div class="pager"><button class="btn line" data-act="wsec" data-k="${k}" data-d="-1" ${si === 0 ? "disabled" : ""}>${icon("back")}Back</button>${si < W.length - 1 ? `<button class="btn accent wide" data-act="wsec" data-k="${k}" data-d="1">Next section${icon("next")}</button>` : `<button class="btn accent wide" data-act="wsdone" data-k="${k}">${taskDone(k, "ws") ? "Finished ✓" : "Finish the worksheet"}</button>`}</div><p class="xs muted">Many questions have no single right answer. The thinking is the point.</p>`;
 }
 function wsView() {
@@ -7051,7 +7051,7 @@ function qCard(q, state) {
       ? `<details><summary class="sm muted">Show the answer</summary><p class="sm">${esc(q.a)}</p></details><div class="row" style="gap:6px"><button class="btn xs accent" data-act="qans" data-id="${q.id}" data-r="1">Got it</button><button class="btn xs soft" data-act="qans" data-id="${q.id}" data-r="0">Not yet</button></div>`
       : `<p class="sm"><b>Answer:</b> ${esc(q.a)}</p>`
     : "";
-  return `<div class="qcard"><b class="h5">${esc(q.q)}</b>${opts}${open}${res != null ? `<p class="sm qwhy"><b>${res ? "✓ Right." : "✗ Not yet."}</b>${q.opts ? ` The answer: ${esc(q.a)}.` : ""}${q.why ? ` ${esc(q.why)}` : ""}</p>` : ""}</div>`;
+  return `<div class="qcard"><b class="heading">${esc(q.q)}</b>${opts}${open}${res != null ? `<p class="sm qwhy"><b>${res ? "✓ Right." : "✗ Not yet."}</b>${q.opts ? ` The answer: ${esc(q.a)}.` : ""}${q.why ? ` ${esc(q.why)}` : ""}</p>` : ""}</div>`;
 }
 /* Quick quiz: any time, on lessons done */
 function quizPool(s, focus) {
@@ -7069,7 +7069,7 @@ function lvqOffer() {
   const L = S.subjects.filter(fxHasPQ),
     r = ui.lvqDone;
   if (!L.length) return "";
-  return `<section class="card"><b class="h5">Check ${esc(S.child || "your child")}'s level</b><p class="sm">A 2-minute quiz per subject. It finds the class your child is at now, so the plan starts in the right place.</p>${r ? `<p class="sm"><b>${SUBJ[r.s]}: Class ${r.lvl}.</b> ${r.lvl === S.levels[r.s] ? "That's the class the plan already uses." : `The plan uses Class ${S.levels[r.s]}.`}</p>${r.lvl !== S.levels[r.s] ? `<button class="btn sm" data-act="lvqset" data-s="${r.s}" data-l="${r.lvl}">Use Class ${r.lvl} for ${SUBJ[r.s]}</button>` : ""}` : ""}<div class="row">${L.map((s) => `<button class="btn soft sm" data-act="lvq" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></section>`;
+  return `<section class="card"><b class="heading">Check ${esc(S.child || "your child")}'s level</b><p class="sm">A 2-minute quiz per subject. It finds the class your child is at now, so the plan starts in the right place.</p>${r ? `<p class="sm"><b>${SUBJ[r.s]}: Class ${r.lvl}.</b> ${r.lvl === S.levels[r.s] ? "That's the class the plan already uses." : `The plan uses Class ${S.levels[r.s]}.`}</p>${r.lvl !== S.levels[r.s] ? `<button class="btn sm" data-act="lvqset" data-s="${r.s}" data-l="${r.lvl}">Use Class ${r.lvl} for ${SUBJ[r.s]}</button>` : ""}` : ""}<div class="row">${L.map((s) => `<button class="btn soft sm" data-act="lvq" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></section>`;
 }
 // the questions of a DeepKids unit's finished parts (a quiz part, a worksheet), loaded once when the quiz page opens
 const qBankOf = (u) => (rfIsDk(u.k) ? ui.dkq?.[u.k] || [] : qBank(u));
@@ -7118,10 +7118,10 @@ function quizzView() {
     <button class="btn accent" data-act="qzstart" ${cnt(Z.s) ? "" : "disabled"}>Start the quiz</button>
     ${!U.length ? `<p class="xs muted">Do a lesson or two first. Questions come from lessons you've done.</p>` : !cnt(Z.s) ? `<p class="xs muted">No questions yet for this choice.</p>` : ""}</section>${!U.length ? lvqOffer() : ""}
    ${noBank.length ? `<section class="card"><b>${noBank.map((s) => SUBJ[s]).join(", ")}: no questions yet</b><p class="xs muted">These chapters don't have quiz questions in DeepKids yet.</p>${SAMPLE ? `<button class="btn soft sm" data-act="qgen" ${ui.qgen ? "disabled" : ""}>${ui.qgen ? "Writing questions…" : "Write questions with Claude"}</button>` : `<p class="xs muted">With AI credits, Claude writes questions for them.</p>`}</section>` : ""}
-   <section class="card"><div class="sech"><b class="h5">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div></section>
+   <section class="card"><div class="sech"><b class="heading">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div></section>
    ${
      (S.qzr || []).length
-       ? `<section class="sec"><div class="sech"><h3 class="fs5">Past quizzes</h3></div>${(S.qzr || [])
+       ? `<section class="sec"><div class="sech"><h3 class="heading">Past quizzes</h3></div>${(S.qzr || [])
            .slice()
            .reverse()
            .slice(0, 12)
@@ -7199,7 +7199,7 @@ function rfsetBody() {
     row = (k, subj, right) =>
       `<div class="sm">• <b>${esc(rfTitle(k))}</b> <span class="xs muted">${esc(SUBJ[subj] || "")} · ${right} of ${RF_PER} right</span></div>`,
     box = (title, note, L) =>
-      `<section class="card"><div class="sech"><b class="h5">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
+      `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
     mastered = [...new Set(Object.values(S.rfq || {}).map((x) => x.k))].filter((k) => rfRight(k) >= RF_PER);
   if (!Q.length && !mastered.length)
     return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right.</p>`;
@@ -7225,7 +7225,7 @@ function rfsetBody() {
 function rfTiming() {
   const R = RFS(),
     EV = [3, 5, 7, 10, 14, 30];
-  return `<section class="card"><b class="h5">Refresher</b><p class="xs muted">Already set for you. Change it only if you want to.</p>
+  return `<section class="card"><b class="heading">Refresher</b><p class="xs muted">Already set for you. Change it only if you want to.</p>
    <div class="row" style="align-items:center"><span class="sm">Each day</span><select class="inp" style="width:auto;height:40px" id="rfmins">${[15, 20, 30, 45, 60].map((v) => `<option value="${v}" ${R.mins === v ? "selected" : ""}>${v} min</option>`).join("")}</select></div><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${R.days.includes(d)}" data-act="rfday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
    <div class="row" style="align-items:center"><span class="sm">Mastered units come back every</span><select class="inp" style="width:auto;height:40px" data-rfe="mastered">${EV.map((v) => `<option value="${v}" ${R.mastered.every === v ? "selected" : ""}>${v} days</option>`).join("")}</select></div></section>`;
 }
@@ -7300,14 +7300,14 @@ function moreJG() {
     for (let i = 0; i < c && i < L.length; i++) o.push(L[((n - 1) * c + i + dayNo) % L.length]);
     return o;
   };
-  return `<section class="card"><b class="h5">More jokes</b><div class="hs">${pick(J, 2)
+  return `<section class="card"><b class="heading">More jokes</b><div class="hs">${pick(J, 2)
     .map((j, i) => {
       const [q, a] = splitJoke(j),
         k = "x" + n + "-" + i;
       return `<button class="joke" data-act="joke" data-j="${k}"><span class="eyebrow">Joke</span><span class="q">${esc(q)}</span>${ui.jokes[k] ? `<span class="a">${esc(a)}</span>` : `<span class="tap">Tap for the answer</span>`}</button>`;
     })
     .join("")}</div>
-   <b class="h5">Games to play</b>${pick(Gm, 2)
+   <b class="heading">Games to play</b>${pick(Gm, 2)
      .map(
        (u) =>
          `<div class="pk"><span class="eyebrow">${esc(chT(u))} · ${esc(SUBJ[u.subj])}</span><b>${esc(u.c.game[0])}</b><p class="sm">${esc(u.c.game[1])}</p></div>`,
@@ -7368,7 +7368,7 @@ function wordGame(u) {
         .join("")}</div>`;
     })
     .join("");
-  return `<p class="sm muted center">A five-letter word from “${esc(u.title)}”. Green is the right place, yellow is in the word.</p><div class="wgrid">${rows}</div>${over ? `<p class="center h5">${won ? "You got it: " : "The word was "}${word}</p>` : `<div class="kb">${["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"].map((r, i) => `<div>${i === 2 ? `<button class="w" data-act="wk" data-key="ENTER">Enter</button>` : ""}${[...r].map((c) => `<button class="${keys[c] || ""}" data-act="wk" data-key="${c}">${c}</button>`).join("")}${i === 2 ? `<button class="w" data-act="wk" data-key="DEL" aria-label="Delete">Del</button>` : ""}</div>`).join("")}</div>`}`;
+  return `<p class="sm muted center">A five-letter word from “${esc(u.title)}”. Green is the right place, yellow is in the word.</p><div class="wgrid">${rows}</div>${over ? `<p class="center heading">${won ? "You got it: " : "The word was "}${word}</p>` : `<div class="kb">${["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"].map((r, i) => `<div>${i === 2 ? `<button class="w" data-act="wk" data-key="ENTER">Enter</button>` : ""}${[...r].map((c) => `<button class="${keys[c] || ""}" data-act="wk" data-key="${c}">${c}</button>`).join("")}${i === 2 ? `<button class="w" data-act="wk" data-key="DEL" aria-label="Delete">Del</button>` : ""}</div>`).join("")}</div>`}`;
 }
 function tfGame(u) {
   const g = gamesToday(),
@@ -7378,7 +7378,7 @@ function tfGame(u) {
     sc = q.filter((_, k) => g.tf[k] !== undefined && right(k)).length;
   const dots = `<div class="dots">${q.map((_, k) => `<i class="${g.tf[k] === undefined ? (k === i ? "on" : "") : right(k) ? "ok" : "no"}"></i>`).join("")}</div>`;
   if (i < 0)
-    return `${dots}<div class="score">${sc}/${q.length}</div><div class="col">${q.map((x) => `<div class="card" style="padding:14px"><span class="eyebrow">${x[1] ? "True" : "False"}</span><b style="font-weight:500">${esc(x[0])}</b><span class="sm muted">${esc(x[2])}</span></div>`).join("")}</div>`;
+    return `${dots}<div class="score">${sc}/${q.length}</div><div class="col">${q.map((x) => `<div class="card" style="padding:14px"><span class="eyebrow">${x[1] ? "True" : "False"}</span><b style="font-weight:400">${esc(x[0])}</b><span class="sm muted">${esc(x[2])}</span></div>`).join("")}</div>`;
   const p = i > 0 ? q[i - 1] : null;
   return `${dots}${p ? `<p class="sm" style="text-align:center;color:${right(i - 1) ? "var(--good)" : "var(--bad)"}">${right(i - 1) ? "Right." : "Not quite."} ${esc(p[2])}</p>` : `<p class="sm muted center">Some of these sound true and aren't.</p>`}<div class="tfq">${esc(q[i][0])}</div><div class="tfrow"><button class="btn yes" data-act="tf" data-i="${i}" data-v="1">True</button><button class="btn no" data-act="tf" data-i="${i}" data-v="0">False</button></div>`;
 }
@@ -10383,7 +10383,7 @@ const gamesAll = () =>
     .sort((a, b) => a.order - b.order)
     .flatMap((u) => (u.games || []).map((g) => ({ ...g, uid: u.id, ut: u.title })));
 const gameRow = (g) =>
-  `<button class="menurow" data-act="${g.quick ? "qgame" : "gameopen"}" data-u="${esc(g.uid)}" data-g="${esc(g.id)}"><span class="fs6">🎲</span><span><b>${esc(g.t)}</b><br><span class="xs muted">${esc(g.pl)}${g.mins ? " · " + g.mins + " min" : ""} · ${esc(g.ut)}</span></span>${icon("next")}</button>`;
+  `<button class="menurow" data-act="${g.quick ? "qgame" : "gameopen"}" data-u="${esc(g.uid)}" data-g="${esc(g.id)}"><span class="heading">🎲</span><span><b>${esc(g.t)}</b><br><span class="xs muted">${esc(g.pl)}${g.mins ? " · " + g.mins + " min" : ""} · ${esc(g.ut)}</span></span>${icon("next")}</button>`;
 const PUZZLES = [
   ["memory", "🃏", "Memory match", "Flip two cards: find each science word and its meaning."],
   ["words", "🔤", "Word search", "Find the science words hidden in the grid."],
@@ -10653,7 +10653,7 @@ function jnyHome(J) {
    <section class="sec">${J.sessions
      .map(
        (s, i) =>
-         `<button class="menurow jnyrow" ${jnyOpen(J, i) ? `data-act="jnygo" data-k="${J.id}" data-s="${s.id}"` : "disabled"}><span class="fs6">${jnySt(J).done[s.id] ? "✓" : jnyOpen(J, i) ? i + 1 : "🔒"}</span><span><b>${esc(s.title)}</b><br><span class="xs muted">${esc(s.question)} · ${s.minutes} min</span></span>${icon("next")}</button>`,
+         `<button class="menurow jnyrow" ${jnyOpen(J, i) ? `data-act="jnygo" data-k="${J.id}" data-s="${s.id}"` : "disabled"}><span class="heading">${jnySt(J).done[s.id] ? "✓" : jnyOpen(J, i) ? i + 1 : "🔒"}</span><span><b>${esc(s.title)}</b><br><span class="xs muted">${esc(s.question)} · ${s.minutes} min</span></span>${icon("next")}</button>`,
      )
      .join("")}</section>`;
 }
@@ -10731,7 +10731,7 @@ function lensList(inStreams) {
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>
-         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="fs6">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
+         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="heading">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
      )
      .join("")}</section>`;
 }
@@ -11209,11 +11209,11 @@ const shelfFor = (u) =>
   );
 function invCard() {
   const D_ = ui.idump || {};
-  return `<section class="card dump"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="fs5">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
+  return `<section class="card dump"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="heading">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
    <textarea class="inp" id="invText" placeholder="Ruskin Bond's The Blue Umbrella, a magnifying glass, Ludo, Snakes and Ladders, a globe, Tinkle comics, a kids' microscope, 2 bar magnets">${esc(D_.text || "")}</textarea>
    <div class="row">${IMGOK ? `<label class="btn soft sm pointer">${icon("plus")}Photos<input type="file" id="invImg" accept="image/*" multiple hidden></label>` : lockBtn("shelf", "btn soft sm", "📷 Photos")}<span class="xs muted">${D_.files?.length ? D_.files.length + " photo" + (D_.files.length > 1 ? "s" : "") + " added" : ""}</span><button class="btn sm" data-act="isort" style="margin-left:auto" ${D_.busy ? "disabled" : ""}>${D_.busy ? "Sorting…" : "Sort it in"}</button></div>
    ${SAMPLE ? "" : `<p class="xs muted">A typed list is sorted on this phone. Reading photos uses AI credits.</p>`}${D_.err ? `<p class="sm err">${esc(D_.err)}</p>` : ""}
-   ${D_.items ? `<div class="col" style="gap:8px">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div style="min-width:0"><b class="h4">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
+   ${D_.items ? `<div class="col" style="gap:8px">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div style="min-width:0"><b class="subtitle">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
 }
 // the lessons planned for this year and after, in order, so each thing owned is matched to the lesson it will be used in
 function invContext() {
@@ -11375,7 +11375,7 @@ function shelfThing(i, use) {
     pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
   return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
-    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
+    <div class="thingm"><b class="subtitle">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
       (i.imgs?.length || 0) > 1
         ? `<span class="thingpics">${i.imgs.map((m, n) => `<span class="thingph"><img src="${esc(m)}" alt=""><button class="plain" data-act="invpicdel" data-i="${esc(i.id)}" data-n="${n}" aria-label="Remove photo ${n + 1} of ${esc(i.name)}">${icon("close")}</button></span>`).join("")}</span>`
         : ""
@@ -11660,7 +11660,7 @@ function topicOverview(u, packed) {
     ${packed || !summaryOf(u) ? "" : `<span class="eyebrow" style="margin-top:4px">Summary</span><p>${esc(summaryOf(u))}</p>`}</section>`;
   h += bigIdeas(u);
   if (m === "books")
-    h += `<section class="card r-you tint"><b class="h4">Lesson plans come with DeepKids Plus</b><p class="sm">Ready-made plans for each lesson, big questions, worksheets and games. Switch in App settings.</p></section>`;
+    h += `<section class="card r-you tint"><b class="subtitle">Lesson plans come with DeepKids Plus</b><p class="sm">Ready-made plans for each lesson, big questions, worksheets and games. Switch in App settings.</p></section>`;
   if (u.board !== "gen" && m === "plus")
     h += `<section class="card"><span class="eyebrow">Suggested reading</span><p class="sm">${esc(u.book)}${chNo(u) ? ", " + chNo(u) : ""}${(u.c?.read || []).length ? "; " + u.c.read.map(esc).join("; ") : ""}</p></section>`;
   if (u.board === "gen" && (u.gen.books || []).length)
@@ -11694,7 +11694,7 @@ function plansTab(u) {
   const O = planOptions(u),
     pk = ((S.planPick || {})[u.k] || {}).full || O.full[0]?.id,
     card = (o, i) =>
-      `<section class="card optcard ${o.id === pk ? "chosen" : ""}"><div class="sech"><b class="h5">${esc(o.name)}</b>${o.id === pk ? `<span class="pill completed">Chosen</span>` : o.placeholder ? `<span class="pill">Placeholder</span>` : o.gen ? `<span class="pill learning">Claude draft</span>` : ""}</div><p class="sm">${esc(o.idea)}</p>${o.parts ? `<ol class="dsteps">${o.parts.map((p) => `<li><span>${esc(p.label)}</span><b>${esc(p.title)}</b><i>${p.mins ? p.mins + " min" : Math.round(p.f * 100) + "%"}</i></li>`).join("")}</ol>` : `<p class="xs muted">${sessionsFor(u)} lesson days, step by step.</p>`}${o.id !== pk ? `<button class="btn sm line self-start" data-act="ppick" data-k="${u.k}" data-o="${o.id}">Use this plan</button>` : ""}</section>`;
+      `<section class="card optcard ${o.id === pk ? "chosen" : ""}"><div class="sech"><b class="heading">${esc(o.name)}</b>${o.id === pk ? `<span class="pill completed">Chosen</span>` : o.placeholder ? `<span class="pill">Placeholder</span>` : o.gen ? `<span class="pill learning">Claude draft</span>` : ""}</div><p class="sm">${esc(o.idea)}</p>${o.parts ? `<ol class="dsteps">${o.parts.map((p) => `<li><span>${esc(p.label)}</span><b>${esc(p.title)}</b><i>${p.mins ? p.mins + " min" : Math.round(p.f * 100) + "%"}</i></li>`).join("")}</ol>` : `<p class="xs muted">${sessionsFor(u)} lesson days, step by step.</p>`}${o.id !== pk ? `<button class="btn sm line self-start" data-act="ppick" data-k="${u.k}" data-o="${o.id}">Use this plan</button>` : ""}</section>`;
   return `<p class="xs muted">Pick one way to teach this chapter. The plans you don't pick come back as games, refreshers and jokes on other days.</p>
    <h3>Full plans</h3>${O.full.map(card).join("")}
    <h3>Short plans · about 30 minutes</h3>${O.busy.map((o, i) => card(o, i + 3)).join("")}`;
@@ -12004,7 +12004,7 @@ function readyCard() {
   return (ui.ready || [])
     .map(
       (r) =>
-        `<section class="card r-you tint"><b class="h5">Your lesson on “${esc(r.topic)}” is ready</b><p class="sm">DeepKids wrote it for you.</p><div class="row"><button class="btn sm accent" data-act="fready" data-id="${esc(r.id)}" data-t="${esc(r.topic)}" data-k="unit|${esc(r.unit_id)}">Open it</button><button class="btn sm soft" data-act="fseen" data-id="${esc(r.id)}">Later</button></div></section>`,
+        `<section class="card r-you tint"><b class="heading">Your lesson on “${esc(r.topic)}” is ready</b><p class="sm">DeepKids wrote it for you.</p><div class="row"><button class="btn sm accent" data-act="fready" data-id="${esc(r.id)}" data-t="${esc(r.topic)}" data-k="unit|${esc(r.unit_id)}">Open it</button><button class="btn sm soft" data-act="fseen" data-id="${esc(r.id)}">Later</button></div></section>`,
     )
     .join("");
 }
@@ -12030,11 +12030,11 @@ function topicsTab() {
       .join("")}</div></div>`,
     // one bar says what is being shown; the filter icon opens every choice in one panel
     browse = (c) =>
-      `<div class="libwide"><div class="sech"><h3 class="fs5">Browse the syllabus</h3></div><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
+      `<div class="libwide"><div class="sech"><h3 class="heading">Browse the syllabus</h3></div><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
   if (track === "dk") {
     h += browse(dkTrackBrowse());
     if (gen.length)
-      h += `<div class="sech"><h3 class="fs5">Explored by families</h3></div>${gen.map((g) => topicRow(genUnit(g))).join("")}`;
+      h += `<div class="sech"><h3 class="heading">Explored by families</h3></div>${gen.map((g) => topicRow(genUnit(g))).join("")}`;
     return h + `</section>`;
   }
   const BT = ["ncert", "cambridge", "nios", "waldorf"],
@@ -12101,7 +12101,7 @@ function swapView() {
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
-       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
+       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="subtitle">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
          ok
            ? ""
            : ` · first: ${need
@@ -12348,7 +12348,7 @@ function viewLibrary() {
     });
     const use = shelfUse(),
       cat = CATS[ui.invCat] ? ui.invCat : "book";
-    h += `<section class="sec"><div class="card"><h3 class="fs5">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
+    h += `<section class="sec"><div class="card"><h3 class="heading">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
      <input class="inp" id="invName" maxlength="60" placeholder="Name, for example Ludo or The Blue Umbrella"><div class="row chips">${Object.entries(
        CATS,
      )
@@ -12368,7 +12368,7 @@ function viewLibrary() {
       .map((c) => {
         const L = LIB.suggest.filter((x) => x[0] === c);
         return L.length
-          ? `<div class="sech"><h3 class="fs5">${CATS[c]}</h3></div><div class="grid2">${L.map(([cat, n, by, why, url]) => `<div class="libcard"><span class="eyebrow">${esc(by)}</span><b>${esc(n)}</b><p class="sm">${esc(why)}</p><div class="row"><a class="btn xs line" href="${esc(url)}" target="_blank" rel="noopener">See it ↗</a>${have.has(n.toLowerCase()) ? `<span class="pill completed">We have it</span>` : `<button class="btn xs soft" data-act="invadd" data-n="${esc(n)}" data-c="${cat}">We have it</button>`}</div></div>`).join("")}</div>`
+          ? `<div class="sech"><h3 class="heading">${CATS[c]}</h3></div><div class="grid2">${L.map(([cat, n, by, why, url]) => `<div class="libcard"><span class="eyebrow">${esc(by)}</span><b>${esc(n)}</b><p class="sm">${esc(why)}</p><div class="row"><a class="btn xs line" href="${esc(url)}" target="_blank" rel="noopener">See it ↗</a>${have.has(n.toLowerCase()) ? `<span class="pill completed">We have it</span>` : `<button class="btn xs soft" data-act="invadd" data-n="${esc(n)}" data-c="${cat}">We have it</button>`}</div></div>`).join("")}</div>`
           : "";
       })
       .join("")}</section>`;
@@ -12380,7 +12380,7 @@ function viewLibrary() {
     ]
       .map(
         ([k, n]) =>
-          `<div class="sech"><h3 class="fs5">${n}</h3></div><div class="card" style="gap:0">${LIB.read[k].map(([ti, d, u]) => `<a class="res" href="${esc(u)}" target="_blank" rel="noopener"><b class="h4">${esc(ti)} ↗</b><span class="sm muted">${esc(d)}</span></a>`).join("")}</div>`,
+          `<div class="sech"><h3 class="heading">${n}</h3></div><div class="card" style="gap:0">${LIB.read[k].map(([ti, d, u]) => `<a class="res" href="${esc(u)}" target="_blank" rel="noopener"><b class="subtitle">${esc(ti)} ↗</b><span class="sm muted">${esc(d)}</span></a>`).join("")}</div>`,
       )
       .join("")}</section>`;
   if (t === "watch")
@@ -12391,7 +12391,7 @@ function viewLibrary() {
     ]
       .map(
         ([k, n]) =>
-          `<div class="sech"><h3 class="fs5">${n}</h3></div><div class="grid2">${LIB.watch[k].map(([ti, d, u]) => `<a class="libcard" href="${esc(u)}" target="_blank" rel="noopener">${icon("play")}<b>${esc(ti)}</b><span class="sm">${esc(d)}</span></a>`).join("")}</div>`,
+          `<div class="sech"><h3 class="heading">${n}</h3></div><div class="grid2">${LIB.watch[k].map(([ti, d, u]) => `<a class="libcard" href="${esc(u)}" target="_blank" rel="noopener">${icon("play")}<b>${esc(ti)}</b><span class="sm">${esc(d)}</span></a>`).join("")}</div>`,
       )
       .join("")}</section>`;
   return h;
@@ -12988,7 +12988,7 @@ function webAnswer(q) {
 // a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
 function liveCard(q, any = false, ask = false) {
   if (ui.live?.q === q && !ui.live.err)
-    return `<section class="card livewait">${iamFace("mini")}<div><b class="h5">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
+    return `<section class="card livewait">${iamFace("mini")}<div><b class="heading">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
   const asked = (S.askedLesson || {})[q.toLowerCase()],
     web = !any || ui.webq === q,
     btns = `<div class="row"><button class="btn sm accent" data-act="iamask" data-q="${esc(q)}">Talk about it with IAm</button>${
@@ -13012,15 +13012,15 @@ function liveView(id) {
   if (!L) return "";
   const l = L.lesson;
   setSheetTitle(L.title);
-  return `<section class="card"><span class="eyebrow">Written for you · ${SUBJ[L.subj]} · Class ${L.level}</span><h2 class="fs6">${esc(L.title)}</h2>${l.intro.map((p) => `<p>${esc(p)}</p>`).join("")}<p class="xs muted">Written for you in minutes and not yet reviewed by DeepKids. The full lesson is better: ask for it at the end.</p></section>
+  return `<section class="card"><span class="eyebrow">Written for you · ${SUBJ[L.subj]} · Class ${L.level}</span><h2 class="heading">${esc(L.title)}</h2>${l.intro.map((p) => `<p>${esc(p)}</p>`).join("")}<p class="xs muted">Written for you in minutes and not yet reviewed by DeepKids. The full lesson is better: ask for it at the end.</p></section>
    <section class="sec"><div class="sech"><h3>Key ideas</h3></div><div class="col">${l.ideas.map((x) => `<section class="card"><b>${esc(x.idea)}</b><p class="sm muted">Still argued or not yet known: ${esc(x.argued)}</p></section>`).join("")}</div></section>
    <section class="sec"><div class="sech"><h3>Big think</h3><span class="xs muted">No single answer</span></div><section class="card"><ol class="sm">${l.bigq.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></section></section>
    <section class="sec"><div class="sech"><h3>Try it now</h3></div>${l.tryit.map((t) => `<section class="card"><b>${esc(t.name)}</b><p class="xs muted">You need: ${t.materials.map(esc).join(", ")}</p><ol class="sm">${t.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol><p class="sm"><b>You should see:</b> ${esc(t.expect)}</p></section>`).join("")}</section>
    <section class="sec"><section class="card"><b>${esc(l.indian.who)}</b><p class="sm">${esc(l.indian.what)}</p></section><section class="card"><b>${esc(l.underdog.who)}</b><p class="sm">${esc(l.underdog.what)}</p></section></section>
    <section class="card r-you tint">${
      L.requested
-       ? `<b class="h5">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
-       : `<b class="h5">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
+       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
+       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
    }${L.done ? "" : `<button class="btn sm soft" data-act="flivedone" data-id="${esc(L.id)}">I did it</button>`}</section>`;
 }
 Object.assign(ACT, {
@@ -58363,7 +58363,7 @@ function strmPage(B, o) {
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
      .map(
        (p) =>
-         `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div style="flex:1"><b style="font-weight:800">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
+         `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div style="flex:1"><b style="font-weight:700">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
      )
      .join("")}</div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
@@ -58563,7 +58563,7 @@ function trivRound() {
    <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;
   const done = T.pick != null;
   return `${top}<p class="sm muted">Level ${T.lv} · Question ${T.i + 1} of ${n} · ${T.score} right so far</p></section>
-   <section class="sec"><div class="card"><b class="h5">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
+   <section class="sec"><div class="card"><b class="heading">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
    ${
      done
        ? `<p class="sm qwhy"><b>${q.opts[T.pick][1] ? "✓ Right." : "✗ Not this time."}</b> ${esc(q.why)}</p><button class="menurow" data-act="fxopen" data-u="${esc(q.u)}"><span><b>${esc(DATA.units[q.u].title)}</b><br><span class="xs muted">The unit this is from · Class ${q.u.slice(-1)}</span></span></button><button class="btn" data-act="trivnext">${T.i + 1 < n ? "Next question" : "See the score"}</button>`
@@ -58713,7 +58713,7 @@ function whyList(inStreams) {
    <section class="sec strmlist">${whyAll()
      .map(
        (x) =>
-         `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`,
+         `<button class="menurow" data-act="why" data-n="${x.n}"><span class="heading">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`,
      )
      .join("")}</section>`;
 }
@@ -59092,7 +59092,7 @@ function uwMore() {
 function intToday() {
   const C = [uwMake(), uwLens(), uwWhy(), uwTrivia(), uwMore()].filter(Boolean);
   return likesNow().length && C.length
-    ? `<section class="sec"><h3 class="fs5">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
+    ? `<section class="sec"><h3 class="heading">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
     : "";
 }
 // one research paper, the closest to their interests; Shuffle moves on to the next
@@ -59400,16 +59400,16 @@ function moreView() {
   h += jokeCards(dayJokes());
   h += moreJG();
   const strm = strmOngoing(today);
-  h += `<section class="card"><b class="h5">🌱 Daily check-ins</b><p class="xs muted">For experiments that take days, like seeds sprouting or crystals growing. Tick once a day and DeepKids counts the days.</p>${
+  h += `<section class="card"><b class="heading">🌱 Daily check-ins</b><p class="xs muted">For experiments that take days, like seeds sprouting or crystals growing. Tick once a day and DeepKids counts the days.</p>${
     [
       ...strm.map(
         (e) =>
-          `<div class="expi ${e.checks.includes(today) ? "done" : ""}" style="box-shadow:none;padding:6px 0"><span class="daybadge"><span><small>DAY</small>${e.day}</span></span><span style="min-width:0"><b class="h4">${esc(e.name)}</b><br><span class="xs muted">${esc(e.look)}</span></span><button class="ck" data-act="check" data-key="${esc(e.key)}" aria-label="Checked today: ${esc(e.name)}">${icon("check")}</button></div>`,
+          `<div class="expi ${e.checks.includes(today) ? "done" : ""}" style="box-shadow:none;padding:6px 0"><span class="daybadge"><span><small>DAY</small>${e.day}</span></span><span style="min-width:0"><b class="subtitle">${esc(e.name)}</b><br><span class="xs muted">${esc(e.look)}</span></span><button class="ck" data-act="check" data-key="${esc(e.key)}" aria-label="Checked today: ${esc(e.name)}">${icon("check")}</button></div>`,
       ),
       ...open.map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="expi ${c ? "done" : ""}" style="box-shadow:none;padding:6px 0"><span class="daybadge"><span><small>DAY</small>${day}</span></span><span style="min-width:0"><b class="h4">${esc(e.title)}</b><br><span class="xs muted"><button class="link xs" data-act="close" data-e="${e.id}">finish</button></span></span><button class="ck" data-act="check" data-e="${e.id}" aria-label="Checked today: ${esc(e.title)}">${icon("check")}</button></div>`;
+        return `<div class="expi ${c ? "done" : ""}" style="box-shadow:none;padding:6px 0"><span class="daybadge"><span><small>DAY</small>${day}</span></span><span style="min-width:0"><b class="subtitle">${esc(e.title)}</b><br><span class="xs muted"><button class="link xs" data-act="close" data-e="${e.id}">finish</button></span></span><button class="ck" data-act="check" data-e="${e.id}" aria-label="Checked today: ${esc(e.title)}">${icon("check")}</button></div>`;
       }),
     ].join("") || `<p class="sm"><b>Nothing running yet. Try one of these:</b></p>${ideasHtml()}`
   }<div class="row nowrap"><input class="inp" id="newExp" placeholder="Add your own" maxlength="80"><button class="btn sm" data-act="addexp">Add</button></div></section>`;
@@ -59641,10 +59641,10 @@ function nightView() {
     al = S.alarm || { on: false, time: "06:30" };
   setSheetTitle("Tomorrow · " + fmt(tm));
   return `<section class="card r-you tint"><div class="sech"><h3>Things to get ready</h3><span class="pill">${dn} of ${its.length}</span></div>${its.length ? `<div class="col" style="gap:0">${its.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${SUBJ[p.x.subj]} · ${esc(p.x.u.title)} · from ${esc(p.where)}</p></div></div>`).join("")}</div>` : `<p class="note">Nothing to get ready tonight.</p>`}</section>
-   <section class="card"><h3 class="fs5">Tomorrow's plan</h3>${tp.length ? tp.map((i) => `<div class="row sm ${i.kind === "lesson" ? subjClass(i.s) : "r-" + i.who}" style="flex-wrap:nowrap;font-weight:700"><span class="dotc"></span><span class="muted num" style="min-width:64px">${i.anytime ? "Any time" : clock(i.at)}</span><span>${esc(i.kind === "lesson" ? SUBJ[i.s] + ": " + i.u.title : i.title)}</span></div>`).join("") : `<p class="note">Nothing planned yet.</p>`}</section>
-   <section class="card"><h3 class="fs5">Your morning</h3><div class="fgrid"><div class="field"><label for="nWake">I'll wake up at</label><input class="inp" id="nWake" type="time" value="${d.wake}" data-over="${tm}" data-of="wake"></div><div class="field"><label for="nStart">Start learning with ${esc(S.child || "my child")} at</label><input class="inp" id="nStart" type="time" value="${d.start}" data-over="${tm}"></div></div>
-     <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" id="nAlarm" ${al.on ? "checked" : ""} data-alarm="on"><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while DeepKids is open on this phone. For a sure wake-up, also set your phone's alarm for ${clock(toMins(al.time))}.</span></span></label></section>
-   <section class="card"><h3 class="fs5">Any other plans tomorrow?</h3>${quickAdd(tm)}</section>
+   <section class="card"><h3 class="heading">Tomorrow's plan</h3>${tp.length ? tp.map((i) => `<div class="row sm ${i.kind === "lesson" ? subjClass(i.s) : "r-" + i.who}" style="flex-wrap:nowrap;font-weight:700"><span class="dotc"></span><span class="muted num" style="min-width:64px">${i.anytime ? "Any time" : clock(i.at)}</span><span>${esc(i.kind === "lesson" ? SUBJ[i.s] + ": " + i.u.title : i.title)}</span></div>`).join("") : `<p class="note">Nothing planned yet.</p>`}</section>
+   <section class="card"><h3 class="heading">Your morning</h3><div class="fgrid"><div class="field"><label for="nWake">I'll wake up at</label><input class="inp" id="nWake" type="time" value="${d.wake}" data-over="${tm}" data-of="wake"></div><div class="field"><label for="nStart">Start learning with ${esc(S.child || "my child")} at</label><input class="inp" id="nStart" type="time" value="${d.start}" data-over="${tm}"></div></div>
+     <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" id="nAlarm" ${al.on ? "checked" : ""} data-alarm="on"><span><b class="subtitle">Wake-up alarm</b><br><span class="xs muted">Rings only while DeepKids is open on this phone. For a sure wake-up, also set your phone's alarm for ${clock(toMins(al.time))}.</span></span></label></section>
+   <section class="card"><h3 class="heading">Any other plans tomorrow?</h3>${quickAdd(tm)}</section>
    <button class="btn green" data-act="nightdone">${icon("check")}${(S.night || {})[today] ? "Tomorrow is ready" : "All set for tomorrow"}</button>`;
 }
 // Add by hand: pick what it is, fill in only what that kind needs, and it goes where it does its job
@@ -59824,7 +59824,7 @@ function qaddView() {
 function parentView() {
   const p = S.parent || {};
   setSheetTitle("About you");
-  return `<section class="card r-you tint" style="text-align:center;justify-items:center">${youBlob("bob", "happy", 'width="90" height="90"')}<h2 class="fs6">DeepKids is your planning partner</h2><p class="sm muted">It plans your mornings, evenings and the lessons in between. A few things about you help it plan better.</p></section>
+  return `<section class="card r-you tint" style="text-align:center;justify-items:center">${youBlob("bob", "happy", 'width="90" height="90"')}<h2 class="heading">DeepKids is your planning partner</h2><p class="sm muted">It plans your mornings, evenings and the lessons in between. A few things about you help it plan better.</p></section>
    <section class="card pform"><div class="field"><label for="pName">What should we call you?</label><input class="inp" id="pName" maxlength="40" value="${esc(p.name || pname())}" placeholder="Your name"></div>
    <div class="field"><label for="pLang">Languages spoken at home</label><input class="inp" id="pLang" maxlength="80" value="${esc(p.langs || "")}" placeholder="Tamil, English"></div>
    ${dayTimesCard()}
@@ -59839,7 +59839,7 @@ function offers() {
 function offerList() {
   const L = offers();
   return L.length
-    ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="h4">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · ${lessonPos(nx.u, nx.n, nx.tot)}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
+    ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="subtitle">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · ${lessonPos(nx.u, nx.n, nx.tot)}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
     : `<p class="sm muted">Everything planned is done. Explore anything you like.</p>`;
 }
 /* Now and then, one small thing to try, so a family finds what the app can do: tell us about the week, save a photo,
@@ -59978,7 +59978,7 @@ function viewToday() {
         ]),
   ]);
   if (ui.planNew?.length)
-    h += `<section class="card plannew"><b class="h5">Your plan is updated</b><ul class="sm">${ui.planNew.map((c) => `<li>${esc(c)}</li>`).join("")}</ul><p class="xs muted">What you see below already follows these changes.</p><button class="link xs" data-act="plannewx">Got it</button></section>`;
+    h += `<section class="card plannew"><b class="heading">Your plan is updated</b><ul class="sm">${ui.planNew.map((c) => `<li>${esc(c)}</li>`).join("")}</ul><p class="xs muted">What you see below already follows these changes.</p><button class="link xs" data-act="plannewx">Got it</button></section>`;
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
   if (paceNudgeDue() && !S.unschool)
@@ -60511,7 +60511,7 @@ function dayTimesCard() {
    <div class="dpick">${WK.map((d) => `<button aria-pressed="${days.includes(d)}" data-act="dgday" data-d="${d}"${ed ? "" : " disabled"}>${DAYN[d]}</button>`).join("")}</div>
    ${ed ? `<p class="xs muted">Pick the days this group covers. The days you leave out get their own group, on the usual times.</p>` : ""}
    <div class="fgrid dgrow">${DTF.map(field).join("")}</div>
-   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" data-dgalarm ${alarm ? "checked" : ""}${off}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>`;
+   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" data-dgalarm ${alarm ? "checked" : ""}${off}><span><b class="subtitle">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>`;
 }
 // Save: this group takes the picked days and times; days it gave up start a group of their own on the usual times
 function dgApply() {
@@ -60722,7 +60722,7 @@ function planChanges() {
 // the end of Plan settings: what has changed, and the button that confirms it and shows it on Today
 function planUpdateCard() {
   const C = planChanges();
-  return `<section class="sec"><div class="card planupdate"><b class="h5">Update plan</b>${
+  return `<section class="sec"><div class="card planupdate"><b class="heading">Update plan</b>${
     C.length
       ? `<p class="sm">Press Update plan to keep these changes. Leave without it and nothing changes:</p><ul class="sm">${C.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
       : `<p class="sm muted">No changes yet. Change the track, a ${obLvlWord({ board: S.board }).toLowerCase()}, a subject or an interest above, and they show here.</p>`
@@ -60759,7 +60759,7 @@ function subjectsCard() {
 // one to-do: tick it, send it to tomorrow, or remove it
 const tdRow = (t) => {
   const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));
-  return `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done " + fmt(t.doneOn || t.date) : !t.date ? "No day set" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
+  return `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:700">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done " + fmt(t.doneOn || t.date) : !t.date ? "No day set" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
 };
 const WORK_TYPES = {
   les: ["Lessons", "📘"],
@@ -61156,7 +61156,7 @@ function grouped(list, empty, rowFn) {
   return by
     .map(
       ([t, l]) =>
-        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${workName(t)}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
+        `<section class="sec"><div class="sech"><h3 class="heading">${WORK_TYPES[t][1]} ${workName(t)}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
     )
     .join("");
 }
@@ -61244,9 +61244,9 @@ function goingView() {
       (x) => taskRow(x),
     );
   if (SX.length)
-    h += `<section class="sec"><div class="sech"><h3 class="fs5">🎨 Streams and lens</h3><span class="pill">${SX.length}</span></div><div class="col" style="gap:8px">${SX.map(startedRow).join("")}</div></section>`;
+    h += `<section class="sec"><div class="sech"><h3 class="heading">🎨 Streams and lens</h3><span class="pill">${SX.length}</span></div><div class="col" style="gap:8px">${SX.map(startedRow).join("")}</div></section>`;
   if (ex.length)
-    h += `<section class="sec"><div class="sech"><h3 class="fs5">🌱 Daily check-ins left</h3><span class="pill">${ex.length}</span></div><div class="col" style="gap:8px">${ex
+    h += `<section class="sec"><div class="sech"><h3 class="heading">🌱 Daily check-ins left</h3><span class="pill">${ex.length}</span></div><div class="col" style="gap:8px">${ex
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
@@ -61617,7 +61617,7 @@ function todoView() {
     wsRow = (x, miss) =>
       `<div class="pk"><span class="eyebrow">${esc(chT(x.u))} · ${esc(SUBJ[x.u.subj])}</span><b>${esc(x.w.title)}${x.w.tier ? ` <span class="xs muted">(${esc(TIER[x.w.tier] || "")})</span>` : ""}</b><p class="xs muted">${miss ? `Planned for Part ${x.w.day}, which you've done · not started` : `${x.ans} of ${x.tot} questions answered`}</p><div class="row"><button class="btn accent sm" data-act="ws" data-k="${x.u.k}" ${x.w.id ? `data-w="${esc(x.w.id)}"` : ""}>${miss ? "Start it" : "Continue"}</button></div></div>`;
   const sec = (t, n, body, empty) =>
-      `<section class="sec"><div class="sech"><h3 class="fs5">${t}</h3><span class="pill">${n}</span></div>${n ? body : `<p class="xs muted">${empty}</p>`}</section>`,
+      `<section class="sec"><div class="sech"><h3 class="heading">${t}</h3><span class="pill">${n}</span></div>${n ? body : `<p class="xs muted">${empty}</p>`}</section>`,
     wkRow = (x) =>
       `<div class="pk"><span class="eyebrow">${esc(chT(x.u))} · ${esc(SUBJ[x.u.subj])}</span><b>${esc(x.w.title || wkTitle(x.u, x.id, ""))}</b>${taskLine(x.u, x.id, x.w.title)}<div class="row"><button class="link xs" data-act="chapter" data-k="${x.u.k}" data-t="lab">Open in the chapter</button></div></div>`;
   let h = `<p class="sm muted">Everything left open, in one place. Tick things off where they are, or open them from here.</p><button class="link self-start" data-act="folder">Work folder: everything finished, with answers →</button>`;
@@ -61718,9 +61718,9 @@ function queueCard() {
    <p class="xs muted">${sh ? "Shuffle respects what each topic needs first, and never drops a syllabus chapter." : "Book order."} Extra topics are mixed in between syllabus chapters.</p>
    <div class="col" style="gap:8px">${L.map((u, i) => {
      const T = tagsOf(u)[0];
-     return `<div class="qrow ${subjClass(u.subj)}${u.k === ui.flash ? " flash" : ""}"><span class="qn">${L0.indexOf(u) + 1}</span><button class="plain" data-act="chapter" data-k="${u.k}" style="min-width:0"><b class="h4">${esc(u.title)}</b><br><span class="xs muted">${u.board === "gen" ? "DeepKids topic" : esc(T?.txt || u.book)} · ${sessionsFor(u)} days</span></button><span class="row" style="gap:4px;flex-wrap:nowrap">${i ? `<button class="iconbtn" style="width:36px;height:36px" data-act="qnext" data-s="${s}" data-k="${u.k}" aria-label="Do ${esc(u.title)} next">${icon("play")}</button>` : `<span class="pill learning">Next</span>`}<button class="iconbtn" style="width:36px;height:36px" data-act="qlater" data-s="${s}" data-k="${u.k}" aria-label="Move ${esc(u.title)} to later">${icon("next")}</button>${extra.includes(u.k) ? `<button class="iconbtn" style="width:36px;height:36px" data-act="qrem" data-s="${s}" data-k="${u.k}" aria-label="Remove ${esc(u.title)}">${icon("close")}</button>` : ""}</span></div>`;
+     return `<div class="qrow ${subjClass(u.subj)}${u.k === ui.flash ? " flash" : ""}"><span class="qn">${L0.indexOf(u) + 1}</span><button class="plain" data-act="chapter" data-k="${u.k}" style="min-width:0"><b class="subtitle">${esc(u.title)}</b><br><span class="xs muted">${u.board === "gen" ? "DeepKids topic" : esc(T?.txt || u.book)} · ${sessionsFor(u)} days</span></button><span class="row" style="gap:4px;flex-wrap:nowrap">${i ? `<button class="iconbtn" style="width:36px;height:36px" data-act="qnext" data-s="${s}" data-k="${u.k}" aria-label="Do ${esc(u.title)} next">${icon("play")}</button>` : `<span class="pill learning">Next</span>`}<button class="iconbtn" style="width:36px;height:36px" data-act="qlater" data-s="${s}" data-k="${u.k}" aria-label="Move ${esc(u.title)} to later">${icon("next")}</button>${extra.includes(u.k) ? `<button class="iconbtn" style="width:36px;height:36px" data-act="qrem" data-s="${s}" data-k="${u.k}" aria-label="Remove ${esc(u.title)}">${icon("close")}</button>` : ""}</span></div>`;
    }).join("")}</div>
-   ${radio.length ? `<div class="sech"><h3 class="fs5">More like this</h3><button class="link" data-act="lt2">Find topics</button></div><div class="row">${radio.map((u) => `<button class="chip ${subjClass(u.subj)}" data-act="qadd" data-s="${s}" data-k="${u.k}">${icon("plus")}${esc(u.title)}</button>`).join("")}</div>` : `<button class="link self-start" data-act="lt2">Find more topics →</button>`}</section>`;
+   ${radio.length ? `<div class="sech"><h3 class="heading">More like this</h3><button class="link" data-act="lt2">Find topics</button></div><div class="row">${radio.map((u) => `<button class="chip ${subjClass(u.subj)}" data-act="qadd" data-s="${s}" data-k="${u.k}">${icon("plus")}${esc(u.title)}</button>`).join("")}</div>` : `<button class="link self-start" data-act="lt2">Find more topics →</button>`}</section>`;
 }
 const PLAN_VIEWS = { year: "Year", month: "Month", week: "Week" };
 function firstDates() {
@@ -61818,7 +61818,7 @@ function orbitInfo(k) {
   if (!u) return `<p class="sm muted">Point at a dot to see the unit here, with its picture.</p>`;
   const d = firstDates()[k],
     n = sessionsFor(u);
-  return `<div class="orbitcard ${subjClass(u.subj)}"><span class="oimg"><img src="${esc(lessonPic(u))}" alt="" loading="lazy"></span><span class="stag">${esc(SUBJ[u.subj] || "")}</span><h3 class="fs6">${esc(chT(u))}</h3><p class="sm muted">${esc(firstSentence(summaryOf(u)))}</p><p class="xs">${STATUS[statusOf(k)]}${d ? ` · starts ${fmt(d)}` : ""} · ${n} session${n === 1 ? "" : "s"}</p><button class="btn sm" data-act="chapter" data-k="${esc(k)}">Open</button></div>`;
+  return `<div class="orbitcard ${subjClass(u.subj)}"><span class="oimg"><img src="${esc(lessonPic(u))}" alt="" loading="lazy"></span><span class="stag">${esc(SUBJ[u.subj] || "")}</span><h3 class="heading">${esc(chT(u))}</h3><p class="sm muted">${esc(firstSentence(summaryOf(u)))}</p><p class="xs">${STATUS[statusOf(k)]}${d ? ` · starts ${fmt(d)}` : ""} · ${n} session${n === 1 ? "" : "s"}</p><button class="btn sm" data-act="chapter" data-k="${esc(k)}">Open</button></div>`;
 }
 function orbitHover(e) {
   const g = e.target.closest?.(".bead[data-k]"),
@@ -61864,7 +61864,7 @@ function monthView() {
     if (new Date(start.getFullYear(), start.getMonth(), start.getDate() + (w + 1) * 7).getMonth() !== m && w >= 3)
       break;
   }
-  return `<div class="pager"><button class="iconbtn" data-act="pmon" data-d="-1" aria-label="Previous month">${icon("back")}</button><h3 class="fs6">${b.toLocaleDateString(undefined, { month: "long", year: "numeric" })}</h3><button class="iconbtn" data-act="pmon" data-d="1" aria-label="Next month">${icon("next")}</button></div><div class="mhead">${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((x) => `<span>${x}</span>`).join("")}</div><div class="month">${rows}</div>${calLegend()}<p class="xs muted center">Tap a day to see it.</p>`;
+  return `<div class="pager"><button class="iconbtn" data-act="pmon" data-d="-1" aria-label="Previous month">${icon("back")}</button><h3 class="heading">${b.toLocaleDateString(undefined, { month: "long", year: "numeric" })}</h3><button class="iconbtn" data-act="pmon" data-d="1" aria-label="Next month">${icon("next")}</button></div><div class="mhead">${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((x) => `<span>${x}</span>`).join("")}</div><div class="month">${rows}</div>${calLegend()}<p class="xs muted center">Tap a day to see it.</p>`;
 }
 // The week as a list, one day under the other, each lesson with its part
 function weekView() {
@@ -61876,7 +61876,7 @@ function weekView() {
     d.setDate(m.getDate() + i);
     return iso(d);
   });
-  return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="fs6">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist">${days
+  return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="heading">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist">${days
     .map((d) => {
       const L = by[d] || [],
         ev = eventsOn(d),
@@ -61888,7 +61888,7 @@ function weekView() {
 }
 function dayView() {
   const d = ui.pday || today;
-  return `${ui.pv === "day" ? `<button class="link sm" data-act="pv" data-v="month">‹ Back to the month</button>` : ""}<div class="pager"><button class="iconbtn" data-act="pdd" data-d="-1" aria-label="Previous day">${icon("back")}</button><h3 class="fs6">${d === today ? "Today" : fmt(d)}</h3><button class="iconbtn" data-act="pdd" data-d="1" aria-label="Next day">${icon("next")}</button></div>${timeline(d)}`;
+  return `${ui.pv === "day" ? `<button class="link sm" data-act="pv" data-v="month">‹ Back to the month</button>` : ""}<div class="pager"><button class="iconbtn" data-act="pdd" data-d="-1" aria-label="Previous day">${icon("back")}</button><h3 class="heading">${d === today ? "Today" : fmt(d)}</h3><button class="iconbtn" data-act="pdd" data-d="1" aria-label="Next day">${icon("next")}</button></div>${timeline(d)}`;
 }
 // questions DeepKids asks: [text, id, what answering opens]. Each is answered right under it, then it goes away
 function askList() {
@@ -61974,7 +61974,7 @@ function planPart(k) {
   if (k === "add") {
     const Q = askList();
     return (
-      `<div class="plangrid"><section class="sec"><div class="card"><h3 class="fs5">Add to your plan</h3><p class="xs muted">Classes, outings, to-dos, reminders. Two ways to add them:</p><div class="seg addmode">${[
+      `<div class="plangrid"><section class="sec"><div class="card"><h3 class="heading">Add to your plan</h3><p class="xs muted">Classes, outings, to-dos, reminders. Two ways to add them:</p><div class="seg addmode">${[
         ["pick", "Quick add"],
         ["say", "Type or speak"],
       ]
@@ -63220,7 +63220,7 @@ function lifeTab() {
   }</section>
    <section class="sec"><div class="sech"><h3>Learning from life</h3><button class="link sm" data-act="lifeadd">＋ Add one</button></div>${
      M.length
-       ? `<div class="card" style="gap:0">${M.map((m) => `<button class="menurow" data-act="lifeopen" data-id="${m.id}"><span class="fs6">${LIFEK[m.kind][0]}</span><span><b>${esc(m.title)}</b><br><span class="xs muted">${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}${m.links.length ? ` · ${m.links.length} topic${m.links.length === 1 ? "" : "s"}` : ""}</span></span>${icon("next")}</button>`).join("")}</div>`
+       ? `<div class="card" style="gap:0">${M.map((m) => `<button class="menurow" data-act="lifeopen" data-id="${m.id}"><span class="heading">${LIFEK[m.kind][0]}</span><span><b>${esc(m.title)}</b><br><span class="xs muted">${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}${m.links.length ? ` · ${m.links.length} topic${m.links.length === 1 ? "" : "s"}` : ""}</span></span>${icon("next")}</button>`).join("")}</div>`
        : `<p class="note">Nothing yet. Cooking, gardening, a trip, a big question: add it and see what it teaches.</p>`
    }</section>`;
 }
@@ -63784,7 +63784,7 @@ function testSection() {
     subs = T.cls ? tSubs(T.board, L) : [],
     t = curTest(),
     G = ui.tgen;
-  let h = `<section class="card exsec"><span class="eyebrow">Entrance test</span><h3 class="fs6">A test paper for the new school</h3><p class="sm">Pick the school's board and the class ${esc(S.child || "your child")} is joining. DeepKids makes a multiple-choice paper on the syllabus of the class before, ${esc(S.child || "your child")} takes it here, and you get a score certificate, the paper, the answer key and the marked answer sheet.</p>
+  let h = `<section class="card exsec"><span class="eyebrow">Entrance test</span><h3 class="heading">A test paper for the new school</h3><p class="sm">Pick the school's board and the class ${esc(S.child || "your child")} is joining. DeepKids makes a multiple-choice paper on the syllabus of the class before, ${esc(S.child || "your child")} takes it here, and you get a score certificate, the paper, the answer key and the marked answer sheet.</p>
   <div class="fgrid"><div class="field"><label for="tsb">School's board</label><select class="inp" id="tsb" data-tsel="board">${TBOARDS.map(([k, n]) => `<option value="${k}" ${T.board === k ? "selected" : ""}>${n}</option>`).join("")}</select></div>
   <div class="field"><label for="tsc">Joining class</label><select class="inp" id="tsc" data-tsel="cls"><option value="">Pick a class</option>${[2, 3, 4, 5, 6].map((c) => `<option value="${c}" ${+T.cls === c ? "selected" : ""}>Class ${c}</option>`).join("")}</select></div>
   <div class="field"><label for="tsn">Questions per subject</label><select class="inp" id="tsn" data-tsel="n">${[10, 15, 20].map((n) => `<option value="${n}" ${+T.n === n ? "selected" : ""}>${n}</option>`).join("")}</select></div></div>`;
@@ -63995,7 +63995,7 @@ function bundleSection() {
     P = ui.zip;
   const ck = (grp, id, label, sub, dis) =>
     `<label class="zrow ${dis ? "off" : ""}"><input type="checkbox" data-zip="${grp}" value="${esc(id)}" ${Z[grp].has(id) && !dis ? "checked" : ""} ${dis ? "disabled" : ""}><span><b class="sm">${label}</b>${sub ? `<br><span class="xs muted">${sub}</span>` : ""}</span></label>`;
-  let h = `<section class="card"><span class="eyebrow">For the school</span><h3 class="fs6">Make one folder to send</h3><p class="sm">Tick what to include. DeepKids puts it all in one .zip folder you can save, then send by WhatsApp, email or anything else.</p>
+  let h = `<section class="card"><span class="eyebrow">For the school</span><h3 class="heading">Make one folder to send</h3><p class="sm">Tick what to include. DeepKids puts it all in one .zip folder you can save, then send by WhatsApp, email or anything else.</p>
   <div class="col" style="gap:6px">${ck("docs", "transcript", "Transcript", "Coverage by board and level, chapters, scores, attendance")}${ck("docs", "cert", "Score certificate", fin ? "" : "After the test is finished", !fin)}${ck("docs", "paper", "Question paper", t ? "" : "Make a paper first", !t)}${ck("docs", "key", "Answer key and marking", fin ? "" : "After the test is finished", !fin)}${ck("docs", "sheet", "Marked answer sheet", fin ? "" : "After the test is finished", !fin)}${ck("docs", "work", "Projects and experiments list", "With start and finish dates")}</div>`;
   if (W.length)
     h += `<details class="mt8"><summary class="link sm pointer">Worksheets with answers · ${Z.ws.size} of ${W.length} ticked</summary><div class="col" style="gap:6px;margin-top:6px"><div class="row"><button class="link xs" data-act="zall" data-g="ws" data-v="1">Tick all</button><button class="link xs" data-act="zall" data-g="ws" data-v="0">Untick all</button></div>${W.map((w) => ck("ws", w.k, esc(w.title), `${esc(chT(w.u))} · ${w.fin ? "finished " + esc(fmt(w.fin)) : w.ans + " of " + w.tot + " answered"}`)).join("")}</div></details>`;
@@ -64322,10 +64322,10 @@ function uploadsView() {
     h += `<button class="menurow" data-act="showopen"><span><b>Showcase</b><br><span class="xs muted">Pick photos and send family a private link</span></span></button>`;
   const need = U.filter((w) => !w.k);
   if (need.length)
-    h += `<section class="sec"><div class="sech"><h3 class="fs5">Need a chapter</h3><span class="pill">${need.length}</span></div><p class="xs muted">Pick one, or leave it as a general memory.</p><div class="col" style="gap:8px">${need.map(upCard).join("")}</div></section>`;
+    h += `<section class="sec"><div class="sech"><h3 class="heading">Need a chapter</h3><span class="pill">${need.length}</span></div><p class="xs muted">Pick one, or leave it as a general memory.</p><div class="col" style="gap:8px">${need.map(upCard).join("")}</div></section>`;
   const done = U.filter((w) => w.k);
   if (done.length)
-    h += `<section class="sec"><div class="sech"><h3 class="fs5">Everything so far</h3><span class="pill">${done.length}</span></div><div class="upgrid">${done.map(upTile).join("")}</div></section>`;
+    h += `<section class="sec"><div class="sech"><h3 class="heading">Everything so far</h3><span class="pill">${done.length}</span></div><div class="upgrid">${done.map(upTile).join("")}</div></section>`;
   if (!U.length) h += `<p class="note">Nothing uploaded yet.</p>`;
   return h;
 }
@@ -64561,7 +64561,7 @@ function trackPeriod(T) {
            .join("")}</div>`
        : ""
    }
-   <div class="sech mt8"><h3 class="fs5">What was done</h3></div>
+   <div class="sech mt8"><h3 class="heading">What was done</h3></div>
    ${
      did.length
        ? did
@@ -64821,7 +64821,7 @@ function schoolView() {
   D.subs
     .filter((x) => x.L.length)
     .forEach((x) => {
-      h += `<section class="card ${subjClass(x.s)}"><div class="sech"><h3 class="fs5">${esc(SUBJ[x.s])}</h3>${x.score != null ? `<span class="grade" title="Score ${x.score}">${x.grade} · ${x.score}</span>` : `<span class="xs muted">no checked work yet</span>`}</div>
+      h += `<section class="card ${subjClass(x.s)}"><div class="sech"><h3 class="heading">${esc(SUBJ[x.s])}</h3>${x.score != null ? `<span class="grade" title="Score ${x.score}">${x.grade} · ${x.score}</span>` : `<span class="xs muted">no checked work yet</span>`}</div>
     <p class="xs muted">${hmin(x.mins)} · ${x.L.filter((c) => c.fin).length} chapters completed, ${x.L.filter((c) => !c.fin).length} in progress${x.level ? ` · working at Level ${x.level}` : ""}</p>
     <div class="grid"><table class="rtab"><tr><th>Board</th><th>Where the child is</th>${[1, 2, 3, 4, 5].map((l) => `<th>L${l}</th>`).join("")}</tr>${x.boards.map((B) => `<tr><td><b>${esc(BOARDN[B.b])}</b></td><td class="xs">${B.reached ? `Covers ${esc(lvN(B.b, B.reached))}` : B.working ? `Working on ${esc(lvN(B.b, B.working))}` : "Not begun"}</td>${[1, 2, 3, 4, 5].map((l) => `<td class="xs">${B.lv[l] ? Math.round(((B.lv[l].done + B.lv[l].eq) / B.lv[l].tot) * 100) + "%" : "·"}</td>`).join("")}</tr>`).join("")}</table></div>
     ${
@@ -65042,7 +65042,7 @@ function jPart(p) {
         .map((b) => {
           const R = S.subjects.map((s) => ({ s, r: boardRows(s, b) })).filter((x) => x.r);
           if (!R.length) return "";
-          return `<div class="card"><b class="h5">${BOARDS[b]}</b>${R.map(({ s, r }) => `<div class="col" style="gap:4px"><div class="sech"><span class="sm" style="font-weight:800">${SUBJ[s]}</span><span class="xs ${r.behind.length ? "" : "muted"}" style="${r.behind.length ? "color:var(--bad);font-weight:800" : ""}">${r.behind.length ? `${r.behind.length} behind` : r.done.length >= r.exp ? "On track" : ""} · ${r.done.length} of ${r.us.length}</span></div><div class="bar ${subjClass(s)}"><span style="width:${(r.done.length / r.us.length) * 100}%;background:var(--c)"></span></div></div>`).join("")}</div>`;
+          return `<div class="card"><b class="heading">${BOARDS[b]}</b>${R.map(({ s, r }) => `<div class="col" style="gap:4px"><div class="sech"><span class="sm" style="font-weight:700">${SUBJ[s]}</span><span class="xs ${r.behind.length ? "" : "muted"}" style="${r.behind.length ? "color:var(--bad);font-weight:800" : ""}">${r.behind.length ? `${r.behind.length} behind` : r.done.length >= r.exp ? "On track" : ""} · ${r.done.length} of ${r.us.length}</span></div><div class="bar ${subjClass(s)}"><span style="width:${(r.done.length / r.us.length) * 100}%;background:var(--c)"></span></div></div>`).join("")}</div>`;
         })
         .join("")}</section>`;
   }
@@ -65103,13 +65103,13 @@ function learnView() {
       L.length
         ? `<p class="xs"><b>${title}</b></p>${L.map(
             (p) =>
-              `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
+              `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:700">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
           ).join("")}`
         : "",
     day = (d, name) => {
       const items = learnItems().filter((p) => p.date === d),
         L = prepLessons(d);
-      return `<section class="sec"><div class="sech"><h3 class="fs5">${name}</h3><span class="xs muted">${shortDate(d)}</span></div>${
+      return `<section class="sec"><div class="sech"><h3 class="heading">${name}</h3><span class="xs muted">${shortDate(d)}</span></div>${
         L.map((l) => {
           const guide =
               l.u.c?.x?.guide ||
@@ -65120,7 +65120,7 @@ function learnView() {
                   ? DATA.prepgen.guide[l.u.subj]
                   : summaryOf(l.u)),
             mine = items.filter((p) => p.u.k === l.u.k);
-          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${group(
+          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="heading">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${group(
             "Read",
             mine.filter((p) => LEARNK.has(p.kind)),
           )}${group(
@@ -65228,7 +65228,7 @@ function jsubView() {
     Qs = quotes((u) => u.subj === s),
     W = workOf().filter((w) => unitBy(w.k)?.subj === s);
   let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${lvlLabel(S.levels[s])}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters done · ${x.learning} in progress · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
-  h += `<section class="card"><h3 class="fs5">How well</h3>${(() => {
+  h += `<section class="card"><h3 class="heading">How well</h3>${(() => {
     let ans = 0,
       tot = 0,
       mq = 0,
@@ -65259,7 +65259,7 @@ function jsubView() {
       .join("")}</div>`;
   })()}</section>`;
   if (Qs.length || W.length)
-    h += `<section class="card"><h3 class="fs5">In ${kid}'s words</h3>${Qs.slice(-4)
+    h += `<section class="card"><h3 class="heading">In ${kid}'s words</h3>${Qs.slice(-4)
       .reverse()
       .map(
         (q) =>
@@ -65269,11 +65269,11 @@ function jsubView() {
   boardsOn().forEach((b) => {
     const r = boardRows(s, b);
     if (!r) return;
-    h += `<section class="card"><h3 class="fs5">${BOARDS[b]}</h3><p class="xs muted">By this point in the school year, about ${r.exp} of ${r.us.length} chapters would usually be done.</p>${r.behind.length ? `<div><span class="eyebrow err">Not done yet, but due by now</span><div class="row mt6">${r.behind.map((u) => `<button class="chip" data-act="chapter" data-k="${u.k}">${esc(u.title)}</button>`).join("")}</div></div>` : `<p class="sm" style="font-weight:800;color:var(--good)">On track for this point in the year.</p>`}${r.prog.length ? `<div><span class="eyebrow">In progress</span><div class="row mt6">${r.prog.map((u) => `<button class="chip" data-act="chapter" data-k="${u.k}">${esc(u.title)}</button>`).join("")}</div></div>` : ""}</section>`;
+    h += `<section class="card"><h3 class="heading">${BOARDS[b]}</h3><p class="xs muted">By this point in the school year, about ${r.exp} of ${r.us.length} chapters would usually be done.</p>${r.behind.length ? `<div><span class="eyebrow err">Not done yet, but due by now</span><div class="row mt6">${r.behind.map((u) => `<button class="chip" data-act="chapter" data-k="${u.k}">${esc(u.title)}</button>`).join("")}</div></div>` : `<p class="sm" style="font-weight:700;color:var(--good)">On track for this point in the year.</p>`}${r.prog.length ? `<div><span class="eyebrow">In progress</span><div class="row mt6">${r.prog.map((u) => `<button class="chip" data-act="chapter" data-k="${u.k}">${esc(u.title)}</button>`).join("")}</div></div>` : ""}</section>`;
   });
   const fr = [...new Set(logs.filter((l) => l.kind === "free").map((l) => l.title))];
   if (fr.length)
-    h += `<section class="card"><h3 class="fs5">Learned beyond the syllabus</h3><div class="row">${fr.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></section>`;
+    h += `<section class="card"><h3 class="heading">Learned beyond the syllabus</h3><div class="row">${fr.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></section>`;
   h += `<section class="sec"><div class="sech"><h3>Every topic</h3><span class="xs muted">tap for details</span></div><div class="col" style="gap:8px">${x.us
     .map((u) => {
       const cs = statusOf(u.k),
@@ -65626,14 +65626,14 @@ function remView() {
     CK = remCheckins(),
     ST = remStarted(),
     block = (title, html) =>
-      `<section class="sec"><div class="sech"><h3 class="fs5">${title}</h3></div>${html}</section>`;
+      `<section class="sec"><div class="sech"><h3 class="heading">${title}</h3></div>${html}</section>`;
   if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length)
     return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
   return `${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
    ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
    ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
    ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
-   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="fs6">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
+   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="heading">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
    ${soon.length ? block("Coming up this week", soon.map(evRow).join("")) : ""}`;
 }
 // the bell opens the list
@@ -65671,7 +65671,7 @@ function showcaseView() {
          `<div class="card"><b>${esc(x.title)}</b><span class="xs muted">${x.n} photo${x.n === 1 ? "" : "s"} · made ${esc(fmt(x.date))}</span><div class="row"><button class="btn soft sm" data-act="showcopy" data-t="${esc(x.token)}">Copy link</button><button class="btn line sm" data-act="showstop" data-t="${esc(x.token)}">Stop sharing</button></div></div>`,
      )
      .join("")}</section>
-   <section class="sec"><h3 class="fs5">A new showcase</h3><input class="inp" id="showTitle" maxlength="60" value="${kid}'s work" aria-label="Name of the showcase">
+   <section class="sec"><h3 class="heading">A new showcase</h3><input class="inp" id="showTitle" maxlength="60" value="${kid}'s work" aria-label="Name of the showcase">
    ${
      P.length
        ? `<p class="xs muted">Tap the photos to show. ${F.ids.length} chosen.</p><div class="upgrid">${P.map((w) => `<button class="uptile showtile" aria-pressed="${F.ids.includes(w.id)}" data-act="showpick" data-id="${esc(w.id)}"><img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Photo")}" loading="lazy"></button>`).join("")}</div><button class="btn" data-act="showmake" ${F.ids.length && SHOWCASE ? "" : "disabled"}>Create the link</button>`
@@ -65760,9 +65760,9 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
+    return `<section class="card col"><b class="heading">Sign in to keep your plan safe</b>
    <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free trial period.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
-  return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
+  return `<section class="card col"><span class="eyebrow">Logged in</span><b class="heading">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
      d
@@ -66208,7 +66208,7 @@ function fxPQ(s, l) {
 const lvqNew = (s, l) => ({ s, l, i: 0, n: 0, k: 0, best: 0, low: 6 });
 function lvqCard(Q, attr) {
   const q = fxPQ(Q.s, Q.l)[Q.i];
-  return `<h1>${SUBJ[Q.s]} level quiz</h1><p class="muted">Question ${Q.n + 1}. Ask it out loud. Show the answer only after your child has tried.</p><div class="card"><p class="fs6"><b>${esc(q[0])}</b></p><details><summary class="link">Show the answer</summary><p>${esc(q[1])}</p></details></div><div class="row"><button class="btn" ${attr}="1">They knew it</button><button class="btn soft" ${attr}="0">Not yet</button></div><button class="link" ${attr}="stop">Stop the quiz</button>`;
+  return `<h1>${SUBJ[Q.s]} level quiz</h1><p class="muted">Question ${Q.n + 1}. Ask it out loud. Show the answer only after your child has tried.</p><div class="card"><p class="heading"><b>${esc(q[0])}</b></p><details><summary class="link">Show the answer</summary><p>${esc(q[1])}</p></details></div><div class="row"><button class="btn" ${attr}="1">They knew it</button><button class="btn soft" ${attr}="0">Not yet</button></div><button class="link" ${attr}="stop">Stop the quiz</button>`;
 }
 // one answer in; returns the level once it is found, else 0
 function lvqStep(Q, knew) {
@@ -66396,7 +66396,7 @@ function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
+    return `<section class="card col"><b class="heading">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
@@ -66426,7 +66426,7 @@ function billingBody() {
     )
     .join("");
   const email = window.DK_PLATFORM?.user?.()?.email;
-  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="h4">${esc(planSay(P))}</b>
+  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="subtitle">${esc(planSay(P))}</b>
     ${live ? "" : `<p class="sm">You are not on a monthly or yearly plan yet. Nothing is charged until you subscribe.</p>`}
     <p class="sm"><b>Auto-pay:</b> ${esc(autoPaySay(sub))}</p>
     ${now ? `<div class="row" style="justify-content:space-between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
@@ -66434,7 +66434,7 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="subtitle">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${tutorCard(P)}
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
@@ -66454,7 +66454,7 @@ function phoneVoiceTune() {
 }
 // IAm teaching a whole unit by talking has its own credits; here is what is left, how he sounds now, and the one top-up
 function tutorCard(P) {
-  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="subtitle">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
     <p class="sm">His voice now: <b>${S.tutorPhone ? "the phone's voice" : "IAm's deep voice"}</b></p>
     <div class="row wrap"><button class="btn accent" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button><button class="btn line" data-act="profile" data-p="voice">Change voice</button></div></section>`;
 }
@@ -66464,8 +66464,8 @@ function voiceBody() {
     first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="h5">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
-  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
+      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="heading">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
+  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="subtitle">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are sent to make the voice, with your child's first name when he greets them.")}
     <section class="card"><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label></section></div>`;
@@ -66495,7 +66495,7 @@ function usageBody() {
     tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
     sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
     total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
-  return `<b class="h4">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
+  return `<b class="subtitle">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
@@ -66605,7 +66605,7 @@ function plusView() {
   setSheetTitle("AI credits");
   const waiting = !!S.plusWait,
     left = window.DK_PLATFORM?.plus?.()?.credits;
-  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
+  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="heading">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
   ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as you have credits, DeepKids reads it. No need to type it again.</span></div>` : ""}
   <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
