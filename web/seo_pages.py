@@ -534,7 +534,7 @@ def curriculum_page(by_class):
 
 def build(pub):
     """Write the guide, the unschooling page and the class and age pages. Returns the page paths, for the sitemap."""
-    by_class, plan, _ = load()
+    by_class, plan = load()
     docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (UNSCHOOL, unschool_page(by_class)), (DEEP, deep_page())]
     docs += [vs_page(), deschool_page(), ideas_page(by_class), curriculum_page(by_class)]
     docs += [class_page(c, by_class, plan) for c in CLASSES]
