@@ -67,6 +67,10 @@
   "src": "media/img/sci.changes.kitchen-science.L4/flow.e3.webp",
   "drawn": true
  },
+ "flow.p1": {
+  "src": "media/img/sci.changes.kitchen-science.L4/flow.p1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "intro": {
   "src": "media/img/sci.changes.kitchen-science.L4/intro.webp",
   "credit": "mckaysavage, CC BY 2.0, via Flickr"
@@ -214,6 +218,22 @@
  "spot.3": {
   "src": "media/img/sci.changes.kitchen-science.L4/spot.3.webp",
   "credit": "Mahin Fayaz, CC BY 2.0, via Flickr"
+ },
+ "story.0": {
+  "src": "media/img/sci.changes.kitchen-science.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.changes.kitchen-science.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.changes.kitchen-science.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.changes.kitchen-science.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.changes.kitchen-science.L4/summary.webp",

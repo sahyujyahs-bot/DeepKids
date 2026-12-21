@@ -119,6 +119,18 @@
   "src": "media/img/sci.weather.climate-change.L4/setup.e1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.weather.climate-change.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.weather.climate-change.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.weather.climate-change.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.weather.climate-change.L4/summary.webp",
   "credit": "NASA / Christy Hansen · Public domain · Wikimedia Commons"
@@ -223,6 +235,10 @@
   "src": "media/img/sci.weather.climate-change.L4/term.30.webp",
   "drawn": true
  },
+ "term.31": {
+  "src": "media/img/sci.weather.climate-change.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.32": {
   "src": "media/img/sci.weather.climate-change.L4/term.32.webp",
   "drawn": true
@@ -278,6 +294,10 @@
  "term.45": {
   "src": "media/img/sci.weather.climate-change.L4/term.45.webp",
   "drawn": true
+ },
+ "term.46": {
+  "src": "media/img/sci.weather.climate-change.L4/term.46.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.47": {
   "src": "media/img/sci.weather.climate-change.L4/term.47.webp",

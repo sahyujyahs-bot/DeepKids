@@ -1912,7 +1912,11 @@
       },
       {
        "f": "In Chennai, noon shadows point south.",
-       "b": "Place J, and the stretches on either side of it, from about 24 April to 18 August. The noon Sun is then north of overhead."
+       "b": "Place J, and the stretches on either side of it, from about 24 April to 18 August. The noon Sun is then north of overhead.",
+       "img": {
+        "src": "media/cards/seasons-L5-g1-1-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -2044,7 +2048,11 @@
       },
       {
        "f": "Birak. Hot, dry days with afternoon sea breezes.",
-       "b": "Noongar calendar of south-western Australia. About December and January, the southern summer."
+       "b": "Noongar calendar of south-western Australia. About December and January, the southern summer.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Makuru. The coldest, wettest time, with storms from the west.",

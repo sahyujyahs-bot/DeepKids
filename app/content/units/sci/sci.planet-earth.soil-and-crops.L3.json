@@ -499,7 +499,11 @@
       },
       {
        "f": "Name one way rock is broken up.",
-       "b": "Heat and cold, water freezing, roots, or rivers knocking stones together"
+       "b": "Heat and cold, water freezing, roots, or rivers knocking stones together",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Why does an earthworm make slime?",
@@ -539,7 +543,11 @@
       },
       {
        "f": "Name one living thing in soil besides worms.",
-       "b": "Ants, fungi or bacteria"
+       "b": "Ants, fungi or bacteria",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g1-1-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Why do roots often grow down along old worm tunnels?",

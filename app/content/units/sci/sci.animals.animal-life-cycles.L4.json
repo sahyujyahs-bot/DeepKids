@@ -607,7 +607,11 @@
       },
       {
        "f": "A goat kid is born.",
-       "b": "Ready. A kid stands within minutes and follows her mother."
+       "b": "Ready. A kid stands within minutes and follows her mother.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A tadpole hatches in a pond.",
@@ -671,7 +675,11 @@
       },
       {
        "f": "A human baby is born.",
-       "b": "Helpless. A baby cannot walk, feed or hold up her head and needs care for years."
+       "b": "Helpless. A baby cannot walk, feed or hold up her head and needs care for years.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A puppy is born.",

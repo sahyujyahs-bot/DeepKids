@@ -262,23 +262,43 @@
      "items": [
       {
        "f": "Ears",
-       "b": "Heads: round ears, like Amma Gumbi. Tails: pointy ears, like Appa Gumbi."
+       "b": "Heads: round ears, like Amma Gumbi. Tails: pointy ears, like Appa Gumbi.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Body colour",
-       "b": "Heads: blue, like Amma Gumbi. Tails: yellow, like Appa Gumbi."
+       "b": "Heads: blue, like Amma Gumbi. Tails: yellow, like Appa Gumbi.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pattern",
-       "b": "Heads: spots, like Amma Gumbi. Tails: stripes, like Appa Gumbi."
+       "b": "Heads: spots, like Amma Gumbi. Tails: stripes, like Appa Gumbi.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Eyes",
-       "b": "Heads: three eyes, like Amma Gumbi. Tails: two eyes, like Appa Gumbi."
+       "b": "Heads: three eyes, like Amma Gumbi. Tails: two eyes, like Appa Gumbi.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Tail",
-       "b": "Heads: a curly tail, like Amma Gumbi. Tails: a straight tail, like Appa Gumbi."
+       "b": "Heads: a curly tail, like Amma Gumbi. Tails: a straight tail, like Appa Gumbi.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -406,7 +426,11 @@
      "items": [
       {
        "f": "You and your Amma",
-       "b": "Alike: maybe the same eyes or smile. Different: you are smaller, and you are a new mix."
+       "b": "Alike: maybe the same eyes or smile. Different: you are smaller, and you are a new mix.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Two peas from one pod",
@@ -426,7 +450,11 @@
       },
       {
        "f": "You and your best friend",
-       "b": "Alike: two eyes, a nose, a mouth. Different: your hair, your height, your voice."
+       "b": "Alike: two eyes, a nose, a mouth. Different: your hair, your height, your voice.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mango tree and a mango seedling",
@@ -438,7 +466,11 @@
       },
       {
        "f": "Twin sisters",
-       "b": "Alike: the same face. Different: their fingerprints, and what each one likes."
+       "b": "Alike: the same face. Different: their fingerprints, and what each one likes.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Two curry leaves from one stalk",
@@ -458,7 +490,11 @@
       },
       {
        "f": "You and your brother, sister or cousin",
-       "b": "Alike: features from the same family. Different: each of you got a different mix."
+       "b": "Alike: features from the same family. Different: each of you got a different mix.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Two street dogs",
@@ -494,7 +530,11 @@
       },
       {
        "f": "You and your Ammamma, Paati, Nani or Dadi",
-       "b": "Alike: maybe your hair, nose or laugh. Different: your age, and your own mix."
+       "b": "Alike: maybe your hair, nose or laugh. Different: your age, and your own mix.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Two bananas from one bunch",

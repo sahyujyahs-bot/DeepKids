@@ -727,7 +727,11 @@
       },
       {
        "f": "Biogas burning in a village kitchen.",
-       "b": "Sunlight, then plants, then cattle eating them, then dung, then microbes that make gas, then the flame."
+       "b": "Sunlight, then plants, then cattle eating them, then dung, then microbes that make gas, then the flame.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A migrating bar-headed goose flying over the Himalayas.",

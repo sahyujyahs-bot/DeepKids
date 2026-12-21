@@ -1238,7 +1238,11 @@
       },
       {
        "f": "The stalk had gone soft.",
-       "b": "A cause of: A mango fell from the tree. Without it, the mango would have stayed up for now."
+       "b": "A cause of: A mango fell from the tree. Without it, the mango would have stayed up for now.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A gust of wind shook the branch.",
@@ -1258,7 +1262,11 @@
       },
       {
        "f": "A thorn pierced the tyre.",
-       "b": "A cause of: A bicycle tyre went flat. Without it, there would be no hole."
+       "b": "A cause of: A bicycle tyre went flat. Without it, there would be no hole.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The inner tube had an old weak patch.",
@@ -1270,7 +1278,11 @@
       },
       {
        "f": "Air escaped through the hole.",
-       "b": "A cause of: A bicycle tyre went flat. Without it, the tyre would stay hard."
+       "b": "A cause of: A bicycle tyre went flat. Without it, the tyre would stay hard.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Tiny living beings in the batter made gas.",
@@ -1306,7 +1318,11 @@
       },
       {
        "f": "The umpires judged it unsafe to play.",
-       "b": "A cause of: The school cricket match was cancelled. Without it, the match would have gone ahead."
+       "b": "A cause of: The school cricket match was cancelled. Without it, the match would have gone ahead.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The hot sun turned water to vapour.",
@@ -1346,11 +1362,19 @@
       },
       {
        "f": "A wave pushed the boat under.",
-       "b": "A cause of: The paper boat sank. Without it, the boat might have stayed on the surface a little longer."
+       "b": "A cause of: The paper boat sank. Without it, the boat might have stayed on the surface a little longer.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child watched from the window.",
-       "b": "Not a cause. A mango fell from the tree would have happened all the same."
+       "b": "Not a cause. A mango fell from the tree would have happened all the same.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-24.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The bicycle was painted red.",
@@ -1378,7 +1402,11 @@
       },
       {
        "f": "A heron stood in the pond on Tuesday.",
-       "b": "Not a cause. The pond dried up in summer would have happened all the same."
+       "b": "Not a cause. The pond dried up in summer would have happened all the same.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L4-g1-0-28.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The paper was blue.",

@@ -1508,51 +1508,99 @@
      "items": [
       {
        "f": "Asleep in bed",
-       "b": "Level 1 out of 6. The body is still and the heart does little work. Pulse levels are usual guides and vary between people."
+       "b": "Level 1 out of 6. The body is still and the heart does little work. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lying awake on a mat, completely still",
-       "b": "Level 2 out of 6. No muscles are working, so the pulse is low. Pulse levels are usual guides and vary between people."
+       "b": "Level 2 out of 6. No muscles are working, so the pulse is low. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lying on the floor and reading a book",
-       "b": "Level 2 out of 6. Lying still needs very little blood for the muscles. Pulse levels are usual guides and vary between people."
+       "b": "Level 2 out of 6. Lying still needs very little blood for the muscles. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sitting on a chair and drawing",
-       "b": "Level 3 out of 6. A little more work than lying, since muscles hold you upright. Pulse levels are usual guides and vary between people."
+       "b": "Level 3 out of 6. A little more work than lying, since muscles hold you upright. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Standing in a queue at a shop",
-       "b": "Level 3 out of 6. Standing needs the heart to push blood up from the legs a little. Pulse levels are usual guides and vary between people."
+       "b": "Level 3 out of 6. Standing needs the heart to push blood up from the legs a little. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sitting in a bus",
-       "b": "Level 3 out of 6. Sitting quietly is near the resting level. Pulse levels are usual guides and vary between people."
+       "b": "Level 3 out of 6. Sitting quietly is near the resting level. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Walking slowly to a friend's house",
-       "b": "Level 4 out of 6. Leg muscles work gently, so the pulse is a little higher. Pulse levels are usual guides and vary between people."
+       "b": "Level 4 out of 6. Leg muscles work gently, so the pulse is a little higher. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sweeping the floor at an easy pace",
-       "b": "Level 4 out of 6. Arms and legs work a little, and the pulse rises a little. Pulse levels are usual guides and vary between people."
+       "b": "Level 4 out of 6. Arms and legs work a little, and the pulse rises a little. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sitting down 5 minutes after star jumps",
-       "b": "Level 4 out of 6. The pulse has fallen a long way but has not come all the way down. Pulse levels are usual guides and vary between people."
+       "b": "Level 4 out of 6. The pulse has fallen a long way but has not come all the way down. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dancing to a song at an easy pace",
-       "b": "Level 4 out of 6. Many muscles work gently, and the pulse is raised. Pulse levels are usual guides and vary between people."
+       "b": "Level 4 out of 6. Many muscles work gently, and the pulse is raised. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sitting down 2 minutes after star jumps",
-       "b": "Level 5 out of 6. The pulse is still well above resting while the body clears up. Pulse levels are usual guides and vary between people."
+       "b": "Level 5 out of 6. The pulse is still well above resting while the body clears up. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sitting down 1 minute after star jumps",
-       "b": "Level 5 out of 6. The pulse falls most in the first minute, but is still high. Pulse levels are usual guides and vary between people."
+       "b": "Level 5 out of 6. The pulse falls most in the first minute, but is still high. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Climbing a flight of stairs at a brisk pace",
@@ -1560,15 +1608,27 @@
       },
       {
        "f": "Skipping with a rope in a lane",
-       "b": "Level 5 out of 6. Skipping is vigorous activity for most children. Pulse levels are usual guides and vary between people."
+       "b": "Level 5 out of 6. Skipping is vigorous activity for most children. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Playing kho-kho with friends",
-       "b": "Level 5 out of 6. Running and turning make the heart work hard. Pulse levels are usual guides and vary between people."
+       "b": "Level 5 out of 6. Running and turning make the heart work hard. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pedalling a cycle up a gentle slope",
-       "b": "Level 5 out of 6. Leg muscles work hard against the slope. Pulse levels are usual guides and vary between people."
+       "b": "Level 5 out of 6. Leg muscles work hard against the slope. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Walking 10 minutes to school at a brisk pace",
@@ -1580,7 +1640,11 @@
       },
       {
        "f": "Running to catch a bus",
-       "b": "Level 6 out of 6. Fast running is the hardest work on this list for the heart. Pulse levels are usual guides and vary between people."
+       "b": "Level 6 out of 6. Fast running is the hardest work on this list for the heart. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The last second of a 2-minute star jump session",
@@ -1588,15 +1652,27 @@
       },
       {
        "f": "Chasing a friend in a game of tag",
-       "b": "Level 6 out of 6. Sprinting and dodging makes the heart work very hard. Pulse levels are usual guides and vary between people."
+       "b": "Level 6 out of 6. Sprinting and dodging makes the heart work very hard. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Doing 20 fast star jumps",
-       "b": "Level 6 out of 6. A big, quick effort raises the pulse quickly. Pulse levels are usual guides and vary between people."
+       "b": "Level 6 out of 6. A big, quick effort raises the pulse quickly. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Carrying a bucket of water up two floors",
-       "b": "Level 5 out of 6. Carrying a load up stairs makes legs and heart work hard. Pulse levels are usual guides and vary between people."
+       "b": "Level 5 out of 6. Carrying a load up stairs makes legs and heart work hard. Pulse levels are usual guides and vary between people.",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L4-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Swinging a leg slowly, with a rest after each swing",

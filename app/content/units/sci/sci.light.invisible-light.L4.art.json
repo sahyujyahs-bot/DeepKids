@@ -123,9 +123,25 @@
   "src": "media/img/sci.light.invisible-light.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.light.invisible-light.L4/setup.e1.3.webp",
   "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e2.2": {
   "src": "media/img/sci.light.invisible-light.L4/setup.e2.2.webp",
@@ -135,9 +151,17 @@
   "src": "media/img/sci.light.invisible-light.L4/setup.e2.3.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.light.invisible-light.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.light.invisible-light.L4/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.light.invisible-light.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.4": {
   "src": "media/img/sci.light.invisible-light.L4/story.4.webp",

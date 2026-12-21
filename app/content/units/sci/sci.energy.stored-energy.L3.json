@@ -491,7 +491,11 @@
       },
       {
        "f": "A child sliding down the slide",
-       "b": "Moving. The energy of the height is now speed."
+       "b": "Moving. The energy of the height is now speed.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A bow pulled back and held still",
@@ -519,7 +523,11 @@
       },
       {
        "f": "A mattress with a child sitting on it",
-       "b": "Waiting. Store: SHAPE (squashed). When the child gets up, it springs back."
+       "b": "Waiting. Store: SHAPE (squashed). When the child gets up, it springs back.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A groundnut seed",
@@ -547,7 +555,11 @@
       },
       {
        "f": "A twisted rubber band inside a roll-back jar",
-       "b": "Waiting. Store: SHAPE (twisted). Letting go lets the jar roll back."
+       "b": "Waiting. Store: SHAPE (twisted). Letting go lets the jar roll back.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A hand turning the key of a wall clock",

@@ -290,7 +290,11 @@
       },
       {
        "f": "I help you hear music and voices.",
-       "b": "Ears"
+       "b": "Ears",
+       "img": {
+        "src": "media/cards/body-parts-L1-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I help you smell jasmine and dosa. You breathe through me too.",
@@ -298,7 +302,11 @@
       },
       {
        "f": "I help you eat, talk and sing.",
-       "b": "Mouth"
+       "b": "Mouth",
+       "img": {
+        "src": "media/cards/body-parts-L1-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am a joint in the middle of your arm. I let your arm bend.",

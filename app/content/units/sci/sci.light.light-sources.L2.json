@@ -958,7 +958,11 @@
       },
       {
        "f": "A bright white wall at noon",
-       "b": "The light starts at the Sun. It lands on the wall, and the wall sends it on."
+       "b": "The light starts at the Sun. It lands on the wall, and the wall sends it on.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A glowing phone screen",
@@ -986,7 +990,11 @@
       },
       {
        "f": "Your face in a mirror",
-       "b": "The light starts at a lamp or the Sun. It bounces off your face, and then off the mirror, into your eyes."
+       "b": "The light starts at a lamp or the Sun. It bounces off your face, and then off the mirror, into your eyes.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A shiny road sign at night",
@@ -1097,15 +1105,27 @@
      "items": [
       {
        "f": "Face one Moon.",
-       "b": "That Moon dances. Any other Moon freezes. Light reaches only that Moon."
+       "b": "That Moon dances. Any other Moon freezes. Light reaches only that Moon.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Turn your back on everyone.",
-       "b": "All Moons freeze. No light is reaching them."
+       "b": "All Moons freeze. No light is reaching them.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Face everyone.",
-       "b": "All Moons dance. It is a full Moon night!"
+       "b": "All Moons dance. It is a full Moon night!",
+       "img": {
+        "src": "media/cards/light-sources-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Hold a book up in front of you, like a cloud, and face the Moons.",
@@ -1117,7 +1137,11 @@
       },
       {
        "f": "Face the Moons, then turn your back.",
-       "b": "The Moons dance, then freeze at once. A Moon goes dark the moment light stops reaching it."
+       "b": "The Moons dance, then freeze at once. A Moon goes dark the moment light stops reaching it.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

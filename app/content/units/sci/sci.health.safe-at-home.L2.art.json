@@ -39,12 +39,28 @@
   "src": "media/img/sci.health.safe-at-home.L2/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.18": {
+  "src": "media/img/sci.health.safe-at-home.L2/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.19": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.2": {
+  "src": "media/img/sci.health.safe-at-home.L2/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.20": {
   "src": "media/img/sci.health.safe-at-home.L2/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.21": {
+  "src": "media/img/sci.health.safe-at-home.L2/expl.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.3": {
+  "src": "media/img/sci.health.safe-at-home.L2/expl.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.4": {
@@ -67,6 +83,10 @@
   "src": "media/img/sci.health.safe-at-home.L2/expl.8.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.9": {
+  "src": "media/img/sci.health.safe-at-home.L2/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a1.webp",
   "drawn": true
@@ -82,6 +102,10 @@
  "flow.a4": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a4.webp",
   "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.health.safe-at-home.L2/flow.a5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a6": {
   "src": "media/img/sci.health.safe-at-home.L2/flow.a6.webp",
@@ -115,6 +139,22 @@
   "src": "media/img/sci.health.safe-at-home.L2/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.health.safe-at-home.L2/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.health.safe-at-home.L2/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.health.safe-at-home.L2/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.health.safe-at-home.L2/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.1": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e2.1.webp",
   "drawn": true
@@ -122,6 +162,18 @@
  "setup.e2.2": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.health.safe-at-home.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.health.safe-at-home.L2/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.health.safe-at-home.L2/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.health.safe-at-home.L2/summary.webp",
@@ -289,6 +341,10 @@
  },
  "term.6": {
   "src": "media/img/sci.health.safe-at-home.L2/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.7.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {

@@ -748,7 +748,11 @@
       },
       {
        "f": "A pat on the back after a race.",
-       "b": "Safe touch. A kind touch that nobody needs to hide."
+       "b": "Safe touch. A kind touch that nobody needs to hide.",
+       "img": {
+        "src": "media/cards/safe-touch-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A classmate pinches your arm hard when they are cross.",

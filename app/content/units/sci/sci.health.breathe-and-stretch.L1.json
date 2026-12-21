@@ -1023,19 +1023,35 @@
       },
       {
        "f": "A hiccup",
-       "b": "My body does it by itself. The diaphragm pulls down when I did not ask."
+       "b": "My body does it by itself. The diaphragm pulls down when I did not ask.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sneeze",
-       "b": "My body does it by itself. It comes when it comes."
+       "b": "My body does it by itself. It comes when it comes.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A real yawn",
-       "b": "My body does it by itself. Nobody is sure why."
+       "b": "My body does it by itself. Nobody is sure why.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Waving to a friend",
-       "b": "I choose it, on purpose."
+       "b": "I choose it, on purpose.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kicking a ball",
@@ -1071,11 +1087,19 @@
       },
       {
        "f": "Stretching after waking",
-       "b": "Both. My body stretches by itself after resting, and I can also stretch on purpose."
+       "b": "Both. My body stretches by itself after resting, and I can also stretch on purpose.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Swallowing",
-       "b": "Both. I swallow by myself all day, and I can also swallow on purpose."
+       "b": "Both. I swallow by myself all day, and I can also swallow on purpose.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

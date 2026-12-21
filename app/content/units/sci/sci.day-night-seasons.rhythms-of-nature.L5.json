@@ -1115,7 +1115,11 @@
       },
       {
        "f": "A dabbawala delivers lunch boxes.",
-       "b": "Active in: Day"
+       "b": "Active in: Day",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A lotus flower is open.",
@@ -1127,7 +1131,11 @@
       },
       {
        "f": "A farmer ploughs a field.",
-       "b": "Active in: Dawn, Day"
+       "b": "Active in: Dawn, Day",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A four o'clock flower is open.",
@@ -1171,7 +1179,11 @@
       },
       {
        "f": "A baker kneads dough for the morning bread.",
-       "b": "Active in: Night, Dawn"
+       "b": "Active in: Night, Dawn",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Fruit bats fly out of their roost.",
@@ -1227,11 +1239,19 @@
       },
       {
        "f": "A firefly flashes on a hillside.",
-       "b": "Active in: Night"
+       "b": "Active in: Night",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A nurse on night duty checks the patients.",
-       "b": "Active in: Night"
+       "b": "Active in: Night",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L5-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A night-blooming jasmine fills the air with scent.",
@@ -1473,7 +1493,8 @@
      "parent": "Expect the temperature to be lowest on waking and highest in the late afternoon or evening, by about half a degree to one degree. The catch is usually slowest on waking and just before bed, and sleepiness is usually highest at those two times. If your child's pattern is different, that is a result too.",
      "think": "What would you change about the journal to find out if your clock, and not your habits, makes the pattern?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three-Day Body Clock Journal: do you rise and fall in a daily rhythm?\": digital fever thermometer, 30 centimetre ruler, notebook, pencil, clock, graph paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1543,7 +1564,8 @@
      "parent": "At 80 beats a minute, the heart beats 115,200 times in a day. The longest rhythms on your strip need a calendar. Neelakurinji, who flowers once in 12 years, would be further along.",
      "think": "Which rhythm on the strip would you most like to watch from beginning to end?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your own rhythms: count a pulse and a breath and find their periods\": clock, pencil, notebook, long strip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1614,7 +1636,8 @@
      "adult": false,
      "think": "Why might it help a being to use an hour that others do not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 24-hour ring: who is awake on your street, and when?\": large paper circle, big plate, coloured pencils, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1678,7 +1701,8 @@
      "adult": false,
      "think": "What time would you choose to start a school day if all children's clocks were set differently?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Jet-lag sums: how long does the body take to catch up?\": pencil, paper, world map, atlas. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1787,7 +1811,8 @@
      "parent": "A journal shows what goes with what, and not why. A test comes next.",
      "think": "If another child kept a journal of a tree in a different city, what could you compare?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One tree, two weeks: a nature journal\": notebook, pencil, coloured pencils, ruler, potted plant. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1897,7 +1922,8 @@
     "Make a sand or rice timer in two bottles instead of water.",
     "Let drops from a tiny hole fall on a leaf boat and count the drops for a minute."
    ],
-   "your_turn": "Invent your own timer that tells one minute without electricity. There is more than one good design, and yours may be quite different from these."
+   "your_turn": "Invent your own timer that tells one minute without electricity. There is more than one good design, and yours may be quite different from these.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A clock with no clock inside: build a one-minute water timer\": clear plastic bottle, pin, rimmed tray, jug of water, permanent marker, tape, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

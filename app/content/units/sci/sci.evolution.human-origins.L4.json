@@ -2063,7 +2063,11 @@
       },
       {
        "f": "People living in Europe",
-       "b": "About 45,000 years ago"
+       "b": "About 45,000 years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The painted caves of France",
@@ -2075,7 +2079,11 @@
       },
       {
        "f": "People in the Americas",
-       "b": "At least 15,000 years ago"
+       "b": "At least 15,000 years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A young woman buried in Peru with a set of stone hunting points",

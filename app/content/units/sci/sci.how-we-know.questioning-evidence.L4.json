@@ -532,7 +532,11 @@
       },
       {
        "f": "People who take more medicine are more ill.",
-       "b": "OTHER WAY ROUND. Being ill is why they take the medicine."
+       "b": "OTHER WAY ROUND. Being ill is why they take the medicine.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Shops with more guards at the door have more thefts.",

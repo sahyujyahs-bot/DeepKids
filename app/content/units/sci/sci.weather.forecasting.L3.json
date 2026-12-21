@@ -494,7 +494,11 @@
       },
       {
        "f": "Salt in the dabba has gone lumpy.",
-       "b": "Rain in a day or two (not certain)"
+       "b": "Rain in a day or two (not certain)",
+       "img": {
+        "src": "media/cards/forecasting-L3-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sudden cold, gusty wind and the smell of rain.",

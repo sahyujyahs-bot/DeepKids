@@ -1336,7 +1336,8 @@
      "parent": "A good answer says the band is not like a steel spring. It may also say one band is not enough, because two bands may behave differently."
     }
    ],
-   "safety": "A band that snaps flicks back and can hurt an eye badly. Use a thin band. Stretch it to no more than double its first length. Keep faces to the side and keep the cup over a soft place. Check for a latex allergy first. Paper clips, thread loops and burst band pieces are choking risks for small children, so an adult picks them up at once. If the band is too weak or too strong, join two bands side by side or in a chain. You can also use a small thin spring from a shop, with paper clips as weights."
+   "safety": "A band that snaps flicks back and can hurt an eye badly. Use a thin band. Stretch it to no more than double its first length. Keep faces to the side and keep the cup over a soft place. Check for a latex allergy first. Paper clips, thread loops and burst band pieces are choking risks for small children, so an adult picks them up at once. If the band is too weak or too strong, join two bands side by side or in a chain. You can also use a small thin spring from a shop, with paper clips as weights.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Band Balance: make a scale from a rubber band and a cup of water\": rubber band, plastic cup, thread, measuring jug, paper strip, paper tape, ruler, pencil, folded blanket, lime, graph paper, small spring. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1453,7 +1454,8 @@
      "think": "A bridge has thick steel cables. Why not thin ones?"
     }
    ],
-   "safety": "Use thin bands, never stretched to more than double, and stand to one side. A snap can hurt an eye: stand clear of the line of the band. Check for a latex allergy first, and pick up every broken piece at once."
+   "safety": "Use thin bands, never stretched to more than double, and stand to one side. A snap can hurt an eye: stand clear of the line of the band. Check for a latex allergy first, and pick up every broken piece at once.",
+   "art": "A tidy flat-lay on a plain table of everything for \"One band, two in a chain and two side by side: which stretches most?\": rubber bands, stick, plastic cup, measuring jug, ruler, paper strip, folded blanket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1548,7 +1550,8 @@
      "parent": "Everything gives a little. The spoon is a very stiff spring.",
      "think": "Does the steel spoon give at all? How could you find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft or stiff: feel the push-back\": click pen, hair elastic, sponge, thin plastic ruler, rubber band, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1651,7 +1654,8 @@
      "adult": false,
      "parent": "When the cup hangs still, the ruler pushes up just as hard as the cup pulls down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A ruler bridge: see a very stiff spring dip\": thin plastic ruler, thick books, plastic cup, measuring jug, thread, tape, second ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1723,7 +1727,8 @@
      "parent": "Hooke wanted to say he had it first, without telling others how it worked. Historians still weigh who thought of the spring watch first.",
      "think": "If you thought of a rule first, would you hide it? Who owns an idea?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hooke's secret puzzle: hide a rule in mixed-up letters\": paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1836,7 +1841,8 @@
      "parent": "Say how big the changes were. A change of 0.2 newtons or less in the reading is small for a band.",
      "think": "How often would a shopkeeper need to check a scale like yours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does my band balance stay accurate? A five-day check\": rubber band, plastic cup, paper strip, measuring jug, ruler, pencil, clock, small box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1951,7 +1957,8 @@
     "Use a small thin spring from a shop, with a paper clip as a pointer and paper clips as known weights.",
     "Use a lever, built with an adult, so that the band carries only a fraction of the heavy load, and mark the scale for that lever."
    ],
-   "your_turn": "Design a scale that weighs a feather and a coconut with one set of marks. Draw it, build it and test it against a weight you know. Say what range you trust it in."
+   "your_turn": "Design a scale that weighs a feather and a coconut with one set of marks. Draw it, build it and test it against a weight you know. Say what range you trust it in.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A scale for a feather and a coconut: widen the range\": rubber bands, plastic cup, plastic ruler, stick, thread, paper tape, measuring jug, paper strips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

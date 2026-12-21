@@ -987,7 +987,11 @@
       },
       {
        "f": "19. A leather chappal.",
-       "b": "Rots, slowly. Leather is made from animal skin. It can take years, and any rubber or plastic sole will stay."
+       "b": "Rots, slowly. Leather is made from animal skin. It can take years, and any rubber or plastic sole will stay.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "20. A bar of steel from an old bridge.",

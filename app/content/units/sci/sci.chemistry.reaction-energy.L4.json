@@ -2340,7 +2340,11 @@
      "items": [
       {
        "f": "Wet plaster setting on a broken arm.",
-       "b": "Gives out heat. A setting reaction is exothermic, so a cast feels hot for some minutes."
+       "b": "Gives out heat. A setting reaction is exothermic, so a cast feels hot for some minutes.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An iron gate rusting in the rain.",
@@ -2352,11 +2356,19 @@
       },
       {
        "f": "A hand-warmer pouch after the wrapper is torn.",
-       "b": "Gives out heat. The iron powder rusts fast when air reaches it."
+       "b": "Gives out heat. The iron powder rusts fast when air reaches it.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Charcoal glowing in a kangri.",
-       "b": "Gives out heat. Charcoal joins with oxygen and gives out a lot of heat."
+       "b": "Gives out heat. Charcoal joins with oxygen and gives out a lot of heat.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A candle burning.",
@@ -2392,15 +2404,27 @@
       },
       {
        "f": "A click-disc hand-warmer after the click.",
-       "b": "Gives out heat. The liquid freezes into crystals and the pouch heats."
+       "b": "Gives out heat. The liquid freezes into crystals and the pouch heats.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The body using a biscuit's energy.",
-       "b": "Gives out heat. Reactions in the cells give out the heat that keeps a body near 37 degrees."
+       "b": "Gives out heat. Reactions in the cells give out the heat that keeps a body near 37 degrees.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Grains of urea dissolving in an ice pack.",
-       "b": "Takes in heat. Pulling the grains apart needs energy, and the water pays, so the pack gets cold."
+       "b": "Takes in heat. Pulling the grains apart needs energy, and the water pays, so the pack gets cold.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Baking soda dissolving in water.",
@@ -2412,7 +2436,11 @@
       },
       {
        "f": "Baking soda stirred into vinegar.",
-       "b": "Takes in heat. This reaction is endothermic, and the tumbler turns a little colder."
+       "b": "Takes in heat. This reaction is endothermic, and the tumbler turns a little colder.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Glucose powder dissolving in water.",
@@ -2428,7 +2456,11 @@
       },
       {
        "f": "Salt thrown on ice by a kulfi seller.",
-       "b": "Takes in heat. Salt makes the ice melt, and melting takes in heat, so the ice gets far below zero."
+       "b": "Takes in heat. Salt makes the ice melt, and melting takes in heat, so the ice gets far below zero.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Table salt dissolving in water.",
@@ -2440,7 +2472,11 @@
       },
       {
        "f": "Fruit salt fizzing in a glass of water.",
-       "b": "Usually takes in a little heat. The fizzing mixture can feel a little cooler."
+       "b": "Usually takes in a little heat. The fizzing mixture can feel a little cooler.",
+       "img": {
+        "src": "media/cards/reaction-energy-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A click-disc hand-warmer being reset in hot water by a grown-up.",

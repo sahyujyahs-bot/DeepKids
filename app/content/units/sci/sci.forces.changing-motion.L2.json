@@ -963,7 +963,11 @@
       },
       {
        "f": "A cyclist squeezes the brakes before the signal.",
-       "b": "Speed. The brakes rub the wheels, and the cycle slows down."
+       "b": "Speed. The brakes rub the wheels, and the cycle slows down.",
+       "img": {
+        "src": "media/cards/changing-motion-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An auto-rickshaw turns left at the corner.",

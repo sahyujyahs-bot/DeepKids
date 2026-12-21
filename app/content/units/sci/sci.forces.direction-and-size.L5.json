@@ -1242,7 +1242,8 @@
      "parent": "A good answer says forces behave like arrows, and bands are not perfect springs."
     }
    ],
-   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs. A snapping band can hurt an eye badly, so keep every face away from the line of the bands."
+   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs. A snapping band can hurt an eye badly, so keep every face away from the line of the bands.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Bands and a Ring: do two pulls of 6 and 6 at a right angle make 12?\": three rubber bands, plastic ring, paper tape, pen, ruler, thread loop, protractor, set square, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1345,7 +1346,8 @@
      "parent": "The arrows return to the start, because the three pulls add up to nothing. The angles inside the triangle are 60 degrees."
     }
    ],
-   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs. A snap can hurt an eye: stay clear of the line of the bands."
+   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs. A snap can hurt an eye: stay clear of the line of the bands.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Three equal bands 120 degrees apart: do they balance?\": three rubber bands, plastic ring, paper triangle, paper tape, pen, ruler, protractor, set square. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1431,7 +1433,8 @@
      "adult": false,
      "think": "What walk would have a distance of 10 tiles and a displacement of zero?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk it two ways: distance and displacement\": square floor tile, tape measure, chalk, paper tape, string, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1515,7 +1518,8 @@
      "adult": false,
      "think": "If you were in a hurry to cross but did not mind where you landed, which would you choose?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cross the river on paper: where should the boat point?\": squared paper, ruler, protractor, set square, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1599,7 +1603,8 @@
      "adult": false,
      "think": "Why do people push a cart with a handle that slants down but not too far?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow of a push: forward and downward shares\": squared paper, ruler, protractor, set square, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1675,7 +1680,8 @@
      "adult": false,
      "think": "Is there anything that has a direction and is not an arrow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Arrow or plain number? Sort the cards\": twelve small paper cards, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1777,7 +1783,8 @@
      ],
      "think": "Could the straight arrow ever be longer than the walking? Why not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three errands, three arrows: your own journeys on a map\": squared paper, ruler, pencil, phone with compass, tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1890,7 +1897,8 @@
     "Use two lines side by side, so each carries half.",
     "Build an A-frame so that bars hold the weight in compression, as in a truss."
    ],
-   "your_turn": "Design a washing line for a balcony 2 metres wide that holds 30 newtons of wet clothes without a big pull on its hooks. Draw it, and say what pull each hook must hold."
+   "your_turn": "Design a washing line for a balcony 2 metres wide that holds 30 newtons of wet clothes without a big pull on its hooks. Draw it, and say what pull each hook must hold.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A washing line that does not pull too hard on its hooks\": thread, plastic cup, measuring cup, rubber band, ruler, pen, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

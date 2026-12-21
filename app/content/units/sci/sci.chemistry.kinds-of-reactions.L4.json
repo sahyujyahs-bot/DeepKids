@@ -1888,7 +1888,11 @@
       },
       {
        "f": "Plaster of Paris and water become hard gypsum.",
-       "b": "JOIN. Two substances become one solid."
+       "b": "JOIN. Two substances become one solid.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "In a fertiliser factory, hydrogen and nitrogen become ammonia.",

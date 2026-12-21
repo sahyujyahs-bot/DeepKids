@@ -99,6 +99,10 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e1.2.webp",
   "drawn": true
@@ -115,8 +119,24 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e2.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
@@ -135,8 +155,24 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.12.webp",
   "drawn": true
  },
+ "term.13": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.14": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.16": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.18": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.18.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {

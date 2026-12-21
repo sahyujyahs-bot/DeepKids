@@ -23,8 +23,20 @@
   "src": "media/img/sci.evolution.natural-selection.L4/expl.13.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.14": {
+  "src": "media/img/sci.evolution.natural-selection.L4/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.15": {
   "src": "media/img/sci.evolution.natural-selection.L4/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.16": {
+  "src": "media/img/sci.evolution.natural-selection.L4/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.17": {
+  "src": "media/img/sci.evolution.natural-selection.L4/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.18": {
@@ -103,17 +115,45 @@
   "src": "media/img/sci.evolution.natural-selection.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.evolution.natural-selection.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.evolution.natural-selection.L4/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.3": {
   "src": "media/img/sci.evolution.natural-selection.L4/setup.e1.3.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.evolution.natural-selection.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.2": {
   "src": "media/img/sci.evolution.natural-selection.L4/story.2.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.evolution.natural-selection.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.evolution.natural-selection.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.evolution.natural-selection.L4/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.evolution.natural-selection.L4/summary.webp",
   "credit": "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and Jo… · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.evolution.natural-selection.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
   "src": "media/img/sci.evolution.natural-selection.L4/term.1.webp",
@@ -161,6 +201,10 @@
  },
  "term.2": {
   "src": "media/img/sci.evolution.natural-selection.L4/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.evolution.natural-selection.L4/term.20.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.21": {

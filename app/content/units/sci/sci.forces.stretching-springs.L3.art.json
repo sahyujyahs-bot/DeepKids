@@ -103,6 +103,10 @@
  "flow.g1": "media/img/sci.forces.stretching-springs.L3/flow.g1.webp",
  "flow.p1": "media/img/sci.forces.stretching-springs.L3/flow.p1.webp",
  "intro": "media/img/sci.forces.stretching-springs.L3/intro.webp",
+ "roots.0": {
+  "src": "media/img/sci.forces.stretching-springs.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.forces.stretching-springs.L3/setup.a1.0.webp",
   "drawn": true
@@ -312,6 +316,10 @@
  "story.3": "media/img/sci.forces.stretching-springs.L3/story.3.webp",
  "story.4": "media/img/sci.forces.stretching-springs.L3/story.4.webp",
  "story.5": "media/img/sci.forces.stretching-springs.L3/story.5.webp",
+ "story.6": {
+  "src": "media/img/sci.forces.stretching-springs.L3/story.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": "media/img/sci.forces.stretching-springs.L3/summary.webp",
  "term.0": {
   "src": "media/img/sci.forces.stretching-springs.L3/term.0.webp",

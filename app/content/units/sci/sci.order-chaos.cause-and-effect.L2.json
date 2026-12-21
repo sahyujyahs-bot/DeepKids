@@ -892,7 +892,11 @@
       },
       {
        "f": "Asha reaches school late.",
-       "b": "Rain chain, card 5 of 6"
+       "b": "Rain chain, card 5 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Asha's teacher waits for her before starting the story.",
@@ -916,7 +920,11 @@
       },
       {
        "f": "Amma pours dosa batter onto the hot tawa.",
-       "b": "Dosa chain, card 3 of 6"
+       "b": "Dosa chain, card 3 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The batter cooks and turns crisp and brown.",
@@ -936,7 +944,11 @@
       },
       {
        "f": "Thatha comes into the kitchen, hungry.",
-       "b": "Dosa chain, card 6 of 6"
+       "b": "Dosa chain, card 6 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A ripe mango falls from the tree.",

@@ -541,11 +541,19 @@
      "items": [
       {
        "f": "Dinosaurs are extinct.",
-       "b": "FALSE. Birds are a branch of the dinosaurs. The crow outside is a living dinosaur."
+       "b": "FALSE. Birds are a branch of the dinosaurs. The crow outside is a living dinosaur.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Every mammal is born alive.",
-       "b": "FALSE. The platypus and the four echidnas are mammals, and they lay eggs."
+       "b": "FALSE. The platypus and the four echidnas are mammals, and they lay eggs.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A fish can drown.",
@@ -557,7 +565,11 @@
       },
       {
        "f": "Some snakes give birth to live young.",
-       "b": "TRUE. The Russell's viper, the saw-scaled viper and the sand boa do. Cobras and rat snakes lay eggs."
+       "b": "TRUE. The Russell's viper, the saw-scaled viper and the sand boa do. Cobras and rat snakes lay eggs.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A crocodile is a closer relative of a lizard than of a crow.",
@@ -565,7 +577,11 @@
       },
       {
        "f": "The ancestors of whales walked on four legs.",
-       "b": "TRUE. Indohyus, a fox-sized hoofed animal from Kashmir, was a close relative of the first whales."
+       "b": "TRUE. Indohyus, a fox-sized hoofed animal from Kashmir, was a close relative of the first whales.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lungs first appeared in animals who lived on land.",
@@ -593,7 +609,11 @@
       },
       {
        "f": "Milk evolved before mammals stopped laying eggs.",
-       "b": "TRUE. The egg-laying platypus makes milk, and the milk genes are shared by all mammals."
+       "b": "TRUE. The egg-laying platypus makes milk, and the milk genes are shared by all mammals.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The platypus stopped evolving millions of years ago.",
@@ -617,15 +637,27 @@
       },
       {
        "f": "You once had a tail.",
-       "b": "TRUE. Before birth, at about five to eight weeks, you had a small tail. Your tailbone is what is left."
+       "b": "TRUE. Before birth, at about five to eight weeks, you had a small tail. Your tailbone is what is left.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Most kinds of vertebrate alive today are mammals.",
-       "b": "FALSE. About half of all kinds of vertebrate are fish."
+       "b": "FALSE. About half of all kinds of vertebrate are fish.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A fish's swim bladder is a changed lung.",
-       "b": "TRUE. Most scientists think the first bony fish had lungs, and the swim bladder came from them."
+       "b": "TRUE. Most scientists think the first bony fish had lungs, and the swim bladder came from them.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A frog's closest relative can live on a faraway island.",
@@ -838,7 +870,11 @@
       },
       {
        "f": "Kangaroo",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > pouched mammals"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > pouched mammals",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Fruit bat",
@@ -858,7 +894,11 @@
       },
       {
        "f": "Human",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

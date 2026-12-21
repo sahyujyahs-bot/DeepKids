@@ -1187,19 +1187,35 @@
       },
       {
        "f": "All the odd numbers.",
-       "b": "Same size. Pair 1 with 1, 2 with 3, 3 with 5, and carry on."
+       "b": "Same size. Pair 1 with 1, 2 with 3, 3 with 5, and carry on.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the fractions.",
-       "b": "Same size. The zig-zag walk through the grid reaches every one of them."
+       "b": "Same size. The zig-zag walk through the grid reaches every one of them.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the endless decimals between 0 and 1.",
-       "b": "Bigger. The diagonal trick always builds one that your list missed."
+       "b": "Bigger. The diagonal trick always builds one that your list missed.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the counting numbers that end in 7.",
-       "b": "Same size. Pair 1 with 7, 2 with 17, 3 with 27, and carry on."
+       "b": "Same size. Pair 1 with 7, 2 with 17, 3 with 27, and carry on.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The grains of rice in a full sack.",
@@ -1219,7 +1235,11 @@
       },
       {
        "f": "All the counting numbers above a million.",
-       "b": "Same size. Pair 1 with 1000001, 2 with 1000002, and carry on."
+       "b": "Same size. Pair 1 with 1000001, 2 with 1000002, and carry on.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the points on a line one metre long.",
@@ -1227,19 +1247,35 @@
       },
       {
        "f": "All the multiples of a thousand.",
-       "b": "Same size. Pair 1 with 1000, 2 with 2000, 3 with 3000."
+       "b": "Same size. Pair 1 with 1000, 2 with 2000, 3 with 3000.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The people living in Madurai.",
-       "b": "Finite. The number is large and it changes, but there is a last person."
+       "b": "Finite. The number is large and it changes, but there is a last person.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the square numbers.",
-       "b": "Same size. Galileo paired 1 with 1, 2 with 4, 3 with 9 in 1638."
+       "b": "Same size. Galileo paired 1 with 1, 2 with 4, 3 with 9 in 1638.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "All the prime numbers.",
-       "b": "Same size. There is no last prime, as Euclid showed, and they can be listed in order."
+       "b": "Same size. There is no last prime, as Euclid showed, and they can be listed in order.",
+       "img": {
+        "src": "media/cards/infinity-L5-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The letters you can write before a pencil runs out.",

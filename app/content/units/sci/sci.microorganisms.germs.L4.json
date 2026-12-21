@@ -693,7 +693,11 @@
       },
       {
        "f": "A baby is nine months old.",
-       "b": "VACCINE. In India, the measles and rubella vaccine is given to babies at about this age."
+       "b": "VACCINE. In India, the measles and rubella vaccine is given to babies at about this age.",
+       "img": {
+        "src": "media/cards/germs-L4-g1-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child has had a cough for three weeks and is losing weight.",

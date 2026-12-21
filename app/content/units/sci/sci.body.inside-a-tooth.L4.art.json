@@ -143,9 +143,37 @@
   "src": "media/img/sci.body.inside-a-tooth.L4/setup.e1.2.webp",
   "drawn": true
  },
+ "setup.e1.3": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.3": {
   "src": "media/img/sci.body.inside-a-tooth.L4/setup.e2.3.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.body.inside-a-tooth.L4/summary.webp",
@@ -158,6 +186,10 @@
  "term.1": {
   "src": "media/img/sci.body.inside-a-tooth.L4/term.1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.11": {
   "src": "media/img/sci.body.inside-a-tooth.L4/term.11.webp",

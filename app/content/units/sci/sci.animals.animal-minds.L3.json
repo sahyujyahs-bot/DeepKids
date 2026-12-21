@@ -580,7 +580,11 @@
       },
       {
        "f": "Only humans make tools.",
-       "b": "TALL TALE. Chimpanzees and crows make tools too."
+       "b": "TALL TALE. Chimpanzees and crows make tools too.",
+       "img": {
+        "src": "media/cards/animal-minds-L3-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dogs can tell a happy human face from an angry one in photos.",
@@ -640,7 +644,11 @@
       },
       {
        "f": "Bigger brains always mean cleverer animals.",
-       "b": "TALL TALE. Crows have small brains packed with neurons, and they make tools."
+       "b": "TALL TALE. Crows have small brains packed with neurons, and they make tools.",
+       "img": {
+        "src": "media/cards/animal-minds-L3-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Octopuses have most of their neurons in their arms.",

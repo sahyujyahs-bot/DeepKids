@@ -1622,7 +1622,8 @@
      "parent": "Write one sentence on what you think, what you saw and why.",
      "think": "Why do doors, spanners and see-saws all follow the same rule?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hanger and Pegs Balance: what makes a bar level?\": plastic clothes hanger, clothes pegs, 30 centimetre ruler, marker pen, masking tape, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1698,7 +1699,8 @@
      "parent": "A heavy rim keeps the wheel turning smoothly between pushes. A long pole turns slowly, and so gives the walker time to correct a tilt.",
      "think": "Where would you put coins on a ruler to make it as easy as possible to twist?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The twisting ruler: coins in the middle and coins at the ends\": 30 centimetre ruler, four coins, tape, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1772,7 +1774,8 @@
      "parent": "Pulling inward against the bottles' outward pull is hard work. That work becomes extra energy of motion in the spin.",
      "think": "What would the spin look like if you did it with two empty bottles?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The swivel-chair spin: pull your arms in and speed up\": two plastic bottles of water, notebook, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1849,7 +1852,8 @@
      "parent": "Keep the pulling slow and steady. Stop at once if the ball swings wildly. The speed-up is the same effect as the skater's. Do not try it with a hard object.",
      "think": "Why does the circle's size change the speed, when nobody pushes the ball?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The whirled sock-ball: a shorter string spins faster\": sock ball, string, pen barrel, notebook, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1949,7 +1953,8 @@
      "parent": "Many tools have two arms. The body's levers usually trade force for reach and speed.",
      "think": "If you could change one tool to make it easier to use, which would you change, and how?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five days of levers: find the pivot in things you use\": notebook, 30 centimetre ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2064,7 +2069,8 @@
     "Mark the ruler in coin-weights, so that the position of one coin shows the weight directly.",
     "Hang the ruler from a thread and use a clothes peg as the sliding weight."
    ],
-   "your_turn": "Design your own balance that can weigh something to the nearest coin. There is more than one good design, and yours may use things I did not think of."
+   "your_turn": "Design your own balance that can weigh something to the nearest coin. There is more than one good design, and yours may use things I did not think of.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A coin balance from a ruler: weigh a tomato in coins\": 30 centimetre ruler, pencil, ten coins, tape, paper cup, thread, two tomatoes, two lemons, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

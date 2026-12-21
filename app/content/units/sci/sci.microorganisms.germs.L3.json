@@ -534,7 +534,11 @@
      "items": [
       {
        "f": "Sneha coughs into her elbow on the bus.",
-       "b": "STOP. Way out: the elbow keeps the germs off her hands."
+       "b": "STOP. Way out: the elbow keeps the germs off her hands.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Rahul drinks from his sister's water bottle while she has a cold.",
@@ -546,15 +550,27 @@
       },
       {
        "f": "Anjali goes to school with a high fever.",
-       "b": "SPREAD. First link: an ill person among many children."
+       "b": "SPREAD. First link: an ill person among many children.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Priya covers the leftover sambar with a plate.",
-       "b": "STOP. Ride: the plate keeps flies off the food."
+       "b": "STOP. Ride: the plate keeps flies off the food.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Farhan picks his nose and then shakes hands.",
-       "b": "SPREAD. Way out and ride: germs go from his hand to the other hand."
+       "b": "SPREAD. Way out and ride: germs go from his hand to the other hand.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lakshmi throws her used tissue in the bin and washes her hands.",
@@ -566,7 +582,11 @@
       },
       {
        "f": "Divya drinks boiled or filtered water.",
-       "b": "STOP. Ride: boiling or filtering takes the germs out of the water."
+       "b": "STOP. Ride: boiling or filtering takes the germs out of the water.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Meera leaves a bucket of water uncovered on the balcony for a week.",
@@ -574,11 +594,19 @@
       },
       {
        "f": "Ayesha shares her towel with her ill cousin.",
-       "b": "SPREAD. Ride: the towel carries the germs from one skin to the other."
+       "b": "SPREAD. Ride: the towel carries the germs from one skin to the other.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kavya stays home until her flu is over.",
-       "b": "STOP. First link: she keeps her germs away from other people."
+       "b": "STOP. First link: she keeps her germs away from other people.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Arjun bites his nails after playing on the stairs.",
@@ -594,7 +622,11 @@
       },
       {
        "f": "Bhavna wipes the fridge handle with soapy water.",
-       "b": "STOP. Ride: a clean handle has no germs to pass on."
+       "b": "STOP. Ride: a clean handle has no germs to pass on.",
+       "img": {
+        "src": "media/cards/germs-L3-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

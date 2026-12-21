@@ -572,7 +572,11 @@
       },
       {
        "f": "Sambhar Lake, Rajasthan",
-       "b": "SALTY. No river flows out. Water leaves only by evaporation, and the salt stays. People make salt here."
+       "b": "SALTY. No river flows out. Water leaves only by evaporation, and the salt stays. People make salt here.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chilika, Odisha",
@@ -696,7 +700,11 @@
       },
       {
        "f": "The Rann of Kutch, Gujarat, in summer",
-       "b": "SALTY. The sea and the rivers flood this flat land in the monsoon. Then the water evaporates and leaves a white crust of salt."
+       "b": "SALTY. The sea and the rivers flood this flat land in the monsoon. Then the water evaporates and leaves a white crust of salt.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water in a salt pan at Thoothukudi, Tamil Nadu",
@@ -712,7 +720,11 @@
       },
       {
        "f": "The Red Sea",
-       "b": "SALTY. About 40 grams of salt in a litre. The air is hot and dry and almost no rivers flow in, so it is saltier than the ocean."
+       "b": "SALTY. About 40 grams of salt in a litre. The air is hot and dry and almost no rivers flow in, so it is saltier than the ocean.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

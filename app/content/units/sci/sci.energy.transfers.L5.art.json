@@ -131,6 +131,14 @@
   "src": "media/img/sci.energy.transfers.L5/story.0.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.energy.transfers.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.energy.transfers.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.energy.transfers.L5/summary.webp",
   "drawn": true
@@ -234,6 +242,10 @@
  "term.30": {
   "src": "media/img/sci.energy.transfers.L5/term.30.webp",
   "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.energy.transfers.L5/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.32": {
   "src": "media/img/sci.energy.transfers.L5/term.32.webp",

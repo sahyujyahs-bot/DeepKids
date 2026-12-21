@@ -1312,7 +1312,8 @@
      "parent": "A good answer says a heavier plane needs more speed to make enough lift, and that a firm throw gives that speed."
     }
    ],
-   "safety": "Throw planes only along a clear room or corridor, never at a face or a window, and never with people in front. Tape the nose so it is blunt. Paper clips are small parts and a choking risk for children under 5, so an adult collects every clip at once. Never run or walk backwards while looking at a plane."
+   "safety": "Throw planes only along a clear room or corridor, never at a face or a window, and never with people in front. Tape the nose so it is blunt. Paper clips are small parts and a choking risk for children under 5, so an adult collects every clip at once. Never run or walk backwards while looking at a plane.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Heavy Plane: what does extra weight do to a paper plane?\": sheets of A4 paper, paper clips, paper tape, tape measure, string, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1416,7 +1417,8 @@
      "parent": "The aim is not to pick a winner. Scientists use all three and argue about which to teach first. Some books say the air over the top must catch up with the air below. Wind tunnel films show that this is false.",
      "think": "What would you test to tell the explanations apart?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Blow across a paper strip: does the air lift it?\": paper strip, curled paper strip, pencil, ruler, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1494,7 +1496,8 @@
      "adult": false,
      "think": "Why do birds tilt their wings more when they land?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A card wing in a clear corridor: feel lift and stall\": postcard, stiff card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1591,7 +1594,8 @@
      "parent": "A long thin wing wastes less lift at its tips. A short broad wing helps a bird turn tightly and take off in small spaces.",
      "think": "A sailplane has long thin wings and a crow has short broad ones. Why might that be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Long thin wing or short broad wing? Two card gliders\": stiff card, cereal box, drinking straw, scissors, paper tape, paper clip, tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1675,7 +1679,8 @@
      ],
      "think": "If one bird has twice the wing loading of another, what must the first bird do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How heavy is your wing? Wing loading from paper to airliner\": paper plane, ruler, paper, pencil, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1789,7 +1794,8 @@
      "parent": "Birds that circle on warm rising air are soaring. Researchers are still finding out how they sense it. Say what you saw, not what you expected.",
      "think": "How might a bird know where the hot air rises? Nobody knows all the ways."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kite watch: five days of birds that soar\": notebook, pencil, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1899,7 +1905,8 @@
     "Tape a small tail fin to keep the plane straight.",
     "Use two light clips along the body instead of four on the nose."
    ],
-   "your_turn": "Build the plane of your own design that carries the most clips and flies 5 metres. Draw it and write how many clips it carried."
+   "your_turn": "Build the plane of your own design that carries the most clips and flies 5 metres. Draw it and write how many clips it carried.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A plane that carries four clips for five metres\": A4 paper, paper clips, paper tape, tape measure, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -131,6 +131,10 @@
   "src": "media/img/sci.motion.momentum.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.motion.momentum.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.motion.momentum.L4/setup.e1.2.webp",
   "drawn": true
@@ -139,9 +143,25 @@
   "src": "media/img/sci.motion.momentum.L4/setup.e2.0.webp",
   "drawn": true
  },
+ "setup.e2.1": {
+  "src": "media/img/sci.motion.momentum.L4/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.motion.momentum.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.motion.momentum.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.motion.momentum.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.motion.momentum.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.4": {
   "src": "media/img/sci.motion.momentum.L4/story.4.webp",
@@ -170,6 +190,10 @@
  "term.12": {
   "src": "media/img/sci.motion.momentum.L4/term.12.webp",
   "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.motion.momentum.L4/term.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.14": {
   "src": "media/img/sci.motion.momentum.L4/term.14.webp",
@@ -201,6 +225,10 @@
  },
  "term.20": {
   "src": "media/img/sci.motion.momentum.L4/term.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.21": {
+  "src": "media/img/sci.motion.momentum.L4/term.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.22": {
@@ -243,6 +271,10 @@
   "src": "media/img/sci.motion.momentum.L4/term.30.webp",
   "credit": "Wrightmt, Public domain, via Wikimedia Commons"
  },
+ "term.31": {
+  "src": "media/img/sci.motion.momentum.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.32": {
   "src": "media/img/sci.motion.momentum.L4/term.32.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -266,6 +298,10 @@
  "term.37": {
   "src": "media/img/sci.motion.momentum.L4/term.37.webp",
   "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.motion.momentum.L4/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.39": {
   "src": "media/img/sci.motion.momentum.L4/term.39.webp",

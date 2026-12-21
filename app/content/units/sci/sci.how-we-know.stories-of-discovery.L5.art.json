@@ -15,6 +15,10 @@
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.13": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/expl.13.webp",
   "drawn": true
@@ -230,6 +234,14 @@
  "spot.5": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/spot.5.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L5/summary.webp",

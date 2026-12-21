@@ -1144,7 +1144,8 @@
      "parent": "Taste nothing from the test. A good reason: the salt breaks along flat sheets of its lattice, so it keeps square corners. A boiled sweet has no lattice and breaks in curves. Say what the test cannot tell us. A curved break does not prove that a solid is not a crystal. The test does not show atoms, only the shapes that their pattern makes.",
      "think": "If atoms were a million times larger, would the corner of a salt grain look different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Smash and Look Test: do rock salt, kalkandu and a boiled sweet break into flat faces?\": rock salt, rock sugar candy, clear boiled sweet, sheets of paper, folded cotton cloth, steel spoon, hand lens, dark plate, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1281,7 +1282,8 @@
      "parent": "Say what the test cannot tell us: the cloth is much coarser than a crystal, so it works for visible light. A crystal needs X-rays, whose waves are far shorter.",
      "think": "If the gaps were a million times smaller, which kind of light would you need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cloth and Torch Test: why does a lamp split into spots?\": small LED torch, card with a pinhole, fine cloth, cotton handkerchief, non-woven bag cloth, stack of books, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1372,7 +1374,11 @@
       },
       {
        "f": "A clear quartz stone from a riverbed.",
-       "b": "A: One crystal of silicon and oxygen."
+       "b": "A: One crystal of silicon and oxygen.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "★ A grain of beach sand.",
@@ -1624,7 +1630,8 @@
      "adult": false,
      "think": "How could a single wrong atom change the colour of a gem?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw a lattice: from a pulli kolam to a unit cell\": sheet of paper, pencil, eraser, coloured pencils, thin card, safety scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1718,7 +1725,8 @@
      "parent": "It is about a million million million, which is 10 followed by 17 more zeros. Say only that it is enormous, since nobody can picture it.",
      "think": "The corner you can see is the same corner between ions, repeated a million times. Does that change how you see a salt grain?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A grain of salt on a map: how many atoms in a row?\": printed map, string, ruler, calculator, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1836,7 +1844,8 @@
      "adult": false,
      "think": "Which object at home surprised you the most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A five-day crystal notebook: where crystals hide at home\": notebook, hand lens, pencil, alum crystal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1950,7 +1959,8 @@
     "Build a stack that locks in one direction and slides in another, like mica."
    ],
    "your_turn": "Invent a stack of your own that does something none of ours did. Draw it, test it three times, and write what you found.",
-   "think": "Is the best stack the one that locks the most, or does it depend on what you need it for?"
+   "think": "Is the best stack the one that locks the most, or does it depend on what you need it for?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Slide or lock: build two stacks from the same twenty cards\": cards of cereal-box card, clear tape, ruler, paper clips, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

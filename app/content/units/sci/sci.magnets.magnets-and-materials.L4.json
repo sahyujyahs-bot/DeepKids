@@ -841,7 +841,11 @@
       },
       {
        "f": "The core of a transformer.",
-       "b": "DROP. The electric current in a transformer keeps changing direction many times a second. The core must gain and lose its magnetism just as fast, so it is made of thin sheets of soft iron."
+       "b": "DROP. The electric current in a transformer keeps changing direction many times a second. The core must gain and lose its magnetism just as fast, so it is made of thin sheets of soft iron.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The coating on a hard disk.",
@@ -877,7 +881,11 @@
       },
       {
        "f": "A magnetic door catch on a cupboard.",
-       "b": "KEEP. The magnet must go on pulling the door shut every day, so it is a hard magnetic material."
+       "b": "KEEP. The magnet must go on pulling the door shut every day, so it is a hard magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The cores of the coils inside an electric fan motor.",
@@ -921,7 +929,11 @@
       },
       {
        "f": "A magnetic strip on a fridge door seal.",
-       "b": "KEEP. The strip must stay magnetised for years to keep pulling the door shut."
+       "b": "KEEP. The strip must stay magnetised for years to keep pulling the door shut.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The magnet inside a school ammeter, which is a meter that shows how much electricity flows in a wire. A coil of wire moves the needle.",

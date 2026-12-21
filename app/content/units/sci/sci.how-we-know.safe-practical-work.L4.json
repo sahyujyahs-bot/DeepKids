@@ -1127,7 +1127,11 @@
       },
       {
        "f": "Keep babies and pets in another room.",
-       "b": "SEPARATE. A closed door is a barrier between small hands and the work."
+       "b": "SEPARATE. A closed door is a barrier between small hands and the work.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Put a mat under the work, so nothing is slippery.",

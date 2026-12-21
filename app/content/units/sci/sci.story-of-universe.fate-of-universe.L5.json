@@ -1380,7 +1380,11 @@
       },
       {
        "f": "The push grows stronger every thousand million years.",
-       "b": "Tears apart. Once the push beats the pull holding something together, that thing comes apart."
+       "b": "Tears apart. Once the push beats the pull holding something together, that thing comes apart.",
+       "img": {
+        "src": "media/cards/fate-of-universe-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The push fades away to nothing, then turns into a pull.",
@@ -1432,7 +1436,11 @@
       },
       {
        "f": "Somebody argues that another universe exists beyond ours.",
-       "b": "Tells you nothing. No measurement of another universe has been proposed."
+       "b": "Tells you nothing. No measurement of another universe has been proposed.",
+       "img": {
+        "src": "media/cards/fate-of-universe-L5-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Star making in galaxies has slowed to a small part of its old rate.",

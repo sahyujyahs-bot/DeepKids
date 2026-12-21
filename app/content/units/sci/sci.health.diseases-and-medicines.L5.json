@@ -854,7 +854,11 @@
       },
       {
        "f": "This remedy has been used for 500 years.",
-       "b": "TALE. Age is not evidence. Bloodletting was used for 2,000 years and did harm."
+       "b": "TALE. Age is not evidence. Bloodletting was used for 2,000 years and did harm.",
+       "img": {
+        "src": "media/cards/diseases-and-medicines-L5-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A phone message says that a fruit cures diabetes. It has been forwarded many times.",
@@ -890,7 +894,11 @@
       },
       {
        "f": "A new medicine cured an illness in mice.",
-       "b": "HINT. Mice are not people. Many medicines that work in mice fail in humans."
+       "b": "HINT. Mice are not people. Many medicines that work in mice fail in humans.",
+       "img": {
+        "src": "media/cards/diseases-and-medicines-L5-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Four hundred people were put into two groups by chance. One group got a tablet and the other a dummy that looked the same. Nobody knew which until the end. The tablet group recovered two days sooner.",

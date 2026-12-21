@@ -27,6 +27,10 @@
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.5": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.5.webp",
   "drawn": true
@@ -207,9 +211,21 @@
   "src": "media/img/sci.gravity.weight-and-mass.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.3": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/story.3.webp",
   "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/summary.webp",

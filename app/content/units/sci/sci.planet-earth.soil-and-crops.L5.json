@@ -1467,7 +1467,11 @@
       },
       {
        "f": "Ragi",
-       "b": "Food crop, a millet. Manages with little rain on thin red soils such as those of Tamil Nadu and southern Karnataka."
+       "b": "Food crop, a millet. Manages with little rain on thin red soils such as those of Tamil Nadu and southern Karnataka.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pepper",

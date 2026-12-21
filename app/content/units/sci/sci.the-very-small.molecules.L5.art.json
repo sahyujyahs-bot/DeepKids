@@ -3,6 +3,10 @@
   "src": "media/img/sci.the-very-small.molecules.L5/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.the-very-small.molecules.L5/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.the-very-small.molecules.L5/expl.10.webp",
   "drawn": true
@@ -39,6 +43,10 @@
   "src": "media/img/sci.the-very-small.molecules.L5/expl.18.webp",
   "drawn": true
  },
+ "expl.19": {
+  "src": "media/img/sci.the-very-small.molecules.L5/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.the-very-small.molecules.L5/expl.2.webp",
   "drawn": true
@@ -50,6 +58,10 @@
  "expl.21": {
   "src": "media/img/sci.the-very-small.molecules.L5/expl.21.webp",
   "drawn": true
+ },
+ "expl.22": {
+  "src": "media/img/sci.the-very-small.molecules.L5/expl.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.3": {
   "src": "media/img/sci.the-very-small.molecules.L5/expl.3.webp",
@@ -69,6 +81,14 @@
  },
  "expl.7": {
   "src": "media/img/sci.the-very-small.molecules.L5/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.8": {
+  "src": "media/img/sci.the-very-small.molecules.L5/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.9": {
+  "src": "media/img/sci.the-very-small.molecules.L5/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
@@ -118,6 +138,18 @@
  "setup.e1.3": {
   "src": "media/img/sci.the-very-small.molecules.L5/setup.e1.3.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.the-very-small.molecules.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.the-very-small.molecules.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.the-very-small.molecules.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.the-very-small.molecules.L5/summary.webp",
@@ -191,6 +223,10 @@
   "src": "media/img/sci.the-very-small.molecules.L5/term.23.webp",
   "drawn": true
  },
+ "term.24": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.25": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.25.webp",
   "drawn": true
@@ -226,6 +262,10 @@
  "term.32": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.32.webp",
   "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.33.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.34": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.34.webp",
@@ -279,6 +319,14 @@
   "src": "media/img/sci.the-very-small.molecules.L5/term.47.webp",
   "drawn": true
  },
+ "term.48": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.48.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.49": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.49.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.5": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.5.webp",
   "drawn": true
@@ -287,6 +335,10 @@
   "src": "media/img/sci.the-very-small.molecules.L5/term.50.webp",
   "drawn": true
  },
+ "term.51": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.51.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.52": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.52.webp",
   "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
@@ -294,6 +346,14 @@
  "term.53": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.53.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+ },
+ "term.54": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.54.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.56": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.56.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.6": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.6.webp",

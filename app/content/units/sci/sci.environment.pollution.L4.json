@@ -549,7 +549,11 @@
       },
       {
        "f": "A pesticide dissolved in runoff from a field.",
-       "b": "Neither works. A dissolved chemical goes through a net and a cloth. Charcoal or special treatment is needed."
+       "b": "Neither works. A dissolved chemical goes through a net and a cloth. Charcoal or special treatment is needed.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dye dissolved in the waste water from a cloth-dyeing factory.",
@@ -565,7 +569,11 @@
       },
       {
        "f": "Germs from sewage swimming in a pond.",
-       "b": "Neither works. The gaps in a cloth are far wider than a germ. Chlorine, ultraviolet light or boiling kills germs."
+       "b": "Neither works. The gaps in a cloth are far wider than a germ. Chlorine, ultraviolet light or boiling kills germs.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sand stirred up by a flood in a river.",

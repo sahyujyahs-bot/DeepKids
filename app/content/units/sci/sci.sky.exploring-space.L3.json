@@ -653,7 +653,11 @@
       },
       {
        "f": "The Moon is completely dry.",
-       "b": "MYTH: Chandrayaan-1 helped show it has water"
+       "b": "MYTH: Chandrayaan-1 helped show it has water",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Astronauts drink water cleaned from their own sweat and urine.",
@@ -673,7 +677,11 @@
       },
       {
        "f": "You can hear a rocket roaring in space.",
-       "b": "MYTH: sound needs air to travel"
+       "b": "MYTH: sound needs air to travel",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mangalyaan reached Mars on India's first try.",
@@ -697,11 +705,19 @@
       },
       {
        "f": "Kalpana Chawla was born in Karnal, in Haryana.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Astronauts can open a window for fresh air.",
-       "b": "MYTH: there is no air outside"
+       "b": "MYTH: there is no air outside",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Covering half a magnifying glass cuts off half its picture.",

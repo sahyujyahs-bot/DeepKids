@@ -568,7 +568,11 @@
      "items": [
       {
        "f": "A head louse and a child",
-       "b": "PARASITE. The louse lives in the child's hair and drinks blood."
+       "b": "PARASITE. The louse lives in the child's hair and drinks blood.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A crow and a coconut palm she nests in",
@@ -608,15 +612,27 @@
       },
       {
        "f": "A roundworm and a person",
-       "b": "PARASITE. The roundworm lives in the person's gut and takes food from them."
+       "b": "PARASITE. The roundworm lives in the person's gut and takes food from them.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Curd bacteria and the milk they live in",
-       "b": "NOT A PARASITE. Milk is not a living being, so it is not a host."
+       "b": "NOT A PARASITE. Milk is not a living being, so it is not a host.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A hookworm and a person",
-       "b": "PARASITE. The hookworm lives in the person's gut and drinks blood."
+       "b": "PARASITE. The hookworm lives in the person's gut and drinks blood.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dodder and a roadside plant they wrap round",
@@ -632,7 +648,11 @@
       },
       {
        "f": "A mosquito and a person she bites",
-       "b": "PARASITE (a tricky one). She does not live on the person, but she feeds from them and leaves, so many scientists call her a parasite."
+       "b": "PARASITE (a tricky one). She does not live on the person, but she feeds from them and leaves, so many scientists call her a parasite.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An egret and the buffalo she rides on",
@@ -644,7 +664,11 @@
       },
       {
        "f": "The malaria parasite and a person",
-       "b": "PARASITE. The malaria parasite lives in the person's liver and blood."
+       "b": "PARASITE. The malaria parasite lives in the person's liver and blood.",
+       "img": {
+        "src": "media/cards/parasites-L3-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mynah and the cow whose ticks she eats",

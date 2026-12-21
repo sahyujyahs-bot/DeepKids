@@ -3923,7 +3923,11 @@
       },
       {
        "f": "Be, weight 9.0: light hard metal.",
-       "b": "Alkaline earth metals, group 2. Two outer electrons."
+       "b": "Alkaline earth metals, group 2. Two outer electrons.",
+       "img": {
+        "src": "media/cards/elements-L5-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mg, weight 24.3: light metal that burns with a bright white light.",
@@ -3967,7 +3971,11 @@
       },
       {
        "f": "Te, weight 127.6: silvery brittle solid, rare.",
-       "b": "Oxygen family, group 16. Six outer electrons."
+       "b": "Oxygen family, group 16. Six outer electrons.",
+       "img": {
+        "src": "media/cards/elements-L5-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "N, weight 14.0: gas that makes up most of the air and does little.",
@@ -3979,7 +3987,11 @@
       },
       {
        "f": "As, weight 74.9: grey brittle solid, a poison.",
-       "b": "Nitrogen family, group 15. Five outer electrons."
+       "b": "Nitrogen family, group 15. Five outer electrons.",
+       "img": {
+        "src": "media/cards/elements-L5-g1-0-26.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sb, weight 121.8: silvery brittle solid used in alloys.",

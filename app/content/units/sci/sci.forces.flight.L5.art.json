@@ -87,6 +87,34 @@
   "src": "media/img/sci.forces.flight.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.forces.flight.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.forces.flight.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.forces.flight.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.forces.flight.L5/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.forces.flight.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.forces.flight.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.forces.flight.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.forces.flight.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -99,13 +127,37 @@
   "src": "media/img/sci.forces.flight.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.forces.flight.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.forces.flight.L5/setup.e1.2.webp",
   "drawn": true
  },
+ "setup.e2.0": {
+  "src": "media/img/sci.forces.flight.L5/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.forces.flight.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.forces.flight.L5/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.forces.flight.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.forces.flight.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.forces.flight.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.forces.flight.L5/summary.webp",
@@ -250,6 +302,14 @@
  "term.4": {
   "src": "media/img/sci.forces.flight.L5/term.4.webp",
   "drawn": true
+ },
+ "term.40": {
+  "src": "media/img/sci.forces.flight.L5/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.41": {
+  "src": "media/img/sci.forces.flight.L5/term.41.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.5": {
   "src": "media/img/sci.forces.flight.L5/term.5.webp",

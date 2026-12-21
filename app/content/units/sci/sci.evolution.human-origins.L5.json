@@ -686,15 +686,27 @@
       },
       {
        "f": "Caring for an injured friend for years",
-       "b": "Not only us. A Neanderthal man from Shanidar Cave lived for years with a useless arm and a damaged eye. Others must have helped him."
+       "b": "Not only us. A Neanderthal man from Shanidar Cave lived for years with a useless arm and a damaged eye. Others must have helped him.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Burying the dead",
-       "b": "Not only us, most scientists think. Neanderthals buried at least some of their dead."
+       "b": "Not only us, most scientists think. Neanderthals buried at least some of their dead.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Having a chin",
-       "b": "Only us. No other human and no other ape has a chin that sticks out. Nobody is sure what the chin is for."
+       "b": "Only us. No other human and no other ape has a chin that sticks out. Nobody is sure what the chin is for.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Writing",
@@ -706,7 +718,11 @@
       },
       {
        "f": "Speaking in sentences",
-       "b": "Nobody knows. Neanderthals had the same version of a speech gene, FOXP2, as we have. But speech leaves no fossil."
+       "b": "Nobody knows. Neanderthals had the same version of a speech gene, FOXP2, as we have. But speech leaves no fossil.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Painting animals on rock",
@@ -738,15 +754,27 @@
       },
       {
        "f": "Having a brain as large as ours",
-       "b": "Not only us. Neanderthal brains were as large as ours, and a little larger on average."
+       "b": "Not only us. Neanderthal brains were as large as ours, and a little larger on average.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Spreading to every continent",
-       "b": "Only us. No other kind of human reached Australia or the Americas, as far as anyone has found."
+       "b": "Only us. No other kind of human reached Australia or the Americas, as far as anyone has found.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Teaching the young",
-       "b": "Not only us. Meerkats teach their pups to handle scorpions. Teaching with words is ours alone, as far as we know."
+       "b": "Not only us. Meerkats teach their pups to handle scorpions. Teaching with words is ours alone, as far as we know.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Making glue",
@@ -758,7 +786,11 @@
       },
       {
        "f": "Laughing",
-       "b": "Not only us. Young chimpanzees, gorillas, bonobos and orangutans laugh when they are tickled."
+       "b": "Not only us. Young chimpanzees, gorillas, bonobos and orangutans laugh when they are tickled.",
+       "img": {
+        "src": "media/cards/human-origins-L5-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

@@ -83,6 +83,10 @@
   "src": "media/img/sci.health.diseases-of-modern-living.L5/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/flow.a1.webp",
   "drawn": true
@@ -135,9 +139,33 @@
   "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/summary.webp",
@@ -151,13 +179,25 @@
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.11.webp",
   "drawn": true
  },
+ "term.12": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.13": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.13.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.15": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.15.webp",
@@ -175,6 +215,14 @@
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.18.webp",
   "drawn": true
  },
+ "term.19": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.2": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.20": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.20.webp",
   "drawn": true
@@ -182,6 +230,14 @@
  "term.21": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.21.webp",
   "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.23": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.24": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.24.webp",

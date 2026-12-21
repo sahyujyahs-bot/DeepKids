@@ -1016,67 +1016,131 @@
      "items": [
       {
        "f": "Light meets clear polythene",
-       "b": "Goes through. Jump forward."
+       "b": "Goes through. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water meets clear polythene",
-       "b": "Stopped. Freeze."
+       "b": "Stopped. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Light meets kitchen foil",
-       "b": "Stopped. Freeze."
+       "b": "Stopped. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water meets kitchen foil",
-       "b": "Stopped. Freeze."
+       "b": "Stopped. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Light meets a tea strainer",
-       "b": "Goes through the holes. Jump forward."
+       "b": "Goes through the holes. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water meets a tea strainer",
-       "b": "Goes through the holes. Jump forward."
+       "b": "Goes through the holes. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water meets a cotton hanky",
-       "b": "Goes through the gaps. Jump forward."
+       "b": "Goes through the gaps. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Light meets a glass window",
-       "b": "Goes through. Jump forward."
+       "b": "Goes through. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water meets a glass window",
-       "b": "Stopped. Freeze."
+       "b": "Stopped. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Light meets a steel plate",
-       "b": "Stopped. Freeze."
+       "b": "Stopped. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water meets a newspaper",
-       "b": "Soaks in and gets through. Jump forward."
+       "b": "Soaks in and gets through. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Light meets a wooden door",
-       "b": "Stopped. Freeze."
+       "b": "Stopped. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Air meets a mosquito net",
-       "b": "Goes through the holes. Jump forward."
+       "b": "Goes through the holes. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mosquito meets a mosquito net",
-       "b": "Stopped. The holes are too small. Freeze."
+       "b": "Stopped. The holes are too small. Freeze.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Light meets your closed eyelids",
-       "b": "A little gets through, as a glow. Take one tiny step."
+       "b": "A little gets through, as a glow. Take one tiny step.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A neutrino meets the whole Earth",
-       "b": "Goes through. Neutrinos are tiny particles from the Sun. Almost all of them pass right through the Earth. Jump forward."
+       "b": "Goes through. Neutrinos are tiny particles from the Sun. Almost all of them pass right through the Earth. Jump forward.",
+       "img": {
+        "src": "media/cards/properties-L2-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

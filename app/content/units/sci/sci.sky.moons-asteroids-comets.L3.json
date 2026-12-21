@@ -652,7 +652,11 @@
       },
       {
        "f": "People make a wish on it.",
-       "b": "Meteor"
+       "b": "Meteor",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Scientists cut it open to look at the minerals inside.",
@@ -664,7 +668,11 @@
       },
       {
        "f": "It lasts only a second or two.",
-       "b": "Meteor"
+       "b": "Meteor",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "It was found on the ice in Antarctica.",

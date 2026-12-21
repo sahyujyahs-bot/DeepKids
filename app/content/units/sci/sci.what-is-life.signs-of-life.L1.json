@@ -380,11 +380,19 @@
       },
       {
        "f": "Mother",
-       "b": "Parent. Her young is a baby."
+       "b": "Parent. Her young is a baby.",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Baby",
-       "b": "Young. Grows up to be a grown-up."
+       "b": "Young. Grows up to be a grown-up.",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mango tree",
@@ -520,7 +528,11 @@
       },
       {
        "f": "A baby",
-       "b": "Alive: wiggle"
+       "b": "Alive: wiggle",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A coconut tree",

@@ -1194,7 +1194,8 @@
      "mins": 12,
      "what": "Repeat the test with a brinjal, a raw banana or a different apple, and compare the two tables."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Resting or Ruined Test: is a slowed enzyme the same as a ruined one?\": apple, raw brinjal, steel plate, two steel bowls, lemon half, steel tumblers, flask of hot water, long spoon, steel knife, paper slips, pencil, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1329,7 +1330,8 @@
      "think": "Curd bacteria are living things who grow as well as work. So this test cannot tell us how much of the slowing was the enzymes and how much was the bacteria growing slowly. How could you try to separate them?",
      "wait": "Leave B on the shelf for another 10 to 14 hours"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two tumblers of milk: does a cold starter rest or die?\": steel tumblers, jug of milk, plain curd, clean spoon, small cloth, plate, steel dabba, paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1467,7 +1469,8 @@
     "Choose a kind of apple that has less of the browning enzyme, and use that for the cut-fruit plate.",
     "Dip the slices in a little buttermilk, as some cooks in Kerala do with cut raw banana. See what it does to the colour and the taste."
    ],
-   "your_turn": "Invent your own way to keep a cut fruit pale, and test it against a plain slice. What did you learn, and what would you test next? Is there any one best answer for every seller?"
+   "your_turn": "Invent your own way to keep a cut fruit pale, and test it against a plain slice. What did you learn, and what would you test next? Is there any one best answer for every seller?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The fruit seller's problem: keep cut apple pale for two hours with no fridge\": apple, salt, tamarind pulp, raw mango, vitamin C tablet, steel katoris, cover, steel bowl of water, paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1774,7 +1777,8 @@
      ],
      "think": "A paper sheet remembers its creases and folds back easily. An egg white in a pan does not fold back. What do you think the difference is?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper boat that holds water: a fold makes the pocket\": sheet of thick paper, teaspoon, steel plate, katori of water, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1868,7 +1872,8 @@
      "adult": false,
      "think": "If you could add one enzyme to a food or a cleaner, what job would you want it to do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Enzyme label hunt: find who is helping in your kitchen\": washing powder packet, cheese packet, bread packet, lactose-free milk packet, meat tenderiser packet, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1953,7 +1958,8 @@
      "adult": false,
      "think": "Is knowing how to do something the same as knowing why it works?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the starter keeper: how people use enzymes without naming them\": paper, pencil, bowl of idli batter, jar of curd, loaf of bread, jar of pickle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

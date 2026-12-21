@@ -55,6 +55,10 @@
   "src": "media/img/sci.chemistry.reaction-speed.L4/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/flow.a3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.c1": {
   "src": "media/img/sci.chemistry.reaction-speed.L4/flow.c1.webp",
   "drawn": true
@@ -227,6 +231,10 @@
   "src": "media/img/sci.chemistry.reaction-speed.L4/setup.p1.3.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.chemistry.reaction-speed.L4/story.2.webp",
   "drawn": true
@@ -234,6 +242,10 @@
  "story.3": {
   "src": "media/img/sci.chemistry.reaction-speed.L4/story.3.webp",
   "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.chemistry.reaction-speed.L4/summary.webp",

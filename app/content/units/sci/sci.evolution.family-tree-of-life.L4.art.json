@@ -119,6 +119,10 @@
   "src": "media/img/sci.evolution.family-tree-of-life.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.evolution.family-tree-of-life.L4/setup.e1.2.webp",
   "drawn": true
@@ -127,9 +131,17 @@
   "src": "media/img/sci.evolution.family-tree-of-life.L4/setup.e1.3.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.evolution.family-tree-of-life.L4/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.evolution.family-tree-of-life.L4/summary.webp",
@@ -234,6 +246,10 @@
  "term.30": {
   "src": "media/img/sci.evolution.family-tree-of-life.L4/term.30.webp",
   "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.evolution.family-tree-of-life.L4/term.31.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.32": {
   "src": "media/img/sci.evolution.family-tree-of-life.L4/term.32.webp",

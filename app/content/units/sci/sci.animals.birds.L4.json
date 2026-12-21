@@ -661,7 +661,11 @@
       },
       {
        "f": "Walks on two legs, on the toes",
-       "b": "Both. Theropod footprints show the toes only. The heel stayed off the ground."
+       "b": "Both. Theropod footprints show the toes only. The heel stayed off the ground.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Has three main toes pointing forward",
@@ -681,15 +685,27 @@
       },
       {
        "f": "Has teeth in the jaws",
-       "b": "Only the old dinosaurs. No bird alive today has teeth. Some early birds did."
+       "b": "Only the old dinosaurs. No bird alive today has teeth. Some early birds did.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Has a long bony tail",
-       "b": "Only the old dinosaurs. A bird's tail bones are few and joined into one short stump."
+       "b": "Only the old dinosaurs. A bird's tail bones are few and joined into one short stump.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Has a beak with no teeth",
-       "b": "Both. Citipati and their relatives had beaks with no teeth, long before today's birds."
+       "b": "Both. Citipati and their relatives had beaks with no teeth, long before today's birds.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sings with a voice box at the bottom of the windpipe",
@@ -717,7 +733,11 @@
       },
       {
        "f": "Is alive today",
-       "b": "Only birds. Every other dinosaur died out about 66 million years ago."
+       "b": "Only birds. Every other dinosaur died out about 66 million years ago.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

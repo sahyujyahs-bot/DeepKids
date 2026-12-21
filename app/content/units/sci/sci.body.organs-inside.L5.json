@@ -552,7 +552,11 @@
       },
       {
        "f": "Diaphragm: a sheet of muscle under the lungs",
-       "b": "Muscular and respiratory. The diaphragm is a muscle, and its pull draws air into the lungs."
+       "b": "Muscular and respiratory. The diaphragm is a muscle, and its pull draws air into the lungs.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Heart: in the chest, a little to the left",
@@ -576,7 +580,11 @@
       },
       {
        "f": "Throat: the passage behind the nose and mouth",
-       "b": "Digestive and respiratory. Food and air both pass through the throat."
+       "b": "Digestive and respiratory. Food and air both pass through the throat.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Voice box: the bump at the front of the throat",
@@ -604,7 +612,11 @@
       },
       {
        "f": "Pancreas: a soft organ behind the stomach",
-       "b": "Digestive and hormone. The pancreas makes digestive juice, and it makes the hormones insulin and glucagon."
+       "b": "Digestive and hormone. The pancreas makes digestive juice, and it makes the hormones insulin and glucagon.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kidneys: two bean-shaped organs at the back, under the ribs",
@@ -784,7 +796,11 @@
       },
       {
        "f": "You sleep through the night.",
-       "b": "Your respiratory system keeps breathing. Your circulatory system keeps the heart beating. Your nervous system, through the brainstem, runs both. Your excretory system keeps filtering the blood in the kidneys. Your hormone system sends growth hormone."
+       "b": "Your respiratory system keeps breathing. Your circulatory system keeps the heart beating. Your nervous system, through the brainstem, runs both. Your excretory system keeps filtering the blood in the kidneys. Your hormone system sends growth hormone.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You stand in the hot May sun.",
@@ -804,7 +820,11 @@
       },
       {
        "f": "You sing a song.",
-       "b": "Your respiratory system gives you the breath, and the voice box makes the sound. Your muscular system moves the diaphragm, tongue and lips. Your nervous system remembers the words and the tune. Your circulatory system feeds the brain and muscles."
+       "b": "Your respiratory system gives you the breath, and the voice box makes the sound. Your muscular system moves the diaphragm, tongue and lips. Your nervous system remembers the words and the tune. Your circulatory system feeds the brain and muscles.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A dog barks suddenly and you jump.",
@@ -816,19 +836,35 @@
       },
       {
        "f": "You climb to the third floor.",
-       "b": "Your muscular and skeletal systems move your legs. Your respiratory and circulatory systems bring in the oxygen and carry it to the muscles. Your digestive system supplied the sugar at breakfast. Your excretory system lets the carbon dioxide leave through the lungs. Your nervous system keeps your balance."
+       "b": "Your muscular and skeletal systems move your legs. Your respiratory and circulatory systems bring in the oxygen and carry it to the muscles. Your digestive system supplied the sugar at breakfast. Your excretory system lets the carbon dioxide leave through the lungs. Your nervous system keeps your balance.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cut on your finger heals.",
-       "b": "Your circulatory system makes the blood clot and brings repair cells. Your skeletal system helps, because the marrow made those cells. Your nervous system warns you with pain. Your digestive system supplies the building material."
+       "b": "Your circulatory system makes the blood clot and brings repair cells. Your skeletal system helps, because the marrow made those cells. Your nervous system warns you with pain. Your digestive system supplies the building material.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You shiver on a cold morning in Ooty.",
-       "b": "Your nervous system senses the cold. Your muscular system shivers, and shivering makes heat. Your circulatory system sends less blood to the skin to keep heat in. Your hormone system tells cells to burn more fuel."
+       "b": "Your nervous system senses the cold. Your muscular system shivers, and shivering makes heat. Your circulatory system sends less blood to the skin to keep heat in. Your hormone system tells cells to burn more fuel.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You grow 5 centimetres in a year.",
-       "b": "Your hormone system sends growth hormone. Your skeletal system lengthens the bones. Your digestive system supplies protein and calcium. Your circulatory system carries them to the bones. Your muscular system grows too."
+       "b": "Your hormone system sends growth hormone. Your skeletal system lengthens the bones. Your digestive system supplies protein and calcium. Your circulatory system carries them to the bones. Your muscular system grows too.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

@@ -353,19 +353,35 @@
      "items": [
       {
        "f": "Call louder",
-       "b": "Nightingales in the city of Berlin sang louder in noisier places."
+       "b": "Nightingales in the city of Berlin sang louder in noisier places.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Call higher, in a squeaky voice",
-       "b": "Great tits in noisy city places sing higher songs, above the low rumble of traffic."
+       "b": "Great tits in noisy city places sing higher songs, above the low rumble of traffic.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wait for a quiet gap, then call",
-       "b": "Some city birds sing in the gaps between cars, or early before the traffic starts."
+       "b": "Some city birds sing in the gaps between cars, or early before the traffic starts.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Fly closer: take 2 steps forward",
-       "b": "A call close by is easier to hear. But a bird who moves too close may enter another bird's home."
+       "b": "A call close by is easier to hear. But a bird who moves too close may enter another bird's home.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

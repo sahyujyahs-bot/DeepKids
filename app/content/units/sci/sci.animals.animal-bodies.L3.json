@@ -722,7 +722,11 @@
       },
       {
        "f": "Human baby",
-       "b": "LUNGS"
+       "b": "LUNGS",
+       "img": {
+        "src": "media/cards/animal-bodies-L3-g1-0-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Whale",

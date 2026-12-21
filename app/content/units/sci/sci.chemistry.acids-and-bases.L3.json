@@ -2234,27 +2234,51 @@
      "items": [
       {
        "f": "Start: lemon juice",
-       "b": "Put your token on square 2."
+       "b": "Put your token on square 2.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Start: vinegar",
-       "b": "Put your token on square 3."
+       "b": "Put your token on square 3.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Start: buttermilk",
-       "b": "Put your token on square 5."
+       "b": "Put your token on square 5.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Start: cooking soda water",
-       "b": "Put your token on square 9."
+       "b": "Put your token on square 9.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Start: soapy water",
-       "b": "Put your token on square 10."
+       "b": "Put your token on square 10.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Start: detergent water",
-       "b": "Put your token on square 12."
+       "b": "Put your token on square 12.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -2264,99 +2288,195 @@
      "items": [
       {
        "f": "Add a spoon of lemon juice.",
-       "b": "Move 2 squares towards pink."
+       "b": "Move 2 squares towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of lemon juice.",
-       "b": "Move 2 squares towards pink."
+       "b": "Move 2 squares towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of lemon juice.",
-       "b": "Move 2 squares towards pink."
+       "b": "Move 2 squares towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of vinegar.",
-       "b": "Move 2 squares towards pink."
+       "b": "Move 2 squares towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of vinegar.",
-       "b": "Move 2 squares towards pink."
+       "b": "Move 2 squares towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of buttermilk.",
-       "b": "Move 1 square towards pink."
+       "b": "Move 1 square towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of buttermilk.",
-       "b": "Move 1 square towards pink."
+       "b": "Move 1 square towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of buttermilk.",
-       "b": "Move 1 square towards pink."
+       "b": "Move 1 square towards pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of cooking soda water.",
-       "b": "Move 1 square towards green."
+       "b": "Move 1 square towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of cooking soda water.",
-       "b": "Move 1 square towards green."
+       "b": "Move 1 square towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of cooking soda water.",
-       "b": "Move 1 square towards green."
+       "b": "Move 1 square towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of soapy water.",
-       "b": "Move 2 squares towards green."
+       "b": "Move 2 squares towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of soapy water.",
-       "b": "Move 2 squares towards green."
+       "b": "Move 2 squares towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of detergent water.",
-       "b": "Move 2 squares towards green."
+       "b": "Move 2 squares towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of detergent water.",
-       "b": "Move 2 squares towards green."
+       "b": "Move 2 squares towards green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of sugar water.",
-       "b": "Sugar is neutral. Stay where you are."
+       "b": "Sugar is neutral. Stay where you are.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of sugar water.",
-       "b": "Sugar is neutral. Stay where you are."
+       "b": "Sugar is neutral. Stay where you are.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of salt water.",
-       "b": "Salt is neutral. Stay where you are."
+       "b": "Salt is neutral. Stay where you are.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a spoon of salt water.",
-       "b": "Salt is neutral. Stay where you are."
+       "b": "Salt is neutral. Stay where you are.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a big jug of plain water.",
-       "b": "Lots of water makes it weaker. Move 1 square towards purple."
+       "b": "Lots of water makes it weaker. Move 1 square towards purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a big jug of plain water.",
-       "b": "Lots of water makes it weaker. Move 1 square towards purple."
+       "b": "Lots of water makes it weaker. Move 1 square towards purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Add a big jug of plain water.",
-       "b": "Lots of water makes it weaker. Move 1 square towards purple."
+       "b": "Lots of water makes it weaker. Move 1 square towards purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your choice: lemon or soda.",
-       "b": "Move 1 square towards pink or 1 square towards green. You choose."
+       "b": "Move 1 square towards pink or 1 square towards green. You choose.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your choice: lemon or soda.",
-       "b": "Move 1 square towards pink or 1 square towards green. You choose."
+       "b": "Move 1 square towards pink or 1 square towards green. You choose.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g2-2-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

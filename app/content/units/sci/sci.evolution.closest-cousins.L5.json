@@ -557,19 +557,35 @@
       },
       {
        "f": "Only humans comfort a friend who is upset.",
-       "b": "OTHERS DO IT TOO. After a fight, a chimpanzee who took no part often puts an arm round the loser."
+       "b": "OTHERS DO IT TOO. After a fight, a chimpanzee who took no part often puts an arm round the loser.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans use plants as medicine.",
-       "b": "OTHERS DO IT TOO. In 2022 an orangutan named Rakus chewed the leaves of a healing plant and put them on a wound on his face. The wound closed in five days."
+       "b": "OTHERS DO IT TOO. In 2022 an orangutan named Rakus chewed the leaves of a healing plant and put them on a wound on his face. The wound closed in five days.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans make war on their neighbours.",
-       "b": "OTHERS DO IT TOO. From 1974 to 1978 at Gombe, the males of one chimpanzee group killed the males of a neighbouring group, one by one."
+       "b": "OTHERS DO IT TOO. From 1974 to 1978 at Gombe, the males of one chimpanzee group killed the males of a neighbouring group, one by one.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans laugh.",
-       "b": "OTHERS DO IT TOO. Young chimpanzees, bonobos, gorillas and orangutans all laugh when they are tickled or chased in play."
+       "b": "OTHERS DO IT TOO. Young chimpanzees, bonobos, gorillas and orangutans all laugh when they are tickled or chased in play.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans can remember a set of numbers after one quick glance.",
@@ -577,7 +593,11 @@
       },
       {
        "f": "Only humans ask for things with hand signals.",
-       "b": "OTHERS DO IT TOO. Wild chimpanzees use dozens of gestures. An open hand asks for food. A loud scratch on the arm asks to be groomed there."
+       "b": "OTHERS DO IT TOO. Wild chimpanzees use dozens of gestures. An open hand asks for food. A loud scratch on the arm asks to be groomed there.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans teach their young on purpose.",
@@ -585,15 +605,27 @@
       },
       {
        "f": "Only humans know what someone else is thinking.",
-       "b": "STILL ARGUED ABOUT. In 2016 apes watching a film looked at the place where a person wrongly believed an object was. Scientists disagree about how much this shows."
+       "b": "STILL ARGUED ABOUT. In 2016 apes watching a film looked at the place where a person wrongly believed an object was. Scientists disagree about how much this shows.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans can learn a language.",
-       "b": "STILL ARGUED ABOUT. Apes taught by people have learned hundreds of signs or symbols. Whether they use grammar, as language needs, is not agreed."
+       "b": "STILL ARGUED ABOUT. Apes taught by people have learned hundreds of signs or symbols. Whether they use grammar, as language needs, is not agreed.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans mind when something is unfair.",
-       "b": "STILL ARGUED ABOUT. In a 2003 test, monkeys called capuchins refused cucumber when a partner got a grape for the same job. Some scientists say they only wanted the grape they could see."
+       "b": "STILL ARGUED ABOUT. In a 2003 test, monkeys called capuchins refused cucumber when a partner got a grape for the same job. Some scientists say they only wanted the grape they could see.",
+       "img": {
+        "src": "media/cards/closest-cousins-L5-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Only humans cook their food.",

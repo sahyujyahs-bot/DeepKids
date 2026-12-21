@@ -3166,7 +3166,11 @@
       },
       {
        "f": "The deep black of a Bidri vase.",
-       "b": "A zinc alloy whose surface took new neighbours from a paste made with soil from the walls of Bidar fort. The silver in it stays silver."
+       "b": "A zinc alloy whose surface took new neighbours from a paste made with soil from the walls of Bidar fort. The silver in it stays silver.",
+       "img": {
+        "src": "media/cards/metals-and-colours-L5-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The deep blue of the paint called Prussian blue.",

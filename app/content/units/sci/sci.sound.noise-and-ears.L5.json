@@ -2533,7 +2533,11 @@
       },
       {
        "f": "A whisper",
-       "b": "Roughly 30 decibels."
+       "b": "Roughly 30 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A quiet bedroom at night",
@@ -2561,7 +2565,11 @@
       },
       {
        "f": "Ordinary talk",
-       "b": "Roughly 60 decibels."
+       "b": "Roughly 60 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A washing machine spinning",
@@ -2573,7 +2581,11 @@
       },
       {
        "f": "A classroom of 40 talking children",
-       "b": "Roughly 80 decibels."
+       "b": "Roughly 80 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A busy road, seen from the pavement",

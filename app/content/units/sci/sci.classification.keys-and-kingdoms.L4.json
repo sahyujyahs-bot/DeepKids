@@ -1658,11 +1658,19 @@
       },
       {
        "f": "Yeast in bread dough",
-       "b": "Kingdom: fungus. A single cell, too small to see alone. Makes dough puff up."
+       "b": "Kingdom: fungus. A single cell, too small to see alone. Makes dough puff up.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bacteria in curd",
-       "b": "A microbe. A single cell, too small to see without a microscope. Turns warm milk into curd. Not a plant, animal or fungus."
+       "b": "A microbe. A single cell, too small to see without a microscope. Turns warm milk into curd. Not a plant, animal or fungus.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cow",
@@ -1762,7 +1770,11 @@
       },
       {
        "f": "Seaweed (a tricky card)",
-       "b": "Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae. On this card, any kingdom call earns the extra point."
+       "b": "Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae. On this card, any kingdom call earns the extra point.",
+       "img": {
+        "src": "media/cards/keys-and-kingdoms-L4-g1-0-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

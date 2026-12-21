@@ -606,7 +606,11 @@
       },
       {
        "f": "Level: how salty your blood is.",
-       "b": "This card belongs to the Water in the blood loop."
+       "b": "This card belongs to the Water in the blood loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sensor: cells in the hypothalamus that respond when the blood is too salty.",

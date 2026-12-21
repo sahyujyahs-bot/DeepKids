@@ -95,6 +95,10 @@
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.ch1": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.ch1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/flow.e1.webp",
   "drawn": true
@@ -111,6 +115,10 @@
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.1": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.e1.1.webp",
   "drawn": true
@@ -118,6 +126,14 @@
  "setup.e1.2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.e1.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/summary.webp",
@@ -207,6 +223,10 @@
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.27.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.28": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.29": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.29.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -241,6 +261,10 @@
  },
  "term.7": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.8": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.8.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {

@@ -975,7 +975,11 @@
      "items": [
       {
        "f": "The tip of your nose",
-       "b": "Nearest of all. It is on your own face."
+       "b": "Nearest of all. It is on your own face.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The door of your room",

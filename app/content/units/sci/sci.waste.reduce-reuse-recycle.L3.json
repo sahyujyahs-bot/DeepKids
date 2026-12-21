@@ -615,7 +615,11 @@
      "items": [
       {
        "f": "A banana peel",
-       "b": "COMPOST. Microbes in the soil turn it into soil."
+       "b": "COMPOST. Microbes in the soil turn it into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An empty glass jam jar",
@@ -667,7 +671,11 @@
       },
       {
        "f": "A steel tumbler with a dent",
-       "b": "REPAIR. A dent can be hammered out. Steel lasts a lifetime."
+       "b": "REPAIR. A dent can be hammered out. Steel lasts a lifetime.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cardboard shoebox",
@@ -747,7 +755,11 @@
       },
       {
        "f": "A torn chappal strap",
-       "b": "REPAIR. A cobbler can stitch it."
+       "b": "REPAIR. A cobbler can stitch it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A pooja flower garland",
@@ -767,7 +779,11 @@
       },
       {
        "f": "A pizza box with cheese stuck on it",
-       "b": "KABADIWALA for the clean lid, COMPOST for the cheesy part. Either answer scores 2."
+       "b": "KABADIWALA for the clean lid, COMPOST for the cheesy part. Either answer scores 2.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A toy car with one wheel missing",

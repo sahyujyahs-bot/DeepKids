@@ -581,7 +581,11 @@
       },
       {
        "f": "A flip book ball bounces.",
-       "b": "Clue: Pictures in a row"
+       "b": "Clue: Pictures in a row",
+       "img": {
+        "src": "media/cards/perception-L3-g2-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A grey paper square looks lighter on black than on white.",

@@ -107,6 +107,10 @@
   "src": "media/img/sci.magnets.compass-and-earth.L5/intro.webp",
   "credit": "NASA, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/setup.e1.0.webp",
   "drawn": true
@@ -135,9 +139,17 @@
   "src": "media/img/sci.magnets.compass-and-earth.L5/setup.e2.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/story.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/summary.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.0.webp",
@@ -154,6 +166,10 @@
  "term.11": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.11.webp",
   "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.13": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.13.webp",
@@ -195,6 +211,10 @@
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.22.webp",
   "drawn": true
  },
+ "term.23": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.24": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.24.webp",
   "drawn": true
@@ -206,6 +226,10 @@
  "term.26": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.26.webp",
   "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.27.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.28": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.28.webp",
@@ -231,6 +255,10 @@
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.33.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.34": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.35": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.35.webp",
   "drawn": true
@@ -243,6 +271,10 @@
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.37.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.38": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.38.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.39": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.39.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -250,6 +282,10 @@
  "term.4": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.4.webp",
   "drawn": true
+ },
+ "term.40": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.41": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/term.41.webp",

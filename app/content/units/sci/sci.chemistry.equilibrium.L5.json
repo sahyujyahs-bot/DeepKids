@@ -4102,7 +4102,11 @@
      "items": [
       {
        "f": "More of a starting substance is poured in.",
-       "b": "More product. The forward direction has more to work with, so it speeds up until the rates match again."
+       "b": "More product. The forward direction has more to work with, so it speeds up until the rates match again.",
+       "img": {
+        "src": "media/cards/equilibrium-L5-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The product is taken out as fast as it forms.",
@@ -4110,7 +4114,11 @@
       },
       {
        "f": "A catalyst is dropped in.",
-       "b": "No change. Both directions get faster by the same amount, so the settling point stays put."
+       "b": "No change. Both directions get faster by the same amount, so the settling point stays put.",
+       "img": {
+        "src": "media/cards/equilibrium-L5-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The mixture is warmed, and the forward direction gives out heat.",

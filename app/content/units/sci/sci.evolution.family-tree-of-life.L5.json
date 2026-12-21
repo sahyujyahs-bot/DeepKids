@@ -528,7 +528,11 @@
       },
       {
        "f": "A street dog",
-       "b": "About 89 million years ago. Cats, cows, bats and whales share this date, because they are all on the dog's side of that fork."
+       "b": "About 89 million years ago. Cats, cows, bats and whales share this date, because they are all on the dog's side of that fork.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An elephant",
@@ -540,11 +544,19 @@
       },
       {
        "f": "A kangaroo",
-       "b": "About 159 million years ago. Kangaroos are marsupials, who carry their young in a pouch."
+       "b": "About 159 million years ago. Kangaroos are marsupials, who carry their young in a pouch.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A platypus, a mammal who lays eggs",
-       "b": "About 181 million years ago."
+       "b": "About 181 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A house crow",
@@ -564,7 +576,11 @@
       },
       {
        "f": "A rohu fish",
-       "b": "About 435 million years ago."
+       "b": "About 435 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A shark",
@@ -592,7 +608,11 @@
       },
       {
        "f": "A honeybee",
-       "b": "About 720 million years ago. Earthworms and snails share this date. The range is about 650 to 800."
+       "b": "About 720 million years ago. Earthworms and snails share this date. The range is about 650 to 800.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A sea sponge",
@@ -726,7 +746,11 @@
      "items": [
       {
        "f": "Humans descended from chimpanzees.",
-       "b": "FALSE. Both descended from an ancestor who was neither, about 6.5 million years ago."
+       "b": "FALSE. Both descended from an ancestor who was neither, about 6.5 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g2-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A gorilla is a closer relative of a chimpanzee than of a human.",
@@ -786,7 +810,11 @@
       },
       {
        "f": "The date on a fork is exact.",
-       "b": "FALSE. Each date is the middle of a range. For 6.5, studies give about 6.2 to 6.7."
+       "b": "FALSE. Each date is the middle of a range. For 6.5, studies give about 6.2 to 6.7.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g2-1-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

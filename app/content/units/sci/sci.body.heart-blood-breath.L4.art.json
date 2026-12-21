@@ -51,6 +51,10 @@
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a3.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/flow.a4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a5": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a5.webp",
   "drawn": true
@@ -230,6 +234,26 @@
  "setup.p1.2": {
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.body.heart-blood-breath.L4/summary.webp",

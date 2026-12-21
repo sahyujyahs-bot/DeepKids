@@ -416,7 +416,11 @@
       },
       {
        "f": "Dry your hair after a bath",
-       "b": "Cloth: a towel soaks up water."
+       "b": "Cloth: a towel soaks up water.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Write a list for the shop",
@@ -428,11 +432,19 @@
       },
       {
        "f": "Cover a scooter seat in the rain",
-       "b": "Plastic: rain runs off it."
+       "b": "Plastic: rain runs off it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Make a hand puppet",
-       "b": "Cloth: it is soft and flexible, so your fingers can move it."
+       "b": "Cloth: it is soft and flexible, so your fingers can move it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wrap a gift",

@@ -3489,7 +3489,11 @@
       },
       {
        "f": "Your cells joining food with oxygen",
-       "b": "Gives out heat. A chemical reaction. This keeps you near 37 degrees Celsius."
+       "b": "Gives out heat. A chemical reaction. This keeps you near 37 degrees Celsius.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Thermite mix that railway workers light to join rails",
@@ -3533,11 +3537,19 @@
       },
       {
        "f": "Ice melting in your palm",
-       "b": "Takes in heat from your skin. A physical change."
+       "b": "Takes in heat from your skin. A physical change.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sweat drying on your skin",
-       "b": "Takes in heat from your skin. A physical change called evaporation."
+       "b": "Takes in heat from your skin. A physical change called evaporation.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A leaf making sugar from carbon dioxide and water",
@@ -3545,11 +3557,19 @@
       },
       {
        "f": "Baking soda breaking down in a hot oven",
-       "b": "Takes in heat from the oven. A chemical reaction. It stops when the heat stops."
+       "b": "Takes in heat from the oven. A chemical reaction. It stops when the heat stops.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "An instant cold pack when you squeeze it",
-       "b": "Takes in heat. Most books call dissolving a physical change, though some chemists see it as halfway to a reaction."
+       "b": "Takes in heat. Most books call dissolving a physical change, though some chemists see it as halfway to a reaction.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water seeping through a clay matka and drying on the outside",
@@ -3569,7 +3589,11 @@
       },
       {
        "f": "Baking soda and citric acid stirred into water",
-       "b": "Takes in heat. A chemical reaction. The water should get colder."
+       "b": "Takes in heat. A chemical reaction. The water should get colder.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Wet clothes drying on a line",

@@ -83,12 +83,60 @@
   "src": "media/img/sci.genetics.mutations.L5/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.genetics.mutations.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.genetics.mutations.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.genetics.mutations.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.genetics.mutations.L5/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.genetics.mutations.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.genetics.mutations.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.genetics.mutations.L5/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "roots.0": {
   "src": "media/img/sci.genetics.mutations.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.genetics.mutations.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.genetics.mutations.L5/story.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {
@@ -142,6 +190,10 @@
  "term.18": {
   "src": "media/img/sci.genetics.mutations.L5/term.18.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.genetics.mutations.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.genetics.mutations.L5/term.2.webp",

@@ -340,7 +340,11 @@
       },
       {
        "f": "A hornbill on a beach with no trees",
-       "b": "A hornbill eats forest fruit and nests in a hole in a tall tree. Rescue: the forest."
+       "b": "A hornbill eats forest fruit and nests in a hole in a tall tree. Rescue: the forest.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A ghost crab in the middle of a forest",
@@ -364,7 +368,11 @@
       },
       {
        "f": "A lion-tailed macaque in the desert",
-       "b": "This monkey lives high in the trees of the Western Ghats and eats forest fruit. Rescue: the forest."
+       "b": "This monkey lives high in the trees of the Western Ghats and eats forest fruit. Rescue: the forest.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A coconut palm in a thick, dark forest",

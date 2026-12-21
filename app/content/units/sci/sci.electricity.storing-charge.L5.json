@@ -1160,7 +1160,8 @@
      "parent": "The test shows what changes the time and what does not. It cannot show what charge is, or how much energy was held, without a meter. Science has no final answer to what charge is.",
      "think": "Nothing was added to the capacitor, and yet it lit a lamp. Where was the energy?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Borrowed Glow Test: what does a capacitor hold, and for how long?\": capacitor, red LED, resistor, pencil cells in a holder, crocodile clip wires, stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1262,7 +1263,8 @@
      "adult": false,
      "think": "Do you think a capacitor with twice the charge gives twice the flash, or more?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slow in, fast out: a rubber band and a paper ball\": thick rubber band, two books, small ball of paper, ruler, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1353,7 +1355,8 @@
      "adult": false,
      "think": "If a capacitor is two conductors with an insulator between, where is the second conductor on a touchscreen?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What does a touchscreen feel? A test with everyday things\": phone, pencil, plastic pen, steel spoon, dry cloth, glove, piece of foil, slice of cucumber, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1448,7 +1451,8 @@
      "adult": false,
      "think": "If nothing is added, why do we say a capacitor stores charge?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Move, don't add: twenty beads and two trays\": beads, two plates, sheet of paper with a line, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1573,7 +1577,8 @@
      "parent": "Joined side by side, capacitors add their capacitance, so the glow should grow about in step with the number. The test cannot tell us how the pattern would hold for much larger capacitors or other LEDs.",
      "think": "Would the glow last for ever if you used enough capacitors?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Glow time against size: a graph from one to four capacitors\": capacitors, red LED, resistor, pencil cells in a holder, crocodile clip wires, graph paper, ruler, pencil, stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1692,7 +1697,8 @@
     "Use a lower resistor with a short charge to make a bright blink, then charge again and repeat to make a flashing signal.",
     "Use a capacitor with a switch to make a hand-held flash that you charge by hand and release on a push."
    ],
-   "your_turn": "Design your own light that suits a job you choose, such as a night signal or a quick flash for a photograph. Which resistor and how many capacitors would you use? What would you give up? Could anything give both?"
+   "your_turn": "Design your own light that suits a job you choose, such as a night signal or a quick flash for a photograph. Which resistor and how many capacitors would you use? What would you give up? Could anything give both?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A bright blink or a long glow: spend the same charge two ways\": two capacitors, red LED, resistors, pencil cells in a holder, crocodile clip wires, stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

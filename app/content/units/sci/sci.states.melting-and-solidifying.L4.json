@@ -1347,11 +1347,19 @@
       },
       {
        "f": "Oxygen, the part of air we breathe in",
-       "b": "Minus 219"
+       "b": "Minus 219",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Nitrogen, most of the air",
-       "b": "Minus 210"
+       "b": "Minus 210",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The alcohol in hand sanitiser",
@@ -1395,7 +1403,11 @@
       },
       {
        "f": "Gallium, a metal",
-       "b": "About 30. It melts in a warm hand."
+       "b": "About 30. It melts in a warm hand.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ghee",
@@ -1423,7 +1435,11 @@
       },
       {
        "f": "Tin, used to join wires",
-       "b": "232"
+       "b": "232",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lead, the metal in car batteries",
@@ -1467,7 +1483,11 @@
       },
       {
        "f": "Silver",
-       "b": "962"
+       "b": "962",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Gold",

@@ -453,11 +453,19 @@
      "items": [
       {
        "f": "2 pm in May, sunny, in Chennai",
-       "b": "Towards the land. The land is hotter than the sea, so its air rises and cool sea air slides in."
+       "b": "Towards the land. The land is hotter than the sea, so its air rises and cool sea air slides in.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "3 am in May, in Chennai",
-       "b": "Towards the sea. At night the land has cooled more than the sea, so the warmer sea air rises and land air slides out."
+       "b": "Towards the sea. At night the land has cooled more than the sea, so the warmer sea air rises and land air slides out.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Noon in Kochi, the sand is too hot to walk on",
@@ -465,7 +473,11 @@
       },
       {
        "f": "Just before dawn in Puri",
-       "b": "Towards the sea. The land has cooled all night and the sea is the warmer one now."
+       "b": "Towards the sea. The land has cooled all night and the sea is the warmer one now.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Afternoon in Visakhapatnam, the terrace floor is burning hot",
@@ -473,11 +485,19 @@
       },
       {
        "f": "Midnight on the beach in Goa",
-       "b": "Towards the sea. The land has cooled faster than the sea."
+       "b": "Towards the sea. The land has cooled faster than the sea.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cloudy, cool afternoon on the coast",
-       "b": "The middle: hardly any wind. Clouds keep the Sun off the land, so the land and sea stay almost equally warm."
+       "b": "The middle: hardly any wind. Clouds keep the Sun off the land, so the land and sea stay almost equally warm.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Early morning: a fisher sails a kattumaram out to sea",
@@ -485,7 +505,11 @@
       },
       {
        "f": "Afternoon: the fisher sails home",
-       "b": "Towards the land. The land is warmer by now, so the sea breeze carries the boat home."
+       "b": "Towards the land. The land is warmer by now, so the sea breeze carries the boat home.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "4 pm in April at Juhu beach in Mumbai, the sand is very hot",
@@ -493,11 +517,19 @@
       },
       {
        "f": "2 am at Digha beach in West Bengal",
-       "b": "Towards the sea. At night the land is cooler than the sea, so a land breeze blows."
+       "b": "Towards the sea. At night the land is cooler than the sea, so a land breeze blows.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mid-afternoon at Kovalam, a hot sunny day",
-       "b": "Towards the land. The Sun has warmed the land more than the sea."
+       "b": "Towards the land. The Sun has warmed the land more than the sea.",
+       "img": {
+        "src": "media/cards/wind-and-air-L3-g1-2-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A hot afternoon at Mamallapuram, the rocks and sand are baking",

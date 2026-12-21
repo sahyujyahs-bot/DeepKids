@@ -2459,7 +2459,11 @@
       },
       {
        "f": "Pressing a clean cloth on a small cut",
-       "b": "WITH A GROWN-UP BESIDE ME. Tell a grown-up first. They help with the washing and the plaster."
+       "b": "WITH A GROWN-UP BESIDE ME. Tell a grown-up first. They help with the washing and the plaster.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Lifting the lid of a pot of boiling dal",

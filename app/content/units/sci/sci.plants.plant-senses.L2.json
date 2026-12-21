@@ -1133,23 +1133,43 @@
      "items": [
       {
        "f": "The window is on your left.",
-       "b": "Lean slowly to the left, counting to five."
+       "b": "Lean slowly to the left, counting to five.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The window is on your right.",
-       "b": "Lean slowly to the right, counting to five."
+       "b": "Lean slowly to the right, counting to five.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Someone turned your pot round.",
-       "b": "Slowly turn back to face the window."
+       "b": "Slowly turn back to face the window.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You are lying on your side.",
-       "b": "Your feet are your roots. Slowly curve them round to point at the floor."
+       "b": "Your feet are your roots. Slowly curve them round to point at the floor.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A finger touches your leaf.",
-       "b": "Touch-me-not: fold your arms in fast!"
+       "b": "Touch-me-not: fold your arms in fast!",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Night time.",

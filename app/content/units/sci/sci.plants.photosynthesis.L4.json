@@ -850,7 +850,11 @@
       },
       {
        "f": "You, running across the school ground.",
-       "b": "Respiration only. Your cells are breaking down sugar with oxygen. Humans have no chloroplasts."
+       "b": "Respiration only. Your cells are breaking down sugar with oxygen. Humans have no chloroplasts.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A fish in a pond at midnight.",
@@ -890,7 +894,11 @@
       },
       {
        "f": "A baby sleeping at night.",
-       "b": "Respiration only. All her cells are using oxygen to release energy."
+       "b": "Respiration only. All her cells are using oxygen to release energy.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The green stem of a cactus in bright sun.",
@@ -966,7 +974,11 @@
       },
       {
        "f": "A banana plant at midnight.",
-       "b": "Respiration only. The banana plant has no light, and uses the sugar they made during the day."
+       "b": "Respiration only. The banana plant has no light, and uses the sugar they made during the day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

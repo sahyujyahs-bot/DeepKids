@@ -15,6 +15,10 @@
   "src": "media/img/sci.health.feelings-and-wellbeing.L3/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L3/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.health.feelings-and-wellbeing.L3/expl.6.webp",
   "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
@@ -174,6 +178,18 @@
  "setup.p1.1": {
   "src": "media/img/sci.health.feelings-and-wellbeing.L3/setup.p1.1.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.health.feelings-and-wellbeing.L3/summary.webp",

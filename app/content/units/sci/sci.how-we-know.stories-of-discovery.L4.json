@@ -701,7 +701,11 @@
       },
       {
        "f": "Black ink is made of many colours.",
-       "b": "Check: put a dot of washable black felt-tip ink near the end of a strip of tissue. Dip the end in a little water. Many black inks spread out into bands of colour."
+       "b": "Check: put a dot of washable black felt-tip ink near the end of a strip of tissue. Dip the end in a little water. Many black inks spread out into bands of colour.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A shadow is shortest around midday.",
@@ -721,11 +725,19 @@
       },
       {
        "f": "Sound travels through a table.",
-       "b": "Check: put your ear on a wooden table while a friend taps the far end lightly. Then lift your head and listen to the same tap. It sounds louder through the table."
+       "b": "Check: put your ear on a wooden table while a friend taps the far end lightly. Then lift your head and listen to the same tap. It sounds louder through the table.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Newspaper pictures are made of tiny dots.",
-       "b": "Check: look at a picture through a water-drop lens or a magnifying glass. You see rows of dots."
+       "b": "Check: look at a picture through a water-drop lens or a magnifying glass. You see rows of dots.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A paper towel pulls water up.",
@@ -765,7 +777,11 @@
       },
       {
        "f": "Your two eyes see slightly different pictures.",
-       "b": "Check: hold a finger in front of your nose and look at the far wall. Close one eye, then the other. The finger seems to jump from side to side."
+       "b": "Check: hold a finger in front of your nose and look at the far wall. Close one eye, then the other. The finger seems to jump from side to side.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A thick book and a thin book dropped together land together.",

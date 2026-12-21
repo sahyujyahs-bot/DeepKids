@@ -63,6 +63,14 @@
   "src": "media/img/sci.community.neighbourhood-and-help.L2/flow.a4.webp",
   "drawn": true
  },
+ "flow.a6": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/flow.a6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.a7": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/flow.a7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a8": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/flow.a8.webp",
   "drawn": true
@@ -99,9 +107,21 @@
   "src": "media/img/sci.community.neighbourhood-and-help.L2/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e1.2.webp",
   "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.e2.1": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e2.1.webp",

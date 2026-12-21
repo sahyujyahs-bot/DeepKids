@@ -788,7 +788,11 @@
       },
       {
        "f": "SPEND: Lunch for the school for a week.",
-       "b": "Costs 5 coins from the pot."
+       "b": "Costs 5 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SPEND: New street lights.",
@@ -800,7 +804,11 @@
       },
       {
        "f": "SPEND: A nurse for the health centre.",
-       "b": "Costs 6 coins from the pot."
+       "b": "Costs 6 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SPEND: Clean the lake.",

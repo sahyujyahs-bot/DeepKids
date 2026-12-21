@@ -19,6 +19,10 @@
   "src": "media/img/sci.microorganisms.parasites.L5/expl.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.13": {
+  "src": "media/img/sci.microorganisms.parasites.L5/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.14": {
   "src": "media/img/sci.microorganisms.parasites.L5/expl.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -119,6 +123,14 @@
   "src": "media/img/sci.microorganisms.parasites.L5/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.microorganisms.parasites.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.microorganisms.parasites.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.microorganisms.parasites.L5/setup.e2.0.webp",
   "drawn": true
@@ -127,9 +139,21 @@
   "src": "media/img/sci.microorganisms.parasites.L5/setup.e2.1.webp",
   "drawn": true
  },
+ "setup.e2.2": {
+  "src": "media/img/sci.microorganisms.parasites.L5/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.3": {
   "src": "media/img/sci.microorganisms.parasites.L5/setup.e2.3.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.microorganisms.parasites.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.microorganisms.parasites.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.microorganisms.parasites.L5/summary.webp",
@@ -169,6 +193,10 @@
  },
  "term.16": {
   "src": "media/img/sci.microorganisms.parasites.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.17": {
+  "src": "media/img/sci.microorganisms.parasites.L5/term.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.18": {

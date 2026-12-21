@@ -648,11 +648,19 @@
       },
       {
        "f": "You used rice flour alone. Hold becomes 1.",
-       "b": "Rice flour forms no gluten, so the gas escapes."
+       "b": "Rice flour forms no gluten, so the gas escapes.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The kitchen is cold. Take 2 from Gas.",
-       "b": "Yeast work slowly in the cold and make less gas."
+       "b": "Yeast work slowly in the cold and make less gas.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You mixed the yeast with warm water. Add 2 to Gas.",

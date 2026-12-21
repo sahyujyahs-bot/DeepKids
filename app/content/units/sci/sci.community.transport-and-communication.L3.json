@@ -693,11 +693,19 @@
       },
       {
        "f": "Red-bordered triangle with two children",
-       "b": "School ahead. Slow down and watch for children."
+       "b": "School ahead. Slow down and watch for children.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with a walking person",
-       "b": "Pedestrian crossing ahead. Slow down for people crossing."
+       "b": "Pedestrian crossing ahead. Slow down for people crossing.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with a bump",
@@ -765,7 +773,11 @@
       },
       {
        "f": "Blue rectangle with a walking person",
-       "b": "Pedestrian crossing here. People on foot may cross, and vehicles must stop for them."
+       "b": "Pedestrian crossing here. People on foot may cross, and vehicles must stop for them.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

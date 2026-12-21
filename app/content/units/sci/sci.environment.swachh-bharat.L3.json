@@ -1115,7 +1115,11 @@
       },
       {
        "f": "used tea leaves",
-       "b": "Wet bin. Next stop: compost. Tea leaves feed soil and plants."
+       "b": "Wet bin. Next stop: compost. Tea leaves feed soil and plants.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "a wilted marigold garland",
@@ -1167,7 +1171,11 @@
       },
       {
        "f": "vegetable cuttings",
-       "b": "Wet bin. Next stop: compost or a gas plant. Cut small, they rot faster."
+       "b": "Wet bin. Next stop: compost or a gas plant. Cut small, they rot faster.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "a clean plastic bottle with its cap",
@@ -1235,7 +1243,11 @@
       },
       {
        "f": "a broken plastic toy",
-       "b": "Dry bin. Next stop: a waste picker, who may find a buyer for the plastic."
+       "b": "Dry bin. Next stop: a waste picker, who may find a buyer for the plastic.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "a worn-out chappal",
@@ -1263,7 +1275,11 @@
       },
       {
        "f": "a clean steel spoon with a bent handle",
-       "b": "Dry bin. Next stop: a metal dealer who melts it."
+       "b": "Dry bin. Next stop: a metal dealer who melts it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "an old rubber band",
@@ -1307,15 +1323,27 @@
       },
       {
        "f": "a used sanitary pad, wrapped",
-       "b": "Harmful bin. Next stop: a sealed bag in the city's special van. Wrapping protects the worker who sorts it."
+       "b": "Harmful bin. Next stop: a sealed bag in the city's special van. Wrapping protects the worker who sorts it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-28.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "a used nappy, wrapped",
-       "b": "Harmful bin. Next stop: a sealed bag in the city's special van. Faeces inside carries germs."
+       "b": "Harmful bin. Next stop: a sealed bag in the city's special van. Faeces inside carries germs.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-29.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "a used razor blade, wrapped and marked",
-       "b": "Harmful bin. Next stop: a sealed bag in the city's special van. A grown-up wraps it so that no hand is cut."
+       "b": "Harmful bin. Next stop: a sealed bag in the city's special van. A grown-up wraps it so that no hand is cut.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-30.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Argue card: a curd cup with curd still in it",
@@ -1323,7 +1351,11 @@
       },
       {
        "f": "Argue card: a paper plate soaked with sambar",
-       "b": "Both answers can be defended. A paper plate is dry waste. Once it is soaked it cannot be recycled and it rots, so many towns want it in wet waste. Scrape the food off first."
+       "b": "Both answers can be defended. A paper plate is dry waste. Once it is soaked it cannot be recycled and it rots, so many towns want it in wet waste. Scrape the food off first.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-32.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Argue card: a coconut shell",

@@ -709,7 +709,11 @@
       },
       {
        "f": "A grown-up human loses a hand.",
-       "b": "3. SCAR. The wound closes with a scar, and no new hand grows."
+       "b": "3. SCAR. The wound closes with a scar, and no new hand grows.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A four-year-old child loses the very tip of a finger. The base of the nail is still there.",
@@ -737,7 +741,11 @@
       },
       {
        "f": "A surgeon removes half of a person's liver.",
-       "b": "2. HALF REGROWS. The part that is left grows back to the full weight in weeks, but not to the old shape."
+       "b": "2. HALF REGROWS. The part that is left grows back to the full weight in weeks, but not to the old shape.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A zebrafish loses the end of a fin.",

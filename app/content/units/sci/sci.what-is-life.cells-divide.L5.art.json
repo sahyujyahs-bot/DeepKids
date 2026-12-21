@@ -23,6 +23,10 @@
   "src": "media/img/sci.what-is-life.cells-divide.L5/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/expl.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.7": {
   "src": "media/img/sci.what-is-life.cells-divide.L5/expl.7.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -30,6 +34,10 @@
  "expl.8": {
   "src": "media/img/sci.what-is-life.cells-divide.L5/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
   "src": "media/img/sci.what-is-life.cells-divide.L5/flow.a1.webp",
@@ -79,9 +87,41 @@
   "src": "media/img/sci.what-is-life.cells-divide.L5/setup.e1.1.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e2.2": {
   "src": "media/img/sci.what-is-life.cells-divide.L5/setup.e2.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.6": {
+  "src": "media/img/sci.what-is-life.cells-divide.L5/story.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.what-is-life.cells-divide.L5/summary.webp",

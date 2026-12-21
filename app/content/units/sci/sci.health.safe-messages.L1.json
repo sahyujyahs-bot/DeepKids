@@ -750,7 +750,11 @@
       },
       {
        "f": "This is our secret. Do not tell anyone.",
-       "b": "Stop, breathe, tell. A message that asks you to keep a secret is always told."
+       "b": "Stop, breathe, tell. A message that asks you to keep a secret is always told.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Tell me your address and I will send you a gift.",
@@ -782,7 +786,11 @@
       },
       {
        "f": "Nobody likes you.",
-       "b": "Stop, breathe, tell. It is unkind. It tells you about the writer's mood and not about you."
+       "b": "Stop, breathe, tell. It is unkind. It tells you about the writer's mood and not about you.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dinner is ready!",
@@ -794,11 +802,19 @@
       },
       {
        "f": "Your grown-up sent me to fetch you.",
-       "b": "Stop, breathe, tell. Anyone can say this. A trusted grown-up checks first."
+       "b": "Stop, breathe, tell. Anyone can say this. A trusted grown-up checks first.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Delete this after you read it.",
-       "b": "Stop, breathe, tell. It asks you to hide the message, so you show it to a trusted grown-up."
+       "b": "Stop, breathe, tell. It asks you to hide the message, so you show it to a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

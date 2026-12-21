@@ -1388,7 +1388,11 @@
       },
       {
        "f": "Dark matter is not made of atoms.",
-       "b": "Box: Best explanation so far. Searches and the old light both limit the amount of atom matter. Most scientists accept this, and it is not proven."
+       "b": "Box: Best explanation so far. Searches and the old light both limit the amount of atom matter. Most scientists accept this, and it is not proven.",
+       "img": {
+        "src": "media/cards/dark-matter-and-energy-L5-g1-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Bullet Cluster shows that dark matter is a real substance.",
@@ -1408,7 +1412,11 @@
       },
       {
        "f": "What dark energy is.",
-       "b": "Box: Nobody knows. 'Dark energy' is the name of the unknown cause."
+       "b": "Box: Nobody knows. 'Dark energy' is the name of the unknown cause.",
+       "img": {
+        "src": "media/cards/dark-matter-and-energy-L5-g1-1-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Whether dark energy gets stronger or weaker over time.",
@@ -1428,7 +1436,11 @@
       },
       {
        "f": "How the universe will end.",
-       "b": "Box: Nobody knows. It depends on what dark energy is, and nobody knows that."
+       "b": "Box: Nobody knows. It depends on what dark energy is, and nobody knows that.",
+       "img": {
+        "src": "media/cards/dark-matter-and-energy-L5-g1-1-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Whether there is more than one kind of dark matter.",

@@ -357,51 +357,99 @@
      "items": [
       {
        "f": "Kochi, Kerala, in July",
-       "b": "Monsoon. Heavy rain most days. Pack an umbrella, a raincoat and chappals that can get wet."
+       "b": "Monsoon. Heavy rain most days. Pack an umbrella, a raincoat and chappals that can get wet.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Leh, Ladakh, in January",
-       "b": "Winter. Freezing cold, with snow on the mountains. Pack a thick jacket, a woollen cap, gloves and warm socks."
+       "b": "Winter. Freezing cold, with snow on the mountains. Pack a thick jacket, a woollen cap, gloves and warm socks.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chennai, Tamil Nadu, in November",
-       "b": "Rainy. The northeast monsoon brings heavy rain. Pack an umbrella."
+       "b": "Rainy. The northeast monsoon brings heavy rain. Pack an umbrella.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Chennai, Tamil Nadu, in May",
-       "b": "Summer. Very hot and sticky. Pack loose cotton clothes, a cap and a water bottle."
+       "b": "Summer. Very hot and sticky. Pack loose cotton clothes, a cap and a water bottle.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Jaipur, Rajasthan, in May",
-       "b": "Summer. Very hot and dry. Pack a cap, loose cotton clothes and a big water bottle."
+       "b": "Summer. Very hot and dry. Pack a cap, loose cotton clothes and a big water bottle.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mumbai, Maharashtra, in August",
-       "b": "Monsoon. Heavy rain, and the streets can flood. Pack an umbrella and a raincoat."
+       "b": "Monsoon. Heavy rain, and the streets can flood. Pack an umbrella and a raincoat.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Delhi in January",
-       "b": "Winter. Cold, foggy mornings. Pack a sweater, a shawl and socks."
+       "b": "Winter. Cold, foggy mornings. Pack a sweater, a shawl and socks.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Shillong, Meghalaya, in July",
-       "b": "Monsoon. Very wet and cool. Pack a raincoat and a light sweater."
+       "b": "Monsoon. Very wet and cool. Pack a raincoat and a light sweater.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kolkata, West Bengal, in April",
-       "b": "Summer. Hot and humid, with sudden evening storms. Pack cotton clothes and an umbrella."
+       "b": "Summer. Hot and humid, with sudden evening storms. Pack cotton clothes and an umbrella.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bengaluru, Karnataka, in December",
-       "b": "Winter. Cool mornings and nights, pleasant days. Pack a light sweater."
+       "b": "Winter. Cool mornings and nights, pleasant days. Pack a light sweater.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Hyderabad, Telangana, in May",
-       "b": "Summer. Very hot and dry. Pack a cap, cotton clothes and a water bottle."
+       "b": "Summer. Very hot and dry. Pack a cap, cotton clothes and a water bottle.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Guwahati, Assam, in April, for Rongali Bihu",
-       "b": "Summer is starting. Warm, with the first showers. Pack cotton clothes and a small umbrella."
+       "b": "Summer is starting. Warm, with the first showers. Pack cotton clothes and a small umbrella.",
+       "img": {
+        "src": "media/cards/seasons-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

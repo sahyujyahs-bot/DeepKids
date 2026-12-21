@@ -393,7 +393,11 @@
       },
       {
        "f": "🧒 You",
-       "b": "2 legs, 2 arms and hair. A human mother feeds her baby milk."
+       "b": "2 legs, 2 arms and hair. A human mother feeds her baby milk.",
+       "img": {
+        "src": "media/cards/sorting-living-things-L1-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -403,11 +407,19 @@
      "items": [
       {
        "f": "YES ✔",
-       "b": "Put the cards that fit the rule here."
+       "b": "Put the cards that fit the rule here.",
+       "img": {
+        "src": "media/cards/sorting-living-things-L1-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "NO ✘",
-       "b": "Put the cards that do not fit the rule here."
+       "b": "Put the cards that do not fit the rule here.",
+       "img": {
+        "src": "media/cards/sorting-living-things-L1-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

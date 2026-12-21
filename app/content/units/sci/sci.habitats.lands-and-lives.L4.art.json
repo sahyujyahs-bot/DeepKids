@@ -127,6 +127,10 @@
   "src": "media/img/sci.habitats.lands-and-lives.L4/flow.e1.webp",
   "drawn": true
  },
+ "flow.p1": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/flow.p1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "intro": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -139,6 +143,10 @@
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.2.webp",
   "drawn": true
@@ -146,6 +154,18 @@
  "setup.e1.3": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/setup.e1.3.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/summary.webp",
@@ -234,6 +254,10 @@
  "term.27": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.27.webp",
   "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.29": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/term.29.webp",

@@ -2543,7 +2543,11 @@
       },
       {
        "f": "Red oil floating on a rasam",
-       "b": "Carotenoid. The red of the chilli dissolved into the oil."
+       "b": "Carotenoid. The red of the chilli dissolved into the oil.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Purple brinjal skin",
@@ -2774,7 +2778,11 @@
       },
       {
        "f": "Blue pea flower with a place to land",
-       "b": "Bees. Blue and yellow with a platform usually suit bees."
+       "b": "Bees. Blue and yellow with a platform usually suit bees.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Jasmine that begins to smell in the evening",

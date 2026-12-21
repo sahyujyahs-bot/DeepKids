@@ -1480,7 +1480,11 @@
       },
       {
        "f": "Tamarind pulp",
-       "b": "The sour taste dissolves. The stringy bits do not, and they sink."
+       "b": "The sour taste dissolves. The stringy bits do not, and they sink.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Food colour",
@@ -1594,7 +1598,11 @@
      "items": [
       {
        "f": "Name one kitchen thing that is soluble.",
-       "b": "Salt, sugar, jaggery or instant coffee are all soluble."
+       "b": "Salt, sugar, jaggery or instant coffee are all soluble.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Name one kitchen thing that makes water cloudy and then settles.",

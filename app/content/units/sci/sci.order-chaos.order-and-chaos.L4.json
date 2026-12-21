@@ -1896,7 +1896,11 @@
       },
       {
        "f": "A leaf falls from a high branch.",
-       "b": "Dome. The slightest puff of air changes where the leaf lands."
+       "b": "Dome. The slightest puff of air changes where the leaf lands.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A carrom coin is struck a hair's width off centre.",
@@ -1908,7 +1912,11 @@
       },
       {
        "f": "Tomorrow's weather and weather a month away.",
-       "b": "Both. Tomorrow is a bowl, because we can forecast it well. A month away is a dome, because small errors have grown."
+       "b": "Both. Tomorrow is a bowl, because we can forecast it well. A month away is a dome, because small errors have grown.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The path of a cyclone over the Bay of Bengal.",
@@ -1916,11 +1924,19 @@
       },
       {
        "f": "A crowd leaving a cinema hall.",
-       "b": "Both. The crowd reaches the exits in a way we can predict, and nobody can predict the path of one person."
+       "b": "Both. The crowd reaches the exits in a way we can predict, and nobody can predict the path of one person.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L4-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The positions of the planets.",
-       "b": "Both. They can be worked out for thousands of years, and over a very long time small differences grow."
+       "b": "Both. They can be worked out for thousands of years, and over a very long time small differences grow.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L4-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A flock of starlings turns when a falcon appears.",

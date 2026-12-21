@@ -1283,7 +1283,8 @@
      "parent": "A good answer names the third law: the balloon pushes the air backward and the air pushes the balloon forward. The test cannot tell how the balloon would move without a thread."
     }
    ],
-   "safety": "Check first that nobody at home has a latex allergy, and use a non-latex balloon if they do. A burst balloon and small coins are choking risks, so an adult picks up every piece at once and keeps them from children under 8. Keep your face away from the nozzle when you let go, walk round the track and not through it, and never aim a balloon at anyone."
+   "safety": "Check first that nobody at home has a latex allergy, and use a non-latex balloon if they do. A burst balloon and small coins are choking risks, so an adult picks up every piece at once and keeps them from children under 8. Keep your face away from the nozzle when you let go, walk round the track and not through it, and never aim a balloon at anyone.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon Track: does a balloon move because the air pushes back?\": two balloons, thread, drinking straw, paper tape, clothes peg, tissue paper strip, coins, string, ruler, tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1396,7 +1397,8 @@
      "parent": "The ratio of distances is about the inverse of the ratio of masses."
     }
    ],
-   "safety": "Use thin bands, stretched no more than double their relaxed length. Keep faces away and pick up any burst band at once. Check for a latex allergy first. Keep coins and clay away from children under 5."
+   "safety": "Use thin bands, stretched no more than double their relaxed length. Keep faces away and pick up any burst band at once. Check for a latex allergy first. Keep coins and clay away from children under 5.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Two cars, one band: equal pull, unequal change\": toy cars, clay ball, rubber bands, paper tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1474,7 +1476,8 @@
      "adult": false,
      "think": "What would the pair be for the Earth pulling a falling apple?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Say both sentences: name the pair\": paper, pencil, book, cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1558,7 +1561,8 @@
      "adult": false,
      "think": "How does a squid move through water? Does she use the same idea?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A toy boat and a paddle: push the water back\": tub of water, plastic tray, card paddle, spoon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1635,7 +1639,8 @@
      "parent": "The answer is about 8.2 metres per second each second at the very start. It grows as fuel is used up and the mass falls.",
      "think": "Where does the gas push, and what does it push on?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Can this rocket leave the ground? Thrust and weight on paper\": paper, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1715,7 +1720,8 @@
      "parent": "From the tray it looks like a push. From the table, no push is needed.",
      "think": "Both stories fit what happens. Which one needs a push?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A marble on a tray: the first law from two viewpoints\": marble, tray, stiff book, smooth table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1824,7 +1830,8 @@
      "parent": "Every push has a pair. The hard ones are the pulls of gravity, which pair with the pull of the thing on the Earth.",
      "think": "Is there a pair that is hard to find? Is there a force with no pair?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pairs in my day: a five-day diary\": notebook, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1941,7 +1948,8 @@
     "Make a paper tube to guide the air out straight.",
     "Tape the straw along the balloon's side, not under it."
    ],
-   "your_turn": "Design your own balloon rocket to go farthest with two coins. Draw it, test it three times and write the middle distance."
+   "your_turn": "Design your own balloon rocket to go farthest with two coins. Draw it, test it three times and write the middle distance.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Balloon track: the farthest ride with a load\": balloons, drinking straw, paper tape, thread, coins, tape measure, string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

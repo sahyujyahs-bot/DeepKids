@@ -1187,7 +1187,11 @@
       },
       {
        "f": "The summer monsoon reaches Kerala.",
-       "b": "June. The usual date is about 1 June."
+       "b": "June. The usual date is about 1 June.",
+       "img": {
+        "src": "media/cards/monsoon-and-oceans-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Purple frogs come up from underground for a few days to breed.",
@@ -1199,7 +1203,11 @@
       },
       {
        "f": "The summer monsoon reaches Mumbai.",
-       "b": "June. The usual date is about 10 June."
+       "b": "June. The usual date is about 10 June.",
+       "img": {
+        "src": "media/cards/monsoon-and-oceans-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Farmers on rain-fed land sow kharif crops after the first lasting rain.",
@@ -1207,7 +1215,11 @@
       },
       {
        "f": "The summer monsoon reaches Delhi.",
-       "b": "June. The usual date is about the end of June."
+       "b": "June. The usual date is about the end of June.",
+       "img": {
+        "src": "media/cards/monsoon-and-oceans-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Globe skimmer dragonflies arrive in great numbers on the monsoon winds.",
@@ -1231,7 +1243,11 @@
       },
       {
        "f": "The monsoon starts to leave northwest India.",
-       "b": "September. It leaves over about six weeks."
+       "b": "September. It leaves over about six weeks.",
+       "img": {
+        "src": "media/cards/monsoon-and-oceans-L4-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The wind turns round and begins to blow from the northeast.",

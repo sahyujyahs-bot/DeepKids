@@ -668,7 +668,11 @@
       },
       {
        "f": "Let's eat Paati!",
-       "b": "Without a comma, it sounds as if Paati is the food. With a comma, 'Let's eat, Paati!' means let us eat together. One comma changes the reading."
+       "b": "Without a comma, it sounds as if Paati is the food. With a comma, 'Let's eat, Paati!' means let us eat together. One comma changes the reading.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The chicken is ready to eat.",
@@ -680,7 +684,11 @@
       },
       {
        "f": "Visiting relatives can be tiring.",
-       "b": "Reading 1: Going to visit relatives is tiring. Reading 2: Relatives who come to visit us are tiring."
+       "b": "Reading 1: Going to visit relatives is tiring. Reading 2: Relatives who come to visit us are tiring.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Flying planes can be dangerous.",
@@ -692,7 +700,11 @@
       },
       {
        "f": "The old man the boat.",
-       "b": "Read 'the old' as 'old people' and 'man' as an action: to be the crew of a boat. Old people are the crew of the boat. Most readers first take 'the old man' as one person, and then the sentence stops making sense."
+       "b": "Read 'the old' as 'old people' and 'man' as an action: to be the crew of a boat. Old people are the crew of the boat. Most readers first take 'the old man' as one person, and then the sentence stops making sense.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Time flies like an arrow. Fruit flies like a banana.",
@@ -700,7 +712,11 @@
       },
       {
        "f": "Tara told Anitha that she was brilliant.",
-       "b": "'She' could be Tara or Anitha. The sentence does not say, so readers guess from what they expect."
+       "b": "'She' could be Tara or Anitha. The sentence does not say, so readers guess from what they expect.",
+       "img": {
+        "src": "media/cards/perception-L4-g2-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "We walked to the bank.",

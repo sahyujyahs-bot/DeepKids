@@ -3,6 +3,10 @@
   "src": "media/img/sci.body.how-we-breathe.L3/expl.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.10.webp",
   "drawn": true
@@ -23,6 +27,10 @@
   "src": "media/img/sci.body.how-we-breathe.L3/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.16": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -31,12 +39,24 @@
   "src": "media/img/sci.body.how-we-breathe.L3/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.18": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.19": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.20": {
   "src": "media/img/sci.body.how-we-breathe.L3/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.21": {
+  "src": "media/img/sci.body.how-we-breathe.L3/expl.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.3": {
@@ -83,9 +103,17 @@
   "src": "media/img/sci.body.how-we-breathe.L3/flow.a4.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.body.how-we-breathe.L3/flow.a5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.ch1": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.ch1.webp",
   "drawn": true
+ },
+ "flow.ch2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/flow.ch2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.e1": {
   "src": "media/img/sci.body.how-we-breathe.L3/flow.e1.webp",
@@ -119,6 +147,22 @@
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e3.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.0.webp",
   "drawn": true
@@ -127,12 +171,32 @@
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.1.webp",
   "drawn": true
  },
+ "setup.e3.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.e3.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.body.how-we-breathe.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.body.how-we-breathe.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.body.how-we-breathe.L3/summary.webp",
   "drawn": true
  },
  "term.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.body.how-we-breathe.L3/term.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
@@ -189,6 +253,14 @@
  },
  "term.22": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.22.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.23": {
+  "src": "media/img/sci.body.how-we-breathe.L3/term.23.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.24": {
+  "src": "media/img/sci.body.how-we-breathe.L3/term.24.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.25": {
@@ -259,6 +331,14 @@
   "src": "media/img/sci.body.how-we-breathe.L3/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.body.how-we-breathe.L3/term.40.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.41": {
+  "src": "media/img/sci.body.how-we-breathe.L3/term.41.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.42": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.42.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -290,6 +370,10 @@
  "term.49": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.49.webp",
   "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.body.how-we-breathe.L3/term.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.50": {
   "src": "media/img/sci.body.how-we-breathe.L3/term.50.webp",

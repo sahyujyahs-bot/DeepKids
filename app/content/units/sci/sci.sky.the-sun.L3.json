@@ -440,7 +440,11 @@
       },
       {
        "f": "A pinhole viewer made from card and foil",
-       "b": "SAFE. You look at the picture the pinhole makes, with your back to the Sun."
+       "b": "SAFE. You look at the picture the pinhole makes, with your back to the Sun.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Looking at the little round suns that a colander makes on white paper",
@@ -504,7 +508,11 @@
       },
       {
        "f": "Looking at the Sun for just one second",
-       "b": "NOT SAFE. Even one second can harm the retina."
+       "b": "NOT SAFE. Even one second can harm the retina.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Looking through an old X-ray film",

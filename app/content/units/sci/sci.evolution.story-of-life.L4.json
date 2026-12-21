@@ -1441,7 +1441,11 @@
       },
       {
        "f": "The first dinosaurs walk the Earth",
-       "b": "About 23 crore years ago."
+       "b": "About 23 crore years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The oldest clear flower fossils",
@@ -1469,7 +1473,11 @@
       },
       {
        "f": "Our own kind of human appears",
-       "b": "About 3 lakh years ago, which is 0.03 crore years."
+       "b": "About 3 lakh years ago, which is 0.03 crore years.",
+       "img": {
+        "src": "media/cards/story-of-life-L4-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "People begin to write, and written history starts",

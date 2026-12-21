@@ -1079,15 +1079,27 @@
       },
       {
        "f": "Your hands, after playing",
-       "b": "Lots. Thousands of microbes, even when your hands look clean."
+       "b": "Lots. Thousands of microbes, even when your hands look clean.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Inside your tummy",
-       "b": "Lots. More microbes live in your gut than anywhere else on your body."
+       "b": "Lots. More microbes live in your gut than anywhere else on your body.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A spoon of sea water",
-       "b": "Lots. One small spoon of sea water can hold millions of bacteria."
+       "b": "Lots. One small spoon of sea water can hold millions of bacteria.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Fresh idli batter, the next morning",
@@ -1107,7 +1119,11 @@
       },
       {
        "f": "The air in your room",
-       "b": "A few. Microbes float on tiny bits of dust."
+       "b": "A few. Microbes float on tiny bits of dust.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cloud high in the sky",
@@ -1281,7 +1297,11 @@
       },
       {
        "f": "Gut bacteria: help you digest food",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Root bacteria: live in lumps on moong and chana roots, and help the plant grow",
@@ -1297,11 +1317,19 @@
       },
       {
        "f": "Most skin microbes: live quietly on your skin",
-       "b": "Harmless, and some keep germs away"
+       "b": "Harmless, and some keep germs away",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cold virus: gives you a runny nose",
-       "b": "Germ"
+       "b": "Germ",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cholera bacteria: spread in dirty water and cause a bad tummy illness",

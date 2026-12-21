@@ -868,11 +868,19 @@
      "items": [
       {
        "f": "A quiet night. Only the sea shines.",
-       "b": "Only the sea torch is on. Crawl to the sea."
+       "b": "Only the sea torch is on. Crawl to the sea.",
+       "img": {
+        "src": "media/cards/born-knowing-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Moon is up over the sea.",
-       "b": "Only the sea torch is on, a little brighter. Crawl to the sea."
+       "b": "Only the sea torch is on, a little brighter. Crawl to the sea.",
+       "img": {
+        "src": "media/cards/born-knowing-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A shop behind the beach turns on its lights.",
@@ -880,7 +888,11 @@
       },
       {
        "f": "A street light comes on near the sand.",
-       "b": "Turn on the side torch, bright. Crawl to the brightest light you see."
+       "b": "Turn on the side torch, bright. Crawl to the brightest light you see.",
+       "img": {
+        "src": "media/cards/born-knowing-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Volunteers ask the shops to switch off their lights.",
@@ -892,7 +904,11 @@
       },
       {
        "f": "Clouds cover the Moon.",
-       "b": "Only the sea torch is on, dim. Crawl slowly to the sea."
+       "b": "Only the sea torch is on, dim. Crawl slowly to the sea.",
+       "img": {
+        "src": "media/cards/born-knowing-L2-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A shop puts a dark shade over the bright sign near the beach.",

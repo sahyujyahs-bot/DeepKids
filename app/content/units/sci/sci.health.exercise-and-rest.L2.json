@@ -332,23 +332,43 @@
       },
       {
        "f": "About 2 hours a day, mostly standing up",
-       "b": "Pair: a wild African elephant"
+       "b": "Pair: a wild African elephant",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A grown-up human",
-       "b": "Pair: about 7 to 9 hours"
+       "b": "Pair: about 7 to 9 hours",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "About 7 to 9 hours",
-       "b": "Pair: a grown-up human"
+       "b": "Pair: a grown-up human",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child of 7",
-       "b": "Pair: about 9 to 12 hours"
+       "b": "Pair: about 9 to 12 hours",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "About 9 to 12 hours",
-       "b": "Pair: a child of 7"
+       "b": "Pair: a child of 7",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A house cat",
@@ -360,11 +380,19 @@
       },
       {
        "f": "About 12 to 15 hours, in many naps",
-       "b": "Pair: a house cat"
+       "b": "Pair: a house cat",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A newborn baby",
-       "b": "Pair: about 14 to 17 hours, waking often to feed"
+       "b": "Pair: about 14 to 17 hours, waking often to feed",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "About 14 to 17 hours, waking often to feed",
@@ -380,7 +408,11 @@
       },
       {
        "f": "About 20 hours, hanging upside down",
-       "b": "Pair: a little brown bat"
+       "b": "Pair: a little brown bat",
+       "img": {
+        "src": "media/cards/exercise-and-rest-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

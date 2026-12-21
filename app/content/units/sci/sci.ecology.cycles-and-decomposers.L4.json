@@ -430,7 +430,11 @@
       },
       {
        "f": "A vulture lands beside a dead cow.",
-       "b": "Scavenger. Vultures clean up carcasses in a few hours."
+       "b": "Scavenger. Vultures clean up carcasses in a few hours.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Mould spreads on an idli that was left out for three days.",

@@ -1156,7 +1156,8 @@
      "parent": "Why: mould needs water, warmth and food. Salt draws water out, sourness stops many microbes, drying takes the water away, and cold slows growth. Say what the test cannot tell us. One chapati and one set show one result in one place and one week. A salted piece may mould later, and we cannot tell from outside which microbes are present. Wash hands even though no bag was opened.",
      "think": "If dried chapati keeps so well, why do we not dry everything we eat?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Keeping Test: which chapati piece moulds first?\": chapati, five clear zip bags, salt, small bowl of water, vinegar, lemon, spoon, marker pen, pencil, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1281,7 +1282,8 @@
      "parent": "Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses mainly sweet, sour, salty, bitter and umami.",
      "think": "Why does food taste dull when you have a cold?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nose-Pinch Test: how much of taste is smell?\": grated apple, mashed potato, curd with jeera powder, three steel katoris, three teaspoons, cloth, glass of water, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1376,7 +1378,11 @@
       },
       {
        "f": "Tamarind packed with salt.",
-       "b": "A: Salt draws the water out, so microbes cannot grow."
+       "b": "A: Salt draws the water out, so microbes cannot grow.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pickled onions in vinegar.",
@@ -1416,7 +1422,11 @@
       },
       {
        "f": "Kanji, a drink of fermented carrots.",
-       "b": "C: Helpful microbes feed on the sugar and make acid and a sour taste."
+       "b": "C: Helpful microbes feed on the sugar and make acid and a sour taste.",
+       "img": {
+        "src": "media/cards/kitchen-science-L5-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Idli batter left to rise overnight.",
@@ -1648,7 +1658,8 @@
      "parent": "Many flavour and colour molecules dissolve in fat and hardly at all in water. Tempering puts them into the oil, which then carries them through the dish. Say what the activity cannot tell us. It does not show which molecules carry the smell.",
      "think": "What else in your kitchen might dissolve in oil and not in water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does the yellow go? Turmeric in water and in oil\": turmeric powder, two clear glasses, bottle of cooking oil, jug of water, two teaspoons, sheet of white paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1742,7 +1753,8 @@
      "parent": "Milk fat droplets are a few thousandths of a millimetre across, and each is coated with proteins that keep the droplets apart. Mayonnaise uses egg yolk in the same way.",
      "think": "What else in your kitchen is an emulsion?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil, water and a helper: shake it and wait\": two clear jars with lids, jug of water, bottle of cooking oil, bowl of plain curd, spoon, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1823,7 +1835,8 @@
      "adult": false,
      "think": "Can a feeling be real if there is nothing outside that matches it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold without cold: why does mint feel cool?\": fresh mint leaves, mint sweets, cup of water, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1935,7 +1948,8 @@
      "parent": "The bacteria turn milk sugar into acid. The acid sets the milk and makes it sour. Tasting is optional and only for families who eat curd. Do not eat curd that has pink or black patches or smells wrong.",
      "think": "Why does curd keep longer than milk?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Curd Clock: warm place against a cool place\": cup of milk, bowl of plain curd, two steel cups with lids, bowl of water, clean spoon, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2059,7 +2073,8 @@
     "Add a sloped, shiny card as a mirror to throw more sun into the box."
    ],
    "your_turn": "Invent a dryer of your own using things you have at home. Test it against an open plate and write the result.",
-   "think": "Is the fastest dryer always the best one, or does the food, the place and the weather matter too?"
+   "think": "Is the fastest dryer always the best one, or does the food, the place and the weather matter too?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a sun-dryer: which design dries leaves fastest?\": curry leaves, mint stalks, shoe box, black paper, clear plastic sheet, three plates, tape, ruler, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

@@ -87,6 +87,10 @@
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.2.webp",
   "drawn": true
@@ -94,6 +98,14 @@
  "setup.e1.3": {
   "src": "media/img/sci.planet-earth.landforms.L5/setup.e1.3.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.planet-earth.landforms.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.planet-earth.landforms.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.landforms.L5/story.3.webp",
@@ -166,6 +178,10 @@
  "term.25": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.25.webp",
   "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.26.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.27": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.27.webp",

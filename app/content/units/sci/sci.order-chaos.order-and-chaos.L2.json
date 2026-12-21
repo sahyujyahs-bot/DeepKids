@@ -972,7 +972,11 @@
       },
       {
        "f": "A clap pattern: clap, clap, stamp",
-       "b": "Same again. Anyone who knows the pattern can copy it."
+       "b": "Same again. Anyone who knows the pattern can copy it.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Smoke curling up from an agarbatti",
@@ -984,7 +988,11 @@
       },
       {
        "f": "Steel tumblers stacked one inside another",
-       "b": "Same again. Each one fits inside the next."
+       "b": "Same again. Each one fits inside the next.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Milk splashing as it is poured",
@@ -1004,7 +1012,11 @@
       },
       {
        "f": "A feather drifting down",
-       "b": "Never twice. The air pushes the light feather about."
+       "b": "Never twice. The air pushes the light feather about.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A clock ticking every second",
@@ -1117,27 +1129,51 @@
      "items": [
       {
        "f": "Clap, clap, stamp",
-       "b": "A pattern of 3 beats. Repeat it 4 times."
+       "b": "A pattern of 3 beats. Repeat it 4 times.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Clap, stamp, clap, stamp",
-       "b": "A pattern of 2 beats. Repeat it 4 times."
+       "b": "A pattern of 2 beats. Repeat it 4 times.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Clap, clap, clap, pat your knees",
-       "b": "A pattern of 4 beats. Repeat it 3 times."
+       "b": "A pattern of 4 beats. Repeat it 3 times.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Stamp, clap, clap",
-       "b": "A pattern of 3 beats. Repeat it 4 times."
+       "b": "A pattern of 3 beats. Repeat it 4 times.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Free drumming",
-       "b": "No pattern. Drum on your knees any way you like for 5 seconds."
+       "b": "No pattern. Drum on your knees any way you like for 5 seconds.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Free drumming",
-       "b": "No pattern. Drum on the floor any way you like for 5 seconds."
+       "b": "No pattern. Drum on the floor any way you like for 5 seconds.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

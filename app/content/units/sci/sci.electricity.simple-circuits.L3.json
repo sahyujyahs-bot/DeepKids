@@ -836,7 +836,11 @@
       },
       {
        "f": "A woman stays indoors when there is lightning.",
-       "b": "Safe. Lightning is very strong electricity, and indoors is safer than open ground."
+       "b": "Safe. Lightning is very strong electricity, and indoors is safer than open ground.",
+       "img": {
+        "src": "media/cards/simple-circuits-L3-g2-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

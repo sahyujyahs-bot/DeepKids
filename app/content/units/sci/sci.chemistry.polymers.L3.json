@@ -2137,7 +2137,11 @@
      "items": [
       {
        "f": "A silk saree",
-       "b": "Made by living beings: silk is a protein spun by silkworms"
+       "b": "Made by living beings: silk is a protein spun by silkworms",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A woollen sweater",
@@ -2181,7 +2185,11 @@
       },
       {
        "f": "Your hair",
-       "b": "Made by living beings: hair is keratin, a protein your body makes"
+       "b": "Made by living beings: hair is keratin, a protein your body makes",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A spider's web",
@@ -2313,7 +2321,11 @@
       },
       {
        "f": "A gold earring",
-       "b": "Not a polymer: gold is a metal"
+       "b": "Not a polymer: gold is a metal",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },
@@ -2405,11 +2417,19 @@
       },
       {
        "f": "Name a polymer made by a plant.",
-       "b": "Cotton, rubber, starch, paper, jute or wood"
+       "b": "Cotton, rubber, starch, paper, jute or wood",
+       "img": {
+        "src": "media/cards/polymers-L3-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Name a polymer made by an animal.",
-       "b": "Silk, wool, hair or spider silk"
+       "b": "Silk, wool, hair or spider silk",
+       "img": {
+        "src": "media/cards/polymers-L3-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Why does slime snap when you pull it fast?",

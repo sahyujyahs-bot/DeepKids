@@ -614,7 +614,11 @@
       },
       {
        "f": "A person blinking",
-       "b": "About 15 times each minute, so about once every 4 seconds."
+       "b": "About 15 times each minute, so about once every 4 seconds.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A wall clock ticking",
@@ -634,7 +638,11 @@
       },
       {
        "f": "A person walking briskly",
-       "b": "About 2 steps each second."
+       "b": "About 2 steps each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A crow flapping her wings in flight",

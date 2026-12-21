@@ -1048,7 +1048,11 @@
       },
       {
        "f": "Stars in the day!",
-       "b": "Keep twinkling, but hide your hands behind your back. You still shine, but nobody can see you."
+       "b": "Keep twinkling, but hide your hands behind your back. You still shine, but nobody can see you.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Moon!",
@@ -1068,7 +1072,11 @@
       },
       {
        "f": "Into the shade!",
-       "b": "Hold your hands over your head like a roof. Ahh, cooler."
+       "b": "Hold your hands over your head like a roof. Ahh, cooler.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ice in the sun!",

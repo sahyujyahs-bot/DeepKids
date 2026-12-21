@@ -1242,7 +1242,11 @@
       },
       {
        "f": "VILLAGE POND. Decomposer: Bacteria in the pond mud",
-       "b": "Decomposers. Feed on dead plants and animals, and give the materials back to the water."
+       "b": "Decomposers. Feed on dead plants and animals, and give the materials back to the water.",
+       "img": {
+        "src": "media/cards/energy-in-living-things-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "DEEP-SEA HOT VENT. Step 1: Bacteria that use chemicals in the hot water",

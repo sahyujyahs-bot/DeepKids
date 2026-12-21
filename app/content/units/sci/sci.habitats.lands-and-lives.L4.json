@@ -1037,7 +1037,11 @@
       },
       {
        "f": "Sarus crane and nilgai",
-       "b": "Plains"
+       "b": "Plains",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Brick house with a flat roof for drying grain",
@@ -1069,11 +1073,19 @@
       },
       {
        "f": "Long loose cotton and a turban",
-       "b": "Desert (the Thar)"
+       "b": "Desert (the Thar)",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Camel and chinkara",
-       "b": "Desert (the Thar)"
+       "b": "Desert (the Thar)",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Teej, which welcomes the monsoon",
@@ -1125,7 +1137,11 @@
       },
       {
        "f": "Thin cotton veshti or mundu",
-       "b": "Coast"
+       "b": "Coast",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Olive ridley turtles nesting on a beach",
@@ -1137,11 +1153,19 @@
       },
       {
        "f": "Onam snake boat races on the backwaters",
-       "b": "Coast (Kerala)"
+       "b": "Coast (Kerala)",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kathakali dance and Pattachitra painting",
-       "b": "Coast (Kerala and Odisha)"
+       "b": "Coast (Kerala and Odisha)",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-22.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Coconut palms growing in hot damp air",
@@ -1153,7 +1177,11 @@
       },
       {
        "f": "Terraces cut into a steep slope",
-       "b": "Mountains"
+       "b": "Mountains",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-24.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kath-kuni wall of wood beams and stones",
@@ -1177,11 +1205,19 @@
       },
       {
        "f": "Snow leopard and red panda",
-       "b": "Mountains"
+       "b": "Mountains",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-28.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Gundruk: greens soured and dried for winter",
-       "b": "Mountains (the eastern Himalaya)"
+       "b": "Mountains (the eastern Himalaya)",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-29.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Losar, the new year kept in the quiet cold weeks",
@@ -1189,11 +1225,19 @@
       },
       {
        "f": "Kullu shawls and thangka paintings",
-       "b": "Mountains"
+       "b": "Mountains",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-31.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A long thick woollen robe called a goncha",
-       "b": "Mountains and Desert (Ladakh is both)"
+       "b": "Mountains and Desert (Ladakh is both)",
+       "img": {
+        "src": "media/cards/lands-and-lives-L4-g1-1-32.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Barley grown in a short cool summer",

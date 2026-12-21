@@ -1751,7 +1751,11 @@
       },
       {
        "f": "Hold one living bacterium still under a microscope.",
-       "b": "Best light: a laser. Needed: a tiny spot of one exact colour, so the push is gentle."
+       "b": "Best light: a laser. Needed: a tiny spot of one exact colour, so the push is gentle.",
+       "img": {
+        "src": "media/cards/lasers-L4-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Cool a cloud of atoms almost to a stop.",
@@ -1767,11 +1771,19 @@
       },
       {
        "f": "Detect tiny ripples in space itself.",
-       "b": "Best light: a laser. Needed: light in step, so the beams can be added and cancelled."
+       "b": "Best light: a laser. Needed: light in step, so the beams can be added and cancelled.",
+       "img": {
+        "src": "media/cards/lasers-L4-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Make shadow puppets on a wall.",
-       "b": "Best light: a torch. Needed: none of the three. A spreading beam lights the whole screen."
+       "b": "Best light: a torch. Needed: none of the three. A spreading beam lights the whole screen.",
+       "img": {
+        "src": "media/cards/lasers-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Take a photograph of a festival crowd with a flash.",
@@ -1795,7 +1807,11 @@
       },
       {
        "f": "Make a hologram that looks three-dimensional.",
-       "b": "Best light: a laser. Needed: light in step, so the waves can be recorded."
+       "b": "Best light: a laser. Needed: light in step, so the waves can be recorded.",
+       "img": {
+        "src": "media/cards/lasers-L4-g1-0-19.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Point a beam at a person's eyes to see if they notice.",

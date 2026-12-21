@@ -2236,7 +2236,11 @@
       },
       {
        "f": "Some of my kind cause malaria.",
-       "b": "Protists. The malaria microbe is a protist."
+       "b": "Protists. The malaria microbe is a protist.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L4-g1-1-23.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I am a packet of DNA or RNA inside a coat of protein. I am not a cell.",

@@ -684,55 +684,107 @@
      "items": [
       {
        "f": "ANTIBODY. Stops: ATTACH",
-       "b": "Antibodies cover the virus's spikes, so the spikes no longer fit the receptor."
+       "b": "Antibodies cover the virus's spikes, so the spikes no longer fit the receptor.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "ANTIBODY. Stops: ATTACH",
-       "b": "Antibodies cover the virus's spikes, so the spikes no longer fit the receptor."
+       "b": "Antibodies cover the virus's spikes, so the spikes no longer fit the receptor.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "MUCUS. Stops: ATTACH",
-       "b": "Sticky mucus in the nose and throat traps virus particles before they reach a cell."
+       "b": "Sticky mucus in the nose and throat traps virus particles before they reach a cell.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "ENTRY-BLOCKING MEDICINE. Stops: ENTER",
-       "b": "Some medicines for HIV stop the virus's envelope from joining with the cell's membrane."
+       "b": "Some medicines for HIV stop the virus's envelope from joining with the cell's membrane.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "UNCOATING-BLOCKING MEDICINE. Stops: UNCOAT",
-       "b": "One older flu medicine works by stopping the flu virus's coat from coming apart inside the cell."
+       "b": "One older flu medicine works by stopping the flu virus's coat from coming apart inside the cell.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "INTERFERON. Stops: READ",
-       "b": "A warned cell slows their ribosomes, so few virus proteins are built."
+       "b": "A warned cell slows their ribosomes, so few virus proteins are built.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "INTERFERON. Stops: READ",
-       "b": "A warned cell slows their ribosomes, so few virus proteins are built."
+       "b": "A warned cell slows their ribosomes, so few virus proteins are built.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "RNA CUTTER. Stops: COPY",
-       "b": "A warned cell makes an enzyme that cuts up RNA, including the virus's."
+       "b": "A warned cell makes an enzyme that cuts up RNA, including the virus's.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "COPY-BLOCKING MEDICINE. Stops: COPY",
-       "b": "The medicine given for shingles stops the chickenpox virus's DNA from being copied."
+       "b": "The medicine given for shingles stops the chickenpox virus's DNA from being copied.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CELL SELF-DESTRUCT. Stops: ASSEMBLE",
-       "b": "A badly infected cell self-destructs before the new particles are finished."
+       "b": "A badly infected cell self-destructs before the new particles are finished.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "ASSEMBLY-BLOCKING MEDICINE. Stops: ASSEMBLE",
-       "b": "Some medicines for HIV stop the virus's proteins from being cut to the right size, so no finished particle forms."
+       "b": "Some medicines for HIV stop the virus's proteins from being cut to the right size, so no finished particle forms.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "KILLER T CELL. Stops: LEAVE",
-       "b": "A white blood cell finds the infected cell and destroys that cell before the new particles get out."
+       "b": "A white blood cell finds the infected cell and destroys that cell before the new particles get out.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "LEAVE-BLOCKING MEDICINE. Stops: LEAVE",
-       "b": "One flu medicine stops new flu particles from breaking free of the cell's surface."
+       "b": "One flu medicine stops new flu particles from breaking free of the cell's surface.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }
@@ -886,7 +938,11 @@
       },
       {
        "f": "Cooking does not destroy me.",
-       "b": "PRION. Prions survive cooking, and hospitals need extra-strong cleaning to remove them."
+       "b": "PRION. Prions survive cooking, and hospitals need extra-strong cleaning to remove them.",
+       "img": {
+        "src": "media/cards/viruses-L5-g2-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I have killed more than 30 million coconut palms.",
@@ -902,7 +958,11 @@
       },
       {
        "f": "What I pass on is a shape.",
-       "b": "PRION. A prion makes normal proteins of the same kind refold into the prion shape."
+       "b": "PRION. A prion makes normal proteins of the same kind refold into the prion shape.",
+       "img": {
+        "src": "media/cards/viruses-L5-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ultraviolet light that wrecks DNA and RNA does not stop me.",
@@ -914,7 +974,11 @@
       },
       {
        "f": "I have been found only in plants.",
-       "b": "VIROID. No viroid has been found in any animal."
+       "b": "VIROID. No viroid has been found in any animal.",
+       "img": {
+        "src": "media/cards/viruses-L5-g2-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I store pieces of my attackers' DNA and pass that record to my daughters.",
@@ -922,7 +986,11 @@
       },
       {
        "f": "Soap pulls apart my fatty envelope.",
-       "b": "VIRUS. Flu and Covid viruses have a fatty envelope taken from the cell they budded from."
+       "b": "VIRUS. Flu and Covid viruses have a fatty envelope taken from the cell they budded from.",
+       "img": {
+        "src": "media/cards/viruses-L5-g2-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "I travel from plant to plant on knives and harvesting blades.",

@@ -283,9 +283,17 @@
   "src": "media/img/sci.making-things.biomimicry.L3/story.2.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.making-things.biomimicry.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.4": {
   "src": "media/img/sci.making-things.biomimicry.L3/story.4.webp",
   "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.making-things.biomimicry.L3/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.making-things.biomimicry.L3/summary.webp",

@@ -1821,7 +1821,11 @@
       },
       {
        "f": "Dust tickles your nose and you sneeze.",
-       "b": "Reflex. The sneeze is an automatic answer, though the brainstem helps."
+       "b": "Reflex. The sneeze is an automatic answer, though the brainstem helps.",
+       "img": {
+        "src": "media/cards/brain-and-nerves-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "You step from a dim room into bright sunshine and the pupils in your eyes shrink.",

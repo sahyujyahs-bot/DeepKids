@@ -5603,35 +5603,67 @@
      "items": [
       {
        "f": "A strong acid, 0.001 mole in a litre.",
-       "b": "pH 3.0. It can use up 0.08 grams of baking soda in a litre."
+       "b": "pH 3.0. It can use up 0.08 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A strong acid, 0.003 mole in a litre.",
-       "b": "pH 2.5. It can use up 0.25 grams of baking soda in a litre."
+       "b": "pH 2.5. It can use up 0.25 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A strong acid, 0.01 mole in a litre.",
-       "b": "pH 2.0. It can use up 0.84 grams of baking soda in a litre."
+       "b": "pH 2.0. It can use up 0.84 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A strong acid, 0.03 mole in a litre.",
-       "b": "pH 1.5. It can use up 2.52 grams of baking soda in a litre."
+       "b": "pH 1.5. It can use up 2.52 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A strong acid, 0.1 mole in a litre.",
-       "b": "pH 1.0. It can use up 8.4 grams of baking soda in a litre."
+       "b": "pH 1.0. It can use up 8.4 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A strong acid, 0.3 mole in a litre.",
-       "b": "pH 0.5. It can use up 25 grams of baking soda in a litre."
+       "b": "pH 0.5. It can use up 25 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A weak acid, 0.01 mole in a litre.",
-       "b": "pH 3.4. It can use up 0.84 grams of baking soda in a litre."
+       "b": "pH 3.4. It can use up 0.84 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A weak acid, 0.03 mole in a litre.",
-       "b": "pH 3.1. It can use up 2.52 grams of baking soda in a litre."
+       "b": "pH 3.1. It can use up 2.52 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A weak acid, 0.1 mole in a litre.",
@@ -5643,11 +5675,19 @@
       },
       {
        "f": "A weak acid, 0.83 mole in a litre.",
-       "b": "pH 2.4. It can use up 70 grams of baking soda in a litre."
+       "b": "pH 2.4. It can use up 70 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A weak acid, 1.5 mole in a litre.",
-       "b": "pH 2.3. It can use up 126 grams of baking soda in a litre."
+       "b": "pH 2.3. It can use up 126 grams of baking soda in a litre.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

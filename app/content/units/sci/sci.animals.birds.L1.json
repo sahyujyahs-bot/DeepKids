@@ -467,15 +467,27 @@
      "items": [
       {
        "f": "Danger! A cat!",
-       "b": "Call 'pit-pit-pit-pit' fast. Birds fly to the safe place."
+       "b": "Call 'pit-pit-pit-pit' fast. Birds fly to the safe place.",
+       "img": {
+        "src": "media/cards/birds-L1-g2-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Danger! A hawk above!",
-       "b": "Call one long 'seeee'. Birds freeze and stay still."
+       "b": "Call one long 'seeee'. Birds freeze and stay still.",
+       "img": {
+        "src": "media/cards/birds-L1-g2-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Food here!",
-       "b": "Call 'chuk-chuk'. Birds come to the lookout."
+       "b": "Call 'chuk-chuk'. Birds come to the lookout.",
+       "img": {
+        "src": "media/cards/birds-L1-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Where are you?",
@@ -483,11 +495,19 @@
       },
       {
        "f": "All safe now",
-       "b": "Sing a long, happy tune. Birds go back to pecking."
+       "b": "Sing a long, happy tune. Birds go back to pecking.",
+       "img": {
+        "src": "media/cards/birds-L1-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Feed me!",
-       "b": "Call 'cheep cheep'. The nearest bird brings you a paper scrap as a pretend worm."
+       "b": "Call 'cheep cheep'. The nearest bird brings you a paper scrap as a pretend worm.",
+       "img": {
+        "src": "media/cards/birds-L1-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

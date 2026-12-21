@@ -2043,23 +2043,43 @@
      "items": [
       {
        "f": "Bending your elbow to touch your shoulder.",
-       "b": "Hinge. The elbow swings one way, like a door."
+       "b": "Hinge. The elbow swings one way, like a door.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Swinging your whole arm in a big circle.",
-       "b": "Ball and socket. The round top of the arm bone turns in a cup in the shoulder blade."
+       "b": "Ball and socket. The round top of the arm bone turns in a cup in the shoulder blade.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Shaking your head to say no.",
-       "b": "Pivot. The first neck bone turns like a ring around a peg on the second."
+       "b": "Pivot. The first neck bone turns like a ring around a peg on the second.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Kicking a football forward from the hip.",
-       "b": "Ball and socket. The hip lets the leg swing forward, sideways and round."
+       "b": "Ball and socket. The hip lets the leg swing forward, sideways and round.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bending the middle of one finger.",
-       "b": "Hinge. Each finger has hinge joints."
+       "b": "Hinge. Each finger has hinge joints.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Turning your palm up and then down, with the elbow still.",
@@ -2075,11 +2095,19 @@
       },
       {
        "f": "Sitting cross-legged, with the knees falling outwards.",
-       "b": "Ball and socket. The hip turns outwards in its deep cup."
+       "b": "Ball and socket. The hip turns outwards in its deep cup.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A bowler's arm swinging over the head.",
-       "b": "Ball and socket. The shoulder allows the widest swing."
+       "b": "Ball and socket. The shoulder allows the widest swing.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A gate that opens in one direction only.",
@@ -2095,7 +2123,11 @@
       },
       {
        "f": "A clam closing its two shells.",
-       "b": "Hinge. The shells open and shut on a hinge of springy protein."
+       "b": "Hinge. The shells open and shut on a hinge of springy protein.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Opening and closing a laptop lid.",
@@ -2107,7 +2139,11 @@
       },
       {
        "f": "Bending your knee to sit down.",
-       "b": "Mostly a hinge. When bent, the knee can also twist a little, so many books call it a hinge with a bit more."
+       "b": "Mostly a hinge. When bent, the knee can also twist a little, so many books call it a hinge with a bit more.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bringing your thumb across to touch your little finger.",
@@ -2115,7 +2151,11 @@
       },
       {
        "f": "Small wrist bones gliding over one another.",
-       "b": "Another kind. Gliding joints let bones slide a little."
+       "b": "Another kind. Gliding joints let bones slide a little.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The plates of your skull, where they meet.",
@@ -2127,11 +2167,19 @@
       },
       {
        "f": "A Bharatanatyam dancer reaching wide with both arms.",
-       "b": "Ball and socket. Both shoulders swing freely."
+       "b": "Ball and socket. Both shoulders swing freely.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-17.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Bending your toe at the middle.",
-       "b": "Hinge. Toes have hinge joints as fingers do."
+       "b": "Hinge. Toes have hinge joints as fingers do.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Squatting low, as in a village field or at a well.",
@@ -2139,11 +2187,19 @@
       },
       {
        "f": "A gibbon swinging from branch to branch.",
-       "b": "Ball and socket. A gibbon's shoulder is very free."
+       "b": "Ball and socket. A gibbon's shoulder is very free.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-20.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Spinning on one foot, as a dancer does.",
-       "b": "Ball and socket. The hip turns the leg round while the foot stays in place."
+       "b": "Ball and socket. The hip turns the leg round while the foot stays in place.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-21.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Turning a doorknob with your hand.",

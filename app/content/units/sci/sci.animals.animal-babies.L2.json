@@ -872,7 +872,11 @@
       },
       {
        "f": "Human baby",
-       "b": "Needs help. A human baby cannot hold up their head at first, and needs care for years."
+       "b": "Needs help. A human baby cannot hold up their head at first, and needs care for years.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

@@ -657,7 +657,11 @@
       },
       {
        "f": "Vishu",
-       "b": "Sun: about 14 or 15 April every year"
+       "b": "Sun: about 14 or 15 April every year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Christmas",
@@ -677,7 +681,11 @@
       },
       {
        "f": "Republic Day",
-       "b": "Sun: always 26 January"
+       "b": "Sun: always 26 January",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Gandhi Jayanti",
@@ -709,19 +717,35 @@
       },
       {
        "f": "Buddha Purnima",
-       "b": "Moon: a full moon day in April or May"
+       "b": "Moon: a full moon day in April or May",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Ganesh Chaturthi",
-       "b": "Moon: the fourth day after a new moon, in August or September"
+       "b": "Moon: the fourth day after a new moon, in August or September",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Guru Nanak Jayanti",
-       "b": "Moon: a full moon day in October or November"
+       "b": "Moon: a full moon day in October or November",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Navaratri and Dasara",
-       "b": "Moon: nine nights after a new moon, in September or October"
+       "b": "Moon: nine nights after a new moon, in September or October",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

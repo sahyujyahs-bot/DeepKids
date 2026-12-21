@@ -1929,7 +1929,8 @@
      "think": "Which would you trust more to measure a tiny change in temperature, the water thermometer or the air thermometer? What else would you put in the bottle to test?"
     }
    ],
-   "backup": "If the dough seal leaks and cannot be fixed, warm the air bottle with two hands only. Cup both hands round the bottle for 2 minutes and watch the level rise a little. Then rest it in a bowl of cool water and watch it fall. If you cannot get bath-hot water, use two bowls instead. Leave one in the sun for 1 to 2 hours. Cool the other in the fridge for an hour. Stand both bottles in each in turn. The levels will move between the two bowls, though by less than in the hot bath."
+   "backup": "If the dough seal leaks and cannot be fixed, warm the air bottle with two hands only. Cup both hands round the bottle for 2 minutes and watch the level rise a little. Then rest it in a bowl of cool water and watch it fall. If you cannot get bath-hot water, use two bowls instead. Leave one in the sun for 1 to 2 hours. Cool the other in the fridge for an hour. Stand both bottles in each in turn. The levels will move between the two bowls, though by less than in the hot bath.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Straw Thermometer Race: a bottle of water against a bottle of air\": two clear plastic bottles, two thin straws, atta dough, food colour, two flat trays, jug, cloth, marker pen, ruler, paper tape, clock, ice cubes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2073,7 +2074,8 @@
      "think": "If the door of your home sticks in the monsoon, which of the two causes would you suspect? How could you check?"
     }
    ],
-   "backup": "If the soaked seeds have not grown after 8 hours, check that the water covers them and soak for 12 hours or overnight. If a seed batch is old and does not swell, use whole rajma or chana instead. If you cannot make a warm bath, use a sunny windowsill and say that the warming was weaker."
+   "backup": "If the soaked seeds have not grown after 8 hours, check that the water covers them and soak for 12 hours or overnight. If a seed batch is old and does not swell, use whole rajma or chana instead. If you cannot make a warm bath, use a sunny windowsill and say that the warming was weaker.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Heat or water: what makes a moong seed bigger?\": thirty moong seeds, three steel bowls, one lid, ruler, flat tray, jug of water, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2179,7 +2181,8 @@
      "parent": "Seeds on a tray bounce far more than the particles of a solid, and they spread out much more. The model only shows that harder jiggling needs more room.",
      "think": "If the seeds were joined to their neighbours by springs, how would the jiggle look different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the seeds: a model of jiggling particles\": steel plate, moong seeds, ruler, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2266,7 +2269,8 @@
      "adult": false,
      "think": "Is there anything in your home that has no gap but should have one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gap hunt: find where things are given room to grow\": notebook, pencil, measuring tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2347,7 +2351,8 @@
      "adult": false,
      "think": "Why might a builder still choose aluminium for window frames, even though it grows a lot?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper-strip growth chart: whose number is bigger?\": sheet of plain paper, newspaper, ruler, scissors, pencil, glue, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2461,7 +2466,8 @@
      "parent": "The level follows the temperature of the room, with a delay. The graph is rough because pressure changes and small leaks change the level too. Pour the coloured water onto a plant after the project.",
      "think": "If the level had been lowest in the afternoon, what would that tell you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A day in the life of a straw thermometer\": clear plastic bottle, straw, atta dough, paper tape, marker pen, squared paper, ruler, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2576,7 +2582,8 @@
     "Film the straw with a phone and zoom in on the marker, so a small movement looks large.",
     "Use two bottles joined by a thin tube, so the difference between them shows."
    ],
-   "your_turn": "Design your own way to make a small warming easy to read. Draw it, build it and test it three times. Say how you know your rise is caused by the heat of your hands and not by something else."
+   "your_turn": "Design your own way to make a small warming easy to read. Draw it, build it and test it three times. Say how you know your rise is caused by the heat of your hands and not by something else.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A louder thermometer: make a tiny warming show up\": two small clear plastic bottles, thin straws, atta dough, food colour, paper tape, ruler, clear thin tube, books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.habitats.city-nature.L3/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.habitats.city-nature.L3/expl.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -9,6 +13,10 @@
  },
  "expl.11": {
   "src": "media/img/sci.habitats.city-nature.L3/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.habitats.city-nature.L3/expl.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.13": {
@@ -43,6 +51,10 @@
   "src": "media/img/sci.habitats.city-nature.L3/expl.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.20": {
+  "src": "media/img/sci.habitats.city-nature.L3/expl.20.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.21": {
   "src": "media/img/sci.habitats.city-nature.L3/expl.21.webp",
   "drawn": true
@@ -69,6 +81,10 @@
  },
  "expl.8": {
   "src": "media/img/sci.habitats.city-nature.L3/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.9": {
+  "src": "media/img/sci.habitats.city-nature.L3/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
@@ -111,9 +127,45 @@
   "src": "media/img/sci.habitats.city-nature.L3/roots.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.e1.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.habitats.city-nature.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.habitats.city-nature.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.habitats.city-nature.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.habitats.city-nature.L3/summary.webp",
   "credit": "Ian Kirk from Broadstone, Dorset, UK · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
   "src": "media/img/sci.habitats.city-nature.L3/term.1.webp",
@@ -175,6 +227,10 @@
   "src": "media/img/sci.habitats.city-nature.L3/term.23.webp",
   "drawn": true
  },
+ "term.24": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.24.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.25": {
   "src": "media/img/sci.habitats.city-nature.L3/term.25.webp",
   "drawn": true
@@ -199,6 +255,10 @@
   "src": "media/img/sci.habitats.city-nature.L3/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.30.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.31": {
   "src": "media/img/sci.habitats.city-nature.L3/term.31.webp",
   "drawn": true
@@ -210,6 +270,10 @@
  "term.33": {
   "src": "media/img/sci.habitats.city-nature.L3/term.33.webp",
   "credit": "Vaishnav K V, CC BY, via iNaturalist"
+ },
+ "term.34": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.35": {
   "src": "media/img/sci.habitats.city-nature.L3/term.35.webp",
@@ -242,6 +306,10 @@
  "term.5": {
   "src": "media/img/sci.habitats.city-nature.L3/term.5.webp",
   "credit": "John Brew, CC BY, via iNaturalist"
+ },
+ "term.6": {
+  "src": "media/img/sci.habitats.city-nature.L3/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.7": {
   "src": "media/img/sci.habitats.city-nature.L3/term.7.webp",

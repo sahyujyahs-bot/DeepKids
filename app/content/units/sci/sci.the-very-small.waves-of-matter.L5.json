@@ -1213,7 +1213,8 @@
      "adult": false,
      "parent": "Keep the foil lamp for the challenge, if you do it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze the gap: does the streak of light grow narrower or wider?\": pencils, phone torch, kitchen foil with a pin, sticky tape, rubber bands, thin paper strips, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1335,7 +1336,8 @@
      "parent": "The game does not show where the stripes come from, or what an electron does between the start and the landing. Nobody agrees on that. It only shows that single dots can build up a stripe pattern.",
      "think": "In the game, a rule table decided where dots were likely to land. What do you think decides it for a real electron?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dice and dots: a pattern that appears only after many throws\": die, coin, long paper strip with columns, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1435,7 +1437,8 @@
      "parent": "This is the idea behind the uncertainty principle. A short wave is a mixture of many wavelengths, and a wave with one exact wavelength is long. For a particle, wavelength sets momentum, so place and momentum cannot both be sharp. This is a property of waves, not clumsy measuring.",
      "think": "Can any wave be both short and have one exact wavelength?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A short bump or a steady wave: where is it, and how long is it?\": long cotton rope, chair leg or door handle, slinky, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1516,7 +1519,8 @@
      "parent": "There is a second reason. Air and light keep touching a cricket ball, and each touch is like a detector, which removes the stripes. This is called decoherence. Nobody knows if there is a size at which the stripes must stop.",
      "think": "If a wavelength is tiny, can anything detect stripes that small? What would you need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The wavelength ladder: why a cricket ball shows no stripes\": paper, pencil, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1856,7 +1860,8 @@
      "adult": false,
      "think": "If all four explanations make the same predictions, how could the argument ever be settled?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four questions for four people: what happens when nobody looks?\": notebook, stapled sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1964,7 +1969,8 @@
     "Fold a card to make a V-shaped opening. The gap is wider at the top and narrower at the bottom, so you can look through different heights.",
     "Fix two straight edges to a book with a clip at one end. Put a thin paper strip at the other end, and move the strip to change the gap."
    ],
-   "your_turn": "Design a slit that is not like any of these, and say how it works. What would you need to do to make the gap a thousand times narrower? What would you expect to see?"
+   "your_turn": "Design a slit that is not like any of these, and say how it works. What would you need to do to make the gap a thousand times narrower? What would you expect to see?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A steady, adjustable slit: narrow the gap in small, repeatable steps\": phone torch with a foil pinhole, pencils, strips of stiff card, paper strips, rubber bands, tape, paper clips, cardboard, ruler, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

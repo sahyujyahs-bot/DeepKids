@@ -643,15 +643,27 @@
       },
       {
        "f": "Termite, ant, cockroach",
-       "b": "Odd one out: ant. DNA shows that termites are a branch of the cockroaches. Ants are closer to wasps and bees. Termites and ants look alike because both live in large colonies."
+       "b": "Odd one out: ant. DNA shows that termites are a branch of the cockroaches. Ants are closer to wasps and bees. Termites and ants look alike because both live in large colonies.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Barnacle, limpet, crab",
-       "b": "Odd one out: limpet. A young barnacle swims on jointed legs, as a young crab does. The adult barnacle fixes to a rock and catches food with feathery legs. A limpet is a snail."
+       "b": "Odd one out: limpet. A young barnacle swims on jointed legs, as a young crab does. The adult barnacle fixes to a rock and catches food with feathery legs. A limpet is a snail.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Falcon, kite, parrot",
-       "b": "Odd one out: kite. DNA shows that falcons are closer to parrots and songbirds than to kites and eagles. Falcons and kites look alike because both hunt from the air."
+       "b": "Odd one out: kite. DNA shows that falcons are closer to parrots and songbirds than to kites and eagles. Falcons and kites look alike because both hunt from the air.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Caecilian, earthworm, frog",
@@ -679,19 +691,35 @@
       },
       {
        "f": "Swift, swallow, hummingbird",
-       "b": "Odd one out: swallow. Swift and hummingbird share a very short, thick upper wing bone and tiny feet. Swifts and swallows look alike because both catch insects in the air."
+       "b": "Odd one out: swallow. Swift and hummingbird share a very short, thick upper wing bone and tiny feet. Swifts and swallows look alike because both catch insects in the air.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Pangolin, armadillo, cat",
-       "b": "Odd one out: armadillo. DNA shows that the closest living relatives of pangolins are the meat-eaters, such as cats, dogs and bears. Pangolins and armadillos came to have armour separately."
+       "b": "Odd one out: armadillo. DNA shows that the closest living relatives of pangolins are the meat-eaters, such as cats, dogs and bears. Pangolins and armadillos came to have armour separately.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Dugong, shark, elephant",
-       "b": "Odd one out: shark. Dugongs and elephants are mammals who share ancestors, and scientists place them in one group. The dugong breathes air and feeds her calf on milk. The shark is a fish."
+       "b": "Odd one out: shark. Dugongs and elephants are mammals who share ancestors, and scientists place them in one group. The dugong breathes air and feeds her calf on milk. The shark is a fish.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Sugar glider, flying squirrel, kangaroo",
-       "b": "Odd one out: flying squirrel. Sugar glider and kangaroo are marsupials: the tiny newborn finishes growing in the mother's pouch. A flying squirrel is a rodent, like a rat. Gliding skin arose separately in the two."
+       "b": "Odd one out: flying squirrel. Sugar glider and kangaroo are marsupials: the tiny newborn finishes growing in the mother's pouch. A flying squirrel is a rodent, like a rat. Gliding skin arose separately in the two.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

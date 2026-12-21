@@ -1874,11 +1874,19 @@
       },
       {
        "f": "A child walking: 1.5 metres per second",
-       "b": "about 1.5 metres per second."
+       "b": "about 1.5 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-03.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child running: 3 metres per second",
-       "b": "about 3.0 metres per second."
+       "b": "about 3.0 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cyclist: 18 kilometres per hour",
@@ -1902,7 +1910,11 @@
       },
       {
        "f": "A fast sprinter: 44 kilometres per hour",
-       "b": "about 12.2 metres per second."
+       "b": "about 12.2 metres per second.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A bar-tailed godwit on a long flight: 50 kilometres per hour",
@@ -1996,7 +2008,11 @@
      "items": [
       {
        "f": "Converter card",
-       "b": "1 metre per second is 3.6 kilometres per hour. 1 kilometre per second is 1,000 metres per second. 1 day is 86,400 seconds. 1 year is about 31.6 million seconds. 1 lakh is 100,000."
+       "b": "1 metre per second is 3.6 kilometres per hour. 1 kilometre per second is 1,000 metres per second. 1 day is 86,400 seconds. 1 year is about 31.6 million seconds. 1 lakh is 100,000.",
+       "img": {
+        "src": "media/cards/speed-L5-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

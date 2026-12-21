@@ -199,6 +199,14 @@
   "src": "media/img/sci.environment.conservation.L5/story.0.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.environment.conservation.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.environment.conservation.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.4": {
   "src": "media/img/sci.environment.conservation.L5/story.4.webp",
   "drawn": true
@@ -318,6 +326,10 @@
  "term.33": {
   "src": "media/img/sci.environment.conservation.L5/term.33.webp",
   "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.environment.conservation.L5/term.34.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.35": {
   "src": "media/img/sci.environment.conservation.L5/term.35.webp",

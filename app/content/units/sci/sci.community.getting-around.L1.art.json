@@ -55,6 +55,10 @@
   "src": "media/img/sci.community.getting-around.L1/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.community.getting-around.L1/flow.a1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a2": {
   "src": "media/img/sci.community.getting-around.L1/flow.a2.webp",
   "drawn": true
@@ -210,6 +214,10 @@
  "setup.p1.2": {
   "src": "media/img/sci.community.getting-around.L1/setup.p1.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.community.getting-around.L1/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.2": {
   "src": "media/img/sci.community.getting-around.L1/story.2.webp",

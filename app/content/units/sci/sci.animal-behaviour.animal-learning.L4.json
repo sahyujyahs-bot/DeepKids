@@ -443,15 +443,27 @@
      "items": [
       {
        "f": "Rule card",
-       "b": "Blue pays. Yellow and red give nothing."
+       "b": "Blue pays. Yellow and red give nothing.",
+       "img": {
+        "src": "media/cards/animal-learning-L4-g1-1-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Rule card",
-       "b": "Yellow pays. Blue and red give nothing."
+       "b": "Yellow pays. Blue and red give nothing.",
+       "img": {
+        "src": "media/cards/animal-learning-L4-g1-1-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Rule card",
-       "b": "Red pays. Blue and yellow give nothing."
+       "b": "Red pays. Blue and yellow give nothing.",
+       "img": {
+        "src": "media/cards/animal-learning-L4-g1-1-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     },

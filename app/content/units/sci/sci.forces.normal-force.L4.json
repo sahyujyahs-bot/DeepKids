@@ -1772,11 +1772,19 @@
       },
       {
        "f": "FORCE. Your back foot pushes the ground backward.",
-       "b": "Partner: The ground pushes your foot forward."
+       "b": "Partner: The ground pushes your foot forward.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "FORCE. A swimmer's hand pushes the water backward.",
-       "b": "Partner: The water pushes the swimmer's hand forward."
+       "b": "Partner: The water pushes the swimmer's hand forward.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "FORCE. A rocket pushes hot gas out of its back.",
@@ -1812,7 +1820,11 @@
       },
       {
        "f": "FORCE. The wall pushes your hands away.",
-       "b": "Partner: Your hands push the wall."
+       "b": "Partner: Your hands push the wall.",
+       "img": {
+        "src": "media/cards/normal-force-L4-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "FORCE. A balloon pushes air out of its neck.",

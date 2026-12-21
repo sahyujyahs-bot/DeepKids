@@ -135,9 +135,25 @@
   "src": "media/img/sci.plants.plant-senses.L4/setup.e1.3.webp",
   "drawn": true
  },
+ "setup.e1.4": {
+  "src": "media/img/sci.plants.plant-senses.L4/setup.e1.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.plants.plant-senses.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.plants.plant-senses.L4/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.plants.plant-senses.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.plants.plant-senses.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.5": {
   "src": "media/img/sci.plants.plant-senses.L4/story.5.webp",

@@ -849,15 +849,27 @@
      "items": [
       {
        "f": "Your hand",
-       "b": "You know your hand is yours without looking. Your brain keeps track of where it is."
+       "b": "You know your hand is yours without looking. Your brain keeps track of where it is.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-00.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A hair that fell out yesterday",
-       "b": "A fallen hair is made of the same material as the hair on your head, but it no longer grows."
+       "b": "A fallen hair is made of the same material as the hair on your head, but it no longer grows.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-01.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your shadow",
-       "b": "Your shadow is a patch where your body blocks the light. It moves when you move."
+       "b": "Your shadow is a patch where your body blocks the light. It moves when you move.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your voice on a phone recording",
@@ -881,19 +893,35 @@
       },
       {
        "f": "The breath you just breathed out",
-       "b": "Your body added water vapour and carbon dioxide to this air. Plants take in carbon dioxide."
+       "b": "Your body added water vapour and carbon dioxide to this air. Plants take in carbon dioxide.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-06.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your name",
-       "b": "Your family chose your name. It was not part of you when you were born."
+       "b": "Your family chose your name. It was not part of you when you were born.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Your favourite food",
-       "b": "Likes are yours, but many of them change as you grow."
+       "b": "Likes are yours, but many of them change as you grow.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A feeling of being scared",
-       "b": "Only you feel it from the inside. Others can only see clues."
+       "b": "Only you feel it from the inside. Others can only see clues.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-09.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A drawing you made",

@@ -2214,7 +2214,11 @@
       },
       {
        "f": "A comfortable room.",
-       "b": "About 25 degrees."
+       "b": "About 25 degrees.",
+       "img": {
+        "src": "media/cards/expanding-when-hot-L5-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The body of a healthy person, by the old famous number.",

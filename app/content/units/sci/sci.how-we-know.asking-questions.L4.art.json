@@ -31,6 +31,10 @@
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.5": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/expl.5.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -82,6 +86,10 @@
  "flow.e2": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.e2.webp",
   "drawn": true
+ },
+ "flow.old1": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/flow.old1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.p1": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/flow.p1.webp",
@@ -239,9 +247,21 @@
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.3": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/story.3.webp",
   "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/summary.webp",

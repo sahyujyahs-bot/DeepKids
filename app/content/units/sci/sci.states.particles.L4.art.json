@@ -207,9 +207,33 @@
   "src": "media/img/sci.states.particles.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.states.particles.L4/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.states.particles.L4/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.states.particles.L4/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.states.particles.L4/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.states.particles.L4/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.states.particles.L4/summary.webp",
   "credit": "William M. Plate Jr. · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.states.particles.L4/term.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.1": {
   "src": "media/img/sci.states.particles.L4/term.1.webp",
@@ -241,6 +265,10 @@
  },
  "term.16": {
   "src": "media/img/sci.states.particles.L4/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.2": {
+  "src": "media/img/sci.states.particles.L4/term.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {

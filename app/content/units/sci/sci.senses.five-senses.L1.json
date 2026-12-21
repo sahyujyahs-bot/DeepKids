@@ -339,7 +339,11 @@
       },
       {
        "f": "Cold water on your feet",
-       "b": "Skin"
+       "b": "Skin",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Fresh dosa on the tawa",
@@ -359,7 +363,11 @@
       },
       {
        "f": "The smell of rain on hot ground",
-       "b": "Nose"
+       "b": "Nose",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A mango",
@@ -476,7 +484,11 @@
       },
       {
        "f": "Clap your hands twice.",
-       "b": "Clapping"
+       "b": "Clapping",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-04.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Close a door gently.",
@@ -516,7 +528,11 @@
       },
       {
        "f": "Rub your palms together fast.",
-       "b": "Rubbing hands"
+       "b": "Rubbing hands",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-10.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Put on and take off a bangle or a steel bracelet.",

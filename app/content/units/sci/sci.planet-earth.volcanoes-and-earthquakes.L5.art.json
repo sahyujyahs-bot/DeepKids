@@ -27,6 +27,10 @@
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/expl.15.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.16": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.17": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -95,6 +99,10 @@
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.e1.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/setup.e1.2.webp",
   "drawn": true
@@ -102,6 +110,18 @@
  "setup.e2.0": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/setup.e2.0.webp",
   "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.0": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/story.3.webp",
@@ -150,6 +170,10 @@
  "term.17": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/term.17.webp",
   "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/term.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/term.2.webp",

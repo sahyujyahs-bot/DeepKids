@@ -2171,7 +2171,11 @@
       },
       {
        "f": "NaCl",
-       "b": "Sodium chloride, which is table salt. 1 sodium for every 1 chlorine."
+       "b": "Sodium chloride, which is table salt. 1 sodium for every 1 chlorine.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-02.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "O₂",
@@ -2243,23 +2247,43 @@
       },
       {
        "f": "C₁₂H₂₂O₁₁",
-       "b": "Table sugar. 12 carbon, 22 hydrogen and 11 oxygen atoms. 45 atoms in each molecule."
+       "b": "Table sugar. 12 carbon, 22 hydrogen and 11 oxygen atoms. 45 atoms in each molecule.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "NaHCO₃",
-       "b": "Sodium hydrogen carbonate, which is baking soda. 1 sodium, 1 hydrogen and 1 carbon for every 3 oxygen."
+       "b": "Sodium hydrogen carbonate, which is baking soda. 1 sodium, 1 hydrogen and 1 carbon for every 3 oxygen.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Na₂CO₃",
-       "b": "Sodium carbonate, which is washing soda. 2 sodium and 1 carbon for every 3 oxygen."
+       "b": "Sodium carbonate, which is washing soda. 2 sodium and 1 carbon for every 3 oxygen.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "CaCO₃",
-       "b": "Calcium carbonate. 1 calcium and 1 carbon for every 3 oxygen. Chalk, marble and eggshell."
+       "b": "Calcium carbonate. 1 calcium and 1 carbon for every 3 oxygen. Chalk, marble and eggshell.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "SiO₂",
-       "b": "Silicon dioxide, which is quartz. 1 silicon for every 2 oxygen. Most sand is quartz."
+       "b": "Silicon dioxide, which is quartz. 1 silicon for every 2 oxygen. Most sand is quartz.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "C₃H₈",
@@ -2271,7 +2295,11 @@
       },
       {
        "f": "KCl",
-       "b": "Potassium chloride. 1 potassium for every 1 chlorine. It is in ORS packets."
+       "b": "Potassium chloride. 1 potassium for every 1 chlorine. It is in ORS packets.",
+       "img": {
+        "src": "media/cards/names-and-formulas-L4-g1-0-18.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Au",

@@ -1281,7 +1281,11 @@
       },
       {
        "f": "India",
-       "b": "Number 6 of 12, counting from the smallest"
+       "b": "Number 6 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Earth",
@@ -1367,7 +1371,11 @@
       },
       {
        "f": "A country with over 140 crore people.",
-       "b": "India"
+       "b": "India",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-05.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The planet we live on, going round the Sun.",

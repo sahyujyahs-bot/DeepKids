@@ -75,6 +75,10 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/intro.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.a1.0.webp",
   "drawn": true
@@ -171,6 +175,22 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/summary.webp",
   "credit": "Ashwin, CC BY, via iNaturalist"
@@ -190,6 +210,10 @@
  "term.11": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.11.webp",
   "credit": "Nupur D'souza, CC0, via iNaturalist"
+ },
+ "term.12": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.13": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L3/term.13.webp",

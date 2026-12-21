@@ -115,6 +115,10 @@
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/intro.webp",
   "drawn": true
  },
+ "roots.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.a1.0.webp",
   "drawn": true
@@ -262,6 +266,14 @@
  "story.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/story.2.webp",
   "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.5": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/story.5.webp",

@@ -39,6 +39,10 @@
   "src": "media/img/sci.light.light-carries-messages.L5/expl.18.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "expl.19": {
+  "src": "media/img/sci.light.light-carries-messages.L5/expl.19.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.light.light-carries-messages.L5/expl.2.webp",
   "drawn": true
@@ -246,6 +250,14 @@
  "spot.4": {
   "src": "media/img/sci.light.light-carries-messages.L5/spot.4.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.light.light-carries-messages.L5/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.light.light-carries-messages.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "story.3": {
   "src": "media/img/sci.light.light-carries-messages.L5/story.3.webp",

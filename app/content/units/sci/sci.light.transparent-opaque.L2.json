@@ -913,7 +913,11 @@
       },
       {
        "f": "Your closed eyelids, facing a bright window",
-       "b": "GLOWS. Eyelids are thin, so a warm red glow gets through."
+       "b": "GLOWS. Eyelids are thin, so a warm red glow gets through.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L2-g1-0-11.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       }
      ]
     }

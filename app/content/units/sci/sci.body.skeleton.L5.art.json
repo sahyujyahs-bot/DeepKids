@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.body.skeleton.L5/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.body.skeleton.L5/expl.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -75,13 +79,29 @@
   "src": "media/img/sci.body.skeleton.L5/flow.a4.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.body.skeleton.L5/flow.a5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a6": {
   "src": "media/img/sci.body.skeleton.L5/flow.a6.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.body.skeleton.L5/flow.c1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.e1": {
   "src": "media/img/sci.body.skeleton.L5/flow.e1.webp",
   "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.body.skeleton.L5/flow.e2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "flow.p1": {
+  "src": "media/img/sci.body.skeleton.L5/flow.p1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "intro": {
   "src": "media/img/sci.body.skeleton.L5/intro.webp",
@@ -95,9 +115,57 @@
   "src": "media/img/sci.body.skeleton.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.body.skeleton.L5/setup.e1.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.body.skeleton.L5/setup.e1.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.body.skeleton.L5/setup.e1.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.body.skeleton.L5/setup.e2.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.body.skeleton.L5/setup.e2.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.body.skeleton.L5/setup.e2.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.0": {
   "src": "media/img/sci.body.skeleton.L5/story.0.webp",
   "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.body.skeleton.L5/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.body.skeleton.L5/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.body.skeleton.L5/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.body.skeleton.L5/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.6": {
+  "src": "media/img/sci.body.skeleton.L5/story.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.7": {
+  "src": "media/img/sci.body.skeleton.L5/story.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.body.skeleton.L5/summary.webp",
@@ -133,6 +201,10 @@
  },
  "term.15": {
   "src": "media/img/sci.body.skeleton.L5/term.15.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.16": {
+  "src": "media/img/sci.body.skeleton.L5/term.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.17": {

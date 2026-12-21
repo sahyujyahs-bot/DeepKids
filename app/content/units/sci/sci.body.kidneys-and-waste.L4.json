@@ -490,7 +490,11 @@
       },
       {
        "f": "An amino acid, a building block of protein.",
-       "b": "BACK. Amino acids pass the filter. The tube takes them back, because the body builds with them."
+       "b": "BACK. Amino acids pass the filter. The tube takes them back, because the body builds with them.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water. You have played in the sun for two hours and drunk nothing.",
@@ -518,11 +522,19 @@
       },
       {
        "f": "Urea, the waste from using protein.",
-       "b": "OUT. Urea passes the filter, and much of it stays in the tube. It leaves in the urine."
+       "b": "OUT. Urea passes the filter, and much of it stays in the tube. It leaves in the urine.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Creatinine, a waste made by working muscles.",
-       "b": "OUT. Creatinine passes the filter, and the tube does not take it back. All of it leaves."
+       "b": "OUT. Creatinine passes the filter, and the tube does not take it back. All of it leaves.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-14.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Water. You have just drunk three tumblers in a row.",
@@ -715,11 +727,19 @@
       },
       {
        "f": "The yellow colour in urine.",
-       "b": "KIDNEYS. It is urobilin, made from old red blood cells."
+       "b": "KIDNEYS. It is urobilin, made from old red blood cells.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g2-1-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The brown colour in a stool.",
-       "b": "GUT. The liver makes it from old red blood cells and sends it into the gut."
+       "b": "GUT. The liver makes it from old red blood cells and sends it into the gut.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g2-1-08.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The extra salt from a packet of salty mixture.",
@@ -735,11 +755,19 @@
       },
       {
        "f": "Dead bacteria from your large intestine.",
-       "b": "GUT. A large part of every stool is gut bacteria."
+       "b": "GUT. A large part of every stool is gut bacteria.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g2-1-12.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Creatinine, a waste from working muscles.",
-       "b": "KIDNEYS. It passes the filter and is never taken back."
+       "b": "KIDNEYS. It passes the filter and is never taken back.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g2-1-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "Carbon dioxide made by your brain cells while you sleep.",

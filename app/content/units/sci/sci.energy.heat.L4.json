@@ -604,7 +604,11 @@
       },
       {
        "f": "The air in a small room, 36 kilograms",
-       "b": "about 9,000 calories for each degree"
+       "b": "about 9,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-13.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A cup of tea, 150 grams",
@@ -616,11 +620,19 @@
       },
       {
        "f": "A baby's body, 5 kilograms",
-       "b": "about 4,000 calories for each degree"
+       "b": "about 4,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-15.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A child's body, 30 kilograms",
-       "b": "about 25,000 calories for each degree"
+       "b": "about 25,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-16.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "A glass of milk, 250 grams",

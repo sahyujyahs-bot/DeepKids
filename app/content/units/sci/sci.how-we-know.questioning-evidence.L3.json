@@ -418,7 +418,11 @@
       },
       {
        "f": "We use only one tenth of our brain.",
-       "b": "Only sounds true. Brain scans show that every part of the brain is busy at some time during a day."
+       "b": "Only sounds true. Brain scans show that every part of the brain is busy at some time during a day.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-07.jpg",
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+       }
       },
       {
        "f": "The Moon makes its own light.",
