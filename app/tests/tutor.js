@@ -309,6 +309,27 @@ const ID = "sci.food.healthy-food.L1";
   );
   await p.click('#fxDlg [data-fx="tutorno"]');
   ok("Not now takes the cloud away", !(await p.$(".tutoffer")));
+  // coming straight into the unit (from Today) he offers too
+  await p.evaluate((id) => (ui.tutOffered = new Set()) && fxOpen(id, true), ID);
+  await p.waitForTimeout(900);
+  ok("he offers when Today sends the child straight in", !!(await p.$(".tutoffer")));
+  await p.click('#fxDlg [data-fx="tutorno"], .tutoffer [data-fx="tutorno"]');
+  // the chat with IAm on a unit has a way into the lesson too
+  await p.evaluate(() => fxChat("", false, iamWhere()));
+  await p.waitForTimeout(300);
+  ok(
+    "the chat on a unit offers to continue teaching it",
+    await p.evaluate(() =>
+      /teaching this unit/.test(document.querySelector('#fxChat [data-cx="teach"]')?.innerText || ""),
+    ),
+  );
+  await p.click('#fxChat [data-cx="teach"]');
+  await p.waitForTimeout(400);
+  ok(
+    "it opens the lesson",
+    await p.evaluate(() => document.getElementById("fxTutor").open && !document.getElementById("fxChat").open),
+  );
+  await p.evaluate(() => document.getElementById("fxTutor").close());
   await p.evaluate((id) => fxOpen(id), ID);
   await p.waitForTimeout(700);
   ok("he does not ask again for the same unit", !(await p.$(".tutoffer")));
