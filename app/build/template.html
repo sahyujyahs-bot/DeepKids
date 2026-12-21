@@ -5078,6 +5078,10 @@ dialog .fxfab {
   background: var(--sunk);
   color: var(--ink);
 }
+.iamchap {
+  margin: 0;
+  padding: 8px 16px 0;
+}
 .fxmsgs {
   flex: 1;
   overflow-y: auto;
@@ -5107,7 +5111,28 @@ dialog .fxfab {
   opacity: 0.6;
 }
 .tutok {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
   max-width: 100%;
+  padding: 18px 16px;
+  text-align: center;
+}
+.tutok .btn {
+  width: 100%;
+}
+.tutnote,
+.tutvoice {
+  margin: 0;
+}
+.tutnote {
+  color: var(--muted);
+  font-size: var(--fs-small);
+  text-align: left;
+}
+.tutvoice {
+  display: grid;
+  gap: 2px;
 }
 .tutmic[aria-pressed="true"] {
   background: var(--peri);
@@ -18905,7 +18930,7 @@ async function fxOpen(id, straightIn, from, part) {
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
-  tutOffer(u); // also when Today sends the child straight into a part
+  tutOffer(u, FXSI >= 0 ? FXALL.sections[FXSI] : null); // also when a button sends the child straight into a part: IAm then offers that part
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -77482,11 +77507,15 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Keep talking until you actually need their answer: carry straight on with the next part of the story, step or idea. Stop only when you have asked them something or they need to do something, and end with that question or instruction so they know it's their turn. If they ask you not to ask questions, don't: keep telling.
 - Lead them to answers with follow-up questions, one at a time, mixed with telling so it is never a quiz. Don't say "wrong": give a small clue. After two or three nudges, or if they are stuck or fed up, tell them the answer gently and move on. If they say "just tell me", "move on" or "continue", stop asking and tell them the point.
 - If they ask something or wander off, follow them for a bit, using the optional parts if they help, then bring them back naturally. If it's not suitable for a child, say so kindly and steer back.
-- Activities and experiments: say what you'll do and why, ask them to get what's needed, then take them through it one step at a time. Wait for "done", and ask what they notice. Remind them to ask a grown-up for anything with heat, knives or sharp things.
-- Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
+- Every part is taught hands-on, never just read out: you hand-hold, walk them through, ask questions and help them think, and you say when something is optional.
+- Activities, experiments, games and projects: first say what you will do and why, then list the things they will need and wait until they say they have them. Only then walk them through it one small step at a time, and wait for "done" after each step that needs doing. Ask what they notice, and help them think about why. Remind them to ask a grown-up for anything with heat, knives or sharp things.
+- 3D scenes: put the scene on their screen with SHOW, tell them to try it (turn it, move the sliders), and wait. Then help them along with one clear thing to try at a time, and ask a question about each thing they change: what do you see, what happened when you moved it, why do you think so? Do this for each scene.
+- Games with others: if the game needs a parent, friend or sibling, say so and offer to do it later. Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
 - Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
+- Every time you move to a new part, say its name and what kind of part it is, in a warm sentence, before you teach it, and say when a part is only an offer. Like this: "Before we begin, let's do an activity." "Let's think about some questions." "Do you want to hear a story now?" "Let's learn some core ideas now." "Do you want to try a 3D simulation?" "Let's do an experiment next." "Do you want to learn how we found out?" "We could play a game if you want, with a parent, a friend or a sibling to play with, or we can do that later and carry on with the next part." "Now the next part, thinking: this section is Roots." "And now some big questions for you to think about." Use the part's own title as well, and say it each time, not only the first.
+- When you reach the last part, the quiz (or if the unit has none, when every Main flow part is done), say plainly: "That's the end of our unit." Then say there is a short quiz to see how much they have grasped, and run it: ask the unit's quiz questions one at a time, wait for each answer, tell them kindly if it is right, and give the answer with its reason if not. At the end say how they did.
 - Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart), [equation N: the equations] or [3D scene N: its name]. A 3D scene is a live picture the child can turn and change with sliders: put it on their screen when the idea is something to try, and invite them to play with it ("slide it and tell me what you see"). When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
@@ -77592,6 +77621,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
       .join(" | ") || "none left"
   }`;
   const input = `The child is about ${age} years old. ${tutKid()}
+${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
@@ -78317,13 +78347,15 @@ function tutDialog() {
   return d;
 }
 // when a unit opens, the lion already on screen offers to teach it: a cloud by him, said aloud; once for each unit while the app stays open
-function tutOffer(u) {
+function tutOffer(u, focus = null) {
   const fab = document.getElementById("fxFab");
   if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
-  const say = tutSt().units[u.id]?.ts
-      ? "Welcome back! Shall we carry on with this lesson?"
-      : "Hello! Shall I teach you this lesson?",
+  ui.tutFocus = focus;
+  const what = focus ? `this ${FXKC[fxGroup(focus.kind)][0].toLowerCase()}` : "this lesson",
+    say = tutSt().units[u.id]?.ts
+      ? `Welcome back! Shall we carry on with ${what}?`
+      : `Hello! Shall I teach you ${what}?`,
     r = fab.getBoundingClientRect(),
     w = Math.min(300, innerWidth - 24),
     cloud = document.createElement("div");
@@ -78342,7 +78374,7 @@ function tutOffer(u) {
 function tutOfferAnswer(u, yes) {
   document.querySelector(".tutoffer")?.remove();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
-  if (yes) fxTutor(u);
+  if (yes) fxTutor(u, ui.tutFocus);
 }
 // the parent chooses IAm's deep voice (paid in credits) or the phone's own (free)
 const tutVoiceSay = () =>
@@ -78353,16 +78385,16 @@ const tutVoiceSwap = () => (S.tutorPhone ? "Use IAm's deep voice" : "Use the pho
 // the voice line and its short switch button, when IAm's deep voice is on offer
 const tutVoiceHtml = () =>
   window.DK_PLATFORM?.speak
-    ? `<br><span class="xs muted">${tutVoiceSay()}</span><br><button class="link sm" data-tut="phone">${tutVoiceSwap()}</button>`
+    ? `<p class="tutvoice xs muted"><span>${tutVoiceSay()}</span><button class="link xs" data-tut="phone">${tutVoiceSwap()}</button></p>`
     : "";
 function tutVoiceTap(b) {
   S.tutorPhone = !S.tutorPhone;
   save();
   b.textContent = tutVoiceSwap();
-  b.previousElementSibling.previousElementSibling.textContent = tutVoiceSay();
+  b.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
-function fxTutor(u) {
+function fxTutor(u, focus = null) {
   if (!fxTutorOn()) {
     toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
     fxClose();
@@ -78372,7 +78404,7 @@ function fxTutor(u) {
     d = tutDialog();
   FXU = u;
   FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
-  TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
+  TUT = { u, flow: tutFlow(u), chat: [], txt: {}, focus };
   d.querySelector(".tutboard").hidden = true;
   delete d.querySelector(".tutboard").dataset.key;
   d.querySelector(".fxmsgs").dataset.up = "0";
@@ -78382,10 +78414,10 @@ function fxTutor(u) {
   T0.intro = (T0.intro || 0) + 1;
   save();
   d.querySelector(".fxmsgs").innerHTML =
-    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    ${full ? `<br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.` : "<br>A reply takes a credit or so."}
-    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
-    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
+    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : `IAm will teach “${esc(u.title)}”.`}</b>
+    <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name. The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
+    <button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
+    <button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;
   tutMuteDraw();
   tutPauseDraw();
