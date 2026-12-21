@@ -182,7 +182,10 @@ function itemAction(it, a) {
       refresh: [`data-act="refresh" data-date="${today}"`, "Play it"],
       finish: [`data-act="tofinish"`, "Open the list"],
       project: [it.pj?.open || "", it.pj?.state === "going" ? "Continue the project" : "Start the project"],
-      mynote: [`data-act="chapter" data-k="${it.mk}"`, "Open your notes"],
+      mynote: [
+        `data-act="${it.unit ? "mbunit" : "chapter"}" data-k="${it.mk}"`,
+        it.unit ? "Open the unit" : "Open your notes",
+      ],
     }[it.kind] || [`data-act="tlcheck" ${a}`, "Done"]
   );
 }

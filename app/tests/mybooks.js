@@ -158,16 +158,49 @@ const PNG = Buffer.from(
       (await p.evaluate(() => {
         const x = document.getElementById("main").innerText;
         return JSON.stringify({
-          summary: x.includes("Seeds grow into plants."),
+          summary: document.getElementById("main").textContent.includes("Seeds grow into plants."),
           quiz: document.getElementById("main").textContent.includes("What do roots drink?"),
-          fix: x.includes("Roots drink water"),
-          matches: [...document.querySelectorAll(".thingl summary")].some((s) =>
+          fix: document.getElementById("main").textContent.includes("Roots drink water"),
+          matches: [...document.querySelectorAll(".mfold summary")].some((s) =>
             s.innerText.includes("What we have on it"),
           ),
           kept: mbBook(S.mine.books[0].id).text.length > 10,
         });
       })),
   );
+  // added to a matching unit, it is one more part at the end of that unit, for this family
+  const att = await p.evaluate(async () => {
+    const b = S.mine.books[0],
+      hits = mbUnitHits(b);
+    if (!hits.length) return "no unit matches";
+    const id = hits[0].k.slice(5);
+    document.querySelector(`[data-act="mbattach"][data-u="${id}"]`).click();
+    const u = await fxLoad(id),
+      C = fxCards(u),
+      s = C.sections[C.sections.length - 1];
+    return JSON.stringify({
+      part: s.kind + ":" + s.title,
+      cards: C.filter((c) => c.sec === s.id).length,
+      main: fxTabOrder(u, C.sections, "main").includes(C.sections.length - 1),
+    });
+  });
+  out.push("added to a unit: " + att);
+  if (process.env.SHOT) {
+    await p.evaluate(() => document.querySelectorAll(".mbcard details").forEach((d) => (d.open = true)));
+    await p.locator(".mbcard").first().screenshot({ path: process.env.SHOT });
+  }
+  await p.evaluate(() => {
+    dkUnitOpen = () => true; // the check is of the part, not of the free week
+    return fxOpen(mbUnitHits(S.mine.books[0])[0].k.slice(5), true);
+  });
+  await p.waitForTimeout(1500);
+  out.push(
+    "unit opens with the part: " +
+      (await p.evaluate(() =>
+        [...document.querySelectorAll("dialog[open]")].some((d) => d.innerText.includes("Plants")),
+      )),
+  );
+  await p.evaluate(() => fxClose());
   await p.click('[data-act="chapter"][data-k^="mine|"]');
   await p.waitForTimeout(500);
   out.push(

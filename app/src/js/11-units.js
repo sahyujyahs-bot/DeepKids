@@ -594,6 +594,23 @@ function fxCards(u) {
       SL.push({ ...m, n: got.length });
     }
   }
+  // the family's own material that they added to this unit: one more part at the end, only for them
+  for (const b of mbForUnit(u.id)) {
+    const n0 = C.length;
+    mbCards(b).forEach(([html, say], i) => add("mine." + b.id + "." + i, html, say));
+    const got = C.slice(n0),
+      id = "mine-" + b.id;
+    got.forEach((c) => (c.sec = id));
+    SL.push({
+      id,
+      title: b.title,
+      emoji: "📎",
+      kind: "mine",
+      mins: Math.max(3, got.length * 2),
+      lead: "From your own material. Only your family sees this part.",
+      n: got.length,
+    });
+  }
   C.sections = SL;
   return C;
   function fxOne(o) {
@@ -1293,9 +1310,9 @@ const fxTabOrder = (u, SL, f) => {
   if (f === "all") return [];
   const at = (k) => {
       const i = FXMAIN.indexOf(k);
-      return i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
+      return k === "mine" ? FXMAIN.length : i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
     },
-    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story",
+    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story" || s.kind === "mine",
     pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
     main = ["activities", "experiments", "games"]
       .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
