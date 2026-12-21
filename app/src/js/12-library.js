@@ -73,25 +73,144 @@ function dkTrackBrowse() {
   const c = combinedBrowse(sj);
   return { ...c, ctl: chips + c.ctl, sum: [SUBJ[sj], ...c.sum] };
 }
-// a DeepKids subject two ways, picked under View: every unit by level 1 to 5 (the default), or the topics of a class (only where the subject has them)
+// a DeepKids subject three ways, picked under View: by subject area and topic (the default), every unit by level 1 to 5, or the topics of a class (only where the subject has them)
 const hasClassPlan = (sj) => !!DATA.combined?.[sj];
 const dkViewPick = (sj) =>
-  hasClassPlan(sj)
-    ? pickRow(
-        "v",
-        "View",
-        [
-          ["topic", "DeepKids units"],
-          ["class", "Board topic units"],
-        ]
-          .map(
-            ([k, n]) =>
-              `<button class="chip" aria-pressed="${(ui.dkview === "class" ? "class" : "topic") === k}" data-act="dkv" data-v="${k}">${n}</button>`,
+  pickRow(
+    "v",
+    "View",
+    [["subject", "By subject"], ["level", "By level"], ...(hasClassPlan(sj) ? [["class", "Board topic units"]] : [])]
+      .map(
+        ([k, n]) =>
+          `<button class="chip" aria-pressed="${dkView(sj) === k}" data-act="dkv" data-v="${k}">${n}</button>`,
+      )
+      .join(""),
+  );
+const dkView = (sj) =>
+  ui.dkview === "class" && hasClassPlan(sj) ? "class" : ui.dkview === "level" ? "level" : "subject";
+const combinedBrowse = (sj) =>
+  ({ class: combinedTopicList, level: fxTopicLadder, subject: fxSubjectLadder })[dkView(sj)](sj);
+// the areas of science a parent looks for, each with the topics under it; a topic not named here sits under its strand
+const SCI_AREAS = [
+  [
+    "Biology",
+    [
+      "Animals",
+      "Animal behaviour",
+      "Plants",
+      "Seeds, growth and life cycles of plants",
+      "Sorting living things",
+      "Microorganisms",
+      "What is life?",
+      "Evolution: the story of life",
+      "Genes and DNA",
+      "Frontiers of biology",
+      "The chemistry of life",
+    ],
+  ],
+  [
+    "Human body and health",
+    [
+      "Our bodies",
+      "Food and nutrition",
+      "Health and well-being",
+      "Senses and perception",
+      "Mind, brain and memory",
+      "Me and others",
+    ],
+  ],
+  [
+    "Chemistry",
+    [
+      "Chemistry: elements, bonds and reactions",
+      "Chemistry detectives: finding out what things are made of",
+      "Changing materials",
+      "Materials and their properties",
+      "Solids, liquids, gases and particles",
+      "Making things",
+    ],
+  ],
+  ["Physics", []],
+  [
+    "Environmental science",
+    [
+      "Habitats and adaptation",
+      "Living in harmony: the web of life",
+      "Caring for the environment",
+      "Waste",
+      "Water",
+      "Air",
+      "Weather and climate",
+      "Our basic needs",
+    ],
+  ],
+  ["Earth and space", ["Planet Earth", "Sun, Moon, stars and planets", "Day, night, seasons and rhythms of nature"]],
+];
+// every unit of a subject by area (Biology, Physics, Chemistry, Environmental science…) and the topics inside it, every
+// level together or one level at a time, so a parent can scroll to what they are looking for
+function fxSubjectLadder(sj) {
+  const T = DATA.ladder?.[sj] || [];
+  if (!T.length) return { ctl: "", sum: [], count: "", body: "" };
+  const areaOf = (t) => (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(t.name))?.[0]) || t.strand,
+    lvs = [...new Set(T.flatMap((t) => t.levels.map(([l]) => +l)))].sort((a, b) => a - b),
+    lv = lvs.includes(ui.dkl) ? ui.dkl : 0,
+    rows = T.map((t) => ({
+      name: t.name,
+      area: areaOf(t),
+      byLevel: t.levels
+        .filter(([l]) => !lv || +l === lv)
+        .map(([l, L]) => [+l, L.filter(([id]) => DATA.units?.[id]).map(([id]) => DATA.units[id])])
+        .filter(([, L]) => L.length),
+    })).filter((r) => r.byLevel.length),
+    count = (r) => r.byLevel.reduce((n, [, L]) => n + L.length, 0),
+    order = (a) => (SCI_AREAS.findIndex(([n]) => n === a) + 99) % 99,
+    areas = [...new Set(rows.map((r) => r.area))].sort((a, b) => order(a) - order(b)),
+    area = areas.includes(ui.dka) ? ui.dka : areas[0],
+    here = rows.filter((r) => r.area === area),
+    total = here.reduce((n, r) => n + count(r), 0),
+    chip = (on, act, data, label) =>
+      `<button class="chip" aria-pressed="${on}" data-act="${act}" ${data}>${label}</button>`;
+  const body = `<p class="xs muted">${total} unit${total === 1 ? "" : "s"} in ${esc(area)}, by topic. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}</p>
+   <section class="fxnew">${here
+     .map(
+       (r) =>
+         `<h3 class="fxsh">${esc(r.name)} <span class="sm muted">${count(r)}</span></h3>${r.byLevel
+           .map(
+             ([l, L]) =>
+               `${lv ? "" : `<p class="xs muted">Level ${l} · about Class ${DATA.levels?.[l]?.cls || l}</p>`}${fxUnitBtns(L)}`,
+           )
+           .join("")}`,
+     )
+     .join("")}</section>`;
+  return {
+    ctl:
+      dkViewPick(sj) +
+      pickRow(
+        "a",
+        "Area",
+        areas
+          .map((a) =>
+            chip(
+              area === a,
+              "dka",
+              `data-a="${esc(a)}"`,
+              `${esc(a)} ${rows.filter((r) => r.area === a).reduce((n, r) => n + count(r), 0)}`,
+            ),
           )
           .join(""),
-      )
-    : "";
-const combinedBrowse = (sj) => (ui.dkview === "class" && hasClassPlan(sj) ? combinedTopicList(sj) : fxTopicLadder(sj));
+      ) +
+      pickRow(
+        "c",
+        "Level",
+        [[0, "All levels"], ...lvs.map((l) => [l, `Level ${l}`])]
+          .map(([l, n]) => chip(lv === l, "dkl", `data-l="${l}"`, n))
+          .join(""),
+      ),
+    sum: [area, lv ? `Level ${lv}` : "All levels"],
+    count: `${total} units`,
+    body,
+  };
+}
 // every unit of a subject, one level at a time: pick a level, see its units by strand; any open unit can be added to the
 // plan alongside the class plan, and a count says how many more are coming
 function fxTopicLadder(sj) {
@@ -1563,6 +1682,16 @@ Object.assign(ACT, {
   },
   dkv(b) {
     ui.dkview = b.dataset.v;
+    sfx("tap");
+    render();
+  },
+  dka(b) {
+    ui.dka = b.dataset.a;
+    sfx("tap");
+    render();
+  },
+  dkl(b) {
+    ui.dkl = +b.dataset.l;
     sfx("tap");
     render();
   },
