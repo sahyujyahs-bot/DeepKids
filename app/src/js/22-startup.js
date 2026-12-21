@@ -671,9 +671,7 @@ document.addEventListener(
     if (!b) return;
     e.preventDefault();
     e.stopPropagation();
-    await fxOpen(b.dataset.u);
-    const i = (FXALL?.sections || []).findIndex((s) => s.id === b.dataset.p);
-    if (i >= 0) fxGo(i, 0);
+    await fxOpen(b.dataset.u, false, "", "", b.dataset.p);
   },
   true,
 );

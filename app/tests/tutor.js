@@ -334,13 +334,42 @@ const ID = "sci.food.healthy-food.L1";
   await p.click('.tutoffer [data-fx="tutoryes"]');
   ok("saying yes starts the lesson on that part", await p.evaluate(() => TUT?.focus?.id === window.WANT));
   await p.evaluate(() => document.getElementById("fxTutor").close());
+  await p.waitForTimeout(300);
+  // a button for a part by its id (a project's "Start" on Today) names the part too, and the yes button can be tapped
+  const sid = await p.evaluate(async (id) => {
+    ui.tutOffered = new Set();
+    const sec = FXALL.sections.find((q) => q.kind === "projects") || FXALL.sections[FXALL.sections.length - 1];
+    await fxOpen(id, false, "", "", sec.id);
+    window.WANT = sec.id;
+    return sec.title;
+  }, ID);
+  await p.waitForTimeout(900);
+  ok(
+    "a part opened by its id is offered by name, and the yes button is on top",
+    await p.evaluate((w) => {
+      const yes = document.querySelector('.tutoffer [data-fx="tutoryes"]'),
+        r = yes?.getBoundingClientRect(),
+        top = r && document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+      return (document.querySelector(".tutoffer .fxm")?.innerText || "").includes("“" + w + "”") && yes?.contains(top);
+    }, sid),
+  );
+  await p.evaluate(() => fxChat("", false, iamWhere()));
+  await p.waitForTimeout(300);
+  ok(
+    "IAm's own chat offers that part, and the lesson starts on it",
+    await p.evaluate(() => (document.querySelector('#fxChat [data-cx="teach"]')?.innerText || "").includes("“")),
+  );
+  await p.click('#fxChat [data-cx="teach"]');
+  await p.waitForTimeout(400);
+  ok("the chat button starts the lesson on that part", await p.evaluate(() => TUT?.focus?.id === window.WANT));
+  await p.evaluate(() => document.getElementById("fxTutor").close());
   // the chat with IAm on a unit has a way into the lesson too
   await p.evaluate(() => fxChat("", false, iamWhere()));
   await p.waitForTimeout(300);
   ok(
     "the chat on a unit offers to continue teaching it",
     await p.evaluate(() =>
-      /teaching this unit/.test(document.querySelector('#fxChat [data-cx="teach"]')?.innerText || ""),
+      /teaching this unit|Teach me/.test(document.querySelector('#fxChat [data-cx="teach"]')?.innerText || ""),
     ),
   );
   ok(

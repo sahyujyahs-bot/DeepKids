@@ -34,9 +34,7 @@ function qgameView() {
 // opens a unit at one of its games
 async function gameOpen(uid, gid) {
   if (ui.sheet) goBack();
-  await fxOpen(uid);
-  const i = (FXALL?.sections || []).findIndex((x) => x.id === gid);
-  if (i >= 0) fxGo(i, 0);
+  await fxOpen(uid, false, "", "", gid);
 }
 
 // ---------------------------------------------------------------- the puzzles, from one unit's science words

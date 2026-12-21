@@ -1124,7 +1124,9 @@ function fxExit(back) {
   if (FXPUSHED && navHist.length) goBack();
   else fxClose(back);
 }
-async function fxOpen(id, straightIn, from, part) {
+// the part of the open unit the child is in (a project, a game, a lesson part), or null on the unit's own page
+const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
+async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   if (id === lessonLinkId()) lessonLinkDone();
@@ -1156,12 +1158,17 @@ async function fxOpen(id, straightIn, from, part) {
       FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
     );
     FXDIRECT = true;
+  } else if (sec && FXALL.sections.some((x) => x.id === sec)) {
+    fxGo(
+      FXALL.sections.findIndex((x) => x.id === sec),
+      0,
+    ); // straight to one part (a project, an experiment): IAm then offers that part
   } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
-  tutOffer(u, FXSI >= 0 ? FXALL.sections[FXSI] : null); // also when a button sends the child straight into a part: IAm then offers that part
+  tutOffer(u, fxHere()); // also when a button sends the child straight into a part: IAm then offers that part
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -2219,10 +2226,9 @@ const dkLocked = () =>
   );
 // opens a unit at its first experiment
 async function fxOpenExperiment(uid) {
-  await fxOpen(uid);
-  const ids = (FXU?.experiments || []).map((e) => e.id),
-    i = (FXALL?.sections || []).findIndex((x) => ids.includes(x.id));
-  if (i >= 0) fxGo(i, 0);
+  const u = await fxLoad(uid).catch(() => null),
+    ids = (u?.experiments || []).map((e) => e.id);
+  await fxOpen(uid, false, "", "", FXALL?.sections?.find?.((x) => ids.includes(x.id))?.id);
 }
 const fxDaysSince = (d) => Math.round((parse(today) - parse(d)) / 864e5);
 function fxPS(id, p) {
