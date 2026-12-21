@@ -410,7 +410,13 @@ const ID = "sci.food.healthy-food.L1";
   );
   ok(
     "IAm is told to say when science has no deeper definition, and that charge is not a push or pull",
-    await p.evaluate(() => TUT_METHOD.includes("no deeper definition") && TUT_METHOD.includes("not a push or a pull")),
+    await p.evaluate(
+      () =>
+        TUT_METHOD.includes("no deeper definition") &&
+        TUT_METHOD.includes("not a push or a pull") &&
+        TUT_METHOD.includes("say its name") &&
+        TUT_METHOD.includes("short quiz"),
+    ),
   );
   ok(
     "a free photo is not described by the drawing brief; a drawing is",
