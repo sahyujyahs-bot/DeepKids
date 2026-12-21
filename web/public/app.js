@@ -67579,7 +67579,7 @@ SHOW: the number of a [picture N], [equation N] or [3D scene N] card to put on t
 PART: the id (like a1 or e2, as written before each part's title) of the part you are teaching in this reply. Begin every reply with it, and change it the moment you move to another part.
 POS: where you are inside that part, in at most 15 words, and what comes next ("asked question 2 of 4; next: question 3"). Give it in every reply: it is how you find your place again after the child interrupts.
 SKIP: the ids of parts you are setting aside for now, not teaching (the child can't do it, doesn't want it, or you chose to leave it). Leave out when none.
-SAY: what you say aloud. It can run over several sentences and can include quotation marks.
+SAY: what you say aloud. It can run over several sentences and can include quotation marks. Make it easy on the eyes: never one block. Put each idea in its own short paragraph (two sentences at most), with a blank line between paragraphs. For steps, items to gather or choices, use a list, one "- " line each. End with the one question on its own line.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
 SUM: at most 25 words for next time: what you covered, what they understood, what to pick up.
