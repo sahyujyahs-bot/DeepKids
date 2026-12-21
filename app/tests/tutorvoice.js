@@ -264,7 +264,9 @@ const ID = "sci.food.healthy-food.L1";
   await p.waitForTimeout(2200);
   ok(
     "what the child says is sent as their line after a quiet moment",
-    await p.evaluate(() => SENT.length > 0 && SENT[SENT.length - 1].includes("Child: water is inside the cucumber")),
+    await p.evaluate(
+      () => SENT.length > 0 && SENT[SENT.length - 1].includes("Child (by microphone): water is inside the cucumber"),
+    ),
   );
   await p.waitForTimeout(2000);
   const L = await p.evaluate(() => FAKE.listens);

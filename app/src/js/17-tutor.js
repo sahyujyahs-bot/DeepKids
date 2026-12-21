@@ -205,6 +205,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
 - Every time you move to a new part, say its name and what kind of part it is, in a warm sentence, before you teach it, and say when a part is only an offer. Like this: "Before we begin, let's do an activity." "Let's think about some questions." "Do you want to hear a story now?" "Let's learn some core ideas now." "Do you want to try a 3D simulation?" "Let's do an experiment next." "Do you want to learn how we found out?" "We could play a game if you want, with a parent, a friend or a sibling to play with, or we can do that later and carry on with the next part." "Now the next part, thinking: this section is Roots." "And now some big questions for you to think about." Use the part's own title as well, and say it each time, not only the first.
 - When you reach the last part, the quiz (or if the unit has none, when every Main flow part is done), say plainly: "That's the end of our unit." Then say there is a short quiz to see how much they have grasped, and run it: ask the unit's quiz questions one at a time, wait for each answer, tell them kindly if it is right, and give the answer with its reason if not. At the end say how they did.
+- Words marked "by microphone" were typed by a phone that often mishears children, especially Indian accents ("run and go" came out as "rann ko"). If such words don't fit what you just asked, don't build on them: kindly check what they meant with a guess from your question ("Did you say run and go?"), then carry on with their answer.
 - Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart), [equation N: the equations] or [3D scene N: its name]. A 3D scene is a live picture the child can turn and change with sliders: put it on their screen when the idea is something to try, and invite them to play with it ("slide it and tell me what you see"). When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
@@ -271,7 +272,7 @@ function tutReply(text) {
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
 }
-function tutPrompt(said, start, carry) {
+function tutPrompt(said, start, carry, mic) {
   const T = TUT,
     u = T.u,
     id = u.id,
@@ -280,7 +281,7 @@ function tutPrompt(said, start, carry) {
     hits = said ? tutFits(said) : [],
     talk = T.chat
       .slice(-TUTOR_TURNS)
-      .map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t)
+      .map((m) => (m.r === "me" ? (m.mic ? "Child (by microphone): " : "Child: ") : "You: ") + m.t)
       .join("\n"),
     next = T.flow.main.find((x) => !tutDone(id, x)),
     // the whole Main flow in order, in full; a part already done is only named
@@ -318,7 +319,7 @@ ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r =
 
 Talk so far:
 ${talk || "(nothing yet)"}${T.cut ? `\n(You were cut off. You had said: "${T.cut.said}". You had not yet said: "${T.cut.rest}". Answer what the child says now, then pick up again from where you stopped, without repeating what you already said.)` : ""}
-${said ? `Child: ${said}` : ""}
+${said ? `Child${mic ? " (by microphone)" : ""}: ${said}` : ""}
 
 ${TUT_FORMAT}`;
   return [context, input];
@@ -352,7 +353,7 @@ function tutRemember(r) {
   M.turns = (M.turns || 0) + 1;
 }
 
-async function tutTurn(said, start = false, carry = false) {
+async function tutTurn(said, start = false, carry = false, mic = false) {
   const T = TUT,
     d = document.getElementById("fxTutor");
   if (!T || (T.busy && !said)) return;
@@ -365,11 +366,11 @@ async function tutTurn(said, start = false, carry = false) {
   if (said) tutCut(T.say || T.held);
   T.held = T.paused = null;
   tutStopTalk();
-  if (said) T.chat.push({ r: "me", t: said });
+  if (said) T.chat.push({ r: "me", t: said, mic });
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
-    const [context, input] = tutPrompt(said, start, carry);
+    const [context, input] = tutPrompt(said, start, carry, mic);
     T.cut = null;
     // the AI now and then answers with nothing; ask once more before giving up
     let r;
@@ -564,7 +565,11 @@ function tutVisible() {
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
-  iamChapter(document.getElementById("fxTutor"), TUT.flow.main.find((x) => !tutDone(TUT.u.id, x))?.title);
+  // the chapter line shows once the lesson has begun, not on the first card
+  iamChapter(
+    document.getElementById("fxTutor"),
+    TUT.begun ? TUT.flow.main.find((x) => !tutDone(TUT.u.id, x))?.title : "",
+  );
   const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
@@ -582,9 +587,11 @@ function tutSend() {
   if (!q) return;
   clearTimeout(TUT.grace);
   TUT.said = "";
+  const mic = !!TUT.mic;
+  TUT.mic = false;
   ta.value = "";
   d.querySelector(".fxmsgs").dataset.up = "0";
-  tutTurn(q);
+  tutTurn(q, false, false, mic);
 }
 
 /* Voice. IAm says each reply aloud in the phone's voice and the words show as he says them, so a child who can't read
@@ -911,6 +918,7 @@ function tutListen() {
   r.onresult = (e) => {
     heard = [...e.results].map((x) => x[0].transcript).join(" ");
     clearTimeout(T.grace); // still talking
+    T.mic = true;
     ta.value = [T.said, heard].filter(Boolean).join(" ");
   };
   r.onend = () => {
@@ -1115,6 +1123,7 @@ function fxTutor(u, focus = null) {
   d.showModal();
 }
 function tutBegin() {
+  TUT.begun = true;
   tutUnlock();
   tutTurn("", true);
 }
