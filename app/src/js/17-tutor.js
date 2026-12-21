@@ -559,11 +559,12 @@ function tutVisible() {
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
+  iamChapter(document.getElementById("fxTutor"), TUT.flow.main.find((x) => !tutDone(TUT.u.id, x))?.title);
   const left = window.DK_PLATFORM?.plus?.().tutorCredits,
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
   TUT.from ??= left;
-  el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, TUT.from - left)} used now</span>`;
+  iamCredits(el, left, TUT.from);
 }
 const tutScrolled = (e) => {
   const b = e.currentTarget;
@@ -805,6 +806,58 @@ function tutPhoneVoice(sy) {
   sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
   tutSpeakPart(sy);
 }
+// IAm's voice in the plain chat is the same voice as in the lessons: Google's deep voice, the phone's if that fails, silent when turned off
+let IAMTALK = null,
+  IAMAUDIO = null;
+function iamHush() {
+  IAMTALK = null;
+  IAMAUDIO?.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}
+// called from a tap, so the phone lets the sound play when the answer arrives
+function iamUnlock() {
+  if (!window.DK_PLATFORM?.speak || S.tutorMute) return;
+  const a = (IAMAUDIO ||= new Audio());
+  tutHall(a);
+  a.src = TUT_SILENCE;
+  a.play().catch(() => {});
+}
+function iamSpeak(text) {
+  iamHush();
+  const parts = voxSentences(text);
+  if (S.tutorMute || !("speechSynthesis" in window) || !parts.length) return;
+  const sy = (IAMTALK = { parts, at: 0, clips: {}, phone: false });
+  const next = () => {
+    if (IAMTALK !== sy) return;
+    if (++sy.at < parts.length) return one();
+    IAMTALK = null;
+  };
+  const phone = () => {
+    const u = voxUtter(parts[sy.at]);
+    u.onend = u.onerror = next;
+    speechSynthesis.speak(u);
+  };
+  const one = () => {
+    if (IAMTALK !== sy) return;
+    if (!window.DK_PLATFORM?.speak || S.tutorPhone || sy.phone) return phone();
+    for (let i = sy.at; i <= sy.at + 1 && i < parts.length; i++) tutClip(sy, i).catch(() => {});
+    const fail = () => {
+      sy.phone = true;
+      one();
+    };
+    tutClip(sy, sy.at).then((blob) => {
+      if (IAMTALK !== sy) return;
+      const a = (IAMAUDIO ||= new Audio());
+      URL.revokeObjectURL(a.src);
+      a.src = URL.createObjectURL(blob);
+      tutDeepen(a);
+      a.onended = next;
+      a.onerror = fail;
+      a.play().catch(fail);
+    }, fail);
+  };
+  one();
+}
 // hear a voice before choosing it. IAm's deep voice is a short recording that comes with the app, so listening costs nothing.
 let TUT_CLIP = null;
 function tutSample(which) {
@@ -928,10 +981,7 @@ function tutMuteTap() {
   tutMuteDraw();
 }
 function tutMuteDraw() {
-  const b = document.querySelector('#fxTutor [data-tut="mute"]');
-  b.setAttribute("aria-pressed", !!S.tutorMute);
-  b.textContent = S.tutorMute ? "🔇" : "🔊";
-  b.setAttribute("aria-label", S.tutorMute ? "Turn IAm's voice on" : "Turn IAm's voice off");
+  iamMuteDraw(document.querySelector('#fxTutor [data-tut="mute"]'));
 }
 function tutDialog() {
   let d = document.getElementById("fxTutor");
@@ -939,7 +989,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div><p class="iamchap xs muted" hidden></p>
     <div class="tutboard" hidden></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;

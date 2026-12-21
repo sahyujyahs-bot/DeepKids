@@ -323,6 +323,16 @@ const ID = "sci.food.healthy-food.L1";
       /teaching this unit/.test(document.querySelector('#fxChat [data-cx="teach"]')?.innerText || ""),
     ),
   );
+  ok(
+    "the chat has the lesson's header: voice button and chapter line",
+    await p.evaluate(
+      () => !!document.querySelector('#fxChat [data-cx="mute"]') && !!document.querySelector("#fxChat .iamchap"),
+    ),
+  );
+  const was = await p.evaluate(() => !!S.tutorMute);
+  await p.click('#fxChat [data-cx="mute"]');
+  ok("its voice button is the same setting as the lesson's", (await p.evaluate(() => !!S.tutorMute)) === !was);
+  await p.click('#fxChat [data-cx="mute"]');
   await p.click('#fxChat [data-cx="teach"]');
   await p.waitForTimeout(400);
   ok(
