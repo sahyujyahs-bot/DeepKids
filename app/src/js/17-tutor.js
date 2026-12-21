@@ -1119,7 +1119,7 @@ function tutOffer(u, focus = null) {
   if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
   (ui.tutOffered ||= new Set()).add(u.id);
   ui.tutFocus = focus;
-  const what = focus ? `this ${FXKC[fxGroup(focus.kind)][0].toLowerCase()}` : "this lesson",
+  const what = focus ? `“${focus.title}”` : "this lesson",
     say = tutSt().units[u.id]?.ts
       ? `Welcome back! Shall we carry on with ${what}?`
       : `Hello! Shall I teach you ${what}?`,

@@ -324,15 +324,12 @@ const ID = "sci.food.healthy-food.L1";
     ui.tutOffered = new Set();
     await fxOpen(id, false, "", c.key);
     window.WANT = sec.id;
-    return FXKC[fxGroup(sec.kind)][0].toLowerCase();
+    return sec.title;
   }, ID);
   await p.waitForTimeout(900);
   ok(
     "the offer names the part the button led to",
-    await p.evaluate(
-      (w) => new RegExp("this " + w).test(document.querySelector(".tutoffer .fxm")?.innerText || ""),
-      want,
-    ),
+    await p.evaluate((w) => (document.querySelector(".tutoffer .fxm")?.innerText || "").includes("“" + w + "”"), want),
   );
   await p.click('.tutoffer [data-fx="tutoryes"]');
   ok("saying yes starts the lesson on that part", await p.evaluate(() => TUT?.focus?.id === window.WANT));
