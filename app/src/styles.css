@@ -12,6 +12,18 @@
   --lh-head: 1.3;
   --lh-body: 1.5;
   --lh-read: 1.6;
+  /* the text roles: each is one whole font setting. Every rule that sets text uses one: font: var(--t-body). Table in DESIGN.md. */
+  --t-title: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  --t-heading: 400 var(--fs-head) / var(--lh-title) var(--poster);
+  --t-subheading: 700 var(--fs-head) / var(--lh-head) var(--body);
+  --t-subtitle: 700 var(--fs-body) / var(--lh-head) var(--body);
+  --t-body: 400 var(--fs-body) / var(--lh-body) var(--body);
+  --t-reading: 400 var(--fs-head) / var(--lh-read) var(--body);
+  --t-label: 600 var(--fs-body) / var(--lh-head) var(--body);
+  --t-caption: 400 var(--fs-small) / var(--lh-body) var(--body);
+  --t-tag: 700 var(--fs-small) / var(--lh-body) var(--body);
+  --t-figure: 700 var(--fs-title) / 1 var(--body);
+  --t-display: 700 var(--fs-display) / 1 var(--body);
   --tangD: #d9661a;
   --forestD: #3f8559;
   --skyA: #cfefe0;
@@ -66,7 +78,7 @@
 html,
 body {
   -webkit-font-smoothing: antialiased;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body); /* body */
+  font: var(--t-body); /* body */
   color: var(--ink);
   background: var(--bg);
   overflow-x: hidden;
@@ -98,20 +110,20 @@ h4 {
 }
 /* the text roles: DESIGN.md "Type". title and heading are the only Rozha One; everything else is Mukta. */
 h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster); /* title */
+  font: var(--t-title); /* title */
   letter-spacing: 0.005em;
 }
 h2 {
-  font: 400 var(--fs-head) / var(--lh-title) var(--poster); /* heading */
+  font: var(--t-heading); /* heading */
   letter-spacing: 0.005em;
 }
 h3,
 .heading {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body); /* subheading, item titles */
+  font: var(--t-subheading); /* subheading, item titles */
 }
 h4,
 .subtitle {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body); /* subtitle */
+  font: var(--t-subtitle); /* subtitle */
 }
 b,
 strong {
@@ -297,9 +309,8 @@ p {
   padding-block: 10px;
 }
 .hello b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   display: block;
-  line-height: var(--lh-title);
 }
 .hello span {
   display: block;
@@ -461,8 +472,7 @@ main {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
   color: var(--muted);
 }
 .donecard {
@@ -513,10 +523,9 @@ main {
   align-items: center;
 }
 .tr .t {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
   text-align: right;
-  line-height: var(--lh-title);
   white-space: nowrap;
 }
 .tr .t small {
@@ -532,12 +541,11 @@ main {
   display: grid;
 }
 .tcard .m b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .tcard .m span {
-  font-size: var(--fs-small);
+  font: var(--t-tag);
   color: var(--muted);
-  font-weight: 700;
 }
 .tr.done .tcard {
   background: var(--surface);
@@ -563,9 +571,8 @@ main {
   content: "🌿 ";
 }
 .brkline {
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
   color: var(--muted);
-  font-weight: 700;
   padding: 4px 14px;
   border-radius: 999px;
   border: 2px dashed var(--line);
@@ -617,11 +624,10 @@ main {
   transform: rotate(2.5deg);
 }
 .joke .q {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .joke .tap {
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
   opacity: 0.75;
 }
 .joke .eyebrow {
@@ -646,7 +652,7 @@ main {
   box-shadow: var(--lift);
 }
 .daybadge {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   width: 52px;
   height: 52px;
   border-radius: 16px;
@@ -659,14 +665,13 @@ main {
 }
 .daybadge small {
   display: block;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.06em;
 }
 textarea.inp {
   height: auto;
   min-height: 100px;
   padding: 12px 14px;
-  line-height: var(--lh-body);
   resize: vertical;
 }
 dialog.sheet {
@@ -838,8 +843,7 @@ dialog.sheet::backdrop {
   height: 130px;
 }
 .chero p {
-  font-size: var(--fs-body);
-  font-weight: 400;
+  font: var(--t-body);
   max-width: 68%;
 }
 .idea {
@@ -849,7 +853,7 @@ dialog.sheet::backdrop {
   align-items: start;
 }
 .idea .k {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   width: 38px;
   height: 38px;
   border-radius: 13px;
@@ -866,7 +870,6 @@ dialog.sheet::backdrop {
   height: auto;
   min-height: 44px;
   padding: 10px 16px;
-  line-height: var(--lh-head);
   white-space: normal;
   text-align: center;
 }
@@ -901,7 +904,7 @@ dialog.sheet::backdrop {
 }
 .voice .say b {
   display: block;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--c) 55%, var(--ink));
@@ -916,7 +919,7 @@ dialog.sheet::backdrop {
   gap: 4px;
 }
 .mission b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 /* the big ideas of a topic: a turmeric note, ink text */
 .oneness {
@@ -926,7 +929,7 @@ dialog.sheet::backdrop {
   color: var(--ink);
 }
 .oneness p {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body);
+  font: var(--t-subheading);
   margin-top: 6px;
 }
 .oneness .eyebrow {
@@ -969,8 +972,7 @@ dialog.sheet::backdrop {
   overflow-wrap: anywhere;
 }
 .shoprow b {
-  font-size: var(--fs-body);
-  line-height: var(--lh-head);
+  font: var(--t-subtitle);
 }
 /* a phone: the Shop button goes under the item's name, so the name has the full width */
 @media (max-width: 480px) {
@@ -995,8 +997,7 @@ dialog.sheet::backdrop {
   overflow-wrap: anywhere;
 }
 .taskrow b {
-  font-size: var(--fs-body);
-  line-height: var(--lh-head);
+  font: var(--t-subtitle);
 }
 .taskrow.done b {
   text-decoration: line-through;
@@ -1061,7 +1062,7 @@ dialog.sheet::backdrop {
   min-width: 100%;
 }
 .grid th {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: left;
   padding: 8px;
   background: var(--sunk);
@@ -1088,8 +1089,7 @@ dialog.sheet::backdrop {
   border-radius: 999px;
   background: var(--sunk);
   padding: 8px 14px;
-  font-weight: 700;
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
 }
 .token.sel {
   background: var(--sun);
@@ -1115,7 +1115,7 @@ dialog.sheet::backdrop {
 }
 .bucket b {
   width: 100%;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .pad {
   width: 100%;
@@ -1136,8 +1136,7 @@ dialog.sheet::backdrop {
   padding: 10px 12px;
   background: var(--sunk);
   text-align: left;
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
 }
 .mitem.sel {
   background: var(--sun);
@@ -1174,7 +1173,7 @@ dialog.sheet::backdrop {
   border-radius: 14px;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-title) var(--body);
+  font: var(--t-figure);
   background: var(--surface);
   box-shadow: inset 0 0 0 2px var(--line);
 }
@@ -1222,7 +1221,7 @@ dialog.sheet::backdrop {
   border-radius: 11px;
   background: var(--surface);
   box-shadow: 0 3px 0 var(--line);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   padding: 0 6px;
 }
 .kb button.hit {
@@ -1245,7 +1244,7 @@ dialog.sheet::backdrop {
   padding: 28px 22px;
   background: var(--aqua);
   color: #2b2340;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   text-align: center;
   min-height: 160px;
   display: grid;
@@ -1274,7 +1273,7 @@ dialog.sheet::backdrop {
   background: var(--bad);
 }
 .score {
-  font: 700 var(--fs-display) var(--body);
+  font: var(--t-display);
   text-align: center;
   color: var(--tang);
   line-height: 1;
@@ -1292,7 +1291,7 @@ dialog.sheet::backdrop {
   box-shadow:
     0 4px 0 var(--line),
     inset 0 0 0 2px var(--line);
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .oddgrid button.right {
   background: var(--good);
@@ -1317,11 +1316,11 @@ dialog.sheet::backdrop {
   display: grid;
   justify-items: center;
   gap: 2px;
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .day b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: var(--ink);
 }
 .day[aria-pressed="true"] {
@@ -1350,7 +1349,7 @@ dialog.sheet::backdrop {
   left: 0;
   right: 0;
   border-top: 2px dotted var(--line);
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
   padding: 2px 0 0 10px;
 }
@@ -1365,9 +1364,7 @@ dialog.sheet::backdrop {
   position: absolute;
   border-radius: 12px;
   padding: 3px 8px;
-  font-size: var(--fs-small);
-  font-weight: 700;
-  line-height: var(--lh-head);
+  font: var(--t-tag);
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -1398,7 +1395,7 @@ dialog.sheet::backdrop {
   border-radius: 12px;
   border: 0;
   background: var(--sunk);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .dpick button[aria-pressed="true"] {
   background: var(--c, var(--ink));
@@ -1410,7 +1407,7 @@ dialog.sheet::backdrop {
 }
 .field label,
 .field > span {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .fgrid {
@@ -1444,7 +1441,7 @@ dialog.sheet::backdrop {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   background: var(--surface);
   color: var(--ink);
   box-shadow:
@@ -1466,15 +1463,14 @@ dialog.sheet::backdrop {
   animation: bob 1.6s ease-in-out infinite;
 }
 .node .lbl {
-  font: 600 var(--fs-body) / var(--lh-title) var(--body);
+  font: var(--t-label);
   background: color-mix(in srgb, var(--bg) 85%, transparent);
   padding: 2px 6px;
   border-radius: 8px;
 }
 .node .sub {
-  font-size: var(--fs-small);
+  font: var(--t-tag);
   color: var(--muted);
-  font-weight: 700;
 }
 .unit {
   display: grid;
@@ -1490,7 +1486,7 @@ dialog.sheet::backdrop {
   box-shadow: var(--lift);
 }
 .unit .no {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   width: 44px;
   height: 44px;
   border-radius: 14px;
@@ -1538,10 +1534,10 @@ dialog.sheet::backdrop {
 }
 /* the light tiles: ink stars on a sunlit sky */
 .skyt b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .skyt em {
-  font: 700 var(--fs-title) / 1 var(--body);
+  font: var(--t-figure);
   font-style: normal;
   color: color-mix(in srgb, var(--c) 75%, #000);
 }
@@ -1556,10 +1552,10 @@ dialog.sheet::backdrop {
   margin: 2px 0 4px;
 }
 .skyt span {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .skyt small {
-  font: 400 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .skyt .ln line {
@@ -1701,7 +1697,7 @@ dialog.sheet::backdrop {
     cursor: pointer;
   }
   .trackcard b {
-    font: 700 var(--fs-head) / var(--lh-head) var(--body);
+    font: var(--t-subheading);
   }
   .trackcard span {
     font-size: var(--fs-body);
@@ -1729,7 +1725,7 @@ dialog.sheet::backdrop {
 }
 .choice b {
   display: block;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
+  font: var(--t-subheading) !important;
   color: var(--ink) !important;
 }
 .choice span {
@@ -1746,7 +1742,7 @@ dialog.sheet::backdrop {
   border-radius: var(--r-btn);
   border: 1.5px solid var(--rule);
   background: var(--surface);
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .ages button[aria-pressed="true"] {
   background: var(--ink);
@@ -1792,7 +1788,7 @@ dialog.mini::backdrop {
   color: var(--bg);
   padding: 12px 20px;
   border-radius: var(--r-btn);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: center;
   animation: rise 0.25s;
   max-width: calc(100% - 32px);
@@ -1814,7 +1810,7 @@ dialog.mini::backdrop {
 }
 /* a note: one quiet line on a soft track. Also what an empty list says */
 .note {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
   padding: 12px 14px;
   border-radius: 14px;
@@ -1926,7 +1922,7 @@ dialog.mini::backdrop {
 }
 .tag {
   display: inline-block;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-right: 6px;
@@ -1979,7 +1975,7 @@ dialog.mini::backdrop {
   );
 }
 .trkchip {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   padding: 3px 10px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--good) 16%, var(--surface));
@@ -2001,7 +1997,7 @@ dialog.mini::backdrop {
   gap: 8px;
 }
 .ys-top b {
-  font: 400 var(--fs-title) / 1 var(--poster);
+  font: var(--t-title);
 }
 .ysbar {
   position: relative;
@@ -2021,7 +2017,7 @@ dialog.mini::backdrop {
   position: relative;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   color: var(--ink);
   border-left: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
 }
@@ -2120,7 +2116,7 @@ dialog.mini::backdrop {
   background: linear-gradient(140deg, color-mix(in srgb, var(--peri) 35%, var(--surface)), var(--surface));
 }
 .nightbar b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .whos {
   display: flex;
@@ -2132,7 +2128,7 @@ dialog.mini::backdrop {
   border-radius: 999px;
   height: 38px;
   padding: 0 14px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: var(--sunk);
 }
 .whos button[aria-pressed="true"] {
@@ -2168,7 +2164,7 @@ dialog.mini::backdrop {
   border-radius: 18px;
   padding: 10px 14px;
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--ink);
   width: 100%;
 }
@@ -2209,7 +2205,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .mhead span {
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
   text-align: center;
 }
@@ -2230,7 +2226,7 @@ dialog.mini::backdrop {
   gap: 3px;
 }
 .mday b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .mday.out {
   opacity: 0.35;
@@ -2268,7 +2264,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .quote p {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .thumbs {
   display: grid;
@@ -2304,7 +2300,7 @@ dialog.mini::backdrop {
   gap: 2px;
 }
 .rcardj b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .webans {
   display: flex;
@@ -2377,7 +2373,7 @@ dialog.mini::backdrop {
   border-radius: 13px;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   background: color-mix(in srgb, var(--c) 14%, #fff);
   color: color-mix(in srgb, var(--c) 75%, #000);
 }
@@ -2410,7 +2406,7 @@ dialog.mini::backdrop {
   color: inherit;
 }
 .libcard b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .libcard .ico {
   width: 28px;
@@ -2455,7 +2451,7 @@ dialog.mini::backdrop {
   background: color-mix(in srgb, var(--c) 18%, var(--surface));
 }
 .qn {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: color-mix(in srgb, var(--c) 60%, var(--ink));
   text-align: center;
 }
@@ -2488,7 +2484,7 @@ dialog.mini::backdrop {
   border-radius: 18px;
   padding: 8px 14px;
   background: color-mix(in srgb, var(--peri) 22%, var(--surface));
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
 }
 .tt.compact {
@@ -2520,13 +2516,13 @@ dialog.mini::backdrop {
   font: inherit;
 }
 .morebtn span:first-of-type {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .morebtn .xs {
   grid-column: 2;
 }
 .menurow b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .sec > .menurow + .menurow {
   margin-top: -2px;
@@ -2608,8 +2604,7 @@ dialog.mini::backdrop {
 }
 .vst {
   justify-self: start;
-  font-size: var(--fs-small);
-  font-weight: 600;
+  font: var(--t-caption);
   padding: 3px 10px;
   border-radius: 99px;
   background: #eee;
@@ -2647,12 +2642,11 @@ dialog.mini::backdrop {
 }
 .calt {
   display: grid;
-  line-height: var(--lh-title);
   min-width: 92px;
   text-align: center;
 }
 .calt b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
@@ -2685,7 +2679,6 @@ dialog.mini::backdrop {
   min-height: 0;
   height: auto;
   text-align: left;
-  line-height: var(--lh-head);
 }
 .extras {
   display: grid;
@@ -2714,7 +2707,7 @@ dialog.mini::backdrop {
   display: none;
 }
 .hub summary b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .hub summary::after {
   content: "›";
@@ -2748,7 +2741,7 @@ dialog.mini::backdrop {
   border-radius: 99px;
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
 }
 .secchip .n {
@@ -2761,7 +2754,7 @@ dialog.mini::backdrop {
   font-size: var(--fs-small);
 }
 .secchip small {
-  font: 400 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .secchip.on {
@@ -2782,7 +2775,7 @@ dialog.mini::backdrop {
 }
 .hrow .t {
   min-width: 64px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .src {
@@ -2793,7 +2786,7 @@ dialog.mini::backdrop {
   margin-bottom: 10px;
 }
 .src b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .src span {
   font-size: var(--fs-body);
@@ -2816,7 +2809,7 @@ dialog.mini::backdrop {
   background: var(--surface);
 }
 .spent b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .readbtn {
   margin-left: auto;
@@ -2824,11 +2817,11 @@ dialog.mini::backdrop {
   border-radius: 99px;
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
 }
 .stage .kind {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: color-mix(in srgb, var(--c) 55%, var(--ink));
   display: flex;
   align-items: center;
@@ -2854,7 +2847,7 @@ dialog #voxbar {
   bottom: 20px;
 }
 #voxbar .vt {
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   padding: 0 6px;
   white-space: nowrap;
   min-width: 0; /* on a narrow screen the label gives way, never the buttons */
@@ -2882,7 +2875,6 @@ dialog #voxbar {
 .pts li {
   position: relative;
   padding-left: 30px;
-  line-height: var(--lh-body);
   display: grid;
   gap: 4px;
 }
@@ -2895,10 +2887,9 @@ dialog #voxbar {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: var(--fs-small);
+  font: var(--t-tag);
   content: "•";
   background: var(--sunk);
-  font-weight: 700;
 }
 .pts li.p-ask::before {
   content: "?";
@@ -3017,7 +3008,6 @@ table.ftab th {
   padding: 10px 14px;
   border-radius: 18px;
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
 }
 .bub.cl {
   background: #e6e8f6;
@@ -3074,8 +3064,7 @@ table.ftab th {
   display: grid;
   place-items: center;
   background: rgba(43, 35, 64, 0.06);
-  font-weight: 700;
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
   color: inherit;
   text-decoration: none;
 }
@@ -3093,7 +3082,7 @@ table.ftab th {
   gap: 2px;
 }
 .tile b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .tile span {
   font-size: var(--fs-small);
@@ -3196,7 +3185,6 @@ table.ftab th {
   background: #2b2340;
   color: #fff;
   font-size: var(--fs-small);
-  line-height: var(--lh-body);
   padding: 8px 10px;
   border-radius: 10px;
   white-space: pre;
@@ -3243,7 +3231,7 @@ table.rtab th {
   color: rgba(43, 35, 64, 0.65);
 }
 .grade {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   padding: 4px 12px;
   border-radius: 99px;
   background: #fff0c9;
@@ -3270,7 +3258,7 @@ table.rtab th {
   gap: 12px;
 }
 .exqt {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 4px 0;
 }
 .exopt {
@@ -3326,7 +3314,6 @@ table.rtab th {
 }
 .ask.exp {
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
 }
 .zrow {
   display: flex;
@@ -3361,7 +3348,7 @@ table.rtab th {
   color: inherit;
 }
 .iopt b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .iopt span {
   font-size: var(--fs-body);
@@ -3556,7 +3543,6 @@ button.card:active,
   max-height: 240px;
   padding: 8px;
   font-size: var(--fs-head);
-  line-height: var(--lh-body);
 }
 .composer .cbtn,
 .composer .send {
@@ -3625,7 +3611,7 @@ button.card:active,
   border-radius: 999px;
   background: linear-gradient(90deg, #ece8fb, #f7f3e8);
   color: var(--peri);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: left;
   cursor: pointer;
 }
@@ -3642,8 +3628,7 @@ button.card:active,
   border-radius: 999px;
   background: var(--sun);
   color: var(--onbright);
-  font-size: var(--fs-body);
-  font-weight: 700;
+  font: var(--t-subtitle);
 }
 /* Add by hand: a grid of kinds, then only the fields that kind needs */
 .addbox {
@@ -3697,7 +3682,7 @@ button.card:active,
   z-index: 9999;
   pointer-events: none;
   transform: translate(-50%, -50%);
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--forest);
   background: #fff;
   padding: 6px 12px;
@@ -3800,7 +3785,7 @@ button.card:active,
 .mfold > summary b {
   flex: 1;
   min-width: 0;
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 .mfold > summary .ico {
   flex: none;
@@ -3817,7 +3802,7 @@ button.card:active,
   border-radius: 999px;
   background: var(--surface);
   color: var(--muted);
-  font: 600 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   text-align: center;
 }
 .mfold .mfold .mcount {
@@ -3835,7 +3820,7 @@ button.card:active,
   justify-items: start;
 }
 .mbhead h3 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   overflow-wrap: anywhere;
 }
 .mbusy {
@@ -3844,7 +3829,7 @@ button.card:active,
   padding: 12px 14px;
   border-radius: 14px;
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  font: 600 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-label);
 }
 .mbusy span {
   display: flex;
@@ -3864,7 +3849,7 @@ button.card:active,
   animation-delay: 0.3s;
 }
 .mbusy small {
-  font: 400 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .irow {
@@ -3887,7 +3872,7 @@ button.card:active,
   gap: 2px;
 }
 .lrow b {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 @media (min-width: 700px) {
   .shelfgrid {
@@ -3932,7 +3917,7 @@ button.card:active,
   text-shadow: 0 1px 4px #0008;
 }
 .upfile {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--muted);
 }
 .foldhead {
@@ -3950,7 +3935,7 @@ button.card:active,
   display: none;
 }
 .sgrp summary b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .sgrp summary::after {
   content: "›";
@@ -4044,7 +4029,7 @@ button.card:active,
   background: var(--surface);
 }
 .trow b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .tic {
   font-size: var(--fs-head);
@@ -4065,7 +4050,7 @@ button.card:active,
   transition: box-shadow 0.15s;
 }
 .qrow2 b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .qtitle {
   min-width: 0;
@@ -4149,7 +4134,7 @@ button.card:active,
   background: 0 0;
   border: 0;
   padding: 6px 0 0;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink, #2b2340);
   opacity: 0.7;
   cursor: pointer;
@@ -4282,7 +4267,7 @@ button.card:active,
   border-top: 1px solid var(--line);
 }
 .pws b {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .wsframe {
   width: 100%;
@@ -4293,19 +4278,18 @@ button.card:active,
   margin-top: 8px;
 }
 .story h2 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 0 0 10px;
 }
 .story p {
-  font: 400 var(--fs-body) / var(--lh-read) var(--body);
+  font: var(--t-body);
   margin: 0 0 12px;
 }
 .story p.first::first-letter {
   float: left;
-  font-size: var(--fs-display);
+  font: var(--t-display);
   line-height: 1;
   padding: 4px 6px 0 0;
-  font-weight: 700;
 }
 .storyask {
   border-top: 1px solid var(--line);
@@ -4376,7 +4360,7 @@ button.card:active,
   border: 0;
   border-radius: 999px;
   padding: 10px 14px;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   background: #2b2340;
   color: #fff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
@@ -4421,7 +4405,7 @@ button.card:active,
 .dked textarea {
   width: 100%;
   box-sizing: border-box;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   border: 2px solid #e6dfd2;
   border-radius: 12px;
   padding: 10px;
@@ -4438,7 +4422,7 @@ html:has(.fxdlg[open]) {
   border-radius: 50%;
   background: var(--sunk);
   color: var(--ink);
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   flex: none;
 }
 .fximg {
@@ -4479,7 +4463,6 @@ html:has(.fxdlg[open]) {
   max-width: 100%;
   padding: 2px 8px;
   font-size: var(--fs-small);
-  line-height: var(--lh-body);
   color: #fff;
   background: #0008;
   border-top-left-radius: 8px;
@@ -4501,20 +4484,12 @@ html:has(.fxdlg[open]) {
   gap: 12px;
   align-content: start;
 }
-.fxtxt h1 {
-  font-size: var(--fs-title);
-}
-.fxtxt h2 {
-  font-size: var(--fs-head);
-}
 .fxtxt h3 {
-  font-size: var(--fs-head);
   margin-top: 6px;
 }
 .fxtxt p,
 .fxtxt li {
   font-size: var(--fs-head);
-  line-height: var(--lh-body);
 }
 .fxtxt ul {
   margin: 0;
@@ -4534,10 +4509,10 @@ html:has(.fxdlg[open]) {
   text-align: center;
 }
 .fxstory p {
-  font: 400 var(--fs-head) / var(--lh-read) var(--body);
+  font: var(--t-reading);
 }
 .fxkid {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body);
+  font: var(--t-subheading);
 }
 .fxpo {
   background: var(--sunk);
@@ -4567,7 +4542,7 @@ html:has(.fxdlg[open]) {
   border-radius: var(--r-btn);
   background: var(--margin);
   color: #fff;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   text-decoration: none;
 }
 .fxb[aria-pressed="false"] {
@@ -4618,7 +4593,6 @@ html:has(.fxdlg[open]) {
   display: grid;
   gap: 4px;
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
 }
 .fxcats {
   display: flex;
@@ -4647,7 +4621,7 @@ html:has(.fxdlg[open]) {
   list-style: upper-alpha;
 }
 .fxlook summary {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--aqua);
   cursor: pointer;
 }
@@ -4704,7 +4678,7 @@ html:has(.fxdlg[open]) {
 }
 .fxjoke .fxbk2 {
   display: none;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: var(--tangD);
 }
 .fxjoke.on .fxbk2 {
@@ -4718,7 +4692,7 @@ html:has(.fxdlg[open]) {
   gap: 8px;
 }
 .fxqq {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body) !important;
+  font: var(--t-subheading) !important;
 }
 .fxopt {
   text-align: left;
@@ -4726,7 +4700,7 @@ html:has(.fxdlg[open]) {
   background: var(--surface);
   border-radius: var(--r-lg);
   padding: 11px 14px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .fxopt.ok {
   border-color: var(--good);
@@ -4745,7 +4719,7 @@ input.fxin {
   border: 1.5px solid var(--rule);
   border-radius: var(--r);
   padding: 11px 14px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: var(--surface);
   box-shadow: none;
   flex: none;
@@ -4786,7 +4760,7 @@ input.fxin {
   position: absolute;
   margin: 0 4px 4px;
   color: #fff;
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
   pointer-events: none;
   white-space: nowrap;
 }
@@ -4843,7 +4817,7 @@ input.fxin {
   background: var(--surface);
   color: var(--ink);
   box-shadow: var(--lift);
-  font: 700 var(--fs-body) / 1 var(--body);
+  font: var(--t-subtitle);
   cursor: pointer;
 }
 .fxfab.lift .iam {
@@ -4881,7 +4855,7 @@ body.ai-locked .fxfab .iam::after {
 .iamtag {
   background: var(--ink);
   color: #fff;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   border-radius: 999px;
   padding: 1px 10px;
 }
@@ -5059,7 +5033,6 @@ dialog .fxfab {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  line-height: var(--lh-head);
   white-space: nowrap;
 }
 .fxchead .tutcr b {
@@ -5086,7 +5059,6 @@ dialog .fxfab {
   padding: 10px 14px;
   border-radius: 18px;
   font-size: var(--fs-body);
-  line-height: var(--lh-body);
   white-space: pre-wrap;
 }
 .fxm.ai {
@@ -5178,7 +5150,7 @@ body:has(#fxTutor[open]) #fxFab {
   border-radius: 16px;
   padding: 10px 12px;
   resize: none;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: var(--surface);
 }
 .fxcin .fxb {
@@ -5220,7 +5192,7 @@ body:has(#fxTutor[open]) #fxFab {
   min-height: 96px;
   border-radius: 14px;
   padding: 10px;
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
@@ -5271,7 +5243,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxclab {
   min-width: 64px;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--muted);
 }
 .fxcdots {
@@ -5348,7 +5320,7 @@ body:has(#fxTutor[open]) #fxFab {
   fill: var(--sun);
 }
 .fxbtxt {
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   fill: var(--muted);
 }
 .fxwork {
@@ -5356,7 +5328,7 @@ body:has(#fxTutor[open]) #fxFab {
   min-width: 120px;
   padding: 10px 18px;
   text-align: right;
-  font: 700 var(--fs-title) var(--body);
+  font: var(--t-figure);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.12em;
   background: var(--sunk);
@@ -5369,7 +5341,7 @@ body:has(#fxTutor[open]) #fxFab {
   color: var(--good);
 }
 .fxct {
-  font: 700 var(--fs-body) var(--body) !important;
+  font: var(--t-subtitle) !important;
   margin-bottom: 6px;
 }
 .fxsvgw {
@@ -5508,11 +5480,11 @@ body:has(#fxTutor[open]) #fxFab {
   fill: var(--sun);
 }
 .fxnt {
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   fill: var(--ink);
 }
 .fxmt {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   fill: var(--ink);
 }
 .fxe {
@@ -5526,11 +5498,11 @@ body:has(#fxTutor[open]) #fxFab {
   stroke-width: 2;
 }
 .fxop {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   color: var(--muted);
 }
 .fxmove {
-  font: 700 var(--fs-small) / var(--lh-head) var(--body);
+  font: var(--t-tag);
   color: var(--muted);
   max-width: 90px;
   text-align: center;
@@ -5540,7 +5512,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxeqf {
   margin: 0;
-  font: 700 var(--fs-head) / var(--lh-body) var(--body);
+  font: var(--t-subheading);
   color: var(--ink);
 }
 .fxaudio {
@@ -5559,11 +5531,11 @@ body:has(#fxTutor[open]) #fxFab {
   box-shadow: var(--lift);
 }
 .fxsec p {
-  font: 700 var(--fs-head) / var(--lh-body) var(--body) !important;
+  font: var(--t-subheading) !important;
 }
 .fxchd {
   display: block;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--tangD);
 }
 .fxsheet {
@@ -5619,13 +5591,13 @@ body:has(#fxTutor[open]) #fxFab {
   max-height: none;
 }
 .fxsetrow figcaption {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .fxrefn {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
   border-radius: 12px;
   padding: 9px 12px;
-  font: 700 var(--fs-body) var(--body) !important;
+  font: var(--t-subtitle) !important;
 }
 .fxrefn.ok {
   background: color-mix(in srgb, var(--good) 18%, var(--surface));
@@ -5638,7 +5610,7 @@ body:has(#fxTutor[open]) #fxFab {
   border-radius: 999px;
   background: color-mix(in srgb, var(--kc) 16%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   white-space: nowrap;
 }
 .fxroots .fxvoice b {
@@ -5663,7 +5635,7 @@ body.ai-locked [data-fx="photo"]::after {
 }
 .eyebrow,
 .fxeb {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body) !important;
+  font: var(--t-label) !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
   color: var(--muted) !important;
@@ -5730,7 +5702,7 @@ body.ai-locked [data-fx="photo"]::after {
 }
 .tr .t,
 .tr .num {
-  font: 400 var(--fs-body) var(--body) !important;
+  font: var(--t-body) !important;
   color: var(--muted);
 }
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
@@ -5743,13 +5715,12 @@ body.ai-locked [data-fx="photo"]::after {
   gap: 8px;
   min-height: 50px;
   padding: 6px 24px;
-  line-height: var(--lh-head);
   text-align: center;
   border: 0;
   color: #fff;
   border-radius: var(--r-btn) !important;
   box-shadow: none !important;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
+  font: var(--t-subheading) !important;
   letter-spacing: 0.01em;
   background: var(--margin);
   transition:
@@ -5791,7 +5762,7 @@ body.ai-locked [data-fx="photo"]::after {
   background: 0 0;
   border: 0;
   padding: 0;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--aqua);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -5804,7 +5775,7 @@ body.ai-locked [data-fx="photo"]::after {
   white-space: nowrap;
   max-width: 100%;
   border-radius: 999px !important;
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
   background: var(--surface) !important;
   border: 1.5px solid var(--rule);
   color: var(--ink);
@@ -5817,7 +5788,7 @@ body.ai-locked [data-fx="photo"]::after {
   color: var(--muted);
   white-space: nowrap;
   border-radius: 999px !important;
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
 }
 .pill.completed {
   background: var(--aqua) !important;
@@ -5845,7 +5816,7 @@ body.ai-locked [data-fx="photo"]::after {
   padding: 0 16px;
   white-space: nowrap;
   border-radius: 11px !important;
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
   border: 0 !important;
   box-shadow: none !important;
   background: 0 0 !important;
@@ -5868,10 +5839,9 @@ body.ai-locked [data-fx="photo"]::after {
   height: 50px;
   padding: 0 14px;
   background: var(--surface);
-  font-weight: 700;
+  font: var(--t-reading) !important;
   border-radius: var(--r) !important;
   border: 1.5px solid var(--rule) !important;
-  font: 400 var(--fs-head) var(--body) !important;
 }
 .inp:focus {
   outline: 2.5px solid var(--sun);
@@ -5905,7 +5875,7 @@ header.top .iconbtn {
   border-radius: 0 !important;
 }
 .nav button {
-  font: 600 var(--fs-body) var(--body) !important;
+  font: var(--t-label) !important;
   border-radius: 0 !important;
   background: 0 0 !important;
 }
@@ -5944,7 +5914,6 @@ header.top .iconbtn {
   padding: 4px 0 4px 10px;
   border-left: 3px solid var(--rule);
   font-weight: 600;
-  line-height: var(--lh-body);
 }
 .fxtruth {
   padding: 8px 12px;
@@ -5954,19 +5923,17 @@ header.top .iconbtn {
   border-radius: 4px !important;
 }
 .fxtruth h2 {
-  font-family: var(--poster);
+  font: var(--t-heading);
 }
 header.top .hello b {
-  font-family: var(--poster) !important;
-  font-weight: 400 !important;
-  font-size: var(--fs-head) !important;
+  font: var(--t-heading) !important;
 }
 .tcard b,
 .menurow b,
 .tabmenulist button b,
 .bkgrid .card b,
 .strmcard b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
+  font: var(--t-subheading) !important;
 }
 .menurow .ic {
   background: var(--sunbg) !important;
@@ -6008,7 +5975,7 @@ header.top .hello b {
   gap: 3px;
 }
 .fxcont b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxbar {
   flex: 1;
@@ -6119,7 +6086,7 @@ header.top #snd {
 .fxempty p {
   margin: 0;
   padding: 10px 12px;
-  font: 400 var(--fs-body) var(--body) !important;
+  font: var(--t-body) !important;
   color: var(--muted);
 }
 .ob .choice {
@@ -6181,13 +6148,13 @@ header.top #snd {
   border-left: 1.5px solid color-mix(in srgb, var(--sun) 55%, transparent);
 }
 .fxpts b {
-  font: 700 var(--fs-small) / var(--lh-head) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--tang);
 }
 .fxpts span {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--ink);
 }
 .fxdots {
@@ -6237,7 +6204,7 @@ header.top .wrap {
   margin-top: 10px;
 }
 .pickl {
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
@@ -6247,7 +6214,7 @@ header.top .wrap {
   margin-top: 0;
 }
 .fxsh {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 22px 0 4px;
 }
 .fxfold {
@@ -6256,19 +6223,11 @@ header.top .wrap {
   padding: 12px 14px;
   background: #fff;
 }
-.fxfold summary {
-  cursor: pointer;
-  list-style: none;
-}
-.fxfold summary::after {
-  content: " ▾";
-  color: var(--muted);
-}
 #fxlogo {
   border: 0;
   background: 0 0;
   padding: 6px 4px;
-  font: 400 var(--fs-head) / 1 var(--poster);
+  font: var(--t-heading);
   white-space: nowrap;
   color: var(--ink);
   cursor: pointer;
@@ -6347,7 +6306,7 @@ header.top #backTop {
   border-radius: 9px;
   background: var(--tang);
   color: #fff;
-  font: 700 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-tag);
   text-align: center;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -6379,7 +6338,7 @@ header.top #backTop {
   height: 26px;
   border: 2px solid var(--ink);
   border-radius: 50%;
-  font: 700 var(--fs-body) / 1 var(--body);
+  font: var(--t-subtitle);
   color: var(--ink);
 }
 #guide {
@@ -6396,7 +6355,7 @@ header.top #backTop {
   pointer-events: none;
 }
 #guide .gbub b {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 #guide .gbub p {
   margin: 0;
@@ -6441,7 +6400,7 @@ header.top #backTop {
   color: #e6e1f5;
 }
 .rshead h2 {
-  font: 400 var(--fs-title) var(--poster);
+  font: var(--t-title);
   color: #fff;
 }
 .rsgrid {
@@ -6475,7 +6434,7 @@ header.top #backTop {
   padding: 12px 14px 14px;
 }
 .rsbody b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .rstop {
   display: grid;
@@ -6489,7 +6448,7 @@ header.top #backTop {
   border-radius: var(--r-lg);
 }
 .rstop h2 {
-  font: 400 var(--fs-head) / var(--lh-head) var(--poster);
+  font: var(--t-heading);
 }
 .rsdots {
   display: flex;
@@ -6520,7 +6479,6 @@ header.top #backTop {
 }
 .rsflash p {
   font-size: var(--fs-head);
-  line-height: var(--lh-body);
 }
 .rsflash.rs-found,
 .rsflash.rs-think {
@@ -6757,16 +6715,16 @@ header.top #backTop {
   border-radius: 14px;
   background: var(--peri);
   color: #fff;
-  font: 400 var(--fs-title) var(--poster);
+  font: var(--t-title);
   cursor: pointer;
 }
 .memcard.up {
   background: var(--surface);
   color: var(--ink);
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 .memcard.up.word {
-  font: 400 var(--fs-head) / var(--lh-title) var(--poster);
+  font: var(--t-heading);
 }
 .memcard.got {
   background: color-mix(in srgb, var(--good) 22%, var(--surface));
@@ -6784,7 +6742,7 @@ header.top #backTop {
   border-radius: 6px;
   background: var(--sunk);
   color: var(--ink);
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   cursor: pointer;
 }
 .wsgrid button.hit {
@@ -6805,7 +6763,7 @@ header.top #backTop {
   color: var(--muted);
 }
 .pzwin {
-  font: 400 var(--fs-title) var(--poster);
+  font: var(--t-title);
   text-align: center;
 }
 
@@ -6815,7 +6773,7 @@ header.top #backTop {
 .ptitle {
   width: 100%;
   min-width: 0;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--ink);
   background: transparent;
   border: 0;
@@ -6903,7 +6861,7 @@ header.top #backTop {
   padding: 84px 18px 16px;
 }
 .thero h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  font: var(--t-title);
   color: var(--ink);
 }
 /* the day's line: who, which day, how much is done, each on its own small tag, so a line that wraps still looks tidy */
@@ -6912,7 +6870,7 @@ header.top #backTop {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 10px;
-  font: 700 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-tag);
   color: var(--ink);
 }
 .thero p > span {
@@ -6943,7 +6901,7 @@ header.top #backTop {
 .calhead {
   grid-template-columns: 58px 1fr 1fr;
   padding-right: 10px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   text-align: center;
   color: var(--muted);
   display: flex;
@@ -6979,7 +6937,7 @@ header.top #backTop {
 }
 .tt.compact .tr .t {
   color: var(--ink);
-  font: 700 var(--fs-body) var(--body) !important;
+  font: var(--t-subtitle) !important;
 }
 .tt.compact .tr .t small {
   color: var(--muted);
@@ -7083,7 +7041,7 @@ header.top #backTop {
 }
 
 .fxsum {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: color-mix(in srgb, var(--ink) 85%, var(--bg));
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7097,7 +7055,7 @@ header.top #backTop {
 .fxlab {
   display: block;
   margin-top: 10px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .fxlens {
@@ -7117,7 +7075,7 @@ header.top #backTop {
   margin-bottom: 12px;
 }
 .jnyb h3 {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 .jnyb p {
   margin: 0;
@@ -7125,7 +7083,7 @@ header.top #backTop {
 .jnysteps {
   display: grid;
   gap: 10px;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   margin: 0;
   padding-left: 22px;
 }
@@ -7140,7 +7098,7 @@ header.top #backTop {
   padding: 8px 10px;
   border: 1px solid var(--line);
   border-radius: var(--r-card);
-  font: 400 var(--fs-body) var(--body);
+  font: var(--t-body);
   color: var(--ink);
   background: var(--surface);
 }
@@ -7213,7 +7171,7 @@ header.top #backTop {
   grid-template-columns: 1fr minmax(0, 1.4fr) auto;
   align-items: center;
   gap: 8px;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .morow input[type="range"] {
   width: 100%;
@@ -7223,7 +7181,7 @@ header.top #backTop {
   min-width: 3ch;
 }
 .mosay {
-  font: 600 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 .mospin,
@@ -7258,7 +7216,7 @@ header.top #backTop {
   padding-left: 22px;
   display: grid;
   gap: 8px;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
 }
 .fxlearn li::marker {
   color: var(--margin);
@@ -7268,7 +7226,7 @@ header.top #backTop {
   display: inline-block;
   padding: 1px 8px;
   border-radius: 999px;
-  font: 700 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-tag);
   font-style: normal;
   border: 1px solid var(--line);
   color: var(--muted);
@@ -7308,7 +7266,7 @@ header.top #backTop {
   min-height: 32px;
   cursor: pointer;
   list-style: none;
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-subheading);
 }
 .fxfold summary::-webkit-details-marker {
   display: none;
@@ -7317,7 +7275,7 @@ header.top #backTop {
   content: "+";
   flex: none;
   color: var(--muted);
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxfold[open] summary::after {
   content: "\2212";
@@ -7328,7 +7286,7 @@ header.top #backTop {
   list-style: none;
   display: grid;
   gap: 8px;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
 }
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
@@ -7472,10 +7430,10 @@ header.top #backTop {
   min-width: 0;
 }
 .fxuc b {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .fxgist {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7490,10 +7448,10 @@ header.top #backTop {
   border-radius: 999px;
   background: var(--aquabg);
   color: var(--aqua);
-  font: 600 var(--fs-small) var(--body);
+  font: var(--t-caption);
 }
 .fxfacts {
-  font: 400 var(--fs-small) / var(--lh-body) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 .fxfacts b {
@@ -7519,7 +7477,7 @@ header.top #backTop {
   text-align: left;
 }
 .fxfoot .link {
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   color: var(--muted);
 }
 
@@ -7541,7 +7499,6 @@ header.top #backTop {
   background: var(--bg);
   color: var(--ink);
   overflow: hidden;
-  font-family: var(--body);
 }
 .fxdlg::backdrop {
   background: var(--bg);
@@ -7565,8 +7522,7 @@ header.top #backTop {
   min-height: var(--clock);
   padding: 6px 12px;
   text-align: center;
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   color: var(--muted);
   background: var(--surface);
   border-bottom: 1px solid var(--rule);
@@ -7619,20 +7575,20 @@ header.top #backTop {
   padding: 18px 16px 0;
 }
 .fxeb2 {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
   color: var(--margin);
 }
 .fxeb2::first-letter {
   text-transform: uppercase;
 }
 .fxtitle h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  font: var(--t-title);
 }
 .fxtitle > .link {
   margin-top: -8px;
 }
 .fxmeta {
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .fxtiles {
@@ -7650,11 +7606,11 @@ header.top #backTop {
   border-radius: 16px;
   background: var(--surface);
   box-shadow: var(--shadow);
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .fxtiles b {
-  font: 400 var(--fs-title) / 1 var(--poster);
+  font: var(--t-title);
   color: var(--ink);
 }
 .fxstar {
@@ -7754,7 +7710,7 @@ header.top #backTop {
   border: 1.5px solid var(--rule);
   border-radius: 999px;
   background: var(--surface);
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
 }
 .fxjump .ico {
   width: 18px;
@@ -7779,7 +7735,7 @@ header.top #backTop {
   align-items: center;
   gap: 8px;
   margin: 12px 0 10px;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxgroup h2 .ico {
   width: 24px;
@@ -7787,7 +7743,7 @@ header.top #backTop {
 }
 .fxgroup h2 span {
   margin-left: auto;
-  font: 400 var(--fs-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .fxstages {
@@ -7815,7 +7771,7 @@ header.top #backTop {
   border-radius: 999px;
   background: color-mix(in srgb, var(--kc) 18%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   white-space: nowrap;
 }
 .fxstage {
@@ -7824,7 +7780,7 @@ header.top #backTop {
   gap: 6px;
   margin: 20px 0 8px;
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7844,7 +7800,7 @@ header.top #backTop {
 }
 .fxlinked > h2 {
   margin: 0 0 2px;
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .fxlinked > p {
   margin: 0 0 12px;
@@ -7854,7 +7810,7 @@ header.top #backTop {
 .fxlinked h3 {
   margin: 14px 0 6px;
   color: var(--muted);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7915,7 +7871,7 @@ header.top #backTop {
   gap: 2px;
 }
 .fxpt b {
-  font: 700 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-subtitle);
 }
 .fxph > .ico {
   flex: none;
@@ -8018,8 +7974,7 @@ header.top #backTop {
 }
 .fxc .fxtxt h1,
 .fxc .fxtxt h2 {
-  font-family: var(--poster);
-  font-weight: 400;
+  font: var(--t-heading);
 }
 .fxlead {
   text-align: center;
@@ -8039,7 +7994,7 @@ header.top #backTop {
   border-radius: 14px;
 }
 .fxwhat b {
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   color: var(--sunink);
 }
 .fxwhat p {
@@ -8054,7 +8009,7 @@ header.top #backTop {
   vertical-align: 2px;
   border-radius: 50%;
   background: color-mix(in srgb, var(--kc, var(--sun)) 22%, var(--surface));
-  font: 700 var(--fs-body) / 1 var(--body);
+  font: var(--t-subtitle);
 }
 .fxscene {
   overflow: hidden;
@@ -8071,7 +8026,7 @@ header.top #backTop {
   display: none;
 }
 .fxplan h2 {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 .fxplan ol {
   list-style: none;
@@ -8092,7 +8047,7 @@ header.top #backTop {
   border-radius: 12px;
   background: none;
   text-align: left;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
 }
 .fxplan button.now {
   background: var(--sunbg);
@@ -8105,7 +8060,7 @@ header.top #backTop {
   border-radius: 50%;
   background: color-mix(in srgb, var(--kc) 16%, #fff);
   color: var(--kd);
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
 }
 .fxplan .done i {
   background: var(--good);
@@ -8117,7 +8072,7 @@ header.top #backTop {
   white-space: nowrap;
 }
 .fxplan em {
-  font: 400 var(--fs-small) var(--body);
+  font: var(--t-caption);
   color: var(--muted);
 }
 /* a song or a refresher: its name and a close button on a slim bar */
@@ -8133,7 +8088,7 @@ header.top #backTop {
   box-shadow: var(--shadow);
 }
 .fxsolo b {
-  font: 400 var(--fs-head) var(--poster);
+  font: var(--t-heading);
 }
 @media (min-width: 700px) {
   .fxhd {
@@ -8493,7 +8448,7 @@ header.top #backTop {
 /* History (Progress → History): a day heading, then a soft card per finished part with the lesson's picture */
 .hday {
   margin: 16px 0 6px;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--muted);
@@ -8536,7 +8491,7 @@ header.top #backTop {
   min-width: 0;
 }
 .hrow b {
-  font: 600 var(--fs-body) / var(--lh-head) var(--body);
+  font: var(--t-label);
 }
 
 /* the shortcuts at the top of "More for today": a small soft square with an icon */
@@ -8611,7 +8566,7 @@ header.top #backTop {
 .stag {
   padding: 3px 10px;
   border-radius: 99px;
-  font: 700 var(--fs-small) var(--body);
+  font: var(--t-tag);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   background: var(--c, var(--muted));
@@ -8631,11 +8586,11 @@ header.top #backTop {
 }
 .lline {
   margin: 0;
-  font: 400 var(--fs-body) / var(--lh-body) var(--body);
+  font: var(--t-body);
   color: var(--muted);
 }
 .tcard .lline b {
-  font: 700 var(--fs-small) var(--body) !important;
+  font: var(--t-tag) !important;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink);
@@ -8697,12 +8652,10 @@ select.inp {
   height: auto;
   padding: 8px 10px;
   justify-content: center;
-  line-height: var(--lh-head);
   border-radius: 10px !important;
 }
 .lvlchip small {
-  font-weight: 400;
-  font-size: var(--fs-small);
+  font: var(--t-caption);
 }
 .lvrow > .xs {
   grid-column: 3;
@@ -8736,7 +8689,7 @@ select.inp {
   width: 100%;
   padding: 4px 0;
   text-align: left;
-  font: 600 var(--fs-body) var(--body);
+  font: var(--t-label);
   background: none;
   border: 0;
   box-shadow: none;
@@ -8754,7 +8707,7 @@ select.inp {
   border-radius: 8px;
   background: #fff;
   color: #fff;
-  font: 700 var(--fs-body) var(--body);
+  font: var(--t-subtitle);
 }
 .subjtick[aria-pressed="true"] {
   background: var(--forest);
@@ -8777,8 +8730,7 @@ select.inp {
 }
 .substate {
   white-space: nowrap;
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   padding: 1px 8px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--sun) 22%, var(--surface));
@@ -8810,15 +8762,15 @@ select.inp {
   padding-bottom: 24px;
 }
 .cp h1 {
-  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
+  font: var(--t-title);
   margin: 4px 0 0;
 }
 .cp h2 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 0 0 10px;
 }
 .cp h3 {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
   margin: 4px 0;
 }
 .cp .fxcover {
@@ -8844,8 +8796,7 @@ select.inp {
 }
 .cpread summary {
   cursor: pointer;
-  font-weight: 700;
-  font-size: var(--fs-body);
+  font: var(--t-subtitle);
   color: var(--aqua);
 }
 .cpread[open] summary {
@@ -8883,8 +8834,7 @@ select.inp {
   white-space: nowrap;
   padding: 1px 9px;
   border-radius: 999px;
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   color: var(--aqua);
   background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
 }
@@ -8962,16 +8912,14 @@ select.inp {
   justify-content: space-between;
 }
 .cpk {
-  font-size: var(--fs-small);
-  font-weight: 700;
+  font: var(--t-tag);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--c, var(--sky));
 }
 .cpq {
   margin: 6px 0;
-  font-size: var(--fs-head);
-  font-weight: 700;
+  font: var(--t-subheading);
 }
 .cprow {
   margin: 3px 0;
@@ -9003,8 +8951,7 @@ select.inp {
 .cpcheck {
   margin: 0;
   padding-left: 22px;
-  font-size: var(--fs-body);
-  font-weight: 600;
+  font: var(--t-label);
 }
 .cpunits {
   display: grid;
@@ -9155,7 +9102,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
 }
 .uw b {
-  font: 700 var(--fs-head) / var(--lh-head) var(--body);
+  font: var(--t-subheading);
 }
 .uw-unit {
   position: relative;
@@ -9704,8 +9651,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   stroke: var(--bad);
 }
 .cdt {
-  font-size: var(--fs-head);
-  font-weight: 700;
+  font: var(--t-subheading);
   fill: var(--ink);
 }
 .cdlab {

@@ -33,22 +33,23 @@ Every screen is the same family: calm paper, white cards, one red action. The ru
 **Status**: not started = grey pill, in progress = turmeric, done = peacock.
 
 ### Type
-One system for the whole app, enforced by `app/build/check_type_scale.py` (part of `npm run lint`): **two fonts** (Rozha One `--poster`, Mukta `--body`), **five sizes**, **three weights** (400, 600, 700), **four line heights**. Nothing else may appear in `styles.css` or in an inline `style=""`. Give text a role below; never pick a size.
+One system for the whole app, enforced by `app/build/check_type_scale.py` (part of `npm run lint`). Text is set by **role**: every rule that sets text says `font: var(--t-body)` (or another role below) and nothing else. A role is one whole font setting, defined once in `:root` from **two fonts** (Rozha One `--poster`, Mukta `--body`), **five sizes**, **three weights** (400, 600, 700) and **four line heights**. The lint fails on a `font:` that is not a role, a font-family, a line-height other than 1/0/normal, or a role with a size or family beside it. A rule that only changes the size (`font-size: var(--fs-small)`) or adds bold (`font-weight: 700`) keeps the role around it.
 
-| Role | Used for | Font | Size | Weight | Line height | How |
+| Role | Used for | Font | Size | Weight | Line height | Where |
 |---|---|---|---|---|---|---|
-| Title | the page or unit title, the day's greeting | Rozha One | `--fs-title` 26 | 400 | `--lh-title` 1.15 | `h1` |
-| Heading | a section's heading | Rozha One | `--fs-head` 20 | 400 | `--lh-title` 1.15 | `h2` |
-| Subheading | a card's title, an item's title in a list | Mukta | `--fs-head` 20 | 700 | `--lh-head` 1.3 | `h3`, `.heading` |
-| Subtitle | the second line of a card, a small group's title | Mukta | `--fs-body` 15 | 700 | `--lh-head` 1.3 | `h4`, `.subtitle` |
-| Body | sentences to read | Mukta | `--fs-body` 15 | 400 | `--lh-body` 1.5 | `p`, `.sm` |
-| Reading | a story or passage a child reads | Mukta | `--fs-head` 20 | 400 | `--lh-read` 1.6 | in the story's own rule |
-| Button | `.btn` (compact `.btn.sm`/`.btn.xs` use 15) | Mukta | `--fs-head` 20 | 700 | `--lh-head` 1.3 | `.btn` |
-| Label | links, chips, tabs, eyebrow (`.eyebrow`: muted, sentence case) | Mukta | `--fs-body` 15 | 600 | `--lh-head` 1.3 | `.link`, `.chip`, `.eyebrow` |
-| Caption | dates, counts, small print, tags (tags 700) | Mukta | `--fs-small` 12 | 400 | `--lh-body` 1.5 | `.xs` |
-| Display | a big number or emoji, never words | Mukta | `--fs-display` 48 | 700 | 1 | the one rule that needs it |
+| `--t-title` | the page or unit title, the day's greeting | Rozha One | 26 | 400 | 1.15 | `h1` |
+| `--t-heading` | a section's heading, the logo | Rozha One | 20 | 400 | 1.15 | `h2` |
+| `--t-subheading` | a card's title, an item's title in a list, a collapsible section's heading, big buttons | Mukta | 20 | 700 | 1.3 | `h3`, `.heading`, `.btn`, `summary` |
+| `--t-subtitle` | the second line of a card, a small group's title, compact buttons | Mukta | 15 | 700 | 1.3 | `h4`, `.subtitle` |
+| `--t-body` | sentences to read | Mukta | 15 | 400 | 1.5 | `p`, `.sm`, the page |
+| `--t-reading` | a story or passage a child reads | Mukta | 20 | 400 | 1.6 | the story's own rule |
+| `--t-label` | links, chips, tabs, eyebrows | Mukta | 15 | 600 | 1.3 | `.link`, `.chip`, `.eyebrow` |
+| `--t-caption` | dates, counts, small print | Mukta | 12 | 400 | 1.5 | `.xs` |
+| `--t-tag` | a tag or count badge | Mukta | 12 | 700 | 1.5 | pills, tags |
+| `--t-figure` | a big number (a timer, a counter) | Mukta | 26 | 700 | 1 | the one rule that needs it |
+| `--t-display` | a score or an emoji, never words | Mukta | 48 | 700 | 1 | the one rule that needs it |
 
-Bold inside a sentence is `b`/`strong` (700, same size). A new screen picks a role for each piece of text; if none fits, change this table first, then the app.
+Bold inside a sentence is `b`/`strong` (700, same size). A collapsible section's heading is a Subheading, like any other card title. A new screen picks a role for each piece of text; if none fits, change this table and `:root` first, then the app.
 
 ### Space, corners, shadow
 - Space: 4, 8, 12, 16, 20, 30. Inside a card 18; between cards 12; between sections 30 (`.sec`); page gutter 16.
