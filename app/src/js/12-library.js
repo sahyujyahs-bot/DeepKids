@@ -400,11 +400,11 @@ const shelfFor = (u) =>
   );
 function invCard() {
   const D_ = ui.idump || {};
-  return `<section class="card dump"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="fs5">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
+  return `<section class="card dump"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="heading">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
    <textarea class="inp" id="invText" placeholder="Ruskin Bond's The Blue Umbrella, a magnifying glass, Ludo, Snakes and Ladders, a globe, Tinkle comics, a kids' microscope, 2 bar magnets">${esc(D_.text || "")}</textarea>
    <div class="row">${IMGOK ? `<label class="btn soft sm pointer">${icon("plus")}Photos<input type="file" id="invImg" accept="image/*" multiple hidden></label>` : lockBtn("shelf", "btn soft sm", "📷 Photos")}<span class="xs muted">${D_.files?.length ? D_.files.length + " photo" + (D_.files.length > 1 ? "s" : "") + " added" : ""}</span><button class="btn sm" data-act="isort" style="margin-left:auto" ${D_.busy ? "disabled" : ""}>${D_.busy ? "Sorting…" : "Sort it in"}</button></div>
    ${SAMPLE ? "" : `<p class="xs muted">A typed list is sorted on this phone. Reading photos uses AI credits.</p>`}${D_.err ? `<p class="sm err">${esc(D_.err)}</p>` : ""}
-   ${D_.items ? `<div class="col" style="gap:8px">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div style="min-width:0"><b class="h4">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
+   ${D_.items ? `<div class="col" style="gap:8px">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div style="min-width:0"><b class="subtitle">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
 }
 // the lessons planned for this year and after, in order, so each thing owned is matched to the lesson it will be used in
 function invContext() {
@@ -566,7 +566,7 @@ function shelfThing(i, use) {
     pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
   return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
-    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
+    <div class="thingm"><b class="subtitle">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
       (i.imgs?.length || 0) > 1
         ? `<span class="thingpics">${i.imgs.map((m, n) => `<span class="thingph"><img src="${esc(m)}" alt=""><button class="plain" data-act="invpicdel" data-i="${esc(i.id)}" data-n="${n}" aria-label="Remove photo ${n + 1} of ${esc(i.name)}">${icon("close")}</button></span>`).join("")}</span>`
         : ""
@@ -851,7 +851,7 @@ function topicOverview(u, packed) {
     ${packed || !summaryOf(u) ? "" : `<span class="eyebrow" style="margin-top:4px">Summary</span><p>${esc(summaryOf(u))}</p>`}</section>`;
   h += bigIdeas(u);
   if (m === "books")
-    h += `<section class="card r-you tint"><b class="h4">Lesson plans come with DeepKids Plus</b><p class="sm">Ready-made plans for each lesson, big questions, worksheets and games. Switch in App settings.</p></section>`;
+    h += `<section class="card r-you tint"><b class="subtitle">Lesson plans come with DeepKids Plus</b><p class="sm">Ready-made plans for each lesson, big questions, worksheets and games. Switch in App settings.</p></section>`;
   if (u.board !== "gen" && m === "plus")
     h += `<section class="card"><span class="eyebrow">Suggested reading</span><p class="sm">${esc(u.book)}${chNo(u) ? ", " + chNo(u) : ""}${(u.c?.read || []).length ? "; " + u.c.read.map(esc).join("; ") : ""}</p></section>`;
   if (u.board === "gen" && (u.gen.books || []).length)
@@ -885,7 +885,7 @@ function plansTab(u) {
   const O = planOptions(u),
     pk = ((S.planPick || {})[u.k] || {}).full || O.full[0]?.id,
     card = (o, i) =>
-      `<section class="card optcard ${o.id === pk ? "chosen" : ""}"><div class="sech"><b class="h5">${esc(o.name)}</b>${o.id === pk ? `<span class="pill completed">Chosen</span>` : o.placeholder ? `<span class="pill">Placeholder</span>` : o.gen ? `<span class="pill learning">Claude draft</span>` : ""}</div><p class="sm">${esc(o.idea)}</p>${o.parts ? `<ol class="dsteps">${o.parts.map((p) => `<li><span>${esc(p.label)}</span><b>${esc(p.title)}</b><i>${p.mins ? p.mins + " min" : Math.round(p.f * 100) + "%"}</i></li>`).join("")}</ol>` : `<p class="xs muted">${sessionsFor(u)} lesson days, step by step.</p>`}${o.id !== pk ? `<button class="btn sm line self-start" data-act="ppick" data-k="${u.k}" data-o="${o.id}">Use this plan</button>` : ""}</section>`;
+      `<section class="card optcard ${o.id === pk ? "chosen" : ""}"><div class="sech"><b class="heading">${esc(o.name)}</b>${o.id === pk ? `<span class="pill completed">Chosen</span>` : o.placeholder ? `<span class="pill">Placeholder</span>` : o.gen ? `<span class="pill learning">Claude draft</span>` : ""}</div><p class="sm">${esc(o.idea)}</p>${o.parts ? `<ol class="dsteps">${o.parts.map((p) => `<li><span>${esc(p.label)}</span><b>${esc(p.title)}</b><i>${p.mins ? p.mins + " min" : Math.round(p.f * 100) + "%"}</i></li>`).join("")}</ol>` : `<p class="xs muted">${sessionsFor(u)} lesson days, step by step.</p>`}${o.id !== pk ? `<button class="btn sm line self-start" data-act="ppick" data-k="${u.k}" data-o="${o.id}">Use this plan</button>` : ""}</section>`;
   return `<p class="xs muted">Pick one way to teach this chapter. The plans you don't pick come back as games, refreshers and jokes on other days.</p>
    <h3>Full plans</h3>${O.full.map(card).join("")}
    <h3>Short plans · about 30 minutes</h3>${O.busy.map((o, i) => card(o, i + 3)).join("")}`;
@@ -1195,7 +1195,7 @@ function readyCard() {
   return (ui.ready || [])
     .map(
       (r) =>
-        `<section class="card r-you tint"><b class="h5">Your lesson on “${esc(r.topic)}” is ready</b><p class="sm">DeepKids wrote it for you.</p><div class="row"><button class="btn sm accent" data-act="fready" data-id="${esc(r.id)}" data-t="${esc(r.topic)}" data-k="unit|${esc(r.unit_id)}">Open it</button><button class="btn sm soft" data-act="fseen" data-id="${esc(r.id)}">Later</button></div></section>`,
+        `<section class="card r-you tint"><b class="heading">Your lesson on “${esc(r.topic)}” is ready</b><p class="sm">DeepKids wrote it for you.</p><div class="row"><button class="btn sm accent" data-act="fready" data-id="${esc(r.id)}" data-t="${esc(r.topic)}" data-k="unit|${esc(r.unit_id)}">Open it</button><button class="btn sm soft" data-act="fseen" data-id="${esc(r.id)}">Later</button></div></section>`,
     )
     .join("");
 }
@@ -1221,11 +1221,11 @@ function topicsTab() {
       .join("")}</div></div>`,
     // one bar says what is being shown; the filter icon opens every choice in one panel
     browse = (c) =>
-      `<div class="libwide"><div class="sech"><h3 class="fs5">Browse the syllabus</h3></div><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
+      `<div class="libwide"><div class="sech"><h3 class="heading">Browse the syllabus</h3></div><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
   if (track === "dk") {
     h += browse(dkTrackBrowse());
     if (gen.length)
-      h += `<div class="sech"><h3 class="fs5">Explored by families</h3></div>${gen.map((g) => topicRow(genUnit(g))).join("")}`;
+      h += `<div class="sech"><h3 class="heading">Explored by families</h3></div>${gen.map((g) => topicRow(genUnit(g))).join("")}`;
     return h + `</section>`;
   }
   const BT = ["ncert", "cambridge", "nios", "waldorf"],
@@ -1292,7 +1292,7 @@ function swapView() {
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
-       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
+       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="subtitle">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
          ok
            ? ""
            : ` · first: ${need
@@ -1539,7 +1539,7 @@ function viewLibrary() {
     });
     const use = shelfUse(),
       cat = CATS[ui.invCat] ? ui.invCat : "book";
-    h += `<section class="sec"><div class="card"><h3 class="fs5">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
+    h += `<section class="sec"><div class="card"><h3 class="heading">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
      <input class="inp" id="invName" maxlength="60" placeholder="Name, for example Ludo or The Blue Umbrella"><div class="row chips">${Object.entries(
        CATS,
      )
@@ -1559,7 +1559,7 @@ function viewLibrary() {
       .map((c) => {
         const L = LIB.suggest.filter((x) => x[0] === c);
         return L.length
-          ? `<div class="sech"><h3 class="fs5">${CATS[c]}</h3></div><div class="grid2">${L.map(([cat, n, by, why, url]) => `<div class="libcard"><span class="eyebrow">${esc(by)}</span><b>${esc(n)}</b><p class="sm">${esc(why)}</p><div class="row"><a class="btn xs line" href="${esc(url)}" target="_blank" rel="noopener">See it ↗</a>${have.has(n.toLowerCase()) ? `<span class="pill completed">We have it</span>` : `<button class="btn xs soft" data-act="invadd" data-n="${esc(n)}" data-c="${cat}">We have it</button>`}</div></div>`).join("")}</div>`
+          ? `<div class="sech"><h3 class="heading">${CATS[c]}</h3></div><div class="grid2">${L.map(([cat, n, by, why, url]) => `<div class="libcard"><span class="eyebrow">${esc(by)}</span><b>${esc(n)}</b><p class="sm">${esc(why)}</p><div class="row"><a class="btn xs line" href="${esc(url)}" target="_blank" rel="noopener">See it ↗</a>${have.has(n.toLowerCase()) ? `<span class="pill completed">We have it</span>` : `<button class="btn xs soft" data-act="invadd" data-n="${esc(n)}" data-c="${cat}">We have it</button>`}</div></div>`).join("")}</div>`
           : "";
       })
       .join("")}</section>`;
@@ -1571,7 +1571,7 @@ function viewLibrary() {
     ]
       .map(
         ([k, n]) =>
-          `<div class="sech"><h3 class="fs5">${n}</h3></div><div class="card" style="gap:0">${LIB.read[k].map(([ti, d, u]) => `<a class="res" href="${esc(u)}" target="_blank" rel="noopener"><b class="h4">${esc(ti)} ↗</b><span class="sm muted">${esc(d)}</span></a>`).join("")}</div>`,
+          `<div class="sech"><h3 class="heading">${n}</h3></div><div class="card" style="gap:0">${LIB.read[k].map(([ti, d, u]) => `<a class="res" href="${esc(u)}" target="_blank" rel="noopener"><b class="subtitle">${esc(ti)} ↗</b><span class="sm muted">${esc(d)}</span></a>`).join("")}</div>`,
       )
       .join("")}</section>`;
   if (t === "watch")
@@ -1582,7 +1582,7 @@ function viewLibrary() {
     ]
       .map(
         ([k, n]) =>
-          `<div class="sech"><h3 class="fs5">${n}</h3></div><div class="grid2">${LIB.watch[k].map(([ti, d, u]) => `<a class="libcard" href="${esc(u)}" target="_blank" rel="noopener">${icon("play")}<b>${esc(ti)}</b><span class="sm">${esc(d)}</span></a>`).join("")}</div>`,
+          `<div class="sech"><h3 class="heading">${n}</h3></div><div class="grid2">${LIB.watch[k].map(([ti, d, u]) => `<a class="libcard" href="${esc(u)}" target="_blank" rel="noopener">${icon("play")}<b>${esc(ti)}</b><span class="sm">${esc(d)}</span></a>`).join("")}</div>`,
       )
       .join("")}</section>`;
   return h;

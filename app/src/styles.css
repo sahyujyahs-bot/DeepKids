@@ -1,11 +1,17 @@
 /* DeepKids: the one stylesheet for the app. Design tokens are in :root (see app/content/DESIGN.md). */
 :root {
-  /* the type scale: every text size in the app is one of these four (app/build/check_type_scale.py checks it) */
+  /* the type system (app/content/DESIGN.md, "Type"): two fonts, five sizes, three weights, four line heights.
+     app/build/check_type_scale.py fails the build on anything else. */
   --tap: 44px;
-  --fs-small: 12px;
-  --fs-body: 15px;
-  --fs-head: 20px;
-  --fs-title: 26px;
+  --fs-small: 12px; /* caption: meta lines, tags, small print */
+  --fs-body: 15px; /* body, subtitle, label */
+  --fs-head: 20px; /* heading, subheading, item titles, reading text */
+  --fs-title: 26px; /* title */
+  --fs-display: 48px; /* only big numbers and emoji, never words */
+  --lh-title: 1.15;
+  --lh-head: 1.3;
+  --lh-body: 1.5;
+  --lh-read: 1.6;
   --tangD: #d9661a;
   --forestD: #3f8559;
   --skyA: #cfefe0;
@@ -59,6 +65,9 @@
 }
 html,
 body {
+  -webkit-font-smoothing: antialiased;
+  font: 400 var(--fs-body) / var(--lh-body) var(--body); /* body */
+  color: var(--ink);
   background: var(--bg);
   overflow-x: hidden;
 }
@@ -84,11 +93,29 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: var(--body);
-  font-weight: 600;
-  line-height: 1.12;
   margin: 0;
   text-wrap: balance;
+}
+/* the text roles: DESIGN.md "Type". title and heading are the only Rozha One; everything else is Mukta. */
+h1 {
+  font: 400 var(--fs-title) / var(--lh-title) var(--poster); /* title */
+  letter-spacing: 0.005em;
+}
+h2 {
+  font: 400 var(--fs-head) / var(--lh-title) var(--poster); /* heading */
+  letter-spacing: 0.005em;
+}
+h3,
+.heading {
+  font: 700 var(--fs-head) / var(--lh-head) var(--body); /* subheading, item titles */
+}
+h4,
+.subtitle {
+  font: 700 var(--fs-body) / var(--lh-head) var(--body); /* subtitle */
+}
+b,
+strong {
+  font-weight: 700;
 }
 p {
   margin: 0;
@@ -270,9 +297,9 @@ p {
   padding-block: 10px;
 }
 .hello b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   display: block;
-  line-height: 1.1;
+  line-height: var(--lh-title);
 }
 .hello span {
   display: block;
@@ -489,7 +516,7 @@ main {
   font: 600 var(--fs-body) var(--body);
   color: var(--muted);
   text-align: right;
-  line-height: 1.1;
+  line-height: var(--lh-title);
   white-space: nowrap;
 }
 .tr .t small {
@@ -590,11 +617,11 @@ main {
   transform: rotate(2.5deg);
 }
 .joke .q {
-  font: 600 var(--fs-head) / 1.25 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .joke .tap {
   font-size: var(--fs-body);
-  font-weight: 800;
+  font-weight: 700;
   opacity: 0.75;
 }
 .joke .eyebrow {
@@ -619,7 +646,7 @@ main {
   box-shadow: var(--lift);
 }
 .daybadge {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   width: 52px;
   height: 52px;
   border-radius: 16px;
@@ -639,7 +666,7 @@ textarea.inp {
   height: auto;
   min-height: 100px;
   padding: 12px 14px;
-  line-height: 1.5;
+  line-height: var(--lh-body);
   resize: vertical;
 }
 dialog.sheet {
@@ -812,7 +839,7 @@ dialog.sheet::backdrop {
 }
 .chero p {
   font-size: var(--fs-body);
-  font-weight: 500;
+  font-weight: 400;
   max-width: 68%;
 }
 .idea {
@@ -822,7 +849,7 @@ dialog.sheet::backdrop {
   align-items: start;
 }
 .idea .k {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   width: 38px;
   height: 38px;
   border-radius: 13px;
@@ -839,7 +866,7 @@ dialog.sheet::backdrop {
   height: auto;
   min-height: 44px;
   padding: 10px 16px;
-  line-height: 1.3;
+  line-height: var(--lh-head);
   white-space: normal;
   text-align: center;
 }
@@ -899,7 +926,7 @@ dialog.sheet::backdrop {
   color: var(--ink);
 }
 .oneness p {
-  font: 600 var(--fs-head) / 1.4 var(--body);
+  font: 700 var(--fs-head) / var(--lh-body) var(--body);
   margin-top: 6px;
 }
 .oneness .eyebrow {
@@ -943,7 +970,7 @@ dialog.sheet::backdrop {
 }
 .shoprow b {
   font-size: var(--fs-body);
-  line-height: 1.3;
+  line-height: var(--lh-head);
 }
 /* a phone: the Shop button goes under the item's name, so the name has the full width */
 @media (max-width: 480px) {
@@ -969,7 +996,7 @@ dialog.sheet::backdrop {
 }
 .taskrow b {
   font-size: var(--fs-body);
-  line-height: 1.3;
+  line-height: var(--lh-head);
 }
 .taskrow.done b {
   text-decoration: line-through;
@@ -1007,7 +1034,7 @@ dialog.sheet::backdrop {
   border-top: 0;
 }
 .wq .p {
-  font-weight: 800;
+  font-weight: 700;
 }
 .opt {
   text-align: left;
@@ -1061,7 +1088,7 @@ dialog.sheet::backdrop {
   border-radius: 999px;
   background: var(--sunk);
   padding: 8px 14px;
-  font-weight: 800;
+  font-weight: 700;
   font-size: var(--fs-body);
 }
 .token.sel {
@@ -1110,7 +1137,7 @@ dialog.sheet::backdrop {
   background: var(--sunk);
   text-align: left;
   font-size: var(--fs-body);
-  font-weight: 800;
+  font-weight: 700;
 }
 .mitem.sel {
   background: var(--sun);
@@ -1218,7 +1245,7 @@ dialog.sheet::backdrop {
   padding: 28px 22px;
   background: var(--aqua);
   color: #2b2340;
-  font: 600 var(--fs-head) / 1.3 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   text-align: center;
   min-height: 160px;
   display: grid;
@@ -1247,7 +1274,7 @@ dialog.sheet::backdrop {
   background: var(--bad);
 }
 .score {
-  font: 700 60px var(--body);
+  font: 700 var(--fs-display) var(--body);
   text-align: center;
   color: var(--tang);
   line-height: 1;
@@ -1265,7 +1292,7 @@ dialog.sheet::backdrop {
   box-shadow:
     0 4px 0 var(--line),
     inset 0 0 0 2px var(--line);
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .oddgrid button.right {
   background: var(--good);
@@ -1294,7 +1321,7 @@ dialog.sheet::backdrop {
   color: var(--muted);
 }
 .day b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   color: var(--ink);
 }
 .day[aria-pressed="true"] {
@@ -1339,8 +1366,8 @@ dialog.sheet::backdrop {
   border-radius: 12px;
   padding: 3px 8px;
   font-size: var(--fs-small);
-  font-weight: 800;
-  line-height: 1.3;
+  font-weight: 700;
+  line-height: var(--lh-head);
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -1417,7 +1444,7 @@ dialog.sheet::backdrop {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   background: var(--surface);
   color: var(--ink);
   box-shadow:
@@ -1439,7 +1466,7 @@ dialog.sheet::backdrop {
   animation: bob 1.6s ease-in-out infinite;
 }
 .node .lbl {
-  font: 600 var(--fs-body) / 1.15 var(--body);
+  font: 600 var(--fs-body) / var(--lh-title) var(--body);
   background: color-mix(in srgb, var(--bg) 85%, transparent);
   padding: 2px 6px;
   border-radius: 8px;
@@ -1511,7 +1538,7 @@ dialog.sheet::backdrop {
 }
 /* the light tiles: ink stars on a sunlit sky */
 .skyt b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .skyt em {
   font: 700 var(--fs-title) / 1 var(--body);
@@ -1529,10 +1556,10 @@ dialog.sheet::backdrop {
   margin: 2px 0 4px;
 }
 .skyt span {
-  font: 700 var(--fs-body) / 1.3 var(--body);
+  font: 700 var(--fs-body) / var(--lh-head) var(--body);
 }
 .skyt small {
-  font: 500 var(--fs-small) / 1.3 var(--body);
+  font: 400 var(--fs-small) / var(--lh-body) var(--body);
   color: var(--muted);
 }
 .skyt .ln line {
@@ -1674,7 +1701,7 @@ dialog.sheet::backdrop {
     cursor: pointer;
   }
   .trackcard b {
-    font: 700 var(--fs-head) var(--body);
+    font: 700 var(--fs-head) / var(--lh-head) var(--body);
   }
   .trackcard span {
     font-size: var(--fs-body);
@@ -1702,7 +1729,7 @@ dialog.sheet::backdrop {
 }
 .choice b {
   display: block;
-  font: 700 var(--fs-head) var(--body) !important;
+  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
   color: var(--ink) !important;
 }
 .choice span {
@@ -1719,7 +1746,7 @@ dialog.sheet::backdrop {
   border-radius: var(--r-btn);
   border: 1.5px solid var(--rule);
   background: var(--surface);
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .ages button[aria-pressed="true"] {
   background: var(--ink);
@@ -1787,7 +1814,7 @@ dialog.mini::backdrop {
 }
 /* a note: one quiet line on a soft track. Also what an empty list says */
 .note {
-  font: 500 var(--fs-body) / 1.45 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--muted);
   padding: 12px 14px;
   border-radius: 14px;
@@ -2241,7 +2268,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .quote p {
-  font: 600 var(--fs-head) / 1.35 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .thumbs {
   display: grid;
@@ -2277,7 +2304,7 @@ dialog.mini::backdrop {
   gap: 2px;
 }
 .rcardj b {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .webans {
   display: flex;
@@ -2383,7 +2410,7 @@ dialog.mini::backdrop {
   color: inherit;
 }
 .libcard b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .libcard .ico {
   width: 28px;
@@ -2428,7 +2455,7 @@ dialog.mini::backdrop {
   background: color-mix(in srgb, var(--c) 18%, var(--surface));
 }
 .qn {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   color: color-mix(in srgb, var(--c) 60%, var(--ink));
   text-align: center;
 }
@@ -2493,13 +2520,13 @@ dialog.mini::backdrop {
   font: inherit;
 }
 .morebtn span:first-of-type {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .morebtn .xs {
   grid-column: 2;
 }
 .menurow b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .sec > .menurow + .menurow {
   margin-top: -2px;
@@ -2620,12 +2647,12 @@ dialog.mini::backdrop {
 }
 .calt {
   display: grid;
-  line-height: 1.15;
+  line-height: var(--lh-title);
   min-width: 92px;
   text-align: center;
 }
 .calt b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
@@ -2658,7 +2685,7 @@ dialog.mini::backdrop {
   min-height: 0;
   height: auto;
   text-align: left;
-  line-height: 1.25;
+  line-height: var(--lh-head);
 }
 .extras {
   display: grid;
@@ -2734,7 +2761,7 @@ dialog.mini::backdrop {
   font-size: var(--fs-small);
 }
 .secchip small {
-  font: 500 var(--fs-small) var(--body, inherit);
+  font: 400 var(--fs-small) var(--body);
   color: var(--muted);
 }
 .secchip.on {
@@ -2789,7 +2816,7 @@ dialog.mini::backdrop {
   background: var(--surface);
 }
 .spent b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .readbtn {
   margin-left: auto;
@@ -2855,7 +2882,7 @@ dialog #voxbar {
 .pts li {
   position: relative;
   padding-left: 30px;
-  line-height: 1.45;
+  line-height: var(--lh-body);
   display: grid;
   gap: 4px;
 }
@@ -2990,7 +3017,7 @@ table.ftab th {
   padding: 10px 14px;
   border-radius: 18px;
   font-size: var(--fs-body);
-  line-height: 1.4;
+  line-height: var(--lh-body);
 }
 .bub.cl {
   background: #e6e8f6;
@@ -3066,7 +3093,7 @@ table.ftab th {
   gap: 2px;
 }
 .tile b {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .tile span {
   font-size: var(--fs-small);
@@ -3155,7 +3182,7 @@ table.ftab th {
   color: rgba(43, 35, 64, 0.6);
 }
 .tx.on {
-  font-weight: 800;
+  font-weight: 700;
   color: var(--ink);
 }
 .tchart + * {
@@ -3169,7 +3196,7 @@ table.ftab th {
   background: #2b2340;
   color: #fff;
   font-size: var(--fs-small);
-  line-height: 1.45;
+  line-height: var(--lh-body);
   padding: 8px 10px;
   border-radius: 10px;
   white-space: pre;
@@ -3243,7 +3270,7 @@ table.rtab th {
   gap: 12px;
 }
 .exqt {
-  font: 600 var(--fs-head) / 1.35 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   margin: 4px 0;
 }
 .exopt {
@@ -3299,7 +3326,7 @@ table.rtab th {
 }
 .ask.exp {
   font-size: var(--fs-body);
-  line-height: 1.5;
+  line-height: var(--lh-body);
 }
 .zrow {
   display: flex;
@@ -3334,7 +3361,7 @@ table.rtab th {
   color: inherit;
 }
 .iopt b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .iopt span {
   font-size: var(--fs-body);
@@ -3529,7 +3556,7 @@ button.card:active,
   max-height: 240px;
   padding: 8px;
   font-size: var(--fs-head);
-  line-height: 1.45;
+  line-height: var(--lh-body);
 }
 .composer .cbtn,
 .composer .send {
@@ -3860,7 +3887,7 @@ button.card:active,
   gap: 2px;
 }
 .lrow b {
-  font: 600 var(--fs-body) / 1.3 var(--body);
+  font: 600 var(--fs-body) / var(--lh-head) var(--body);
 }
 @media (min-width: 700px) {
   .shelfgrid {
@@ -3923,7 +3950,7 @@ button.card:active,
   display: none;
 }
 .sgrp summary b {
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .sgrp summary::after {
   content: "›";
@@ -4122,7 +4149,7 @@ button.card:active,
   background: 0 0;
   border: 0;
   padding: 6px 0 0;
-  font: 600 var(--fs-body) var(--body, system-ui);
+  font: 600 var(--fs-body) var(--body);
   color: var(--ink, #2b2340);
   opacity: 0.7;
   cursor: pointer;
@@ -4266,17 +4293,17 @@ button.card:active,
   margin-top: 8px;
 }
 .story h2 {
-  font: 600 var(--fs-head) / 1.2 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   margin: 0 0 10px;
 }
 .story p {
-  font: var(--fs-body) / 1.7 var(--body);
+  font: 400 var(--fs-body) / var(--lh-read) var(--body);
   margin: 0 0 12px;
 }
 .story p.first::first-letter {
   float: left;
-  font-size: 46px;
-  line-height: 0.9;
+  font-size: var(--fs-display);
+  line-height: 1;
   padding: 4px 6px 0 0;
   font-weight: 700;
 }
@@ -4394,7 +4421,7 @@ button.card:active,
 .dked textarea {
   width: 100%;
   box-sizing: border-box;
-  font: var(--fs-body) / 1.45 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   border: 2px solid #e6dfd2;
   border-radius: 12px;
   padding: 10px;
@@ -4452,7 +4479,7 @@ html:has(.fxdlg[open]) {
   max-width: 100%;
   padding: 2px 8px;
   font-size: var(--fs-small);
-  line-height: 1.4;
+  line-height: var(--lh-body);
   color: #fff;
   background: #0008;
   border-top-left-radius: 8px;
@@ -4466,7 +4493,7 @@ html:has(.fxdlg[open]) {
   inset: 0;
   display: grid;
   place-items: center;
-  font-size: 64px;
+  font-size: var(--fs-display);
 }
 .fxtxt {
   padding: 16px 18px 20px;
@@ -4487,7 +4514,7 @@ html:has(.fxdlg[open]) {
 .fxtxt p,
 .fxtxt li {
   font-size: var(--fs-head);
-  line-height: 1.55;
+  line-height: var(--lh-body);
 }
 .fxtxt ul {
   margin: 0;
@@ -4507,13 +4534,10 @@ html:has(.fxdlg[open]) {
   text-align: center;
 }
 .fxstory p {
-  font:
-    500 var(--fs-head) / 1.7 Georgia,
-    "Iowan Old Style",
-    serif;
+  font: 400 var(--fs-head) / var(--lh-read) var(--body);
 }
 .fxkid {
-  font: 600 var(--fs-head) / 1.45 var(--body);
+  font: 700 var(--fs-head) / var(--lh-body) var(--body);
 }
 .fxpo {
   background: var(--sunk);
@@ -4525,7 +4549,7 @@ html:has(.fxdlg[open]) {
   background: color-mix(in srgb, var(--gum) 25%, var(--surface));
   border-radius: 14px;
   padding: 10px 12px;
-  font-weight: 800;
+  font-weight: 700;
 }
 .fxthink {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
@@ -4567,7 +4591,7 @@ html:has(.fxdlg[open]) {
   flex-wrap: wrap;
 }
 .fxbadge {
-  font-weight: 800;
+  font-weight: 700;
   color: var(--forestD);
 }
 .fxbig {
@@ -4585,7 +4609,7 @@ html:has(.fxdlg[open]) {
   padding: 10px 12px;
 }
 .fxask summary {
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
 }
 .fxlist {
@@ -4594,7 +4618,7 @@ html:has(.fxdlg[open]) {
   display: grid;
   gap: 4px;
   font-size: var(--fs-body);
-  line-height: 1.4;
+  line-height: var(--lh-body);
 }
 .fxcats {
   display: flex;
@@ -4680,7 +4704,7 @@ html:has(.fxdlg[open]) {
 }
 .fxjoke .fxbk2 {
   display: none;
-  font: 600 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   color: var(--tangD);
 }
 .fxjoke.on .fxbk2 {
@@ -4694,7 +4718,7 @@ html:has(.fxdlg[open]) {
   gap: 8px;
 }
 .fxqq {
-  font: 700 var(--fs-head) / 1.4 var(--body) !important;
+  font: 700 var(--fs-head) / var(--lh-body) var(--body) !important;
 }
 .fxopt {
   text-align: left;
@@ -5035,7 +5059,7 @@ dialog .fxfab {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  line-height: 1.35;
+  line-height: var(--lh-head);
   white-space: nowrap;
 }
 .fxchead .tutcr b {
@@ -5058,7 +5082,7 @@ dialog .fxfab {
   padding: 10px 14px;
   border-radius: 18px;
   font-size: var(--fs-body);
-  line-height: 1.5;
+  line-height: var(--lh-body);
   white-space: pre-wrap;
 }
 .fxm.ai {
@@ -5125,7 +5149,7 @@ body:has(#fxTutor[open]) #fxFab {
   box-shadow: var(--lift);
 }
 .fxneed a {
-  font-weight: 800;
+  font-weight: 700;
   color: var(--tangD);
 }
 .fxpieces {
@@ -5140,7 +5164,7 @@ body:has(#fxTutor[open]) #fxFab {
   min-height: 96px;
   border-radius: 14px;
   padding: 10px;
-  font: 700 var(--fs-body) / 1.3 var(--body);
+  font: 700 var(--fs-body) / var(--lh-head) var(--body);
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
@@ -5276,11 +5300,8 @@ body:has(#fxTutor[open]) #fxFab {
   min-width: 120px;
   padding: 10px 18px;
   text-align: right;
-  font:
-    700 var(--fs-title) ui-monospace,
-    "SFMono-Regular",
-    Menlo,
-    monospace;
+  font: 700 var(--fs-title) var(--body);
+  font-variant-numeric: tabular-nums;
   letter-spacing: 0.12em;
   background: var(--sunk);
   border-radius: var(--r-lg);
@@ -5449,11 +5470,11 @@ body:has(#fxTutor[open]) #fxFab {
   stroke-width: 2;
 }
 .fxop {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   color: var(--muted);
 }
 .fxmove {
-  font: 700 var(--fs-small) / 1.3 var(--body);
+  font: 700 var(--fs-small) / var(--lh-head) var(--body);
   color: var(--muted);
   max-width: 90px;
   text-align: center;
@@ -5463,7 +5484,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxeqf {
   margin: 0;
-  font: 700 var(--fs-head) / 1.5 var(--body);
+  font: 700 var(--fs-head) / var(--lh-body) var(--body);
   color: var(--ink);
 }
 .fxaudio {
@@ -5482,7 +5503,7 @@ body:has(#fxTutor[open]) #fxFab {
   box-shadow: var(--lift);
 }
 .fxsec p {
-  font: 600 var(--fs-head) / 1.5 var(--body) !important;
+  font: 700 var(--fs-head) / var(--lh-body) var(--body) !important;
 }
 .fxchd {
   display: block;
@@ -5542,7 +5563,7 @@ body:has(#fxTutor[open]) #fxFab {
   max-height: none;
 }
 .fxsetrow figcaption {
-  font: 700 var(--fs-body) / 1.35 var(--body);
+  font: 700 var(--fs-body) / var(--lh-head) var(--body);
 }
 .fxrefn {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
@@ -5584,31 +5605,9 @@ body.ai-locked [data-fx="thinkcard"]::after,
 body.ai-locked [data-fx="photo"]::after {
   content: " 🔒";
 }
-body {
-  -webkit-font-smoothing: antialiased;
-  font: 400 var(--fs-head) / 1.55 var(--body);
-  color: var(--ink);
-  background: var(--bg);
-}
-h1,
-h2 {
-  font-family: var(--poster);
-  font-weight: 400;
-  letter-spacing: 0.005em;
-  line-height: 1.1;
-}
-h3,
-b,
-strong {
-  font-family: var(--body);
-  font-weight: 700;
-}
-.sech h3 {
-  font: 700 var(--fs-head) var(--body);
-}
 .eyebrow,
 .fxeb {
-  font: 600 var(--fs-body) / 1.3 var(--body) !important;
+  font: 600 var(--fs-body) / var(--lh-head) var(--body) !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
   color: var(--muted) !important;
@@ -5675,7 +5674,7 @@ strong {
 }
 .tr .t,
 .tr .num {
-  font: 500 var(--fs-body) var(--body) !important;
+  font: 400 var(--fs-body) var(--body) !important;
   color: var(--muted);
 }
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
@@ -5688,13 +5687,13 @@ strong {
   gap: 8px;
   min-height: 50px;
   padding: 6px 24px;
-  line-height: 1.2;
+  line-height: var(--lh-head);
   text-align: center;
   border: 0;
   color: #fff;
   border-radius: var(--r-btn) !important;
   box-shadow: none !important;
-  font: 700 var(--fs-head) var(--body) !important;
+  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
   letter-spacing: 0.01em;
   background: var(--margin);
   transition:
@@ -5704,15 +5703,16 @@ strong {
 .btn.green {
   background: var(--forest);
 }
-.btn.sm {
-  min-height: 44px;
-  padding: 5px 16px;
-  font-size: var(--fs-body) !important;
-}
+.btn.sm,
 .btn.xs {
   min-height: var(--tap);
-  padding: 4px 12px;
   font-size: var(--fs-body) !important;
+}
+.btn.sm {
+  padding: 5px 16px;
+}
+.btn.xs {
+  padding: 4px 12px;
 }
 .btn.wide {
   flex: 1;
@@ -5737,7 +5737,6 @@ strong {
   padding: 0;
   font: 600 var(--fs-body) var(--body);
   color: var(--aqua);
-  font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -5816,7 +5815,7 @@ strong {
   font-weight: 700;
   border-radius: var(--r) !important;
   border: 1.5px solid var(--rule) !important;
-  font: 500 var(--fs-head) var(--body) !important;
+  font: 400 var(--fs-head) var(--body) !important;
 }
 .inp:focus {
   outline: 2.5px solid var(--sun);
@@ -5889,7 +5888,7 @@ header.top .iconbtn {
   padding: 4px 0 4px 10px;
   border-left: 3px solid var(--rule);
   font-weight: 600;
-  line-height: 1.5;
+  line-height: var(--lh-body);
 }
 .fxtruth {
   padding: 8px 12px;
@@ -5907,8 +5906,11 @@ header.top .hello b {
   font-size: var(--fs-head) !important;
 }
 .tcard b,
-.menurow b {
-  font: 700 var(--fs-head) / 1.25 var(--body) !important;
+.menurow b,
+.tabmenulist button b,
+.bkgrid .card b,
+.strmcard b {
+  font: 700 var(--fs-head) / var(--lh-head) var(--body) !important;
 }
 .menurow .ic {
   background: var(--sunbg) !important;
@@ -5950,7 +5952,7 @@ header.top .hello b {
   gap: 3px;
 }
 .fxcont b {
-  font: 700 var(--fs-head) / 1.2 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .fxbar {
   flex: 1;
@@ -6061,7 +6063,7 @@ header.top #snd {
 .fxempty p {
   margin: 0;
   padding: 10px 12px;
-  font: 500 var(--fs-body) var(--body) !important;
+  font: 400 var(--fs-body) var(--body) !important;
   color: var(--muted);
 }
 .ob .choice {
@@ -6123,13 +6125,13 @@ header.top #snd {
   border-left: 1.5px solid color-mix(in srgb, var(--sun) 55%, transparent);
 }
 .fxpts b {
-  font: 700 var(--fs-small) / 1.2 var(--body);
+  font: 700 var(--fs-small) / var(--lh-head) var(--body);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--tang);
 }
 .fxpts span {
-  font: 500 var(--fs-body) / 1.35 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--ink);
 }
 .fxdots {
@@ -6189,7 +6191,7 @@ header.top .wrap {
   margin-top: 0;
 }
 .fxsh {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   margin: 22px 0 4px;
 }
 .fxfold {
@@ -6210,7 +6212,7 @@ header.top .wrap {
   border: 0;
   background: 0 0;
   padding: 6px 4px;
-  font: 400 clamp(18px, 5.4vw, 22px) / 1 var(--poster);
+  font: 400 var(--fs-head) / 1 var(--poster);
   white-space: nowrap;
   color: var(--ink);
   cursor: pointer;
@@ -6223,7 +6225,7 @@ header.top .wrap {
   color: var(--margin);
 }
 #fxlogo small {
-  font-size: 0.8em;
+  font-size: var(--fs-body);
 }
 /* a narrow phone with the Back button showing: the logo gives up its second word so the four buttons fit inside the screen */
 @media (max-width: 430px) {
@@ -6234,7 +6236,7 @@ header.top .wrap {
 #fxcrumb {
   margin: 0 0 0 var(--rail, 0); /* the same left edge and width as the page below (a wide screen's side bar takes the left) */
   padding-top: 10px;
-  font: 500 var(--fs-body) var(--body);
+  font: 400 var(--fs-body) var(--body);
   color: var(--muted);
 }
 #fxcrumb .wrap {
@@ -6289,7 +6291,7 @@ header.top #backTop {
   border-radius: 9px;
   background: var(--tang);
   color: #fff;
-  font: 700 var(--fs-small) / 18px var(--body);
+  font: 700 var(--fs-small) / var(--lh-body) var(--body);
   text-align: center;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -6417,7 +6419,7 @@ header.top #backTop {
   padding: 12px 14px 14px;
 }
 .rsbody b {
-  font: 600 var(--fs-head) / 1.25 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .rstop {
   display: grid;
@@ -6431,7 +6433,7 @@ header.top #backTop {
   border-radius: var(--r-lg);
 }
 .rstop h2 {
-  font: 400 var(--fs-head) / 1.2 var(--poster);
+  font: 400 var(--fs-head) / var(--lh-head) var(--poster);
 }
 .rsdots {
   display: flex;
@@ -6462,7 +6464,7 @@ header.top #backTop {
 }
 .rsflash p {
   font-size: var(--fs-head);
-  line-height: 1.55;
+  line-height: var(--lh-body);
 }
 .rsflash.rs-found,
 .rsflash.rs-think {
@@ -6705,10 +6707,10 @@ header.top #backTop {
 .memcard.up {
   background: var(--surface);
   color: var(--ink);
-  font: 600 var(--fs-body) / 1.3 var(--body);
+  font: 600 var(--fs-body) / var(--lh-head) var(--body);
 }
 .memcard.up.word {
-  font: 400 var(--fs-head) / 1.1 var(--poster);
+  font: 400 var(--fs-head) / var(--lh-title) var(--poster);
 }
 .memcard.got {
   background: color-mix(in srgb, var(--good) 22%, var(--surface));
@@ -6726,7 +6728,7 @@ header.top #backTop {
   border-radius: 6px;
   background: var(--sunk);
   color: var(--ink);
-  font: 800 var(--fs-body) var(--body);
+  font: 700 var(--fs-body) var(--body);
   cursor: pointer;
 }
 .wsgrid button.hit {
@@ -6740,7 +6742,7 @@ header.top #backTop {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 14px;
-  font-weight: 800;
+  font-weight: 700;
 }
 .wslist .got {
   text-decoration: line-through;
@@ -6845,7 +6847,7 @@ header.top #backTop {
   padding: 84px 18px 16px;
 }
 .thero h1 {
-  font: 400 clamp(22px, 6.6vw, 30px) / 1.15 var(--poster);
+  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
   color: var(--ink);
 }
 /* the day's line: who, which day, how much is done, each on its own small tag, so a line that wraps still looks tidy */
@@ -6854,7 +6856,7 @@ header.top #backTop {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 10px;
-  font: 700 var(--fs-small) / 1.4 var(--body);
+  font: 700 var(--fs-small) / var(--lh-body) var(--body);
   color: var(--ink);
 }
 .thero p > span {
@@ -6925,7 +6927,7 @@ header.top #backTop {
 }
 .tt.compact .tr .t small {
   color: var(--muted);
-  font-weight: 500;
+  font-weight: 400;
 }
 .tt.compact .tcard {
   gap: 10px;
@@ -7025,7 +7027,7 @@ header.top #backTop {
 }
 
 .fxsum {
-  font: 500 var(--fs-body) / 1.5 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: color-mix(in srgb, var(--ink) 85%, var(--bg));
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7067,7 +7069,7 @@ header.top #backTop {
 .jnysteps {
   display: grid;
   gap: 10px;
-  font: 500 var(--fs-body) / 1.45 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   margin: 0;
   padding-left: 22px;
 }
@@ -7082,7 +7084,7 @@ header.top #backTop {
   padding: 8px 10px;
   border: 1px solid var(--line);
   border-radius: var(--r-card);
-  font: 500 var(--fs-body) var(--body);
+  font: 400 var(--fs-body) var(--body);
   color: var(--ink);
   background: var(--surface);
 }
@@ -7165,7 +7167,7 @@ header.top #backTop {
   min-width: 3ch;
 }
 .mosay {
-  font: 600 var(--fs-body) / 1.4 var(--body);
+  font: 600 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--muted);
 }
 .mospin,
@@ -7200,7 +7202,7 @@ header.top #backTop {
   padding-left: 22px;
   display: grid;
   gap: 8px;
-  font: 500 var(--fs-body) / 1.4 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
 }
 .fxlearn li::marker {
   color: var(--margin);
@@ -7210,7 +7212,7 @@ header.top #backTop {
   display: inline-block;
   padding: 1px 8px;
   border-radius: 999px;
-  font: 700 var(--fs-small) / 1.5 var(--body);
+  font: 700 var(--fs-small) / var(--lh-body) var(--body);
   font-style: normal;
   border: 1px solid var(--line);
   color: var(--muted);
@@ -7259,7 +7261,7 @@ header.top #backTop {
   content: "+";
   flex: none;
   color: var(--muted);
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .fxfold[open] summary::after {
   content: "\2212";
@@ -7270,7 +7272,7 @@ header.top #backTop {
   list-style: none;
   display: grid;
   gap: 8px;
-  font: 500 var(--fs-body) / 1.4 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
 }
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
@@ -7376,10 +7378,10 @@ header.top #backTop {
   min-width: 0;
 }
 .fxuc b {
-  font: 700 var(--fs-body) / 1.25 var(--body);
+  font: 700 var(--fs-body) / var(--lh-head) var(--body);
 }
 .fxgist {
-  font: 500 var(--fs-body) / 1.35 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--muted);
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7397,7 +7399,7 @@ header.top #backTop {
   font: 600 var(--fs-small) var(--body);
 }
 .fxfacts {
-  font: 500 var(--fs-small) / 1.4 var(--body);
+  font: 400 var(--fs-small) / var(--lh-body) var(--body);
   color: var(--muted);
 }
 .fxfacts b {
@@ -7523,20 +7525,20 @@ header.top #backTop {
   padding: 18px 16px 0;
 }
 .fxeb2 {
-  font: 600 var(--fs-body) / 1.3 var(--body);
+  font: 600 var(--fs-body) / var(--lh-head) var(--body);
   color: var(--margin);
 }
 .fxeb2::first-letter {
   text-transform: uppercase;
 }
 .fxtitle h1 {
-  font: 400 var(--fs-title) / 1.12 var(--poster);
+  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
 }
 .fxtitle > .link {
   margin-top: -8px;
 }
 .fxmeta {
-  font: 500 var(--fs-body) / 1.4 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--muted);
 }
 .fxtiles {
@@ -7554,7 +7556,7 @@ header.top #backTop {
   border-radius: 16px;
   background: var(--surface);
   box-shadow: var(--shadow);
-  font: 500 var(--fs-body) / 1.3 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--muted);
 }
 .fxtiles b {
@@ -7683,7 +7685,7 @@ header.top #backTop {
   align-items: center;
   gap: 8px;
   margin: 12px 0 10px;
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .fxgroup h2 .ico {
   width: 24px;
@@ -7691,7 +7693,7 @@ header.top #backTop {
 }
 .fxgroup h2 span {
   margin-left: auto;
-  font: 500 var(--fs-body) var(--body);
+  font: 400 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .fxstages {
@@ -7748,7 +7750,7 @@ header.top #backTop {
 }
 .fxlinked > h2 {
   margin: 0 0 2px;
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .fxlinked > p {
   margin: 0 0 12px;
@@ -7819,7 +7821,7 @@ header.top #backTop {
   gap: 2px;
 }
 .fxpt b {
-  font: 700 var(--fs-body) / 1.25 var(--body);
+  font: 700 var(--fs-body) / var(--lh-head) var(--body);
 }
 .fxph > .ico {
   flex: none;
@@ -7931,7 +7933,7 @@ header.top #backTop {
   background: color-mix(in srgb, var(--kc, var(--sun)) 16%, var(--surface));
 }
 .fxbige {
-  font-size: 84px;
+  font-size: var(--fs-display);
   line-height: 1;
 }
 /* an activity's opening card says what we are doing and why, before anything else */
@@ -7996,7 +7998,7 @@ header.top #backTop {
   border-radius: 12px;
   background: none;
   text-align: left;
-  font: 500 var(--fs-body) / 1.25 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
 }
 .fxplan button.now {
   background: var(--sunbg);
@@ -8021,7 +8023,7 @@ header.top #backTop {
   white-space: nowrap;
 }
 .fxplan em {
-  font: 500 var(--fs-small) var(--body);
+  font: 400 var(--fs-small) var(--body);
   color: var(--muted);
 }
 /* a song or a refresher: its name and a close button on a slim bar */
@@ -8440,7 +8442,7 @@ header.top #backTop {
   min-width: 0;
 }
 .hrow b {
-  font: 600 var(--fs-body) / 1.25 var(--body);
+  font: 600 var(--fs-body) / var(--lh-head) var(--body);
 }
 
 /* the shortcuts at the top of "More for today": a small soft square with an icon */
@@ -8456,18 +8458,6 @@ header.top #backTop {
 }
 
 /* small utility classes, used instead of the same inline style over and over; last in the file so they win ties, as an inline style did */
-.fs5 {
-  font-size: var(--fs-head);
-}
-.fs6 {
-  font-size: var(--fs-head);
-}
-.h4 {
-  font: 600 var(--fs-body) var(--body);
-}
-.h5 {
-  font: 600 var(--fs-head) var(--body);
-}
 .err {
   color: var(--bad);
 }
@@ -8527,7 +8517,7 @@ header.top #backTop {
 .stag {
   padding: 3px 10px;
   border-radius: 99px;
-  font: 800 var(--fs-small) var(--body);
+  font: 700 var(--fs-small) var(--body);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   background: var(--c, var(--muted));
@@ -8547,11 +8537,11 @@ header.top #backTop {
 }
 .lline {
   margin: 0;
-  font: 500 var(--fs-body) / 1.35 var(--body);
+  font: 400 var(--fs-body) / var(--lh-body) var(--body);
   color: var(--muted);
 }
 .tcard .lline b {
-  font: 800 var(--fs-small) var(--body) !important;
+  font: 700 var(--fs-small) var(--body) !important;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink);
@@ -8613,11 +8603,11 @@ select.inp {
   height: auto;
   padding: 8px 10px;
   justify-content: center;
-  line-height: 1.2;
+  line-height: var(--lh-head);
   border-radius: 10px !important;
 }
 .lvlchip small {
-  font-weight: 500;
+  font-weight: 400;
   font-size: var(--fs-small);
 }
 .lvrow > .xs {
@@ -8726,15 +8716,15 @@ select.inp {
   padding-bottom: 24px;
 }
 .cp h1 {
-  font: 400 var(--fs-title) / 1.15 var(--poster);
+  font: 400 var(--fs-title) / var(--lh-title) var(--poster);
   margin: 4px 0 0;
 }
 .cp h2 {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   margin: 0 0 10px;
 }
 .cp h3 {
-  font: 700 var(--fs-head) var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
   margin: 4px 0;
 }
 .cp .fxcover {
@@ -9071,7 +9061,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
 }
 .uw b {
-  font: 700 var(--fs-head) / 1.2 var(--body);
+  font: 700 var(--fs-head) / var(--lh-head) var(--body);
 }
 .uw-unit {
   position: relative;
@@ -9876,5 +9866,4 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   display: grid;
   gap: 8px;
   text-align: center;
-  font-size: var(--fs-6);
 }

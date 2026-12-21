@@ -85,7 +85,7 @@ function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
+    return `<section class="card col"><b class="heading">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
@@ -115,7 +115,7 @@ function billingBody() {
     )
     .join("");
   const email = window.DK_PLATFORM?.user?.()?.email;
-  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="h4">${esc(planSay(P))}</b>
+  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="subtitle">${esc(planSay(P))}</b>
     ${live ? "" : `<p class="sm">You are not on a monthly or yearly plan yet. Nothing is charged until you subscribe.</p>`}
     <p class="sm"><b>Auto-pay:</b> ${esc(autoPaySay(sub))}</p>
     ${now ? `<div class="row" style="justify-content:space-between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
@@ -123,7 +123,7 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="subtitle">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${tutorCard(P)}
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
@@ -143,7 +143,7 @@ function phoneVoiceTune() {
 }
 // IAm teaching a whole unit by talking has its own credits; here is what is left, how he sounds now, and the one top-up
 function tutorCard(P) {
-  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="subtitle">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
     <p class="sm">His voice now: <b>${S.tutorPhone ? "the phone's voice" : "IAm's deep voice"}</b></p>
     <div class="row wrap"><button class="btn accent" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button><button class="btn line" data-act="profile" data-p="voice">Change voice</button></div></section>`;
 }
@@ -153,8 +153,8 @@ function voiceBody() {
     first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="h5">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
-  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
+      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="heading">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
+  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="subtitle">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are sent to make the voice, with your child's first name when he greets them.")}
     <section class="card"><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label></section></div>`;
@@ -184,7 +184,7 @@ function usageBody() {
     tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
     sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
     total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
-  return `<b class="h4">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
+  return `<b class="subtitle">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
@@ -294,7 +294,7 @@ function plusView() {
   setSheetTitle("AI credits");
   const waiting = !!S.plusWait,
     left = window.DK_PLATFORM?.plus?.()?.credits;
-  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="fs6">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
+  return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="heading">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
   ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as you have credits, DeepKids reads it. No need to type it again.</span></div>` : ""}
   <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>

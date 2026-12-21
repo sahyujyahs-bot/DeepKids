@@ -102,7 +102,7 @@ function jnyHome(J) {
    <section class="sec">${J.sessions
      .map(
        (s, i) =>
-         `<button class="menurow jnyrow" ${jnyOpen(J, i) ? `data-act="jnygo" data-k="${J.id}" data-s="${s.id}"` : "disabled"}><span class="fs6">${jnySt(J).done[s.id] ? "✓" : jnyOpen(J, i) ? i + 1 : "🔒"}</span><span><b>${esc(s.title)}</b><br><span class="xs muted">${esc(s.question)} · ${s.minutes} min</span></span>${icon("next")}</button>`,
+         `<button class="menurow jnyrow" ${jnyOpen(J, i) ? `data-act="jnygo" data-k="${J.id}" data-s="${s.id}"` : "disabled"}><span class="heading">${jnySt(J).done[s.id] ? "✓" : jnyOpen(J, i) ? i + 1 : "🔒"}</span><span><b>${esc(s.title)}</b><br><span class="xs muted">${esc(s.question)} · ${s.minutes} min</span></span>${icon("next")}</button>`,
      )
      .join("")}</section>`;
 }

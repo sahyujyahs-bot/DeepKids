@@ -72,7 +72,7 @@ function trivRound() {
    <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;
   const done = T.pick != null;
   return `${top}<p class="sm muted">Level ${T.lv} · Question ${T.i + 1} of ${n} · ${T.score} right so far</p></section>
-   <section class="sec"><div class="card"><b class="h5">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
+   <section class="sec"><div class="card"><b class="heading">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
    ${
      done
        ? `<p class="sm qwhy"><b>${q.opts[T.pick][1] ? "✓ Right." : "✗ Not this time."}</b> ${esc(q.why)}</p><button class="menurow" data-act="fxopen" data-u="${esc(q.u)}"><span><b>${esc(DATA.units[q.u].title)}</b><br><span class="xs muted">The unit this is from · Class ${q.u.slice(-1)}</span></span></button><button class="btn" data-act="trivnext">${T.i + 1 < n ? "Next question" : "See the score"}</button>`

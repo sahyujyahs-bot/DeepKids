@@ -33,16 +33,22 @@ Every screen is the same family: calm paper, white cards, one red action. The ru
 **Status**: not started = grey pill, in progress = turmeric, done = peacock.
 
 ### Type
-Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for everything else. Sizes are the four steps `--fs-small` 12, `--fs-body` 15, `--fs-head` 20, `--fs-title` 26 only (`check_type_scale.py`).
+One system for the whole app, enforced by `app/build/check_type_scale.py` (part of `npm run lint`): **two fonts** (Rozha One `--poster`, Mukta `--body`), **five sizes**, **three weights** (400, 600, 700), **four line heights**. Nothing else may appear in `styles.css` or in an inline `style=""`. Give text a role below; never pick a size.
 
-| Role | Step | Notes |
-|---|---|---|
-| Page title (`.pagetop h1`, unit title) | `--fs-7` 28px | Rozha One |
-| Section heading (`.sech h3`) | `--fs-5` 18px | Mukta 700 |
-| Card title (`b`, `.h5`) | `--fs-5` 18px, `.h4` 16px in tight rows | Mukta 700 |
-| Body | `--fs-5` 18px, `.sm` 14px for helper text | Mukta 400 |
-| Small label (`.xs`) | `--fs-2` 12px | muted |
-| Eyebrow (`.eyebrow`) | `--fs-3` 14px | Mukta 600, muted, sentence case |
+| Role | Used for | Font | Size | Weight | Line height | How |
+|---|---|---|---|---|---|---|
+| Title | the page or unit title, the day's greeting | Rozha One | `--fs-title` 26 | 400 | `--lh-title` 1.15 | `h1` |
+| Heading | a section's heading | Rozha One | `--fs-head` 20 | 400 | `--lh-title` 1.15 | `h2` |
+| Subheading | a card's title, an item's title in a list | Mukta | `--fs-head` 20 | 700 | `--lh-head` 1.3 | `h3`, `.heading` |
+| Subtitle | the second line of a card, a small group's title | Mukta | `--fs-body` 15 | 700 | `--lh-head` 1.3 | `h4`, `.subtitle` |
+| Body | sentences to read | Mukta | `--fs-body` 15 | 400 | `--lh-body` 1.5 | `p`, `.sm` |
+| Reading | a story or passage a child reads | Mukta | `--fs-head` 20 | 400 | `--lh-read` 1.6 | in the story's own rule |
+| Button | `.btn` (compact `.btn.sm`/`.btn.xs` use 15) | Mukta | `--fs-head` 20 | 700 | `--lh-head` 1.3 | `.btn` |
+| Label | links, chips, tabs, eyebrow (`.eyebrow`: muted, sentence case) | Mukta | `--fs-body` 15 | 600 | `--lh-head` 1.3 | `.link`, `.chip`, `.eyebrow` |
+| Caption | dates, counts, small print, tags (tags 700) | Mukta | `--fs-small` 12 | 400 | `--lh-body` 1.5 | `.xs` |
+| Display | a big number or emoji, never words | Mukta | `--fs-display` 48 | 700 | 1 | the one rule that needs it |
+
+Bold inside a sentence is `b`/`strong` (700, same size). A new screen picks a role for each piece of text; if none fits, change this table first, then the app.
 
 ### Space, corners, shadow
 - Space: 4, 8, 12, 16, 20, 30. Inside a card 18; between cards 12; between sections 30 (`.sec`); page gutter 16.

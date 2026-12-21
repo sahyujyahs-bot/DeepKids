@@ -338,7 +338,7 @@ function uwMore() {
 function intToday() {
   const C = [uwMake(), uwLens(), uwWhy(), uwTrivia(), uwMore()].filter(Boolean);
   return likesNow().length && C.length
-    ? `<section class="sec"><h3 class="fs5">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
+    ? `<section class="sec"><h3 class="heading">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
     : "";
 }
 // one research paper, the closest to their interests; Shuffle moves on to the next

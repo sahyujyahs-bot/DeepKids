@@ -34,7 +34,7 @@ function lensList(inStreams) {
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>
-         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="fs6">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
+         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="heading">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
      )
      .join("")}</section>`;
 }

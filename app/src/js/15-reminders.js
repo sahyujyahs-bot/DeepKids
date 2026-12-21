@@ -68,14 +68,14 @@ function remView() {
     CK = remCheckins(),
     ST = remStarted(),
     block = (title, html) =>
-      `<section class="sec"><div class="sech"><h3 class="fs5">${title}</h3></div>${html}</section>`;
+      `<section class="sec"><div class="sech"><h3 class="heading">${title}</h3></div>${html}</section>`;
   if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length)
     return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
   return `${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
    ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
    ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
    ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
-   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="fs6">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
+   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="heading">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
    ${soon.length ? block("Coming up this week", soon.map(evRow).join("")) : ""}`;
 }
 // the bell opens the list

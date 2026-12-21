@@ -35,9 +35,9 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
+    return `<section class="card col"><b class="heading">Sign in to keep your plan safe</b>
    <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free trial period.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
-  return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
+  return `<section class="card col"><span class="eyebrow">Logged in</span><b class="heading">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
      d
@@ -483,7 +483,7 @@ function fxPQ(s, l) {
 const lvqNew = (s, l) => ({ s, l, i: 0, n: 0, k: 0, best: 0, low: 6 });
 function lvqCard(Q, attr) {
   const q = fxPQ(Q.s, Q.l)[Q.i];
-  return `<h1>${SUBJ[Q.s]} level quiz</h1><p class="muted">Question ${Q.n + 1}. Ask it out loud. Show the answer only after your child has tried.</p><div class="card"><p class="fs6"><b>${esc(q[0])}</b></p><details><summary class="link">Show the answer</summary><p>${esc(q[1])}</p></details></div><div class="row"><button class="btn" ${attr}="1">They knew it</button><button class="btn soft" ${attr}="0">Not yet</button></div><button class="link" ${attr}="stop">Stop the quiz</button>`;
+  return `<h1>${SUBJ[Q.s]} level quiz</h1><p class="muted">Question ${Q.n + 1}. Ask it out loud. Show the answer only after your child has tried.</p><div class="card"><p class="heading"><b>${esc(q[0])}</b></p><details><summary class="link">Show the answer</summary><p>${esc(q[1])}</p></details></div><div class="row"><button class="btn" ${attr}="1">They knew it</button><button class="btn soft" ${attr}="0">Not yet</button></div><button class="link" ${attr}="stop">Stop the quiz</button>`;
 }
 // one answer in; returns the level once it is found, else 0
 function lvqStep(Q, knew) {

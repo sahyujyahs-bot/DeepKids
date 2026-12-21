@@ -14,7 +14,7 @@ function whyList(inStreams) {
    <section class="sec strmlist">${whyAll()
      .map(
        (x) =>
-         `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`,
+         `<button class="menurow" data-act="why" data-n="${x.n}"><span class="heading">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`,
      )
      .join("")}</section>`;
 }

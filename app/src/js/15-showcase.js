@@ -23,7 +23,7 @@ function showcaseView() {
          `<div class="card"><b>${esc(x.title)}</b><span class="xs muted">${x.n} photo${x.n === 1 ? "" : "s"} · made ${esc(fmt(x.date))}</span><div class="row"><button class="btn soft sm" data-act="showcopy" data-t="${esc(x.token)}">Copy link</button><button class="btn line sm" data-act="showstop" data-t="${esc(x.token)}">Stop sharing</button></div></div>`,
      )
      .join("")}</section>
-   <section class="sec"><h3 class="fs5">A new showcase</h3><input class="inp" id="showTitle" maxlength="60" value="${kid}'s work" aria-label="Name of the showcase">
+   <section class="sec"><h3 class="heading">A new showcase</h3><input class="inp" id="showTitle" maxlength="60" value="${kid}'s work" aria-label="Name of the showcase">
    ${
      P.length
        ? `<p class="xs muted">Tap the photos to show. ${F.ids.length} chosen.</p><div class="upgrid">${P.map((w) => `<button class="uptile showtile" aria-pressed="${F.ids.includes(w.id)}" data-act="showpick" data-id="${esc(w.id)}"><img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Photo")}" loading="lazy"></button>`).join("")}</div><button class="btn" data-act="showmake" ${F.ids.length && SHOWCASE ? "" : "disabled"}>Create the link</button>`
