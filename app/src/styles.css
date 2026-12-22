@@ -290,6 +290,17 @@ p {
   box-shadow: none;
   animation: pop 0.3s;
 }
+/* the tick draws itself */
+.done :is(.ck, .ckb) path,
+.ck.on path {
+  stroke-dasharray: 20;
+  animation: tickdraw 0.35s ease-out 0.05s backwards;
+}
+@keyframes tickdraw {
+  0% {
+    stroke-dashoffset: 20;
+  }
+}
 @keyframes pop {
   50% {
     transform: scale(1.15);
@@ -3658,6 +3669,35 @@ button.card:active,
     transform: none;
   }
 }
+/* a small thing done: sparks fly out from the finger */
+.sparks {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+}
+.sparks i {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px;
+  border-radius: 50%;
+  background: var(--c);
+  animation: sparkfly 0.6s var(--ease-out) forwards;
+}
+@keyframes sparkfly {
+  0% {
+    transform: rotate(var(--a)) translateX(10px) scale(1);
+  }
+  to {
+    transform: rotate(var(--a)) translateX(46px) scale(0);
+  }
+}
+/* a tapped picture on its way to becoming the unit's own */
+.growpic {
+  position: fixed;
+  z-index: 5;
+  pointer-events: none;
+}
 .burst {
   position: fixed;
   z-index: 9999;
@@ -4727,6 +4767,32 @@ html:has(.fxdlg[open]) {
 .fxopt.bad {
   border-color: var(--bad);
   background: color-mix(in srgb, var(--bad) 14%, var(--surface));
+}
+/* a right answer jumps for joy; a wrong one only shakes its head */
+.fxopt.on.ok,
+.qopt.green {
+  animation: answerjoy 0.5s var(--ease-out);
+}
+.fxopt.bad,
+.qopt.bad {
+  animation: answerno 0.4s ease;
+}
+@keyframes answerjoy {
+  35% {
+    transform: translateY(-9px) scale(1.03);
+  }
+  70% {
+    transform: translateY(2px);
+  }
+}
+@keyframes answerno {
+  25%,
+  75% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
 }
 .fxwhy {
   font-weight: 700;
@@ -7062,6 +7128,87 @@ header.top #backTop {
   transform-origin: 70% 50%;
   animation: skydrift 16s ease-in-out infinite alternate;
 }
+/* what the season sends across the picture; each piece has its own place (--x) and pace (--w, 0 to 9) */
+.season {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+/* the light of the hour on the picture */
+.season::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+}
+.thero.dawn .season::before {
+  background: linear-gradient(to top, #ffd0c0, #ffc4dc 60%, #cfd8ff);
+}
+.thero.gold .season::before {
+  background: linear-gradient(to top, #ffd9a0, #ffc67a);
+}
+.thero.dusk .season::before {
+  background: linear-gradient(to top, #ffb08a, #e08bb4 50%, #7f74cc);
+}
+.season i {
+  position: absolute;
+  left: var(--x);
+  top: -24px;
+  width: calc(7px + var(--w) * 0.5px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.85;
+  animation: seasonfall calc(9s + var(--w) * 1s) linear calc(var(--w) * -2.3s) infinite;
+}
+.season.vasant i {
+  border-radius: 80% 0;
+  background: #ff9fc0;
+}
+.season.grishma i {
+  width: 5px;
+  background: #ffd257;
+  animation-direction: reverse;
+}
+.season.varsha i {
+  width: 2px;
+  height: 30px;
+  border-radius: 2px;
+  background: linear-gradient(transparent, #fff);
+  animation-name: rainfall;
+  animation-duration: calc(0.8s + var(--w) * 0.05s);
+}
+.season.sharad i {
+  filter: blur(1px);
+}
+.season.hemant i {
+  width: 10px;
+  border-radius: 90% 0;
+  background: #f0a63c;
+}
+.season.shishir i {
+  width: calc(60px + var(--w) * 8px);
+  filter: blur(16px);
+  opacity: 0.3;
+  animation-duration: calc(18s + var(--w) * 1s);
+}
+@keyframes rainfall {
+  0% {
+    transform: rotate(10deg);
+  }
+  to {
+    transform: translate(-44px, 260px) rotate(10deg);
+  }
+}
+@keyframes seasonfall {
+  50% {
+    transform: translate(-14px, 130px) rotate(140deg);
+  }
+  to {
+    transform: translate(10px, 270px) rotate(300deg);
+  }
+}
 .thero::after {
   content: "";
   position: absolute;
@@ -7212,6 +7359,20 @@ header.top #backTop {
 }
 .tt.compact .tr.done .tcard {
   background: color-mix(in srgb, var(--good) 14%, var(--surface)) !important;
+}
+/* done and not opened: the card folds to one line */
+.tt.compact .tr.done .tcard:not(:has(.tdet)) {
+  padding-block: 4px;
+}
+.tt.compact .tr.done .tcard:not(:has(.tdet)) .ic.pic {
+  width: 30px;
+  height: 30px;
+}
+.tt.compact .tr.done .tcard:not(:has(.tdet)) :is(.ltags, .inkheart) {
+  display: none;
+}
+.tt.compact .tr.done .tcard:not(:has(.tdet)) .m b {
+  -webkit-line-clamp: 1;
 }
 .tt.compact .tcard .ic.pic {
   width: 52px;

@@ -358,7 +358,8 @@ function renderSheetBody(top) {
   const h = (V[m] || profileView)();
   updBack();
   const kept = top ? null : keepInputs(b);
-  b.replaceChildren(htmlToEl(h));
+  if (top) b.replaceChildren(htmlToEl(h));
+  else redraw(b, h);
   sheetLike();
   if (kept) restoreInputs(b, kept);
   sheet.scrollTop = top ? 0 : y;
@@ -429,6 +430,7 @@ function renderMain() {
   fixWork();
   fixRoutines();
   fixWho();
+  fixAnswers();
   dedupeEv();
   rollDay();
   _sess = null;
@@ -441,6 +443,7 @@ function renderMain() {
     document.getElementById("guideBtn").hidden = true;
     document.getElementById("snd").hidden = true;
     document.getElementById("hello").innerHTML = `<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
+    ui.lastPage = null;
     m.replaceChildren(
       htmlToEl(`<div class="wrap">${googleFamily() ? `<p class="note">Opening your family…</p>` : loginView()}</div>`),
     );
@@ -449,6 +452,7 @@ function renderMain() {
   }
   document.getElementById("snd").hidden = false;
   if (!S.setup && !ob && ui.acctLoading) {
+    ui.lastPage = null;
     m.replaceChildren(htmlToEl(`<div class="wrap"><p class="muted acctload">Opening your family's plan…</p></div>`));
     return;
   }
@@ -474,13 +478,14 @@ function renderMain() {
       ? `<button class="nightbar" data-act="night">${blob("var(--peri)", 17, "sleepy", "", 'width="34" height="34"')}<span><b>Get ready for tomorrow</b><br><span class="xs">${nightItems().filter((p) => !prepGot(p)).length} things to set up tonight for tomorrow's lessons · tap to see them</span></span>${icon("next")}</button>`
       : "";
   const vk = ob ? "ob" : tab,
-    kept = ui.lastView === vk ? keepInputs(m) : null;
+    kept = ui.lastView === vk ? keepInputs(m) : null,
+    page = ob || !isPage() ? vk : [vk, ui.sheet.mode, ui.sheet.k, ui.sheet.id].join(),
+    h = `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`;
   ui.lastView = vk;
-  m.replaceChildren(
-    htmlToEl(
-      `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
-    ),
-  );
+  // the same screen again changes only where it differs; another screen is drawn whole
+  if (ui.lastPage === page) redraw(m, h);
+  else m.replaceChildren(htmlToEl(h));
+  ui.lastPage = page;
   if (kept) restoreInputs(m, kept);
   m.querySelectorAll(".hs").forEach((x, i) => {
     if (sx[i]) x.scrollLeft = sx[i];

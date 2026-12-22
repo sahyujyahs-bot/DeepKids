@@ -94,9 +94,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None, body_class='
 <meta name="twitter:image:alt" content="{esc(ialt)}">
 <link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
 <link rel="stylesheet" href="/learn/learn.css">
 {extra_ld}
 </head>

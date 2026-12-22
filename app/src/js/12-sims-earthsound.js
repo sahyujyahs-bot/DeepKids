@@ -1,7 +1,6 @@
 /* 3D scenes about sound, matter, Earth and weather (group "earthsound"; list: app/content/3d_sims/MASTER.md).
    Engine and the way a scene is written: 12-sim-engine.js. Reuses the wave pieces (12-sims-waves.js), the particle box
    (12-sims-matter.js) and the text panel mechText (12-sims-mechanics.js). */
-const esMat = (T, color, rough = 0.7, extra = {}) => new T.MeshStandardMaterial({ color, roughness: rough, ...extra });
 // glass: a see-through, slightly blue surface
 const esGlass = (T, opacity = 0.18) =>
   new T.MeshStandardMaterial({
@@ -12,8 +11,6 @@ const esGlass = (T, opacity = 0.18) =>
     side: T.DoubleSide,
     depthWrite: false,
   });
-// a mesh put at a place
-const esAt = (mesh, x = 0, y = 0, z = 0) => (mesh.position.set(x, y, z), mesh);
 
 // ---------- sound: a watch ticking in a jar ----------
 SIMS["sound-jar"] = {
@@ -26,12 +23,12 @@ SIMS["sound-jar"] = {
       target = 1,
       auto = false; // true while the pump buttons move the slider
     const jar = new T.Mesh(new T.CylinderGeometry(1.7, 1.7, 3.4, 40, 1, true), esGlass(T)),
-      lid = new T.Mesh(new T.CylinderGeometry(1.85, 1.85, 0.2, 40), esMat(T, 0x9aa7bd, 0.4)),
-      base = new T.Mesh(new T.CylinderGeometry(2, 2, 0.3, 40), esMat(T, 0x6c7a94, 0.6)),
-      pipe = new T.Mesh(new T.CylinderGeometry(0.1, 0.1, 2.6, 12).rotateZ(Math.PI / 2), esMat(T, 0xc9ced8, 0.3)),
-      pump = new T.Mesh(new T.BoxGeometry(1.1, 0.9, 0.9), esMat(T, 0xd1553a, 0.5)),
-      stand = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.8, 10), esMat(T, 0x888888)),
-      watch = new T.Mesh(new T.CylinderGeometry(0.45, 0.45, 0.14, 32).rotateX(Math.PI / 2), esMat(T, 0xf2c14e, 0.3)),
+      lid = new T.Mesh(new T.CylinderGeometry(1.85, 1.85, 0.2, 40), simMat(T, 0x9aa7bd, 0.4)),
+      base = new T.Mesh(new T.CylinderGeometry(2, 2, 0.3, 40), simMat(T, 0x6c7a94, 0.6)),
+      pipe = new T.Mesh(new T.CylinderGeometry(0.1, 0.1, 2.6, 12).rotateZ(Math.PI / 2), simMat(T, 0xc9ced8, 0.3)),
+      pump = new T.Mesh(new T.BoxGeometry(1.1, 0.9, 0.9), simMat(T, 0xd1553a, 0.5)),
+      stand = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.8, 10), simMat(T, 0x888888)),
+      watch = new T.Mesh(new T.CylinderGeometry(0.45, 0.45, 0.14, 32).rotateX(Math.PI / 2), simMat(T, 0xf2c14e, 0.3)),
       face = new T.Mesh(new T.CircleGeometry(0.36, 32), new T.MeshBasicMaterial({ color: 0xfff6dc })),
       hand = new T.Mesh(new T.BoxGeometry(0.04, 0.3, 0.02), new T.MeshBasicMaterial({ color: 0x222222 })),
       dots = waveDots(T, N, 0x9fd0ff, 0.06),
@@ -42,7 +39,7 @@ SIMS["sound-jar"] = {
             new T.MeshBasicMaterial({ color: 0xffd166, transparent: true, side: T.DoubleSide, depthWrite: false }),
           ),
       ),
-      meter = new T.Mesh(new T.BoxGeometry(0.5, 1, 0.5), esMat(T, 0x58d68d, 0.5)),
+      meter = new T.Mesh(new T.BoxGeometry(0.5, 1, 0.5), simMat(T, 0x58d68d, 0.5)),
       meterBox = new T.LineSegments(
         new T.EdgesGeometry(new T.BoxGeometry(0.5, 2.4, 0.5)),
         new T.LineBasicMaterial({ color: 0xa9c0f0 }),
@@ -166,15 +163,15 @@ SIMS["sound-echo"] = {
         }),
       out = new T.Mesh(new T.RingGeometry(0.97, 1, 64), ringMat()),
       back = new T.Mesh(new T.RingGeometry(0.97, 1, 64), ringMat()),
-      floor = new T.Mesh(new T.BoxGeometry(14, 0.2, 3), esMat(T, 0x5b7a4a, 0.9)),
-      wall = new T.Mesh(new T.BoxGeometry(0.5, 2.4, 3), esMat(T, 0xc0794a, 0.9)),
+      floor = new T.Mesh(new T.BoxGeometry(14, 0.2, 3), simMat(T, 0x5b7a4a, 0.9)),
+      wall = new T.Mesh(new T.BoxGeometry(0.5, 2.4, 3), simMat(T, 0xc0794a, 0.9)),
       kid = new T.Group(),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       wallName = S.label("fort wall", [0, 2.8, 0], 0.7);
     floor.position.set(0, -0.1, 0);
     kid.add(
-      esAt(new T.Mesh(new T.CylinderGeometry(0.22, 0.28, 0.9, 12), esMat(T, 0x3a7bd5)), 0, 0.45),
-      esAt(new T.Mesh(new T.SphereGeometry(0.24, 16, 12), esMat(T, 0xb07a52)), 0, 1.15),
+      simAt(new T.Mesh(new T.CylinderGeometry(0.22, 0.28, 0.9, 12), simMat(T, 0x3a7bd5)), 0, 0.45),
+      simAt(new T.Mesh(new T.SphereGeometry(0.24, 16, 12), simMat(T, 0xb07a52)), 0, 1.15),
     );
     kid.position.set(X0, 0, 0);
     scene.add(floor, wall, kid, out, back);
@@ -257,8 +254,8 @@ SIMS["sound-what-shakes"] = {
       parts = {};
     let which = "fork",
       slow = 100;
-    const grey = esMat(T, 0xc9ced8, 0.3),
-      gold = esMat(T, 0xffa63d, 0.5),
+    const grey = simMat(T, 0xc9ced8, 0.3),
+      gold = simMat(T, 0xffa63d, 0.5),
       // a tuning fork: a stem and two prongs that bend in and out
       fork = new T.Group(),
       prongs = [-1, 1].map((s) => {
@@ -276,14 +273,14 @@ SIMS["sound-what-shakes"] = {
       // a tabla skin: a round skin on a drum, rising and falling in the middle
       tabla = new T.Group(),
       skinGeo = new T.PlaneGeometry(3, 3, 36, 36),
-      skin = new T.Mesh(skinGeo, esMat(T, 0xf0e2c0, 0.8, { side: T.DoubleSide })),
+      skin = new T.Mesh(skinGeo, simMat(T, 0xf0e2c0, 0.8, { side: T.DoubleSide })),
       // a bansuri: the air inside the tube is what shakes
       flute = new T.Group(),
       air = waveDots(T, 70, 0x9fd0ff, 0.07),
       name = S.label("", [0, 3.9, 0], 0.9),
       what = S.label("", [0, -2.9, 0], 1),
       panel = mechText(S, [0, 0, 0], 0.0105, 2, true);
-    fork.add(esAt(new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1.4, 12), grey), 0, -0.7));
+    fork.add(simAt(new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1.4, 12), grey), 0, -0.7));
     // flatten the square grid into a disc, so it can be a drum skin
     const flat = [];
     for (let i = 0; i < skinGeo.attributes.position.count; i++) {
@@ -296,8 +293,8 @@ SIMS["sound-what-shakes"] = {
     }
     tabla.add(
       skin,
-      esAt(
-        new T.Mesh(new T.CylinderGeometry(1.55, 1.2, 1.6, 36, 1, true).rotateX(Math.PI / 2), esMat(T, 0x8a4b22, 0.7)),
+      simAt(
+        new T.Mesh(new T.CylinderGeometry(1.55, 1.2, 1.6, 36, 1, true).rotateX(Math.PI / 2), simMat(T, 0x8a4b22, 0.7)),
         0,
         0,
         -0.85,
@@ -308,9 +305,9 @@ SIMS["sound-what-shakes"] = {
     line.userData.put(-3, 3, () => 0);
     string.add(
       line,
-      esAt(new T.Mesh(new T.BoxGeometry(0.2, 0.7, 0.3), grey), -3, -0.3),
-      esAt(new T.Mesh(new T.BoxGeometry(0.2, 0.7, 0.3), grey), 3, -0.3),
-      esAt(new T.Mesh(new T.SphereGeometry(1.2, 24, 16), esMat(T, 0xb8672e, 0.6)), 0, -1.9, -0.4),
+      simAt(new T.Mesh(new T.BoxGeometry(0.2, 0.7, 0.3), grey), -3, -0.3),
+      simAt(new T.Mesh(new T.BoxGeometry(0.2, 0.7, 0.3), grey), 3, -0.3),
+      simAt(new T.Mesh(new T.SphereGeometry(1.2, 24, 16), simMat(T, 0xb8672e, 0.6)), 0, -1.9, -0.4),
     );
     flute.add(new T.Mesh(new T.CylinderGeometry(0.6, 0.6, 6.5, 24, 1, true).rotateZ(Math.PI / 2), esGlass(T, 0.3)));
     Object.assign(parts, { fork, string, tabla, flute });
@@ -417,24 +414,24 @@ SIMS["band-gaps"] = {
       gapNow = BAND_STUFF.silicon.gap;
     const lower = new T.Mesh(
         new T.BoxGeometry(2 * W, FULL, 1.4),
-        esMat(T, 0x3b5fa8, 0.7, { transparent: true, opacity: 0.45 }),
+        simMat(T, 0x3b5fa8, 0.7, { transparent: true, opacity: 0.45 }),
       ),
       upper = new T.Mesh(
         new T.BoxGeometry(2 * W, FULL, 1.4),
-        esMat(T, 0x8a5fd0, 0.7, { transparent: true, opacity: 0.3 }),
+        simMat(T, 0x8a5fd0, 0.7, { transparent: true, opacity: 0.3 }),
       ),
-      seats = new T.InstancedMesh(new T.SphereGeometry(0.17, 12, 8), esMat(T, 0x58d6ff, 0.4), SEATS),
+      seats = new T.InstancedMesh(new T.SphereGeometry(0.17, 12, 8), simMat(T, 0x58d6ff, 0.4), SEATS),
       free = new T.InstancedMesh(
         new T.SphereGeometry(0.2, 12, 8),
-        esMat(T, 0xffd166, 0.4, { emissive: 0x553300 }),
+        simMat(T, 0xffd166, 0.4, { emissive: 0x553300 }),
         CAR,
       ),
       photon = new T.Mesh(new T.SphereGeometry(0.22, 12, 8), new T.MeshBasicMaterial({ color: 0xffffff })),
       bulb = new T.Mesh(
         new T.SphereGeometry(0.6, 20, 14),
-        esMat(T, 0xffffff, 0.3, { emissive: 0xffc83d, emissiveIntensity: 0 }),
+        simMat(T, 0xffffff, 0.3, { emissive: 0xffc83d, emissiveIntensity: 0 }),
       ),
-      wire = new T.Mesh(new T.BoxGeometry(2.2, 0.06, 0.06), esMat(T, 0xb08a4a, 0.4)),
+      wire = new T.Mesh(new T.BoxGeometry(2.2, 0.06, 0.06), simMat(T, 0xb08a4a, 0.4)),
       gapName = S.label("", [0, 0, 0], 0.8),
       upName = S.label("empty band: free to move", [0, 0, 0], 0.8),
       lowName = S.label("full band: stuck in place", [0, 0, 0], 0.8),
@@ -679,8 +676,8 @@ SIMS["double-pendulum-twins"] = {
       TRAIL = 500,
       STEP = 1 / 240,
       twins = [0xffa63d, 0x58b7ff].map((color, k) => {
-        const rods = [0, 1].map(() => new T.Mesh(new T.CylinderGeometry(0.04, 0.04, 1, 8), esMat(T, color, 0.5))),
-          bobs = [0, 1].map(() => new T.Mesh(new T.SphereGeometry(0.2, 18, 12), esMat(T, color, 0.4))),
+        const rods = [0, 1].map(() => new T.Mesh(new T.CylinderGeometry(0.04, 0.04, 1, 8), simMat(T, color, 0.5))),
+          bobs = [0, 1].map(() => new T.Mesh(new T.SphereGeometry(0.2, 18, 12), simMat(T, color, 0.4))),
           trail = new T.Line(
             new T.BufferGeometry(),
             new T.LineBasicMaterial({ color, transparent: true, opacity: 0.7 }),
@@ -693,7 +690,7 @@ SIMS["double-pendulum-twins"] = {
         return { rods, bobs, trail, pts, s: null };
       }),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
-      peg = new T.Mesh(new T.SphereGeometry(0.12, 12, 8), esMat(T, 0xdddddd));
+      peg = new T.Mesh(new T.SphereGeometry(0.12, 12, 8), simMat(T, 0xdddddd));
     let diff = 0.1, // degrees between the two at the start
       clock = 0;
     peg.position.set(0, PIVOT, 0);
@@ -783,15 +780,15 @@ SIMS["cold-boil"] = {
     let temp = 75,
       air = 34;
     const jar = new T.Mesh(new T.CylinderGeometry(2.6, 2.6, 5.4, 40, 1, true), esGlass(T, 0.13)),
-      lid = new T.Mesh(new T.CylinderGeometry(2.7, 2.7, 0.2, 40), esMat(T, 0x9aa7bd, 0.4)),
-      base = new T.Mesh(new T.CylinderGeometry(2.9, 2.9, 0.3, 40), esMat(T, 0x6c7a94, 0.6)),
+      lid = new T.Mesh(new T.CylinderGeometry(2.7, 2.7, 0.2, 40), simMat(T, 0x9aa7bd, 0.4)),
+      base = new T.Mesh(new T.CylinderGeometry(2.9, 2.9, 0.3, 40), simMat(T, 0x6c7a94, 0.6)),
       water = new T.Mesh(
         new T.CylinderGeometry(1.7, 1.7, 2.5, 32),
         new T.MeshStandardMaterial({ color: 0x4da6ff, transparent: true, opacity: 0.55, roughness: 0.2 }),
       ),
       cup = new T.Mesh(new T.CylinderGeometry(1.8, 1.8, 2.7, 32, 1, true), esGlass(T, 0.3)),
       bubbles = waveDots(T, N, 0xffffff, 0.11),
-      push = (color) => new T.Mesh(new T.BoxGeometry(0.7, 1, 0.7), esMat(T, color, 0.5)),
+      push = (color) => new T.Mesh(new T.BoxGeometry(0.7, 1, 0.7), simMat(T, color, 0.5)),
       airBar = push(0x9aa7bd),
       vapBar = push(0x58b7ff),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
@@ -992,12 +989,12 @@ SIMS["lake-in-winter"] = {
         f.add(
           new T.Mesh(
             new T.SphereGeometry(0.2, 12, 8).scale(1.6, 0.8, 0.6),
-            esMat(T, 0xff8a3d, 0.5, { emissive: 0x883300 }),
+            simMat(T, 0xff8a3d, 0.5, { emissive: 0x883300 }),
           ),
-          esAt(
+          simAt(
             new T.Mesh(
               new T.ConeGeometry(0.15, 0.3, 8).rotateZ(-Math.PI / 2),
-              esMat(T, 0xff8a3d, 0.5, { emissive: 0x883300 }),
+              simMat(T, 0xff8a3d, 0.5, { emissive: 0x883300 }),
             ),
             -0.4,
             0,
@@ -1088,17 +1085,17 @@ SIMS["rooftop-rain"] = {
       rain = 30,
       washOn = true,
       shown = 0; // how full the tank looks now
-    const wall = new T.Mesh(new T.BoxGeometry(3.4, 2.2, 2.4), esMat(T, 0xe8d9b8, 0.9)),
-      roof = new T.Mesh(new T.BoxGeometry(4, 0.16, 3), esMat(T, 0xb4553a, 0.8)),
-      pipe = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 2.2, 10), esMat(T, 0x888888, 0.4)),
-      pipe2 = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 6.3, 10).rotateZ(Math.PI / 2), esMat(T, 0x888888, 0.4)),
+    const wall = new T.Mesh(new T.BoxGeometry(3.4, 2.2, 2.4), simMat(T, 0xe8d9b8, 0.9)),
+      roof = new T.Mesh(new T.BoxGeometry(4, 0.16, 3), simMat(T, 0xb4553a, 0.8)),
+      pipe = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 2.2, 10), simMat(T, 0x888888, 0.4)),
+      pipe2 = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 6.3, 10).rotateZ(Math.PI / 2), simMat(T, 0x888888, 0.4)),
       tank = new T.Mesh(new T.CylinderGeometry(1, 1, 3, 32, 1, true), esGlass(T, 0.25)),
       fill = new T.Mesh(
         new T.CylinderGeometry(0.95, 0.95, 1, 32),
         new T.MeshStandardMaterial({ color: 0x3d93e0, roughness: 0.2 }),
       ),
-      lid = new T.Mesh(new T.CylinderGeometry(1.05, 1.05, 0.12, 32), esMat(T, 0x777777)),
-      ground = new T.Mesh(new T.BoxGeometry(14, 0.2, 5), esMat(T, 0x5b7a4a, 0.9)),
+      lid = new T.Mesh(new T.CylinderGeometry(1.05, 1.05, 0.12, 32), simMat(T, 0x777777)),
+      ground = new T.Mesh(new T.BoxGeometry(14, 0.2, 5), simMat(T, 0x5b7a4a, 0.9)),
       drops = waveDots(T, DROPS, 0x9fd0ff, 0.075),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
     ground.position.y = -0.1;

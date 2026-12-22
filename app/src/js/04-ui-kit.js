@@ -76,10 +76,63 @@ function trackVisibleTime() {
   if (seconds >= 3) window.DK_PLATFORM?.visit?.("time", "", seconds);
   if (window.gtag && seconds >= 3) window.gtag("event", "time_on_app", { seconds, transport_type: "beacon" });
 }
-// finishing something: the winning tune and confetti
+// a whole lesson or unit finished: the winning tune and confetti
 function celebrate() {
   sfx("win");
   confetti();
+}
+// a smaller thing done: a chime, and a few sparks where the finger was
+function smallWin() {
+  sfx("ok");
+  if (motionOff() || Date.now() - lastTap.at > 1500) return;
+  const box = document.createElement("div");
+  box.className = "sparks";
+  box.style.left = lastTap.x + "px";
+  box.style.top = lastTap.y + "px";
+  box.innerHTML = Array.from(
+    { length: 9 },
+    (_, i) => `<i style="--a:${i * 40}deg;--c:${PAL[i % PAL.length]}"></i>`,
+  ).join("");
+  (document.querySelector("dialog[open]") || document.body).append(box);
+  setTimeout(() => box.remove(), 700);
+}
+// the picture that was tapped grows into the picture of the page it opens. growFrom is asked before the page is drawn, and
+// growInto after it, with the new picture
+function growFrom() {
+  if (motionOff() || Date.now() - lastTap.at > 1500) return null;
+  for (let e = lastTap.el, i = 0; e && e !== document.body && i < 7; e = e.parentElement, i++) {
+    const img = e.matches?.("img") ? e : e.querySelector?.("img"),
+      box = img?.getBoundingClientRect();
+    if (box?.width >= 36 && box.bottom > 0 && box.top < innerHeight)
+      return { src: img.currentSrc || img.src, box, fit: getComputedStyle(img).objectFit };
+  }
+  return null;
+}
+function growInto(from, el) {
+  const to = el?.getBoundingClientRect();
+  if (!from || !to?.width) return;
+  const pic = new Image(),
+    at = (b, r) => ({
+      left: b.left + "px",
+      top: b.top + "px",
+      width: b.width + "px",
+      height: b.height + "px",
+      borderRadius: r,
+    });
+  pic.src = from.src;
+  pic.alt = "";
+  pic.className = "growpic";
+  pic.style.objectFit = from.fit;
+  (el.closest("dialog") || document.body).append(pic);
+  el.animate([{ opacity: 0 }, { opacity: 0, offset: 0.7 }, { opacity: 1 }], 460);
+  pic.animate(
+    [
+      { ...at(from.box, "14px"), opacity: 1 },
+      { ...at(to, "0"), opacity: 1, offset: 0.75 },
+      { ...at(to, "0"), opacity: 0 },
+    ],
+    { duration: 460, easing: "cubic-bezier(0.3, 0.8, 0.3, 1)" },
+  ).onfinish = () => pic.remove();
 }
 // confetti and ribbons over the whole screen for about three seconds: a burst from the middle and a rain from the
 // top. Drawn inside an open pop-up when there is one (a pop-up sits above everything else on the page)
@@ -283,7 +336,7 @@ function dayCheer() {
     p = it.length ? it.filter((i) => i.done).length / it.length : 0,
     prev = ui.dayShare ?? p;
   ui.dayShare = p;
-  if (p === 1 && prev < 1 && Date.now() - lastTap < 5000 && !(S.cel || {})[today]) {
+  if (p === 1 && prev < 1 && Date.now() - lastTap.at < 5000 && !(S.cel || {})[today]) {
     S.cel = { [today]: 1 };
     setTimeout(() => {
       sfx("win");

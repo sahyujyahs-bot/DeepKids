@@ -85,8 +85,8 @@ document.addEventListener(
 );
 document.addEventListener(
   "click",
-  () => {
-    lastTap = Date.now();
+  (e) => {
+    lastTap = { at: Date.now(), x: e.clientX, y: e.clientY, el: e.target };
   },
   true,
 );
@@ -655,7 +655,7 @@ document.addEventListener(
     ui.qs = s; // Plan > Up next opens on this subject
     ui.tq = "les";
     qPut("les", s, "les:" + k, b.dataset.front ? "first" : "last");
-    celebrate();
+    smallWin();
     toast(
       b.dataset.front
         ? "Added to the plan. It comes next in " + SUBJ[s] + "."

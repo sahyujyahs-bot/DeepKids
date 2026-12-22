@@ -1,7 +1,7 @@
 /* 3D scenes about living places and plants: food webs, energy pyramids, rats and snakes, seeds on the wind, water in a
    stem, plants that sense, a touch-me-not and a plant's life cycle (batch 3, ecology; batch 8, plants and seeds).
    Engine and the way a scene is written: 12-sim-engine.js. Shared here: ecoCreature (a small animal, plant or fungus made
-   of simple shapes), ecoArrow (a thick arrow), ecoBoard (a graph drawn on a board standing in the scene). */
+   of simple shapes), ecoArrow (a thick arrow). */
 
 // a small living thing made of simple shapes, standing on y = 0, facing +x and about one unit big
 // kinds: grass, grasshopper, rat, frog, crow, bird, snake, kite, vulture, fungi, caterpillar, tree
@@ -43,7 +43,7 @@ function ecoCreature(T, kind) {
     add(ball(), 0xd8a08a, [0.3, 0.33, -0.1], [0.07, 0.07, 0.03]);
     eyes(0.45, 0.25, 0.07, 0.025);
     g.add(
-      plantTube(
+      simTube(
         T,
         [
           [-0.3, 0.18, 0],
@@ -75,7 +75,7 @@ function ecoCreature(T, kind) {
   } else if (kind === "snake") {
     const pts = [];
     for (let i = 0; i <= 14; i++) pts.push([0.55 - i * 0.085, 0.06, Math.sin(i * 0.9) * 0.16]);
-    g.add(plantTube(T, pts, 0.055, lifeMat(T, 0xa7b04a), 28));
+    g.add(simTube(T, pts, 0.055, lifeMat(T, 0xa7b04a), 28));
     add(ball(), 0xa7b04a, [0.6, 0.07, 0], [0.1, 0.06, 0.07]);
     eyes(0.66, 0.1, 0.045, 0.02);
   } else if (kind === "kite") {
@@ -137,16 +137,6 @@ function ecoArrow(T, color, r = 0.05) {
     head.position.copy(s).addScaledVector(d, len + hl / 2);
   };
   return g;
-}
-
-// a flat board standing in the scene with a drawing on it: board.ctx is its 2D canvas, board.draw() sends it to the screen
-function ecoBoard(T, [w, h], [px, py]) {
-  const cv = document.createElement("canvas"),
-    map = new T.CanvasTexture(cv),
-    mesh = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map, side: T.DoubleSide }));
-  cv.width = px;
-  cv.height = py;
-  return { mesh, ctx: cv.getContext("2d"), draw: () => (map.needsUpdate = true), w: px, h: py };
 }
 
 // the Indian grassland web: who eats whom (food: the ones they get energy from; dead: the ones they eat after they have died)
@@ -530,7 +520,7 @@ SIMS["rats-and-snakes"] = {
   run(S) {
     const { T, scene, camera } = S,
       R = ECO_RS,
-      board = ecoBoard(T, [9, 4.5], [1024, 512]),
+      board = simSheet(T, 9, 4.5, 1024),
       field = new T.Mesh(new T.PlaneGeometry(9, 4), new T.MeshStandardMaterial({ color: 0xb59a4a, roughness: 1 })),
       rats = new T.InstancedMesh(new T.SphereGeometry(1, 8, 6), lifeMat(T, 0x7a5a3a), 200),
       snakes = new T.InstancedMesh(new T.BoxGeometry(0.7, 0.07, 0.07), lifeMat(T, 0x6f8f2a), 100),
@@ -589,9 +579,9 @@ SIMS["rats-and-snakes"] = {
         }
       },
       draw = () => {
-        const g = board.ctx,
-          W = board.w,
-          H = board.h,
+        const g = board.g,
+          W = board.W,
+          H = board.H,
           x0 = 40,
           x1 = W - 30,
           y0 = 90,
@@ -627,7 +617,7 @@ SIMS["rats-and-snakes"] = {
         g.fillText("Rats (to 2000)", x0 + 6, y0 - 22);
         g.fillStyle = "#7fd35b";
         g.fillText("Snakes (to 100)", x0 + 480, y0 - 22);
-        board.draw();
+        board.done();
       },
       say = () => {
         const pr = peaks.r,
@@ -1326,7 +1316,7 @@ SIMS["touch-me-not"] = {
       pot = lifeMesh(T, new T.CylinderGeometry(0.9, 0.7, 0.8, 16), lifeMat(T, 0xb5683a), [-2.6, -2.4, 0]);
     leaf.position.set(-2.6, 0.2, 0);
     leaf.add(
-      plantTube(
+      simTube(
         T,
         [
           [0, 0, 0],
@@ -1345,7 +1335,7 @@ SIMS["touch-me-not"] = {
       const pin = new T.Group();
       pin.rotation.z = phi;
       pin.add(
-        plantTube(
+        simTube(
           T,
           [
             [0, 0, 0],
@@ -1540,7 +1530,6 @@ const ECO_STAGES = [
     say: "The dry pods split and the seeds fall. A seed that finds soil and water can start a new plant.",
   },
 ];
-const ecoStep = (a, b, x) => Math.min(1, Math.max(0, (x - a) / (b - a)));
 
 SIMS["seed-to-seed"] = {
   title: "A moong plant: seed to seed",
@@ -1565,7 +1554,7 @@ SIMS["seed-to-seed"] = {
         const g = new T.Group(),
           dir = i % 2 ? 1 : -1;
         g.add(
-          plantTube(
+          simTube(
             T,
             [
               [0, 0, 0],
@@ -1618,30 +1607,30 @@ SIMS["seed-to-seed"] = {
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     const stageOf = (d) => ECO_STAGES.reduce((a, s, i) => (d >= s.from ? i : a), 0),
-      topOf = (d) => (d < 2 ? 0 : d < 5 ? (d - 2) * 0.4 : 1.2 + 2.6 * ecoStep(5, 32, d)),
+      topOf = (d) => (d < 2 ? 0 : d < 5 ? (d - 2) * 0.4 : 1.2 + 2.6 * simSpan(d, 5, 32)),
       flowerAt = (i, top) => [(i % 2 ? 1 : -1) * 0.14, -0.5 + top - 0.1 - i * 0.14, 0.02 * i],
       setDay = (d) => {
         day = d;
         const top = topOf(d),
-          dry = ecoStep(56, 66, d);
+          dry = simSpan(d, 56, 66);
         stem.scale.set(0.07, top, 0.07);
         stem.visible = top > 0.01;
         stem.material.color.setHex(new T.Color(0x6aa84a).lerp(new T.Color(0xa08a4a), dry).getHex());
-        root.scale.set(0.055, 0.05 + 1.6 * ecoStep(0.5, 22, d), 0.055);
+        root.scale.set(0.055, 0.05 + 1.6 * simSpan(d, 0.5, 22), 0.055);
         root.visible = d >= 0.5;
         side.forEach((r, i) => {
-          r.scale.set(0.035, 0.9 * ecoStep(7 + i * 2, 24 + i * 2, d), 0.035);
+          r.scale.set(0.035, 0.9 * simSpan(d, 7 + i * 2, 24 + i * 2), 0.035);
           r.visible = r.scale.y > 0.02;
         });
-        seed.scale.set(0.26 + 0.07 * ecoStep(0, 1, d) - 0.12 * ecoStep(8, 22, d), 0.17, 0.17);
+        seed.scale.set(0.26 + 0.07 * simSpan(d, 0, 1) - 0.12 * simSpan(d, 8, 22), 0.17, 0.17);
         seed.visible = d < 24;
         cotyl.forEach((c, i) => {
           c.visible = d >= 5 && d < 26;
-          c.scale.set(0.16 * (1 - ecoStep(16, 26, d)), 0.04, 0.09);
+          c.scale.set(0.16 * (1 - simSpan(d, 16, 26)), 0.04, 0.09);
           c.position.set((i ? -1 : 1) * 0.14, -0.5 + Math.min(top, 0.9) + 0.05, 0);
         });
         leaves.forEach((g, i) => {
-          const k = ecoStep(g.userData.born, g.userData.born + 5, d) * (1 - 0.5 * ecoStep(64, 70, d)),
+          const k = simSpan(d, g.userData.born, g.userData.born + 5) * (1 - 0.5 * simSpan(d, 64, 70)),
             y = -0.5 + 0.9 + i * 0.4;
           g.visible = k > 0.01 && y < -0.5 + top + 0.2;
           g.position.set(0, y, 0);
@@ -1650,23 +1639,23 @@ SIMS["seed-to-seed"] = {
         });
         green.color.setHex(dry > 0 ? new T.Color(0x4f9a3a).lerp(new T.Color(0xb8a03a), dry).getHex() : 0x4f9a3a);
         flowers.forEach((f, i) => {
-          const k = ecoStep(32 + i * 0.8, 36 + i * 0.8, d) * (1 - ecoStep(44, 48, d));
+          const k = simSpan(d, 32 + i * 0.8, 36 + i * 0.8) * (1 - simSpan(d, 44, 48));
           f.visible = k > 0.02;
           f.position.set(...flowerAt(i, top));
           f.scale.set(0.16 * k, 0.1 * k, 0.1 * k);
         });
         pods.forEach((p, i) => {
-          const len = 0.95 * ecoStep(46 + i * 0.5, 62, d),
+          const len = 0.95 * simSpan(d, 46 + i * 0.5, 62),
             at = flowerAt(i, top),
-            split = ecoStep(64, 68, d);
+            split = simSpan(d, 64, 68);
           p.visible = len > 0.03 && d < 70.5;
           p.position.set(...at);
           p.rotation.z = p.userData.dir * (0.25 + 0.5 * split);
           p.scale.set(0.07 + 0.03 * split, len, 0.07 - 0.03 * split);
-          p.material.color.setHex(new T.Color(0x6aa84f).lerp(new T.Color(0x3c2c20), ecoStep(54, 62, d)).getHex());
+          p.material.color.setHex(new T.Color(0x6aa84f).lerp(new T.Color(0x3c2c20), simSpan(d, 54, 62)).getHex());
         });
         seeds.forEach((s, i) => {
-          const fall = ecoStep(64 + (i % 5) * 0.4, 70, d),
+          const fall = simSpan(d, 64 + (i % 5) * 0.4, 70),
             at = flowerAt(i % 5, top),
             x = at[0] + (i % 2 ? 1 : -1) * (0.3 + (i % 5) * 0.28) * fall,
             y = at[1] - 0.3 + (0.12 - (at[1] - 0.3)) * fall;

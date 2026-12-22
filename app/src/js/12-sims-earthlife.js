@@ -1,8 +1,7 @@
 /* 3D scenes about the Earth's long story and the story of life (group "earthlife"; list: app/content/3d_sims/MASTER.md).
    Engine and the way a scene is written: 12-sim-engine.js. Reuses the text panel mechText (12-sims-mechanics.js), the
-   materials and placing helpers esMat, esAt and esGlass (12-sims-earthsound.js), the Earth's skin earthSkin and DEG
+   materials and placing helpers simMat, simAt and esGlass (12-sims-earthsound.js), the Earth's skin earthSkin and DEG
    (12-sims-seasons.js) and the same-every-start random numbers heatRand (12-sims-heat.js). */
-const elfClamp = (x) => Math.min(1, Math.max(0, x));
 // a block with a flat front: the outline [[x, y]…] pushed back `deep`, centred on z = 0
 const elfSlab = (T, pts, deep, mat) => {
   const m = new T.Mesh(
@@ -29,11 +28,6 @@ const elfBand = (T, xs, upper, lower, deep) => {
   g.computeVertexNormals();
   return g;
 };
-// puts a new shape on a mesh and frees the old one
-const elfReshape = (mesh, geo) => {
-  mesh.geometry.dispose();
-  mesh.geometry = geo;
-};
 // a readout panel in the top-left corner, sized to be read on a phone when the camera stands `far` from the middle
 const elfPanel = (S, rows, far) => mechText(S, [0, 0, 0], far * 0.0015, rows, true);
 // marks the chosen one in a row of buttons
@@ -47,7 +41,7 @@ const HIMALAYA_ASIA = 1.2; // where Asia's edge stands in the picture
 const himalayaZone = (t) => {
   const wide =
       t > HIMALAYA_MEET ? 3 + ((t - HIMALAYA_MEET) / 20) * 3.5 : 3 - ((HIMALAYA_MEET - t) / HIMALAYA_MEET) * 0.9,
-    grown = Math.pow(elfClamp((HIMALAYA_MEET + 2 - t) / (HIMALAYA_MEET + 2)), 0.7),
+    grown = Math.pow(simClamp((HIMALAYA_MEET + 2 - t) / (HIMALAYA_MEET + 2)), 0.7),
     hump = (u) => Math.pow(Math.sin(Math.PI * u), 1.2);
   return {
     wide,
@@ -72,7 +66,7 @@ SIMS["himalaya-rising"] = {
           [0, -2.6],
         ],
         DEEP,
-        esMat(T, 0x6f9d57, 0.9),
+        simMat(T, 0x6f9d57, 0.9),
       ),
       asia = elfSlab(
         T,
@@ -84,7 +78,7 @@ SIMS["himalaya-rising"] = {
           [HIMALAYA_ASIA, -1],
         ],
         DEEP,
-        esMat(T, 0xb89a6a, 0.9),
+        simMat(T, 0xb89a6a, 0.9),
       ),
       mantle = elfSlab(
         T,
@@ -95,10 +89,10 @@ SIMS["himalaya-rising"] = {
           [9, -4.4],
         ],
         DEEP - 0.1,
-        esMat(T, 0x9c3b1f, 0.8, { emissive: 0x3a0d00 }),
+        simMat(T, 0x9c3b1f, 0.8, { emissive: 0x3a0d00 }),
       ),
       // the old sea floor, diving under Asia
-      floor = new T.Mesh(new T.BufferGeometry(), esMat(T, 0x3c4350, 0.8)),
+      floor = new T.Mesh(new T.BufferGeometry(), simMat(T, 0x3c4350, 0.8)),
       dive = elfSlab(
         T,
         [
@@ -115,10 +109,10 @@ SIMS["himalaya-rising"] = {
         new T.BoxGeometry(1, 0.5, DEEP - 0.04),
         new T.MeshStandardMaterial({ color: 0x2f86d6, transparent: true, opacity: 0.55, roughness: 0.2 }),
       ),
-      layers = LAYERS.map((c) => new T.Mesh(new T.BufferGeometry(), esMat(T, c, 0.95))),
-      snow = new T.Mesh(new T.BufferGeometry(), esMat(T, 0xffffff, 0.6)),
+      layers = LAYERS.map((c) => new T.Mesh(new T.BufferGeometry(), simMat(T, c, 0.95))),
+      snow = new T.Mesh(new T.BufferGeometry(), simMat(T, 0xffffff, 0.6)),
       shells = [0.3, 0.5, 0.68].map(
-        () => new T.Mesh(new T.SphereGeometry(0.12, 12, 8), esMat(T, 0xfff3d6, 0.4, { emissive: 0x554422 })),
+        () => new T.Mesh(new T.SphereGeometry(0.12, 12, 8), simMat(T, 0xfff3d6, 0.4, { emissive: 0x554422 })),
       ),
       push = new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(0, 0, 0), 1.5, 0xffffff, 0.5, 0.36),
       names = {
@@ -158,8 +152,8 @@ SIMS["himalaya-rising"] = {
         sea = ago > HIMALAYA_MEET,
         peak = Math.max(...top);
       india.position.x = left;
-      layers.forEach((m, k) => elfReshape(m, elfBand(T, xs, lines[k + 1], lines[k], DEEP)));
-      elfReshape(
+      layers.forEach((m, k) => simReshape(m, elfBand(T, xs, lines[k + 1], lines[k], DEEP)));
+      simReshape(
         snow,
         elfBand(
           T,
@@ -169,7 +163,7 @@ SIMS["himalaya-rising"] = {
           DEEP + 0.02,
         ),
       );
-      elfReshape(floor, elfBand(T, [left, HIMALAYA_ASIA], [-1, -1], [-1.5, -1.5], DEEP - 0.04));
+      simReshape(floor, elfBand(T, [left, HIMALAYA_ASIA], [-1, -1], [-1.5, -1.5], DEEP - 0.04));
       floor.visible = dive.visible = ago > HIMALAYA_MEET - 6;
       water.visible = sea;
       water.scale.x = z.wide;
@@ -271,7 +265,9 @@ SIMS["soil-jar"] = {
           depthWrite: false,
         }),
       ),
-      beds = SOIL_KINDS.map((k) => new T.Mesh(new T.CylinderGeometry(R - 0.04, R - 0.04, 1, 32), esMat(T, k.color, 1))),
+      beds = SOIL_KINDS.map(
+        (k) => new T.Mesh(new T.CylinderGeometry(R - 0.04, R - 0.04, 1, 32), simMat(T, k.color, 1)),
+      ),
       // every grain: where across the jar, how high after the shake, and how fast that grain sinks
       grains = SOIL_KINDS.map((k) =>
         Array.from({ length: k.count }, () => {
@@ -280,19 +276,19 @@ SIMS["soil-jar"] = {
         }),
       ),
       clouds = SOIL_KINDS.map((k) => {
-        const m = new T.InstancedMesh(new T.SphereGeometry(k.size, 6, 5), esMat(T, k.color, 0.9), k.count);
+        const m = new T.InstancedMesh(new T.SphereGeometry(k.size, 6, 5), simMat(T, k.color, 0.9), k.count);
         scene.add(m);
         return m;
       }),
-      leaves = new T.InstancedMesh(new T.BoxGeometry(0.2, 0.03, 0.12), esMat(T, 0x33240f, 1), 16),
+      leaves = new T.InstancedMesh(new T.BoxGeometry(0.2, 0.03, 0.12), simMat(T, 0x33240f, 1), 16),
       names = SOIL_KINDS.map((k) => S.label(k.name, [R + 0.9, 0, 0], 0.55)),
       panel = elfPanel(S, 2, 10),
       at = new T.Object3D();
     scene.add(
-      esAt(new T.Mesh(new T.CylinderGeometry(R, R, H, 32, 1, true), esGlass(T, 0.2)), 0, H / 2),
-      esAt(new T.Mesh(new T.CylinderGeometry(R + 0.05, R + 0.05, 0.25, 32), esMat(T, 0xc9412e, 0.5)), 0, H + 0.12),
-      esAt(new T.Mesh(new T.CylinderGeometry(3.2, 3.2, 0.1, 40), esMat(T, 0x7a5a3a, 0.9)), 0, -0.05),
-      esAt(water, 0, (H - 0.3) / 2),
+      simAt(new T.Mesh(new T.CylinderGeometry(R, R, H, 32, 1, true), esGlass(T, 0.2)), 0, H / 2),
+      simAt(new T.Mesh(new T.CylinderGeometry(R + 0.05, R + 0.05, 0.25, 32), simMat(T, 0xc9412e, 0.5)), 0, H + 0.12),
+      simAt(new T.Mesh(new T.CylinderGeometry(3.2, 3.2, 0.1, 40), simMat(T, 0x7a5a3a, 0.9)), 0, -0.05),
+      simAt(water, 0, (H - 0.3) / 2),
       leaves,
       ...beds,
     );
@@ -343,7 +339,7 @@ SIMS["soil-jar"] = {
       });
       const muddy = 1 - (down[1] * shares[1] + down[2] * shares[2]) / (shares[1] + shares[2]);
       water.material.opacity = 0.14 + 0.5 * muddy;
-      water.material.color.set(0x9fd0ee).lerp(new T.Color(0x9a6a3c), elfClamp(muddy * 1.4));
+      water.material.color.set(0x9fd0ee).lerp(new T.Color(0x9a6a3c), simClamp(muddy * 1.4));
       const [, when] = SOIL_WAITS[Math.round(wait)];
       panel.set([
         `${Math.round(wait) === wait ? "After:" : "About:"} ${when}`,
@@ -417,7 +413,7 @@ SIMS["heat-in-heat-out"] = {
       AIR = 2.25,
       rnd = heatRand(5),
       ball = () => new T.Vector3(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(),
-      gas = new T.InstancedMesh(new T.SphereGeometry(0.07, 8, 6), esMat(T, 0xdfe8f5, 0.4), 130),
+      gas = new T.InstancedMesh(new T.SphereGeometry(0.07, 8, 6), simMat(T, 0xdfe8f5, 0.4), 130),
       sunDots = new T.InstancedMesh(
         new T.SphereGeometry(0.075, 8, 6),
         new T.MeshBasicMaterial({ color: 0xffd83a }),
@@ -443,8 +439,8 @@ SIMS["heat-in-heat-out"] = {
         new T.SphereGeometry(AIR + 0.2, 40, 24),
         new T.MeshStandardMaterial({ color: 0x8fc4ff, transparent: true, opacity: 0.14, depthWrite: false }),
       ),
-      esAt(new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 3.3, 12, 1, true), esGlass(T, 0.3)), 3.9, 0),
-      esAt(new T.Mesh(new T.SphereGeometry(0.3, 16, 12), mercury.material), 3.9, -1.75),
+      simAt(new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 3.3, 12, 1, true), esGlass(T, 0.3)), 3.9, 0),
+      simAt(new T.Mesh(new T.SphereGeometry(0.3, 16, 12), mercury.material), 3.9, -1.75),
       mercury,
       gas,
       sunDots,
@@ -495,7 +491,7 @@ SIMS["heat-in-heat-out"] = {
       heatDots.count = heat.length;
       sunDots.instanceMatrix.needsUpdate = heatDots.instanceMatrix.needsUpdate = true;
       const c = temp - 273,
-        tall = 0.2 + elfClamp((c + 30) / 70) * 2.9;
+        tall = 0.2 + simClamp((c + 30) / 70) * 2.9;
       mercury.scale.y = tall;
       mercury.position.set(3.9, -1.6 + tall / 2, 0);
       degrees.position.y = -1.6 + tall + 0.45;
@@ -557,7 +553,7 @@ SIMS["three-slow-wobbles"] = {
       sun = new T.Mesh(new T.SphereGeometry(0.55, 24, 16), new T.MeshBasicMaterial({ color: 0xffd23a })),
       path = new T.LineLoop(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffffff })),
       earth = new T.Group(),
-      cap = new T.Mesh(new T.BufferGeometry(), esMat(T, 0xffffff, 0.5)),
+      cap = new T.Mesh(new T.BufferGeometry(), simMat(T, 0xffffff, 0.5)),
       beam = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffd23a })),
       names = {
         near: S.label("nearest", [0, 0.5, 0], 0.65),
@@ -568,7 +564,7 @@ SIMS["three-slow-wobbles"] = {
       panel = elfPanel(S, 3, 13.5);
     earth.add(
       new T.Mesh(new T.SphereGeometry(1, 32, 20), new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 })),
-      new T.Mesh(new T.CylinderGeometry(0.045, 0.045, 3.2, 8), esMat(T, 0xffffff, 0.5)),
+      new T.Mesh(new T.CylinderGeometry(0.045, 0.045, 3.2, 8), simMat(T, 0xffffff, 0.5)),
       cap,
     );
     scene.add(sun, path, earth, beam);
@@ -592,15 +588,15 @@ SIMS["three-slow-wobbles"] = {
         sunlight = wobbleSummerSun(now) / base,
         km = Math.round(149.6 * wobbleDistance(now.swing, now.stretch));
       sun.position.copy(sunAt);
-      elfReshape(path, new T.BufferGeometry().setFromPoints(Array.from({ length: 90 }, (_, i) => at(i * 4))));
-      elfReshape(beam, new T.BufferGeometry().setFromPoints([sunAt, here]));
+      simReshape(path, new T.BufferGeometry().setFromPoints(Array.from({ length: 90 }, (_, i) => at(i * 4))));
+      simReshape(beam, new T.BufferGeometry().setFromPoints([sunAt, here]));
       earth.position.copy(here);
       // in northern summer the north end of the axis leans towards the Sun
       earth.quaternion.setFromUnitVectors(
         new T.Vector3(0, 1, 0),
         new T.Vector3(0, Math.cos(lean), 0).addScaledVector(toSun, Math.sin(lean)),
       );
-      elfReshape(cap, new T.SphereGeometry(1.02, 24, 8, 0, 6.283, 0, 0.3 + elfClamp((1.08 - sunlight) / 0.25) * 0.75));
+      simReshape(cap, new T.SphereGeometry(1.02, 24, 8, 0, 6.283, 0, 0.3 + simClamp((1.08 - sunlight) / 0.25) * 0.75));
       S.sun.position.copy(toSun).multiplyScalar(-10);
       names.near.position.set(A - 0.6, -0.2, 1.5);
       names.far.position.set(-A + 0.6, -0.2, 1.5);
@@ -653,10 +649,10 @@ SIMS["rock-to-forest"] = {
       [W, D] = [8, 6],
       geo = new T.PlaneGeometry(W, D, 40, 30).rotateX(-Math.PI / 2),
       p = geo.attributes.position,
-      ground = new T.Mesh(geo, esMat(T, 0x8a8f96, 1)),
-      rock = new T.Mesh(new T.BufferGeometry(), esMat(T, 0x6d7279, 1)),
-      soil = new T.Mesh(new T.BufferGeometry(), esMat(T, 0x5b3a1e, 1)),
-      green = (c) => esMat(T, c, 0.9),
+      ground = new T.Mesh(geo, simMat(T, 0x8a8f96, 1)),
+      rock = new T.Mesh(new T.BufferGeometry(), simMat(T, 0x6d7279, 1)),
+      soil = new T.Mesh(new T.BufferGeometry(), simMat(T, 0x5b3a1e, 1)),
+      green = (c) => simMat(T, c, 0.9),
       kinds = [
         [new T.CircleGeometry(0.2, 9).rotateX(-Math.PI / 2).translate(0, 0.02, 0), green(0xb9c7a0)],
         [new T.SphereGeometry(0.16, 8, 5, 0, 6.283, 0, 1.57), green(0x4f8f3a)],
@@ -666,7 +662,7 @@ SIMS["rock-to-forest"] = {
       ].map(([g, m], i) => new T.InstancedMesh(g, m, SUCCESSION[i].count)),
       trunks = new T.InstancedMesh(
         new T.CylinderGeometry(0.08, 0.11, 1.2, 6).translate(0, 0.6, 0),
-        esMat(T, 0x6b4a2b, 1),
+        simMat(T, 0x6b4a2b, 1),
         SUCCESSION[4].count,
       ),
       soilName = S.label("soil", [-W / 2 + 0.9, 0, D / 2 + 0.1], 0.5),
@@ -676,7 +672,7 @@ SIMS["rock-to-forest"] = {
       front = xs.map((x) => successionGround(x, D / 2));
     for (let i = 0; i < p.count; i++) p.setY(i, successionGround(p.getX(i), p.getZ(i)));
     geo.computeVertexNormals();
-    elfReshape(
+    simReshape(
       rock,
       elfBand(
         T,
@@ -713,13 +709,13 @@ SIMS["rock-to-forest"] = {
     };
     const draw = () => {
       const seen = SUCCESSION.map(() => 0),
-        deep = kept ? 1 : elfClamp(Math.pow(year / 320, 1.5)); // the soil: 1 = about as thick as a finger
+        deep = kept ? 1 : simClamp(Math.pow(year / 320, 1.5)); // the soil: 1 = about as thick as a finger
       SUCCESSION.forEach((k, i) => {
         const years = kept ? k.soil : k.rock;
         spots[i].forEach((s, j) => {
           const comes = years && !(dry && i === 4 && j > 3) && !(dry && i === 3 && j % 2),
-            grown = comes ? elfClamp((year - (years[0] + s.when * (years[1] - years[0]))) / years[2]) : 0,
-            big = grown * s.size * (i === 4 ? 0.45 + 0.55 * elfClamp(year / 200) : 1);
+            grown = comes ? simClamp((year - (years[0] + s.when * (years[1] - years[0]))) / years[2]) : 0,
+            big = grown * s.size * (i === 4 ? 0.45 + 0.55 * simClamp(year / 200) : 1);
           if (grown > 0.3) seen[i]++;
           at.position.set(s.x, successionGround(s.x, s.z), s.z);
           at.scale.setScalar(Math.max(0.001, big));
@@ -731,7 +727,7 @@ SIMS["rock-to-forest"] = {
       });
       trunks.instanceMatrix.needsUpdate = true;
       ground.material.color.set(0x8a8f96).lerp(new T.Color(0x6b4a2b), deep * 0.85);
-      elfReshape(
+      simReshape(
         soil,
         elfBand(
           T,
@@ -806,7 +802,7 @@ SIMS["spin-a-tree"] = {
   title: "Spin a family tree",
   run(S) {
     const { T, scene, camera } = S,
-      wood = () => esMat(T, 0xd8c9a8, 0.8),
+      wood = () => simMat(T, 0xd8c9a8, 0.8),
       GOLD = 0xffc93a,
       tips = [],
       forks = [],
@@ -817,7 +813,7 @@ SIMS["spin-a-tree"] = {
         if (typeof shape === "string") {
           node.name = shape;
           node.stem = stem(SPIN_TOP - y);
-          node.ball = esAt(new T.Mesh(new T.SphereGeometry(0.2, 16, 12), esMat(T, 0x7fd0ff, 0.5)), 0, SPIN_TOP - y);
+          node.ball = simAt(new T.Mesh(new T.SphereGeometry(0.2, 16, 12), simMat(T, 0x7fd0ff, 0.5)), 0, SPIN_TOP - y);
           node.ball.userData.tip = node;
           node.tag = S.label(shape, [0, 0, 0], 0.42);
           into.add(node.stem, node.ball);
@@ -967,14 +963,14 @@ SIMS["time-rope"] = {
             0.09,
             8,
           ),
-          esMat(T, color, 0.9),
+          simMat(T, color, 0.9),
         ),
       bead = new T.Mesh(new T.SphereGeometry(0.2, 16, 12), new T.MeshBasicMaterial({ color: 0xffd23a })),
       pin = new T.Mesh(new T.CylinderGeometry(0.02, 0.02, 1.1, 6), bead.material),
       tag = S.label("", [0, 0, 0], 0.6),
       panel = elfPanel(S, 3, 11.5);
     scene.add(
-      esAt(new T.Mesh(new T.BoxGeometry(8.6, 0.1, 7), esMat(T, 0x2b3350, 1)), 0, -0.05),
+      simAt(new T.Mesh(new T.BoxGeometry(8.6, 0.1, 7), simMat(T, 0x2b3350, 1)), 0, -0.05),
       piece(0, 100, 0xb9b3a6),
       piece(100, ROPE_CM, 0x45b06a),
       bead,
@@ -982,8 +978,8 @@ SIMS["time-rope"] = {
     );
     for (const [cm] of ROPE_EVENTS)
       scene.add(
-        esAt(
-          new T.Mesh(new T.CylinderGeometry(0.035, 0.035, 0.5, 6), esMat(T, 0xffffff, 0.6)),
+        simAt(
+          new T.Mesh(new T.CylinderGeometry(0.035, 0.035, 0.5, 6), simMat(T, 0xffffff, 0.6)),
           ...ropeAt(T, cm).setY(0.3),
         ),
       );
@@ -1241,7 +1237,7 @@ SIMS["lucky-tumbler"] = {
       chart = new T.Mesh(new T.PlaneGeometry(7.6, 3.8), new T.MeshBasicMaterial({ map: new T.CanvasTexture(cv) })),
       MAX = 80,
       beans = [0x3d2414, 0xf4e8c8].map((c) => {
-        const m = new T.InstancedMesh(new T.SphereGeometry(1, 10, 8), esMat(T, c, 0.5), MAX * 4);
+        const m = new T.InstancedMesh(new T.SphereGeometry(1, 10, 8), simMat(T, c, 0.5), MAX * 4);
         scene.add(m);
         return m;
       }),
@@ -1249,10 +1245,10 @@ SIMS["lucky-tumbler"] = {
       at = new T.Object3D();
     cv.width = 760;
     cv.height = 380;
-    scene.add(esAt(chart, 0, 2.9, -1));
+    scene.add(simAt(chart, 0, 2.9, -1));
     TUMBLER_ISLANDS.forEach(([name], i) => {
       const x = -2.85 + i * 1.9;
-      scene.add(esAt(new T.Mesh(new T.CylinderGeometry(0.9, 0.9, 0.12, 32), esMat(T, 0x2f9c8f, 0.9)), x, 0, 1.2));
+      scene.add(simAt(new T.Mesh(new T.CylinderGeometry(0.9, 0.9, 0.12, 32), simMat(T, 0x2f9c8f, 0.9)), x, 0, 1.2));
       S.label(`island ${name}`, [x, 0.2, 2.45], 0.5);
     });
     camera.position.set(0, 4.6, 9.6);
@@ -1408,9 +1404,9 @@ const DIG_LAYERS = [
 // the find of layer i, built from simple shapes, standing out a little from the rock wall
 const digFind = (T, i) => {
   const g = new T.Group(),
-    stone = (c) => esMat(T, c, 0.6, { emissive: c, emissiveIntensity: 0.25 }),
+    stone = (c) => simMat(T, c, 0.6, { emissive: c, emissiveIntensity: 0.25 }),
     put = (geo, c, x = 0, y = 0, turn = 0) => {
-      const m = esAt(new T.Mesh(geo, stone(c)), x, y, 0.06);
+      const m = simAt(new T.Mesh(geo, stone(c)), x, y, 0.06);
       m.rotation.z = turn;
       g.add(m);
     };
@@ -1455,15 +1451,15 @@ SIMS["dig-the-layers"] = {
     let top = TALL;
     const layers = DIG_LAYERS.map((l, i) => {
       const y = (top -= l.thick) + l.thick / 2,
-        mat = esMat(T, l.color, 0.95),
-        front = esAt(new T.Mesh(new T.BoxGeometry(W, l.thick, HALF), mat), 0, y, HALF / 2),
+        mat = simMat(T, l.color, 0.95),
+        front = simAt(new T.Mesh(new T.BoxGeometry(W, l.thick, HALF), mat), 0, y, HALF / 2),
         find = digFind(T, i);
       find.position.set(l.x, y, 0);
-      cliff.add(esAt(new T.Mesh(new T.BoxGeometry(W, l.thick, HALF), mat), 0, y, -HALF / 2), front, find);
+      cliff.add(simAt(new T.Mesh(new T.BoxGeometry(W, l.thick, HALF), mat), 0, y, -HALF / 2), front, find);
       return { front, find };
     });
-    const grass = esAt(new T.Mesh(new T.BoxGeometry(W, 0.1, HALF), esMat(T, 0x5f9d4a, 1)), 0, TALL + 0.05, HALF / 2);
-    cliff.add(grass, esAt(new T.Mesh(new T.BoxGeometry(W, 0.1, HALF), grass.material), 0, TALL + 0.05, -HALF / 2));
+    const grass = simAt(new T.Mesh(new T.BoxGeometry(W, 0.1, HALF), simMat(T, 0x5f9d4a, 1)), 0, TALL + 0.05, HALF / 2);
+    cliff.add(grass, simAt(new T.Mesh(new T.BoxGeometry(W, 0.1, HALF), grass.material), 0, TALL + 0.05, -HALF / 2));
     cliff.position.y = -TALL / 2; // the cliff turns about its middle
     const turner = new T.Group();
     turner.add(cliff);

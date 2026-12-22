@@ -1,6 +1,6 @@
 /* 3D scenes about forces, floating and falling (list: app/content/3d_sims/MASTER.md, batches 4, 5 and 9). Engine and
    the way a scene is written: 12-sim-engine.js. The helpers `frc*` below are shared by the scenes in this file; the
-   text panels and colours come from 12-sims-mechanics.js (`mechText`, `mechMat`). Sizes in the pictures are drawn for
+   text panels come from 12-sims-mechanics.js (`mechText`). Sizes in the pictures are drawn for
    the screen, and each scene says so. */
 // a plain arrow made of a bar and a cone (a thin line would be too faint on a phone): set(x, y, z, direction x, y, length)
 const frcArrow = (S, color, parent = S.scene) => {
@@ -103,9 +103,9 @@ SIMS["friction-rig"] = {
       BLOCK_KG = 2,
       BRICK_KG = 1,
       pivot = new T.Group(),
-      board = new T.Mesh(new T.BoxGeometry(LEN, 0.3, 2.6), mechMat(T, 0xa8743f)),
-      block = new T.Mesh(new T.BoxGeometry(1, 1, 1), mechMat(T, 0x4a7fd0)),
-      bricks = [...Array(4)].map(() => new T.Mesh(new T.BoxGeometry(1.1, 0.4, 0.9), mechMat(T, 0xb5472f))),
+      board = new T.Mesh(new T.BoxGeometry(LEN, 0.3, 2.6), simMat(T, 0xa8743f, 0.8)),
+      block = new T.Mesh(new T.BoxGeometry(1, 1, 1), simMat(T, 0x4a7fd0, 0.8)),
+      bricks = [...Array(4)].map(() => new T.Mesh(new T.BoxGeometry(1.1, 0.4, 0.9), simMat(T, 0xb5472f, 0.8))),
       pull = frcArrow(S, 0x2fb457, pivot),
       grip = frcArrow(S, 0xe0453a, pivot),
       weightArrow = frcArrow(S, 0x4aa3ff),
@@ -272,14 +272,14 @@ SIMS["spring-coins"] = {
       TOP = 5.6,
       REST = 2.6,
       MAXN = 14,
-      steel = mechMat(T, 0xb8c2cc, 0.35),
-      band = mechMat(T, 0xd8453a, 0.6),
-      coinMat = mechMat(T, 0xd8b04a, 0.35),
+      steel = simMat(T, 0xb8c2cc, 0.35),
+      band = simMat(T, 0xd8453a, 0.6),
+      coinMat = simMat(T, 0xd8b04a, 0.35),
       springHolder = new T.Group(),
       pan = new T.Group(),
       coins = [...Array(MAXN)].map(() => new T.Mesh(new T.CylinderGeometry(0.5, 0.5, 0.12, 20), coinMat)),
       strands = [-0.12, 0.12].map((z) => new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1, 10), band)),
-      pointer = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), mechMat(T, 0xe0453a)),
+      pointer = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), simMat(T, 0xe0453a, 0.8)),
       panel = mechText(S, [0.6, 1.4, 0], 0.016, 2, true),
       plot = frcPlot(S, [0.5, 6.4, 0], 0.011, { xmax: MAXN, ymax: 20, xl: "coins", yl: "stretch (cm)" }),
       curve = (b) => [...Array(MAXN + 1)].map((_, n) => [n, springStretch(b, n, 0)]);
@@ -291,7 +291,7 @@ SIMS["spring-coins"] = {
       showPlot = false,
       spring = null,
       lastSay = "";
-    const bar = new T.Mesh(new T.BoxGeometry(4.4, 0.4, 1), mechMat(T, 0x6b4a2b)),
+    const bar = new T.Mesh(new T.BoxGeometry(4.4, 0.4, 1), simMat(T, 0x6b4a2b, 0.8)),
       rod = new T.Mesh(new T.BoxGeometry(0.08, 1, 0.08), steel),
       tray = new T.Mesh(new T.CylinderGeometry(1.2, 1.2, 0.12, 28), steel);
     bar.position.set(-3.2, TOP + 0.2, 0);
@@ -302,11 +302,11 @@ SIMS["spring-coins"] = {
     const rulerX = -1.4,
       ruler = new T.Group();
     ruler.add(
-      new T.Mesh(new T.BoxGeometry(0.9, 18 * CM + 0.3, 0.05), mechMat(T, 0xf0e2a8)).translateY(TOP - REST - 9 * CM),
+      new T.Mesh(new T.BoxGeometry(0.9, 18 * CM + 0.3, 0.05), simMat(T, 0xf0e2a8, 0.8)).translateY(TOP - REST - 9 * CM),
     );
     ruler.children[0].translateX(0.1);
     for (let cm = 0; cm <= 17; cm++) {
-      const tick = new T.Mesh(new T.BoxGeometry(cm % 5 ? 0.3 : 0.55, 0.03, 0.06), mechMat(T, 0x333333));
+      const tick = new T.Mesh(new T.BoxGeometry(cm % 5 ? 0.3 : 0.55, 0.03, 0.06), simMat(T, 0x333333, 0.8));
       tick.position.set(-0.17 - (cm % 5 ? 0 : 0.12), TOP - REST - cm * CM, 0.04);
       ruler.add(tick);
     }
@@ -469,9 +469,9 @@ SIMS["float-or-sink"] = {
       WATER0 = 9, // the water is 9 cm deep before anything goes in
       thing = new T.Group(),
       body = new T.Group(),
-      coinMat = mechMat(T, 0xd8b04a, 0.35),
+      coinMat = simMat(T, 0xd8b04a, 0.35),
       coins = [...Array(40)].map(() => new T.Mesh(new T.CylinderGeometry(0.6, 0.6, 0.12, 20), coinMat)),
-      plate = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.05, 20), mechMat(T, 0x888e99)),
+      plate = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.05, 20), simMat(T, 0x888e99, 0.8)),
       water = new T.Mesh(
         new T.BoxGeometry(9, 1, 5),
         new T.MeshStandardMaterial({ color: 0x3d8fd6, transparent: true, opacity: 0.32, depthWrite: false }),
@@ -480,8 +480,8 @@ SIMS["float-or-sink"] = {
         new T.EdgesGeometry(new T.BoxGeometry(9, 7, 5)),
         new T.LineBasicMaterial({ color: 0xa8c8f0 }),
       ),
-      weightBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), mechMat(T, 0x9aa3b2)),
-      pushBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), mechMat(T, 0x2f8fe0)),
+      weightBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), simMat(T, 0x9aa3b2, 0.8)),
+      pushBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), simMat(T, 0x2f8fe0, 0.8)),
       name = S.label("Clay boat", [0, 8, 0.5], 0.9),
       panel = mechText(S, [-4.7, 9.4, 0], 0.02, 4, true);
     let pick = "Clay",
@@ -502,13 +502,13 @@ SIMS["float-or-sink"] = {
       [pushBar, 9.3],
     ]) {
       bar.position.x = x;
-      const back = new T.Mesh(new T.BoxGeometry(1.5, 6.6, 0.6), mechMat(T, 0x1b2a4a));
+      const back = new T.Mesh(new T.BoxGeometry(1.5, 6.6, 0.6), simMat(T, 0x1b2a4a, 0.8));
       back.position.set(x, 3.3, -0.3);
       scene.add(bar, back);
     }
     S.label("Its weight", [6.2, -0.8, 0.5], 0.9);
     S.label("Push up", [9.3, -0.8, 0.5], 0.9);
-    const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), mechMat(T, 0x55627a));
+    const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), simMat(T, 0x55627a, 0.8));
     floor.position.y = -0.15;
     thing.add(body, plate, ...coins);
     scene.add(floor, glass, water, thing);
@@ -530,7 +530,7 @@ SIMS["float-or-sink"] = {
           m.geometry.dispose();
         }
         const { r, h } = dims,
-          mat = mechMat(T, variant.color, 0.7),
+          mat = simMat(T, variant.color, 0.7),
           add = (g, x, y, z) => {
             const m = new T.Mesh(g, mat);
             m.position.set(x * SC, y * SC, z * SC);
@@ -754,8 +754,8 @@ const dropShape = (T, name) => {
     add(new T.CylinderGeometry(0.26, 0.26, 0.8, 16), flat(0x5aa6e8));
     add(new T.CylinderGeometry(0.11, 0.11, 0.18, 12), flat(0xe8e8f0), 0, 0.49);
   } else if (name === "Spoon") {
-    add(new T.CylinderGeometry(0.04, 0.05, 0.7, 8), mechMat(T, 0xc9d0d8, 0.3), 0, -0.1);
-    add(new T.SphereGeometry(0.2, 14, 10), mechMat(T, 0xc9d0d8, 0.3), 0, 0.35, 0.8, 1.2, 0.35);
+    add(new T.CylinderGeometry(0.04, 0.05, 0.7, 8), simMat(T, 0xc9d0d8, 0.3), 0, -0.1);
+    add(new T.SphereGeometry(0.2, 14, 10), simMat(T, 0xc9d0d8, 0.3), 0, 0.35, 0.8, 1.2, 0.35);
   } else if (name === "Paper ball") add(new T.SphereGeometry(0.3, 5, 4), flat(0xf1f0ea));
   else if (name === "Flat paper") add(new T.BoxGeometry(1.15, 0.03, 0.85), flat(0xfbfbf4));
   else add(new T.SphereGeometry(0.4, 12, 8), flat(0xe28fb0), 0, 0, 0.18, 1, 0.4);
@@ -770,8 +770,8 @@ SIMS["drop-race"] = {
       TOP = 7,
       X = [-1.9, 1.9],
       EARTH = 9.81,
-      wall = new T.Mesh(new T.BoxGeometry(8.4, TOP + 1.2, 0.3), mechMat(T, 0x3d4a66)),
-      ground = new T.Mesh(new T.BoxGeometry(8.4, 0.3, 3), mechMat(T, 0x5b6a4a)),
+      wall = new T.Mesh(new T.BoxGeometry(8.4, TOP + 1.2, 0.3), simMat(T, 0x3d4a66, 0.8)),
+      ground = new T.Mesh(new T.BoxGeometry(8.4, 0.3, 3), simMat(T, 0x5b6a4a, 0.8)),
       group = [0, 1].map(() => new T.Group()),
       flashes = [0xffd75e, 0x7fe0ff].map(
         (color) => new T.Points(new T.BufferGeometry(), new T.PointsMaterial({ color, size: 0.2 })),
@@ -917,9 +917,9 @@ SIMS["weigh-on-worlds"] = {
   title: "Weigh a sack on other worlds",
   run(S) {
     const { T, scene, camera } = S,
-      sackMat = mechMat(T, 0xc9a26b, 0.9),
-      metal = mechMat(T, 0x9aa3ad, 0.4),
-      wood = mechMat(T, 0x6b4a2b),
+      sackMat = simMat(T, 0xc9a26b, 0.9),
+      metal = simMat(T, 0x9aa3ad, 0.4),
+      wood = simMat(T, 0x6b4a2b, 0.8),
       // a sack of rice: a fat ball with a tied top, as big as its cube root of the mass
       sack = () => {
         const g = new T.Group(),
@@ -933,10 +933,10 @@ SIMS["weigh-on-worlds"] = {
       hung = sack(),
       onPan = sack(),
       weights = [...Array(10)].map(() => new T.Mesh(new T.CylinderGeometry(0.4, 0.4, 0.28, 18), metal)),
-      ground = new T.Mesh(new T.BoxGeometry(17, 0.5, 4), mechMat(T, 0x4f7a3b)),
+      ground = new T.Mesh(new T.BoxGeometry(17, 0.5, 4), simMat(T, 0x4f7a3b, 0.8)),
       rod = new T.Mesh(new T.BoxGeometry(0.1, 1, 0.1), metal),
-      pointer = new T.Mesh(new T.BoxGeometry(0.75, 0.1, 0.1), mechMat(T, 0xe0453a)),
-      spring = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), mechMat(T, 0x444444)),
+      pointer = new T.Mesh(new T.BoxGeometry(0.75, 0.1, 0.1), simMat(T, 0xe0453a, 0.8)),
+      spring = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), simMat(T, 0x444444, 0.8)),
       leftPan = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.1, 24), metal),
       rightPan = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.1, 24), metal),
       readSpring = mechText(S, [-6.3, 8.2, 0], 0.016, 3, true),
@@ -948,7 +948,7 @@ SIMS["weigh-on-worlds"] = {
     const sg = new T.Group(),
       SX = -3.6,
       BX = 3.4,
-      casing = new T.Mesh(new T.BoxGeometry(1.1, 3.6, 0.5), mechMat(T, 0xe8e2d0)),
+      casing = new T.Mesh(new T.BoxGeometry(1.1, 3.6, 0.5), simMat(T, 0xe8e2d0, 0.8)),
       beam = new T.Mesh(new T.BoxGeometry(2.4, 0.3, 0.8), wood),
       stand = new T.Mesh(new T.BoxGeometry(0.3, 4.6, 0.3), wood),
       base = new T.Mesh(new T.BoxGeometry(2.6, 0.3, 1.2), wood),
@@ -961,7 +961,7 @@ SIMS["weigh-on-worlds"] = {
     base.position.set(BX, -2.9, 0);
     arm.position.set(BX, 1.8, 0);
     for (let i = 0; i <= 8; i++) {
-      const tick = new T.Mesh(new T.BoxGeometry(i % 4 ? 0.3 : 0.5, 0.04, 0.05), mechMat(T, 0x333333));
+      const tick = new T.Mesh(new T.BoxGeometry(i % 4 ? 0.3 : 0.5, 0.04, 0.05), simMat(T, 0x333333, 0.8));
       tick.position.set(SX - 0.3, 5.3 - i * 0.375, 0.28);
       sg.add(tick);
     }
@@ -1055,9 +1055,9 @@ SIMS["parachute-drop"] = {
       silk = new T.CanvasTexture(stripes),
       canopyMat = new T.MeshStandardMaterial({ map: silk, side: T.DoubleSide, roughness: 0.8 }),
       lines = new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xf5f5f5 })),
-      bag = new T.Mesh(new T.BoxGeometry(0.55, 0.55, 0.55), mechMat(T, 0xd8453a)),
+      bag = new T.Mesh(new T.BoxGeometry(0.55, 0.55, 0.55), simMat(T, 0xd8453a, 0.8)),
       group = new T.Group(),
-      ground = new T.Mesh(new T.BoxGeometry(18, 0.4, 4), mechMat(T, 0x4f7a3b)),
+      ground = new T.Mesh(new T.BoxGeometry(18, 0.4, 4), simMat(T, 0x4f7a3b, 0.8)),
       weightArrow = frcArrow(S, 0x4aa3ff),
       pushArrow = frcArrow(S, 0xff6b5e),
       weightName = S.label("Weight", [X + 1.3, 0, 0.5], 0.8),
@@ -1226,7 +1226,7 @@ SIMS["water-pushes-up"] = {
         new T.EdgesGeometry(new T.BoxGeometry(9, 10, 5)),
         new T.LineBasicMaterial({ color: 0xa8c8f0 }),
       ),
-      cube = new T.Mesh(new T.BoxGeometry(SIDE * SC, SIDE * SC, SIDE * SC), mechMat(T, 0xd8b04a, 0.5)),
+      cube = new T.Mesh(new T.BoxGeometry(SIDE * SC, SIDE * SC, SIDE * SC), simMat(T, 0xd8b04a, 0.5)),
       arrows = {
         top: [-0.8, 0.8].map(() => frcArrow(S, 0xff9a3c)),
         bottom: [-0.8, 0.8].map(() => frcArrow(S, 0xff9a3c)),
@@ -1247,7 +1247,7 @@ SIMS["water-pushes-up"] = {
     S.orbit.maxDistance = 24;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
-    const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), mechMat(T, 0x55627a));
+    const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), simMat(T, 0x55627a, 0.8));
     floor.position.y = -0.15;
     scene.add(floor);
     const draw = () => {

@@ -73,20 +73,9 @@ const gearShape = (T, n, size, hole) => {
 const gearPartner = (a, nA, nB) => Math.PI - Math.PI / nB - (a * nA) / nB;
 
 // a name or a small panel of lines that can change: mechText(S, [x, y, z], units per pixel, rows) gives { sp, set(lines) }
-const mechText = (S, [x, y, z], unit, rows, panel) => {
-  const T = S.T,
-    cv = document.createElement("canvas"),
-    g = cv.getContext("2d"),
-    h = rows * 46 + 14,
-    sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), depthTest: false, transparent: true }));
-  cv.width = 512;
-  cv.height = h;
-  sp.scale.set(512 * unit, h * unit, 1);
-  sp.center.set(panel ? 0 : 0.5, panel ? 1 : 0.5);
-  sp.position.set(x, y, z);
-  sp.renderOrder = 10;
-  sp.layers.set(1);
-  S.scene.add(sp);
+const mechText = (S, at, unit, rows, panel) => {
+  const h = rows * 46 + 14,
+    { sp, g, done } = simPicture(S, at, [512, h], unit, panel);
   sp.userData.hud = panel;
   S.keepIn(sp);
   let shown = null;
@@ -122,7 +111,7 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
         g.fillStyle = "#fff";
         g.fillText(t, tx, ty);
       });
-      sp.material.map.needsUpdate = true;
+      done();
       sp.visible = lines.length > 0;
     },
   };
@@ -387,7 +376,6 @@ SIMS["pendulum-lab"] = {
 const SEESAW_SCALE = 3.2; // drawn units for each metre
 const SEESAW_HEIGHT = 0.6; // how high the fulcrum is, in metres
 const SEESAW_HALF = 1.5; // half the plank, in metres
-const mechMat = (T, color, rough = 0.8) => new T.MeshStandardMaterial({ color, roughness: rough });
 // a thin round bar between two points (in metres) of a group, at depth z
 const mechLimb = (T, [ax, ay], [bx, by], r, mat, z = 0) => {
   const m = new T.Mesh(new T.CylinderGeometry(r, r, Math.hypot(bx - ax, by - ay), 10), mat);
@@ -399,7 +387,7 @@ const mechLimb = (T, [ax, ay], [bx, by], r, mat, z = 0) => {
 const seesawKid = (T, { skin, shirt, trousers, hair }, face) => {
   const g = new T.Group(),
     [mSkin, mShirt, mTrousers, mHair, mDark, mSteel] = [skin, shirt, trousers, hair, 0x1a1a1a, 0x8a929c].map((c) =>
-      mechMat(T, c),
+      simMat(T, c, 0.8),
     ),
     add = (geo, mat, x, y, z = 0) => {
       const m = new T.Mesh(geo, mat);
@@ -440,7 +428,7 @@ SIMS["lever-balance"] = {
       beam = { a: 0, w: 0 };
     // the park: sky, grass and two simple trees
     const sky = new T.Mesh(new T.PlaneGeometry(60, 30), new T.MeshBasicMaterial({ color: 0xbfe3f5 })),
-      grass = new T.Mesh(new T.BoxGeometry(60, 1, 24), mechMat(T, 0x6f9a52, 1));
+      grass = new T.Mesh(new T.BoxGeometry(60, 1, 24), simMat(T, 0x6f9a52, 1));
     sky.position.set(0, 6, -7);
     grass.position.set(0, -0.5, 0);
     scene.add(sky, grass);
@@ -448,8 +436,8 @@ SIMS["lever-balance"] = {
       [-8.5, 4.5],
       [8.8, 5.5],
     ]) {
-      const trunk = new T.Mesh(new T.CylinderGeometry(0.25, 0.3, h * 0.4, 8), mechMat(T, 0x6b4a2b)),
-        crown = new T.Mesh(new T.SphereGeometry(h * 0.36, 16, 12), mechMat(T, 0x3f7d3a));
+      const trunk = new T.Mesh(new T.CylinderGeometry(0.25, 0.3, h * 0.4, 8), simMat(T, 0x6b4a2b, 0.8)),
+        crown = new T.Mesh(new T.SphereGeometry(h * 0.36, 16, 12), simMat(T, 0x3f7d3a, 0.8));
       trunk.position.set(x, h * 0.2, -4);
       crown.position.set(x, h * 0.62, -4);
       scene.add(trunk, crown);
@@ -462,18 +450,18 @@ SIMS["lever-balance"] = {
     tri.closePath();
     const fulcrum = new T.Mesh(
         new T.ExtrudeGeometry(tri, { depth: 0.5, bevelEnabled: false }),
-        mechMat(T, 0x6c7480, 0.5),
+        simMat(T, 0x6c7480, 0.5),
       ),
       pg = new T.Group(),
-      plank = new T.Mesh(new T.BoxGeometry(SEESAW_HALF * 2 * SC, 0.09 * SC, 0.36 * SC), mechMat(T, 0xb9803f)),
-      armMat = [mechMat(T, 0xe8821e), mechMat(T, 0x2f6fd0)];
+      plank = new T.Mesh(new T.BoxGeometry(SEESAW_HALF * 2 * SC, 0.09 * SC, 0.36 * SC), simMat(T, 0xb9803f, 0.8)),
+      armMat = [simMat(T, 0xe8821e, 0.8), simMat(T, 0x2f6fd0, 0.8)];
     fulcrum.scale.setScalar(SC);
     fulcrum.position.z = -0.25 * SC;
     pg.add(plank);
     scene.add(fulcrum, pg);
     // tick marks every 25 cm along the plank, so distances can be read off
     for (let i = -6; i <= 6; i++) {
-      const tick = new T.Mesh(new T.BoxGeometry(0.03 * SC, 0.02 * SC, 0.37 * SC), mechMat(T, 0x5a3a18));
+      const tick = new T.Mesh(new T.BoxGeometry(0.03 * SC, 0.02 * SC, 0.37 * SC), simMat(T, 0x5a3a18, 0.8));
       tick.position.set(i * 0.25 * SC, 0.046 * SC, 0);
       plank.add(tick);
     }
@@ -785,7 +773,7 @@ SIMS["lever-families"] = {
     const { T, scene, camera } = S,
       SC = SEESAW_SCALE,
       cfg = { f: 0, xl: -1.2, xe: 1.2, load: 30, lift: 0, numbers: false },
-      mat = (c, r) => mechMat(T, c, r);
+      mat = (c, r) => simMat(T, c, r);
     const sky = new T.Mesh(new T.PlaneGeometry(60, 30), new T.MeshBasicMaterial({ color: 0xbfe3f5 })),
       grass = new T.Mesh(new T.BoxGeometry(60, 1, 24), mat(0x6f9a52, 1));
     sky.position.set(0, 6, -7);

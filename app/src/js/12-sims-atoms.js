@@ -11,7 +11,7 @@
                           many bonds the atom usually makes, where that is a simple number) }. Add rows as scenes need.
    atomEl(symbol)         one row of ELEMENTS
    atomRnd(seed)          a random number maker that gives the same numbers every time, so "Start again" looks the same
-   atomStick(T, a, b, r, mat)   a rod from point a to point b (a bond)
+   simRod(T, a, b, r, mat)   a rod from point a to point b (a bond)
    atomTap(S, targets, fn)      a tap (not a drag) on the picture: fn(hit) gets what was under the finger, or null
    electronCloudSpot(rnd, n, r) one place where an electron of shell n might be found (for a cloud of dots)
    MOLECULES              water, carbon dioxide, methane, ammonia, oxygen, glucose, ethanol: atoms with their real
@@ -56,13 +56,6 @@ const atomRnd = (seed) => () => {
   t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
-function atomStick(T, a, b, r, mat) {
-  const d = b.clone().sub(a),
-    rod = new T.Mesh(new T.CylinderGeometry(r, r, d.length(), 12), mat);
-  rod.position.copy(a).addScaledVector(d, 0.5);
-  rod.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize());
-  return rod;
-}
 // a tap is a press and a release that hardly moved; a drag turns the view instead. targets() gives the things that can be tapped
 function atomTap(S, targets, fn) {
   const ray = new S.T.Raycaster(),
@@ -380,7 +373,7 @@ function moleculeBuild(T, mol) {
     });
   for (const [i, j, order = 1] of mol.bonds) {
     if (order === 1) {
-      group.add(atomStick(T, spots[i], spots[j], 0.09, rodMat));
+      group.add(simRod(T, spots[i], spots[j], 0.09, rodMat));
       continue;
     }
     // a double bond: two thinner sticks side by side
@@ -390,13 +383,7 @@ function moleculeBuild(T, mol) {
     side.normalize().multiplyScalar(0.13);
     for (const s of [1, -1])
       group.add(
-        atomStick(
-          T,
-          spots[i].clone().addScaledVector(side, s),
-          spots[j].clone().addScaledVector(side, s),
-          0.065,
-          rodMat,
-        ),
+        simRod(T, spots[i].clone().addScaledVector(side, s), spots[j].clone().addScaledVector(side, s), 0.065, rodMat),
       );
   }
   return {

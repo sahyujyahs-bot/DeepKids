@@ -1173,7 +1173,12 @@ SIMS["magnet-coil"] = {
       rel = v;
       place();
     });
-    magDrag(S, dragSpot, 1.4, (x) => slider.set(Math.max(-3.6, Math.min(3.6, coilMoves ? -x : x))));
+    simDrag(S, {
+      table: true,
+      where: () => [dragSpot[0], dragSpot[2]],
+      reach: 1.4,
+      move: (x) => slider.set(simClamp(coilMoves ? -x : x, -3.6, 3.6)),
+    });
     const run = (from, to, speed) => {
       driven = true;
       slider.set(from);

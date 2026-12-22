@@ -2,26 +2,28 @@
      SIMS["moon-phases"] = { title: "...", run(S) { ... } };
    run gets a stage S with the 3D library (S.T), a scene and camera, and ways to add controls: S.slider, S.buttons,
    S.toggle, S.say (the line under the picture), S.frame (code that runs every frame), S.inset (a second small view in a
-   corner, with a label), S.label (a name floating in the scene), S.sun and S.ambient (the two lights), and S.calm (a child who asked for less motion). The 3D library (web/public/vendor/three-*.js, built by app/build/three/build_three.sh) is fetched the
-   first time a scene opens, so the app stays small. A unit lists its scenes in u.sims (app/content/sims/map.json). */
+   corner, with a label), S.label (a name floating in the scene), S.sun and S.ambient (the two lights), and S.calm (a child who asked for less motion). Small pieces to build with
+   are in 12-sims-00-shared.js. The 3D library (web/public/vendor/three-*.js, built by app/build/three/build_three.sh) and the
+   scenes are fetched the first time a scene opens, so the app stays small. A unit lists its scenes in u.sims (app/content/sims/map.json). */
 const SIMS = {};
 const THREE_SRC = "/vendor/three-0.170.0.js";
-let threeLoading = null;
-const threeLoad = () => {
-  if (window.THREE) return Promise.resolve();
-  if (!threeLoading)
-    threeLoading = new Promise((ok, no) => {
-      const s = document.createElement("script");
-      s.src = THREE_SRC;
-      s.onload = ok;
-      s.onerror = () => {
-        threeLoading = null;
-        no(new Error("3D library"));
-      };
-      document.head.append(s);
-    });
-  return threeLoading;
-};
+const scripts = {};
+// a script fetched once, the first time it is needed
+const scriptOnce = (src) =>
+  (scripts[src] ||= new Promise((ok, no) => {
+    const s = document.createElement("script");
+    s.src = src;
+    s.onload = ok;
+    s.onerror = () => {
+      delete scripts[src];
+      no(new Error(src));
+    };
+    document.head.append(s);
+  }));
+// the 3D library and all the scenes. The website keeps the scenes in a file of their own (DK_SCENES); the single-file app has
+// them in the page
+const scenesLoad = () =>
+  Promise.all([window.THREE || scriptOnce(THREE_SRC), window.DK_SCENES && scriptOnce(window.DK_SCENES)]);
 const simSays = (host, t) => {
   const p = host.querySelector(".simsay");
   if (p) p.textContent = t || "";
@@ -37,17 +39,16 @@ function simCards(u) {
 }
 async function simOpen(b) {
   const host = b.parentNode;
-  if (!SIMS[host.dataset.sim]) return;
   b.disabled = true;
   b.textContent = "Loading…";
   try {
-    await threeLoad();
+    await scenesLoad();
   } catch (e) {
     b.disabled = false;
     b.textContent = "🔬 Try it in 3D";
     return toast("The 3D picture needs the internet the first time. Try again when you are online.");
   }
-  simMount(host);
+  if (SIMS[host.dataset.sim]) simMount(host);
 }
 // draw the scene named on the host (with a row of buttons to pick another, when the unit has several)
 function simMount(host) {
@@ -74,12 +75,12 @@ const simBoardHtml = (cardHtml) => {
 };
 async function simBoard(host) {
   try {
-    await threeLoad();
+    await scenesLoad();
   } catch (e) {
     host.innerHTML = '<p class="fxsm">The 3D picture needs the internet the first time.</p>';
     return;
   }
-  if (host.isConnected) simMount(host);
+  if (host.isConnected && SIMS[host.dataset.sim]) simMount(host);
 }
 function simReset(b) {
   const host = b.closest(".fxsim");

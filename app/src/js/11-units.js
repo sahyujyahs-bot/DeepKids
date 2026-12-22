@@ -454,6 +454,16 @@ function fxFlowCards(u, kind, x) {
     });
   return C;
 }
+// a clue for a question answered wrong: the core idea of the unit that says most about it, never the answer itself
+function fxClue(u, q) {
+  const words = new Set(searchWords(q.querySelector(".fxqq").textContent + " " + q.dataset.why)),
+    right = q.querySelector(`.fxopt[data-i="${q.dataset.a}"]`).textContent.toLowerCase(),
+    best = u.explanations
+      .map((x) => [searchWords(x.concept + " " + (x.description || "")).filter((w) => words.has(w)).length, x.concept])
+      .filter(([n, c]) => n > 2 && !c.toLowerCase().includes(right) && !right.includes(c.toLowerCase()))
+      .sort((a, b) => b[0] - a[0])[0];
+  return `Not that one. ${best ? `A clue: think back to “${best[1]}”.` : "Read the question once more, slowly."} Try again.`;
+}
 function fxMcq(u, key, q, opts, a, why, it) {
   return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
 }
@@ -557,11 +567,270 @@ const fxWho = (u) =>
 // a unit whose core-idea cards are tagged keeps the Optional ones in a part of their own: "More core ideas"
 const fxSplit = (u) =>
   u.explanations.some((x) => x.tier === "opt") && u.explanations.some((x) => x.tier && x.tier !== "opt");
+// the cards of each part, by its name: (unit, add a card, the "we agree" notes folded into the ideas, part name)
+const FXPARTS = {
+  intro(u, add) {
+    add(
+      "intro",
+      `${fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
+      u.intro.hook + " " + u.intro.text,
+    );
+  },
+  story(u, add) {
+    [u.story, ...(u.more_stories || [])].forEach((sx, n) => {
+      const k = n ? "story" + (n + 1) : "story",
+        P = sx.text,
+        per = Math.ceil(P.length / 5);
+      add(
+        k,
+        `${fxImg(u, k + ".0", sx.art?.[0], "fxhero")}<div class="fxtxt"><span class="fxeb">📖 ${n ? "Another story" : "Story"} · ${sx.mins} min · read aloud</span><h1>${esc(sx.title)}</h1><p class="fxsm">${esc(sx.note || "")}</p><button class="fxb" data-fx="readall" data-n="${n}">🔊 Read the whole story to me</button></div>`,
+        sx.title,
+      );
+      for (let i = 0; i < P.length; i += per) {
+        const pg = i / per,
+          img = [k + ".2", k + ".3", k + ".4", k + ".5"][pg - 1];
+        add(
+          k + ".p" + pg,
+          `${pg ? fxImg(u, img, sx.art?.[pg], "") : ""}<div class="fxtxt fxstory">${P.slice(i, i + per)
+            .map((p) => `<p>${esc(p)}</p>`)
+            .join("")}</div>`,
+          P.slice(i, i + per).join(" "),
+        );
+      }
+      add(
+        k + ".end",
+        `<div class="fxtxt"><span class="fxeb">📖 After the story</span><h3>Talk about it</h3><ul>${sx.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ul></div>`,
+        sx.ask.join(" "),
+      );
+    });
+  },
+  terms(u, add) {
+    u.terms.forEach((t, i) =>
+      add(
+        "term." + i,
+        `<div class="fxflip" data-fx="flip"><div class="fxf">${fxImg(u, "term." + i, t.art, "fxsq")}<h2>${esc(t.term)}</h2><p class="fxhint">Tap to turn the card</p></div><div class="fxbk"><h2>${esc(t.term)}</h2><p>${esc(t.meaning)}</p><p class="fxsm"><b>For example:</b> ${esc(t.example)}</p></div></div>`,
+        t.term + ". " + t.meaning + " For example, " + t.example,
+      ),
+    );
+  },
+  explanations(u, add, folded, o) {
+    (u.explainers || [])
+      .filter((x) => x.before === "explanations")
+      .forEach((x) =>
+        add(
+          "xv." + x.id,
+          `<div class="fxtxt"><span class="fxeb">🎬 A 30-second explainer · made by DeepKids</span><h2>${esc(x.title)}</h2><video class="fxexp" controls playsinline preload="metadata" src="${esc(window.DK_PLATFORM?.name === "web" ? x.web : x.artifact)}"></video></div>`,
+          x.title,
+        ),
+      );
+    u.explanations.forEach((x, i) => {
+      if (fxSplit(u) && (x.tier === "opt") !== (o === "explanations_more")) return; // the cards are split between the two parts by their tag
+      add(
+        "expl." + i,
+        `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${(x.more || []).map((m) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m))).join("")}${(x.pics || []).map((pc, j) => `${fxImg(u, `expl.${i}.${j}`, pc.art)}<p class="fxsm">${esc(pc.caption)}</p>`).join("")}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
+        x.concept + ". " + (x.description || ""),
+      );
+    });
+    if (folded.rest.length && o === "explanations")
+      add(
+        "agreed",
+        `${fxImg(u, "agreed", "")}<div class="fxtxt"><span class="fxeb">🤝 What most ${fxWho(u)[1]} agree on</span>${folded.rest.map((a) => `<div class="fxvoice"><b>${esc(a.text)}</b><p class="fxsm">How we know: ${esc(a.evidence)}</p>${fxChart(a.chart)}</div>`).join("")}</div>`,
+        folded.rest.map((a) => a.text).join(" "),
+      );
+  },
+  how_we_found_out(u, add) {
+    const h = u.how_we_found_out;
+    add(
+      "how_we_found_out",
+      `<div class="fxtxt"><span class="fxeb">🕰️ How we found out</span><p class="fxsm">${esc(h.context || `This is about: ${u.title}`)}</p><p>${esc(h.story)}</p>${fxFresh(h.wrong_idea, h.story) ? `<p class="fxsm"><b>What people believed before:</b> ${esc(fxFresh(h.wrong_idea, h.story))}</p>` : ""}</div>`,
+      h.story,
+    );
+  },
+  challenging(u, add) {
+    u.challenging.forEach((c, i) =>
+      add(
+        "chal." + i,
+        `${fxImg(u, "chal." + i, "")}<div class="fxtxt"><span class="fxeb">⚖️ Is this true?</span><h2>“${esc(c.claim)}”</h2>${c.context && !c.context.startsWith("This card is about") ? `<p>${esc(c.context)}</p>` : ""}<p class="fxsm">Said by: ${esc(c.who)}</p><p class="fxsm">What do you think?</p><div class="fxrow"><button class="fxb" data-fx="vote">I agree</button><button class="fxb" data-fx="vote">Not sure</button><button class="fxb" data-fx="vote">I disagree</button></div><div class="fxreveal" hidden><div class="fxvoice"><b>For</b><p>${esc(c.for)}</p></div><div class="fxvoice"><b>Against</b><p>${esc(c.against)}</p></div><p class="fxbadge">${{ accepted: "Most scientists today say this is right.", debated: "Scientists still argue about this.", minority: "A few scientists hold this view. Most do not.", rejected: "Most scientists today say this is wrong." }[c.status]}</p></div></div>`,
+        c.claim,
+      ),
+    );
+  },
+  big_questions(u, add) {
+    u.big_questions.forEach((q, i) =>
+      add(
+        "bq." + i,
+        `${fxImg(u, "bq." + i, "")}<div class="fxtxt fxbig ${q.kind}"><span class="fxeb">${q.kind === "deep" ? "🕳️ Deep think" : "🌌 Big think"}</span><h1>${esc(q.q)}</h1><details class="fxask"><summary>A hint</summary><p>${esc(q.hint)}</p></details><button class="fxb" data-fx="thinkcard" data-q="${esc(q.q)}">💬 Think it through with DeepKids AI</button></div>`,
+        q.q,
+      ),
+    );
+  },
+  roots(u, add) {
+    const r = u.roots;
+    if (!r) return;
+    const T = r.three || {};
+    add(
+      "roots.0",
+      `${fxImg(u, "roots.0", r.art)}<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · who am I, what is life, what is this world?</span>${r.deep_truth ? `<div class="fxtruth"><span class="fxeb">👁️ The deep truth</span><h2>${esc(r.deep_truth.truth)}</h2><p>${esc(r.deep_truth.habit)}</p><p class="fxsm">How we know: ${esc(r.deep_truth.evidence)}</p></div>` : ""}<div class="fxvoice"><b>Who am I?</b><p>${esc(T.who_am_i || "")}</p></div><div class="fxvoice"><b>What is this life?</b><p>${esc(T.what_is_life || "")}</p></div><div class="fxvoice"><b>What is this world?</b><p>${esc(T.what_is_this_world || "")}</p></div></div>`,
+      [r.deep_truth?.truth, r.deep_truth?.habit, T.who_am_i, T.what_is_life, T.what_is_this_world].join(" "),
+    );
+    add(
+      "roots.1",
+      `${fxImg(u, "roots.1", "")}<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · zero, One, the many</span><p class="fxsm">What many sages taught, and what the science shows:</p><h3>${esc(r.thread)}</h3>${(r.teachings || []).map((t) => `<div class="fxvoice"><b>${esc(t.source)}</b>${t.verse ? `<blockquote class="fxverse" lang="${esc(t.verse_lang)}">${t.verse.map(esc).join("<br>")}</blockquote>` : ""}<p>${esc(t.teaching)}</p><p class="fxsm">${esc(t.link)}</p></div>`).join("")}</div>`,
+      r.thread + " " + (r.teachings || []).map((t) => t.teaching).join(" "),
+    );
+    add(
+      "roots.2",
+      `<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · what ${fxWho(u)[2]} says, and who disagrees</span>${(r.science || []).map((x) => `<div class="fxvoice"><b>${esc(x.text)}</b><p class="fxbadge">${{ settled: "Science has found this", idea: "An idea some scientists hold", debated: "Scientists still argue", open: "Nobody knows yet" }[x.status] || ""}</p></div>`).join("")}${r.other_view ? `<div class="fxvoice"><b>Another view: ${esc(r.other_view.who)}</b><p>${esc(r.other_view.view)}</p></div>` : ""}<p class="fxsm">What do you think? There is no wrong answer here.</p></div>`,
+      (r.science || []).map((x) => x.text).join(" "),
+    );
+    const pr = r.practice || {};
+    add(
+      "roots.3",
+      `<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · a quiet moment · ${pr.mins || 3} min</span><h2>${esc(pr.title || "")}</h2><p>${esc(pr.kid || "")}</p><h3>Wonder about it</h3><ul>${(r.ask || []).map((q) => `<li>${esc(q)}</li>`).join("")}</ul><button class="fxb" data-fx="askcard">💬 Think it through with DeepKids AI</button></div>`,
+      (pr.kid || "") + " " + (r.ask || []).join(" "),
+    );
+  },
+  videos(u, add) {
+    u.videos.forEach((v, i) =>
+      add(
+        "vid." + i,
+        fxVidCard(v, `▶️ Video ${i + 1} of ${u.videos.length} · ${v.mins} min · ${esc(v.channel)}`),
+        v.title,
+      ),
+    );
+    (u.khan || []).forEach((v, i) =>
+      add("khan." + i, fxVidCard(v, `▶️ More to watch · ${v.mins} min · ${esc(v.channel)}`), v.title),
+    );
+  },
+  quiz(u, add) {
+    add(
+      "quiz",
+      `${fxImg(u, "quiz", "")}<div class="fxtxt"><span class="fxeb">❓ Quiz · ${u.quiz.length} questions</span><h2>How much stuck?</h2>${fxCarousel(u, "quiz", u.quiz)}<p class="fxsm">A wrong answer adds this unit to your refresher list.</p></div>`,
+      "Quiz",
+      { wide: 1 },
+    );
+  },
+  open_questions(u, add) {
+    add(
+      "open",
+      `${fxImg(u, "open", "")}<div class="fxtxt"><span class="fxeb">🔭 Nobody knows yet</span>${u.open_questions.map((q) => `<div class="fxvoice"><b>${esc(q.q)}</b><p class="fxsm">${esc(q.why_open)}</p></div>`).join("")}<p class="fxsm">Maybe you will find out.</p></div>`,
+      u.open_questions.map((q) => q.q).join(" "),
+    );
+  },
+  jokes(u, add) {
+    add(
+      "jokes",
+      `${fxImg(u, "jokes", "")}<div class="fxtxt"><span class="fxeb">😂 Jokes</span><div class="fxlistv">${u.jokes.map((j) => `<div class="fxslide fxjoke" data-fx="flip"><h2>${esc(j.j)}</h2><p class="fxbk2">${esc(j.a)}</p><p class="fxhint">Tap for the answer</p></div>`).join("")}</div></div>`,
+      "",
+      { wide: 1 },
+    );
+  },
+  maths(u, add) {
+    u.maths.forEach((m, i) =>
+      add(
+        "math." + i,
+        `${m.chart ? "" : fxImg(u, "maths", "")}<div class="fxtxt"><span class="fxeb">➗ Question ${i + 1} of ${u.maths.length}</span>${fxChart(m.chart)}<h2>${esc(m.problem)}</h2><details class="fxask"><summary>Show the answer</summary><p><b>${esc(m.answer)}</b></p><p class="fxsm">${esc(m.explain)}</p>${fxChart(m.answer_chart)}</details></div>`,
+        m.problem,
+      ),
+    );
+  },
+  applications(u, add) {
+    add(
+      "apps",
+      `${fxImg(u, "apps", "")}<div class="fxtxt"><span class="fxeb">⚙️ Where knowing about ${esc(fxIdeaName(u))} is used</span><ul>${u.applications.map((a) => `<li>${esc(a)}</li>`).join("")}</ul></div>`,
+      u.applications.join(". "),
+    );
+  },
+  photos(u, add) {
+    if (u.photos?.length)
+      add(
+        "photos",
+        `<div class="fxtxt"><span class="fxeb">📷 Real pictures</span><div class="fxlistv">${u.photos.map((p) => `<div class="fxslide"><img class="fximg" loading="lazy" src="${esc(p.src)}" alt="${esc(p.caption)}"><p>${esc(p.caption)}</p><p class="fxcredit">${esc(p.credit)}</p></div>`).join("")}</div></div>`,
+        u.photos.map((p) => p.caption).join(" "),
+        { wide: 1 },
+      );
+  },
+  // our own 3D scenes the child changes (12-sim-engine.js), opened only when tapped
+  sims(u, add) {
+    if (u.sims?.length)
+      add(
+        "sims",
+        `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div><p class="fxsm">Drag to turn it. Use the sliders to change it.</p></div>`,
+        u.sims.map((m) => m.title).join(". "),
+        { wide: 1 },
+      );
+  },
+  // free 3D models (CC BY or CC0 on Sketchfab, app/build/free_models.py), opened only when tapped
+  models(u, add) {
+    if (u.models?.length)
+      add(
+        "models",
+        `<div class="fxtxt"><span class="fxeb">🧊 Turn it around in 3D</span><div class="fxlistv">${u.models.map((m) => `<div class="fxslide"><div class="fxvid fx3d" data-sk="${esc(m.uid)}" style="background-image:url('${esc(m.thumb)}')"><button class="fxb" data-fx="m3d">🧊 Open in 3D</button></div><p><b>${esc(m.title)}</b>${m.why ? " " + esc(m.why) : ""}</p><p class="fxcredit">${esc(m.credit)}</p></div>`).join("")}</div>${u.models.length > 1 ? `` : ""}<p class="fxsm">Drag to turn it, pinch to zoom.</p></div>`,
+        u.models.map((m) => m.title).join(". "),
+        { wide: 1 },
+      );
+  },
+  spotted(u, add) {
+    add(
+      "spot",
+      `<div class="fxtxt"><span class="fxeb">🔍 Spot it around you</span><div class="fxlistv">${u.spotted.map((s, i) => `<div class="fxslide">${fxImg(u, "spot." + i, s.art)}<p>${esc(s.text)}</p></div>`).join("")}</div></div>`,
+      u.spotted.map((s) => s.text).join(" "),
+      { wide: 1 },
+    );
+  },
+  did_you_know(u, add) {
+    if (!u.did_you_know?.length) return;
+    add(
+      "dyk",
+      `<div class="fxtxt"><span class="fxeb">📰 Did you know?</span><div class="fxlistv">${u.did_you_know.map((d) => `<div class="fxslide"><p>${esc(d.text)}</p></div>`).join("")}</div></div>`,
+      u.did_you_know.map((d) => d.text).join(" "),
+      { wide: 1 },
+    );
+  },
+  ask_kids(u, add) {
+    add(
+      "askk",
+      `${fxImg(u, "askk", "")}<div class="fxtxt"><span class="fxeb">🗣️ Ask during the day</span><ul>${u.ask_kids.map((a) => `<li>${esc(a)}</li>`).join("")}</ul></div>`,
+      u.ask_kids.join(" "),
+    );
+  },
+  // a song card only once the song is written
+  song(u, add) {
+    const sg = Object.values(DATA.songs || {}).find((x) => (x.units || []).includes(u.id));
+    if (sg)
+      add(
+        "song",
+        `${fxImg(u, "song", "")}<div class="fxtxt">${fxSongHtml(sg)}</div>`,
+        sg.sections.map((x) => x.lines.join(" ")).join(" "),
+      );
+  },
+  links(u, add) {
+    add(
+      "links",
+      `${fxImg(u, "links", "")}<div class="fxtxt"><span class="fxeb">🌐 Try these and go see</span>${u.links
+        .filter((l) => l.url || (l.kind === "place" && l.where))
+        .map(
+          (l) =>
+            `<div class="fxvoice"><b>${l.url ? `<a target="_blank" rel="noopener" href="${esc(l.url)}">${esc(l.title)}</a>` : esc(l.title)}</b> <span class="fxsm">${l.kind === "place" ? "📍 " + esc(l.where) : l.kind}</span><p class="fxsm">${esc(l.why)}</p></div>`,
+        )
+        .join("")}</div>`,
+      "",
+    );
+  },
+  buy(u, add) {
+    if (u.buy.length)
+      add(
+        "buy",
+        `${fxImg(u, "buy", "")}<div class="fxtxt"><span class="fxeb">🛒 What to buy or find</span>${u.buy.map((b) => `<label class="fxbuy"><input type="checkbox" data-fxbought="${esc(u.id + "|" + b.item)}" data-url="${esc(b.url)}"${fxBought(u, b) ? " checked" : ""}><span><b><a target="_blank" rel="noopener" href="${esc(b.url)}">${esc(b.item)}</a></b><span class="fxsm">${esc(b.why)}${b.plan ? " " + esc(b.plan) : ""}</span></span></label>`).join("")}</div>`,
+        "",
+      );
+  },
+};
+FXPARTS.explanations_more = FXPARTS.explanations;
 function fxCards(u) {
   const C = [],
     SL = [],
-    add = (key, html, say, extra) => C.push({ key, html, say, ...(extra || {}) }),
-    st = u.story;
+    add = (key, html, say, extra) => C.push({ key, html, say, ...(extra || {}) });
   const order = u.plan.default_order.filter((o) => o !== "agreed"), // what we know for sure is part of how it really works
     folded = fxFoldAgreed(u);
   if (fxSplit(u) && !order.includes("explanations_more") && order.includes("explanations"))
@@ -635,270 +904,7 @@ function fxCards(u) {
       else C.push(...fxFlowCards(u, k, x));
       return;
     }
-    switch (o) {
-      case "summary":
-        break;
-      case "intro":
-        add(
-          "intro",
-          `${fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
-          u.intro.hook + " " + u.intro.text,
-        );
-        break;
-      case "story":
-        [st, ...(u.more_stories || [])].forEach((sx, n) => {
-          const k = n ? "story" + (n + 1) : "story",
-            P = sx.text,
-            per = Math.ceil(P.length / 5);
-          add(
-            k,
-            `${fxImg(u, k + ".0", sx.art?.[0], "fxhero")}<div class="fxtxt"><span class="fxeb">📖 ${n ? "Another story" : "Story"} · ${sx.mins} min · read aloud</span><h1>${esc(sx.title)}</h1><p class="fxsm">${esc(sx.note || "")}</p><button class="fxb" data-fx="readall" data-n="${n}">🔊 Read the whole story to me</button></div>`,
-            sx.title,
-          );
-          for (let i = 0; i < P.length; i += per) {
-            const pg = i / per,
-              img = [k + ".2", k + ".3", k + ".4", k + ".5"][pg - 1];
-            add(
-              k + ".p" + pg,
-              `${pg ? fxImg(u, img, sx.art?.[pg], "") : ""}<div class="fxtxt fxstory">${P.slice(i, i + per)
-                .map((p) => `<p>${esc(p)}</p>`)
-                .join("")}</div>`,
-              P.slice(i, i + per).join(" "),
-            );
-          }
-          add(
-            k + ".end",
-            `<div class="fxtxt"><span class="fxeb">📖 After the story</span><h3>Talk about it</h3><ul>${sx.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ul></div>`,
-            sx.ask.join(" "),
-          );
-        });
-        break;
-      case "terms":
-        u.terms.forEach((t, i) =>
-          add(
-            "term." + i,
-            `<div class="fxflip" data-fx="flip"><div class="fxf">${fxImg(u, "term." + i, t.art, "fxsq")}<h2>${esc(t.term)}</h2><p class="fxhint">Tap to turn the card</p></div><div class="fxbk"><h2>${esc(t.term)}</h2><p>${esc(t.meaning)}</p><p class="fxsm"><b>For example:</b> ${esc(t.example)}</p></div></div>`,
-            t.term + ". " + t.meaning + " For example, " + t.example,
-          ),
-        );
-        break;
-      case "explanations":
-      case "explanations_more":
-        (u.explainers || [])
-          .filter((x) => x.before === "explanations")
-          .forEach((x) =>
-            add(
-              "xv." + x.id,
-              `<div class="fxtxt"><span class="fxeb">🎬 A 30-second explainer · made by DeepKids</span><h2>${esc(x.title)}</h2><video class="fxexp" controls playsinline preload="metadata" src="${esc(window.DK_PLATFORM?.name === "web" ? x.web : x.artifact)}"></video></div>`,
-              x.title,
-            ),
-          );
-        u.explanations.forEach((x, i) => {
-          if (fxSplit(u) && (x.tier === "opt") !== (o === "explanations_more")) return; // the cards are split between the two parts by their tag
-          add(
-            "expl." + i,
-            `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${(x.more || []).map((m) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m))).join("")}${(x.pics || []).map((pc, j) => `${fxImg(u, `expl.${i}.${j}`, pc.art)}<p class="fxsm">${esc(pc.caption)}</p>`).join("")}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
-            x.concept + ". " + (x.description || ""),
-          );
-        });
-        if (folded.rest.length && o === "explanations")
-          add(
-            "agreed",
-            `${fxImg(u, "agreed", "")}<div class="fxtxt"><span class="fxeb">🤝 What most ${fxWho(u)[1]} agree on</span>${folded.rest.map((a) => `<div class="fxvoice"><b>${esc(a.text)}</b><p class="fxsm">How we know: ${esc(a.evidence)}</p>${fxChart(a.chart)}</div>`).join("")}</div>`,
-            folded.rest.map((a) => a.text).join(" "),
-          );
-        break;
-      case "how_we_found_out": {
-        const h = u.how_we_found_out;
-        add(
-          "how_we_found_out",
-          `<div class="fxtxt"><span class="fxeb">🕰️ How we found out</span><p class="fxsm">${esc(h.context || `This is about: ${u.title}`)}</p><p>${esc(h.story)}</p>${fxFresh(h.wrong_idea, h.story) ? `<p class="fxsm"><b>What people believed before:</b> ${esc(fxFresh(h.wrong_idea, h.story))}</p>` : ""}</div>`,
-          h.story,
-        );
-        break;
-      }
-      case "challenging":
-        u.challenging.forEach((c, i) =>
-          add(
-            "chal." + i,
-            `${fxImg(u, "chal." + i, "")}<div class="fxtxt"><span class="fxeb">⚖️ Is this true?</span><h2>“${esc(c.claim)}”</h2>${c.context && !c.context.startsWith("This card is about") ? `<p>${esc(c.context)}</p>` : ""}<p class="fxsm">Said by: ${esc(c.who)}</p><p class="fxsm">What do you think?</p><div class="fxrow"><button class="fxb" data-fx="vote">I agree</button><button class="fxb" data-fx="vote">Not sure</button><button class="fxb" data-fx="vote">I disagree</button></div><div class="fxreveal" hidden><div class="fxvoice"><b>For</b><p>${esc(c.for)}</p></div><div class="fxvoice"><b>Against</b><p>${esc(c.against)}</p></div><p class="fxbadge">${{ accepted: "Most scientists today say this is right.", debated: "Scientists still argue about this.", minority: "A few scientists hold this view. Most do not.", rejected: "Most scientists today say this is wrong." }[c.status]}</p></div></div>`,
-            c.claim,
-          ),
-        );
-        break;
-      case "big_questions":
-        u.big_questions.forEach((q, i) =>
-          add(
-            "bq." + i,
-            `${fxImg(u, "bq." + i, "")}<div class="fxtxt fxbig ${q.kind}"><span class="fxeb">${q.kind === "deep" ? "🕳️ Deep think" : "🌌 Big think"}</span><h1>${esc(q.q)}</h1><details class="fxask"><summary>A hint</summary><p>${esc(q.hint)}</p></details><button class="fxb" data-fx="thinkcard" data-q="${esc(q.q)}">💬 Think it through with DeepKids AI</button></div>`,
-            q.q,
-          ),
-        );
-        break;
-      case "roots": {
-        const r = u.roots;
-        if (!r) break;
-        const T = r.three || {};
-        add(
-          "roots.0",
-          `${fxImg(u, "roots.0", r.art)}<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · who am I, what is life, what is this world?</span>${r.deep_truth ? `<div class="fxtruth"><span class="fxeb">👁️ The deep truth</span><h2>${esc(r.deep_truth.truth)}</h2><p>${esc(r.deep_truth.habit)}</p><p class="fxsm">How we know: ${esc(r.deep_truth.evidence)}</p></div>` : ""}<div class="fxvoice"><b>Who am I?</b><p>${esc(T.who_am_i || "")}</p></div><div class="fxvoice"><b>What is this life?</b><p>${esc(T.what_is_life || "")}</p></div><div class="fxvoice"><b>What is this world?</b><p>${esc(T.what_is_this_world || "")}</p></div></div>`,
-          [r.deep_truth?.truth, r.deep_truth?.habit, T.who_am_i, T.what_is_life, T.what_is_this_world].join(" "),
-        );
-        add(
-          "roots.1",
-          `${fxImg(u, "roots.1", "")}<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · zero, One, the many</span><p class="fxsm">What many sages taught, and what the science shows:</p><h3>${esc(r.thread)}</h3>${(r.teachings || []).map((t) => `<div class="fxvoice"><b>${esc(t.source)}</b>${t.verse ? `<blockquote class="fxverse" lang="${esc(t.verse_lang)}">${t.verse.map(esc).join("<br>")}</blockquote>` : ""}<p>${esc(t.teaching)}</p><p class="fxsm">${esc(t.link)}</p></div>`).join("")}</div>`,
-          r.thread + " " + (r.teachings || []).map((t) => t.teaching).join(" "),
-        );
-        add(
-          "roots.2",
-          `<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · what ${fxWho(u)[2]} says, and who disagrees</span>${(r.science || []).map((x) => `<div class="fxvoice"><b>${esc(x.text)}</b><p class="fxbadge">${{ settled: "Science has found this", idea: "An idea some scientists hold", debated: "Scientists still argue", open: "Nobody knows yet" }[x.status] || ""}</p></div>`).join("")}${r.other_view ? `<div class="fxvoice"><b>Another view: ${esc(r.other_view.who)}</b><p>${esc(r.other_view.view)}</p></div>` : ""}<p class="fxsm">What do you think? There is no wrong answer here.</p></div>`,
-          (r.science || []).map((x) => x.text).join(" "),
-        );
-        const pr = r.practice || {};
-        add(
-          "roots.3",
-          `<div class="fxtxt fxroots"><span class="fxeb">🪷 Roots · a quiet moment · ${pr.mins || 3} min</span><h2>${esc(pr.title || "")}</h2><p>${esc(pr.kid || "")}</p><h3>Wonder about it</h3><ul>${(r.ask || []).map((q) => `<li>${esc(q)}</li>`).join("")}</ul><button class="fxb" data-fx="askcard">💬 Think it through with DeepKids AI</button></div>`,
-          (pr.kid || "") + " " + (r.ask || []).join(" "),
-        );
-        break;
-      }
-      case "videos":
-        u.videos.forEach((v, i) =>
-          add(
-            "vid." + i,
-            fxVidCard(v, `▶️ Video ${i + 1} of ${u.videos.length} · ${v.mins} min · ${esc(v.channel)}`),
-            v.title,
-          ),
-        );
-        (u.khan || []).forEach((v, i) =>
-          add("khan." + i, fxVidCard(v, `▶️ More to watch · ${v.mins} min · ${esc(v.channel)}`), v.title),
-        );
-        break;
-      case "quiz":
-        add(
-          "quiz",
-          `${fxImg(u, "quiz", "")}<div class="fxtxt"><span class="fxeb">❓ Quiz · ${u.quiz.length} questions</span><h2>How much stuck?</h2>${fxCarousel(u, "quiz", u.quiz)}<p class="fxsm">A wrong answer adds this unit to your refresher list.</p></div>`,
-          "Quiz",
-          { wide: 1 },
-        );
-        break;
-      case "open_questions":
-        add(
-          "open",
-          `${fxImg(u, "open", "")}<div class="fxtxt"><span class="fxeb">🔭 Nobody knows yet</span>${u.open_questions.map((q) => `<div class="fxvoice"><b>${esc(q.q)}</b><p class="fxsm">${esc(q.why_open)}</p></div>`).join("")}<p class="fxsm">Maybe you will find out.</p></div>`,
-          u.open_questions.map((q) => q.q).join(" "),
-        );
-        break;
-      case "jokes":
-        add(
-          "jokes",
-          `${fxImg(u, "jokes", "")}<div class="fxtxt"><span class="fxeb">😂 Jokes</span><div class="fxlistv">${u.jokes.map((j) => `<div class="fxslide fxjoke" data-fx="flip"><h2>${esc(j.j)}</h2><p class="fxbk2">${esc(j.a)}</p><p class="fxhint">Tap for the answer</p></div>`).join("")}</div></div>`,
-          "",
-          { wide: 1 },
-        );
-        break;
-      case "maths":
-        u.maths.forEach((m, i) =>
-          add(
-            "math." + i,
-            `${m.chart ? "" : fxImg(u, "maths", "")}<div class="fxtxt"><span class="fxeb">➗ Question ${i + 1} of ${u.maths.length}</span>${fxChart(m.chart)}<h2>${esc(m.problem)}</h2><details class="fxask"><summary>Show the answer</summary><p><b>${esc(m.answer)}</b></p><p class="fxsm">${esc(m.explain)}</p>${fxChart(m.answer_chart)}</details></div>`,
-            m.problem,
-          ),
-        );
-        break;
-      case "applications":
-        add(
-          "apps",
-          `${fxImg(u, "apps", "")}<div class="fxtxt"><span class="fxeb">⚙️ Where knowing about ${esc(fxIdeaName(u))} is used</span><ul>${u.applications.map((a) => `<li>${esc(a)}</li>`).join("")}</ul></div>`,
-          u.applications.join(". "),
-        );
-        break;
-      case "photos":
-        if (u.photos?.length)
-          add(
-            "photos",
-            `<div class="fxtxt"><span class="fxeb">📷 Real pictures</span><div class="fxlistv">${u.photos.map((p) => `<div class="fxslide"><img class="fximg" loading="lazy" src="${esc(p.src)}" alt="${esc(p.caption)}"><p>${esc(p.caption)}</p><p class="fxcredit">${esc(p.credit)}</p></div>`).join("")}</div></div>`,
-            u.photos.map((p) => p.caption).join(" "),
-            { wide: 1 },
-          );
-        break;
-      // our own 3D scenes the child changes (12-sim-engine.js), opened only when tapped
-      case "sims":
-        if (u.sims?.length)
-          add(
-            "sims",
-            `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div><p class="fxsm">Drag to turn it. Use the sliders to change it.</p></div>`,
-            u.sims.map((m) => m.title).join(". "),
-            { wide: 1 },
-          );
-        break;
-      // free 3D models (CC BY or CC0 on Sketchfab, app/build/free_models.py), opened only when tapped
-      case "models":
-        if (u.models?.length)
-          add(
-            "models",
-            `<div class="fxtxt"><span class="fxeb">🧊 Turn it around in 3D</span><div class="fxlistv">${u.models.map((m) => `<div class="fxslide"><div class="fxvid fx3d" data-sk="${esc(m.uid)}" style="background-image:url('${esc(m.thumb)}')"><button class="fxb" data-fx="m3d">🧊 Open in 3D</button></div><p><b>${esc(m.title)}</b>${m.why ? " " + esc(m.why) : ""}</p><p class="fxcredit">${esc(m.credit)}</p></div>`).join("")}</div>${u.models.length > 1 ? `` : ""}<p class="fxsm">Drag to turn it, pinch to zoom.</p></div>`,
-            u.models.map((m) => m.title).join(". "),
-            { wide: 1 },
-          );
-        break;
-      case "spotted":
-        add(
-          "spot",
-          `<div class="fxtxt"><span class="fxeb">🔍 Spot it around you</span><div class="fxlistv">${u.spotted.map((s, i) => `<div class="fxslide">${fxImg(u, "spot." + i, s.art)}<p>${esc(s.text)}</p></div>`).join("")}</div></div>`,
-          u.spotted.map((s) => s.text).join(" "),
-          { wide: 1 },
-        );
-        break;
-      case "did_you_know":
-        if (!u.did_you_know?.length) break;
-        add(
-          "dyk",
-          `<div class="fxtxt"><span class="fxeb">📰 Did you know?</span><div class="fxlistv">${u.did_you_know.map((d) => `<div class="fxslide"><p>${esc(d.text)}</p></div>`).join("")}</div></div>`,
-          u.did_you_know.map((d) => d.text).join(" "),
-          { wide: 1 },
-        );
-        break;
-      case "ask_kids":
-        add(
-          "askk",
-          `${fxImg(u, "askk", "")}<div class="fxtxt"><span class="fxeb">🗣️ Ask during the day</span><ul>${u.ask_kids.map((a) => `<li>${esc(a)}</li>`).join("")}</ul></div>`,
-          u.ask_kids.join(" "),
-        );
-        break;
-      // a song card only once the song is written
-      case "song": {
-        const sg = Object.values(DATA.songs || {}).find((x) => (x.units || []).includes(u.id));
-        if (sg)
-          add(
-            "song",
-            `${fxImg(u, "song", "")}<div class="fxtxt">${fxSongHtml(sg)}</div>`,
-            sg.sections.map((x) => x.lines.join(" ")).join(" "),
-          );
-        break;
-      }
-      case "links":
-        add(
-          "links",
-          `${fxImg(u, "links", "")}<div class="fxtxt"><span class="fxeb">🌐 Try these and go see</span>${u.links
-            .filter((l) => l.url || (l.kind === "place" && l.where))
-            .map(
-              (l) =>
-                `<div class="fxvoice"><b>${l.url ? `<a target="_blank" rel="noopener" href="${esc(l.url)}">${esc(l.title)}</a>` : esc(l.title)}</b> <span class="fxsm">${l.kind === "place" ? "📍 " + esc(l.where) : l.kind}</span><p class="fxsm">${esc(l.why)}</p></div>`,
-            )
-            .join("")}</div>`,
-          "",
-        );
-        break;
-      case "buy":
-        if (u.buy.length)
-          add(
-            "buy",
-            `${fxImg(u, "buy", "")}<div class="fxtxt"><span class="fxeb">🛒 What to buy or find</span>${u.buy.map((b) => `<label class="fxbuy"><input type="checkbox" data-fxbought="${esc(u.id + "|" + b.item)}" data-url="${esc(b.url)}"${fxBought(u, b) ? " checked" : ""}><span><b><a target="_blank" rel="noopener" href="${esc(b.url)}">${esc(b.item)}</a></b><span class="fxsm">${esc(b.why)}${b.plan ? " " + esc(b.plan) : ""}</span></span></label>`).join("")}</div>`,
-            "",
-          );
-        break;
-    }
+    FXPARTS[o]?.(u, add, folded, o);
   }
 }
 function fxScore(u) {
@@ -1140,6 +1146,7 @@ async function fxOpen(id, straightIn, from, part, sec) {
   if (!dkUnitOpen(id)) return dkLocked();
   if (id === lessonLinkId()) lessonLinkDone();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
+  const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
   try {
     if (!FXFULL[id]) toast("Opening…", 900);
@@ -1177,6 +1184,7 @@ async function fxOpen(id, straightIn, from, part, sec) {
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
+  if (FXSI < 0) growInto(pic, d.querySelector(".fxcover"));
   tutOffer(u, fxHere()); // also when a button sends the child straight into a part: IAm then offers that part
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
@@ -1800,7 +1808,7 @@ function fxWsAnswer(it) {
 }
 function fxWsPrintDoc(u, w) {
   const head = `<header><div class="brand"><b>Deep</b>Kids <span>Gurukul</span></div><div>Name: ______________ &nbsp; Date: ________</div></header>`;
-  return `<!doctype html><meta charset="utf-8"><title>${esc(w.title)}</title><link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;700&display=swap" rel="stylesheet"><style>${FSVARS}${WS_PRINT_CSS}</style>
+  return `<!doctype html><meta charset="utf-8"><title>${esc(w.title)}</title><link href="/media/fonts/fonts.css" rel="stylesheet"><style>${FSVARS}${WS_PRINT_CSS}</style>
   ${head}<h1>${esc(w.title)}</h1><p class="sub">${esc(u.title)} · ${w.items.length} questions · about ${w.mins} minutes</p>
   <ol class="q">${w.items.map((it, i) => `<li><p>${esc(it.p.replace(/_{2,}/g, "__________"))}</p>${fxWsItem(it, w.id + i)}</li>`).join("")}</ol>
   <div class="foot">DeepKids Gurukul · ${esc(u.title)}</div>
@@ -1928,62 +1936,72 @@ function fxEarlier(u) {
     .filter((id) => id.replace(/\.L\d+$/, "") === line && DATA.units[id] && +id.split(".L")[1] < +u.id.split(".L")[1])
     .sort((a, b) => +b.split(".L")[1] - +a.split(".L")[1])[0];
 }
-function fxClick(e) {
-  const b = e.target.closest("[data-fx]");
-  if (!b) return;
-  const a = b.dataset.fx,
-    sec = b.closest(".fxc") || document.querySelector(`#fxDlg .fxc[data-i="${FXCUR}"]`),
-    u = FXPU[sec?.dataset.uid] || FXU,
-    F = fxSt(),
-    d = document.getElementById("fxDlg");
-  if (a === "close") return fxExit(true);
-  if (a === "tutor") return fxTutor(u);
-  if (a === "tutoryes" || a === "tutorno") return tutOfferAnswer(u, a === "tutoryes");
-  // a link to another unit opens it; its Back button returns here
-  if (a === "like") {
+// what each button in a unit does, by its data-fx name: (the button, { the unit, its open part, the dialog, the unit's record })
+const FXACT = {
+  close(b) {
+    fxExit(true);
+  },
+  tutor(b, { u }) {
+    fxTutor(u);
+  },
+  tutoryes(b, { u, a }) {
+    tutOfferAnswer(u, a === "tutoryes");
+  },
+  like(b, { u }) {
     likeToggle("unit|" + u.id);
     // both hearts (the unit's top and the open part's bar) change in place: the family stays where they are
     document.querySelectorAll('#fxDlg [data-fx="like"]').forEach((h) => {
       h.setAttribute("aria-pressed", likeOn("unit|" + u.id));
       h.setAttribute("aria-label", (likeOn("unit|" + u.id) ? "Liked: " : "Like: ") + u.title);
     });
-    return;
-  }
-  if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
+  },
+  // a link to another unit opens it; its Back button returns here
+  goto(b, { u }) {
+    fxOpen(b.dataset.u, false, u.id);
+  },
   // a thing to make that goes with the unit: the unit closes and the Stream opens on it
-  if (a === "make") {
+  make(b) {
     fxClose();
     return strmGo(b.dataset.id);
-  }
-  if (a === "backunit") return fxOpen(b.dataset.u);
-  if (a === "unitdone") {
+  },
+  backunit(b) {
+    fxOpen(b.dataset.u);
+  },
+  unitdone(b, { u, F }) {
     const D = (F.done[u.id] = F.done[u.id] || {});
     if (D["unit:man"]) delete D["unit:man"];
     else {
       D["unit:man"] = today;
-      sfx("ok");
+      smallWin();
       toast("Marked as done");
     }
     commit();
     return fxDraw(-1, "");
-  }
-  if (a === "deeper") {
+  },
+  deeper(b) {
     ui.fxF = "opt";
     return fxGo(fxTabOrder(FXU, FXALL.sections, "opt")[0], 0);
-  }
-  if (a === "tierf") {
+  },
+  tierf(b) {
     ui.fxF = b.dataset.v;
     return fxDraw(-1, "");
-  }
-  if (a === "map") return fxMap();
-  if (a === "sec") return fxGo(+b.dataset.s, +(b.dataset.c || 0));
-  if (a === "jump") return fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
-  if (a === "share") return fxShare(u);
-  if (a === "sum") {
+  },
+  map(b) {
+    fxMap();
+  },
+  sec(b) {
+    fxGo(+b.dataset.s, +(b.dataset.c || 0));
+  },
+  jump(b, { d }) {
+    fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
+  },
+  share(b, { u }) {
+    fxShare(u);
+  },
+  sum(b, { d }) {
     b.textContent = d.querySelector(".fxsum").classList.toggle("open") ? "Show less" : "Read all";
-    return;
-  }
-  if (a === "save") {
+  },
+  save(b, { u, F, sec }) {
     const S1 = (F.saved[u.id] = F.saved[u.id] || {}),
       k = sec.dataset.key;
     S1[k] = !S1[k];
@@ -1991,36 +2009,54 @@ function fxClick(e) {
     b.setAttribute("aria-pressed", !!S1[k]);
     save();
     return S1[k] && toast("Saved");
-  }
-  if (a === "read") return speak(fxCardText(sec));
-  if (a === "readall") {
+  },
+  read(b, { sec }) {
+    speak(fxCardText(sec));
+  },
+  readall(b, { u }) {
     const sx = +b.dataset.n ? u.more_stories[b.dataset.n - 1] : u.story;
     return speak(sx.title + ". " + sx.text.join(" "));
-  }
-  if (a === "flip") return b.classList.toggle("on");
-  if (a === "vote") {
+  },
+  flip(b) {
+    b.classList.toggle("on");
+  },
+  vote(b, { sec }) {
     sec.querySelector(".fxreveal").hidden = false;
     b.parentNode.querySelectorAll("button").forEach((x) => (x.disabled = true));
     b.classList.add("on");
-    return;
-  }
-  if (a === "opt") {
+  },
+  opt(b, { u }) {
     const q = b.closest(".fxq"),
-      ok = +b.dataset.i === +q.dataset.a;
+      ok = +b.dataset.i === +q.dataset.a,
+      left = [...q.querySelectorAll(".fxopt")].filter((x) => x !== b && !x.disabled);
+    // the first answer is the one that is kept; a wrong one gives a clue and another try while there is still a choice to make
+    if (!q.dataset.tried) fxNote(q, fxMark(u, q.dataset.key, ok, q.querySelector(".fxqq").textContent), q.dataset.key);
+    if (!ok && !q.dataset.tried && left.length > 1) {
+      q.dataset.tried = 1;
+      b.disabled = true;
+      b.classList.add("bad");
+      const w = q.querySelector(".fxwhy");
+      w.hidden = false;
+      w.textContent = fxClue(u, q);
+      return sfx("flip");
+    }
     q.querySelectorAll(".fxopt").forEach((x, i) => {
       x.disabled = true;
       if (i === +q.dataset.a) x.classList.add("ok");
     });
-    if (!ok) b.classList.add("bad");
+    b.classList.add(ok ? "on" : "bad");
     const w = q.querySelector(".fxwhy");
     w.hidden = false;
-    w.textContent = (ok ? "✅ Yes! " : "Not quite: the right answer is in green. ") + (q.dataset.why || "");
+    w.textContent =
+      (ok
+        ? q.dataset.tried
+          ? "✅ Yes, you worked it out! "
+          : "✅ Yes! "
+        : "Not quite: the right answer is in green. ") + (q.dataset.why || "");
     q.querySelector(".fxach")?.removeAttribute("hidden");
-    sfx?.(ok ? "chime" : "flip");
-    fxNote(q, fxMark(u, q.dataset.key, ok, q.querySelector(".fxqq").textContent), q.dataset.key);
-    return;
-  }
-  if (a === "fill") {
+    sfx(ok ? "chime" : "flip");
+  },
+  fill(b, { u }) {
     const q = b.closest(".fxq"),
       v = q.querySelector("input").value,
       A = JSON.parse(b.dataset.ans),
@@ -2029,31 +2065,55 @@ function fxClick(e) {
     w.hidden = false;
     w.textContent = (ok ? "✅ Yes! " : `The answer: ${A[0]}. `) + b.dataset.why;
     fxNote(q, fxMark(u, q.dataset.key, ok, q.querySelector(".fxqq").textContent), q.dataset.key);
-    return;
-  }
-  if (a === "done") {
+  },
+  done(b, { u, F, sec }) {
     const D = (F.done[u.id] = F.done[u.id] || {});
     D[b.dataset.key] = 1;
     save();
     sec.classList.add("isdone");
-    celebrate();
+    smallWin();
     const nx = sec.nextElementSibling;
     return nx && setTimeout(() => fxScrollTo(nx), 250);
-  }
-  if (a === "play") return ytPlay(b);
-  if (a === "sim") return simOpen(b);
-  if (a === "simreset") return simReset(b);
-  if (a === "simpick") return simPick(b);
-  if (a === "m3d") {
+  },
+  play(b) {
+    ytPlay(b);
+  },
+  sim(b) {
+    simOpen(b);
+  },
+  simreset(b) {
+    simReset(b);
+  },
+  simpick(b) {
+    simPick(b);
+  },
+  m3d(b) {
     const v = b.parentNode;
     v.innerHTML = `<iframe src="https://sketchfab.com/models/${encodeURIComponent(v.dataset.sk)}/embed?autostart=1&ui_infos=0&ui_hint=2" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen title="3D model"></iframe>`;
-    return;
-  }
-  if (a === "print") return fxPrint(b.dataset.id);
-  if (a === "sheet") return fxSheet(b);
-  if (a === "askcard") return fxChat(sec ? fxCardText(sec) : "");
-  if (a === "thinkcard") return fxChat(sec ? fxCardText(sec) : "", false, null, b.dataset.q);
-  if (a === "photo") return fxChat("", true);
+  },
+  print(b) {
+    fxPrint(b.dataset.id);
+  },
+  sheet(b) {
+    fxSheet(b);
+  },
+  askcard(b, { sec }) {
+    fxChat(sec ? fxCardText(sec) : "");
+  },
+  thinkcard(b, { sec }) {
+    fxChat(sec ? fxCardText(sec) : "", false, null, b.dataset.q);
+  },
+  photo(b) {
+    fxChat("", true);
+  },
+};
+FXACT.tutorno = FXACT.tutoryes;
+function fxClick(e) {
+  const b = e.target.closest("[data-fx]");
+  if (!b) return;
+  const sec = b.closest(".fxc") || document.querySelector(`#fxDlg .fxc[data-i="${FXCUR}"]`),
+    u = FXPU[sec?.dataset.uid] || FXU;
+  FXACT[b.dataset.fx]?.(b, { u, sec, F: fxSt(), d: document.getElementById("fxDlg"), a: b.dataset.fx });
 }
 const fxSongBtns = () => {
   const L = Object.values(DATA.songs || {});
@@ -2365,6 +2425,14 @@ function fxStamp(id) {
     }
   });
   if (changed) fxLogSession(id);
+  // the last part it needed was finished just now: the whole unit is done
+  if (
+    changed &&
+    document.getElementById("fxDlg")?.open &&
+    !fxCoreOf(parts).every((p) => before.has("at:" + p[0])) &&
+    rank[fxUnitStOf("unit|" + id)] >= 2
+  )
+    celebrate();
   parts.forEach((p) => {
     if (before.has("at:" + p[0]) || !D["at:" + p[0]]) return;
     (p[7] || []).forEach((lk) => {

@@ -2,20 +2,8 @@
    effect, frames, cloth, light signals and the bee dance (list: app/content/3d_sims/MASTER.md).
    Engine and the way a scene is written: 12-sim-engine.js */
 const w2Box = (T, size, color, at, opacity) => lifeMesh(T, new T.BoxGeometry(...size), lifeMat(T, color, opacity), at);
-// a round bar that can be laid between two points: w2Bar(T, radius, colour), then w2Lay(T, bar, from, to)
+// a round bar that can be laid between two points: w2Bar(T, radius, colour), then simLay(T, bar, from, to)
 const w2Bar = (T, r, color) => new T.Mesh(new T.CylinderGeometry(r, r, 1, 10), lifeMat(T, color));
-const w2Lay = (T, bar, a, b) => {
-  const d = new T.Vector3().subVectors(b, a);
-  bar.position.copy(a).addScaledVector(d, 0.5);
-  bar.scale.y = d.length();
-  bar.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize());
-};
-// a thread drawn through points [[x, y, z], …]
-const w2Thread = (T, pts, r, color) =>
-  new T.Mesh(
-    new T.TubeGeometry(new T.CatmullRomCurve3(pts.map((p) => new T.Vector3(...p))), pts.length * 6, r, 8),
-    lifeMat(T, color),
-  );
 
 SIMS["cooling-crystals"] = {
   title: "Slow cooling, big crystals",
@@ -44,7 +32,7 @@ SIMS["cooling-crystals"] = {
       time = 55,
       playing = false;
     const draw = () => {
-      const rnd = bodyRandom(7),
+      const rnd = simRandom(7),
         n = [700, 115, 40, 19, 11][slow - 1],
         seeds = Array.from({ length: n }, () => [rnd() * N, rnd() * N, Math.floor(rnd() * 3)]),
         reach = time >= 100 ? 1e9 : (time / 100) * 1.7 * (N / Math.sqrt(n)), // how far each crystal has grown
@@ -652,7 +640,7 @@ SIMS["run-and-tumble"] = {
   run(S) {
     const { T, scene, camera } = S,
       COUNT = 14,
-      rnd = bodyRandom(11),
+      rnd = simRandom(11),
       cv = document.createElement("canvas"),
       g = cv.getContext("2d"),
       sugar = new T.Mesh(
@@ -946,10 +934,10 @@ SIMS["push-the-frame"] = {
           [tri[1], tri[2]],
           [tri[2], tri[0]],
         ];
-      bars.forEach((b, i) => w2Lay(T, b, ...ends[i]));
+      bars.forEach((b, i) => simLay(T, b, ...ends[i]));
       [A, B, C, D, ...tri].forEach((p, i) => pins[i].position.copy(p));
       brace.visible = braceName.visible = braced;
-      w2Lay(T, brace, A, C);
+      simLay(T, brace, A, C);
       braceName.position.set(-2.2, 1.2, 0.3);
       [D, tri[2]].forEach((p, i) => {
         const long = 0.3 + push * 0.13;
@@ -1007,7 +995,7 @@ SIMS["weave-a-cloth"] = {
         const pts = [[at(i), 0, -3.6]];
         for (let j = 0; j < rows; j++) pts.push([at(i), over(i, j) ? -LIFT : LIFT, at(j)]);
         pts.push([at(i), 0, at(rows - 1) + 0.6], [at(i), 0, 3.6]);
-        cloth.add(w2Thread(T, pts, 0.11, 0x2e4a9e));
+        cloth.add(simTube(T, pts, 0.11, lifeMat(T, 0x2e4a9e)));
       }
       // one weft thread goes across, turns back at the edge, and comes across again
       const weft = [];
@@ -1017,7 +1005,7 @@ SIMS["weave-a-cloth"] = {
         row.push([at(WARPS) - 0.2, 0, at(j)]);
         weft.push(...(j % 2 ? row.reverse() : row));
       }
-      cloth.add(w2Thread(T, weft, 0.11, 0xd9532f));
+      cloth.add(simTube(T, weft, 0.11, lifeMat(T, 0xd9532f)));
       weftName.position.set(at(WARPS) + 0.2, 0.5, at(rows - 1));
       pull();
     };
@@ -1101,7 +1089,7 @@ SIMS["over-the-curve"] = {
           c = (f.lengthSq() - R * R) / along.lengthSq();
         end = tops[0].clone().addScaledVector(along, -b - Math.sqrt(Math.max(0, b * b - c)));
       }
-      towers.forEach((t, i) => w2Lay(T, t, spot((i ? 1 : -1) * (apart / 2), -0.05), tops[i]));
+      towers.forEach((t, i) => simLay(T, t, spot((i ? 1 : -1) * (apart / 2), -0.05), tops[i]));
       lamp.position.copy(tops[0]);
       eye.position.copy(tops[1]);
       lampName.position.copy(tops[0]).add(new T.Vector3(0, 0.8, 0));
@@ -1233,7 +1221,7 @@ SIMS["bee-dance"] = {
         patch = new T.Vector3(HIVE[0] + Math.sin(a) * far, 0.06, HIVE[1] - Math.cos(a) * far);
       flowers.position.copy(patch);
       flowerName.position.copy(patch).add(new T.Vector3(0, 0.6, 0));
-      w2Lay(T, toFlowers, new T.Vector3(HIVE[0], 0.06, HIVE[1]), patch);
+      simLay(T, toFlowers, new T.Vector3(HIVE[0], 0.06, HIVE[1]), patch);
       const turnWords =
         Math.abs(angle) < 3
           ? "straight up: fly towards the Sun"

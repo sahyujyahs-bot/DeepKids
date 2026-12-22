@@ -44,19 +44,6 @@ const sunSlider = (S, label, range, text, fn) => {
 };
 const sunDaySlider = (S, label, start, fn) => sunSlider(S, label, [0, 364, start, 1], dateName, fn);
 const sunClockSlider = (S, label, [lo, hi, start], fn) => sunSlider(S, label, [lo, hi, start, 0.05], earthClock, fn);
-// a soft round dot for stars
-const skyDot = (T) => {
-  const c = document.createElement("canvas"),
-    g = c.getContext("2d"),
-    grad = g.createRadialGradient(16, 16, 0, 16, 16, 16);
-  c.width = c.height = 32;
-  grad.addColorStop(0, "rgba(255,255,255,1)");
-  grad.addColorStop(0.35, "rgba(255,255,255,.85)");
-  grad.addColorStop(1, "rgba(255,255,255,0)");
-  g.fillStyle = grad;
-  g.fillRect(0, 0, 32, 32);
-  return new T.CanvasTexture(c);
-};
 // turn a globe drawn with earthSkin so that the place (lat, lon) is on top and north points to -z, as on the ground
 const earthPlaceOnTop = (T, globe, lat, lon) => {
   const n = onEarth(T, Math.min(lat, 89.5), lon, 1).normalize(),
@@ -323,8 +310,6 @@ SIMS["sun-height-shadow"] = {
 };
 
 // ---- Is the Sun moving, or is the Earth? -------------------------------------------------------------------------
-// put a thing at a place in the scene
-const at = (obj, x, y, z) => (obj.position.set(x, y, z), obj);
 // the arrow round the north pole that shows which way the Earth turns (anticlockwise seen from above)
 const sunSpinArrow = (T, r, y) => {
   const arrow = new T.Group(),
@@ -367,8 +352,8 @@ SIMS["spin-or-sun"] = {
       new T.Mesh(new T.SphereGeometry(R, 64, 40), new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 1 })),
     );
     kid.add(
-      at(new T.Mesh(new T.ConeGeometry(0.1, 0.34, 12), new T.MeshStandardMaterial({ color: 0xff3b6b })), 0, 0.17, 0),
-      at(new T.Mesh(new T.SphereGeometry(0.09, 12, 8), new T.MeshStandardMaterial({ color: 0xffd9a8 })), 0, 0.4, 0),
+      simAt(new T.Mesh(new T.ConeGeometry(0.1, 0.34, 12), new T.MeshStandardMaterial({ color: 0xff3b6b })), 0, 0.17, 0),
+      simAt(new T.Mesh(new T.SphereGeometry(0.09, 12, 8), new T.MeshStandardMaterial({ color: 0xffd9a8 })), 0, 0.4, 0),
     );
     kid.position.copy(onEarth(T, place.lat, place.lon, R));
     kid.quaternion.setFromUnitVectors(up, kid.position.clone().normalize());
@@ -385,12 +370,12 @@ SIMS["spin-or-sun"] = {
       [-4, 0],
     ])
       ground.add(
-        at(new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.9, 8), mat(0x7a4a2a)), x, 0.45, z),
-        at(new T.Mesh(new T.SphereGeometry(0.7, 16, 12), mat(0x2f7a3a)), x, 1.3, z),
+        simAt(new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.9, 8), mat(0x7a4a2a)), x, 0.45, z),
+        simAt(new T.Mesh(new T.SphereGeometry(0.7, 16, 12), mat(0x2f7a3a)), x, 1.3, z),
       );
     ground.add(
-      at(new T.Mesh(new T.BoxGeometry(1.6, 1, 1.2), mat(0xe9d9b8)), 0, 0.5, 4.5),
-      at(new T.Mesh(new T.ConeGeometry(1.2, 0.6, 4), mat(0xb4523a)), 0, 1.3, 4.5),
+      simAt(new T.Mesh(new T.BoxGeometry(1.6, 1, 1.2), mat(0xe9d9b8)), 0, 0.5, 4.5),
+      simAt(new T.Mesh(new T.ConeGeometry(1.2, 0.6, 4), mat(0xb4523a)), 0, 1.3, 4.5),
     );
     onLayer(ground, 2);
     farSun.layers.set(2);
@@ -600,7 +585,15 @@ SIMS["pole-star-height"] = {
           new T.PointsMaterial({
             size,
             color,
-            map: skyDot(T),
+            map: simFade(
+              T,
+              [
+                [0, "rgba(255,255,255,1)"],
+                [0.35, "rgba(255,255,255,.85)"],
+                [1, "rgba(255,255,255,0)"],
+              ],
+              32,
+            ),
             transparent: true,
             depthWrite: false,
             sizeAttenuation: false,
@@ -806,7 +799,12 @@ SIMS["saptarishi-side"] = {
       earth = new T.Mesh(new T.SphereGeometry(0.2, 24, 16), new T.MeshBasicMaterial({ map: earthSkin(T) }));
     for (const p of where)
       field.add(
-        at(new T.Mesh(new T.SphereGeometry(0.09, 16, 12), new T.MeshBasicMaterial({ color: 0xffd27a })), p.x, p.y, p.z),
+        simAt(
+          new T.Mesh(new T.SphereGeometry(0.09, 16, 12), new T.MeshBasicMaterial({ color: 0xffd27a })),
+          p.x,
+          p.y,
+          p.z,
+        ),
       );
     field.add(lines, toEarth);
     field.rotation.x = -Math.PI / 2; // (x, y, z) -> (x, z, -y): the sky's north pole is up
@@ -965,18 +963,6 @@ const sunFaceTexture = (T) => {
   }
   return new T.CanvasTexture(c);
 };
-// a soft glow
-const sunGlow = (T) => {
-  const c = document.createElement("canvas"),
-    g = c.getContext("2d"),
-    grad = g.createRadialGradient(128, 128, 0, 128, 128, 128);
-  c.width = c.height = 256;
-  grad.addColorStop(0.3, "rgba(255,200,80,.9)");
-  grad.addColorStop(1, "rgba(255,160,40,0)");
-  g.fillStyle = grad;
-  g.fillRect(0, 0, 256, 256);
-  return new T.CanvasTexture(c);
-};
 SIMS["cut-open-sun"] = {
   title: "The cut-open Sun",
   run(S) {
@@ -993,7 +979,14 @@ SIMS["cut-open-sun"] = {
       }),
       haze = new T.Sprite(
         new T.SpriteMaterial({
-          map: sunGlow(T),
+          map: simFade(
+            T,
+            [
+              [0.3, "rgba(255,200,80,.9)"],
+              [1, "rgba(255,160,40,0)"],
+            ],
+            256,
+          ),
           transparent: true,
           opacity: 0.55,
           depthWrite: false,

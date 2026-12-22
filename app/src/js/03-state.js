@@ -71,7 +71,7 @@ function setA(k, id, v) {
   S.ans[k] = S.ans[k] || {};
   S.ans[k][id] = v;
 }
-let lastTap = 0;
+let lastTap = { at: 0, x: 0, y: 0, el: null }; // the last tap: when, where and on what
 const pname = () => (S.parent && S.parent.name) || ACCT;
 const sid = (x) => x.kind + "|" + x.title;
 let lastMin = -1,

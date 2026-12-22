@@ -1,14 +1,8 @@
 /* 3D scenes about nerves, the brain and the senses, and a few about plants and germs (list: app/content/3d_sims/batch07.md
    and batch08.md, ch01, ch05). Engine and the way a scene is written: 12-sim-engine.js. Uses lifeMat/lifeMesh (12-sims-life.js),
-   bodyTube/bodyAlong/bodyRandom (12-sims-body.js) and mechText (12-sims-mechanics.js). */
+   bodyTube/bodyAlong/simRandom (12-sims-body.js) and mechText (12-sims-mechanics.js). */
 
 const mindRound = (v, n = 0) => +v.toFixed(n);
-const mindClamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
-// 0 before `a`, 1 after `b`, a smooth ramp between
-const mindRamp = (v, a, b) => {
-  const k = mindClamp((v - a) / (b - a));
-  return k * k * (3 - 2 * k);
-};
 // a thin round limb between two points, drawn in the group `g`
 const mindLimb = (T, g, a, b, r, mat) => {
   const va = new T.Vector3(...a),
@@ -133,11 +127,11 @@ SIMS["nerve-message"] = {
       for (const l of lanes) {
         const sp = shownSpeed(l.wrapped),
           arrive = LEN / sp,
-          p = mindClamp((t * sp) / LEN),
+          p = simClamp((t * sp) / LEN),
           k = p * NODES;
         // a wrapped fibre's pulse jumps from gap to gap; a bare one runs along
         const x = l.wrapped
-          ? X0 + PITCH * (Math.floor(Math.min(k, NODES - 1e-6)) + mindRamp(k % 1, 0.15, 0.85))
+          ? X0 + PITCH * (Math.floor(Math.min(k, NODES - 1e-6)) + simEase(k % 1, 0.15, 0.85))
           : X0 + LEN * p;
         l.pulse.position.x = x;
         l.pulse.visible = p > 0 && p < 1;
@@ -147,7 +141,7 @@ SIMS["nerve-message"] = {
         });
         const after = t - arrive; // seconds since the pulse reached the gap
         l.drops.forEach((d) => {
-          const f = mindClamp((after - d.userData.k * 0.04) / 0.7);
+          const f = simClamp((after - d.userData.k * 0.04) / 0.7);
           d.visible = f > 0 && f < 1;
           d.position.set(
             X0 + LEN + 0.38 + f * 0.5,
@@ -155,7 +149,7 @@ SIMS["nerve-message"] = {
             Math.cos(d.userData.k * 1.7) * 0.15,
           );
         });
-        const twitch = mindRamp(after, 0.6, 0.9);
+        const twitch = simEase(after, 0.6, 0.9);
         l.muscleMat.emissive.setRGB(0.7 * twitch, 0.2 * twitch, 0.1 * twitch);
         l.muscle.scale.set(1 - 0.2 * twitch, 1 + 0.15 * twitch, 1);
         const v = realSpeed(l.wrapped);
@@ -340,7 +334,7 @@ SIMS["reflex-arc"] = {
     };
     const put = () => {
       const start = chosen ? TIMES.chosenOut[1] : TIMES.pull;
-      arm.rotation.z = (mindRamp(t, start, start + 0.15) * 65 * Math.PI) / 180;
+      arm.rotation.z = (simEase(t, start, start + 0.15) * 65 * Math.PI) / 180;
       arm.updateMatrixWorld(true);
       const w = (p) => arm.localToWorld(V(p)),
         spine = V(spineIn),
@@ -349,10 +343,10 @@ SIMS["reflex-arc"] = {
       ride(dotUp, [spine, up], TIMES.arrive, TIMES.brain);
       if (chosen) ride(dotOut, [up, spine, w([0, 0, 0]), w(muscleAt)], ...TIMES.chosenOut);
       else ride(dotOut, [spine, w([0, 0, 0]), w(muscleAt)], ...TIMES.reflexOut);
-      const mu = mindRamp(t, start - 0.01, start + 0.03);
+      const mu = simEase(t, start - 0.01, start + 0.03);
       muscle.material.emissive.setRGB(0.6 * mu, 0.1 * mu, 0.05 * mu);
-      const thinking = chosen ? mindRamp(t, TIMES.brain, 0.05) * (1 - mindRamp(t, TIMES.think - 0.02, TIMES.think)) : 0,
-        news = mindRamp(t, TIMES.brain, TIMES.brain + 0.02);
+      const thinking = chosen ? simEase(t, TIMES.brain, 0.05) * (1 - simEase(t, TIMES.think - 0.02, TIMES.think)) : 0,
+        news = simEase(t, TIMES.brain, TIMES.brain + 0.02);
       brain.material.emissive.setRGB(0.5 * news * 0.5 + 0.5 * thinking, 0.25 * news * 0.5, 0.35 * news * 0.5);
       panel.set([
         `${mindRound(t, 3)} seconds after the touch`,
@@ -927,7 +921,7 @@ SIMS["plant-cell-firm"] = {
       isAnimal = false,
       wob = 0;
     const put = () => {
-      const m = 0.52 + 0.47 * mindRamp(water, 0, 0.8), // the thin skin shrinks away from the wall when the cell is very dry
+      const m = 0.52 + 0.47 * simEase(water, 0, 0.8), // the thin skin shrinks away from the wall when the cell is very dry
         size = 0.9 + 0.1 * water, // and a floppy cell is a little smaller
         v = 0.25 + 0.68 * water;
       plant.visible = !isAnimal;
@@ -950,7 +944,7 @@ SIMS["plant-cell-firm"] = {
       nucName.position.set(-inner[0] * 0.78, inner[1] * 0.6 + 0.65, 0.2);
       chName.position.set(0.5, -inner[1] - 0.45 - (1 - m) * 0.0, 0.6);
       cellBody.scale.set(1.7 * (0.85 + 0.15 * water), 1.25 * (0.85 + 0.15 * water), 1.2 * (0.85 + 0.15 * water));
-      const droop = (1 - mindRamp(water, 0.1, 0.8)) * 1.0;
+      const droop = (1 - simEase(water, 0.1, 0.8)) * 1.0;
       stem.forEach((seg, i) => (seg.rotation.z = -droop * (0.04 + 0.1 * i)));
       leaves.forEach(({ l, s }) => (l.rotation.z = -s * droop * 1.1));
       S.say(
@@ -1006,7 +1000,7 @@ SIMS["leaf-doors"] = {
   title: "The doors in a leaf's skin",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(5),
+      rnd = simRandom(5),
       SPOTS = [-2.6, 2.6], // the two pores, left and right
       PER = 36; // dots in each stream
     S.ambient.intensity = 1.5;
@@ -1077,7 +1071,7 @@ SIMS["leaf-doors"] = {
       greased = false,
       clock = 0,
       shown = -1;
-    const openness = () => light * mindRamp(water, 0.2, 0.7);
+    const openness = () => light * simEase(water, 0.2, 0.7);
     const place = () => {
       const o = openness();
       if (Math.abs(o + water - shown) > 0.005) {
@@ -1151,7 +1145,7 @@ const TOWN = { WELL: 0, SICK: 1, BETTER: 2, SAFE: 3 },
 // a small town of walking people: when a sick person comes near someone well, the germ may pass on. `protectedShare` is
 // the part of the town already protected by a vaccine. The same seed always gives the same town.
 const mindTown = ({ n = 180, half = 6, protectedShare = 0, seed = 7 }) => {
-  const rnd = bodyRandom(seed),
+  const rnd = simRandom(seed),
     x = new Float32Array(n),
     z = new Float32Array(n),
     a = new Float32Array(n),
@@ -1219,7 +1213,7 @@ SIMS["outbreak-town"] = {
     S.sun.intensity = 1.3;
     // the town: a square of ground, and houses round it (they only stand there)
     scene.add(lifeMesh(T, new T.BoxGeometry(HALF * 2 + 1, 0.2, HALF * 2 + 1), lifeMat(T, 0xcdb48a), [0, -0.1, 0]));
-    const rnd = bodyRandom(3);
+    const rnd = simRandom(3);
     for (let i = 0; i < 28; i++) {
       const side = i % 4,
         u = (Math.floor(i / 4) / 7) * (HALF * 2 + 2) - HALF - 1,
@@ -1381,7 +1375,7 @@ SIMS["key-shop"] = {
       KINDS = 60, // the shapes a germ could have, in this model
       M = 240, // defender cells in the dish
       CLONES = 200,
-      rnd = bodyRandom(17),
+      rnd = simRandom(17),
       order = Array.from({ length: KINDS }, (_, i) => i).sort(() => rnd() - 0.5), // which shapes this body happens to have, in turn
       germList = [22, 41, 9, 27, 3, 55, 14, 35]; // the shape (its place in `order`) of each germ we can try
     S.ambient.intensity = 1.6;
@@ -1470,7 +1464,7 @@ SIMS["key-shop"] = {
     };
     const place = () => {
       const w = world(day),
-        pull = mindRamp(day, 0.1, 1.6),
+        pull = simEase(day, 0.1, 1.6),
         n0 = w.n0,
         nCells = w.n,
         sway = (i, k) => (S.calm ? 0 : Math.sin(clock * 0.7 + i * 1.3 + k) * 0.12);

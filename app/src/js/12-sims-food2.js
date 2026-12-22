@@ -1,6 +1,6 @@
 /* 3D scenes about food, the body's balance and keeping well (list: app/content/3d_sims/batch01.md, 02, 04, 05).
    Engine and the way a scene is written: 12-sim-engine.js. Reused: lifeMat, lifeMesh, lifeMito, lifeFlow, labelledViewer
-   (12-sims-life.js), bodyDots, bodyTube, bodyRandom (12-sims-body.js), mechText (12-sims-mechanics.js), heatColor,
+   (12-sims-life.js), bodyDots, bodyTube, simRandom (12-sims-body.js), mechText (12-sims-mechanics.js), heatColor,
    heatFlame (12-sims-heat.js). The helpers `food2*` below are shared by the scenes in this file. */
 
 // many small things drawn as one (specks, cells, teeth of a comb): put(i, x, y, z, size, colour), then done()
@@ -28,30 +28,6 @@ function food2Bits(S, n, geo, mat) {
     },
   };
 }
-// a flat board with a picture drawn in code (a graph, a strip of waves): gives the drawing context g and its size in dots
-function food2Board(S, pos, [w, h], px) {
-  const { T } = S,
-    cv = document.createElement("canvas"),
-    tex = new T.CanvasTexture(cv);
-  cv.width = px;
-  cv.height = Math.round((px * h) / w);
-  const mesh = lifeMesh(T, new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map: tex, transparent: true }), pos);
-  S.scene.add(mesh);
-  return { g: cv.getContext("2d"), W: cv.width, H: cv.height, mesh, done: () => (tex.needsUpdate = true) };
-}
-// a straight rod from a to b
-function food2Rod(T, a, b, r, mat) {
-  const A = new T.Vector3(...a),
-    B = new T.Vector3(...b),
-    m = new T.Mesh(new T.CylinderGeometry(r, r, A.distanceTo(B), 12), mat);
-  m.position.copy(A).add(B).multiplyScalar(0.5);
-  m.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), B.sub(A).normalize());
-  return m;
-}
-const food2Clamp = (x, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, x));
-// how far along a part of a journey: 0 before a, 1 after b
-const food2Span = (p, a, b) => food2Clamp((p - a) / (b - a));
-const food2Mix = (a, b, k) => a + (b - a) * k;
 // the camera looks straight at the middle of the picture from the front
 function food2View(S, [x, y, dist], [near, far]) {
   S.camera.position.set(x, y + 0.6, dist);
@@ -92,10 +68,10 @@ SIMS["burn-a-groundnut"] = {
       water,
       lifeMesh(T, new T.CylinderGeometry(0.07, 0.07, 2.9, 10), glass, [0.45, 1.2, 0]),
       red,
-      food2Rod(T, [-1.3, -2.6, 0], [-1.3, -0.25, 0], 0.05, steel),
-      food2Rod(T, [1.3, -2.6, 0], [1.3, -0.25, 0], 0.05, steel),
-      food2Rod(T, [-1.4, -0.28, 0], [1.4, -0.28, 0], 0.04, steel),
-      food2Rod(T, [0, -2.6, 0], [0, -2.05, 0], 0.02, steel),
+      simRod(T, [-1.3, -2.6, 0], [-1.3, -0.25, 0], 0.05, steel),
+      simRod(T, [1.3, -2.6, 0], [1.3, -0.25, 0], 0.05, steel),
+      simRod(T, [-1.4, -0.28, 0], [1.4, -0.28, 0], 0.04, steel),
+      simRod(T, [0, -2.6, 0], [0, -2.05, 0], 0.02, steel),
       lifeMesh(T, new T.BoxGeometry(3.4, 0.12, 1.6), lifeMat(T, 0x5a4636), [0, -2.66, 0]),
       nut,
       flame,
@@ -178,7 +154,7 @@ SIMS["splitting-milk"] = {
   title: "Splitting milk into curds and whey",
   run(S) {
     const { T, scene } = S,
-      rnd = bodyRandom(7),
+      rnd = simRandom(7),
       N = 150, // protein specks
       F = 36, // fat drops
       G = 40, // milk sugar specks
@@ -239,7 +215,7 @@ SIMS["splitting-milk"] = {
       whey = new T.Color(0xd4dc7c);
     const clumped = () => {
       const need = 3.2 - (2.4 * (heat - 20)) / 70; // hot milk splits with far less lemon than cold milk
-      return food2Clamp((lemon - need / 2) / (need / 2));
+      return simClamp((lemon - need / 2) / (need / 2));
     };
     const draw = (t) => {
       const c = clumped(),
@@ -248,7 +224,7 @@ SIMS["splitting-milk"] = {
         const s = spots[i],
           wob = t ? 0.05 * (1 - c * 0.7) : 0,
           at = [0, 1, 2].map(
-            (k) => food2Mix(food2Mix(s.free[k], s.clump[k], c), s.slab[k], up) + wob * Math.sin(t * 2 + i * (k + 1.3)),
+            (k) => simMix(simMix(s.free[k], s.clump[k], c), s.slab[k], up) + wob * Math.sin(t * 2 + i * (k + 1.3)),
           );
         bits.put(i, at[0], at[1], at[2], i < N ? 0.07 : 0.11, i < N ? 0xe8608a : 0xffd34d);
       }
@@ -288,7 +264,7 @@ SIMS["chapati-to-cell"] = {
   title: "From a bite of food to one of your cells",
   run(S) {
     const { T, scene } = S,
-      rnd = bodyRandom(5),
+      rnd = simRandom(5),
       N = 12,
       beads = food2Bits(S, N + 6 + 5, new T.SphereGeometry(1, 14, 10)),
       sparks = bodyDots(S, 24, 0xffe45c, 0.3),
@@ -327,14 +303,14 @@ SIMS["chapati-to-cell"] = {
     let p = 30,
       dal = false;
     const draw = (t) => {
-      const cut = food2Span(p, 8, 25),
-        cross = food2Span(p, 30, 48),
-        ride = food2Span(p, 48, 72),
-        enter = food2Span(p, 76, 100);
+      const cut = simSpan(p, 8, 25),
+        cross = simSpan(p, 30, 48),
+        ride = simSpan(p, 48, 72),
+        enter = simSpan(p, 76, 100);
       let made = 0;
       for (let i = 0; i < N; i++) {
         const late = i * 0.02, // the beads do not all go at once
-          k = (a) => food2Clamp(a * 1.3 - late),
+          k = (a) => simClamp(a * 1.3 - late),
           chain = [-3 + 0.22 * Math.sin(i * 1.9), 1.9 - i * 0.2, 0],
           loose = [-3 + scatter[i][0], 0.2 + scatter[i][1], scatter[i][2]],
           gate = [-2.1, -0.9 + scatter[i][1] * 0.15, scatter[i][2] * 0.3],
@@ -345,11 +321,10 @@ SIMS["chapati-to-cell"] = {
         v.set(...chain).lerp(new T.Vector3(...loose), k(cut));
         v.lerp(new T.Vector3(...gate), k(cross));
         if (ride > 0)
-          v.set(
-            food2Mix(-2.1, 1.8, k(ride)),
-            gate[1] - 0.45 * Math.sin(k(ride) * Math.PI) + 0.3 * k(ride),
-            gate[2],
-          ).lerp(new T.Vector3(...door), k(ride) > 0.98 ? 1 : 0);
+          v.set(simMix(-2.1, 1.8, k(ride)), gate[1] - 0.45 * Math.sin(k(ride) * Math.PI) + 0.3 * k(ride), gate[2]).lerp(
+            new T.Vector3(...door),
+            k(ride) > 0.98 ? 1 : 0,
+          );
         v.lerp(new T.Vector3(...goal), k(enter));
         const used = !dal && k(enter) > 0.97;
         if (used) made++;
@@ -525,7 +500,7 @@ SIMS["salt-pulls-water"] = {
   title: "Salt outside, water leaves the cell",
   run(S) {
     const { T, scene } = S,
-      rnd = bodyRandom(3),
+      rnd = simRandom(3),
       W = 90, // water specks that start inside
       O = 110, // water specks outside
       water = bodyDots(S, W + O, 0x6fc3ff, 0.2),
@@ -558,10 +533,10 @@ SIMS["salt-pulls-water"] = {
     const draw = (t) => {
       // the cell holds a fixed amount of dissolved stuff (worth 3 on the slider). Water moves until both sides are as
       // strong as each other, so the water left inside is 3 / salt; a cucumber cell's wall stops the swelling
-      const vol = food2Clamp(3 / Math.max(saltOut, 0.1), 0.3, microbe ? 1.15 : 1.3),
+      const vol = simClamp(3 / Math.max(saltOut, 0.1), 0.3, microbe ? 1.15 : 1.3),
         k = Math.cbrt(vol),
         [rx, ry, rz] = microbe ? [1.9 * k, 0.9 * k, 0.9 * k] : [1.45 * k, 1.45 * k, 0.95 * k],
-        stay = Math.round(W * food2Clamp(vol / 1.3)),
+        stay = Math.round(W * simClamp(vol / 1.3)),
         jig = (i, s) => (t ? 0.07 * Math.sin(t * 3 + i * s) : 0);
       bag.scale.set(rx, ry, rz);
       wall.visible = wallEdges.visible = wallName.visible = !microbe;
@@ -577,8 +552,8 @@ SIMS["salt-pulls-water"] = {
           // outside: in a shell round the cell
           const r = 1.25 + (Math.abs(a * 7.3) % 1) * 0.9;
           p.set((a / len) * (rx + 0.2) * r, (b / len) * (ry + 0.2) * r, (c / len) * 1.1);
-          p.x = food2Clamp(p.x, -3.7, 3.7);
-          p.y = food2Clamp(p.y, -2.6, 2.6);
+          p.x = simClamp(p.x, -3.7, 3.7);
+          p.y = simClamp(p.y, -2.6, 2.6);
         }
         p.x += jig(i, 1.7);
         p.y += jig(i, 2.3);
@@ -591,8 +566,8 @@ SIMS["salt-pulls-water"] = {
           r = Math.max(rx, ry) + 0.75 + Math.abs(c) * 1.3;
         salt.put(
           i,
-          food2Clamp((a / len) * r * 1.25, -3.7, 3.7) + jig(i, 1.1),
-          food2Clamp((b / len) * r, -2.6, 2.6) + jig(i, 1.9),
+          simClamp((a / len) * r * 1.25, -3.7, 3.7) + jig(i, 1.1),
+          simClamp((b / len) * r, -2.6, 2.6) + jig(i, 1.9),
           c * 0.9,
           i < saltOut * 6 ? 0.11 : 0,
           0xffffff,
@@ -713,10 +688,10 @@ SIMS["two-pipes-one-throat"] = {
       laugh = false,
       grape = false;
     const draw = (t) => {
-      const shut = laugh ? 0 : food2Span(p, 30, 42) * (1 - food2Span(p, 80, 92)),
+      const shut = laugh ? 0 : simSpan(p, 30, 42) * (1 - simSpan(p, 80, 92)),
         wrong = laugh && p > 45,
-        u = food2Span(p, 0, 45),
-        down = food2Span(p, 45, 100);
+        u = simSpan(p, 0, 45),
+        down = simSpan(p, 45, 100);
       flap.rotation.z = (-Math.PI / 2) * shut;
       bodyAlong(at, mouthWay, u);
       if (p > 45) bodyAlong(at, wrong ? wrongWay : foodWay, wrong ? Math.min(1, down * 2.5) : down);
@@ -748,7 +723,7 @@ SIMS["cell-break-build"] = {
     const { T, scene } = S,
       MITO = [-1.1, -0.2, 0.3],
       BUILD = [1.7, 0.1, 0.3],
-      rnd = bodyRandom(9),
+      rnd = simRandom(9),
       wobble = (p, k) => p.map((v) => v + (rnd() - 0.5) * k),
       flow = (color, a, b, max, size = 0.2) =>
         lifeFlow(S, { color, size, max, speed: 0.22, pathOf: () => [wobble(a, 0.5), wobble(b, 0.3)] }),
@@ -1056,7 +1031,7 @@ SIMS["body-thermostat"] = {
   title: "Hot day, cold day: the loop that keeps you warm inside",
   run(S) {
     const { T, scene } = S,
-      rnd = bodyRandom(13),
+      rnd = simRandom(13),
       skin = lifeMat(T, 0xc68e63),
       shirt = lifeMat(T, 0x2f9c95),
       child = new T.Group(),
@@ -1110,8 +1085,8 @@ SIMS["body-thermostat"] = {
     let air = 40,
       damp = 30;
     const draw = (t) => {
-      const hot = food2Clamp((air - 27) / 12),
-        cold = food2Clamp((22 - air) / 14),
+      const hot = simClamp((air - 27) / 12),
+        cold = simClamp((22 - air) / 14),
         dries = 1 - (damp / 100) * 0.92, // sweat dries slowly in damp air
         stuck = hot > 0.6 && damp > 70;
       skin.color.copy(warm).lerp(hot ? flushed : pale, (hot || cold) * 0.8);
@@ -1222,19 +1197,19 @@ SIMS["milk-to-adult-teeth"] = {
         adultCount = 0,
         loose = "";
       for (const { name, falls, comes, at, adult, milk, n } of teeth) {
-        const up = food2Span(age, comes - 1.5, comes + 0.6), // the adult tooth rises from deep in the jaw
-          formed = food2Span(age, comes - 6, comes - 1.5); // the crown is made first, then the root
+        const up = simSpan(age, comes - 1.5, comes + 0.6), // the adult tooth rises from deep in the jaw
+          formed = simSpan(age, comes - 6, comes - 1.5); // the crown is made first, then the root
         adult.position.set(at[0], -1.25 + 1.25 * up, at[2]);
         adult.scale.setScalar(0.45 + 0.55 * formed);
-        adult.userData.root.scale.y = 0.15 + 0.85 * food2Span(age, comes - 2, comes + 2);
+        adult.userData.root.scale.y = 0.15 + 0.85 * simSpan(age, comes - 2, comes + 2);
         adult.visible = age > comes - 7;
         if (age >= comes) adultCount++;
         if (!milk) continue;
         const gone = age >= falls,
-          rootLeft = 1 - food2Span(age, falls - 2.5, falls),
+          rootLeft = 1 - simSpan(age, falls - 2.5, falls),
           wobbly = !gone && age > falls - 0.6;
         milk.visible = !gone;
-        milk.position.set(at[0], 0.12 * food2Span(age, falls - 1, falls), at[2]);
+        milk.position.set(at[0], 0.12 * simSpan(age, falls - 1, falls), at[2]);
         milk.userData.root.scale.y = 0.08 + 0.72 * rootLeft;
         milk.rotation.z = wobbly ? (t ? 0.16 * Math.sin(t * 6 + n) : 0.14) : 0;
         if (!gone) milkCount++;
@@ -1243,7 +1218,7 @@ SIMS["milk-to-adult-teeth"] = {
       gum.opacity = seeIn ? 0.35 : 1;
       gum.transparent = seeIn;
       gum.depthWrite = !seeIn;
-      jaw.scale.setScalar(0.86 + 0.14 * food2Span(age, 3, 14)); // the jaw grows, making room for bigger teeth
+      jaw.scale.setScalar(0.86 + 0.14 * simSpan(age, 3, 14)); // the jaw grows, making room for bigger teeth
       info.set([`Age about ${age}`, `Milk teeth showing: ${milkCount}`, `Adult teeth showing: ${adultCount}`]);
       S.say(
         (age < 5.5
@@ -1276,7 +1251,7 @@ SIMS["one-night-of-sleep"] = {
   title: "One night of sleep, round and round",
   run(S) {
     const { T, scene } = S,
-      board = food2Board(S, [0, 1.25, 0], [8.4, 3.6], 640),
+      board = simSheet(T, 8.4, 3.6, 640),
       { g, W, H } = board,
       blanket = lifeMesh(T, new T.CapsuleGeometry(0.62, 2.6, 8, 20), lifeMat(T, 0x4f6fd0), [0.5, -2.05, 0.1]),
       eyes = [-0.14, 0.14].map((y) =>
@@ -1286,6 +1261,7 @@ SIMS["one-night-of-sleep"] = {
     food2View(S, [0, 0.1, 9.4], [5, 14]);
     blanket.rotation.z = Math.PI / 2;
     scene.add(
+      simAt(board.mesh, 0, 1.25, 0),
       blanket,
       ...eyes,
       lifeMesh(T, new T.BoxGeometry(6.2, 0.4, 2), lifeMat(T, 0x8a5a3c), [0, -2.85, 0]),
@@ -1387,7 +1363,7 @@ SIMS["arm-muscle-pair"] = {
       bone = lifeMat(T, 0xf2ead8),
       ELBOW = [0, -0.9],
       FORE = 2.3,
-      upper = food2Rod(T, [0, 2.3, 0], [0, -0.9, 0], 0.15, bone),
+      upper = simRod(T, [0, 2.3, 0], [0, -0.9, 0], 0.15, bone),
       fore = new T.Group(),
       muscles = [0, 1].map(() =>
         lifeMesh(T, new T.SphereGeometry(1, 28, 18), lifeMat(T, 0xd8343a, 1, { roughness: 0.5 }), [0, 0, 0]),
@@ -1401,7 +1377,7 @@ SIMS["arm-muscle-pair"] = {
       soft = new T.Color(0xeeb0a8);
     food2View(S, [0.4, -0.1, 9.4], [5, 14]);
     fore.add(
-      food2Rod(T, [0, 0.4, 0], [0, -FORE, 0], 0.13, bone),
+      simRod(T, [0, 0.4, 0], [0, -FORE, 0], 0.13, bone),
       lifeMesh(T, new T.SphereGeometry(0.34, 20, 14), lifeMat(T, 0xc68e63), [0, -FORE - 0.3, 0], [0.8, 1.2, 0.6]),
     );
     fore.position.set(ELBOW[0], ELBOW[1], 0);
@@ -1465,7 +1441,7 @@ SIMS["arm-muscle-pair"] = {
     ]);
     S.frame((dt) => {
       if (!going) return;
-      slider.set(food2Clamp(bend + going * dt * 90, 0, 140));
+      slider.set(simClamp(bend + going * dt * 90, 0, 140));
       if (bend <= 0 || bend >= 140) going = 0;
     });
   },
@@ -1475,7 +1451,7 @@ SIMS["soap-lifts-oil"] = {
   title: "How soap lifts oily dirt off your skin",
   run(S) {
     const { T, scene } = S,
-      rnd = bodyRandom(17),
+      rnd = simRandom(17),
       N = 40,
       FULL = 26, // soap molecules needed to cover the drop of oil
       up = new T.Vector3(0, 1, 0),
@@ -1488,7 +1464,7 @@ SIMS["soap-lifts-oil"] = {
           y = 1 - (2 * (i % FULL) + 1) / FULL;
         g.add(
           lifeMesh(T, new T.SphereGeometry(0.11, 12, 8), headMat, [0, 0.12, 0]),
-          food2Rod(T, [0, 0.05, 0], [0, -0.42, 0], 0.035, tailMat),
+          simRod(T, [0, 0.05, 0], [0, -0.42, 0], 0.035, tailMat),
         );
         g.userData = {
           round: new T.Vector3(Math.cos(a) * Math.sqrt(1 - y * y), y, Math.sin(a) * Math.sqrt(1 - y * y)),
@@ -1518,11 +1494,11 @@ SIMS["soap-lifts-oil"] = {
     let count = 10,
       rub = 0;
     const draw = (t) => {
-      const cover = food2Clamp(count / FULL),
+      const cover = simClamp(count / FULL),
         lift = cover >= 1 ? rub / 100 : 0,
         // on the skin the drop lies flat; lifted, it is pulled into a ball
-        size = [food2Mix(1.7, 0.95, lift), food2Mix(0.55, 0.95, lift), food2Mix(1.2, 0.95, lift)],
-        at = [lift * 1.6, food2Mix(-1.9, 0.5, lift) + (t && lift ? 0.08 * Math.sin(t * 1.5) : 0), 0];
+        size = [simMix(1.7, 0.95, lift), simMix(0.55, 0.95, lift), simMix(1.2, 0.95, lift)],
+        at = [lift * 1.6, simMix(-1.9, 0.5, lift) + (t && lift ? 0.08 * Math.sin(t * 1.5) : 0), 0];
       oil.position.set(...at);
       oil.scale.set(...size);
       oilName.position.set(at[0], at[1] + size[1] + 0.75, 1.5);
@@ -1540,7 +1516,7 @@ SIMS["soap-lifts-oil"] = {
         if (i < Math.min(count, FULL)) {
           // tail in the oil, head in the water. While the drop sits on the skin, soap can only reach its top
           d.copy(round);
-          d.y = food2Mix(Math.abs(d.y) * 0.8 + 0.2, d.y, lift);
+          d.y = simMix(Math.abs(d.y) * 0.8 + 0.2, d.y, lift);
           d.normalize();
           g.position.set(at[0] + d.x * size[0], at[1] + d.y * size[1], d.z * size[2]);
           g.quaternion.setFromUnitVectors(up, d);

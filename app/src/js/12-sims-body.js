@@ -62,8 +62,6 @@ function bodyAlong(out, pts, u, stops) {
   }
   return out.lerpVectors(pts[k], pts[k + 1], Math.max(0, Math.min(1, f)));
 }
-// the same "random" numbers every time, so "Start again" gives the same picture
-const bodyRandom = (seed) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 // holding a thing with a finger: grab(e) says whether the finger is on it, move(dx, dy) gets how far the finger has gone
 // (in pixels) since it went down. The view stays still meanwhile.
 function bodyHold(S, grab, move) {
@@ -94,7 +92,7 @@ SIMS["heart-pump"] = {
   run(S) {
     const { T, scene, camera } = S,
       V = (p) => new T.Vector3(...p),
-      rnd = bodyRandom(11),
+      rnd = simRandom(11),
       REAL = [0x8e1b2e, 0xff4a36], // low in oxygen (darker red), full of oxygen (bright red)
       BOOK = [0x3f6fe0, 0xe8362e], // the blue and red of book pictures
       DOTS_REAL = [0xc02a45, 0xff8a70],
@@ -471,7 +469,7 @@ SIMS["chest-bellows"] = {
   title: "How the chest fills the lungs",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(5),
+      rnd = simRandom(5),
       bone = lifeMat(T, 0xf3ecd8),
       add = (...l) => (scene.add(...l), l),
       clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -829,7 +827,7 @@ SIMS["food-journey"] = {
   title: "The journey of one mouthful",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(3),
+      rnd = simRandom(3),
       V = (p) => new T.Vector3(...p),
       add = (...l) => (scene.add(...l), l),
       ball = (pos, size, mat) => lifeMesh(T, new T.SphereGeometry(1, 24, 16), mat, pos, size);

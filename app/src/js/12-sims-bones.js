@@ -1,7 +1,6 @@
 /* 3D scenes about the body's frame and its senses: bones, joints and muscles; the eye; the ear (list: app/content/3d_sims/MASTER.md). Engine and the way a scene is written: 12-sim-engine.js. Tap-to-name comes from labelledViewer in 12-sims-life.js */
 
 const BONE_DEG = Math.PI / 180;
-const boneClamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 // a material for one part (each part has its own, so a tapped part can glow alone)
 const boneMat = (T, color, opacity = 1, extra = {}) => lifeMat(T, color, opacity, { emissive: 0x000000, ...extra });
 // a rounded rod between two points (a bone)
@@ -196,7 +195,7 @@ SIMS["skeleton-joints"] = {
         m.belly.scale.set(rx, len * 0.36, rx);
         m.belly.material.color
           .copy(pale)
-          .lerp(deep, boneClamp(0.5 + (muscleHome[id] - len) / (muscleHome[id] * 0.8), 0, 1));
+          .lerp(deep, simClamp(0.5 + (muscleHome[id] - len) / (muscleHome[id] * 0.8), 0, 1));
         out[id] = len / muscleHome[id];
       }
       return out;
@@ -324,7 +323,7 @@ SIMS["skeleton-joints"] = {
       if (syncing) return;
       const j = joints[cur],
         [lo, hi] = j.range[which],
-        c = boneClamp(v, lo, hi);
+        c = simClamp(v, lo, hi);
       pose[cur][which] = c;
       stopped = c !== v;
       if (stopped) {
@@ -570,7 +569,7 @@ SIMS["eye-focus"] = {
         back = 2.4 * s - 1.2,
         di = back - LENS_X,
         dObj = state.dist,
-        want = boneClamp(1 / (1 / seen(dObj) + 1 / di), F_TIGHT, F_RELAXED),
+        want = simClamp(1 / (1 / seen(dObj) + 1 / di), F_TIGHT, F_RELAXED),
         f = state.auto ? want : F_RELAXED - (F_RELAXED - F_TIGHT) * (state.lens / 100);
       shell.scale.x = s;
       shell.position.x = 1.2 * s - 1.2;

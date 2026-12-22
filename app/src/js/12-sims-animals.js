@@ -1,12 +1,4 @@
 /* 3D scenes about animals and the patterns they follow (list: app/content/3d_sims, batches 1, 3, 5 and 7). Engine and the way a scene is written: 12-sim-engine.js */
-// a thin rod (a leg, a twig) drawn between two points; the rod mesh is a CylinderGeometry of height 1 and any radius
-const animalRod = (T, rod, a, b) => {
-  const d = new T.Vector3().subVectors(b, a),
-    len = d.length();
-  rod.position.copy(a).addScaledVector(d, 0.5);
-  rod.scale.set(1, len || 0.001, 1);
-  rod.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.divideScalar(len || 1));
-};
 // a flat ground disc under a scene
 const animalGround = (T, scene, r, color, y = 0) => {
   const g = new T.Mesh(new T.CircleGeometry(r, 48), new T.MeshStandardMaterial({ color, roughness: 1 }));
@@ -61,7 +53,7 @@ SIMS["tripod-walk"] = {
     const rodGeo = new T.CylinderGeometry(0.07, 0.07, 1, 8),
       feeler = (z) => {
         const r = new T.Mesh(rodGeo, dark);
-        animalRod(T, r, V(1.3, 0.25, z * 0.15), V(1.9, 0.6, z * 0.5));
+        simLay(T, r, V(1.3, 0.25, z * 0.15), V(1.9, 0.6, z * 0.5));
         return r;
       };
     body.add(feeler(1), feeler(-1));
@@ -119,8 +111,8 @@ SIMS["tripod-walk"] = {
       legs.forEach((lg) => {
         const hip = body.localToWorld(V(ROW_HIP[lg.r], -0.12, lg.s * 0.28)),
           knee = kneeOf(hip, lg.foot, V(0, 1, lg.s * 0.6));
-        animalRod(T, lg.up, hip, knee);
-        animalRod(T, lg.low, knee, lg.foot);
+        simLay(T, lg.up, hip, knee);
+        simLay(T, lg.low, knee, lg.foot);
       });
       const A = legs.find((l) => l.orange && l.r === 1),
         B = legs.find((l) => !l.orange && l.r === 1);
@@ -311,9 +303,6 @@ SIMS["why-small"] = {
   },
 };
 
-// how far along a stretch of time (from a to b) we are, from 0 to 1
-const animalSpan = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
-
 SIMS["frog-cycle"] = {
   title: "From frogspawn to frog",
   run(S) {
@@ -376,8 +365,8 @@ SIMS["frog-cycle"] = {
         const h = V(hip[0], hip[1], s * hip[2]),
           knee = h.clone().add(V(-bend * size, -0.1 * size, s * 0.9 * size)),
           foot = knee.clone().add(V(bend * 0.5 * size, -0.8 * size, s * 0.3 * size));
-        animalRod(T, up, h, knee);
-        animalRod(T, low, knee, foot);
+        simLay(T, up, h, knee);
+        simLay(T, low, knee, foot);
         up.visible = low.visible = size > 0.05;
       });
     const stage = (w) =>
@@ -393,25 +382,23 @@ SIMS["frog-cycle"] = {
                 ? ["Froglet", "Their tail is shrinking. The body takes it back in. It does not fall off."]
                 : ["Frog", "A young frog breathes air with lungs and climbs out. Times differ for every kind of frog."];
     const draw = () => {
-      const m = animalSpan(week, 8, 14),
-        size = 0.3 + 0.5 * animalSpan(week, 1, 10),
-        out = animalSpan(week, 12.5, 14);
+      const m = simSpan(week, 8, 14),
+        size = 0.3 + 0.5 * simSpan(week, 1, 10),
+        out = simSpan(week, 12.5, 14);
       spawn.visible = week < 1.15;
       eggs.forEach((e) => e.scale.setScalar(0.08 + 0.06 * Math.min(1, week)));
       frog.visible = week >= 1;
-      frog.scale.setScalar(size * (0.8 + 0.2 * animalSpan(week, 1, 1.4)));
+      frog.scale.setScalar(size * (0.8 + 0.2 * simSpan(week, 1, 1.4)));
       body.scale.set(1 - 0.1 * m, 0.6 + 0.2 * m, 0.7 + 0.2 * m);
-      const tailLen = 1.5 * (1 - animalSpan(week, 10.5, 13.5));
+      const tailLen = 1.5 * (1 - simSpan(week, 10.5, 13.5));
       tail.visible = tailLen > 0.03;
       tail.scale.set(Math.max(tailLen, 0.01) * 0.7, 0.3 * Math.min(1, tailLen), 0.05);
       tail.position.set(-0.8 - tailLen * 0.65, 0, 0);
       tail.rotation.y = Math.sin(wiggle) * 0.35;
       eyes.forEach((e, i) => e.position.set(0.55, 0.35 + 0.15 * m, (i ? -1 : 1) * (0.3 + 0.1 * m)));
-      gills.forEach((g) =>
-        g.scale.setScalar(0.001 + Math.max(0, 1 - animalSpan(week, 2, 3.5)) * Math.min(1, week - 0.9)),
-      );
-      legs(hind, [-0.5, -0.2, 0.45], 0.9 * animalSpan(week, 5, 9), 1);
-      legs(front, [0.35, -0.2, 0.4], 0.55 * animalSpan(week, 9, 10.5), -0.5);
+      gills.forEach((g) => g.scale.setScalar(0.001 + Math.max(0, 1 - simSpan(week, 2, 3.5)) * Math.min(1, week - 0.9)));
+      legs(hind, [-0.5, -0.2, 0.45], 0.9 * simSpan(week, 5, 9), 1);
+      legs(front, [0.35, -0.2, 0.4], 0.55 * simSpan(week, 9, 10.5), -0.5);
       frog.position.set(
         week < 1.15 ? -1 : -1 + 1.2 * Math.min(1, (week - 1.15) / 3) + 3 * out,
         0.9 + 1.5 * out - 0.25 * (1 - out) * Math.sin(week),
@@ -458,7 +445,7 @@ SIMS["butterfly-cycle"] = {
     S.ambient.intensity = 1.3;
     // a lime twig with leaves
     const twig = new T.Mesh(new T.CylinderGeometry(0.1, 0.1, 1, 8), lifeMat(T, 0x6b4a2b));
-    animalRod(T, twig, V(-3.4, 0.7, 0), V(3.4, 1.1, 0));
+    simLay(T, twig, V(-3.4, 0.7, 0), V(3.4, 1.1, 0));
     scene.add(twig);
     for (const [x, z, a] of [
       [-2.2, 0.6, 0.2],
@@ -534,9 +521,9 @@ SIMS["butterfly-cycle"] = {
     ];
     const draw = () => {
       const st = stageOf(day),
-        g = animalSpan(day, EGG, GROWN),
-        p = animalSpan(day, GROWN, EMERGE),
-        fly = animalSpan(day, EMERGE, EMERGE + 3),
+        g = simSpan(day, EGG, GROWN),
+        p = simSpan(day, GROWN, EMERGE),
+        fly = simSpan(day, EMERGE, EMERGE + 3),
         x = -2.3 + 3.3 * g;
       egg.visible = st === 0;
       cat.visible = st === 1;
@@ -549,7 +536,7 @@ SIMS["butterfly-cycle"] = {
         r.scale.setScalar(size * (i === 0 ? 1.05 : 1) * (i === 0 ? 1 : 0.95));
         r.material.color.setHex(i === 0 ? 0x2b2b2b : g > 0.6 ? 0x6faa3f : i % 2 ? 0x5a4a2e : 0xe8e2d0);
       });
-      shellMat.opacity = inside ? 0.25 : 1 - 0.7 * animalSpan(p, 0.8, 1);
+      shellMat.opacity = inside ? 0.25 : 1 - 0.7 * simSpan(p, 0.8, 1);
 
       shell.visible = true;
       inner.visible = inside || p > 0.8;
@@ -560,7 +547,7 @@ SIMS["butterfly-cycle"] = {
           (b.position.x = (i ? -1 : 1) * (0.1 + 0.05 * p)),
       );
       bf.position.set(1.1 + 0.9 * fly, 1.4 + 0.8 * fly + (S.calm ? 0 : 0.12 * Math.sin(flap * 0.7) * fly), 0.4 * fly);
-      bf.scale.setScalar(0.35 + 0.65 * animalSpan(day, EMERGE, EMERGE + 1.5));
+      bf.scale.setScalar(0.35 + 0.65 * simSpan(day, EMERGE, EMERGE + 1.5));
       wings.forEach((w) => (w.rotation.x = w.userData.s * (0.3 + (S.calm ? 0.4 : 0.55 + 0.55 * Math.sin(flap * 2.2)))));
       name.userData.set(["Egg", "Caterpillar", "Chrysalis", "Butterfly"][st]);
       const at = [egg.position, rings[0].position, chrys.position, bf.position][st];
@@ -661,7 +648,7 @@ SIMS["shell-grower"] = {
       blob.scale.set(endR * 0.9, endR * 0.7, endR * 0.7);
       stalks.forEach((s, i) => {
         const base = body.clone().add(V(0, endR * 0.6, (i ? -1 : 1) * endR * 0.3));
-        animalRod(T, s, base, base.clone().add(V(endR * 0.25, endR * 0.9, (i ? -1 : 1) * endR * 0.2)));
+        simLay(T, s, base, base.clone().add(V(endR * 0.25, endR * 0.9, (i ? -1 : 1) * endR * 0.2)));
         s.scale.x = s.scale.z = endR * 2;
       });
       g.computeBoundingBox();

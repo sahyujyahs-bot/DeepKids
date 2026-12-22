@@ -409,29 +409,9 @@ function lessonsOn(date) {
   });
   return L;
 }
-function buildDayPlan(date) {
-  const d = daySettings(date),
-    items = [],
-    ev = eventsOn(date),
-    isT = date === today;
-  const am = prepBlock(date, "am"),
-    pm = prepBlock(date, "pm"),
-    wake = toMins(d.wake);
-  // the parent's first hour after waking is theirs; morning prep starts after it
-  items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
-  if (am.length)
-    items.push({
-      id: "am",
-      at: Math.max(toMins(d.prepAt), wake + 60),
-      dur: prepMins(am),
-      who: "you",
-      kind: "prep",
-      title: "Your morning prep",
-      sub: `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
-      prep: am,
-      done: am.every(prepGot),
-    });
-  const lessons = lessonsOn(date);
+// A day is built in steps, each adding its own items to `day`: { date, d (its times), ev (its events), items, lessons,
+// place(minutes) (the next free time, after the lunch and the classes), pause(minutes), end() }
+function dayClock(d, ev) {
   const fixed = [
     { a: toMins(d.lunch), b: toMins(d.lunch) + +d.lunchMin },
     ...ev.filter((e) => e.start).map((e) => ({ a: toMins(e.start), b: e.end ? toMins(e.end) : toMins(e.start) + 60 })),
@@ -452,60 +432,70 @@ function buildDayPlan(date) {
     cur += dur;
     return at;
   };
-  if (lessons.length) {
-    if (S.board !== "waldorf")
-      items.push({
-        id: "warm",
-        at: place(15),
-        dur: 15,
-        who: "both",
-        kind: "warm",
-        title: "Warm-up: jokes and Word of the Day",
-        sub: "Start the day laughing",
-        done: !!S.tl[date + "|warm"] || (isT && gamesToday().g.length > 0),
-      });
-    const rf = rfPlan(date);
-    if (rf)
-      items.push({
-        id: "refresh",
-        at: 24 * 60 - 1, // no planned time: do it whenever, or not
-        anytime: true,
-        dur: rf.mins,
-        who: "both",
-        kind: "refresh",
-        title: "Refresher: " + rf.title,
-        sub: rf.sub,
-        rf,
-        done: rfDone(date),
-      });
-    // 45 minutes a day to finish what was started, one thing at a time, until the list is empty
-    const fin = date >= today ? finishList() : [];
-    if (fin.length)
-      items.push({
-        id: "finish",
-        at: place(45),
-        dur: 45,
-        who: "both",
-        kind: "finish",
-        title: "Finish what's started",
-        sub: fin.length > 1 ? `${fin.length} things started · you choose which to finish` : "One thing left half-done",
-        done: !!S.tl[date + "|finish"],
-      });
-    const pj = date >= today ? nextProject() : null;
-    if (pj)
-      items.push({
-        id: "project",
-        at: place(30),
-        dur: 30,
-        who: "both",
-        kind: "project",
-        title: "Project: " + pj.title,
-        sub: `${chT(pj.u)} · ${SUBJ[pj.u.subj]}`,
-        pj,
-        done: !!S.tl[date + "|project"] || projectDoneOn(pj, date),
-      });
-    cur += 5;
-  }
+  return { place, pause: (m) => (cur += m), end: () => cur };
+}
+function prepItem(id, at, prep, title, sub) {
+  return { id, at, dur: prepMins(prep), who: "you", kind: "prep", title, sub, prep, done: prep.every(prepGot) };
+}
+// the day's opening: something light, then what comes back, what was left half-done, and a project
+function openingItems(day) {
+  const { date, items, place } = day;
+  if (S.board !== "waldorf")
+    items.push({
+      id: "warm",
+      at: place(15),
+      dur: 15,
+      who: "both",
+      kind: "warm",
+      title: "Warm-up: jokes and Word of the Day",
+      sub: "Start the day laughing",
+      done: !!S.tl[date + "|warm"] || (date === today && gamesToday().g.length > 0),
+    });
+  refresherItem(day);
+  // 45 minutes a day to finish what was started, one thing at a time, until the list is empty
+  const fin = date >= today ? finishList() : [];
+  if (fin.length)
+    items.push({
+      id: "finish",
+      at: place(45),
+      dur: 45,
+      who: "both",
+      kind: "finish",
+      title: "Finish what's started",
+      sub: fin.length > 1 ? `${fin.length} things started · you choose which to finish` : "One thing left half-done",
+      done: !!S.tl[date + "|finish"],
+    });
+  const pj = date >= today ? nextProject() : null;
+  if (pj)
+    items.push({
+      id: "project",
+      at: place(30),
+      dur: 30,
+      who: "both",
+      kind: "project",
+      title: "Project: " + pj.title,
+      sub: `${chT(pj.u)} · ${SUBJ[pj.u.subj]}`,
+      pj,
+      done: !!S.tl[date + "|project"] || projectDoneOn(pj, date),
+    });
+}
+function refresherItem({ date, items }) {
+  const rf = rfPlan(date);
+  if (rf)
+    items.push({
+      id: "refresh",
+      at: 24 * 60 - 1, // no planned time: do it whenever, or not
+      anytime: true,
+      dur: rf.mins,
+      who: "both",
+      kind: "refresh",
+      title: "Refresher: " + rf.title,
+      sub: rf.sub,
+      rf,
+      done: rfDone(date),
+    });
+}
+function checkInItems({ date, items, place }) {
   // daily check-ins (a seed sprouting, a multi-day part, a thing to make that takes days) come on any day, with or without lessons
   const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...ongoingNow(date)];
   if (open.length)
@@ -523,32 +513,63 @@ function buildDayPlan(date) {
           .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
       done: open.every((e) => e.checks.includes(date)),
     });
-  // the home shelf and the family's notes go with the lessons they match: a book is read a few pages each night, a game is
-  // played at the weekend, anything else fits into the day; a game, a kit and a note are ticked once and then are done
-  const weekend = [0, 6].includes(parse(date).getDay()),
-    night = toMins(d.eveAt) + 30,
-    ticked = (id) => Object.keys(S.tl).some((k) => k.endsWith("|" + id) && k.slice(0, 10) < date),
-    put = (id, dur, x, at) =>
-      !items.some((z) => z.id === id) &&
-      items.push({ id, at: at ?? place(dur), dur, who: "both", done: !!S.tl[date + "|" + id], ...x }),
-    once = (id, dur, x) => ticked(id) || put(id, dur, x),
-    shelfAdd = (u) =>
-      shelfFor(u)
-        .slice(0, 2)
-        .forEach((it) => {
-          const id = "shelf-" + it.id + "-" + u.k,
-            from = "From your home shelf · goes with " + u.title;
-          if (it.cat === "book")
-            put(
-              id,
-              15,
-              { kind: "shelf", title: "Read a few pages: " + it.name, sub: "Tonight, before bed · " + from },
-              night,
-            );
-          else if (it.cat === "game")
-            weekend && once(id, 30, { kind: "shelf", title: "Play: " + it.name, sub: "Weekend game · " + from });
-          else once(id, 15, { kind: "shelf", title: (SHELFDO[it.cat] || "Use") + ": " + it.name, sub: from });
-        });
+}
+// the home shelf and the family's notes go with the lessons they match: a book is read a few pages each night, a game is
+// played at the weekend, anything else fits into the day; a game, a kit and a note are ticked once and then are done
+const isWeekend = (date) => [0, 6].includes(parse(date).getDay());
+function addOwn({ date, items, place }, id, dur, x, at) {
+  if (!items.some((z) => z.id === id))
+    items.push({ id, at: at ?? place(dur), dur, who: "both", done: !!S.tl[date + "|" + id], ...x });
+}
+function addOwnOnce(day, id, dur, x) {
+  if (!Object.keys(S.tl).some((k) => k.endsWith("|" + id) && k.slice(0, 10) < day.date)) addOwn(day, id, dur, x);
+}
+function shelfItems(day, u) {
+  shelfFor(u)
+    .slice(0, 2)
+    .forEach((it) => {
+      const id = "shelf-" + it.id + "-" + u.k,
+        from = "From your home shelf · goes with " + u.title;
+      if (it.cat === "book")
+        addOwn(
+          day,
+          id,
+          15,
+          { kind: "shelf", title: "Read a few pages: " + it.name, sub: "Tonight, before bed · " + from },
+          toMins(day.d.eveAt) + 30,
+        );
+      else if (it.cat === "game")
+        isWeekend(day.date) &&
+          addOwnOnce(day, id, 30, { kind: "shelf", title: "Play: " + it.name, sub: "Weekend game · " + from });
+      else addOwnOnce(day, id, 15, { kind: "shelf", title: (SHELFDO[it.cat] || "Use") + ": " + it.name, sub: from });
+    });
+}
+// the family's own notes that go with this lesson: on its days until each is ticked once
+function noteItems(day, u) {
+  mbForUnit(u.c?.unit)
+    .slice(0, 2)
+    .forEach((b) =>
+      addOwnOnce(day, "mat-" + b.id + "-" + u.k, 10, {
+        kind: "mynote",
+        mk: u.k,
+        unit: true,
+        title: "Your notes: " + b.title,
+        sub: "A part of " + u.title + ", added by you",
+      }),
+    );
+  myNotesFor(u)
+    .slice(0, 2)
+    .forEach((m) =>
+      addOwnOnce(day, "note-" + m.k + "-" + u.k, 20, {
+        kind: "mynote",
+        mk: m.k,
+        title: "From your notes: " + m.title,
+        sub: "Goes with " + u.title,
+      }),
+    );
+}
+function lessonItems(day) {
+  const { d, items, lessons, place } = day;
   lessons.forEach((l, i) => {
     if (l.done && l.at != null) {
       items.push({
@@ -570,8 +591,8 @@ function buildDayPlan(date) {
       return;
     }
     const dur = lessonMins(l.s),
-      lastEnd = cur;
-    if (i > 0) cur += +d.brk;
+      lastEnd = day.end();
+    if (i > 0) day.pause(+d.brk);
     const at = place(dur),
       late = at + dur > toMins(d.endAt || "18:30");
     if (i > 0 && +d.brk && at === lastEnd + +d.brk)
@@ -612,33 +633,17 @@ function buildDayPlan(date) {
             : ""),
       done: !!l.done,
     });
-    // the family's own notes that go with this lesson: on its days until each is ticked once
     if (!l.done) {
-      shelfAdd(l.u);
-      mbForUnit(l.u.c?.unit)
-        .slice(0, 2)
-        .forEach((b) =>
-          once("mat-" + b.id + "-" + l.u.k, 10, {
-            kind: "mynote",
-            mk: l.u.k,
-            unit: true,
-            title: "Your notes: " + b.title,
-            sub: "A part of " + l.u.title + ", added by you",
-          }),
-        );
-      myNotesFor(l.u)
-        .slice(0, 2)
-        .forEach((m) =>
-          once("note-" + m.k + "-" + l.u.k, 20, {
-            kind: "mynote",
-            mk: m.k,
-            title: "From your notes: " + m.title,
-            sub: "Goes with " + l.u.title,
-          }),
-        );
+      shelfItems(day, l.u);
+      noteItems(day, l.u);
     }
   });
-  const gm = weekend && date >= today && weekendGame(date);
+}
+// weekends: a game from a lesson, and the shelf's games that go with what was learnt in the last week
+function weekendItems(day) {
+  const { date, items } = day;
+  if (!isWeekend(date)) return;
+  const gm = date >= today && weekendGame(date);
   if (gm)
     items.push({
       id: "game",
@@ -652,41 +657,24 @@ function buildDayPlan(date) {
       pj: gm,
       done: !!S.tl[date + "|game"] || projectDoneOn(gm, date),
     });
-  // games from the shelf wait for the weekend, and then also go with what was learnt in the last week
-  if (weekend)
-    S.log
-      .filter((l) => l.kind !== "free" && l.date < date && l.date >= addDays(date, -7))
-      .forEach((l) => unitBy(l.key) && shelfAdd(unitBy(l.key)));
-  if (!lessons.length) {
-    const rf = rfPlan(date);
-    if (rf)
-      items.push({
-        id: "refresh",
-        at: 24 * 60 - 1, // no planned time: do it whenever, or not
-        anytime: true,
-        dur: rf.mins,
-        who: "both",
-        kind: "refresh",
-        title: "Refresher: " + rf.title,
-        sub: rf.sub,
-        rf,
-        done: rfDone(date),
-      });
-  }
-  if (lessons.length) {
-    items.push({ id: "lunch", at: toMins(d.lunch), dur: +d.lunchMin, who: "free", kind: "brk", title: "Lunch" });
-    cur += 15;
-    items.push({
-      id: "rest",
-      at: place(30),
-      dur: 30,
-      who: "both",
-      kind: "rest",
-      title: "Do nothing time, together: no screens, no tasks",
-    });
-  }
-  const me = myQuietTime(date, items, ev, d);
-  if (me) items.push(me);
+  S.log
+    .filter((l) => l.kind !== "free" && l.date < date && l.date >= addDays(date, -7))
+    .forEach((l) => unitBy(l.key) && shelfItems(day, unitBy(l.key)));
+}
+function restItems({ d, items, place, pause }) {
+  items.push({ id: "lunch", at: toMins(d.lunch), dur: +d.lunchMin, who: "free", kind: "brk", title: "Lunch" });
+  pause(15);
+  items.push({
+    id: "rest",
+    at: place(30),
+    dur: 30,
+    who: "both",
+    kind: "rest",
+    title: "Do nothing time, together: no screens, no tasks",
+  });
+}
+// classes and outings, to-dos, today's paper, and planning the week on a Sunday
+function familyItems({ date, d, ev, items }) {
   ev.forEach((e) =>
     items.push({
       id: "e-" + e.id,
@@ -740,48 +728,39 @@ function buildDayPlan(date) {
       sub: "Add classes, outings and family plans for the coming week",
       done: !!S.tl[date + "|weekplan"],
     });
-  if (pm.length)
-    items.push({
-      id: "pm",
-      at: toMins(d.eveAt),
-      dur: prepMins(pm),
-      who: "you",
-      kind: "prep",
-      title: "Prep for tomorrow",
-      sub: `${pm.length} things for ${fmt(addDays(date, 1))}`,
-      prep: pm,
-      done: pm.every(prepGot),
-    });
-  // a day that has gone shows what was done on it, even for things that are no longer planned
-  if (date < today) {
-    const have = new Set(items.map((i) => i.id)),
-      add = (id, title, dur, extra = {}) => {
-        if (have.has(id)) return;
-        have.add(id);
-        items.push({
-          id,
-          at: 9 * 60,
-          dur,
-          who: "both",
-          kind: id.split("-")[0],
-          title,
-          sub: "Done ✓",
-          done: true,
-          ...extra,
-        });
-      };
-    Object.entries({
-      warm: ["Warm-up: jokes and Word of the Day", 15],
-      refresh: ["Refresher", 10],
-      finish: ["Finish what's started", 45],
-      project: ["Project", 30],
-      game: ["Game", 20],
-    }).forEach(([id, [t, d]]) => S.tl[date + "|" + id] && add(id, t, d));
-    Object.entries(S.rs?.read || {}).forEach(([id, d]) => {
-      const p = d === date && rsBy(id);
-      if (p) add("paper", "Research paper made easy: " + p.title, 6, { p, kind: "paper" });
-    });
-  }
+}
+// a day that has gone shows what was done on it, even for things that are no longer planned
+function doneThenItems({ date, items }) {
+  const have = new Set(items.map((i) => i.id)),
+    add = (id, title, dur, extra = {}) => {
+      if (have.has(id)) return;
+      have.add(id);
+      items.push({
+        id,
+        at: 9 * 60,
+        dur,
+        who: "both",
+        kind: id.split("-")[0],
+        title,
+        sub: "Done ✓",
+        done: true,
+        ...extra,
+      });
+    };
+  Object.entries({
+    warm: ["Warm-up: jokes and Word of the Day", 15],
+    refresh: ["Refresher", 10],
+    finish: ["Finish what's started", 45],
+    project: ["Project", 30],
+    game: ["Game", 20],
+  }).forEach(([id, [t, d]]) => S.tl[date + "|" + id] && add(id, t, d));
+  Object.entries(S.rs?.read || {}).forEach(([id, d]) => {
+    const p = d === date && rsBy(id);
+    if (p) add("paper", "Research paper made easy: " + p.title, 6, { p, kind: "paper" });
+  });
+}
+// a ticked item sits at the time it was ticked
+function tickedTimes({ date, items }) {
   items.forEach((it) => {
     if (!it.done || it.kind === "event" || it.kind === "lesson") return;
     const v = S.tl[date + "|" + it.id];
@@ -790,6 +769,45 @@ function buildDayPlan(date) {
       it.at = it.doneAt = x.getHours() * 60 + x.getMinutes();
     } else if (it.kind !== "prep") it.doneNoTime = true;
   });
+}
+function buildDayPlan(date) {
+  const d = daySettings(date),
+    ev = eventsOn(date),
+    wake = toMins(d.wake),
+    am = prepBlock(date, "am"),
+    pm = prepBlock(date, "pm"),
+    items = [],
+    day = { date, d, ev, items, lessons: lessonsOn(date), ...dayClock(d, ev) };
+  // the parent's first hour after waking is theirs; morning prep starts after it
+  items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
+  if (am.length)
+    items.push(
+      prepItem(
+        "am",
+        Math.max(toMins(d.prepAt), wake + 60),
+        am,
+        "Your morning prep",
+        `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
+      ),
+    );
+  if (day.lessons.length) {
+    openingItems(day);
+    day.pause(5);
+  }
+  checkInItems(day);
+  lessonItems(day);
+  weekendItems(day);
+  if (day.lessons.length) restItems(day);
+  else refresherItem(day);
+  const me = myQuietTime(date, items, ev, d);
+  if (me) items.push(me);
+  familyItems(day);
+  if (pm.length)
+    items.push(
+      prepItem("pm", toMins(d.eveAt), pm, "Prep for tomorrow", `${pm.length} things for ${fmt(addDays(date, 1))}`),
+    );
+  if (date < today) doneThenItems(day);
+  tickedTimes(day);
   return items.sort((a, b) => a.at - b.at || (a.kind === "prep" ? -1 : 1));
 }
 // half an hour for the parent in the afternoon or evening: while the child is at a class, or in the first gap in the

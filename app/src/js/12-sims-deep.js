@@ -4,12 +4,6 @@
    Engine: 12-sim-engine.js. Borrowed pieces: mechText (12-sims-mechanics.js), spaceDice (12-sims-space.js),
    quantumHue (12-sims-quantum.js). */
 
-// a plain shape with a colour, put in place
-const deepMesh = (T, geo, color, [x, y, z], extra = {}) => {
-  const m = new T.Mesh(geo, new T.MeshStandardMaterial({ color, roughness: 0.65, ...extra }));
-  m.position.set(x, y, z);
-  return m;
-};
 // many small balls drawn at once: put(i, x, y, z, size) places one (size 0 hides it), tint(i, colour) colours it, and
 // done() is called once all are placed
 const deepBalls = (T, n, r, extra = {}) => {
@@ -37,13 +31,6 @@ const deepBalls = (T, n, r, extra = {}) => {
   };
   for (let i = 0; i < n; i++) balls.put(i, 0, 0, 0, 0), balls.tint(i, 0xffffff);
   return balls;
-};
-// lays a rod (a cylinder one unit long, standing up) from a to b
-const deepRod = (T, rod, a, b) => {
-  const d = new T.Vector3().subVectors(b, a);
-  rod.position.copy(a).addScaledVector(d, 0.5);
-  rod.scale.set(1, d.length(), 1);
-  rod.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize());
 };
 // runs step(seconds) every frame, and gives the button that pauses it. A child who asked for less motion gets a button
 // that moves the scene on by a short time instead.
@@ -78,10 +65,10 @@ SIMS["push-the-balance"] = {
       MOST = 96, // atoms' worth of gas the box can show: a single is 1, a pair is 2
       mols = [], // { p: place, v: direction, pair, turn: which way a pair lies }
       balls = deepBalls(T, MOST, 0.13),
-      haze = deepMesh(T, new T.BoxGeometry(1, H, D), 0x9a4a12, [0, H / 2, 0], { transparent: true, depthWrite: false }),
-      plate = deepMesh(T, new T.BoxGeometry(W + 0.3, 0.16, D + 0.3), 0x24408f, [0, -0.09, 0]),
-      slab = deepMesh(T, new T.BoxGeometry(0.14, H, D), 0xd8deea, [0, H / 2, 0]),
-      rod = deepMesh(T, new T.CylinderGeometry(0.1, 0.1, 4, 10), 0xd8deea, [0, H / 2, 0]),
+      haze = simShape(T, new T.BoxGeometry(1, H, D), 0x9a4a12, [0, H / 2, 0], { transparent: true, depthWrite: false }),
+      plate = simShape(T, new T.BoxGeometry(W + 0.3, 0.16, D + 0.3), 0x24408f, [0, -0.09, 0]),
+      slab = simShape(T, new T.BoxGeometry(0.14, H, D), 0xd8deea, [0, H / 2, 0]),
+      rod = simShape(T, new T.CylinderGeometry(0.1, 0.1, 4, 10), 0xd8deea, [0, H / 2, 0]),
       glass = new T.LineSegments(
         new T.EdgesGeometry(new T.BoxGeometry(W, H, D)),
         new T.LineBasicMaterial({ color: 0xa9c0f0, transparent: true, opacity: 0.75 }),
@@ -267,7 +254,7 @@ SIMS["tangled-chains"] = {
       hues = [0x6fb7ff, 0xff9d6b, 0x8fe08a, 0xf08ad0, 0x9a8cff, 0xffd166, 0x5fd6c8, 0xff7a7a],
       tieMat = new T.MeshStandardMaterial({ color: 0xfff06a, emissive: 0x6b5a00, roughness: 0.4 }),
       rods = Array.from({ length: 16 }, () => new T.Mesh(new T.CylinderGeometry(0.09, 0.09, 1, 8), tieMat)),
-      grips = [-1, 1].map((s) => deepMesh(T, new T.BoxGeometry(0.5, 2.5, 2.1), 0x8b93a8, [s * 1.7, 0, 0])),
+      grips = [-1, 1].map((s) => simShape(T, new T.BoxGeometry(0.5, 2.5, 2.1), 0x8b93a8, [s * 1.7, 0, 0])),
       panel = mechText(S, [-4, 3, 0], 0.008, 3, true),
       a = new T.Vector3(),
       b = new T.Vector3();
@@ -369,7 +356,7 @@ SIMS["tangled-chains"] = {
         rods.forEach((rod, k) => {
           const t = ties[k];
           rod.visible = !!t && t.on;
-          if (rod.visible) deepRod(T, rod, a.fromArray(pos, t.i * 3), b.fromArray(pos, t.j * 3));
+          if (rod.visible) simLay(T, rod, a.fromArray(pos, t.i * 3), b.fromArray(pos, t.j * 3));
         });
         grips.forEach((g, k) => (g.position.x = (k ? 1 : -1) * (1.7 + pull / 2)));
         const held = ties.filter((t) => t.on).length,
@@ -441,7 +428,7 @@ SIMS["proton-dam"] = {
       balls = deepBalls(T, DAM_PROTONS, 0.085, { color: 0xff5a4f, emissive: 0x5a0f0a }),
       atps = deepBalls(T, 6, 0.16, { color: 0x6fe27a, emissive: 0x14501c }),
       atpAge = new Float32Array(6).fill(9),
-      spark = deepMesh(T, new T.SphereGeometry(0.11, 12, 8), 0xffe45c, [0, 0, 1.3], { emissive: 0x8a6a00 }),
+      spark = simShape(T, new T.SphereGeometry(0.11, 12, 8), 0xffe45c, [0, 0, 1.3], { emissive: 0x8a6a00 }),
       ring = new T.Group(),
       panel = mechText(S, [-5, 4, 0], 0.008, 3, true);
     let food = 6,
@@ -453,17 +440,17 @@ SIMS["proton-dam"] = {
       sparkAt = 0,
       made = 0;
     scene.add(
-      deepMesh(T, new T.BoxGeometry(8, 0.6, 2.4), 0xd9a441, [0, 0, 0], {
+      simShape(T, new T.BoxGeometry(8, 0.6, 2.4), 0xd9a441, [0, 0, 0], {
         transparent: true,
         opacity: 0.5,
         depthWrite: false,
       }),
     );
-    for (const x of PUMPS) scene.add(deepMesh(T, new T.CapsuleGeometry(0.42, 0.5, 6, 14), 0x9a7be0, [x, 0, 0]));
+    for (const x of PUMPS) scene.add(simShape(T, new T.CapsuleGeometry(0.42, 0.5, 6, 14), 0x9a7be0, [x, 0, 0]));
     for (let k = 0; k < DAM_RING; k++) {
       const an = (k / DAM_RING) * 6.283;
       ring.add(
-        deepMesh(T, new T.BoxGeometry(0.2, 0.7, 0.2), k % 2 ? 0x4fb6c9 : 0x2f7f96, [
+        simShape(T, new T.BoxGeometry(0.2, 0.7, 0.2), k % 2 ? 0x4fb6c9 : 0x2f7f96, [
           Math.cos(an) * 0.42,
           0,
           Math.sin(an) * 0.42,
@@ -472,22 +459,22 @@ SIMS["proton-dam"] = {
     }
     // the stalk turns with the ring; its bent foot shows the turning inside the head, which stays still
     ring.add(
-      deepMesh(T, new T.CylinderGeometry(0.09, 0.09, 1.5, 10), 0xe9eef7, [0, -0.75, 0]),
-      deepMesh(T, new T.BoxGeometry(0.34, 0.14, 0.14), 0xe9eef7, [0.14, -1.5, 0]),
+      simShape(T, new T.CylinderGeometry(0.09, 0.09, 1.5, 10), 0xe9eef7, [0, -0.75, 0]),
+      simShape(T, new T.BoxGeometry(0.34, 0.14, 0.14), 0xe9eef7, [0.14, -1.5, 0]),
     );
     ring.position.x = SYN;
     scene.add(ring, balls.mesh, atps.mesh, spark);
     for (let k = 0; k < 6; k++) {
       const an = (k / 6) * 6.283;
       scene.add(
-        deepMesh(T, new T.SphereGeometry(0.3, 14, 10), k % 2 ? 0xffb14a : 0xe07a2a, [
+        simShape(T, new T.SphereGeometry(0.3, 14, 10), k % 2 ? 0xffb14a : 0xe07a2a, [
           SYN + Math.cos(an) * 0.36,
           -1.35,
           Math.sin(an) * 0.36,
         ]),
       );
     }
-    scene.add(deepMesh(T, new T.BoxGeometry(0.12, 1.9, 0.12), 0x8b93a8, [SYN + 0.78, -0.55, 0])); // the arm that holds the head still
+    scene.add(simShape(T, new T.BoxGeometry(0.12, 1.9, 0.12), 0x8b93a8, [SYN + 0.78, -0.55, 0])); // the arm that holds the head still
     for (const p of protons) p.p = [(dice() - 0.5) * 7.4, p.side * (0.6 + dice() * 1.5), (dice() - 0.5) * 2];
     S.label("Crowded side", [1.2, 2.7, 0], 0.6);
     S.label("Proton pumps", [-1.7, -0.95, 1.2], 0.6);
@@ -604,13 +591,13 @@ SIMS["inside-a-laser"] = {
       atoms = deepBalls(T, N, 0.17),
       light = [], // { p: place, v: velocity, kind: "in" (between the mirrors), "out" (the beam), "side" (lost through the wall) }
       dots = deepBalls(T, LASER_LIGHT + 80, 0.1, { color: 0xff4a3d, emissive: 0xff2a1a, emissiveIntensity: 1.5 }),
-      lamp = deepMesh(T, new T.CylinderGeometry(0.16, 0.16, 7, 12), 0xffffff, [0, 1.75, 0], { emissive: 0xfff2c0 }),
+      lamp = simShape(T, new T.CylinderGeometry(0.16, 0.16, 7, 12), 0xffffff, [0, 1.75, 0], { emissive: 0xfff2c0 }),
       panel = mechText(S, [-5, 4, 0], 0.008, 3, true);
     let pump = 6,
       three = true,
       leak = 0.1;
     lamp.rotation.z = Math.PI / 2;
-    const tube = deepMesh(T, new T.CylinderGeometry(0.95, 0.95, 8, 24, 1, true), 0xbcd2ff, [0, 0, 0], {
+    const tube = simShape(T, new T.CylinderGeometry(0.95, 0.95, 8, 24, 1, true), 0xbcd2ff, [0, 0, 0], {
       transparent: true,
       opacity: 0.13,
       depthWrite: false,
@@ -618,7 +605,7 @@ SIMS["inside-a-laser"] = {
     });
     tube.rotation.z = Math.PI / 2;
     const mirrors = [-1, 1].map((s) => {
-      const m = deepMesh(T, new T.CylinderGeometry(1, 1, 0.1, 28), 0xdfe6f2, [s * 4.05, 0, 0], {
+      const m = simShape(T, new T.CylinderGeometry(1, 1, 0.1, 28), 0xdfe6f2, [s * 4.05, 0, 0], {
         metalness: 0.6,
         roughness: 0.25,
         transparent: s > 0,
@@ -772,8 +759,8 @@ SIMS["tunnel-wall"] = {
         geo,
         new T.MeshStandardMaterial({ color: 0x4fd6c4, emissive: 0x0d4a44, roughness: 0.5, side: T.DoubleSide }),
       ),
-      wall = deepMesh(T, new T.BoxGeometry(1, 1, 1.5), 0xc9a36b, [0, 0, 0], { transparent: true, opacity: 0.7 }),
-      level = deepMesh(T, new T.BoxGeometry(3, 0.05, 0.08), 0xffe45c, [0, 1.1, 0.78], { emissive: 0x7a6800 }),
+      wall = simShape(T, new T.BoxGeometry(1, 1, 1.5), 0xc9a36b, [0, 0, 0], { transparent: true, opacity: 0.7 }),
+      level = simShape(T, new T.BoxGeometry(3, 0.05, 0.08), 0xffe45c, [0, 1.1, 0.78], { emissive: 0x7a6800 }),
       found = [], // where electrons were found: [x, z]
       dots = deepBalls(T, 240, 0.07),
       panel = mechText(S, [-5, 4, 0], 0.008, 2, true),
@@ -871,7 +858,7 @@ SIMS["tunnel-wall"] = {
       };
     let playing = false,
       ready = false;
-    scene.add(hill, wall, level, dots.mesh, deepMesh(T, new T.BoxGeometry(9.4, 0.1, 2.2), 0x1b2238, [0, -0.06, 0.2]));
+    scene.add(hill, wall, level, dots.mesh, simShape(T, new T.BoxGeometry(9.4, 0.1, 2.2), 0x1b2238, [0, -0.06, 0.2]));
     S.label("Electron's energy", [-2.6, 1.4, 0.78], 0.55);
     camera.position.set(0, 3, 8.9);
     S.orbit.target.set(0, 0.8, 0);
@@ -926,7 +913,7 @@ SIMS["three-jets"] = {
   title: "Three jets from a tank",
   run(S) {
     const { T, scene, camera } = S,
-      water = deepMesh(T, new T.BoxGeometry(1, 1, 1.6), 0x3d8bff, [0, 0, 0], {
+      water = simShape(T, new T.BoxGeometry(1, 1, 1.6), 0x3d8bff, [0, 0, 0], {
         transparent: true,
         opacity: 0.55,
         depthWrite: false,
@@ -938,7 +925,7 @@ SIMS["three-jets"] = {
       jetMat = new T.MeshStandardMaterial({ color: 0x6fb2ff, roughness: 0.3, transparent: true, opacity: 0.85 }),
       jets = JET_HOLES.map(() => new T.Mesh(new T.BufferGeometry(), jetMat)),
       pools = JET_HOLES.map(() => {
-        const m = deepMesh(T, new T.CircleGeometry(0.32, 20), 0x6fb2ff, [0, 0.02, 0]);
+        const m = simShape(T, new T.CircleGeometry(0.32, 20), 0x6fb2ff, [0, 0.02, 0]);
         m.rotation.x = -Math.PI / 2;
         return m;
       }),
@@ -976,11 +963,11 @@ SIMS["three-jets"] = {
       drops.mesh,
       arrows,
       board,
-      deepMesh(T, new T.BoxGeometry(13.5, 0.2, 4), 0x2a3350, [2.6, -0.1, 0]),
-      deepMesh(T, new T.BoxGeometry(3.4, 0.2, 2), 0x9a6b3f, [-1.55, 3.9, 0]),
+      simShape(T, new T.BoxGeometry(13.5, 0.2, 4), 0x2a3350, [2.6, -0.1, 0]),
+      simShape(T, new T.BoxGeometry(3.4, 0.2, 2), 0x9a6b3f, [-1.55, 3.9, 0]),
     );
     for (const x of [-3.05, -0.05])
-      for (const z of [-0.8, 0.8]) scene.add(deepMesh(T, new T.BoxGeometry(0.2, 3.8, 0.2), 0x9a6b3f, [x, 1.9, z]));
+      for (const z of [-0.8, 0.8]) scene.add(simShape(T, new T.BoxGeometry(0.2, 3.8, 0.2), 0x9a6b3f, [x, 1.9, z]));
     S.label("Stool", [-1.55, 2.6, 1], 0.9);
     camera.position.set(2.9, 5, 15.5);
     S.orbit.target.set(2.9, 3.6, 0);
@@ -1075,7 +1062,7 @@ SIMS["charge-spiral"] = {
     const { T, scene, camera } = S,
       lineMat = new T.MeshBasicMaterial({ color: 0x7fb4ff, transparent: true, opacity: 0.6 }),
       path = new T.Mesh(new T.BufferGeometry(), new T.MeshStandardMaterial({ color: 0xffe45c, emissive: 0x6b5a00 })),
-      charge = deepMesh(T, new T.SphereGeometry(0.2, 18, 12), 0xff5a4f, [0, 0, 0], { emissive: 0x400808 }),
+      charge = simShape(T, new T.SphereGeometry(0.2, 18, 12), 0xff5a4f, [0, 0, 0], { emissive: 0x400808 }),
       name = S.label("+ charge", [-3.6, 2.2, 0], 0.5),
       panel = mechText(S, [-5, 4, 0], 0.008, 2, true);
     let field = 2,
@@ -1173,7 +1160,7 @@ SIMS["knock-out-plate"] = {
       electrons = [], // freed: { p, v, age }
       light = deepBalls(T, 60, 0.1),
       freed = deepBalls(T, 60, 0.06, { color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 0.8 }),
-      bulb = deepMesh(T, new T.SphereGeometry(0.42, 18, 12), 0xffffff, [-4, 0.4, 0]),
+      bulb = simShape(T, new T.SphereGeometry(0.42, 18, 12), 0xffffff, [-4, 0.4, 0]),
       panel = mechText(S, [-5, 4, 0], 0.008, 3, true);
     let nm = 450,
       rate = 12,
@@ -1181,7 +1168,7 @@ SIMS["knock-out-plate"] = {
       sent = 0,
       out = 0,
       numbers = false;
-    const shade = deepMesh(T, new T.ConeGeometry(0.7, 0.9, 20, 1, true), 0x59627a, [-4.25, 0.4, 0], {
+    const shade = simShape(T, new T.ConeGeometry(0.7, 0.9, 20, 1, true), 0x59627a, [-4.25, 0.4, 0], {
       side: T.DoubleSide,
     });
     shade.rotation.z = -Math.PI / 2;
@@ -1190,8 +1177,8 @@ SIMS["knock-out-plate"] = {
       freed.mesh,
       bulb,
       shade,
-      deepMesh(T, new T.BoxGeometry(0.3, 3.2, 3.2), 0xd9c88a, [2.65, 0.4, 0], { metalness: 0.5, roughness: 0.35 }),
-      deepMesh(T, new T.BoxGeometry(9, 0.15, 4), 0x1b2238, [-0.5, -1.4, 0]),
+      simShape(T, new T.BoxGeometry(0.3, 3.2, 3.2), 0xd9c88a, [2.65, 0.4, 0], { metalness: 0.5, roughness: 0.35 }),
+      simShape(T, new T.BoxGeometry(9, 0.15, 4), 0x1b2238, [-0.5, -1.4, 0]),
     );
     S.label("Lamp", [-4, 1.35, 0], 0.6);
     S.label("Caesium plate", [2.65, 2.4, 0], 0.6);
@@ -1302,7 +1289,7 @@ SIMS["curved-track"] = {
       crosses = new T.Group(), // the field points away from you, into the picture
       points = new T.Group(), // the field points towards you
       track = new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: 0xffffff })),
-      head = deepMesh(T, new T.SphereGeometry(0.16, 16, 12), 0xff5a4f, [0, 0, 0.2], { emissive: 0x401010 }),
+      head = simShape(T, new T.SphereGeometry(0.16, 16, 12), 0xff5a4f, [0, 0, 0.2], { emissive: 0x401010 }),
       fieldName = S.label("", [0, -3.5, 0], 0.6),
       name = S.label("", [0, 3.45, 0], 0.65);
     let charge = 1,
@@ -1310,12 +1297,12 @@ SIMS["curved-track"] = {
       speed = 3,
       path = [],
       at = 0;
-    const floor = deepMesh(T, new T.CylinderGeometry(3, 3, 0.2, 48), 0x10182c, [0, 0, -0.15]);
+    const floor = simShape(T, new T.CylinderGeometry(3, 3, 0.2, 48), 0x10182c, [0, 0, -0.15]);
     floor.rotation.x = Math.PI / 2; // the round floor of the chamber faces you
     scene.add(
       floor,
-      deepMesh(T, new T.TorusGeometry(3, 0.09, 10, 64), 0x8b93a8, [0, 0, 0]),
-      deepMesh(T, new T.BoxGeometry(5.6, 0.2, 0.3), 0x9aa3b5, [0, 0, 0.05], { metalness: 0.4 }),
+      simShape(T, new T.TorusGeometry(3, 0.09, 10, 64), 0x8b93a8, [0, 0, 0]),
+      simShape(T, new T.BoxGeometry(5.6, 0.2, 0.3), 0x9aa3b5, [0, 0, 0.05], { metalness: 0.4 }),
       crosses,
       points,
       track,
@@ -1476,7 +1463,7 @@ SIMS["balance-atoms"] = {
             " (Grey is carbon, white is hydrogen, red is oxygen. Real atoms have no colour, and the shapes are simplified.)",
         );
       };
-    scene.add(balls.mesh, deepMesh(T, new T.BoxGeometry(9.6, 0.12, 2), 0x1b2238, [0, -0.06, 0]));
+    scene.add(balls.mesh, simShape(T, new T.BoxGeometry(9.6, 0.12, 2), 0x1b2238, [0, -0.06, 0]));
     BALANCE_PARTS.forEach((part) => S.label(part.name, [part.x, -0.55, 0.6], 0.5));
     S.label("+", [-2.65, 0.5, 0], 0.7);
     S.label("→", [0, 0.5, 0], 1);

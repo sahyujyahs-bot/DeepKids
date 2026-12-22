@@ -1,6 +1,6 @@
 /* 3D scenes about bones, teeth, how a body is built, organs, animals, microbes and parasites (list: app/content/3d_sims/batch01.md,
    batch02.md, batch07.md). Engine and the way a scene is written: 12-sim-engine.js. Helpers from 12-sims-life.js (lifeMat, lifeMesh)
-   and 12-sims-body.js (bodyRandom, bodyTube) are used. Every body is drawn facing the child, so its left side is on the right. */
+   and 12-sims-body.js (simRandom, bodyTube) are used. Every body is drawn facing the child, so its left side is on the right. */
 
 // a flat piece cut from a ring (or a pie when r0 is 0) between two angles, then pushed up the y line for `len`.
 // The angles are measured so that the front (towards the child) is at -90°; a full circle (a0 = a1 - 2π) has no cut.
@@ -33,7 +33,7 @@ SIMS["bone-inside"] = {
   title: "Inside a bone",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(7),
+      rnd = simRandom(7),
       N = 8, // pieces the shaft is drawn in, so that it can bend
       L = 0.55,
       R = 0.5, // the shaft's outside radius
@@ -1233,7 +1233,7 @@ SIMS["odds-gates"] = {
       ROWS = [2.1, 0.7, -0.7, -2.1], // the height of each gate
       BIN = -3.4,
       MAX = 20000,
-      rnd = bodyRandom(11),
+      rnd = simRandom(11),
       // every egg's place at each gate, drawn once, so the same eggs fall the same way every time
       spots = Array.from({ length: MAX }, () => ({
         x: [0, 1, 2, 3, 4].map(() => (rnd() - 0.5) * W),
@@ -1587,7 +1587,7 @@ SIMS["sugar-acid-day"] = {
       pit = lifeMesh(T, new T.SphereGeometry(0.3, 16, 12), lifeMat(T, 0x4a3a2a), [0, 1.2, 0.78], [1, 1, 0.4]),
       bugs = new T.InstancedMesh(new T.SphereGeometry(0.045, 8, 6), lifeMat(T, 0xffffff), 90),
       tooth = new T.Group(),
-      rnd = bodyRandom(21),
+      rnd = simRandom(21),
       chart = document.createElement("canvas"),
       g = chart.getContext("2d"),
       tex = new T.CanvasTexture(chart),

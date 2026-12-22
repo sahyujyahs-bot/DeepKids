@@ -26,21 +26,11 @@ const SPACE_SHELL = [
   [0.82, "rgba(255,255,255,.8)"],
   [1, "rgba(255,255,255,0)"],
 ];
-const spaceSkin = (T, stops) => {
-  const c = document.createElement("canvas"),
-    g = c.getContext("2d");
-  c.width = c.height = 64;
-  const fade = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-  for (const [at, colour] of stops) fade.addColorStop(at, colour);
-  g.fillStyle = fade;
-  g.fillRect(0, 0, 64, 64);
-  return new T.CanvasTexture(c);
-};
 // a soft glow that always faces the child
 const spaceGlow = (T, color, size, stops = SPACE_SOFT) => {
   const sp = new T.Sprite(
     new T.SpriteMaterial({
-      map: spaceSkin(T, stops),
+      map: simFade(T, stops),
       color,
       blending: T.AdditiveBlending,
       depthWrite: false,
@@ -58,7 +48,7 @@ const spaceDots = (T, pos, size, color, col) => {
   return new T.Points(
     geo,
     new T.PointsMaterial({
-      map: spaceSkin(T, SPACE_SOFT),
+      map: simFade(T, SPACE_SOFT),
       size,
       color,
       vertexColors: !!col,

@@ -398,23 +398,78 @@ const upcomingKeys = () =>
           .slice(0, 12)
           .map((u) => u.k),
       );
-function boardWorkItems(all) {
-  const out = [],
-    W = weekSt(),
-    refK = (r) => {
-      const x = r.slice(r.indexOf(":") + 1);
-      return x.slice(0, x.lastIndexOf("|"));
-    };
-  const seenK = new Set([
+// the book lessons whose work can be on the list: anything begun, queued or quizzed, and with `all` what is coming up
+function boardWorkKeys(all) {
+  const refK = (r) => {
+    const x = r.slice(r.indexOf(":") + 1);
+    return x.slice(0, x.lastIndexOf("|"));
+  };
+  return new Set([
     ...S.log.map((l) => l.key),
     ...Object.keys(S.progress || {}).filter(
       (k) => (S.progress[k].sessions || 0) > 0 || rank[S.progress[k].status] >= 2,
     ),
-    ...Object.keys(W).map((k) => k.slice(0, k.lastIndexOf("|"))),
+    ...Object.keys(weekSt()).map((k) => k.slice(0, k.lastIndexOf("|"))),
     ...Object.values(workQueue()).flat().map(refK),
     ...Object.keys(S.quiz || {}).map((k) => k.slice(0, k.lastIndexOf("|"))),
     ...(all ? upcomingKeys() : []),
   ]);
+}
+// a book chapter's worksheets, experiments, activities and part quizzes, each handed to add
+function chapterWork(u, add) {
+  const P = u.c?.p;
+  if (!P) return;
+  const real = done(u.k),
+    dn = rank[statusOf(u.k)] >= 2 ? P.days.length : real,
+    from = (d) => (d <= real ? `From Part ${d}, which you've done` : "From a chapter marked done"),
+    when = (d) => (d <= dn ? from(d) : `Comes up in Part ${d}`);
+  (P.worksheets || []).forEach((w) => {
+    const k2 = u.k + "#" + w.id;
+    add("ws", u, w.id, w.title, {
+      day: w.day || 99,
+      dn,
+      open: `data-act="ws" data-k="${u.k}" data-w="${esc(w.id)}"`,
+      sub: (st) => {
+        const c = wsCount(k2, w.sections);
+        return st === "going" ? `${c.ans} of ${c.tot} answered` : when(w.day || 99);
+      },
+    });
+  });
+  [...(P.experiments || []), ...(P.activities || [])].forEach((e) => {
+    const R = refParts(u, e.id),
+      a = R[0] || 99,
+      z = R[R.length - 1] || 99,
+      w0 = weekSt()[u.k + "|" + e.id];
+    add(wType(u, e.id), u, e.id, e.title, {
+      day: a,
+      dn,
+      open: `data-act="chapter" data-k="${u.k}" data-t="lab" data-id="${esc(e.id)}"`,
+      sub: (st) =>
+        st === "going"
+          ? w0?.st === "started"
+            ? `Started ${fmt(w0.started)}`
+            : dn >= z
+              ? "All its parts are done · mark it finished"
+              : `Parts ${a}–${z} · next check-in Part ${R.find((r) => r > dn)}`
+          : when(a),
+    });
+  });
+  for (let n = 1; n <= P.days.length; n++) {
+    const Q = quizQ(u, n);
+    if (!Q.length) continue;
+    add("qz", u, "q" + n, `Quiz · Part ${n}`, {
+      day: n,
+      dn,
+      open: `data-act="qzs" data-k="${u.k}" data-n="${n}"`,
+      sub: (st) => {
+        const a = Object.keys(S.quiz?.[u.k + "|" + n] || {}).length;
+        return st === "going" ? `${a} of ${Q.length} asked` : when(n) + ` · ${Q.length} questions`;
+      },
+    });
+  }
+}
+function boardWorkItems(all) {
+  const out = [];
   const add = (ty, u, id, title, o) => {
     const st = itemState(ty, u, id);
     if (st === "done" || st === "skip") return;
@@ -437,62 +492,16 @@ function boardWorkItems(all) {
       go: st === "going" ? "Continue" : "Start",
     });
   };
-  [...seenK]
+  [...boardWorkKeys(all)]
     .map(unitByK)
     .filter(Boolean)
-    .forEach((u) => {
-      const P = u.c?.p;
-      if (!P) return;
-      const real = done(u.k),
-        dn = rank[statusOf(u.k)] >= 2 ? P.days.length : real,
-        from = (d) => (d <= real ? `From Part ${d}, which you've done` : "From a chapter marked done"),
-        when = (d) => (d <= dn ? from(d) : `Comes up in Part ${d}`);
-      (P.worksheets || []).forEach((w) => {
-        const k2 = u.k + "#" + w.id;
-        add("ws", u, w.id, w.title, {
-          day: w.day || 99,
-          dn,
-          open: `data-act="ws" data-k="${u.k}" data-w="${esc(w.id)}"`,
-          sub: (st) => {
-            const c = wsCount(k2, w.sections);
-            return st === "going" ? `${c.ans} of ${c.tot} answered` : when(w.day || 99);
-          },
-        });
-      });
-      [...(P.experiments || []), ...(P.activities || [])].forEach((e) => {
-        const R = refParts(u, e.id),
-          a = R[0] || 99,
-          z = R[R.length - 1] || 99,
-          w0 = W[u.k + "|" + e.id];
-        add(wType(u, e.id), u, e.id, e.title, {
-          day: a,
-          dn,
-          open: `data-act="chapter" data-k="${u.k}" data-t="lab" data-id="${esc(e.id)}"`,
-          sub: (st) =>
-            st === "going"
-              ? w0?.st === "started"
-                ? `Started ${fmt(w0.started)}`
-                : dn >= z
-                  ? "All its parts are done · mark it finished"
-                  : `Parts ${a}–${z} · next check-in Part ${R.find((r) => r > dn)}`
-              : when(a),
-        });
-      });
-      for (let n = 1; n <= P.days.length; n++) {
-        const Q = quizQ(u, n);
-        if (!Q.length) continue;
-        add("qz", u, "q" + n, `Quiz · Part ${n}`, {
-          day: n,
-          dn,
-          open: `data-act="qzs" data-k="${u.k}" data-n="${n}"`,
-          sub: (st) => {
-            const a = Object.keys(S.quiz?.[u.k + "|" + n] || {}).length;
-            return st === "going" ? `${a} of ${Q.length} asked` : when(n) + ` · ${Q.length} questions`;
-          },
-        });
-      }
-    });
-  Object.entries(W).forEach(([key, w]) => {
+    .forEach((u) => chapterWork(u, add));
+  addedWork(out);
+  return out;
+}
+// what the family started or queued by hand and is not in the list yet
+function addedWork(out) {
+  Object.entries(weekSt()).forEach(([key, w]) => {
     const q = !!(w.q || w.st === "planned");
     if (!(w.st === "started" || q) || ["done", "skip"].includes(w.st)) return;
     const j = key.lastIndexOf("|"),
@@ -522,7 +531,6 @@ function boardWorkItems(all) {
       go: "Open",
     });
   });
-  return out;
 }
 // On the DeepKids and Unschooling tracks the projects, experiments, activities and worksheets are DeepKids' own (parts of
 // its units); a board's own come only on that board's track.

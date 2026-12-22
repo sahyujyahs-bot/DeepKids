@@ -1,17 +1,9 @@
 /* 3D scenes about plants and seeds (list: app/content/3d_sims/MASTER.md, batch 8). Engine and the way a scene is written: 12-sim-engine.js.
-   Shared here: plantFlower (a flower built from a few settings, in named parts), plantTube (a thin curved pipe: stems, roots, tubes). */
+   Shared here: plantFlower (a flower built from a few settings, in named parts). */
 
 const PLANT_GREEN = 0x4c9a3a;
 const PLANT_ROOT = 0xe7d3a8;
 
-// a thin curved pipe through points [[x, y, z], …]
-const plantTube = (T, pts, r, mat, seg = 24) =>
-  new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map((p) => new T.Vector3(...p))), seg, r, 8), mat);
-// swap the pipe of a mesh for another path (the old shape is thrown away)
-const plantRetube = (T, mesh, pts, r, seg = 24) => {
-  mesh.geometry.dispose();
-  mesh.geometry = new T.TubeGeometry(new T.CatmullRomCurve3(pts.map((p) => new T.Vector3(...p))), seg, r, 8);
-};
 const plantNoPick = (obj, on) => obj.traverse((m) => m.isMesh && (m.userData.nopick = on));
 
 // A flower from a few settings. Its middle is at the origin and it opens upward (y). Parts, each its own group so a viewer
@@ -163,7 +155,7 @@ SIMS["whole-plant"] = {
         len = 1.15 - i * 0.1,
         g = new T.Group();
       g.add(
-        plantTube(
+        simTube(
           T,
           [
             [0, y, 0],
@@ -181,7 +173,7 @@ SIMS["whole-plant"] = {
     });
     leaves.add(lifeMesh(T, sphere, leafMat, [0, 3.62, 0], [0.12, 0.3, 0.05]));
     // roots: a thick main root going down, side roots all round, and finer ones from those
-    const rootPipe = (pts, r) => roots.add(plantTube(T, pts, r, rootMat, 16));
+    const rootPipe = (pts, r) => roots.add(simTube(T, pts, r, rootMat, 16));
     rootPipe(
       [
         [0, 0, 0],
@@ -215,7 +207,7 @@ SIMS["whole-plant"] = {
       );
     }
     // flower and fruit hang on thin side stalks
-    const flowerStalk = plantTube(
+    const flowerStalk = simTube(
       T,
       [
         [0, 2.45, 0],
@@ -229,7 +221,7 @@ SIMS["whole-plant"] = {
     flower.group.scale.setScalar(0.32);
     flower.group.position.set(-0.6, 2.93, 0.05);
     flower.group.rotation.z = 0.1;
-    const fruitStalk = plantTube(
+    const fruitStalk = simTube(
       T,
       [
         [0, 2.0, 0],
@@ -540,7 +532,7 @@ SIMS["pollination-journey"] = {
     B.cut(true);
     for (const x of [-1.9, 1.9])
       scene.add(
-        plantTube(
+        simTube(
           T,
           [
             [x, 0, 0],
@@ -604,7 +596,7 @@ SIMS["pollination-journey"] = {
       ],
       SEG = 60,
       tubeMat = new T.MeshStandardMaterial({ color: 0xfff08a, emissive: 0xffd23c, emissiveIntensity: 0.6 }),
-      tube = plantTube(T, pathPts, 0.03, tubeMat, SEG),
+      tube = simTube(T, pathPts, 0.03, tubeMat, SEG),
       tubeIdx = tube.geometry.index.count;
     scene.add(tube);
     // where the bee is, over time (time 0 to 100): arrive, collect, fly across, touch the stigma, leave
@@ -738,7 +730,7 @@ SIMS["seed-wakes-up"] = {
         return pivot;
       }),
       first = lifeMesh(T, sphere, leafMat, [0, 0.14, 0], [0.08, 0.14, 0.04]),
-      root = plantTube(
+      root = simTube(
         T,
         [
           [0, -0.2, 0],
@@ -748,7 +740,7 @@ SIMS["seed-wakes-up"] = {
         rootMat,
         20,
       ),
-      shoot = plantTube(
+      shoot = simTube(
         T,
         [
           [0, 0, 0],
@@ -759,7 +751,7 @@ SIMS["seed-wakes-up"] = {
         20,
       ),
       rootlets = [0, 1, 2, 3].map(() =>
-        plantTube(
+        simTube(
           T,
           [
             [0, 0, 0],
@@ -773,16 +765,18 @@ SIMS["seed-wakes-up"] = {
       rootlet = (r, side, f) => {
         // a side root: starts partway down the main root and heads out and down
         const [mx, my] = rootPoint(f);
-        plantRetube(
-          T,
+        simReshape(
           r,
-          [
-            [mx, my, 0],
-            [mx + side * 0.25 * r.userData.len, my - 0.06, 0],
-            [mx + side * 0.5 * r.userData.len, my - 0.3 * r.userData.len, 0],
-          ],
-          0.022,
-          10,
+          simPipe(
+            T,
+            [
+              [mx, my, 0],
+              [mx + side * 0.25 * r.userData.len, my - 0.06, 0],
+              [mx + side * 0.5 * r.userData.len, my - 0.3 * r.userData.len, 0],
+            ],
+            0.022,
+            10,
+          ),
         );
       };
     scene.add(soil, flood);
@@ -884,12 +878,14 @@ SIMS["seed-wakes-up"] = {
         root.visible = p > 0.03;
         if (root.visible) {
           const L = rootLen(p);
-          plantRetube(
-            T,
+          simReshape(
             root,
-            [0, 0.25, 0.5, 0.75, 1].map((f) => [...rootPoint(f * (L / 1.3)), 0]),
-            0.05,
-            20,
+            simPipe(
+              T,
+              [0, 0.25, 0.5, 0.75, 1].map((f) => [...rootPoint(f * (L / 1.3)), 0]),
+              0.05,
+              20,
+            ),
           );
         }
         rootlets.forEach((r, i) => {
@@ -905,7 +901,7 @@ SIMS["seed-wakes-up"] = {
         if (shoot.visible) {
           const bow = 0.32 * (1 - straight),
             pts = [0, 0.25, 0.5, 0.75, 1].map((s) => [bow * Math.sin(s * Math.PI), -0.05 + (h + 0.05) * s, 0]);
-          plantRetube(T, shoot, pts, 0.045, 20);
+          simReshape(shoot, simPipe(T, pts, 0.045, 20));
           shootMat.color.setHex(straight > 0.5 ? 0x6bb04a : 0x9fcf70);
         }
         // names

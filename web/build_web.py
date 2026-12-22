@@ -49,6 +49,9 @@ build = app_hash + data_hash[:4] + plat_hash
 
 os.makedirs(os.path.join(PUB, 'icons'), exist_ok=True)
 open(os.path.join(PUB, 'app.js'), 'w').write(script)
+SCENES = open(os.path.join(ROOT, 'app/build/scenes.js')).read()  # the 3D scenes, fetched when one is first opened
+scenes_hash = hashlib.sha256(SCENES.encode()).hexdigest()[:10]
+open(os.path.join(PUB, 'scenes.js'), 'w').write(SCENES)
 # The site host refuses any file over 25 MB and the content is now about that size, so the lesson list (`items`, the bulk)
 # goes in parts of about 6 MB (data-items-<n>.json) and data.json keeps the rest; platform.js joins them back
 for f in os.listdir(PUB):
@@ -149,7 +152,7 @@ index = f'''<!doctype html>
 <div id="dkLoading"><div class="dkwait"><i></i><p>DeepKids Gurukul is opening…</p></div></div>
 {LANDING}
 {body}
-<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)}</script>
+<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)};window.DK_SCENES="/scenes.js?v={scenes_hash}"</script>
 <script src="/config.js?v={build}"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
 <script src="/platform.js?v={build}"></script>
@@ -199,7 +202,7 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(self), microphone=(self), geolocation=()
   X-Frame-Options: DENY
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.razorpay.com https://accounts.google.com https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://wtvsnnlpksicwhcrmkkd.supabase.co wss://wtvsnnlpksicwhcrmkkd.supabase.co https://api.razorpay.com https://lumberjack.razorpay.com https://accounts.google.com https://cdn.jsdelivr.net https://openlibrary.org https://formsubmit.co https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://sketchfab.com https://api.razorpay.com https://checkout.razorpay.com https://accounts.google.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.razorpay.com https://accounts.google.com https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://wtvsnnlpksicwhcrmkkd.supabase.co wss://wtvsnnlpksicwhcrmkkd.supabase.co https://api.razorpay.com https://lumberjack.razorpay.com https://accounts.google.com https://cdn.jsdelivr.net https://openlibrary.org https://formsubmit.co https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://sketchfab.com https://api.razorpay.com https://checkout.razorpay.com https://accounts.google.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'
 
 /show/*
   X-Robots-Tag: noindex, nofollow
@@ -216,9 +219,13 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: no-cache
 /media/ui/*
   Cache-Control: public, max-age=86400
+/media/fonts/*
+  Cache-Control: public, max-age=31536000
 /welcome.json
   Cache-Control: public, max-age=3600
 /app.js
+  Cache-Control: public, max-age=31536000, immutable
+/scenes.js
   Cache-Control: public, max-age=31536000, immutable
 /data*.json
   Cache-Control: public, max-age=31536000, immutable

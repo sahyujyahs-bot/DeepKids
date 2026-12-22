@@ -1,6 +1,6 @@
 /* 3D scenes about switches, making a circuit, short circuits and storing charge (list: app/content/3d_sims/batch03.md:
    electricity.switches, electricity.circuits, electricity.storing-charge). They use the circuit builder of
-   12-sims-electric.js (circuitSolve, circuitDraw, circuitTable, circuitPanel). Engine: 12-sim-engine.js. */
+   12-sims-electric.js (circuitSolve, circuitDraw, circuitTable). Engine: 12-sim-engine.js. */
 
 const SWITCH_DOTS = "The dots are charge on the move, drawn far too big and far too fast.";
 const SWITCH_MAINS = "Never play with wall sockets: only an electrician works on house wiring.";
@@ -448,7 +448,7 @@ const CIRCUIT_FAULTS = [
 SIMS["circuit-faults"] = {
   title: "Why does the bulb not light?",
   run(S) {
-    const board = circuitPanel(S, [-2.3, 4.6, -2.3], [400, 230], 0.0115);
+    const board = simPicture(S, [-2.3, 4.6, -2.3], [400, 230], 0.0115, true, true);
     let bench = null,
       fault = 0;
     switchBench(S, 5.6, 4.6, [0, 6.6, 6], 2.5);
@@ -564,7 +564,7 @@ const switchHeat = (S, [x, y, z]) => {
   const { T } = S,
     sp = new T.Sprite(
       new T.SpriteMaterial({
-        map: circuitSkin(T, 64, 64, (c) => {
+        map: simSkin(T, 64, 64, (c) => {
           const fade = c.createRadialGradient(32, 32, 2, 32, 32, 32);
           fade.addColorStop(0, "rgba(255,120,30,1)");
           fade.addColorStop(1, "rgba(255,60,0,0)");
@@ -783,7 +783,7 @@ SIMS["capacitor-flash"] = {
         ],
       },
       parts = [],
-      board = circuitPanel(S, [-1.8, 3.0, -2.2], [500, 250], 0.0072),
+      board = simPicture(S, [-1.8, 3.0, -2.2], [500, 250], 0.0072, true, true),
       plates = new T.Group(),
       steel = lifeMat(T, 0xc9ced6, 1, { metalness: 0.5, roughness: 0.3 }),
       slab = lifeMat(T, 0xbfe3ff, 0.35, { depthWrite: false }),
@@ -796,7 +796,7 @@ SIMS["capacitor-flash"] = {
             size: 0.22,
             transparent: true,
             depthTest: false,
-            map: circuitSkin(T, 48, 48, (c) => {
+            map: simSkin(T, 48, 48, (c) => {
               c.fillStyle = k ? "#e0463c" : "#3d7be0";
               c.beginPath();
               c.arc(24, 24, 22, 0, 7);
@@ -909,7 +909,7 @@ SIMS["capacitor-flash"] = {
         pad(y0),
         pad(y1),
         lifeMesh(T, new T.BoxGeometry(side * 2 - 0.1, gap, side * 2 - 0.1), slab, [0, y0 + gap / 2 + 0.03, 0]),
-        circuitRod(
+        simTube(
           T,
           [
             [0, 0.09, -1.9],
@@ -919,7 +919,7 @@ SIMS["capacitor-flash"] = {
           0.05,
           rodMat,
         ),
-        circuitRod(
+        simTube(
           T,
           [
             [0, 0.09, 1.95],

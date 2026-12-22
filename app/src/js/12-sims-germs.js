@@ -1,7 +1,5 @@
 /* 3D scenes about viruses and about cyclones (list: app/content/3d_sims/MASTER.md, batches 7 and 10). Engine and the way a scene is written: 12-sim-engine.js
    Viruses are never "it" in the words on screen: "they", "who", or their name. */
-const germRamp = (p, a, b) => Math.max(0, Math.min(1, (p - a) / (b - a)));
-const germMix = (a, b, k) => a + (b - a) * k;
 // the 12 corners of an icosahedron (a virus coat has its spikes there), and n evenly spread points on a ball
 const GERM_DIRS = (() => {
   const phi = (1 + Math.sqrt(5)) / 2,
@@ -350,7 +348,7 @@ SIMS["virus-takeover"] = {
     const labRec = S.label("Receptors", [3.0, -1.2, 0], 0.5),
       labVir = S.label("Virus", [4.7, 2.3, 0], 0.5),
       labRibo = S.label("Cell's tools", [-0.6, -1.5, 0], 0.45);
-    const lerpPath = (a, b, k) => a.map((x, i) => germMix(x, b[i], k));
+    const lerpPath = (a, b, k) => a.map((x, i) => simMix(x, b[i], k));
     const apply = (t) => {
       const wob = S.calm ? 0 : Math.sin(t * 1.7) * 0.05;
       // where the virus is
@@ -363,25 +361,25 @@ SIMS["virus-takeover"] = {
               ? lerpPath(path[1], path[2], p - 1)
               : lerpPath(path[2], path[3], Math.min(1, p - 2));
       } else {
-        at = p < 1 ? lerpPath(path[0], path[1], p) : lerpPath(path[1], [4.6, 2.3, 0], germRamp(p, 1, 2));
+        at = p < 1 ? lerpPath(path[0], path[1], p) : lerpPath(path[1], [4.6, 2.3, 0], simSpan(p, 1, 2));
       }
       v.g.position.set(at[0], at[1] + wob, at[2]);
       v.g.rotation.y = p * 1.3;
-      const open = fit ? germRamp(p, 2.5, 3.3) : 0;
+      const open = fit ? simSpan(p, 2.5, 3.3) : 0;
       v.coat.opacity = 0.55 * (1 - open);
       v.spike.opacity = 1 - open;
       v.g.visible = open < 1;
       strand.visible = fit && p >= 2.5;
       strand.position.set(path[3][0], path[3][1], path[3][2]);
-      strand.scale.setScalar(1 + 0.6 * germRamp(p, 2.8, 3.6));
+      strand.scale.setScalar(1 + 0.6 * simSpan(p, 2.8, 3.6));
       v.g.children[2].visible = open < 0.5;
       // the cell's tools read the strand; new parts are built and then click together
       ribo.forEach((m, i) => {
         m.material = fit && p >= 3.6 && p < 6 && i % 2 === 0 ? glowM : dimM;
       });
-      const build = germRamp(p, 3.7, 4.5) * (1 - germRamp(p, 4.8, 5.3)),
-        made = germRamp(p, 4.8, 5.3),
-        leave = germRamp(p, 5.4, 6);
+      const build = simSpan(p, 3.7, 4.5) * (1 - simSpan(p, 4.8, 5.3)),
+        made = simSpan(p, 4.8, 5.3),
+        leave = simSpan(p, 5.4, 6);
       for (const { c, b } of parts) {
         c.visible = b.visible = fit && build > 0;
         c.scale.setScalar(Math.max(0.01, build));
@@ -408,7 +406,7 @@ SIMS["virus-takeover"] = {
       if (fit && p >= 5.3) {
         labVir.visible = true;
         labVir.userData.set("New viruses");
-        labVir.position.set(germMix(1.4, 3.9, leave), 1.9, 0);
+        labVir.position.set(simMix(1.4, 3.9, leave), 1.9, 0);
       }
     };
     const words = () => {
@@ -842,9 +840,9 @@ SIMS["storm-surge"] = {
       shown = S.calm ? (walk ? 1 : 0) : shown + (Math.max(-1, Math.min(1, ((walk ? 1 : 0) - shown) * 1e3)) * dt) / 3;
       shown = Math.max(0, Math.min(1, shown));
       for (const f of folk) {
-        const x = germMix(f.home, f.shelter, shown),
-          y = germMix(surgeLand(f.home), shelterY + 0.2, germRamp(shown, 0.7, 1));
-        f.g.position.set(x, shown > 0.7 ? y : surgeLand(x), germMix(f.z, 0.85, shown));
+        const x = simMix(f.home, f.shelter, shown),
+          y = simMix(surgeLand(f.home), shelterY + 0.2, simSpan(shown, 0.7, 1));
+        f.g.position.set(x, shown > 0.7 ? y : surgeLand(x), simMix(f.z, 0.85, shown));
       }
     });
   },

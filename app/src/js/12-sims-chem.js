@@ -1,8 +1,7 @@
 /* 3D scenes about chemistry (list: app/content/3d_sims/MASTER.md, batches 2 and 6): indicator colours, the pH ladder,
    carbon chains, the air, a lemon cell, meeting particles, powder or lump, the energy hill, the fire triangle and the
    starch / cellulose chains. Engine and the way a scene is written: 12-sim-engine.js. Pieces reused from other files:
-   atomTap, atomRnd, atomStick (12-sims-atoms.js) and mechText (12-sims-mechanics.js). */
-const chemMat = (T, color, rough = 0.6) => new T.MeshStandardMaterial({ color, roughness: rough });
+   atomTap, atomRnd, simRod (12-sims-atoms.js) and mechText (12-sims-mechanics.js). */
 // a colour between stops [[value, 0xrrggbb], …] at `v`
 const chemRamp = (T, stops, v) => {
   let i = stops.findIndex(([x]) => x >= v);
@@ -13,7 +12,7 @@ const chemRamp = (T, stops, v) => {
 };
 // a bench top under things, y = 0
 const chemBench = (S, w = 12, d = 8) => {
-  const top = new S.T.Mesh(new S.T.BoxGeometry(w, 0.3, d), chemMat(S.T, 0x7a5a3c, 0.9));
+  const top = new S.T.Mesh(new S.T.BoxGeometry(w, 0.3, d), simMat(S.T, 0x7a5a3c, 0.9));
   top.position.y = -0.15;
   top.receiveShadow = true;
   S.scene.add(top);
@@ -33,7 +32,7 @@ const chemGlass = (T, r, h, color, fill = 0.7) => {
         depthWrite: false,
       }),
     ),
-    liquid = new T.Mesh(new T.CylinderGeometry(r * 0.93, r * 0.84, h, 32), chemMat(T, color, 0.3));
+    liquid = new T.Mesh(new T.CylinderGeometry(r * 0.93, r * 0.84, h, 32), simMat(T, color, 0.3));
   liquid.geometry.translate(0, h / 2, 0);
   glass.position.y = h / 2;
   liquid.scale.y = fill;
@@ -156,7 +155,7 @@ SIMS["ph-ladder"] = {
       ],
       MAXD = 1000,
       glass = chemGlass(T, 1.3, 2.6, 0xf2f2f0, 0.8),
-      dots = new T.InstancedMesh(new T.SphereGeometry(0.07, 8, 6), chemMat(T, 0xffffff, 0.3), MAXD),
+      dots = new T.InstancedMesh(new T.SphereGeometry(0.07, 8, 6), simMat(T, 0xffffff, 0.3), MAXD),
       rnd = atomRnd(7),
       spots = Array.from({ length: MAXD }, () => {
         const a = rnd() * 6.283,
@@ -164,12 +163,12 @@ SIMS["ph-ladder"] = {
         return [Math.cos(a) * r, 0.1 + rnd() * 1.9, Math.sin(a) * r, rnd() * 6.28];
       }),
       rungs = Array.from({ length: 15 }, (_, k) => {
-        const m = new T.Mesh(new T.BoxGeometry(0.5, 0.2, 0.3), chemMat(T, chemRamp(T, UI, k).getHex(), 0.5));
+        const m = new T.Mesh(new T.BoxGeometry(0.5, 0.2, 0.3), simMat(T, chemRamp(T, UI, k).getHex(), 0.5));
         m.position.set(-2.6, k * 0.28 - 0.1, 0);
         scene.add(m);
         return m;
       }),
-      pointer = new T.Mesh(new T.ConeGeometry(0.16, 0.34, 4), chemMat(T, 0xffffff, 0.4)),
+      pointer = new T.Mesh(new T.ConeGeometry(0.16, 0.34, 4), simMat(T, 0xffffff, 0.4)),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       mat = dots.material,
       m4 = new T.Matrix4();
@@ -265,12 +264,12 @@ SIMS["chain-length-ladder"] = {
       chain = new T.Group(),
       jar = chemGlass(T, 0.9, 2, 0xffffff, 0),
       jarFill = jar.liquid,
-      puffs = Array.from({ length: 14 }, () => new T.Mesh(new T.SphereGeometry(0.1, 10, 8), chemMat(T, 0xeeeeee, 0.3))),
+      puffs = Array.from({ length: 14 }, () => new T.Mesh(new T.SphereGeometry(0.1, 10, 8), simMat(T, 0xeeeeee, 0.3))),
       carbon = new T.SphereGeometry(0.2, 16, 12),
       hydro = new T.SphereGeometry(0.12, 12, 8),
-      cMat = chemMat(T, 0x5a6070, 0.4),
-      hMat = chemMat(T, 0xf4f4f4, 0.4),
-      rod = chemMat(T, 0xcfd6e4, 0.6),
+      cMat = simMat(T, 0x5a6070, 0.4),
+      hMat = simMat(T, 0xf4f4f4, 0.4),
+      rod = simMat(T, 0xcfd6e4, 0.6),
       name = S.label("", [-0.6, 3.4, 0], 0.55),
       kindTag = S.label("", [3.5, 2.7, 0], 0.4);
     let n = 5,
@@ -296,7 +295,7 @@ SIMS["chain-length-ladder"] = {
         const c = new T.Mesh(carbon, cMat);
         c.position.copy(p);
         chain.add(c);
-        if (i) chain.add(atomStick(T, pts[i - 1], p, 0.05, rod));
+        if (i) chain.add(simRod(T, pts[i - 1], p, 0.05, rod));
         const up = i % 2 ? 1 : -1,
           hs = [
             [0, up * 0.45, 0.4],
@@ -309,7 +308,7 @@ SIMS["chain-length-ladder"] = {
           const m = new T.Mesh(hydro, hMat),
             to = p.clone().add(new T.Vector3(...h));
           m.position.copy(to);
-          chain.add(m, atomStick(T, p, to, 0.035, rod));
+          chain.add(m, simRod(T, p, to, 0.035, rod));
         }
       });
       chain.scale.setScalar(k);
@@ -364,7 +363,7 @@ SIMS["hundred-grains-of-air"] = {
         new T.EdgesGeometry(new T.BoxGeometry(5, 5, 5)),
         new T.LineBasicMaterial({ color: 0x9fb4d8 }),
       ),
-      grains = new T.InstancedMesh(new T.SphereGeometry(1, 12, 8), chemMat(T, 0xffffff, 0.35), MAX),
+      grains = new T.InstancedMesh(new T.SphereGeometry(1, 12, 8), simMat(T, 0xffffff, 0.35), MAX),
       rnd = atomRnd(11),
       // each grain: place, wobble phase, which gas
       spots = Array.from({ length: MAX }, () => [
@@ -478,7 +477,7 @@ SIMS["lemon-cell"] = {
   run(S) {
     const { T, scene, camera } = S,
       group = new T.Group(),
-      wire = chemMat(T, 0x4a3a30, 0.7),
+      wire = simMat(T, 0x4a3a30, 0.7),
       lemonMat = new T.MeshStandardMaterial({
         color: 0xf2d43a,
         roughness: 0.55,
@@ -507,7 +506,7 @@ SIMS["lemon-cell"] = {
     S.orbit.maxDistance = 18;
     const wireOn = (pts) => {
       const p = chemPath(T, pts);
-      for (let i = 1; i < p.v.length; i++) group.add(atomStick(T, p.v[i - 1], p.v[i], 0.04, wire));
+      for (let i = 1; i < p.v.length; i++) group.add(simRod(T, p.v[i - 1], p.v[i], 0.04, wire));
       return p;
     };
     const build = () => {
@@ -525,8 +524,8 @@ SIMS["lemon-cell"] = {
       volts = v1 * n;
       xs.forEach((x, k) => {
         const lemon = new T.Mesh(new T.SphereGeometry(1, 32, 20), lemonMat),
-          a = new T.Mesh(new T.BoxGeometry(0.14, 1.9, 0.5), chemMat(T, aCol, 0.35)),
-          b = new T.Mesh(new T.BoxGeometry(0.14, 1.9, 0.5), chemMat(T, bCol, 0.35));
+          a = new T.Mesh(new T.BoxGeometry(0.14, 1.9, 0.5), simMat(T, aCol, 0.35)),
+          b = new T.Mesh(new T.BoxGeometry(0.14, 1.9, 0.5), simMat(T, bCol, 0.35));
         lemon.scale.set(1.3, 0.95, 0.95);
         lemon.position.set(x, 1, 0);
         a.position.set(x - 0.5, top - 0.95, 0);
@@ -576,8 +575,8 @@ SIMS["lemon-cell"] = {
           ]),
           2.5,
         );
-      const meter = new T.Mesh(new T.BoxGeometry(1.6, 0.7, 0.4), chemMat(T, 0x30343c, 0.5)),
-        needle = new T.Mesh(new T.BoxGeometry(1.3, 0.12, 0.45), chemMat(T, 0x57e08a, 0.4));
+      const meter = new T.Mesh(new T.BoxGeometry(1.6, 0.7, 0.4), simMat(T, 0x30343c, 0.5)),
+        needle = new T.Mesh(new T.BoxGeometry(1.3, 0.12, 0.45), simMat(T, 0x57e08a, 0.4));
       meter.position.set(0, meterY + 0.35, 0);
       needle.scale.x = Math.min(1, volts / 4.5) + 0.001;
       needle.position.set(-0.65 + 0.65 * needle.scale.x, meterY + 0.35, 0);
@@ -627,7 +626,7 @@ SIMS["meeting-party"] = {
       MAX = 120,
       HARD = 2.2, // how fast two must meet (relative speed) to react, in the units of the picture
       rnd = atomRnd(5),
-      inst = new T.InstancedMesh(new T.SphereGeometry(R, 14, 10), chemMat(T, 0xffffff, 0.35), MAX),
+      inst = new T.InstancedMesh(new T.SphereGeometry(R, 14, 10), simMat(T, 0xffffff, 0.35), MAX),
       colour = [new T.Color(0x3d7bff), new T.Color(0xffc21a), new T.Color(0x35d070)],
       box = new T.LineSegments(
         new T.EdgesGeometry(new T.BoxGeometry(SIDE * 2, SIDE * 2, SIDE * 2)),
@@ -777,7 +776,7 @@ SIMS["powder-or-lump"] = {
     const { T, scene, camera } = S,
       U = 0.26, // one little cube
       BIG = 8, // the lump is 8 × 8 × 8 little cubes
-      cubes = new T.InstancedMesh(new T.BoxGeometry(U * 0.92, U * 0.92, U * 0.92), chemMat(T, 0xffffff, 0.5), BIG ** 3),
+      cubes = new T.InstancedMesh(new T.BoxGeometry(U * 0.92, U * 0.92, U * 0.92), simMat(T, 0xffffff, 0.5), BIG ** 3),
       jar = chemGlass(T, 2.6, 3.8, 0xcfe6ff, 0.8),
       fizz = new T.InstancedMesh(new T.SphereGeometry(0.06, 8, 6), new T.MeshBasicMaterial({ color: 0xffffff }), 96),
       rnd = atomRnd(3),
@@ -839,8 +838,8 @@ SIMS["energy-hill"] = {
   run(S) {
     const { T, scene, camera } = S,
       G = 9,
-      land = new T.Mesh(new T.BufferGeometry(), chemMat(T, 0x5e8f4a, 0.9)),
-      marble = new T.Mesh(new T.SphereGeometry(0.24, 20, 14), chemMat(T, 0xe03a3a, 0.3)),
+      land = new T.Mesh(new T.BufferGeometry(), simMat(T, 0x5e8f4a, 0.9)),
+      marble = new T.Mesh(new T.SphereGeometry(0.24, 20, 14), simMat(T, 0xe03a3a, 0.3)),
       glow = new T.Mesh(
         new T.SphereGeometry(1, 20, 14),
         new T.MeshBasicMaterial({ color: 0xff6a2a, transparent: true, opacity: 0.35, depthWrite: false }),
@@ -959,7 +958,7 @@ SIMS["fire-triangle"] = {
   run(S) {
     const { T, scene, camera } = S,
       logs = Array.from({ length: 3 }, (_, i) => {
-        const m = new T.Mesh(new T.CylinderGeometry(0.17, 0.17, 1.8, 10), chemMat(T, 0x6b4426, 0.9));
+        const m = new T.Mesh(new T.CylinderGeometry(0.17, 0.17, 1.8, 10), simMat(T, 0x6b4426, 0.9));
         m.rotation.z = Math.PI / 2;
         m.rotation.y = (i - 1) * 0.9;
         m.position.y = 0.2 + (i === 1 ? 0.3 : 0);
@@ -1004,7 +1003,7 @@ SIMS["fire-triangle"] = {
       ],
       names = ["Fuel", "Air", "Heat"],
       balls = corners.map(([cx, cy]) => {
-        const m = new T.Mesh(new T.SphereGeometry(0.2, 16, 12), chemMat(T, 0x35d070, 0.4));
+        const m = new T.Mesh(new T.SphereGeometry(0.2, 16, 12), simMat(T, 0x35d070, 0.4));
         m.position.set(cx, cy, 0);
         scene.add(m);
         return m;
@@ -1014,7 +1013,7 @@ SIMS["fire-triangle"] = {
         [1, 2],
         [2, 0],
       ].map(([a, b]) => {
-        const m = atomStick(
+        const m = simRod(
           T,
           new T.Vector3(...corners[a], 0),
           new T.Vector3(...corners[b], 0),
@@ -1090,8 +1089,8 @@ SIMS["starch-or-cellulose"] = {
       group = new T.Group(),
       bead = new T.SphereGeometry(0.25, 16, 12),
       stub = new T.ConeGeometry(0.09, 0.3, 8),
-      rod = chemMat(T, 0xcfd6e4, 0.6),
-      hb = chemMat(T, 0x9fd0ff, 0.5),
+      rod = simMat(T, 0xcfd6e4, 0.6),
+      hb = simMat(T, 0x9fd0ff, 0.5),
       rnd = atomRnd(9),
       name = S.label("", [0, 2.6, -1], 0.5);
     let units = 16,
@@ -1105,14 +1104,14 @@ SIMS["starch-or-cellulose"] = {
     S.orbit.maxDistance = 15;
     const add = (pts, ups, tint) => {
       pts.forEach((p, i) => {
-        const b = new T.Mesh(bead, chemMat(T, tint, 0.4)),
-          s = new T.Mesh(stub, chemMat(T, 0xff7a5a, 0.5));
+        const b = new T.Mesh(bead, simMat(T, tint, 0.4)),
+          s = new T.Mesh(stub, simMat(T, 0xff7a5a, 0.5));
         b.position.copy(p);
         // the little arm on each glucose points out of the chain, one way or the other
         s.position.copy(p).addScaledVector(ups[i], 0.38);
         s.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), ups[i]);
         group.add(b, s);
-        if (i) group.add(atomStick(T, pts[i - 1], p, 0.05, rod));
+        if (i) group.add(simRod(T, pts[i - 1], p, 0.05, rod));
       });
     };
     const draw = () => {
@@ -1130,7 +1129,7 @@ SIMS["starch-or-cellulose"] = {
         add(pts, ups, tint);
         if (iodine)
           for (let k = 0; k < Math.floor(units / 2.2); k++) {
-            const i = new T.Mesh(new T.SphereGeometry(0.17, 12, 10), chemMat(T, 0x1a1030, 0.3));
+            const i = new T.Mesh(new T.SphereGeometry(0.17, 12, 10), simMat(T, 0x1a1030, 0.3));
             i.position.set((k - (Math.floor(units / 2.2) - 1) / 2) * 0.37, 0, 0);
             group.add(i);
           }
@@ -1151,10 +1150,10 @@ SIMS["starch-or-cellulose"] = {
           ),
         );
         for (let r = 0; r < 2; r++)
-          for (let k = 0; k < units; k += 2) group.add(atomStick(T, rows[r][k], rows[r + 1][k], 0.025, hb));
+          for (let k = 0; k < units; k += 2) group.add(simRod(T, rows[r][k], rows[r + 1][k], 0.025, hb));
         if (iodine)
           for (let k = 0; k < 8; k++) {
-            const i = new T.Mesh(new T.SphereGeometry(0.13, 10, 8), chemMat(T, 0xa05a1c, 0.4));
+            const i = new T.Mesh(new T.SphereGeometry(0.13, 10, 8), simMat(T, 0xa05a1c, 0.4));
             i.position.set((rnd() - 0.5) * units * step, 0.7 + rnd() * 0.6, (rnd() - 0.5) * 3);
             group.add(i);
           }

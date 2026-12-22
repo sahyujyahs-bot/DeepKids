@@ -63,7 +63,8 @@ function todayHero(parts) {
   dayCheer();
   const st = streak(),
     bits = [...parts, ...(st > 1 ? [`<span class="streak" title="${st} days in a row">🔥 ${st} days</span>`] : [])];
-  return `<section class="thero ${dayPart() < 2 ? "" : "night"}"><img src="${greetPic()}" alt=""><div class="therotxt"><h1>${greetWord()}${pname() ? ", " + esc(pname()) : ""}</h1><p>${bits.map((b) => `<span>${b}</span>`).join("")}</p></div></section>`;
+  const sky = skyNow();
+  return `<section class="thero ${sky}"><img src="${greetPic(sky)}" alt="">${seasonDrift()}<div class="therotxt"><h1>${greetWord()}${pname() ? ", " + esc(pname()) : ""}</h1><p>${bits.map((b) => `<span>${b}</span>`).join("")}</p></div></section>`;
 }
 function calHead(d) {
   return calHead0(d) + cancelNote(d);
@@ -356,13 +357,22 @@ const nightDue = () => {
     (its.length > 0 || dayPlan(tomorrow()).some((i) => i.kind === "lesson"))
   );
 };
-const dayPart = () => {
+const greetWord = () => {
   const h = new Date().getHours();
-  return h < 12 ? 0 : h < 17 ? 1 : 2;
+  return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
 };
-const greetWord = () => ["Good morning", "Good afternoon", "Good evening"][dayPart()];
-// Today's picture follows the time of day, all drawn by the founder: climbing the tree in the morning sun, the fruit tree with friends, dancing under the night star
-const greetPic = () => `media/ui/greet-${dayPart() < 2 ? "day" : "night"}.jpg`;
+// Today's picture follows the sun, all drawn by the founder: climbing the tree in the morning sun, the fruit tree with friends,
+// dancing under the night star. Dawn, late afternoon and dusk colour the day's picture
+function skyNow() {
+  const h = new Date().getHours();
+  return h < 5 || h >= 19 ? "night" : h < 8 ? "dawn" : h < 16 ? "day" : h < 18 ? "gold" : "dusk";
+}
+const greetPic = (sky) => `media/ui/greet-${sky === "night" ? "night" : "day"}.jpg`;
+// India's six seasons, two months each, drift over the picture: blossom, summer dust, rain, kash-grass seeds, leaves, mist
+const RITU = ["shishir", "vasant", "grishma", "varsha", "sharad", "hemant"];
+const rituNow = () => RITU[Math.floor(new Date().getMonth() / 2)];
+const seasonDrift = () =>
+  `<span class="season ${rituNow()}" aria-hidden="true">${Array.from({ length: 14 }, (_, i) => `<i style="--x:${(i * 37) % 100}%;--w:${(i * 53) % 10}"></i>`).join("")}</span>`;
 function nightView() {
   const tm = tomorrow(),
     its = nightItems(),
@@ -989,7 +999,7 @@ Object.assign(ACT, {
       const key = date + "|" + it.id;
       if (it.done) delete S.tl[key];
       else S.tl[key] = Date.now();
-      sfx(it.done ? "flip" : "win");
+      it.done ? sfx("flip") : smallWin();
       toast(it.done ? "Marked as not done" : "Marked as done");
       commit();
       return;
@@ -999,12 +1009,12 @@ Object.assign(ACT, {
       it.prep.forEach((p) => {
         S.prep[p.id] = all ? 0 : today;
       });
-      sfx(all ? "flip" : "ok");
+      all ? sfx("flip") : smallWin();
     } else if (it.kind === "exps") {
       if (date > today) return toast("That day isn't here yet");
       S.exps.filter((x) => !x.closed && x.start <= date).forEach((x) => expTick(x, date, !it.done));
       ongoingNow(date).forEach((x) => fxTick(x.key, !it.done));
-      sfx(it.done ? "flip" : "ok");
+      it.done ? sfx("flip") : smallWin();
     } else if (it.kind === "lesson") {
       if (it.done) {
         unlogSession(it.u, date);
@@ -1017,8 +1027,7 @@ Object.assign(ACT, {
         openSheet({ mode: "chapter", k: it.u.k });
         return;
       }
-      logSession(it.u, "plan", it.n);
-      sfx("win");
+      logSession(it.u, "plan", it.n) ? celebrate() : smallWin();
       toast("Marked as done");
       commit();
       return;
@@ -1031,14 +1040,14 @@ Object.assign(ACT, {
       } else {
         x.done = true;
         x.doneOn = date;
-        sfx("ok");
+        smallWin();
       }
     } else {
       const key = date + "|" + it.id;
       if (S.tl[key]) delete S.tl[key];
       else {
         S.tl[key] = Date.now();
-        sfx("ok");
+        smallWin();
       }
     }
     commit();

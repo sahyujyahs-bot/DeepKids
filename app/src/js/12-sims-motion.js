@@ -4,34 +4,6 @@
    The small pieces at the top (a fat arrow, a trail, a rod, the clock) are plain functions, so later scenes can use
    them again. */
 
-// a fat arrow that can be seen on a phone: motArrow(S, colour) gives { g, set(x, y, z, dx, dy, dz) }, where d is the
-// arrow itself (its length is the length of d); a very short arrow is hidden
-const motArrow = (S, color, thick = 0.07) => {
-  const T = S.T,
-    g = new T.Group(),
-    mat = new T.MeshBasicMaterial({ color }),
-    shaft = new T.Mesh(new T.CylinderGeometry(thick, thick, 1, 10), mat),
-    head = new T.Mesh(new T.ConeGeometry(thick * 2.6, thick * 5, 14), mat),
-    up = new T.Vector3(0, 1, 0),
-    d = new T.Vector3();
-  g.add(shaft, head);
-  S.scene.add(g);
-  return {
-    g,
-    set(x, y, z, dx, dy, dz) {
-      const len = Math.hypot(dx, dy, dz);
-      g.visible = len > 0.06;
-      if (!g.visible) return;
-      const tip = Math.min(thick * 5, len * 0.6);
-      g.position.set(x, y, z);
-      g.quaternion.setFromUnitVectors(up, d.set(dx, dy, dz).normalize());
-      shaft.scale.y = len - tip;
-      shaft.position.y = (len - tip) / 2;
-      head.scale.y = tip / (thick * 5);
-      head.position.y = len - tip / 2;
-    },
-  };
-};
 // the path something has taken, as a line that grows: motTrail(S, colour) gives { line, add(x, y, z), clear() }
 const motTrail = (S, color, max = 700) => {
   const T = S.T,
@@ -84,7 +56,7 @@ const motBox = (T, parent, [w, h, d], mat, [x, y, z]) => {
 const motRoom = (S, sky, ground) => {
   const T = S.T,
     wall = new T.Mesh(new T.PlaneGeometry(80, 40), new T.MeshBasicMaterial({ color: sky })),
-    floor = new T.Mesh(new T.BoxGeometry(80, 1, 16), mechMat(T, ground, 1));
+    floor = new T.Mesh(new T.BoxGeometry(80, 1, 16), simMat(T, ground, 1));
   wall.position.set(0, 10, -6);
   floor.position.set(0, -0.5, 0);
   S.scene.add(wall, floor);
@@ -130,7 +102,7 @@ SIMS["friction-floor"] = {
       started = false,
       nFlags = 0;
     const floor = motRoom(S, 0x23345c, 0x8a5a2b),
-      ramp = motBox(T, scene, [1.3, 0.1, 1.6], mechMat(T, 0x9a6a3a), [-RAMP / 2 - 0.12, 0.22, 0]),
+      ramp = motBox(T, scene, [1.3, 0.1, 1.6], simMat(T, 0x9a6a3a, 0.8), [-RAMP / 2 - 0.12, 0.22, 0]),
       cv = document.createElement("canvas"),
       g = cv.getContext("2d");
     ramp.rotation.z = -Math.atan(0.45);
@@ -265,12 +237,12 @@ SIMS["bag-cart"] = {
       last = null, // the last run that finished
       before = null; // the run before the one on screen
     motRoom(S, 0x2b3a5e, 0x6b5a4a);
-    const wood = mechMat(T, 0x9a6a3a),
-      steel = mechMat(T, 0x9aa3ad, 0.4),
+    const wood = simMat(T, 0x9a6a3a, 0.8),
+      steel = simMat(T, 0x9aa3ad, 0.4),
       dark = new T.MeshBasicMaterial({ color: 0x1d1d1d });
     motBox(T, scene, [6.4, 0.25, 2.2], wood, [-1.4, TOP - 0.125, 0]);
     for (const lx of [-4.3, 1.5]) motBox(T, scene, [0.25, TOP - 0.25, 1.8], wood, [lx, (TOP - 0.25) / 2, 0]);
-    motBox(T, scene, [0.2, 0.5, 1.2], mechMat(T, 0xc0392b), [X0 + K + 0.75, TOP + 0.25, 0]); // the book that stops the cart
+    motBox(T, scene, [0.2, 0.5, 1.2], simMat(T, 0xc0392b, 0.8), [X0 + K + 0.75, TOP + 0.25, 0]); // the book that stops the cart
     const pulley = new T.Mesh(new T.CylinderGeometry(0.22, 0.22, 0.12, 24), steel);
     pulley.rotation.x = Math.PI / 2;
     pulley.position.set(2, TOP + 0.3, 0);
@@ -278,7 +250,7 @@ SIMS["bag-cart"] = {
     motBox(T, scene, [0.5, 0.08, 0.3], steel, [1.8, TOP + 0.05, 0]);
     // the cart: a board on four wheels, with up to four blocks of load on top
     const cart = new T.Group();
-    motBox(T, cart, [1.2, 0.16, 0.9], mechMat(T, 0x2f7fbf), [0, 0.3, 0]);
+    motBox(T, cart, [1.2, 0.16, 0.9], simMat(T, 0x2f7fbf, 0.8), [0, 0.3, 0]);
     for (const [wx, wz] of [
       [-0.4, 0.5],
       [0.4, 0.5],
@@ -291,13 +263,13 @@ SIMS["bag-cart"] = {
       cart.add(w);
     }
     const blocks = [0, 1, 2, 3].map((i) =>
-      motBox(T, cart, [0.5, 0.3, 0.6], mechMat(T, 0xe0a030), [i % 2 ? 0.28 : -0.28, 0.54 + (i > 1 ? 0.32 : 0), 0]),
+      motBox(T, cart, [0.5, 0.3, 0.6], simMat(T, 0xe0a030, 0.8), [i % 2 ? 0.28 : -0.28, 0.54 + (i > 1 ? 0.32 : 0), 0]),
     );
     scene.add(cart);
-    const bag = new T.Mesh(new T.SphereGeometry(1, 24, 16), mechMat(T, 0x5fb4e8, 0.3)),
+    const bag = new T.Mesh(new T.SphereGeometry(1, 24, 16), simMat(T, 0x5fb4e8, 0.3)),
       thread1 = motRod(S, 0.02, dark),
       thread2 = motRod(S, 0.02, dark),
-      pull = motArrow(S, 0xffd23f, 0.06),
+      pull = simArrow(S, 0xffd23f, 0.06),
       pullName = S.label("Pull", [0, 0, 0], 0.5),
       hud = mechText(S, [-5.5, 7.1, 0.5], 0.0105, 4, true);
     scene.add(bag);
@@ -394,7 +366,7 @@ const motCart = (S, color) => {
   const T = S.T,
     g = new T.Group(),
     dark = new T.MeshBasicMaterial({ color: 0x1d1d1d });
-  motBox(T, g, [1.3, 0.2, 0.9], mechMat(T, color), [0, 0.32, 0]);
+  motBox(T, g, [1.3, 0.2, 0.9], simMat(T, color, 0.8), [0, 0.32, 0]);
   for (const [wx, wz] of [
     [-0.42, 0.5],
     [0.42, 0.5],
@@ -407,7 +379,7 @@ const motCart = (S, color) => {
     g.add(w);
   }
   const blocks = [0, 1, 2, 3, 4].map((i) =>
-    motBox(T, g, [0.52, 0.3, 0.6], mechMat(T, 0xe9e2d0), [
+    motBox(T, g, [0.52, 0.3, 0.6], simMat(T, 0xe9e2d0, 0.8), [
       i === 4 ? 0 : i % 2 ? 0.3 : -0.3,
       0.58 + (i > 3 ? 0.64 : i > 1 ? 0.32 : 0),
       0,
@@ -430,11 +402,11 @@ SIMS["collision-lab"] = {
       energy = false,
       started = false;
     motRoom(S, 0x23345c, 0x55606e);
-    motBox(S.T, S.scene, [30, 0.06, 1.3], mechMat(S.T, 0x2b2f3a), [0, 0.03, 0]);
+    motBox(S.T, S.scene, [30, 0.06, 1.3], simMat(S.T, 0x2b2f3a, 0.8), [0, 0.03, 0]);
     const blue = motCart(S, 0x2f7fbf),
       red = motCart(S, 0xd6402b),
-      arrowA = motArrow(S, 0x7cc4ff, 0.08),
-      arrowB = motArrow(S, 0xff9a8a, 0.08),
+      arrowA = simArrow(S, 0x7cc4ff, 0.08),
+      arrowB = simArrow(S, 0xff9a8a, 0.08),
       nameA = mechText(S, [0, 0, 0.6], 0.0095, 1),
       nameB = mechText(S, [0, 0, 0.6], 0.0095, 1),
       hud = mechText(S, [-4.15, 5.3, 0.6], 0.0105, 5, true);
@@ -545,7 +517,7 @@ SIMS["collision-lab"] = {
 
 // a flat round disc lying on a board, at height y
 const motDisc = (S, r, color, y) => {
-  const m = new S.T.Mesh(new S.T.CylinderGeometry(r, r, 0.12, 32), mechMat(S.T, color, 0.5));
+  const m = new S.T.Mesh(new S.T.CylinderGeometry(r, r, 0.12, 32), simMat(S.T, color, 0.5));
   m.position.y = y;
   S.scene.add(m);
   return m;
@@ -566,8 +538,8 @@ SIMS["carrom-corner"] = {
       still,
       started = false;
     S.ambient.intensity = 1.5;
-    motBox(T, scene, [2 * B + 0.5, 0.2, 2 * B + 0.5], mechMat(T, 0x4a2c17), [BX, -0.11, 0]);
-    motBox(T, scene, [2 * B, 0.05, 2 * B], mechMat(T, 0xe3c088, 0.6), [BX, 0.0, 0]);
+    motBox(T, scene, [2 * B + 0.5, 0.2, 2 * B + 0.5], simMat(T, 0x4a2c17, 0.8), [BX, -0.11, 0]);
+    motBox(T, scene, [2 * B, 0.05, 2 * B], simMat(T, 0xe3c088, 0.6), [BX, 0.0, 0]);
     for (const [px, pz] of [
       [-1, -1],
       [1, -1],
@@ -583,7 +555,7 @@ SIMS["carrom-corner"] = {
       coin = motDisc(S, RC, 0x1f1f1f, 0.09),
       trailS = motTrail(S, 0xffffff),
       trailC = motTrail(S, 0x202020),
-      sum = [0xffffff, 0x5fb4e8, 0xffb000].map((col) => motArrow(S, col, 0.06)),
+      sum = [0xffffff, 0x5fb4e8, 0xffb000].map((col) => simArrow(S, col, 0.06)),
       angle = mechText(S, [0, 0.4, 0], 0.011, 1);
     S.label("Before", [-3, 0.3, 1.6], 0.5);
     const sumNames = ["striker", "coin"].map((n) => S.label(n, [0, 0, 0], 0.42)),
@@ -773,25 +745,25 @@ SIMS["spinning-top"] = {
       last = null,
       started = false;
     motRoom(S, 0x23345c, 0x4a4f5c);
-    const patch = new T.Mesh(new T.CylinderGeometry(4.6, 4.6, 0.08, 48), mechMat(T, 0xb08d63, 0.7));
+    const patch = new T.Mesh(new T.CylinderGeometry(4.6, 4.6, 0.08, 48), simMat(T, 0xb08d63, 0.7));
     patch.position.y = 0.04;
     scene.add(patch);
     // the top: its tip is at the middle of the patch, and its axis is the group's y
     const top = new T.Group(),
-      wood = mechMat(T, 0xc0392b, 0.5),
-      tipCone = new T.Mesh(new T.ConeGeometry(0.5, 1.2, 20), mechMat(T, 0x8a929c, 0.3)),
+      wood = simMat(T, 0xc0392b, 0.5),
+      tipCone = new T.Mesh(new T.ConeGeometry(0.5, 1.2, 20), simMat(T, 0x8a929c, 0.3)),
       disc = new T.Mesh(new T.CylinderGeometry(2, 2, 0.3, 40), wood),
-      stem = new T.Mesh(new T.CylinderGeometry(0.13, 0.13, 2.2, 12), mechMat(T, 0xe9e2d0)),
-      coins = [0, 1, 2, 3].map(() => new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 0.14, 20), mechMat(T, 0xf4c542, 0.3)));
+      stem = new T.Mesh(new T.CylinderGeometry(0.13, 0.13, 2.2, 12), simMat(T, 0xe9e2d0, 0.8)),
+      coins = [0, 1, 2, 3].map(() => new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 0.14, 20), simMat(T, 0xf4c542, 0.3)));
     tipCone.rotation.x = Math.PI;
     tipCone.position.y = 0.6;
     disc.position.y = 1.5;
     stem.position.y = 2.3;
-    motBox(T, top, [3.9, 0.05, 0.22], mechMat(T, 0xffffff), [0, 1.66, 0]); // a white stripe, so the spin can be seen
+    motBox(T, top, [3.9, 0.05, 0.22], simMat(T, 0xffffff, 0.8), [0, 1.66, 0]); // a white stripe, so the spin can be seen
     top.add(tipCone, disc, stem, ...coins);
     top.position.y = 0.08;
     scene.add(top);
-    const axis = motArrow(S, 0xffe14d, 0.07),
+    const axis = simArrow(S, 0xffe14d, 0.07),
       axisName = S.label("Axis", [0, 0, 0], 0.6),
       path = motTrail(S, 0xffffff),
       hud = mechText(S, [-4.4, 6.5, 0], 0.0105, 2, true),
@@ -897,11 +869,11 @@ SIMS["spin-stool"] = {
     motRoom(S, 0x2b3a5e, 0x6b5a4a);
     const all = new T.Group(),
       who = new T.Group(),
-      steel = mechMat(T, 0x8a929c, 0.4),
-      skin = mechMat(T, 0xb9764a),
-      shirt = mechMat(T, 0x2a9d8f),
-      trousers = mechMat(T, 0x33415c),
-      dark = mechMat(T, 0x1a1a1a),
+      steel = simMat(T, 0x8a929c, 0.4),
+      skin = simMat(T, 0xb9764a, 0.8),
+      shirt = simMat(T, 0x2a9d8f, 0.8),
+      trousers = simMat(T, 0x33415c, 0.8),
+      dark = simMat(T, 0x1a1a1a, 0.8),
       add = (geo, mat, x, y, z, parent = who) => {
         const m = new T.Mesh(geo, mat);
         m.position.set(x, y, z);
@@ -911,7 +883,7 @@ SIMS["spin-stool"] = {
     // the stool: a foot, a pole and a seat that turns
     add(new T.CylinderGeometry(0.28, 0.3, 0.04, 24), steel, 0, 0.02, 0, all);
     add(new T.CylinderGeometry(0.03, 0.03, 0.5, 10), steel, 0, 0.27, 0, all);
-    add(new T.CylinderGeometry(0.2, 0.2, 0.06, 24), mechMat(T, 0xc0392b), 0, 0.53, 0);
+    add(new T.CylinderGeometry(0.2, 0.2, 0.06, 24), simMat(T, 0xc0392b, 0.8), 0, 0.53, 0);
     // the child: body, head, hair, eyes, and legs out in front
     add(new T.CapsuleGeometry(0.14, 0.32, 4, 12), shirt, 0, 0.86, 0);
     add(new T.SphereGeometry(0.12, 20, 14), skin, 0, 1.3, 0.01);
@@ -924,7 +896,7 @@ SIMS["spin-stool"] = {
     // two arms that reach out sideways, each holding a weight (one orange, one blue, so the turning can be followed)
     const arms = [-1, 1].map((side) => {
       const arm = add(new T.CylinderGeometry(0.04, 0.04, 1, 8), skin, 0, 1.06, 0),
-        ball = add(new T.SphereGeometry(0.09, 16, 12), mechMat(T, side < 0 ? 0xffb000 : 0x5fb4e8, 0.3), 0, 1.06, 0);
+        ball = add(new T.SphereGeometry(0.09, 16, 12), simMat(T, side < 0 ? 0xffb000 : 0x5fb4e8, 0.3), 0, 1.06, 0);
       arm.rotation.z = Math.PI / 2;
       return { arm, ball, side };
     });
@@ -1074,11 +1046,11 @@ SIMS["wing-in-air"] = {
     dots.frustumCulled = false;
     scene.add(dots);
     const wing = new T.Group(),
-      lift = motArrow(S, 0x6fe08a, 0.08),
-      weight = motArrow(S, 0xff7b6b, 0.08),
-      drag = motArrow(S, 0xffd23f, 0.08),
-      leaves = motArrow(S, 0xffffff, 0.06),
-      wind = motArrow(S, 0xffffff, 0.06),
+      lift = simArrow(S, 0x6fe08a, 0.08),
+      weight = simArrow(S, 0xff7b6b, 0.08),
+      drag = simArrow(S, 0xffd23f, 0.08),
+      leaves = simArrow(S, 0xffffff, 0.06),
+      wind = simArrow(S, 0xffffff, 0.06),
       liftName = S.label("Lift", [0, 0, 0.2], 0.6),
       weightName = S.label("Weight", [0, 0, 0.2], 0.6),
       dragName = S.label("Drag", [0, 0, 0.2], 0.55),
@@ -1182,7 +1154,7 @@ SIMS["wing-in-air"] = {
         wing.remove(wingMesh);
         wingMesh.geometry.dispose();
       }
-      wingMesh = new T.Mesh(new T.ExtrudeGeometry(shape, { depth: 3, bevelEnabled: false }), mechMat(T, 0xf4a938, 0.4));
+      wingMesh = new T.Mesh(new T.ExtrudeGeometry(shape, { depth: 3, bevelEnabled: false }), simMat(T, 0xf4a938, 0.4));
       wingMesh.position.z = -3.02;
       wing.add(wingMesh);
     };
@@ -1365,18 +1337,18 @@ SIMS["paper-plane-lab"] = {
     );
     const flaps = [-1, 1].map((side) => {
         const f = new T.Group();
-        motBox(T, f, [0.12, 0.012, 0.16], mechMat(T, 0xffd23f), [-0.06, 0, 0]);
+        motBox(T, f, [0.12, 0.012, 0.16], simMat(T, 0xffd23f, 0.8), [-0.06, 0, 0]);
         f.position.set(-0.42, 0, side * 0.18);
         plane.add(f);
         return f;
       }),
-      clip = motBox(T, plane, [0.09, 0.05, 0.03], mechMat(T, 0x9aa3ad, 0.3), [0, -0.035, 0]),
+      clip = motBox(T, plane, [0.09, 0.05, 0.03], simMat(T, 0x9aa3ad, 0.3), [0, -0.035, 0]),
       mark = new T.Mesh(new T.ConeGeometry(0.045, 0.1, 10), new T.MeshBasicMaterial({ color: 0xff3b30 })),
-      extra = motBox(T, plane, [0.1, 0.07, 0.05], mechMat(T, 0x6b7280, 0.3), [0, -0.06, 0]);
+      extra = motBox(T, plane, [0.1, 0.07, 0.05], simMat(T, 0x6b7280, 0.3), [0, -0.06, 0]);
     plane.add(mark);
     scene.add(plane);
     const trails = [motTrail(S, 0xffffff), motTrail(S, 0xffffff)],
-      arrows = [0x6fe08a, 0xff7b6b, 0xffd23f].map((c) => motArrow(S, c, 0.04)),
+      arrows = [0x6fe08a, 0xff7b6b, 0xffd23f].map((c) => simArrow(S, c, 0.04)),
       names = ["Lift", "Weight", "Drag"].map((n) => S.label(n, [0, 0, 0], 0.42)),
       hud = mechText(S, [-0.3, 6, 0], 0.0118, 3, true);
     let cur = 0;

@@ -247,7 +247,6 @@ Object.assign(ACT, {
     const L = S.live[b.dataset.id];
     L.done = today;
     logSession(unitBy("live|" + L.id), "plan"); // history, and the refresher asks its questions later
-    sfx("ok");
     celebrate();
     commit();
     renderSheet();

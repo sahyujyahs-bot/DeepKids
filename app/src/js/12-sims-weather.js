@@ -1,10 +1,9 @@
 /* 3D scenes about things growing with heat, water leaving and landing, clouds and rain, wind and rivers (list:
    app/content/3d_sims/MASTER.md, batches 9 and 10). Engine and the way a scene is written: 12-sim-engine.js. The
    helpers `wx*` are shared by the scenes in this file; `heatRand` (12-sims-heat.js) gives the same random numbers at every start. */
-const wxMat = (T, color, o) => new T.MeshStandardMaterial({ color, roughness: 0.75, ...o });
 // a mesh of the given shape and colour put in the scene at [x, y, z]
 const wxAdd = (S, geo, color, [x, y, z], o) => {
-  const m = new S.T.Mesh(geo, wxMat(S.T, color, o));
+  const m = new S.T.Mesh(geo, simMat(S.T, color, 0.75, o));
   m.position.set(x, y, z);
   S.scene.add(m);
   return m;
@@ -32,7 +31,7 @@ SIMS["expand-jiggle"] = {
       rnd = heatRand(7),
       ph = Float32Array.from({ length: n * 3 }, () => rnd() * 6.283),
       fr = Float32Array.from({ length: n * 3 }, () => 5 + rnd() * 5),
-      balls = new T.InstancedMesh(new T.SphereGeometry(0.2, 14, 10), wxMat(T, 0x58b7ff, { roughness: 0.4 }), n),
+      balls = new T.InstancedMesh(new T.SphereGeometry(0.2, 14, 10), simMat(T, 0x58b7ff, 0.75, { roughness: 0.4 }), n),
       dummy = new T.Object3D(),
       size0 = (N - 1) * SP + 0.4,
       plate = wxAdd(S, new T.BoxGeometry(4.6, 0.2, 4.6), 0x555b6e, [1, -0.12, 1]),
@@ -137,7 +136,7 @@ SIMS["expand-rail"] = {
       SEG = 10,
       rail = new T.Group(),
       wire = new T.Group(),
-      steel = wxMat(T, 0xa9b4c8, { metalness: 0.6, roughness: 0.4 }),
+      steel = simMat(T, 0xa9b4c8, 0.75, { metalness: 0.6, roughness: 0.4 }),
       segs = [],
       wires = [],
       sun = wxAdd(S, new T.SphereGeometry(0.6, 20, 12), 0xffc83d, [-5.8, 3.8, -2], { emissive: 0xffc83d }),
@@ -162,7 +161,7 @@ SIMS["expand-rail"] = {
       wire.add(wxAdd(S, new T.BoxGeometry(0.9, 0.1, 0.1), 0x7a5a3a, [x, 3.9, 0]));
     }
     for (let k = 0; k < 24; k++) {
-      const m = new T.Mesh(new T.BoxGeometry(1, 1, 1), wxMat(T, 0xe3e6ee));
+      const m = new T.Mesh(new T.BoxGeometry(1, 1, 1), simMat(T, 0xe3e6ee, 0.75));
       wire.add(m);
       wires.push(m);
     }
@@ -277,8 +276,8 @@ SIMS["expand-bimetal"] = {
       jar = new T.Group(),
       brass = [],
       steel = [],
-      brassMat = wxMat(T, 0xd4a017, { metalness: 0.6, roughness: 0.35 }),
-      steelMat = wxMat(T, 0x8a96a8, { metalness: 0.6, roughness: 0.35 }),
+      brassMat = simMat(T, 0xd4a017, 0.75, { metalness: 0.6, roughness: 0.35 }),
+      steelMat = simMat(T, 0x8a96a8, 0.75, { metalness: 0.6, roughness: 0.35 }),
       lamp = wxAdd(S, new T.SphereGeometry(0.4, 18, 12), 0xffe9a8, [3.3, 0.5, 0]),
       says = S.label("", [3.1, 1.3, 0], 0.55),
       ring = wxAdd(S, new T.TorusGeometry(1, 0.07, 10, 40), 0x9aa7bd, [0, 2.2, 0], { metalness: 0.6 }),

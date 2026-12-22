@@ -2,47 +2,19 @@
    table as a map, four kinds of reaction, the ion jigsaw, the refinery tower, ink up a paper strip, rust using up air,
    egg threads, the pull inside a nucleus, reading a forcemeter, force diagrams, the torch jar on a balance, the sheet
    and marbles, moong in the dark and the plate that follows a magnet. Engine and the way a scene is written:
-   12-sim-engine.js. Pieces reused from other files: chemMat, chemBench, chemGlass (12-sims-chem.js), atomTap, atomRnd,
-   atomStick (12-sims-atoms.js) and mechText (12-sims-mechanics.js). */
+   12-sim-engine.js. Pieces reused from other files: chemBench, chemGlass (12-sims-chem.js), atomTap, atomRnd
+   (12-sims-atoms.js) and mechText (12-sims-mechanics.js). */
 const c2Mesh = (T, geo, color, [x, y, z], rough) => {
-  const m = new T.Mesh(geo, chemMat(T, color, rough));
+  const m = new T.Mesh(geo, simMat(T, color, rough ?? 0.6));
   m.position.set(x, y, z);
   return m;
 };
-const c2Clamp = (v) => Math.max(0, Math.min(1, v));
 const c2Look = (S, from, at, near, far) => {
   S.camera.position.set(...from);
   S.orbit.target.set(...at);
   S.orbit.minDistance = near;
   S.orbit.maxDistance = far;
 };
-// an arrow that can change: c2Arrow(S, colour).set([x, y, z], [dx, dy, dz]) draws it from a point, as long as the second list
-function c2Arrow(S, color, r = 0.07) {
-  const T = S.T,
-    group = new T.Group(),
-    mat = new T.MeshBasicMaterial({ color }),
-    shaft = new T.Mesh(new T.CylinderGeometry(r, r, 1, 10), mat),
-    head = new T.Mesh(new T.ConeGeometry(r * 2.6, r * 6, 12), mat),
-    up = new T.Vector3(0, 1, 0),
-    d = new T.Vector3();
-  shaft.geometry.translate(0, 0.5, 0);
-  group.add(shaft, head);
-  S.scene.add(group);
-  return {
-    group,
-    set([x, y, z], [dx, dy, dz]) {
-      const len = d.set(dx, dy, dz).length();
-      group.visible = len > 0.05;
-      if (!group.visible) return;
-      const h = Math.min(r * 6, len * 0.6);
-      group.position.set(x, y, z);
-      group.quaternion.setFromUnitVectors(up, d.normalize());
-      head.scale.setScalar(h / (r * 6));
-      head.position.y = len - h / 2;
-      shaft.scale.y = len - h;
-    },
-  };
-}
 const C2_SUB = "₀₁₂₃₄₅₆₇₈₉";
 
 /* chemistry.elements: the first 54 elements laid out by their number of protons. Masses are how many times as heavy as
@@ -305,7 +277,7 @@ SIMS["join-split-swap-burn"] = {
   run(S) {
     const { T, scene } = S,
       ball = new T.SphereGeometry(1, 20, 14),
-      stickMat = chemMat(T, 0xc9d2e3, 0.5),
+      stickMat = simMat(T, 0xc9d2e3, 0.5),
       atoms = new T.Group(),
       sticks = new T.Group(),
       panel = mechText(S, [0, 0, 0], 0.0095, 2, true),
@@ -330,7 +302,7 @@ SIMS["join-split-swap-burn"] = {
         tags[i].position.copy(m.position);
       });
       for (const [a, b] of joins)
-        sticks.add(atomStick(T, atoms.children[a].position, atoms.children[b].position, 0.09, stickMat));
+        sticks.add(simRod(T, atoms.children[a].position, atoms.children[b].position, 0.09, stickMat));
       const count = {};
       for (const [el] of k.atoms) count[el] = (count[el] || 0) + 1;
       const tally = Object.entries(count)
@@ -351,7 +323,7 @@ SIMS["join-split-swap-burn"] = {
       atoms.clear();
       REACT_KINDS[i].atoms.forEach(([el]) => {
         const [color, r] = REACT_ATOMS[el],
-          m = new T.Mesh(ball, chemMat(T, color, 0.45));
+          m = new T.Mesh(ball, simMat(T, color, 0.45));
         m.scale.setScalar(r);
         atoms.add(m);
       });
@@ -518,7 +490,7 @@ SIMS["refinery-tower"] = {
     S.label("cooler at the top", [-0.2, 6.9, 0], 0.5);
     S.ambient.intensity = 1.4;
     c2Look(S, [0.4, 3.6, 10.6], [0.4, 3.4, 0], 6, 18);
-    const share = ([, , lo, hi]) => (hi > 9000 ? 1 : c2Clamp((heat - lo) / (hi - lo)));
+    const share = ([, , lo, hi]) => (hi > 9000 ? 1 : simClamp((heat - lo) / (hi - lo)));
     const draw = () => {
       REFINERY.forEach((part, i) => {
         const y = part[4],
@@ -545,7 +517,7 @@ SIMS["refinery-tower"] = {
         p[0].replace(/^[A-Z][a-z]/, (c) => c.toLowerCase()),
       );
       panel.set(numbers ? ["Carbons in a chain"].concat(REFINERY.map((p) => `${p[0]}: ${p[1]}`)) : []);
-      furnace.material.color.setHex(0x553333).lerp(new T.Color(0xff5a1e), c2Clamp((heat - 20) / 380));
+      furnace.material.color.setHex(0x553333).lerp(new T.Color(0xff5a1e), simClamp((heat - 20) / 380));
       draw();
       S.say(
         `Crude oil is a mix of carbon chains, short and long. Furnace at about ${heat} °C: ${off.join(", ")} boil${off.length > 1 ? "" : "s"} off and climb${off.length > 1 ? "" : "s"}. Short chains boil most easily and climb highest before they cool back to liquid. ` +
@@ -681,7 +653,7 @@ SIMS["rust-uses-air"] = {
         scene.add(m);
         return m;
       }),
-      push = c2Arrow(S, 0xffd24a),
+      push = simArrow(S, 0xffd24a),
       mark = S.label("", [1.9, 1, 0], 0.5);
     let days = 3,
       salt = false,
@@ -690,7 +662,7 @@ SIMS["rust-uses-air"] = {
     jar.group.add(c2Mesh(T, new T.CylinderGeometry(1, 1, 0.06, 32), 0xdfefff, [0, TOP - 0.1, 0], 0.1));
     jar.group.children[2].material = jar.glass.material;
     scene.add(dish.group, jar.group, wool);
-    push.set([-1.7, 1.7, 0], [0, -1.1, 0]);
+    push.set(-1.7, 1.7, 0, 0, -1.1, 0);
     S.label("air pushes down", [-1.9, 1.95, 0], 0.5);
     S.label("wet steel wool", [0, TOP + 0.3, 0], 0.5);
     S.ambient.intensity = 1.4;
@@ -748,7 +720,7 @@ SIMS["egg-threads"] = {
       N = 6,
       LEN = 18,
       rnd = atomRnd(4),
-      beads = new T.InstancedMesh(new T.SphereGeometry(0.13, 10, 8), chemMat(T, 0xffffff, 0.4), N * LEN),
+      beads = new T.InstancedMesh(new T.SphereGeometry(0.13, 10, 8), simMat(T, 0xffffff, 0.4), N * LEN),
       white = new T.Mesh(
         new T.SphereGeometry(1, 32, 20),
         new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.1, depthWrite: false }),
@@ -782,7 +754,7 @@ SIMS["egg-threads"] = {
     scene.add(white, beads);
     S.ambient.intensity = 1.5;
     c2Look(S, [0, 0, 9.6], [0, 0, 0], 5, 14);
-    const cooked = () => c2Clamp((hottest - 62) / 22);
+    const cooked = () => simClamp((hottest - 62) / 22);
     const place = () => {
       const c = cooked(),
         e = c * c * (3 - 2 * c),
@@ -838,8 +810,8 @@ SIMS["nucleus-tug"] = {
         [-0.3, -0.5, 0.35],
       ].map((p) => c2Mesh(T, ball, 0x9aa3b5, p, 0.45)),
       mover = c2Mesh(T, ball, 0xff5a4d, [1, 0, 0], 0.45),
-      pull = c2Arrow(S, 0x6fe08a, 0.09),
-      push = c2Arrow(S, 0xffd24a, 0.09),
+      pull = simArrow(S, 0x6fe08a, 0.09),
+      push = simArrow(S, 0xffd24a, 0.09),
       pullTag = S.label("strong pull", [0, 0, 0], 0.5),
       pushTag = S.label("electric push", [0, 0, 0], 0.5),
       moverTag = S.label("proton", [0, 0, 0.6], 0.4),
@@ -857,8 +829,8 @@ SIMS["nucleus-tug"] = {
         held = strong > electric;
       mover.position.x = moverTag.position.x = x;
       neutrons.forEach((n) => (n.visible = withNeutrons));
-      pull.set([x, 0.8, 0], [-Math.min(strong, 3.2), 0, 0]);
-      push.set([x, -0.8, 0], [electric, 0, 0]);
+      pull.set(x, 0.8, 0, -Math.min(strong, 3.2), 0, 0);
+      push.set(x, -0.8, 0, electric, 0, 0);
       pullTag.visible = strong > 0.05;
       pullTag.position.set(x - 0.6, 1.25, 0);
       pushTag.position.set(x + 0.6, -1.25, 0);
@@ -999,7 +971,7 @@ SIMS["force-diagrams"] = {
   run(S) {
     const { T, scene } = S,
       groups = FORCE_THINGS.map(() => new T.Group()),
-      arrows = [0xffd24a, 0x6fe0ff, 0xff9a8a].map((c) => c2Arrow(S, c, 0.08)),
+      arrows = [0xffd24a, 0x6fe0ff, 0xff9a8a].map((c) => simArrow(S, c, 0.08)),
       tags = arrows.map(() => S.label("", [0, 0, 0], 0.5)),
       [book, bucket, kite, cone] = groups,
       hand = S.label("flyer's hand", [-2.6, 1, 0], 0.42),
@@ -1022,7 +994,7 @@ SIMS["force-diagrams"] = {
     );
     kite.add(
       new T.Mesh(new T.PlaneGeometry(1.3, 1.3).rotateZ(Math.PI / 4), paper).translateX(1.2).translateY(3.8),
-      atomStick(T, new T.Vector3(1.2, 3.8, 0), new T.Vector3(-2.8, 0.5, 0), 0.02, chemMat(T, 0xffffff, 0.9)),
+      simRod(T, new T.Vector3(1.2, 3.8, 0), new T.Vector3(-2.8, 0.5, 0), 0.02, simMat(T, 0xffffff, 0.9)),
       c2Mesh(T, new T.SphereGeometry(0.16, 12, 10), 0xd9a066, [-2.8, 0.5, 0], 0.7),
     );
     cone.add(new T.Mesh(new T.ConeGeometry(0.65, 1, 28, 1, true).rotateX(Math.PI), paper).translateY(3));
@@ -1039,9 +1011,9 @@ SIMS["force-diagrams"] = {
       arrows.forEach((a, i) => {
         const f = t.forces[i],
           on = !!f && (f[3] ? touch : far);
-        a.group.visible = tags[i].visible = on;
+        a.g.visible = tags[i].visible = on;
         if (!on) return;
-        a.set(t.at, [f[1] * pull, f[2] * pull, 0]);
+        a.set(...t.at, f[1] * pull, f[2] * pull, 0);
         tags[i].position.set(
           t.at[0] + f[1] * pull + Math.sign(f[1]) * 0.9,
           t.at[1] + f[2] * pull + Math.sign(f[2]) * 0.3,
@@ -1092,7 +1064,7 @@ SIMS["jar-on-balance"] = {
       const a = (i / 10) * 6.283,
         dir = new T.Vector3(Math.cos(a), Math.sin(a) * 0.8 + 0.15, Math.sin(a * 3) * 0.4).normalize();
       rays.add(
-        atomStick(
+        simRod(
           T,
           bulb.position.clone().addScaledVector(dir, 0.3),
           bulb.position.clone().addScaledVector(dir, 2.3),
@@ -1140,7 +1112,7 @@ SIMS["jar-on-balance"] = {
         zoom = (JAR_ZOOMS[zeros] || `1 and ${zeros} zeros`) + " times";
       rays.visible = on;
       bulb.material.color.setHex(on ? 0xfff2a0 : 0x555b66);
-      needle.rotation.z = c2Clamp(steps / 10) * (Math.PI / 2);
+      needle.rotation.z = simClamp(steps / 10) * (Math.PI / 2);
       panel.set(
         ["Kitchen scale: 250 g", zeros ? `Dial: ${zoom} bigger` : "Dial: not enlarged"].concat(
           sum ? [`${joules} J ÷ c² (9 and 16 zeros)`, `= ${words} of a gram`] : [],
@@ -1255,8 +1227,8 @@ SIMS["moong-in-dark"] = {
   title: "Dark cupboard moong",
   run(S) {
     const { T, scene } = S,
-      pale = chemMat(T, 0xf2e6a8, 0.7),
-      green = chemMat(T, 0x4caf50, 0.7),
+      pale = simMat(T, 0xf2e6a8, 0.7),
+      green = simMat(T, 0x4caf50, 0.7),
       leaf = new T.SphereGeometry(1, 16, 10),
       plants = [-2.2, 2.2].map((x, i) => {
         const seed = c2Mesh(T, new T.SphereGeometry(0.34, 16, 12), 0xb9c46a, [x, 0.62, 0.25], 0.7),
@@ -1298,12 +1270,12 @@ SIMS["moong-in-dark"] = {
     const show = () => {
       const grown = 1 - Math.exp(-days / 3.5),
         store = Math.max(0, 1 - days / 9),
-        droop = c2Clamp((days - 9) / 3);
+        droop = simClamp((days - 9) / 3);
       plants.forEach(({ x, seed, shoot, leaves, store: tag }, i) => {
         const h = (i ? 1.9 : 4.4) * grown,
           lean = i ? 0.1 : 0.25 + droop * 1.5,
           tip = new T.Vector3(x + lean, 0.62 + h - (i ? 0 : droop * h * 0.45), 0),
-          size = i ? 0.5 * c2Clamp((days - 2.5) / 4) : 0.14 * c2Clamp((days - 2) / 3);
+          size = i ? 0.5 * simClamp((days - 2.5) / 4) : 0.14 * simClamp((days - 2) / 3);
         shoot.geometry.dispose();
         shoot.visible = days > 0.4;
         shoot.geometry = new T.TubeGeometry(
@@ -1357,8 +1329,8 @@ SIMS["plate-follows-magnet"] = {
       wheel = new T.Group(),
       swirls = new T.Group(),
       swirlMat = new T.MeshBasicMaterial({ color: 0x6fe0ff, transparent: true }),
-      drag = c2Arrow(S, 0xffd24a, 0.08),
-      slow = c2Arrow(S, 0xff8a8a, 0.08),
+      drag = simArrow(S, 0xffd24a, 0.08),
+      slow = simArrow(S, 0xff8a8a, 0.08),
       dragTag = S.label("yellow: plate is dragged", [0, -0.9, 2.4], 0.75),
       slowTag = S.label("pink: magnet is slowed", [0, 3, 0], 0.75);
     let speed = 3,
@@ -1398,8 +1370,8 @@ SIMS["plate-follows-magnet"] = {
         s = Math.sin(turned),
         force = (speed / 6) * follow() * 3.2;
       wheel.rotation.y = turned;
-      drag.set([1.5 * c, 0.3, -1.5 * s], [-s * force, 0, -c * force]);
-      slow.set([-1.5 * c, 1.5, 1.5 * s], [-s * force, 0, -c * force]);
+      drag.set(1.5 * c, 0.3, -1.5 * s, -s * force, 0, -c * force);
+      slow.set(-1.5 * c, 1.5, 1.5 * s, -s * force, 0, -c * force);
       dragTag.visible = slowTag.visible = force > 0.05;
     };
     const show = () => {
@@ -1409,7 +1381,7 @@ SIMS["plate-follows-magnet"] = {
       slotBars.visible = slots;
       swirls.visible = metal && speed > 0;
       swirls.children.forEach((r) => r.scale.setScalar(slots ? 0.5 : 1));
-      swirlMat.opacity = c2Clamp(0.25 + (speed / 6) * follow() * 1.6);
+      swirlMat.opacity = simClamp(0.25 + (speed / 6) * follow() * 1.6);
       if (S.calm) plateSpeed = 0;
       place();
       S.say(

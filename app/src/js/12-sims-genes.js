@@ -10,20 +10,6 @@ const geneHash = (a, b, c, d) => {
   h = Math.imul(h ^ (h >>> 13), 1274126177);
   return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
 };
-// a flat board to draw letters on: geneBoard(S, [wide, high], [x, y, z], pixels across) gives the drawing context g,
-// its size in pixels (w, h) and done() to call after drawing
-function geneBoard(S, [w, h], [x, y, z], px) {
-  const { T } = S,
-    cv = document.createElement("canvas"),
-    map = new T.CanvasTexture(cv),
-    mesh = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map, transparent: true }));
-  cv.width = px;
-  cv.height = Math.round((px * h) / w);
-  map.colorSpace = T.SRGBColorSpace;
-  mesh.position.set(x, y, z);
-  S.scene.add(mesh);
-  return { g: cv.getContext("2d"), w: cv.width, h: cv.height, done: () => (map.needsUpdate = true) };
-}
 // one DNA letter in its coloured square on a board; frame is the colour of a ring round it (or none)
 function geneTile(g, ch, x, y, size, frame) {
   g.fillStyle = geneCss(ch);
@@ -64,15 +50,6 @@ function geneCrowd(S, geo, most) {
     },
   };
 }
-// a round bar between two points
-function geneBar(T, a, b, r, mat) {
-  const va = new T.Vector3(...a),
-    vb = new T.Vector3(...b),
-    m = new T.Mesh(new T.CylinderGeometry(r, r, va.distanceTo(vb), 10), mat);
-  m.position.copy(va).add(vb).multiplyScalar(0.5);
-  m.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), vb.sub(va).normalize());
-  return m;
-}
 const genePlural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
 
 SIMS["copy-of-a-copy"] = {
@@ -84,11 +61,11 @@ SIMS["copy-of-a-copy"] = {
       CELL = 40,
       LEFT = 150,
       ORIGINAL = "ATGGCTTACGAT",
-      board = geneBoard(S, [8, 5.6], [0, 0, 0], 640),
+      board = simSheet(T, 8, 5.6, 640, true),
       enzyme = lifeMesh(T, new T.TorusGeometry(0.34, 0.09, 12, 28), lifeMat(T, 0xc9a2ff), [0, 0, 0.12]),
       checker = lifeMesh(T, new T.SphereGeometry(0.16, 16, 12), lifeMat(T, 0x59e07a), [0, 0, 0.2]),
       name = S.label("copying enzyme", [0, 0, 0.3], 0.5);
-    scene.add(enzyme, checker);
+    scene.add(board.mesh, enzyme, checker);
     camera.position.set(0, -1.6, 8.5);
     orbit.target.set(0, 0, 0);
     orbit.minDistance = 4;
@@ -108,7 +85,7 @@ SIMS["copy-of-a-copy"] = {
       );
     };
     const draw = () => {
-      const { g, w, h } = board,
+      const { g, W: w, H: h } = board,
         rows = [ORIGINAL.split("")];
       let caught = 0;
       for (let c = 1; c <= copies; c++)
@@ -283,7 +260,7 @@ SIMS["melanin-sunshade"] = {
       [0.5, 1.3],
       [1.5, 1.2],
     ]) {
-      scene.add(geneBar(T, [0, -0.05, 0.5], [ax, ay, 0.5], 0.06, cytMat));
+      scene.add(simRod(T, [0, -0.05, 0.5], [ax, ay, 0.5], 0.06, cytMat));
       for (let p = 1; p <= 3; p++) {
         const dot = lifeMesh(T, new T.SphereGeometry(0.08, 10, 8), parcelMat, [
           (ax * p) / 3.4,
@@ -464,7 +441,7 @@ SIMS["bean-hill"] = {
       pegs.put(pegList);
       balls.put(ballList);
       geneClear(path);
-      way.slice(1).forEach((p, i) => path.add(geneBar(T, way[i], p, 0.035, pathMat)));
+      way.slice(1).forEach((p, i) => path.add(simRod(T, way[i], p, 0.035, pathMat)));
       const mid = bins.filter((_, k) => Math.abs(k - rows / 2) <= 1).reduce((a, b) => a + b, 0);
       top.userData.set(`${count} beans, ${genePlural(rows, "row")} of pegs`);
       S.say(
@@ -553,11 +530,11 @@ SIMS["guide-race"] = {
       ROWS = 12,
       CELL = 32,
       TARGET = 87,
-      board = geneBoard(S, [8, 4.8], [0, 0, 0], COLS * CELL),
+      board = simSheet(T, 8, 4.8, COLS * CELL, true),
       cas9 = lifeMesh(T, new T.SphereGeometry(0.5, 24, 16), lifeMat(T, 0x9fb7ff, 0.45), [0, 0, 0.25], [1, 0.8, 0.5]),
       guideName = S.label("", [0, 2.85, 0], 0.5),
       casName = S.label("Cas9", [0, 0, 0.6], 0.42);
-    scene.add(cas9);
+    scene.add(board.mesh, cas9);
     camera.position.set(0, -1.2, 8);
     orbit.target.set(0, 0.2, 0);
     orbit.minDistance = 4;
@@ -570,7 +547,7 @@ SIMS["guide-race"] = {
       strand = Array.from({ length: COLS * ROWS }, () => GENE_LETTERS[Math.floor(rand() * 4)]).join("");
     };
     const draw = () => {
-      const { g, w, h } = board,
+      const { g, W: w, H: h } = board,
         guide = strand.slice(TARGET, TARGET + len),
         mark = Array(strand.length).fill(0);
       let places = 0;
@@ -715,7 +692,7 @@ SIMS["take-away-a-dot"] = {
           );
       });
       for (const [a, b] of edges)
-        if (!gone.has(a) && !gone.has(b)) group.add(geneBar(T, at[a].toArray(), at[b].toArray(), 0.018, lineMat));
+        if (!gone.has(a) && !gone.has(b)) group.add(simRod(T, at[a].toArray(), at[b].toArray(), 0.018, lineMat));
       hubName.visible = !noHub;
       S.say(
         `${N} dots. The biggest hub has ${deg[hub]} lines; most dots have 1 or 2. ` +
@@ -765,7 +742,7 @@ SIMS["backbone-bend"] = {
         spot = ([x, y], f, [u, v]) => [x + (u - x) * f - cx, y + (v - y) * f - cy, 0];
       geneClear(chain);
       for (let i = 0; i < pieces; i++) {
-        chain.add(geneBar(T, spot(pts[i], 0.06, pts[i + 1]), spot(pts[i], 0.94, pts[i + 1]), 0.26, boneMat));
+        chain.add(simRod(T, spot(pts[i], 0.06, pts[i + 1]), spot(pts[i], 0.94, pts[i + 1]), 0.26, boneMat));
         if (i) chain.add(lifeMesh(T, new T.SphereGeometry(0.2, 14, 10), padMat, spot(pts[i], 0, pts[i])));
       }
       top.userData.set(`${genePlural(pieces, "piece")}, ${genePlural(pieces - 1, "joint")}`);
@@ -810,8 +787,8 @@ SIMS["sleeping-grip"] = {
         body = [H[0] + 0.3, H[1] + 0.4];
       geneClear(leg);
       leg.add(
-        geneBar(T, [...B, 0], [...A, 0], 0.08, legMat),
-        geneBar(T, [...A, 0], [...H, 0], 0.11, legMat),
+        simRod(T, [...B, 0], [...A, 0], 0.08, legMat),
+        simRod(T, [...A, 0], [...H, 0], 0.11, legMat),
         lifeMesh(T, new T.SphereGeometry(0.14, 12, 10), legMat, [...A, 0]),
         lifeMesh(T, new T.SphereGeometry(1, 28, 20), brown, [...body, 0], [1, 0.66, 0.62]),
         lifeMesh(T, new T.SphereGeometry(0.36, 20, 14), dark, [body[0] + 0.95, body[1] + 0.5, 0]),
@@ -829,8 +806,8 @@ SIMS["sleeping-grip"] = {
       ]) {
         const fan = dir > 0 ? z * 0.6 : 0;
         leg.add(
-          geneBar(T, [...B, z * 0.3], [P1[0] * dir, P1[1], z + fan * 0.5], 0.065, legMat),
-          geneBar(T, [P1[0] * dir, P1[1], z + fan * 0.5], [P2[0] * dir, P2[1], z + fan], 0.055, legMat),
+          simRod(T, [...B, z * 0.3], [P1[0] * dir, P1[1], z + fan * 0.5], 0.065, legMat),
+          simRod(T, [P1[0] * dir, P1[1], z + fan * 0.5], [P2[0] * dir, P2[1], z + fan], 0.055, legMat),
         );
       }
       // the tendon: a cord from the muscle on the shin, round the back of the ankle, down the leg and under the toes
@@ -841,7 +818,7 @@ SIMS["sleeping-grip"] = {
         [P1[0], P1[1] - 0.03, 0.14],
         [P2[0], P2[1], 0.14],
       ];
-      cord.slice(1).forEach((p, i) => leg.add(geneBar(T, cord[i], p, 0.04, cordMat)));
+      cord.slice(1).forEach((p, i) => leg.add(simRod(T, cord[i], p, 0.04, cordMat)));
       names[0].position.set(A[0] - 0.75, A[1] + 0.1, 0);
       names[1].position.set(A[0] / 2 - 0.9, (A[1] + B[1]) / 2 - 0.1, 0);
       names[2].position.set(1.3, -0.05, 0);
@@ -1012,7 +989,7 @@ SIMS["which-piece-grows"] = {
           for (let i = 0; i < n; i++) {
             const lean = (i - (n - 1) / 2) * 0.22;
             piece.add(
-              geneBar(
+              simRod(
                 T,
                 [x, y, 0.15],
                 [x + lean * long * 1.6, y - long * (1 - Math.abs(lean) * 0.5), 0.15 + (i % 2) * 0.2],
@@ -1027,12 +1004,12 @@ SIMS["which-piece-grows"] = {
       if (which < 2) {
         const stem = lifeMat(T, 0x4caf50);
         if (!p.bud) stem.color.lerp(new T.Color(0x8a6a3a), day / 21);
-        piece.add(geneBar(T, [0, -0.75, 0.1], [0, which ? 1.0 : 1.35, 0.1], 0.055, stem));
+        piece.add(simRod(T, [0, -0.75, 0.1], [0, which ? 1.0 : 1.35, 0.1], 0.055, stem));
         if (p.bud) {
           for (const y of [-0.2, 0.95]) piece.add(lifeMesh(T, new T.SphereGeometry(0.085, 12, 10), stem, [0, y, 0.1]));
           piece.add(leaf(-0.32, 1.05, 0.1, 1, 0.5), leaf(0.32, 1.05, 0.1, 1, -0.5));
           for (const d of [-1, 1]) {
-            piece.add(geneBar(T, [0, 0.95, 0.12], [d * 0.45 * g, 0.95 + 0.75 * g, 0.2], 0.035, green));
+            piece.add(simRod(T, [0, 0.95, 0.12], [d * 0.45 * g, 0.95 + 0.75 * g, 0.2], 0.035, green));
             if (g > 0.1) piece.add(leaf(d * (0.45 * g + 0.15), 0.95 + 0.8 * g, 0.2, g, d * -0.9));
           }
           if (g) roots(0, -0.2, 5, g * 0.9);
@@ -1040,7 +1017,7 @@ SIMS["which-piece-grows"] = {
       } else if (which < 4) {
         piece.add(lifeMesh(T, new T.SphereGeometry(0.75, 24, 16), lifeMat(T, 0xcfa56c), [0, 0.2, 0], [1, 0.62, 0.7]));
         if (p.bud) {
-          piece.add(geneBar(T, p.bud, [0.12, 0.62 + 1.5 * g, 0.3], 0.05, lifeMat(T, 0x6f9a4a)));
+          piece.add(simRod(T, p.bud, [0.12, 0.62 + 1.5 * g, 0.3], 0.05, lifeMat(T, 0x6f9a4a)));
           if (g > 0.1) piece.add(leaf(-0.2, 0.62 + 1.4 * g, 0.3, g, 0.6), leaf(0.44, 0.62 + 1.5 * g, 0.3, g, -0.6));
           if (g) roots(0, -0.15, 5, g * 0.8);
         }
@@ -1048,7 +1025,7 @@ SIMS["which-piece-grows"] = {
         piece.add(lifeMesh(T, new T.CylinderGeometry(0.5, 0.42, 0.4, 24), lifeMat(T, 0xf0802a), [0, 0.22, 0]));
         for (let i = 0; i < 5; i++) {
           const lean = (i - 2) * 0.3 * g;
-          piece.add(geneBar(T, [0, 0.42, 0.05], [lean, 0.45 + 1.5 * g, 0.05], 0.03, green));
+          piece.add(simRod(T, [0, 0.42, 0.05], [lean, 0.45 + 1.5 * g, 0.05], 0.03, green));
           if (g > 0.1) piece.add(leaf(lean, 0.5 + 1.5 * g, 0.05, g * 0.8, Math.PI / 2 - lean));
         }
         if (g) roots(0, 0.02, 3, g * 0.3);

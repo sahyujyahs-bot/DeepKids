@@ -64,7 +64,7 @@ function rsMarkRead(id) {
   const st = rsSt();
   if (st.read[id]) return false;
   st.read[id] = today;
-  celebrate();
+  smallWin();
   toast("Lovely. Your next one will be ready next week.");
   return true;
 }

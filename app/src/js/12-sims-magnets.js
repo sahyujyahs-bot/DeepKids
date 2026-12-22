@@ -3,8 +3,7 @@
    A field is a function B(x, y, z) -> [bx, by, bz]. Make one with magPoles (a bar magnet) or magCurrents (pieces of wire
    that carry a current; magLoop gives the pieces of one round turn). Then: magTrace follows a field into a field line,
    magDraw draws lines as thin tubes with arrowheads, magNeedles makes compass needles that turn to a field, magAlong
-   walks along any bent line, magArrowheads is a set of small cones, and magDrag lets the child slide a thing over the
-   table without turning the view. */
+   walks along any bent line, and magArrowheads is a set of small cones. */
 
 // the field of magnet poles: each pole is [x, y, z, strength], a north pole + and a south pole −. The field points away
 // from north poles and towards south poles, and fades with the square of the distance from each pole. Outside a bar
@@ -189,41 +188,6 @@ function magNeedles(T, spots, size) {
     },
   };
 }
-// the child drags a thing over the table (the flat plane y = 0): a touch within `reach` of spot ([x, y, z], read
-// afresh at each touch) takes hold, move(x, z) is called as the finger goes, and the view does not turn meanwhile
-function magDrag(S, spot, reach, move) {
-  const cv = S.gl.domElement,
-    ray = new S.T.Raycaster(),
-    table = new S.T.Plane(new S.T.Vector3(0, 1, 0), 0),
-    hit = new S.T.Vector3();
-  let held = false;
-  const touch = (e) => {
-    const r = cv.getBoundingClientRect();
-    ray.setFromCamera(
-      new S.T.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2),
-      S.camera,
-    );
-    return ray.ray.intersectPlane(table, hit);
-  };
-  const drop = () => {
-    held = false;
-    S.orbit.enabled = true;
-  };
-  // heard before the engine's own listener (capture), so that the view stays still while the thing is held
-  cv.addEventListener(
-    "pointerdown",
-    (e) => {
-      if (!touch(e) || Math.hypot(hit.x - spot[0], hit.z - spot[2]) > reach) return;
-      held = true;
-      S.orbit.enabled = false;
-      cv.setPointerCapture(e.pointerId);
-    },
-    true,
-  );
-  cv.addEventListener("pointermove", (e) => held && touch(e) && move(hit.x, hit.z));
-  cv.addEventListener("pointerup", drop);
-  cv.addEventListener("pointercancel", drop);
-}
 // a traced line seen in a mirror across the table's middle line (z to −z). A field that is the same all the way
 // round the x axis has the same lines on both sides, pointing the same way.
 const magMirror = ({ pts, closed }) => ({ pts: pts.map(([x, y, z]) => [x, y, -z]), closed });
@@ -340,9 +304,14 @@ SIMS["magnet-field"] = {
       aim();
       tell();
     };
-    magDrag(S, spot, 1.1, (x, z) => {
-      dragMe.visible = false;
-      place(x, z);
+    simDrag(S, {
+      table: true,
+      where: () => [spot[0], spot[2]],
+      reach: 1.1,
+      move(x, z) {
+        dragMe.visible = false;
+        place(x, z);
+      },
     });
     S.slider("Walk the compass round", [0, 360, 35, 1], "°", (v) => {
       const a = (v * Math.PI) / 180;

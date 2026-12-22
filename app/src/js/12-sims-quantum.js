@@ -5,25 +5,6 @@
    and spacePlay (12-sims-space.js), earthSkin, onEarth, DEG, EARTH_KM and EARTH_GM (12-sims-seasons.js). */
 
 // ---- Pieces the scenes here share --------------------------------------------------------------------------------------
-// a flat board to draw on (a graph, a screen): w and h in the scene, px drawing dots across; gives { mesh, g, W, H, done }
-const quantumBoard = (T, w, h, px) => {
-  const cv = document.createElement("canvas"),
-    g = cv.getContext("2d");
-  cv.width = px;
-  cv.height = Math.round((px * h) / w);
-  const map = new T.CanvasTexture(cv),
-    mesh = new T.Mesh(
-      new T.PlaneGeometry(w, h),
-      new T.MeshBasicMaterial({ map, transparent: true, side: T.DoubleSide }),
-    );
-  return { mesh, g, W: cv.width, H: cv.height, done: () => (map.needsUpdate = true) };
-};
-// a plain shape with a colour, put in place
-const quantumMesh = (T, geo, color, [x, y, z], extra = {}) => {
-  const m = new T.Mesh(geo, new T.MeshStandardMaterial({ color, roughness: 0.7, ...extra }));
-  m.position.set(x, y, z);
-  return m;
-};
 // the colour the eye sees for light of a wavelength (in nanometres), as [red, green, blue] from 0 to 1 (a rough match)
 const quantumHue = (nm) => {
   const k = (a, b) => Math.max(0, Math.min(1, (nm - a) / (b - a)));
@@ -77,19 +58,19 @@ function gapBench(S, sourceName, say) {
       colour: [0.6, 1, 0.7],
       ripples: false,
     },
-    screen = quantumBoard(T, GAP_HALF * 2, 3, 384),
-    floor = quantumBoard(T, 8, GAP_HALF * 2, 160),
+    screen = simSheet(T, GAP_HALF * 2, 3, 384),
+    floor = simSheet(T, 8, GAP_HALF * 2, 160),
     pixels = floor.g.createImageData(floor.W, floor.H),
     wallColour = 0x8f7a5c,
     wallAt = (z0, z1, color = wallColour) =>
-      quantumMesh(T, new T.BoxGeometry(0.14, 0.9, z1 - z0), color, [0, 0.45, (z0 + z1) / 2]),
+      simShape(T, new T.BoxGeometry(0.14, 0.9, z1 - z0), color, [0, 0.45, (z0 + z1) / 2]),
     shutters = [-GAP_Z, GAP_Z].map((z) => wallAt(z - 0.16, z + 0.16, 0xd9534f)),
     eyes = [-GAP_Z, GAP_Z].map((z) =>
-      quantumMesh(T, new T.BoxGeometry(0.3, 0.3, 0.3), 0x7fe0ff, [0.2, 1.1, z], { emissive: 0x2a7fa0 }),
+      simShape(T, new T.BoxGeometry(0.3, 0.3, 0.3), 0x7fe0ff, [0.2, 1.1, z], { emissive: 0x2a7fa0 }),
     ),
-    source = quantumMesh(T, new T.CylinderGeometry(0.28, 0.34, 0.5, 20), 0xc9ced8, [GAP_SOURCE, 0.3, 0]),
+    source = simShape(T, new T.CylinderGeometry(0.28, 0.34, 0.5, 20), 0xc9ced8, [GAP_SOURCE, 0.3, 0]),
     marbles = Array.from({ length: 12 }, () =>
-      quantumMesh(T, new T.SphereGeometry(0.11, 12, 8), 0xff9d3c, [GAP_SOURCE, 0.35, 0]),
+      simShape(T, new T.SphereGeometry(0.11, 12, 8), 0xff9d3c, [GAP_SOURCE, 0.35, 0]),
     ),
     flights = []; // marbles on their way: { ball, z (where it lands), t }
   let owed = 0,
@@ -99,7 +80,7 @@ function gapBench(S, sourceName, say) {
   floor.mesh.rotation.x = -Math.PI / 2;
   floor.mesh.position.y = 0.02;
   source.rotation.z = Math.PI / 2;
-  const ground = quantumMesh(T, new T.BoxGeometry(8.4, 0.2, GAP_HALF * 2 + 0.4), 0x1b2238, [0, -0.1, 0]);
+  const ground = simShape(T, new T.BoxGeometry(8.4, 0.2, GAP_HALF * 2 + 0.4), 0x1b2238, [0, -0.1, 0]);
   scene.add(ground, floor.mesh, screen.mesh, source, ...shutters, ...eyes, ...marbles);
   scene.add(wallAt(-GAP_HALF, -GAP_Z - 0.16), wallAt(-GAP_Z + 0.16, GAP_Z - 0.16), wallAt(GAP_Z + 0.16, GAP_HALF));
   S.label("Screen", [GAP_FAR, 3.55, 0], 0.8);
@@ -332,7 +313,7 @@ SIMS["half-life-box"] = {
       tray = new T.Group(),
       balls = new T.InstancedMesh(new T.SphereGeometry(0.14, 12, 8), new T.MeshBasicMaterial(), most),
       ring = new T.Mesh(new T.TorusGeometry(0.24, 0.045, 8, 24), new T.MeshBasicMaterial({ color: 0xff5fa2 })),
-      graph = quantumBoard(T, 8.6, 3.8, 512),
+      graph = simSheet(T, 8.6, 3.8, 512),
       hud = mechText(S, [-4, 5, 0], 0.009, 2, true),
       spot = (i) => [((i % HALF_COLS) - (HALF_COLS - 1) / 2) * 0.37, 0.16, (Math.floor(i / HALF_COLS) - 7) * 0.37],
       m4 = new T.Matrix4();
@@ -345,7 +326,7 @@ SIMS["half-life-box"] = {
       shake = false,
       history = [];
     ring.rotation.x = Math.PI / 2;
-    tray.add(balls, ring, quantumMesh(T, new T.BoxGeometry(7.8, 0.1, 5.9), 0x1b2238, [0, -0.05, 0]));
+    tray.add(balls, ring, simShape(T, new T.BoxGeometry(7.8, 0.1, 5.9), 0x1b2238, [0, -0.05, 0]));
     graph.mesh.position.set(0.5, 2.5, -3.2);
     graph.mesh.rotation.x = -0.35;
     scene.add(tray, graph.mesh);
@@ -476,9 +457,7 @@ SIMS["grow-a-shape"] = {
   run(S) {
     const { T, scene, camera } = S,
       shape = new T.Group(),
-      corners = Array.from({ length: 16 }, () =>
-        quantumMesh(T, new T.SphereGeometry(0.1, 14, 10), 0xffffff, [0, 0, 0]),
-      ),
+      corners = Array.from({ length: 16 }, () => simShape(T, new T.SphereGeometry(0.1, 14, 10), 0xffffff, [0, 0, 0])),
       edges = [],
       hud = mechText(S, [-3, 3, 0], 0.009, 3, true),
       up = new T.Vector3(0, 1, 0),
@@ -486,7 +465,7 @@ SIMS["grow-a-shape"] = {
     for (let a = 0; a < 16; a++)
       for (let j = 0; j < 4; j++)
         if (!(a & (1 << j))) {
-          const rod = quantumMesh(T, new T.CylinderGeometry(0.035, 0.035, 1, 8), 0xffffff, [0, 0, 0]);
+          const rod = simShape(T, new T.CylinderGeometry(0.035, 0.035, 1, 8), 0xffffff, [0, 0, 0]);
           edges.push({ a, b: a | (1 << j), j, rod });
           shape.add(rod);
         }
@@ -566,7 +545,7 @@ SIMS["triangle-on-a-ball"] = {
   title: "A triangle on a ball",
   run(S) {
     const { T, scene, camera } = S,
-      ball = quantumMesh(T, new T.SphereGeometry(BALL_R, 48, 32), 0x2e5fa8, [0, 0, 0]),
+      ball = simShape(T, new T.SphereGeometry(BALL_R, 48, 32), 0x2e5fa8, [0, 0, 0]),
       grid = new T.LineSegments(
         new T.WireframeGeometry(new T.SphereGeometry(BALL_R * 1.002, 12, 8)),
         new T.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.16 }),
@@ -575,7 +554,7 @@ SIMS["triangle-on-a-ball"] = {
         (c) => new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: c })),
       ),
       walkers = [0, 1].map(() =>
-        quantumMesh(T, new T.SphereGeometry(0.14, 16, 12), 0xffffff, [0, 0, 0], { emissive: 0x888888 }),
+        simShape(T, new T.SphereGeometry(0.14, 16, 12), 0xffffff, [0, 0, 0], { emissive: 0x888888 }),
       ),
       names = [
         S.label("90°", [0, 0, 0], 0.62),
@@ -654,7 +633,7 @@ SIMS["galaxy-edge-speed"] = {
       marks = [2, GALAXY_EDGE].map((r) => ({
         r,
         a: 0,
-        ball: quantumMesh(T, new T.SphereGeometry(0.13, 14, 10), 0xffc83d, [0, 0, 0], { emissive: 0xaa7a10 }),
+        ball: simShape(T, new T.SphereGeometry(0.13, 14, 10), 0xffc83d, [0, 0, 0], { emissive: 0xaa7a10 }),
       })),
       names = [S.label("Inner star", [0, 0, 0], 0.6), S.label("Edge star", [0, 0, 0], 0.6)],
       cloud = new T.Mesh(
@@ -662,7 +641,7 @@ SIMS["galaxy-edge-speed"] = {
         new T.MeshBasicMaterial({ color: 0x9a6cff, transparent: true, opacity: 0, depthWrite: false }),
       ),
       cloudName = S.label("Unseen matter: a guess", [0, -0.9, 4.4], 0.62),
-      graph = quantumBoard(T, 8.6, 3.6, 512),
+      graph = simSheet(T, 8.6, 3.6, 512),
       hud = mechText(S, [-4, 6, 0], 0.009, 2, true);
     let halo = 0;
     graph.mesh.position.set(0.6, 3.6, -4.2);
@@ -758,11 +737,11 @@ SIMS["fireflies-in-step"] = {
       together = 0;
     scene.add(
       flies,
-      quantumMesh(T, new T.CylinderGeometry(0.28, 0.42, 2.6, 12), 0x4a3524, [0, 1.3, 0]),
-      quantumMesh(T, new T.SphereGeometry(2, 24, 16), 0x16321f, [0, 4, 0]),
-      quantumMesh(T, new T.SphereGeometry(1.5, 24, 16), 0x183823, [-1.5, 3.3, 0.3]),
-      quantumMesh(T, new T.SphereGeometry(1.5, 24, 16), 0x142e1c, [1.5, 3.4, -0.2]),
-      quantumMesh(T, new T.CylinderGeometry(7, 7, 0.2, 40), 0x0f1c14, [0, -0.1, 0]),
+      simShape(T, new T.CylinderGeometry(0.28, 0.42, 2.6, 12), 0x4a3524, [0, 1.3, 0]),
+      simShape(T, new T.SphereGeometry(2, 24, 16), 0x16321f, [0, 4, 0]),
+      simShape(T, new T.SphereGeometry(1.5, 24, 16), 0x183823, [-1.5, 3.3, 0.3]),
+      simShape(T, new T.SphereGeometry(1.5, 24, 16), 0x142e1c, [1.5, 3.4, -0.2]),
+      simShape(T, new T.CylinderGeometry(7, 7, 0.2, 40), 0x0f1c14, [0, -0.1, 0]),
       spaceStars(T, 40),
     );
     S.ambient.intensity = 0.5;
@@ -852,7 +831,7 @@ SIMS["sunlight-thins"] = {
           depthWrite: false,
         }),
       ),
-      card = quantumBoard(T, 1, 1, 256),
+      card = simSheet(T, 1, 1, 256),
       hud = mechText(S, [-5, 4, 0], 0.009, 3, true),
       cardName = S.label("", [0, 0, 0], 0.62);
     beam.rotation.z = Math.PI / 2;
@@ -861,14 +840,14 @@ SIMS["sunlight-thins"] = {
     scene.add(
       beam,
       card.mesh,
-      quantumMesh(T, new T.SphereGeometry(0.55, 32, 20), 0xffc83d, [THIN_SUN_X, 0, 0], { emissive: 0xffa800 }),
+      simShape(T, new T.SphereGeometry(0.55, 32, 20), 0xffc83d, [THIN_SUN_X, 0, 0], { emissive: 0xffa800 }),
     );
     const glow = spaceGlow(T, 0xffd27a, 3);
     glow.position.set(THIN_SUN_X, 0, 0);
     scene.add(glow);
     S.label("Sun", [THIN_SUN_X, 1.0, 0], 0.7);
     ORRERY_PLANETS.forEach((p) => {
-      scene.add(quantumMesh(T, new T.SphereGeometry(0.1, 12, 8), p.color, [THIN_SUN_X + thinDrawn(p.a), -2.1, 0]));
+      scene.add(simShape(T, new T.SphereGeometry(0.1, 12, 8), p.color, [THIN_SUN_X + thinDrawn(p.a), -2.1, 0]));
       if (["Earth", "Jupiter", "Neptune"].includes(p.name))
         S.label(p.name, [THIN_SUN_X + thinDrawn(p.a), -2.6, 0], 0.6);
     });
@@ -939,10 +918,10 @@ SIMS["orbit-heights"] = {
         new T.SphereGeometry(1, 48, 32),
         new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 }),
       ),
-      pin = quantumMesh(T, new T.SphereGeometry(0.09, 10, 8), 0xff3b3b, [0, 0, 0], { emissive: 0xaa0000 }),
+      pin = simShape(T, new T.SphereGeometry(0.09, 10, 8), 0xff3b3b, [0, 0, 0], { emissive: 0xaa0000 }),
       arm = new T.Group(),
-      sat = quantumMesh(T, new T.BoxGeometry(0.4, 0.28, 0.28), 0xe8e8f0, [0, 0, 0]),
-      wings = quantumMesh(T, new T.BoxGeometry(0.08, 0.03, 1.2), 0x3d6fd6, [0, 0, 0]),
+      sat = simShape(T, new T.BoxGeometry(0.4, 0.28, 0.28), 0xe8e8f0, [0, 0, 0]),
+      wings = simShape(T, new T.BoxGeometry(0.08, 0.03, 1.2), 0x3d6fd6, [0, 0, 0]),
       path = spaceRing(T, 1, 0xffffff, 0.7),
       hud = mechText(S, [-8, 8, 0], 0.014, 3, true),
       satName = S.label("Satellite", [0, 0, 0], 1.1),
@@ -1039,7 +1018,7 @@ SIMS["starlight-dip"] = {
       star = new T.Mesh(new T.SphereGeometry(DIP_STAR, 48, 32), new T.MeshBasicMaterial({ color: 0xffd35a })),
       planet = new T.Mesh(new T.SphereGeometry(1, 24, 16), new T.MeshBasicMaterial({ color: 0x11131c })),
       tilted = new T.Group(),
-      graph = quantumBoard(T, 8.4, 3.1, 512),
+      graph = simSheet(T, 8.4, 3.1, 512),
       hud = mechText(S, [-4, 5, 0], 0.009, 2, true),
       name = S.label("Planet", [0, 0, 0], 0.62),
       eye = new T.PerspectiveCamera(14, 1, 0.1, 100),
@@ -1160,11 +1139,11 @@ SIMS["stars-by-day"] = {
       sun,
       glow,
       moon,
-      quantumMesh(T, new T.CylinderGeometry(33, 33, 0.2, 48), 0x2f5a35, [0, -0.1, 0]),
-      quantumMesh(T, new T.BoxGeometry(2.2, 1.6, 1.8), 0xd9a066, [-2.4, 0.8, 0]),
-      quantumMesh(T, new T.ConeGeometry(1.9, 1.1, 4), 0x9c3d2e, [-2.4, 2.15, 0]),
-      quantumMesh(T, new T.CylinderGeometry(0.16, 0.2, 1.6, 10), 0x5a3d26, [2.6, 0.8, 0.4]),
-      quantumMesh(T, new T.SphereGeometry(1.1, 16, 12), 0x2f7d3a, [2.6, 2.3, 0.4]),
+      simShape(T, new T.CylinderGeometry(33, 33, 0.2, 48), 0x2f5a35, [0, -0.1, 0]),
+      simShape(T, new T.BoxGeometry(2.2, 1.6, 1.8), 0xd9a066, [-2.4, 0.8, 0]),
+      simShape(T, new T.ConeGeometry(1.9, 1.1, 4), 0x9c3d2e, [-2.4, 2.15, 0]),
+      simShape(T, new T.CylinderGeometry(0.16, 0.2, 1.6, 10), 0x5a3d26, [2.6, 0.8, 0.4]),
+      simShape(T, new T.SphereGeometry(1.1, 16, 12), 0x2f7d3a, [2.6, 2.3, 0.4]),
     );
     scene.children.find((m) => m.geometry?.type === "ConeGeometry").rotation.y = Math.PI / 4;
     camera.position.set(0, 1.8, 13);
@@ -1246,9 +1225,9 @@ SIMS["mars-loops-back"] = {
       skyAt = loopSky(),
       [lo, hi] = [Math.min(...skyAt), Math.max(...skyAt)],
       dice = spaceDice(9),
-      sun = quantumMesh(T, new T.SphereGeometry(0.3, 24, 16), 0xffc83d, [0, 0, 0], { emissive: 0xffa800 }),
-      earth = quantumMesh(T, new T.SphereGeometry(0.16, 20, 14), 0x3f86e8, [0, 0, 0]),
-      mars = quantumMesh(T, new T.SphereGeometry(0.13, 20, 14), 0xe2603a, [0, 0, 0]),
+      sun = simShape(T, new T.SphereGeometry(0.3, 24, 16), 0xffc83d, [0, 0, 0], { emissive: 0xffa800 }),
+      earth = simShape(T, new T.SphereGeometry(0.16, 20, 14), 0x3f86e8, [0, 0, 0]),
+      mars = simShape(T, new T.SphereGeometry(0.13, 20, 14), 0xe2603a, [0, 0, 0]),
       pathE = spaceRing(T, LOOP_AU, 0x7fa8ff, 0.6),
       pathM = spaceRing(T, LOOP_AU * LOOP_MARS, 0xff9a7a, 0.6),
       small = spaceRing(T, LOOP_AU, 0xffffff, 0.5),
@@ -1257,7 +1236,7 @@ SIMS["mars-loops-back"] = {
         new T.LineBasicMaterial({ color: 0xffffff }),
       ),
       trail = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xe2603a })),
-      strip = quantumBoard(T, 8.6, 3.4, 512),
+      strip = simSheet(T, 8.6, 3.4, 512),
       starsAt = Array.from({ length: 60 }, () => [dice() * 512, dice() * 180]),
       names = ["Sun", "Earth", "Mars"].map((n) => S.label(n, [0, 0, 0], 0.62));
     let t = 2.5,

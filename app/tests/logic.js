@@ -692,8 +692,7 @@ const say = (ok, what, more) => {
     qRecord(q, true);
     out.push(statusOf(k), rfQueue(today).find((x) => x.k === k)?.g);
     delete fxSt().done[id];
-    S.rfq = {};
-    delete S.qa[q.id];
+    S.qa = {};
     save();
     return [...out, Object.values(STATUS).join()];
   });

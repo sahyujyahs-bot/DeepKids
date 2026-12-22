@@ -766,15 +766,12 @@ function chapterPlanRow(u) {
 }
 const chapterLogRow = (u) =>
   `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${rank[statusOf(u.k)] < 2 ? `<button class="link xs self-start" data-act="status" data-k="${u.k}" data-s="completed">Already knows this? Mark it done</button>` : ""}`;
-function chapterPage() {
-  const u = unitBy(ui.sheet.k);
-  if (!u) return "";
+// the tabs a chapter has: a DeepKids-made pack, a book chapter with our lesson plans, or one with only its own text
+function chapterTabs(u) {
   const c = u.c,
     x = c?.x,
-    cs = statusOf(u.k),
     m = modeOf();
-  setSheetTitle(u.title);
-  const tabs = c?.p
+  return c?.p
     ? {
         overview: "Overview",
         days: "Parts",
@@ -817,23 +814,14 @@ function chapterPage() {
               plans: "Lesson plans",
               ...(resourcesFor(u).length ? { res: "Free resources" } : {}),
             };
-  const t = tabs[ui.ctab[u.k]] ? ui.ctab[u.k] : "overview";
-  let h = `<section class="chero ${subjClass(u.subj)}"><span class="eyebrow">${u.board === "gen" ? "DeepKids track · Level " + u.level : esc(u.book)}</span><h1>${esc(u.title)}</h1><span class="sticker ${cs} self-start">${STATUS[cs]}${cs === "learning" && done(u.k) ? ` · Part ${done(u.k)} of ${sessionsFor(u)}` : ""}</span><p>${c?.p ? `${c.p.days.length} parts · about ${c.p.day_mins} minutes each` : `${fmtHours(hoursFor(u))} hours in all · ${sessionsFor(u)} lesson days at ${fmtHours(hpdOf(u.subj))} h a day`}</p>${sblob(u.subj, "happy", "mascot sway")}</section>
-   ${u.board === "gen" && !u.gen.reviewed ? `<p class="note">Written by Claude when a parent searched for it. Not yet reviewed by DeepKids.</p>` : ""}
-   ${chapterPlanRow(u)}
-   
-   ${
-     Object.keys(tabs).length > 1
-       ? `<div class="seg" role="tablist">${Object.entries(tabs)
-           .map(
-             ([k, v]) =>
-               `<button aria-pressed="${t === k}" data-act="ctab" data-k="${u.k}" data-t="${k}">${v}</button>`,
-           )
-           .join("")}</div>`
-       : ""
-   }`;
-  if (t === "overview") {
-    if (c?.p) h += packOverview(u);
+}
+// what each tab of a chapter shows; the tabs of a pack (parts, experiments, other voices…) come from packTab and combTab
+const CHAPTERTAB = {
+  overview(u) {
+    const c = u.c,
+      x = c?.x,
+      m = modeOf();
+    let h = c?.p ? packOverview(u) : "";
     {
       const sh = shelfFor(u);
       if (sh.length)
@@ -844,23 +832,25 @@ function chapterPage() {
       h += `<section class="card ${subjClass(u.subj)}"><span class="eyebrow">What to learn</span>${x.learn.map((l, i) => `<div class="idea"><span class="k">${i + 1}</span><p>${esc(l)}</p></div>`).join("")}</section>`;
     if (m === "books" && c?.x?.cur)
       h += `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated resources</span>${c.x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b></a>`).join("")}</section>`;
-    h += chapterLogRow(u);
-  }
-  if (t === "plans") h += plansTab(u);
-  if (c?.p) h += packTab(u, t) + combTab(u, t);
-  if (t === "res") h += resTab(u);
-  if (t === "questions") {
+    return h + chapterLogRow(u);
+  },
+  plans: (u) => plansTab(u),
+  res: (u) => resTab(u),
+  questions(u) {
+    const x = u.c.x;
     const qi = Math.min(ui.qi[u.k] || 0, x.deep.length - 1),
       d = x.deep[qi],
       key = "think" + qi;
-    h += `<section class="qcard"><span class="eyebrow">Big question ${qi + 1} of ${x.deep.length}</span><h2>${esc(d.q)}</h2><p>${esc(d.why)}</p></section>
+    return `<section class="qcard"><span class="eyebrow">Big question ${qi + 1} of ${x.deep.length}</span><h2>${esc(d.q)}</h2><p>${esc(d.why)}</p></section>
      <p class="sm muted">Ask your child first and really listen. Then read the voices together. Which is strongest? Which would you argue against?</p>
      <div class="col">${d.views.map(([w, v], j) => `<div class="voice" style="--c:${PAL[(j * 2 + 1) % PAL.length]}">${blob(PAL[(j * 2 + 1) % PAL.length], 30 + j + qi * 3, ["happy", "calm", "wow"][j % 3])}<div class="say"><b>${esc(w)}</b>${esc(v)}</div></div>`).join("")}</div>
      <section class="mission"><b>Try this</b><span>${esc(d.tryit)}</span></section>
      <div class="field"><label for="th-${u.k}-${qi}">What does ${esc(S.child || "your child")} think?</label><textarea class="inp" id="th-${u.k}-${qi}" data-ans="${u.k}|${key}" placeholder="Write their words, not yours">${esc(answerOf(u.k, key) || "")}</textarea></div>
      <div class="pager"><button class="btn line sm" data-act="qi" data-k="${u.k}" data-d="-1" ${qi === 0 ? "disabled" : ""}>${icon("back")}Previous</button><span class="xs muted">${qi + 1} / ${x.deep.length}</span><button class="btn sm" data-act="qi" data-k="${u.k}" data-d="1" ${qi === x.deep.length - 1 ? "disabled" : ""}>Next${icon("next")}</button></div>`;
-  }
-  if (t === "tasks") {
+  },
+  tasks(u) {
+    const c = u.c,
+      x = c.x;
     const ts = x
       ? chapterTasks(u)
       : [
@@ -876,23 +866,51 @@ function chapterPage() {
       const r = re && H.find((a) => re.test(a[0]));
       return r ? `<span class="chip">${mins(r[1])}${r[2] > 1 ? ` over ${r[2]} days` : ""}</span>` : "";
     };
-    h += `<section class="card ${subjClass(u.subj)}"><div class="sech"><h3>${dn} of ${ts.length} done</h3></div><div class="bar"><span style="width:${(dn / ts.length) * 100}%;background:var(--c)"></span></div></section><section class="card" style="gap:0">${ts
+    return `<section class="card ${subjClass(u.subj)}"><div class="sech"><h3>${dn} of ${ts.length} done</h3></div><div class="bar"><span style="width:${(dn / ts.length) * 100}%;background:var(--c)"></span></div></section><section class="card" style="gap:0">${ts
       .map(([id, , ttl, desc]) => {
         const d = taskDone(u.k, id),
           kind = id.replace(/\d+$/, "");
         return `<div class="taskrow ${d ? "done" : ""}"><button class="ckb" data-act="task" data-k="${u.k}" data-id="${id}" aria-label="${d ? "Mark not done" : "Mark done"}: ${esc(ttl)}">${icon("check")}</button><div><div class="row" style="gap:8px">${icon(kind)}<b>${esc(ttl)}</b></div><p class="sm" style="margin-top:4px">${esc(desc)}</p><div class="meta">${hh(id)}${kind === "ws" ? `<button class="btn xs" data-act="ws" data-k="${u.k}">Open worksheet</button>` : ""}${kind === "proj" ? `<button class="btn xs soft" data-act="startexp" data-title="${esc(ttl)}" data-topic="${esc(u.title)}">Track it daily</button>` : ""}${photoBtn(u.k, "Photo")}</div></div></div>`;
       })
       .join("")}</section>`;
-  }
-  if (t === "worksheet") {
+  },
+  worksheet(u) {
+    const x = u.c.x;
     const q = x.wsd.reduce((a, s) => a + s[1].length, 0);
-    h += `<section class="card"><span class="eyebrow">Worksheet</span><h3 class="heading">${x.wsd.length} sections, ${q} questions</h3><div class="col" style="gap:6px">${x.wsd.map(([t2, its]) => `<div class="row" style="justify-content:space-between"><span>${esc(t2)}</span><span class="xs muted">${its.length} questions</span></div>`).join("")}</div><button class="btn" data-act="ws" data-k="${u.k}">${taskDone(u.k, "ws") ? "Open again (finished)" : "Start the worksheet"}</button></section>`;
-  }
-  if (t === "play")
-    h += `<section class="qcard" style="background:var(--gum)"><span class="eyebrow">Chapter game</span><h2>${esc(c.game[0])}</h2><p>${esc(c.game[1])}</p></section><section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated from around the world</span>${x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b><span class="sm muted">${esc(how)}</span></a>`).join("")}</section>`;
-  if (t === "read")
-    h += `<section class="card" style="gap:0">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
-  return h;
+    return `<section class="card"><span class="eyebrow">Worksheet</span><h3 class="heading">${x.wsd.length} sections, ${q} questions</h3><div class="col" style="gap:6px">${x.wsd.map(([t2, its]) => `<div class="row" style="justify-content:space-between"><span>${esc(t2)}</span><span class="xs muted">${its.length} questions</span></div>`).join("")}</div><button class="btn" data-act="ws" data-k="${u.k}">${taskDone(u.k, "ws") ? "Open again (finished)" : "Start the worksheet"}</button></section>`;
+  },
+  play(u) {
+    const c = u.c,
+      x = c.x;
+    return `<section class="qcard" style="background:var(--gum)"><span class="eyebrow">Chapter game</span><h2>${esc(c.game[0])}</h2><p>${esc(c.game[1])}</p></section><section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated from around the world</span>${x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b><span class="sm muted">${esc(how)}</span></a>`).join("")}</section>`;
+  },
+  read(u) {
+    const c = u.c;
+    return `<section class="card" style="gap:0">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
+  },
+};
+function chapterPage() {
+  const u = unitBy(ui.sheet.k);
+  if (!u) return "";
+  const c = u.c,
+    cs = statusOf(u.k);
+  setSheetTitle(u.title);
+  const tabs = chapterTabs(u);
+  const t = tabs[ui.ctab[u.k]] ? ui.ctab[u.k] : "overview";
+  return `<section class="chero ${subjClass(u.subj)}"><span class="eyebrow">${u.board === "gen" ? "DeepKids track · Level " + u.level : esc(u.book)}</span><h1>${esc(u.title)}</h1><span class="sticker ${cs} self-start">${STATUS[cs]}${cs === "learning" && done(u.k) ? ` · Part ${done(u.k)} of ${sessionsFor(u)}` : ""}</span><p>${c?.p ? `${c.p.days.length} parts · about ${c.p.day_mins} minutes each` : `${fmtHours(hoursFor(u))} hours in all · ${sessionsFor(u)} lesson days at ${fmtHours(hpdOf(u.subj))} h a day`}</p>${sblob(u.subj, "happy", "mascot sway")}</section>
+   ${u.board === "gen" && !u.gen.reviewed ? `<p class="note">Written by Claude when a parent searched for it. Not yet reviewed by DeepKids.</p>` : ""}
+   ${chapterPlanRow(u)}
+   
+   ${
+     Object.keys(tabs).length > 1
+       ? `<div class="seg" role="tablist">${Object.entries(tabs)
+           .map(
+             ([k, v]) =>
+               `<button aria-pressed="${t === k}" data-act="ctab" data-k="${u.k}" data-t="${k}">${v}</button>`,
+           )
+           .join("")}</div>`
+       : ""
+   }${CHAPTERTAB[t] ? CHAPTERTAB[t](u) : ""}${c?.p ? packTab(u, t) + combTab(u, t) : ""}`;
 }
 /* A board-track chapter (NCERT, NIOS, Cambridge) is one page, not a row of tabs: a short summary, then every part of the
    chapter with all its questions, activities and deeper questions. The chips at the top (ui.cpf) pick the kind of item, or an
@@ -1130,11 +1148,10 @@ Object.assign(ACT, {
             forN: P.n + 1,
           }))
         : [];
-    logSession(u, P.bonus ? "more" : "plan", P.n);
+    const over = logSession(u, P.bonus ? "more" : "plan", P.n);
     ui.more[P.s] = false;
     sheet.close();
-    sfx("win");
-    confetti();
+    over ? celebrate() : smallWin();
     toast(
       open.length && P.n < P.tot
         ? `Done. ${open.length} open step${open.length > 1 ? "s" : ""} moved to next time`
@@ -1217,8 +1234,7 @@ Object.assign(ACT, {
   logk(b, e, a, k) {
     const u = unitBy(k);
     if (u) {
-      logSession(u, "free");
-      sfx("ok");
+      logSession(u, "free") ? celebrate() : smallWin();
       toast("Logged for today");
       commit();
     }

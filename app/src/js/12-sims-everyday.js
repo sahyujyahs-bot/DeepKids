@@ -1,12 +1,12 @@
 /* 3D scenes about everyday forces, motion, materials and energy for younger children (lists: app/content/3d_sims/
    batch03.md, batch04.md, batch06.md and batch07.md). Engine and the way a scene is written: 12-sim-engine.js. Arrows
-   come from motArrow (12-sims-motion.js), colours and text panels from mechMat and mechText (12-sims-mechanics.js). The
+   and colours come from the shared file, text panels from mechText (12-sims-mechanics.js). The
    small helpers `ev*` are shared by the scenes in this file. Sizes and numbers in the pictures are drawn for the
    screen, and each scene says so. */
 const EV_G = 9.8; // pull of the Earth on each kilogram, in newtons (metres per second squared)
 // a floor slab seen from the side: evSlab(S, [width, depth], colour, [x, z]) lies with its top at height 0
 const evSlab = (S, [w, d], color, [x, z] = [0, 0]) => {
-  const m = new S.T.Mesh(new S.T.BoxGeometry(w, 0.2, d), mechMat(S.T, color));
+  const m = new S.T.Mesh(new S.T.BoxGeometry(w, 0.2, d), simMat(S.T, color, 0.8));
   m.position.set(x, -0.1, z);
   m.receiveShadow = true;
   S.scene.add(m);
@@ -14,7 +14,7 @@ const evSlab = (S, [w, d], color, [x, z] = [0, 0]) => {
 };
 // a box with its centre at [x, y, z]
 const evBox = (T, [w, h, d], color, [x, y, z], parent) => {
-  const m = new T.Mesh(new T.BoxGeometry(w, h, d), mechMat(T, color));
+  const m = new T.Mesh(new T.BoxGeometry(w, h, d), simMat(T, color, 0.8));
   m.position.set(x, y, z);
   parent?.add(m);
   return m;
@@ -32,9 +32,9 @@ SIMS["push-the-box"] = {
       books = [0x2f6fd0, 0x3fa34d, 0xc2453a, 0x8a4fc0].map((c, i) =>
         evBox(T, [0.8, 0.16, 0.7], c, [0, 0.88 + i * 0.16, 0], box),
       ),
-      push = motArrow(S, 0xe0412f, 0.09),
+      push = simArrow(S, 0xe0412f, 0.09),
       stops = [0, 1].map((i) => {
-        const m = new T.Mesh(new T.CylinderGeometry(0.06, 0.06, 1.1, 8), mechMat(T, i ? 0xe0412f : 0x8a8f9c));
+        const m = new T.Mesh(new T.CylinderGeometry(0.06, 0.06, 1.1, 8), simMat(T, i ? 0xe0412f : 0x8a8f9c, 0.8));
         m.position.y = 0.55;
         m.visible = false;
         scene.add(m);
@@ -126,18 +126,18 @@ SIMS["table-dips"] = {
   run(S) {
     const { T, scene, camera } = S,
       LEN = 8,
-      plank = new T.Mesh(new T.BoxGeometry(LEN, 0.3, 2.4, 32, 1, 1), mechMat(T, 0xb5793a)),
+      plank = new T.Mesh(new T.BoxGeometry(LEN, 0.3, 2.4, 32, 1, 1), simMat(T, 0xb5793a, 0.8)),
       flat = Float32Array.from(plank.geometry.attributes.position.array),
       pos = plank.geometry.attributes.position,
       stack = new T.Group(),
-      pull = motArrow(S, 0xe0412f, 0.09),
-      pushUp = motArrow(S, 0x2f9e57, 0.09),
+      pull = simArrow(S, 0xe0412f, 0.09),
+      pushUp = simArrow(S, 0x2f9e57, 0.09),
       panel = mechText(S, [0, 0, 0], 0.012, 2, true),
       // a zoomed-in bit of the table, drawn far below the table and shown in a small second view
       atoms = new T.Group(),
       rows = 4,
       ball = new T.SphereGeometry(0.3, 16, 12),
-      atomMat = mechMat(T, 0x7cc4ff, 0.5),
+      atomMat = simMat(T, 0x7cc4ff, 0.5),
       grid = [-0.8, 0, 0.8].map((x) =>
         [...Array(rows)].map(() => {
           const m = new T.Mesh(ball, atomMat);
@@ -148,7 +148,7 @@ SIMS["table-dips"] = {
       ),
       springs = grid.flatMap((col) =>
         col.slice(1).map(() => {
-          const m = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 1, 8), mechMat(T, 0xffffff));
+          const m = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 1, 8), simMat(T, 0xffffff, 0.8));
           atoms.add(m);
           return m;
         }),
@@ -156,7 +156,7 @@ SIMS["table-dips"] = {
       slab = evBox(T, [2.8, 0.3, 1], 0x2f6fd0, [0, 0, 0], atoms),
       zoom = new T.PerspectiveCamera(40, 1, 0.1, 100);
     for (const x of [-3.4, 3.4]) {
-      const leg = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 2, 12), mechMat(T, 0x7a5a30));
+      const leg = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 2, 12), simMat(T, 0x7a5a30, 0.8));
       leg.position.set(x, -1.15, 0);
       scene.add(leg);
     }
@@ -249,7 +249,7 @@ SIMS["bottle-race"] = {
         evBox(T, [0.5, 0.2, 0.2], 0xc2453a, [0, R + 0.02, 0], spin); // the cap, and a stripe, to see the turning
         evBox(T, [0.1, 0.1, LEN * 0.96], 0x1d2a44, [R * 0.98, 0, 0], spin);
         if (b.fill) {
-          const inside = part(new T.CylinderGeometry(R * 0.86, R * 0.86, LEN * 0.9, 24), mechMat(T, b.fill, 0.9));
+          const inside = part(new T.CylinderGeometry(R * 0.86, R * 0.86, LEN * 0.9, 24), simMat(T, b.fill, 0.9));
           (i === 0 ? spin : g).add(inside);
         }
         g.add(spin);
@@ -334,7 +334,7 @@ const evWalker = (T, color) => {
       return hip;
     });
   evBox(T, [0.26, 0.6, 0.42], color, [0, 0.92, 0], g);
-  const head = new T.Mesh(new T.SphereGeometry(0.2, 16, 12), mechMat(T, 0xe8b98a));
+  const head = new T.Mesh(new T.SphereGeometry(0.2, 16, 12), simMat(T, 0xe8b98a, 0.8));
   head.position.y = 1.45;
   g.add(head);
   return {
@@ -447,7 +447,7 @@ SIMS["squash-and-spring"] = {
   run(S) {
     const { T, scene, camera } = S,
       R = 0.5,
-      ball = new T.Mesh(new T.SphereGeometry(R, 32, 20), mechMat(T, 0xc2453a, 0.6)),
+      ball = new T.Mesh(new T.SphereGeometry(R, 32, 20), simMat(T, 0xc2453a, 0.6)),
       floor = evSlab(S, [6, 3], 0xb8b0a0),
       mark = evBox(T, [3, 0.03, 0.03], 0xffd23f, [0, 0, -1.2], scene),
       best = evBox(T, [3, 0.03, 0.03], 0x7cc4ff, [0, 0, -1.2], scene),
@@ -693,7 +693,7 @@ const evAlong = (T, path, u) => {
 // a mynah: a small brown bird facing along x, standing on the wire, with its feet at height 0; evBird(T) gives { g, legs(spread) }
 const evBird = (T) => {
   const g = new T.Group(),
-    brown = mechMat(T, 0x6b4a2a),
+    brown = simMat(T, 0x6b4a2a, 0.8),
     part = (geo, mat, [x, y, z], [sx, sy, sz] = [1, 1, 1]) => {
       const m = new T.Mesh(geo, mat);
       m.position.set(x, y, z);
@@ -701,13 +701,13 @@ const evBird = (T) => {
       g.add(m);
       return m;
     },
-    legMat = mechMat(T, 0xe0a82e),
+    legMat = simMat(T, 0xe0a82e, 0.8),
     legs = [1, -1].map(() => part(new T.CylinderGeometry(0.015, 0.015, 1, 6), legMat, [0, 0, 0]));
   part(new T.SphereGeometry(0.2, 16, 12), brown, [0, 0.32, 0], [1.3, 0.85, 0.85]);
-  part(new T.SphereGeometry(0.11, 14, 10), mechMat(T, 0x2a1d10), [0.27, 0.43, 0]);
-  part(new T.ConeGeometry(0.04, 0.14, 8), mechMat(T, 0xf2c230), [0.4, 0.42, 0]).rotation.z = -Math.PI / 2;
+  part(new T.SphereGeometry(0.11, 14, 10), simMat(T, 0x2a1d10, 0.8), [0.27, 0.43, 0]);
+  part(new T.ConeGeometry(0.04, 0.14, 8), simMat(T, 0xf2c230, 0.8), [0.4, 0.42, 0]).rotation.z = -Math.PI / 2;
   part(new T.BoxGeometry(0.3, 0.04, 0.14), brown, [-0.34, 0.3, 0]).rotation.z = 0.3;
-  part(new T.SphereGeometry(0.06, 10, 8), mechMat(T, 0xf5f5f0), [-0.02, 0.36, 0.13], [1.6, 0.6, 0.4]);
+  part(new T.SphereGeometry(0.06, 10, 8), simMat(T, 0xf5f5f0, 0.8), [-0.02, 0.36, 0.13], [1.6, 0.6, 0.4]);
   return {
     g,
     // feet on one wire (spread 0) or on two wires (spread = how far apart they are, in the bird's own size)
@@ -857,8 +857,8 @@ SIMS["two-bowls"] = {
       lump = new T.SphereGeometry(0.3, 10, 8),
       trees = slots(-5.2).map(([x, z]) => {
         const g = new T.Group();
-        const t = new T.Mesh(trunk, mechMat(T, 0x7a5a30)),
-          c = new T.Mesh(crown, mechMat(T, 0x2f8f46));
+        const t = new T.Mesh(trunk, simMat(T, 0x7a5a30, 0.8)),
+          c = new T.Mesh(crown, simMat(T, 0x2f8f46, 0.8));
         t.position.y = 0.25;
         c.position.y = 0.95;
         g.add(t, c);
@@ -867,7 +867,7 @@ SIMS["two-bowls"] = {
         return g;
       }),
       coal = slots(1.2).map(([x, z]) => {
-        const m = new T.Mesh(lump, mechMat(T, 0x25272e, 0.4));
+        const m = new T.Mesh(lump, simMat(T, 0x25272e, 0.4));
         m.scale.set(1, 0.7, 1);
         m.position.set(x, 0.2, z);
         scene.add(m);
@@ -967,7 +967,7 @@ SIMS["sieve-bench"] = {
     evSlab(S, [11, 4], 0xc8b98f, [0, 0]).position.y = -0.1;
     kinds.forEach((k, ki) => {
       const r = 0.06 + 0.075 * Math.log2(k.mm * 2), // drawn much bigger than life so they can be seen
-        im = new T.InstancedMesh(new T.SphereGeometry(r, 10, 8), mechMat(T, k.color, 0.7), k.n),
+        im = new T.InstancedMesh(new T.SphereGeometry(r, 10, 8), simMat(T, k.color, 0.7), k.n),
         x0 = -2.7 + ki * 1.8;
       scene.add(im);
       S.label(`${k.name} ${k.mm} mm`, [x0, sieveY + 1.3, 0], 0.4);

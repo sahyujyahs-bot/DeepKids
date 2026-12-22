@@ -1,24 +1,9 @@
 /* 3D scenes about energy, and about forces that add, balance and turn (list: app/content/3d_sims/batch03.md, batch04.md
    and batch07.md). Engine and the way a scene is written: 12-sim-engine.js. The small pieces come from the other scene
-   files: text panels and materials (`mechText`, `mechMat` in 12-sims-mechanics.js), arrows, rods, boxes, the room and the
+   files: text panels (`mechText` in 12-sims-mechanics.js), arrows, rods, boxes, the room and the
    clock (`mot*` in 12-sims-motion.js), a graph (`frcPlot` in 12-sims-forces.js), people (`mo2Person` in 12-sims-motion2.js)
    and colours for hot and cold (`heat*` in 12-sims-heat.js). The helpers `nrg*` below are shared by the scenes in this file. */
 
-// a flat picture in the scene that a scene draws on itself: nrgCanvas(S, [x, y, z], [pixels wide, high], units per pixel)
-// gives { sp, g (the 2D drawing context), done() to show what was drawn }
-const nrgCanvas = (S, [x, y, z], [w, h], unit) => {
-  const T = S.T,
-    cv = document.createElement("canvas"),
-    sp = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), depthTest: false, transparent: true }));
-  cv.width = w;
-  cv.height = h;
-  sp.scale.set(w * unit, h * unit, 1);
-  sp.position.set(x, y, z);
-  sp.renderOrder = 9;
-  sp.layers.set(1);
-  S.scene.add(sp);
-  return { sp, g: cv.getContext("2d"), done: () => (sp.material.map.needsUpdate = true) };
-};
 // a round bar or disc standing upright (or lying along z when `flat`), added to a parent
 const nrgCyl = (T, parent, [r, h], mat, [x, y, z], flat) => {
   const m = new T.Mesh(new T.CylinderGeometry(r, r, h, 24), mat);
@@ -68,9 +53,9 @@ SIMS["atta-crater"] = {
       before = null,
       started = false;
     motRoom(S, 0x24385e, 0x6b5a4a);
-    motBox(T, scene, [3.3, 0.3, 2.3], mechMat(T, 0x9aa3ad, 0.4), [0, 0.15, 0]); // the steel tray
-    motBox(T, scene, [3.1, 0.3, 2.1], mechMat(T, 0xead9b5, 1), [0, TOP - 0.16, 0]); // the atta
-    motBox(T, scene, [3.1, 0.012, 2.1], mechMat(T, 0xa9805f, 1), [0, TOP, 0]); // a dusting of ragi flour, so a crater shows
+    motBox(T, scene, [3.3, 0.3, 2.3], simMat(T, 0x9aa3ad, 0.4), [0, 0.15, 0]); // the steel tray
+    motBox(T, scene, [3.1, 0.3, 2.1], simMat(T, 0xead9b5, 1), [0, TOP - 0.16, 0]); // the atta
+    motBox(T, scene, [3.1, 0.012, 2.1], simMat(T, 0xa9805f, 1), [0, TOP, 0]); // a dusting of ragi flour, so a crater shows
     motBox(T, scene, [0.14, 8.6, 0.03], new T.MeshBasicMaterial({ color: 0xfff3c4 }), [2.3, TOP + 4.3, -0.4]); // the tape
     for (const mark of [20, 40, 60, 80]) {
       motBox(T, scene, [0.5, 0.04, 0.04], new T.MeshBasicMaterial({ color: 0xffffff }), [2.3, TOP + mark / 10, -0.4]);
@@ -230,8 +215,8 @@ SIMS["four-stroke-engine"] = {
       N = 70,
       FUEL = 14,
       rand = heatRand(7),
-      steel = mechMat(T, 0x8d98a6, 0.45),
-      dark = mechMat(T, 0x39424f, 0.6),
+      steel = simMat(T, 0x8d98a6, 0.45),
+      dark = simMat(T, 0x39424f, 0.6),
       head = new T.Group(),
       spots = [...Array(N + FUEL)].map(() => [rand(), rand(), rand(), rand() * 6.3]),
       cloud = (n, size, color) => {
@@ -248,19 +233,19 @@ SIMS["four-stroke-engine"] = {
       diesel = false,
       now = 0;
     scene.add(head);
-    motBox(T, scene, [3.4, 6.6, 0.2], mechMat(T, 0x1c2536, 1), [0, 2.4, -0.75]); // a dark plate behind, so the gas shows
+    motBox(T, scene, [3.4, 6.6, 0.2], simMat(T, 0x1c2536, 1), [0, 2.4, -0.75]); // a dark plate behind, so the gas shows
     for (const side of [-1, 1]) motBox(T, scene, [0.22, 3.2, 1.2], steel, [side * 1.12, 3.1, 0]);
     motBox(T, head, [2.46, 0.3, 1.2], steel, [0, 0.15, 0]);
     motBox(T, head, [0.5, 1.1, 0.5], dark, [-0.62, 0.8, 0]); // the pipe in
     motBox(T, head, [0.5, 1.1, 0.5], dark, [0.62, 0.8, 0]); // the pipe out
-    nrgCyl(T, head, [0.07, 0.9], mechMat(T, 0xe8e8e8, 0.3), [0, 0.35, 0.3]); // the spark plug, or the diesel sprayer
-    const valves = [-0.62, 0.62].map((x) => nrgCyl(T, head, [0.27, 0.07], mechMat(T, 0xd9a441, 0.4), [x, 0, 0.3])),
+    nrgCyl(T, head, [0.07, 0.9], simMat(T, 0xe8e8e8, 0.3), [0, 0.35, 0.3]); // the spark plug, or the diesel sprayer
+    const valves = [-0.62, 0.62].map((x) => nrgCyl(T, head, [0.27, 0.07], simMat(T, 0xd9a441, 0.4), [x, 0, 0.3])),
       spark = new T.Mesh(new T.SphereGeometry(0.2, 12, 8), new T.MeshBasicMaterial({ color: 0xfff27a })),
-      piston = motBox(T, scene, [1.98, 0.8, 1.1], mechMat(T, 0xc7ccd4, 0.35), [0, 0, 0]),
+      piston = motBox(T, scene, [1.98, 0.8, 1.1], simMat(T, 0xc7ccd4, 0.35), [0, 0, 0]),
       wheel = nrgCyl(T, scene, [1.25, 0.2], dark, [0, 0, -0.3], true),
       pin = nrgCyl(T, scene, [0.14, 0.5], steel, [0, 0, 0.1], true),
       rod = motRod(S, 0.1, steel),
-      push = motArrow(S, 0xffd23f, 0.09),
+      push = simArrow(S, 0xffd23f, 0.09),
       hud = mechText(S, [0, 0, 0], 0.013, 2, true),
       plugName = S.label("Spark plug", [0, TDC + 1.75, 0.3], 0.62),
       inName = S.label("Air + petrol in", [-2.3, TDC + 1.2, 0], 0.62);
@@ -387,7 +372,7 @@ SIMS["ice-stuck-at-zero"] = {
         [X, 1.05, 0],
       ),
       ice = [...Array(26)].map(() => {
-        const m = motBox(T, scene, [0.34, 0.3, 0.34], mechMat(T, 0xf4fbff, 0.25), [0, 0, 0]);
+        const m = motBox(T, scene, [0.34, 0.3, 0.34], simMat(T, 0xf4fbff, 0.25), [0, 0, 0]);
         m.userData.at = [rand() * 6.3, 0.15 + rand() * 0.5, rand(), rand() * 3];
         m.rotation.set(m.userData.at[3], m.userData.at[0], 0);
         return m;
@@ -395,13 +380,13 @@ SIMS["ice-stuck-at-zero"] = {
       red = nrgCyl(T, scene, [0.07, 1], new T.MeshBasicMaterial({ color: 0xff3b30 }), [X, 0, 0.55]),
       reading = S.label("0 °C", [X + 1.25, 4.1, 0.55], 0.8),
       plot = frcPlot(S, [-0.4, 5, 0], 0.0086, { xmax: 20, ymax: 30, xl: "minutes", yl: "°C in the tumbler" }),
-      flows = [-1, 1].map(() => motArrow(S, 0xff7a2a, 0.09)),
+      flows = [-1, 1].map(() => simArrow(S, 0xff7a2a, 0.09)),
       hud = mechText(S, [0, 0, 0], 0.012, 3, true),
       warm = new T.Color(0xffa060);
     let min = 6;
     bath.renderOrder = 2;
     motRoom(S, 0x22335a, 0x6b5a4a);
-    motBox(T, scene, [3.9, 0.12, 2.9], mechMat(T, 0x8d98a6, 0.4), [X, 0.06, 0]); // the bottom of the bath
+    motBox(T, scene, [3.9, 0.12, 2.9], simMat(T, 0x8d98a6, 0.4), [X, 0.06, 0]); // the bottom of the bath
     nrgCyl(
       T,
       scene,
@@ -497,13 +482,13 @@ SIMS["coin-shake"] = {
         g.fillText(letter, 48, 52);
         return new T.MeshStandardMaterial({ map: new T.CanvasTexture(cv), roughness: 0.4, metalness: 0.3 });
       },
-      sides = [mechMat(T, 0xb8923a, 0.4), face("H", "#f2c84b"), face("T", "#c9ced6")],
+      sides = [simMat(T, 0xb8923a, 0.4), face("H", "#f2c84b"), face("T", "#c9ced6")],
       coins = [...Array(MAX)].map(() => {
         const m = new T.Mesh(new T.CylinderGeometry(0.33, 0.33, 0.07, 28), sides);
         scene.add(m);
         return m;
       }),
-      bars = nrgCanvas(S, [1.3, 3.6, -2.3], [512, 300], 0.0112),
+      bars = simPicture(S, [1.3, 3.6, -2.3], [512, 300], 0.0112),
       hud = mechText(S, [0, 0, 0], 0.0125, 4, true);
     let n = 10,
       rand = heatRand(5),
@@ -516,14 +501,14 @@ SIMS["coin-shake"] = {
       numbers = false,
       started = false;
     motRoom(S, 0x22335a, 0x5b4a3e);
-    motBox(T, scene, [5, 0.12, 3.9], mechMat(T, 0x2f6b4f, 1), [0, 0.06, 0]); // the tray
+    motBox(T, scene, [5, 0.12, 3.9], simMat(T, 0x2f6b4f, 1), [0, 0.06, 0]); // the tray
     for (const [w, d, x, z] of [
       [5.2, 0.14, 0, -2],
       [5.2, 0.14, 0, 2],
       [0.14, 3.9, -2.55, 0],
       [0.14, 3.9, 2.55, 0],
     ])
-      motBox(T, scene, [w, 0.4, d], mechMat(T, 0x8a5a2b), [x, 0.2, z]);
+      motBox(T, scene, [w, 0.4, d], simMat(T, 0x8a5a2b, 0.8), [x, 0.2, z]);
     camera.position.set(0, 7.4, 7.6);
     S.orbit.target.set(0, 1.5, -0.6);
     S.orbit.minDistance = 7;
@@ -656,8 +641,8 @@ SIMS["spin-generator"] = {
   run(S) {
     const { T, scene, camera } = S,
       Y = 2.3, // the height of the shaft
-      copper = mechMat(T, 0xd98a3a, 0.35),
-      steel = mechMat(T, 0x9aa3ad, 0.4),
+      copper = simMat(T, 0xd98a3a, 0.35),
+      steel = simMat(T, 0x9aa3ad, 0.4),
       spinner = new T.Group(),
       rings = [];
     let speed = 1,
@@ -670,18 +655,18 @@ SIMS["spin-generator"] = {
     scene.add(spinner);
     const shaft = nrgCyl(T, spinner, [0.09, 5.2], steel, [-1.4, 0, 0]);
     shaft.rotation.z = Math.PI / 2;
-    motBox(T, spinner, [0.55, 0.95, 0.55], mechMat(T, 0xd6402b), [0, 0.475, 0]); // the magnet's north end
-    motBox(T, spinner, [0.55, 0.95, 0.55], mechMat(T, 0x2f6fd0), [0, -0.475, 0]); // and its south end
+    motBox(T, spinner, [0.55, 0.95, 0.55], simMat(T, 0xd6402b, 0.8), [0, 0.475, 0]); // the magnet's north end
+    motBox(T, spinner, [0.55, 0.95, 0.55], simMat(T, 0x2f6fd0, 0.8), [0, -0.475, 0]); // and its south end
     const hub = nrgCyl(T, spinner, [0.3, 0.3], steel, [-3.3, 0, 0]);
     hub.rotation.z = Math.PI / 2;
     for (let i = 0; i < 8; i++) {
-      const blade = motBox(T, spinner, [0.12, 1.1, 0.5], mechMat(T, 0xcfd6de, 0.4), [-3.3, 0, 0]),
+      const blade = motBox(T, spinner, [0.12, 1.1, 0.5], simMat(T, 0xcfd6de, 0.4), [-3.3, 0, 0]),
         a = (i / 8) * 2 * Math.PI;
       blade.position.set(-3.3, Math.cos(a) * 0.8, Math.sin(a) * 0.8);
       blade.rotation.x = a;
     }
     for (const side of [-1, 1])
-      motBox(T, scene, [0.2, Y, 0.5], mechMat(T, 0x5b4a3e), [side === 1 ? -1.7 : -4.4, Y / 2, 0]); // two posts hold the shaft
+      motBox(T, scene, [0.2, Y, 0.5], simMat(T, 0x5b4a3e, 0.8), [side === 1 ? -1.7 : -4.4, Y / 2, 0]); // two posts hold the shaft
     // the coil: rings of wire above and below the magnet (each ring stands for many turns of wire)
     for (const side of [-1, 1])
       for (let i = 0; i < 3; i++) {
@@ -705,7 +690,7 @@ SIMS["spin-generator"] = {
       ),
       dial = new T.Mesh(new T.CircleGeometry(0.62, 32, 0, Math.PI), new T.MeshBasicMaterial({ color: 0xf5f0e0 })),
       needle = new T.Group(),
-      flow = motArrow(S, 0xe8eef5, 0.1),
+      flow = simArrow(S, 0xe8eef5, 0.1),
       flowName = S.label("Steam", [-3.3, Y + 2.35, 0], 0.7),
       hud = mechText(S, [0, 0, 0], 0.0125, 3, true),
       dim = new T.Color(0x55523a),
@@ -862,12 +847,12 @@ SIMS["sun-box"] = {
   run(S) {
     const { T, scene, camera } = S,
       parts = { black: true, lid: true, flap: true },
-      card = mechMat(T, 0xb98a55, 1),
-      inside = mechMat(T, 0x151515, 1),
-      potSkin = mechMat(T, 0x151515, 0.6),
+      card = simMat(T, 0xb98a55, 1),
+      inside = simMat(T, 0x151515, 1),
+      potSkin = simMat(T, 0x151515, 0.6),
       // the Sun is in front and high; a ray goes down and towards the back
       RAY = [0, -0.8, -0.6],
-      ray = (color, thick) => motArrow(S, color, thick),
+      ray = (color, thick) => simArrow(S, color, thick),
       direct = [-0.9, 0.9].map(() => ray(0xffd23f, 0.07)),
       toFlap = [-0.35, 0.35].map(() => ray(0xffd23f, 0.07)),
       offFlap = [-0.35, 0.35].map(() => ray(0xffd23f, 0.07)),
@@ -902,7 +887,7 @@ SIMS["sun-box"] = {
         new T.MeshStandardMaterial({ color: 0xbfe6ff, transparent: true, opacity: 0.3, roughness: 0.1 }),
         [0, 1.53, 0],
       ),
-      flap = motBox(T, scene, [3.2, 2.3, 0.06], mechMat(T, 0xe6ebf0, 0.15), [0, 2.63, -1.5]),
+      flap = motBox(T, scene, [3.2, 2.3, 0.06], simMat(T, 0xe6ebf0, 0.15), [0, 2.63, -1.5]),
       names = {
         lid: S.label("Clear lid", [-2.6, 1.6, 1.3], 0.6),
         flap: S.label("Foil flap", [-1.2, 4.1, -1.5], 0.6),
@@ -977,9 +962,9 @@ SIMS["ramp-work"] = {
       K = 1.6, // drawn units for each metre
       WEIGHT = 500, // a 50 kg crate presses down with about 500 newtons
       RUB = 0.2, // how hard a rough plank rubs: a fifth of the press of the crate on the plank
-      plank = motBox(T, scene, [1, 0.12, 1.5], mechMat(T, 0xa8743f), [0, 0, 0]),
-      crate = motBox(T, scene, [0.9, 0.9, 0.9], mechMat(T, 0xd9a441), [0, 0, 0]),
-      pushArrow = motArrow(S, 0xffd23f, 0.09),
+      plank = motBox(T, scene, [1, 0.12, 1.5], simMat(T, 0xa8743f, 0.8), [0, 0, 0]),
+      crate = motBox(T, scene, [0.9, 0.9, 0.9], simMat(T, 0xd9a441, 0.8), [0, 0, 0]),
+      pushArrow = simArrow(S, 0xffd23f, 0.09),
       useful = motBox(T, scene, [1, 1, 0.05], new T.MeshBasicMaterial({ color: 0xffd23f }), [0, 0, -5.4]),
       wasted = motBox(T, scene, [1, 1, 0.05], new T.MeshBasicMaterial({ color: 0xe0453a }), [0, 0, -5.4]),
       workName = S.label("", [0, 0, -5.3], 1),
@@ -989,8 +974,8 @@ SIMS["ramp-work"] = {
       go = 0.5,
       started = false;
     motRoom(S, 0x24385e, 0x6b6a5a);
-    motBox(T, scene, [3, K, 2], mechMat(T, 0x3f6fa8), [1.5, K / 2, 0]); // the back of the lorry, 1 m high
-    for (const x of [0.7, 2.3]) nrgCyl(T, scene, [0.45, 2.2], mechMat(T, 0x1d1d1d), [x, 0.45, 0], true);
+    motBox(T, scene, [3, K, 2], simMat(T, 0x3f6fa8, 0.8), [1.5, K / 2, 0]); // the back of the lorry, 1 m high
+    for (const x of [0.7, 2.3]) nrgCyl(T, scene, [0.45, 2.2], simMat(T, 0x1d1d1d, 0.8), [x, 0.45, 0], true);
     S.label("1 m high", [1.6, K + 0.45, 1], 0.6);
     S.label("Push × distance", [-2.6, 6.8, -5.3], 1);
     camera.position.set(-2.6, 3.4, 12.6);
@@ -1076,8 +1061,8 @@ SIMS["tug-of-war"] = {
         { name: "Left", side: -1, kg: 30, body: mo2Person(T, 0x2f7fbf) },
         { name: "Right", side: 1, kg: 30, body: mo2Person(T, 0xd9534f) },
       ],
-      rope = motRod(S, 0.035, mechMat(T, 0xe8d9a8)),
-      towel = motBox(T, scene, [1.1, 0.05, 1], mechMat(T, 0xf2f2f2, 1), [0, 0.025, 0]),
+      rope = motRod(S, 0.035, simMat(T, 0xe8d9a8, 0.8)),
+      towel = motBox(T, scene, [1.1, 0.05, 1], simMat(T, 0xf2f2f2, 1), [0, 0.025, 0]),
       towelName = S.label("Towel", [0, 0, 0], 0.55),
       meter = S.label("", [0, 1.5, 0], 0.62),
       hud = mechText(S, [0, 0, 0], 0.011, 3, true);
@@ -1090,8 +1075,8 @@ SIMS["tug-of-war"] = {
     pullers[1].body.g.rotation.y = Math.PI;
     for (const p of pullers) {
       scene.add(p.body.g);
-      p.ropeArrow = motArrow(S, 0xffd23f, 0.07);
-      p.groundArrow = motArrow(S, 0x4fd27a, 0.07);
+      p.ropeArrow = simArrow(S, 0xffd23f, 0.07);
+      p.groundArrow = simArrow(S, 0x4fd27a, 0.07);
     }
     S.label("Rope pulls", [-START, 2.95, 0], 0.55);
     S.label("Ground pushes", [-START, -0.4, 0.9], 0.55);
@@ -1193,7 +1178,7 @@ SIMS["bend-wall"] = {
       LANE = 3, // the straight run before the wall begins
       wall = [...Array(51)].map((_, i) => {
         const a = (i * 6 * Math.PI) / 180,
-          m = motBox(T, scene, [0.14, 0.4, 0.29], mechMat(T, 0xd9a441), [
+          m = motBox(T, scene, [0.14, 0.4, 0.29], simMat(T, 0xd9a441, 0.8), [
             (R + 0.27) * Math.cos(a),
             0.2,
             -(R + 0.27) * Math.sin(a),
@@ -1206,7 +1191,7 @@ SIMS["bend-wall"] = {
         new T.MeshStandardMaterial({ color: 0x3fa7ff, roughness: 0.2 }),
       ),
       trail = motTrail(S, 0xffffff),
-      push = motArrow(S, 0xff5a3a, 0.07),
+      push = simArrow(S, 0xff5a3a, 0.07),
       pushName = S.label("Wall pushes in", [0, 0.9, 0], 0.6);
     let end = 180,
       speed = 2.5,
@@ -1296,15 +1281,15 @@ SIMS["two-ropes"] = {
       GRIP = 60, // the most the floor's friction can hold the box with; a little less once it slides
       N = 0.03, // drawn units for each newton
       rig = new T.Group(),
-      box = motBox(T, rig, [1, 0.8, 1], mechMat(T, 0xb98a55), [0, 0.4, 0]),
+      box = motBox(T, rig, [1, 0.8, 1], simMat(T, 0xb98a55, 0.8), [0, 0.4, 0]),
       kids = [0x2f7fbf, 0xf08a24].map((c) => {
         const k = mo2Person(T, c);
         rig.add(k.g);
         return k.g;
       }),
-      ropes = kids.map(() => motBox(T, rig, [1, 0.05, 0.05], mechMat(T, 0xe8d9a8), [0, 0.6, 0])),
-      arrows = [0x4aa8ff, 0xf08a24, 0xffffff, 0xff5a3a].map((c, i) => motArrow(S, c, i === 2 ? 0.1 : 0.07)),
-      ghost = motArrow(S, 0xf7c48f, 0.04),
+      ropes = kids.map(() => motBox(T, rig, [1, 0.05, 0.05], simMat(T, 0xe8d9a8, 0.8), [0, 0.6, 0])),
+      arrows = [0x4aa8ff, 0xf08a24, 0xffffff, 0xff5a3a].map((c, i) => simArrow(S, c, i === 2 ? 0.1 : 0.07)),
+      ghost = simArrow(S, 0xf7c48f, 0.04),
       sumName = S.label("Together", [0, 0, 0], 0.6),
       gripName = S.label("Friction", [0, 0, 0], 0.55),
       hud = mechText(S, [0, 0, 0], 0.0125, 3, true);
@@ -1430,8 +1415,8 @@ SIMS["kick-lab"] = {
     const { T, scene, camera } = S,
       M = 1 / 3, // drawn units for each metre
       X0 = -6.6,
-      ball = new T.Mesh(new T.SphereGeometry(0.2, 20, 14), mechMat(T, 0xffffff, 0.5)),
-      aim = motArrow(S, 0xffd23f, 0.06),
+      ball = new T.Mesh(new T.SphereGeometry(0.2, 20, 14), simMat(T, 0xffffff, 0.5)),
+      aim = simArrow(S, 0xffd23f, 0.06),
       now = motTrail(S, 0xffffff, 900),
       olds = [0, 1, 2].map(() => ({
         line: motTrail(S, 0x9fb4d8, 900),
@@ -1552,7 +1537,7 @@ SIMS["late-news"] = {
           ball = new T.Mesh(new T.SphereGeometry(0.2, 20, 14), new T.MeshBasicMaterial({ color: 0x4aa8ff }));
         ball.position.set(x, 2, 0);
         scene.add(ball);
-        return { x, arrow: motArrow(S, 0xff8a5a, 0.06), note: mechText(S, [x, 3.55, 0], 0.011, 1) };
+        return { x, arrow: simArrow(S, 0xff8a5a, 0.06), note: mechText(S, [x, 3.55, 0], 0.011, 1) };
       }),
       hud = mechText(S, [0, 0, 0], 0.0125, 2, true);
     let speed = 2.5,

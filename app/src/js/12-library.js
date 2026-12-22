@@ -1593,7 +1593,7 @@ Object.assign(ACT, {
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     toast("That's up next");
     sheet.close();
-    celebrate();
+    smallWin();
     commit();
   },
   ppick(b, e, a, k) {

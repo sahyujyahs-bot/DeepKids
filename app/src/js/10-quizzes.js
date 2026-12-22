@@ -74,7 +74,7 @@ function lastAnswers() {
     });
   });
   Object.entries(S.qa || {}).forEach(([id, x]) => {
-    if (!M[id] || (x.d || "") >= (M[id].d || "")) M[id] = x;
+    if (x.q != null && (!M[id] || (x.d || "") >= (M[id].d || ""))) M[id] = x;
   });
   // a unit's questions answered wrong before every answer was kept here
   Object.entries(fxSt().ref).forEach(([u, L]) =>
@@ -109,12 +109,22 @@ function fillOk(typed, answers) {
   );
 }
 // the one place an answer is kept, wherever the question was asked. A unit's question got right leaves its "Questions to try
-// again" list; got wrong it joins it
-function qRecord(o, r) {
+// again" list; got wrong it joins it. `rf` is how it was last answered in a refresher, and `rd` when
+function qRecord(o, r, inRefresher) {
   _answersBy = null;
   S.qa = S.qa || {};
   const p = S.qa[o.id];
-  S.qa[o.id] = { k: o.k, q: o.q, a: o.a, r: r ? 1 : 0, d: today, n: (p?.n || 0) + 1, w: (p?.w || 0) + (r ? 0 : 1) };
+  S.qa[o.id] = {
+    ...p,
+    k: o.k,
+    q: o.q,
+    a: o.a,
+    r: r ? 1 : 0,
+    d: today,
+    n: (p?.n || 0) + 1,
+    w: (p?.w || 0) + (r ? 0 : 1),
+    ...(inRefresher ? { rf: r ? 1 : 0, rd: today } : {}),
+  };
   if (!rfIsDk(o.k)) return;
   const F = fxSt(),
     id = o.k.slice(5),
@@ -130,15 +140,25 @@ function qRecord(o, r) {
 // Worked out once and kept until something is saved, because every lesson's state asks for it
 let _answersBy = null;
 function answersBy() {
-  if (_answersBy?.of === S && _answersBy.rfq === S.rfq) return _answersBy;
+  if (_answersBy?.of === S) return _answersBy;
   const right = {};
-  Object.values(S.rfq || {}).forEach((x) => x.r === 1 && (right[x.k] = (right[x.k] || 0) + 1));
+  Object.values(S.qa || {}).forEach((x) => x.rf === 1 && (right[x.k] = (right[x.k] || 0) + 1));
   const wrong = new Set(
     Object.values(lastAnswers())
       .filter((x) => x.r === 0)
       .map((x) => x.k),
   );
-  return (_answersBy = { of: S, rfq: S.rfq, wrong, right });
+  return (_answersBy = { of: S, wrong, right });
+}
+// refresher answers used to be kept apart (S.rfq): they join the one record of answers
+function fixAnswers() {
+  if (!S.rfq) return;
+  S.qa = S.qa || {};
+  Object.entries(S.rfq).forEach(([id, x]) => {
+    if ((x.d || "") >= (S.qa[id]?.rd || "")) S.qa[id] = { ...S.qa[id], k: x.k, rf: x.r, rd: x.d };
+  });
+  delete S.rfq;
+  _answersBy = null;
 }
 // the lessons begun, by state
 const BEGUN = ["learning", "completed", "refresh", "mastered"];
@@ -332,13 +352,12 @@ function rfPlan(date) {
     lazy: true,
   };
 }
-// a refresher answer: kept for each question. A unit's refresher is finished when all its questions are answered, and the unit
+// an answer given in a refresher. A unit's refresher is finished when all its questions are answered, and the unit
 // is mastered at 5 right, with none left wrong
 function rfRecord(q, ok) {
-  S.rfq = { ...(S.rfq || {}), [q.id]: { k: q.k, r: ok ? 1 : 0, d: today } };
+  qRecord(q, ok, true);
   const m = (S.rfm || {})[q.k];
-  if (m?.open && (m.ids || []).every((id) => S.rfq[id] && S.rfq[id].d >= m.open))
-    S.rfm[q.k] = { ...m, open: null, last: today };
+  if (m?.open && (m.ids || []).every((id) => S.qa[id]?.rd >= m.open)) S.rfm[q.k] = { ...m, open: null, last: today };
 }
 function qCard(q, state) {
   const res = state?.r,
@@ -829,8 +848,8 @@ Object.assign(ACT, {
     if (!q) return;
     const c = b.dataset.c != null ? +b.dataset.c : null,
       r = c != null ? c === q.ans : b.dataset.r === "1";
-    qRecord(q, r);
     if (ui.sheet?.mode === "refresh") rfRecord(q, r);
+    else qRecord(q, r);
     sfx(r ? "ok" : "flip");
     if (ui.sheet?.mode === "quizz" && ui.qrun) {
       const R = ui.qrun;

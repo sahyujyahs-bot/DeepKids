@@ -90,7 +90,7 @@ const { chromium } = require("playwright");
     window.fxUnitSt = () => "none";
     S.progress = {};
     S.rfm = {};
-    S.rfq = {};
+    S.qa = {};
     S.rfp = {};
     const only = DATA.items.map((i) => unitByK(i.k)).find((u) => u && u.subj === "math" && u.board !== "unit");
     fake(only);

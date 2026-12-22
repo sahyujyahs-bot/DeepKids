@@ -1,15 +1,9 @@
 /* 3D scenes about what happens inside cells: the rooms of a cell, a protein's journey, cell division, DNA and enzymes
    (list: app/content/3d_sims/batch08.md and batch10.md). Engine and the way a scene is written: 12-sim-engine.js. The
    turn-and-tap viewer and the small drawing helpers (labelledViewer, lifeMat, lifeMesh, lifeMito, lifeDna) are in
-   12-sims-life.js; bodyTube, bodyAlong and bodyRandom are in 12-sims-body.js; atomStick is in 12-sims-atoms.js.
+   12-sims-life.js; bodyTube, bodyAlong and simRandom are in 12-sims-body.js; simRod is in 12-sims-atoms.js.
    A cell is "she", and DNA, RNA and enzymes are never "it" in the words a child reads. */
 
-const cellsClamp = (x) => Math.max(0, Math.min(1, x));
-// how far through a stage that lasts from a to b the time t is (0 to 1), with a soft start and stop
-const cellsSpan = (t, a, b) => {
-  const u = cellsClamp((t - a) / (b - a));
-  return u * u * (3 - 2 * u);
-};
 // A walk through time: a slider from 0 to 100 and a "Next step" button that plays the next step to its end (in one jump
 // for a child who asked for less motion). stops: the times at which the steps begin. draw(t) redraws the picture.
 function cellsWalk(S, stops, draw) {
@@ -54,7 +48,7 @@ const cellsStep = (stops, t) => stops.reduce((k, s, i) => (t >= s ? i : k), 0);
 // protein passes, crowd(v) (how many small things are shown, 0 to 100) and move(t) (the small things drifting).
 function cellsBuild(S) {
   const { T, scene } = S,
-    rnd = bodyRandom(23),
+    rnd = simRandom(23),
     R = 2.6,
     NUC = new T.Vector3(-0.7, 0.3, -1.0),
     GOLGI = new T.Vector3(1.3, -0.75, -0.5),
@@ -159,7 +153,7 @@ function cellsBuild(S) {
     const d = new T.Vector3(rnd() * 2 - 1, rnd() * 2 - 1, -rnd() * 0.9).normalize().multiplyScalar(R - 0.05);
     if (ends.every((q) => q.distanceTo(d) > 1.1)) ends.push(d);
   }
-  const tracks = group(...ends.map((e) => atomStick(T, HUB, e, 0.022, trackMat))),
+  const tracks = group(...ends.map((e) => simRod(T, HUB, e, 0.022, trackMat))),
     bagMat = lifeMat(T, 0x9fe3ff, 0.85, { emissive: 0x000000 }),
     bagGeo = new T.SphereGeometry(0.1, 12, 10),
     bags = group(...Array.from({ length: 26 }, () => new T.Mesh(bagGeo, bagMat))),
@@ -347,14 +341,14 @@ SIMS["protein-route"] = {
       ],
       draw = (t) => {
         const k = cellsStep(STOPS, t),
-          made = cellsSpan(t, 2, 14),
-          grown = cellsSpan(t, 30, 42),
-          fold = cellsSpan(t, 42, 50),
-          post = cellsSpan(t, 80, 93),
-          land = cellsSpan(t, 93, 100),
+          made = simEase(t, 2, 14),
+          grown = simEase(t, 30, 42),
+          fold = simEase(t, 42, 50),
+          post = simEase(t, 80, 93),
+          land = simEase(t, 93, 100),
           end = toLyso ? cell.LYSO : cell.GATE;
         // the RNA copy: made beside the DNA, out through the pore, to the ribosome; read there, then no longer shown
-        bodyAlong(at, [gene, cell.door, cell.erEdge], cellsSpan(t, 14, 30));
+        bodyAlong(at, [gene, cell.door, cell.erEdge], simEase(t, 14, 30));
         mrna.position.copy(at);
         mrna.scale.setScalar(Math.max(0.01, 1.3 * made));
         mrna.visible = t >= 2 && t < 50;
@@ -365,8 +359,8 @@ SIMS["protein-route"] = {
           b.position.y += Math.sin(i * 2) * 0.1 * (1 - fold);
         });
         // the folded protein, in a bag: to the Golgi body, through it, and on to where the label says
-        if (t < 64) at.lerpVectors(inER, golgiIn, cellsSpan(t, 50, 64));
-        else if (t < 80) at.lerpVectors(golgiIn, golgiOut, cellsSpan(t, 64, 80));
+        if (t < 64) at.lerpVectors(inER, golgiIn, simEase(t, 50, 64));
+        else if (t < 80) at.lerpVectors(golgiIn, golgiOut, simEase(t, 64, 80));
         else at.lerpVectors(golgiOut, end, post).lerp(toLyso ? end : outside, land);
         blob.position.copy(at);
         blob.visible = t >= 42;
@@ -483,13 +477,13 @@ SIMS["mitosis-walk"] = {
 
     const draw = (t) => {
       const k = cellsStep(STOPS, t),
-        copy = cellsSpan(t, 8, 24),
-        loosen = cellsSpan(t, 80, 94),
-        wind = cellsSpan(t, 26, 42) * (1 - loosen),
-        line = cellsSpan(t, 44, 56),
-        pull = cellsSpan(t, 60, 76),
-        born = cellsSpan(t, 78, 90),
-        split = cellsSpan(t, 84, 100),
+        copy = simEase(t, 8, 24),
+        loosen = simEase(t, 80, 94),
+        wind = simEase(t, 26, 42) * (1 - loosen),
+        line = simEase(t, 44, 56),
+        pull = simEase(t, 60, 76),
+        born = simEase(t, 78, 90),
+        split = simEase(t, 84, 100),
         apart = 1.3 * pull + 0.35 * split, // how far each set has gone from the middle
         pole = 1.7 + 0.3 * pull,
         seg = spindleGeo.attributes.position;
@@ -521,7 +515,7 @@ SIMS["mitosis-walk"] = {
       seg.needsUpdate = true;
       spindle.material.opacity = line * (1 - born);
       spindle.visible = threadName.visible = spindle.material.opacity > 0.05;
-      nucMat.opacity = 0.35 * (1 - cellsSpan(t, 30, 42));
+      nucMat.opacity = 0.35 * (1 - simEase(t, 30, 42));
       nuc.visible = nucName.visible = nucMat.opacity > 0.03;
       newMat.opacity = 0.35 * born;
       newNucs.forEach((m, i) => {
@@ -780,8 +774,8 @@ SIMS["dna-copy"] = {
 
     const draw = (t) => {
       const front = (t / 100) * (N + 2.6) - 0.3, // how far down the ladder the unzipping has got
-        open = (i) => cellsSpan(front - i, 0, 1),
-        made = (i) => cellsSpan(front - i, 1.4, 2.4),
+        open = (i) => simEase(front - i, 0, 1),
+        made = (i) => simEase(front - i, 1.4, 2.4),
         k = cellsStep(STOPS, t);
       rungs.forEach((b, i) => {
         const o = open(i),
@@ -845,7 +839,7 @@ SIMS["enzyme-fit"] = {
   title: "The enzyme and the molecule that fits",
   run(S) {
     const { T, scene } = S,
-      rnd = bodyRandom(5),
+      rnd = simRandom(5),
       STOPS = [0, 30, 48, 62],
       bodyMat = lifeMat(T, 0x5a4bd1, 1, { emissive: 0x000000 }),
       lipMat = lifeMat(T, 0xb3a6ff, 1, { emissive: 0x000000 }),
@@ -919,10 +913,10 @@ SIMS["enzyme-fit"] = {
         now = t;
         const k = cellsStep(STOPS, t),
           starch = kind === "starch",
-          come = cellsSpan(t, 0, 30),
-          close = starch ? cellsSpan(t, 30, 46) * (1 - cellsSpan(t, 64, 76)) : 0,
-          cut = starch ? cellsSpan(t, 48, 58) : 0,
-          leave = cellsSpan(t, starch ? 68 : 52, 100),
+          come = simEase(t, 0, 30),
+          close = starch ? simEase(t, 30, 46) * (1 - simEase(t, 64, 76)) : 0,
+          cut = starch ? simEase(t, 48, 58) : 0,
+          leave = simEase(t, starch ? 68 : 52, 100),
           wob = Math.sin(shake * 9) * 0.05;
         // the lips close round the right molecule (the glove taking the shape of the hand)
         lips.forEach((l, i) => {
@@ -1100,10 +1094,9 @@ SIMS["enzyme-heat"] = {
           ph = 7 - acid * 0.5;
         if (temp >= kd.ruin) ruined = "heat";
         else if (acid >= 7 && !ruined) ruined = "acid";
-        const heatShake = cellsSpan(temp, ...kd.shaky),
-          warmth =
-            temp <= kd.best ? Math.pow(2, (temp - kd.best) / 10) : 1 - cellsSpan(temp, kd.best, kd.best + kd.fall);
-        shaky = ruined ? 1 : Math.max(heatShake, cellsSpan(acid, 3, 7));
+        const heatShake = simEase(temp, ...kd.shaky),
+          warmth = temp <= kd.best ? Math.pow(2, (temp - kd.best) / 10) : 1 - simEase(temp, kd.best, kd.best + kd.fall);
+        shaky = ruined ? 1 : Math.max(heatShake, simEase(acid, 3, 7));
         speed = ruined ? 0 : warmth * Math.exp(-(((ph - 7) / 1.3) ** 2));
         barFill.scale.y = Math.max(speed, 0.01);
         barFill.position.set(-3.5, -1.6 + 1.6 * Math.max(speed, 0.01), 0);

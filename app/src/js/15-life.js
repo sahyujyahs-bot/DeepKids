@@ -397,7 +397,7 @@ function lifeQueue(id) {
   const msg = qLinked(L.map((l) => lifeTarget(l.k).u));
   m.queued = [...m.queued, ...L.map((l) => l.k)];
   ui.qs = L[0] && lifeTarget(L[0].k).u?.subj; // Up next opens on the subject the topic went into, with it at the top
-  celebrate();
+  smallWin();
   toast(msg, 4500);
   commit();
   renderSheet();

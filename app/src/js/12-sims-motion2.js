@@ -1,7 +1,7 @@
 /* 3D scenes about pushes in pairs and about describing motion (list: app/content/3d_sims/batch07.md): two skaters
    pushing apart, a cannon on a cart, a rocket in space, a race to find speed, a bus trip (speedometer and average
    speed) and walking to draw a distance-time graph. Engine and the way a scene is written: 12-sim-engine.js. The sums
-   run in fixed steps of MECH_STEP through motClock (12-sims-motion.js); the small pieces it reuses (motArrow, motRod,
+   run in fixed steps of MECH_STEP through motClock (12-sims-motion.js); the small pieces it reuses (simArrow, motRod,
    motBox, motRoom, motNum) and the text panel (mechText) come from there. Every scene says what is drawn too big,
    too short or too fast. */
 
@@ -10,16 +10,16 @@ const mo2Person = (T, shirt, fat = 1) => {
   const g = new T.Group(),
     legs = [-1, 1].map((side) => {
       const hip = new T.Group(),
-        leg = new T.Mesh(new T.CapsuleGeometry(0.075, 0.42, 4, 8), mechMat(T, 0x24303f));
+        leg = new T.Mesh(new T.CapsuleGeometry(0.075, 0.42, 4, 8), simMat(T, 0x24303f, 0.8));
       hip.position.set(0, 0.56, side * 0.1 * fat);
       leg.position.y = -0.28;
       hip.add(leg);
       g.add(hip);
       return hip;
     }),
-    body = new T.Mesh(new T.CapsuleGeometry(0.2, 0.42, 4, 12), mechMat(T, shirt)),
-    head = new T.Mesh(new T.SphereGeometry(0.17, 18, 12), mechMat(T, 0xc98b5a)),
-    hair = new T.Mesh(new T.SphereGeometry(0.18, 18, 12), mechMat(T, 0x1c1410));
+    body = new T.Mesh(new T.CapsuleGeometry(0.2, 0.42, 4, 12), simMat(T, shirt, 0.8)),
+    head = new T.Mesh(new T.SphereGeometry(0.17, 18, 12), simMat(T, 0xc98b5a, 0.8)),
+    hair = new T.Mesh(new T.SphereGeometry(0.18, 18, 12), simMat(T, 0x1c1410, 0.8));
   body.position.y = 0.98;
   body.scale.set(fat, 1, fat);
   head.position.y = 1.52;
@@ -64,13 +64,13 @@ SIMS["pair-pushers"] = {
       t,
       numbers = false;
     motRoom(S, 0x1d2c4f, 0xcfe6f2);
-    motBox(T, S.scene, [14, 0.04, 2.4], mechMat(T, 0xe6f4fb, 0.3), [0, 0.02, 0]);
+    motBox(T, S.scene, [14, 0.04, 2.4], simMat(T, 0xe6f4fb, 0.3), [0, 0.02, 0]);
     const a = mo2Person(T, 0xe0662f),
       b = mo2Person(T, 0x2f8f8f),
-      arm1 = motRod(S, 0.07, mechMat(T, 0xe0662f)),
-      arm2 = motRod(S, 0.07, mechMat(T, 0x2f8f8f)),
-      on1 = motArrow(S, 0xffb27a, 0.07),
-      on2 = motArrow(S, 0x7fe0e0, 0.07),
+      arm1 = motRod(S, 0.07, simMat(T, 0xe0662f, 0.8)),
+      arm2 = motRod(S, 0.07, simMat(T, 0x2f8f8f, 0.8)),
+      on1 = simArrow(S, 0xffb27a, 0.07),
+      on2 = simArrow(S, 0x7fe0e0, 0.07),
       name1 = S.label("Asha", [0, 2.35, 0.3], 0.5),
       name2 = S.label("Ravi", [0, 2.35, 0.3], 0.5),
       hud = mechText(S, [-2.7, 3.4, 0.6], 0.0095, 3, true);
@@ -174,13 +174,13 @@ SIMS["cart-cannon"] = {
       t,
       numbers = false;
     motRoom(S, 0x23345c, 0x55606e);
-    for (let x = -5; x <= 5; x++) motBox(T, S.scene, [0.05, 0.02, 1.1], mechMat(T, 0xdfe3ea), [x, 0.011, 0]); // one metre apart
+    for (let x = -5; x <= 5; x++) motBox(T, S.scene, [0.05, 0.02, 1.1], simMat(T, 0xdfe3ea, 0.8), [x, 0.011, 0]); // one metre apart
     const car = motCart(S, 0x2f7fbf),
-      tube = new T.Mesh(new T.CylinderGeometry(0.17, 0.17, 1, 14), mechMat(T, 0x3d4350)),
-      spring = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 1, 12), mechMat(T, 0xe9b44c, 0.4)),
-      shot = new T.Mesh(new T.SphereGeometry(0.17, 16, 12), mechMat(T, 0xe9b44c)),
-      onBall = motArrow(S, 0xffe08a, 0.07),
-      onCart = motArrow(S, 0x7cc4ff, 0.07),
+      tube = new T.Mesh(new T.CylinderGeometry(0.17, 0.17, 1, 14), simMat(T, 0x3d4350, 0.8)),
+      spring = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 1, 12), simMat(T, 0xe9b44c, 0.4)),
+      shot = new T.Mesh(new T.SphereGeometry(0.17, 16, 12), simMat(T, 0xe9b44c, 0.8)),
+      onBall = simArrow(S, 0xffe08a, 0.07),
+      onCart = simArrow(S, 0x7cc4ff, 0.07),
       nameBall = S.label("Ball", [0, 2.4, 0.3], 0.5),
       nameCart = S.label("Cart", [0, 2.2, 0.3], 0.5),
       hud = mechText(S, [-3.5, 4.2, 0.6], 0.0105, 3, true);
@@ -299,8 +299,8 @@ SIMS["rocket-gas"] = {
       white = new T.MeshBasicMaterial({ color: 0xffffff }),
       m = new T.Matrix4(),
       puffs = new T.InstancedMesh(new T.SphereGeometry(0.1, 8, 6), new T.MeshBasicMaterial({ color: 0xffb35c }), POOL),
-      thrust = motArrow(S, 0xffe08a, 0.07),
-      onGas = motArrow(S, 0xff8a7a, 0.07),
+      thrust = simArrow(S, 0xffe08a, 0.07),
+      onGas = simArrow(S, 0xff8a7a, 0.07),
       nameR = S.label("Rocket", [0, 1.9, 0.3], 0.5),
       nameG = S.label("Gas", [-3.2, 0.2, 0.3], 0.5),
       hud = mechText(S, [-3.6, 4.3, 0.6], 0.0105, 3, true);
@@ -322,14 +322,14 @@ SIMS["rocket-gas"] = {
       p.position.set(-PERIOD + rnd() * PERIOD * 3, 0.4 + rnd() * 4.8, -0.8 + rnd() * 1.6);
       airDots.add(p);
     }
-    const hull = new T.Mesh(new T.CylinderGeometry(0.32, 0.32, 1.5, 16), mechMat(T, 0xe8e6df, 0.4)),
-      nose = new T.Mesh(new T.ConeGeometry(0.32, 0.7, 16), mechMat(T, 0xd6402b)),
-      tank = new T.Mesh(new T.CylinderGeometry(0.33, 0.33, 0.5, 16), mechMat(T, 0x2f8f8f));
+    const hull = new T.Mesh(new T.CylinderGeometry(0.32, 0.32, 1.5, 16), simMat(T, 0xe8e6df, 0.4)),
+      nose = new T.Mesh(new T.ConeGeometry(0.32, 0.7, 16), simMat(T, 0xd6402b, 0.8)),
+      tank = new T.Mesh(new T.CylinderGeometry(0.33, 0.33, 0.5, 16), simMat(T, 0x2f8f8f, 0.8));
     hull.rotation.z = nose.rotation.z = tank.rotation.z = -Math.PI / 2;
     nose.position.x = 1.1;
     tank.position.x = 0.25;
     for (const s of [-1, 1]) {
-      const fin = motBox(T, rocket, [0.5, 0.05, 0.4], mechMat(T, 0xd6402b), [-0.65, 0, s * 0.4]);
+      const fin = motBox(T, rocket, [0.5, 0.05, 0.4], simMat(T, 0xd6402b, 0.8), [-0.65, 0, s * 0.4]);
       fin.rotation.x = s * 0.4;
     }
     rocket.add(hull, nose, tank);
@@ -441,10 +441,10 @@ SIMS["runner-speed"] = {
       t,
       sum = false;
     motRoom(S, 0x2a4a73, 0x4f7a3f);
-    motBox(T, S.scene, [LEN / U + 3, 0.05, 2.6], mechMat(T, 0xb4573c), [0, 0.03, 0]);
-    motBox(T, S.scene, [0.16, 0.08, 2.6], mechMat(T, 0xd6402b), [LEN / U / 2, 0.07, 0]); // the finish line
+    motBox(T, S.scene, [LEN / U + 3, 0.05, 2.6], simMat(T, 0xb4573c, 0.8), [0, 0.03, 0]);
+    motBox(T, S.scene, [0.16, 0.08, 2.6], simMat(T, 0xd6402b, 0.8), [LEN / U / 2, 0.07, 0]); // the finish line
     for (let m = 0; m <= LEN; m += 10) {
-      motBox(T, S.scene, [0.08, 0.06, 2.6], mechMat(T, 0xffffff), [m / U - LEN / U / 2, 0.06, 0]);
+      motBox(T, S.scene, [0.08, 0.06, 2.6], simMat(T, 0xffffff, 0.8), [m / U - LEN / U / 2, 0.06, 0]);
       S.label(`${m} m`, [m / U - LEN / U / 2, 0.4, 1.0], 0.45);
     }
     const r1 = mo2Person(T, 0xe0662f),
@@ -540,31 +540,33 @@ SIMS["speedo-average"] = {
       [-6, 4, 0x4a4f59],
       [4, 16, 0x2f333b],
       [16, 26, 0x4a4540],
-    ].forEach(([a, b, color]) => motBox(T, world, [b - a, 0.06, 1.7], mechMat(T, color), [(a + b) / 2, 0.03, 0]));
-    for (let x = -5.5; x < 25; x += 1.2) motBox(T, world, [0.5, 0.07, 0.07], mechMat(T, 0xf2f2f2), [x, 0.07, 0]);
+    ].forEach(([a, b, color]) => motBox(T, world, [b - a, 0.06, 1.7], simMat(T, color, 0.8), [(a + b) / 2, 0.03, 0]));
+    for (let x = -5.5; x < 25; x += 1.2) motBox(T, world, [0.5, 0.07, 0.07], simMat(T, 0xf2f2f2, 0.8), [x, 0.07, 0]);
     for (let i = 0; i < 6; i++) {
-      const h = motBox(T, world, [0.9, 0.9 + (i % 3) * 0.3, 0.8], mechMat(T, [0xe9b44c, 0xd9726a, 0x9fc5e8][i % 3]), [
-        -4.2 + i * 1.1,
-        0.5 + (i % 3) * 0.15,
-        -1.6,
-      ]);
+      const h = motBox(
+        T,
+        world,
+        [0.9, 0.9 + (i % 3) * 0.3, 0.8],
+        simMat(T, [0xe9b44c, 0xd9726a, 0x9fc5e8][i % 3], 0.8),
+        [-4.2 + i * 1.1, 0.5 + (i % 3) * 0.15, -1.6],
+      );
       h.rotation.y = 0.1 * i;
     }
     for (let i = 0; i < 7; i++) {
-      const hill = new T.Mesh(new T.ConeGeometry(1.1, 1.8 + (i % 2) * 0.6, 12), mechMat(T, 0x4f7a3f));
+      const hill = new T.Mesh(new T.ConeGeometry(1.1, 1.8 + (i % 2) * 0.6, 12), simMat(T, 0x4f7a3f, 0.8));
       hill.position.set(16.3 + i * 0.6, 0.9, -1.8 - (i % 2) * 0.6);
       world.add(hill);
     }
     for (let i = 0; i < 6; i++) {
-      const tree = new T.Mesh(new T.ConeGeometry(0.28, 0.9, 8), mechMat(T, 0x2f6b34));
+      const tree = new T.Mesh(new T.ConeGeometry(0.28, 0.9, 8), simMat(T, 0x2f6b34, 0.8));
       tree.position.set(5 + i * 2, 0.5, -1.4);
       world.add(tree);
     }
     const bus = new T.Group();
-    motBox(T, bus, [2.0, 0.7, 0.8], mechMat(T, 0xd6402b), [0, 0.6, 0]);
-    motBox(T, bus, [1.8, 0.3, 0.82], mechMat(T, 0x1f2c3f), [0, 0.8, 0]);
+    motBox(T, bus, [2.0, 0.7, 0.8], simMat(T, 0xd6402b, 0.8), [0, 0.6, 0]);
+    motBox(T, bus, [1.8, 0.3, 0.82], simMat(T, 0x1f2c3f, 0.8), [0, 0.8, 0]);
     for (const x of [-0.6, 0.6]) {
-      const w = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 0.9, 14), mechMat(T, 0x1d1d1d));
+      const w = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 0.9, 14), simMat(T, 0x1d1d1d, 0.8));
       w.rotation.x = Math.PI / 2;
       w.position.set(x, 0.2, 0);
       bus.add(w);
@@ -710,8 +712,8 @@ SIMS["walk-graph"] = {
       nextDot,
       lastSay = "";
     motRoom(S, 0x1d2c4f, 0x4f6a3a);
-    motBox(T, S.scene, [GW + 0.4, 0.05, 1.4], mechMat(T, 0xb4573c), [0, 0.03, 0]);
-    motBox(T, S.scene, [GW + 0.3, GH + 0.3, 0.05], mechMat(T, 0x0b1124), [GX + GW / 2, GY + GH / 2, -0.05]);
+    motBox(T, S.scene, [GW + 0.4, 0.05, 1.4], simMat(T, 0xb4573c, 0.8), [0, 0.03, 0]);
+    motBox(T, S.scene, [GW + 0.3, GH + 0.3, 0.05], simMat(T, 0x0b1124, 0.8), [GX + GW / 2, GY + GH / 2, -0.05]);
     const lines = [];
     for (let s = 0; s <= TIME; s += 2) lines.push(tx(s), GY, 0, tx(s), GY + GH, 0);
     for (let m = 0; m <= TRACK; m += 2) lines.push(GX, ty(m), 0, GX + GW, ty(m), 0);

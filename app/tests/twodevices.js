@@ -81,7 +81,7 @@ let n = 0;
     p.evaluate((me) => {
       fxSt().done["u-" + me] = { "man:a1": 1 };
       fxSt().time.both = { a1: (fxSt().time.both?.a1 || 0) + 60 };
-      S.rfq = { ...(S.rfq || {}), ["q-" + me]: { k: "x", r: 1, d: today } };
+      S.qa = { ...(S.qa || {}), ["q-" + me]: { k: "x", q: "x", r: 1, d: today, rf: 1, rd: today } };
       S.likes["unit|" + me] = 1;
       S.todos = [...S.todos, { id: "t-" + me, title: "From " + me, date: today, who: "you" }];
       S.events = [...S.events, { ...S.events[0], id: "c-" + me, title: "Class " + me }];
@@ -92,7 +92,7 @@ let n = 0;
   const read = (p) =>
     p.evaluate(() => ({
       done: Object.keys(fxSt().done).sort().join(),
-      rfq: Object.keys(S.rfq || {})
+      qa: Object.keys(S.qa || {})
         .sort()
         .join(),
       likes: Object.keys(S.likes).sort().join(),
@@ -128,7 +128,7 @@ let n = 0;
   await phone.waitForTimeout(900);
   const want = {
     done: "u-laptop,u-phone",
-    rfq: "q-laptop,q-phone",
+    qa: "q-laptop,q-phone",
     likes: "unit|laptop,unit|phone",
     todos: "t-laptop,t-phone",
     events: "c-laptop,c-phone",

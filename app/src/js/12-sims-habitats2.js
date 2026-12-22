@@ -11,8 +11,6 @@ const hb2Fade = (obj, a) =>
 // the small readout in the top-left corner; `dist` is about how far the camera stands from the middle of the scene, so
 // the words come out the same size on screen in every scene
 const hb2Panel = (S, dist, rows) => mechText(S, [0, 0, 0], 0.0014 * dist, rows, true);
-// a tiny seeded random number, so "Start again" draws the same picture
-const hb2Rand = (seed) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
 
 /* ---------- Forest layers ---------- */
 const HB2_LAYERS = [
@@ -64,7 +62,7 @@ SIMS["forest-layers"] = {
   title: "Homes at every level of a forest",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = hb2Rand(7),
+      rnd = simRandom(7),
       groups = [[], [], [], []],
       leaf = [0x2f7d32, 0x3f9a3a, 0x4caf50],
       trunkMat = lifeMat(T, 0x6b4a2b),
@@ -296,7 +294,7 @@ SIMS["two-balconies"] = {
   title: "Two balconies: kinds and balance",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = hb2Rand(11),
+      rnd = simRandom(11),
       order = Array.from({ length: HB2_POTS }, (_, i) => i).sort(() => rnd() - 0.5),
       pot = new T.InstancedMesh(
         new T.CylinderGeometry(0.15, 0.1, 0.26, 12),
@@ -740,7 +738,7 @@ SIMS["mud-and-phitkari"] = {
   title: "Why mud sinks, and phitkari",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = hb2Rand(5),
+      rnd = simRandom(5),
       H = 3,
       jarX = -0.7,
       grains = HB2_DIRT.map((d) => {
@@ -840,7 +838,7 @@ SIMS["compost-pot"] = {
   title: "Compost pot: greens, browns and air",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = hb2Rand(21),
+      rnd = simRandom(21),
       m4 = new T.Matrix4(),
       q = new T.Quaternion(),
       eu = new T.Euler(),
@@ -956,7 +954,7 @@ SIMS["smog-lid"] = {
   title: "Smog under a lid",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = hb2Rand(31),
+      rnd = simRandom(31),
       N = HB2_SMOKE.pool,
       live = new Uint8Array(N),
       pts = new T.Points(

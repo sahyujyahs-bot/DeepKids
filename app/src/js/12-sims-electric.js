@@ -26,8 +26,7 @@
                                 bench.arrows(on)         show or hide the arrowheads of the current, drawn + to −
                                 bench.remove()           take the bench out of the scene
    circuitRoute(p), circuitSpot(p, [along, up, across]), circuitLength(p)   where a part is, for a scene that adds to it
-   circuitPanel(S, [x, y, z], [w, h], unit)   a flat board to draw on (numbers, a graph): gives { sp, g, done() }
-   staticDrag(S, where, reach, move)          the child drags a thing in the upright plane z = 0 without turning the view */
+   (simPicture and simDrag, in the shared file: a board of numbers or a graph, and dragging a thing) */
 
 const CIRCUIT_Y = 0.09; // how high the middle of a wire lies above the table
 const CIRCUIT_GAP = 0.34; // the space between two dots of charge
@@ -152,23 +151,7 @@ const circuitRoute = (p) => {
   });
   return pts;
 };
-// a picture drawn in code, for the skin of a thing
-const circuitSkin = (T, w, h, draw) => {
-  const cv = document.createElement("canvas");
-  cv.width = w;
-  cv.height = h;
-  draw(cv.getContext("2d"));
-  const map = new T.CanvasTexture(cv);
-  map.colorSpace = T.SRGBColorSpace;
-  return map;
-};
 const circuitMetal = (T, color) => lifeMat(T, color, 1, { metalness: 0.35, roughness: 0.35 });
-// a thin rod through some spots (given along, up, across the part)
-const circuitRod = (T, spots, r, mat) =>
-  new T.Mesh(
-    new T.TubeGeometry(new T.CatmullRomCurve3(spots.map((s) => new T.Vector3(...s))), spots.length * 6, r, 6),
-    mat,
-  );
 // two brass posts, one at each end of a part, where the wires are screwed on
 const circuitPosts = (T, g, l, h) => {
   for (const x of [0, l])
@@ -180,14 +163,14 @@ const CIRCUIT_PARTS = {
   wire(T, g, p) {
     const pts = circuitRoute(p),
       mat = lifeMat(T, p.color || 0xd8452e, 1, { roughness: 0.45 });
-    g.add(circuitRod(T, pts, 0.05, mat));
+    g.add(simTube(T, pts, 0.05, mat));
     for (const end of [pts[0], pts[pts.length - 1]])
       g.add(lifeMesh(T, new T.SphereGeometry(0.08, 12, 8), circuitMetal(T, 0xd9b45a), end));
     return () => {};
   },
   // a torch cell: the flat end is −, the end with the small button is +, and both are marked on the cell
   cell(T, g, p, l) {
-    const skin = circuitSkin(T, 256, 256, (c) => {
+    const skin = simSkin(T, 256, 256, (c) => {
         c.fillStyle = "#1c4f8f";
         c.fillRect(0, 0, 256, 256);
         c.fillStyle = "#f0b73a";
@@ -228,7 +211,7 @@ const CIRCUIT_PARTS = {
       hotMat = new T.MeshBasicMaterial({ color: 0x4a4038 }),
       glow = new T.Sprite(
         new T.SpriteMaterial({
-          map: circuitSkin(T, 64, 64, (c) => {
+          map: simSkin(T, 64, 64, (c) => {
             const fade = c.createRadialGradient(32, 32, 2, 32, 32, 32);
             fade.addColorStop(0, "rgba(255,244,200,1)");
             fade.addColorStop(0.35, "rgba(255,205,90,.55)");
@@ -246,7 +229,7 @@ const CIRCUIT_PARTS = {
     top.add(
       lifeMesh(T, new T.CylinderGeometry(0.15, 0.15, 0.26, 20), circuitMetal(T, 0xd8c27a), [0, 0.4, 0]),
       lifeMesh(T, new T.SphereGeometry(0.36, 24, 16), glassMat, [0, 0.86, 0], [1, 1.12, 1]),
-      circuitRod(
+      simTube(
         T,
         [
           [-0.09, 0.5, 0],
@@ -308,7 +291,7 @@ const CIRCUIT_PARTS = {
       [l, l - 0.26],
     ]) {
       g.add(
-        circuitRod(
+        simTube(
           T,
           [
             [x, CIRCUIT_Y, 0],
@@ -336,7 +319,7 @@ const CIRCUIT_PARTS = {
             w = f * turns * 2 * Math.PI;
           spots.push([0.26 + f * (l - 0.52), 0.34 + Math.sin(w) * 0.15, Math.cos(w) * 0.15]);
         }
-        coil = circuitRod(T, spots, 0.026, hotMat);
+        coil = simTube(T, spots, 0.026, hotMat);
         coil.castShadow = true;
         g.add(coil);
       }
@@ -402,7 +385,7 @@ const CIRCUIT_PARTS = {
 // a wooden table top with its top at y = 0, lit from the front left so that the parts throw soft shadows
 function circuitTable(S, w, d) {
   const { T } = S,
-    wood = circuitSkin(T, 256, 256, (c) => {
+    wood = simSkin(T, 256, 256, (c) => {
       c.fillStyle = "#b9824f";
       c.fillRect(0, 0, 256, 256);
       for (let k = 0; k < 46; k++) {
@@ -467,7 +450,7 @@ function circuitDraw(S, parts, o = {}) {
       new T.PointsMaterial({
         color: 0x9cecff,
         size: 0.2,
-        map: circuitSkin(T, 32, 32, (c) => {
+        map: simSkin(T, 32, 32, (c) => {
           c.fillStyle = "#fff";
           c.beginPath();
           c.arc(16, 16, 13, 0, 7);
@@ -536,24 +519,6 @@ function circuitDraw(S, parts, o = {}) {
   bench.update();
   return bench;
 }
-// a flat board that always faces the child, to draw numbers or a graph on: w × h dots, each `unit` wide in the scene;
-// [x, y, z] is its top left corner. Draw with g, then call done().
-const circuitPanel = (S, [x, y, z], [w, h], unit) => {
-  const { T } = S,
-    cv = document.createElement("canvas"),
-    map = new T.CanvasTexture(cv),
-    sp = new T.Sprite(new T.SpriteMaterial({ map, depthTest: false, transparent: true }));
-  cv.width = w;
-  cv.height = h;
-  map.colorSpace = T.SRGBColorSpace;
-  sp.scale.set(w * unit, h * unit, 1);
-  sp.center.set(0, 1);
-  sp.position.set(x, y, z);
-  sp.renderOrder = 10;
-  sp.layers.set(1);
-  S.scene.add(sp);
-  return { sp, g: cv.getContext("2d"), done: () => (map.needsUpdate = true) };
-};
 // what the dots are, said in every circuit scene
 const CIRCUIT_DOTS =
   "The dots are a picture of charge on the move: electrons, drawn far too big and far too fast. They go from the − end of the cell, round the loop, to the + end. People draw the current arrow the other way, from + round to −: that was agreed long before anyone knew of electrons.";
@@ -791,7 +756,7 @@ SIMS["ohms-law-bench"] = {
         ],
       },
       battery = S.label("", [0, 0.1, 2.4], 0.8),
-      board = circuitPanel(S, [-3.1, 4.22, -2], [640, 300], 0.0097);
+      board = simPicture(S, [-3.1, 4.22, -2], [640, 300], 0.0097, true, true);
     let volts = 3,
       arrows = S.calm,
       maths = false,
@@ -950,44 +915,6 @@ SIMS["ohms-law-bench"] = {
   },
 };
 
-// the child drags a thing in the upright plane z = 0: a touch within `reach` of where() ([x, y], read afresh at each
-// touch) takes hold, move(x, y) is called as the finger goes, and the view does not turn meanwhile. (magDrag in
-// 12-sims-magnets.js does the same on a table top.) Gives held(), true while the finger holds the thing.
-function staticDrag(S, where, reach, move) {
-  const cv = S.gl.domElement,
-    ray = new S.T.Raycaster(),
-    sheet = new S.T.Plane(new S.T.Vector3(0, 0, 1), 0),
-    hit = new S.T.Vector3();
-  let held = false;
-  const touch = (e) => {
-    const r = cv.getBoundingClientRect();
-    ray.setFromCamera(
-      new S.T.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2),
-      S.camera,
-    );
-    return ray.ray.intersectPlane(sheet, hit);
-  };
-  const drop = () => {
-    held = false;
-    S.orbit.enabled = true;
-  };
-  cv.addEventListener(
-    "pointerdown",
-    (e) => {
-      const spot = where();
-      if (!spot || !touch(e) || Math.hypot(hit.x - spot[0], hit.y - spot[1]) > reach) return;
-      held = true;
-      S.orbit.enabled = false;
-      cv.setPointerCapture(e.pointerId);
-    },
-    true,
-  );
-  cv.addEventListener("pointermove", (e) => held && touch(e) && move(hit.x, hit.y));
-  cv.addEventListener("pointerup", drop);
-  cv.addEventListener("pointercancel", drop);
-  return () => held;
-}
-
 SIMS["balloon-and-hair"] = {
   title: "Rubbing a balloon on hair",
   run(S) {
@@ -1098,7 +1025,7 @@ SIMS["balloon-and-hair"] = {
     // the marks: a red disc with + for a proton's charge (these never move), a blue disc with − for an electron's
     const mark = (sign, colour) =>
         new T.SpriteMaterial({
-          map: circuitSkin(T, 64, 64, (c) => {
+          map: simSkin(T, 64, 64, (c) => {
             c.fillStyle = colour;
             c.beginPath();
             c.arc(32, 32, 28, 0, 7);
@@ -1323,7 +1250,7 @@ SIMS["balloon-and-hair"] = {
       spot = [nx, ny];
       change();
     };
-    const held = staticDrag(S, () => !two && spot, 1.15, move);
+    const held = simDrag(S, { where: () => !two && spot, reach: 1.15, move });
 
     slider = S.slider("Electrons moved by rubbing", [0, MOST, 2, 1], "", (v) => {
       n = v;

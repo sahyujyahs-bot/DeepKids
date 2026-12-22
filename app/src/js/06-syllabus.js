@@ -291,9 +291,11 @@ function unlogSession(u, date) {
   else if (p.status === "completed" && (p.sessions < sessionsFor(u) || p.skips?.length)) p.status = "learning";
 }
 // one session of a lesson: done ("plan", "more", "free") or "skipped". `n` is the part, when the family opened a given one
+// a day of a lesson done. Gives true when that finished the whole lesson
 function logSession(u, kind, n) {
   delete S.tl[today + "|unticked|" + u.k];
-  const d = new Date();
+  const d = new Date(),
+    over = rank[statusOf(u.k)] >= 2;
   if (u.board === "unit") n = done(u.k) + 1;
   else {
     const p = S.progress[u.k] || { status: "none", sessions: 0 },
@@ -319,6 +321,7 @@ function logSession(u, kind, n) {
     t: d.getTime(),
   });
   S.log = S.log.slice(0, 3000);
+  return !over && rank[statusOf(u.k)] >= 2;
 }
 function addExp(title, topic, look) {
   if (!S.exps.some((e) => e.title === title && !e.closed))
