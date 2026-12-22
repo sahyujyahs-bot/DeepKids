@@ -2,6 +2,7 @@
 CSS classes in styles.css that no JS or HTML mentions (classes built from a prefix, like "s-" + subject, count as
 used), and button actions (case "x" in 21-actions.js) that no button sends. Part of `npm run lint`: must print nothing."""
 import glob, os, re, sys
+from collections import Counter
 R = os.path.join(os.path.dirname(__file__), "..")
 js = {f: open(f).read() for f in sorted(glob.glob(R + "/src/js/*.js"))}
 alljs = "".join(js.values())
@@ -15,13 +16,15 @@ for f, s in js.items():
     for m in re.finditer(r"^(?:const|let|var)\s+(.+?);$", s, re.M | re.S):
         for n in re.findall(r"(?:^|,)\s*([\w$]+)\s*=", m.group(1)):
             defs.append((n, os.path.basename(f), s[: m.start()].count("\n") + 1))
+# every word once, so each name is a lookup and not another read of the whole code (a word after "." is a property, not a use)
+words = Counter(re.findall(r"(?<![\w$])(?<!(?<!\.)\.)[\w$]+", alljs))
+inhtml = set(re.findall(r"[\w$]+", html))
 seen = set()
 for n, f, l in defs:
     if n in seen:
         continue
     seen.add(n)
-    uses = len(re.findall(r"(?<![\w$])(?<!(?<!\.)\.)" + re.escape(n) + r"(?![\w$])", alljs))
-    if uses <= 1 and not re.search(r"(?<![\w$])" + re.escape(n) + r"(?![\w$])", html):
+    if words[n] <= 1 and n not in inhtml:
         bad.append(f"{f}:{l} {n} is never used")
 # 2. CSS classes nothing mentions
 css = re.sub(r"/\*.*?\*/", "", open(R + "/src/styles.css").read(), flags=re.S)
@@ -30,9 +33,10 @@ for sel in re.findall(r"([^{}]+)\{", css):
     if not sel.strip().startswith("@"):
         cls |= set(re.findall(r"\.([a-zA-Z_][\w-]*)", sel))
 hay = alljs + html
+inhay = set(re.findall(r"[\w-]+", hay))
 dyn = set(re.findall(r"([a-zA-Z]+-)\$\{", alljs)) | {p + "-" for p in re.findall(r'"([a-zA-Z]+)-"\s*\+', alljs)}
 for c in sorted(cls):
-    if not re.search(r"(?<![\w-])" + re.escape(c) + r"(?![\w-])", hay) and not any(c.startswith(p) for p in dyn):
+    if c not in inhay and not any(c.startswith(p) for p in dyn):
         bad.append(f"styles.css .{c} is never used")
 # 3. actions no button sends
 acts = js[R + "/src/js/21-actions.js"]

@@ -2114,8 +2114,9 @@ function overviewView() {
     Qn = quotes().length;
   return `<section class="sec"><div class="skybox"><h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a cluster to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
    <section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div></section>
+   <section class="sec">${menu('data-act="knows"', face("var(--sun)", 2, "happy"), `What we know about ${kid}`, "How they learn, what is sure and what may fade. You can correct it")}</section>
    ${startedSec()}${S.unschool ? lifeTab() : ""}
-   ${list(STATUS.mastered, L5.mastered, (u) => lessonRow(u, `${RF_PER} questions right when they came back`, ""))}
+   ${list(STATUS.mastered, L5.mastered, (u) => lessonRow(u, `${RF_PER} questions right on two different days`, ""))}
    ${list("Worth another look", again, (u) => {
      const n = wrong[u.k];
      return lessonRow(

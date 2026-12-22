@@ -317,8 +317,9 @@ function tRow(it, date, focus) {
               : "";
   const drag = date === today && !it.done && !it.anytime && DAYMOVE.has(it.kind),
     L = it.kind === "lesson" ? lessonLines(it) : null,
+    why = L && !it.done ? whyNext(it.u) : "",
     mid = L
-      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
+      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
@@ -727,7 +728,7 @@ function viewToday() {
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   else if (S.setup && !intSt().length)
     h += `<button class="nudge" data-act="uwint">${youBlob("", "happy", 'width="36" height="36"')}<span>Add what ${esc(S.child || "your child")} loves, to get things to make and trivia</span>${icon("next")}</button>`;
-  if (!ui.tday || ui.tday === today) h += mateCard();
+  if (!ui.tday || ui.tday === today) h += weekNote() + mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");

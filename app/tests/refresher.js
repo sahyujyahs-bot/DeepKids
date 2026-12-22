@@ -1,6 +1,6 @@
 /* The refresher: at most 20 questions a day, 5 from each of up to 4 completed units, taking turns across the subjects.
-   A unit is mastered at 5 right answers. A unit whose questions were not all answered comes first the next day; a completed
-   unit that is not mastered stays in the queue; a mastered one leaves it. Concept questions only. */
+   A unit is mastered at 5 right answers on two different days. A unit whose questions were not all answered comes first the next day; a completed
+   unit comes back after a wait that grows each time it goes well. Concept questions only. */
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -110,13 +110,10 @@ const { chromium } = require("playwright");
   check(`5 from each of up to 4 units (${r.units} units, min ${r.minPerUnit} each)`, r.units <= 4 && r.minPerUnit >= 5);
   check(`all subjects take turns (${r.subjects.join(", ")})`, r.subjects.length >= 3);
   check("concept questions only", r.allQuestions);
-  check(
-    `5 right answers is mastered (${r.firstRight}) and its refresher is finished`,
-    r.firstRight >= 5 && !r.firstOpen,
-  );
+  check(`5 right answers (${r.firstRight}) and its refresher is finished`, r.firstRight >= 5 && !r.firstOpen);
   check("a unit with questions left unanswered stays open", r.secondOpen);
   check(
-    "tomorrow the unfinished unit comes first, the mastered one has left",
+    "tomorrow the unfinished unit comes first, the one that went well waits",
     r.tomorrowFirst === "open" && r.secondQueuedOpen && r.firstGone,
   );
   check(`one completed unit still gives at least 5 questions (${r.solo})`, r.solo >= 5);

@@ -51,6 +51,8 @@ sh app/tests/run.sh                   # every family type, every button, and a u
 - **Reactions:** `smallWin()` (a chime and sparks at the finger) for a small thing done; `celebrate()` (confetti) only for a whole lesson or unit. Check `motionOff()` before moving anything from code.
 - **3D scenes** (`12-sims-*.js`) are built into a file of their own, loaded by `scenesLoad()` when the first scene opens; nothing outside those files may call into them at start. Their shared helpers are in `12-sims-00-shared.js`.
 - **Answers:** every quiz, unit question and refresher answer is saved by `qRecord()` in `S.qa`, and nowhere else.
+- **What we know about the child** (`15-learner.js`) is worked out each time from what was done, never stored: `kidLines()` for the page, `kidSay()` for IAm (without the name), `whyNext(u)` for the reason beside a lesson, `weekNote()` for the weekend. Only the family's corrections are saved (`S.kidNo`).
+- **Refresher:** `S.rfm[lesson]` holds how many days went well and how long to wait; `rfBack()` says when a lesson is due. Mastered is 5 right on two different days.
 - **Fonts** are our own files in `app/content/media/fonts`; no page asks Google for them.
 - **Helpers you should already know:** `esc` (always, for any text put in HTML), `icon`, `toast`, `sfx`, `newId`, `setSheetTitle`, `unitBy`, `fmt`/`iso`/`parse`/`addDays`, `subjClass(subject)` for the subject colour class.
 

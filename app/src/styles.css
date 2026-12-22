@@ -10401,3 +10401,24 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   font-size: var(--fs-display);
   font-weight: 700;
 }
+/* what we know about the child: a line with its take-away button, and a lesson with how sure it is */
+.kidline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.kidline .sm::first-letter {
+  text-transform: uppercase;
+}
+.kididea {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  justify-items: start;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+}
+.kididea:first-child {
+  border-top: 0;
+}

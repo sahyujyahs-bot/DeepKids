@@ -73,5 +73,6 @@ node "$ROOT/app/tests/logic.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/gallery.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/redraw.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/alive.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/learner.js" http://127.0.0.1:8777/app.html
 [ "$1" = snapshot ] && node "$ROOT/app/tests/snapshot.js" http://127.0.0.1:8777/app.html "${2:-$ROOT/app/tests/snapshots}"
 exit 0

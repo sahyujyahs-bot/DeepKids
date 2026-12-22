@@ -26,12 +26,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{allow_google_signals:false,allow_ad_personalization_signals:false})</script>
 <title>Homeschooling in India: Classes 1 to 5, NCERT, Cambridge, NIOS · DeepKids Gurukul</title>
 <meta name="claude:viewport-fit-sides" content="cover" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link
-  rel="stylesheet"
-  href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap"
-/>
+<link rel="stylesheet" href="/media/fonts/fonts.css" />
 <style>
 /* DeepKids: the one stylesheet for the app. Design tokens are in :root (see app/content/DESIGN.md). */
 :root {
@@ -324,6 +319,17 @@ p {
   color: #fff;
   box-shadow: none;
   animation: pop 0.3s;
+}
+/* the tick draws itself */
+.done :is(.ck, .ckb) path,
+.ck.on path {
+  stroke-dasharray: 20;
+  animation: tickdraw 0.35s ease-out 0.05s backwards;
+}
+@keyframes tickdraw {
+  0% {
+    stroke-dashoffset: 20;
+  }
 }
 @keyframes pop {
   50% {
@@ -3693,6 +3699,35 @@ button.card:active,
     transform: none;
   }
 }
+/* a small thing done: sparks fly out from the finger */
+.sparks {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+}
+.sparks i {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px;
+  border-radius: 50%;
+  background: var(--c);
+  animation: sparkfly 0.6s var(--ease-out) forwards;
+}
+@keyframes sparkfly {
+  0% {
+    transform: rotate(var(--a)) translateX(10px) scale(1);
+  }
+  to {
+    transform: rotate(var(--a)) translateX(46px) scale(0);
+  }
+}
+/* a tapped picture on its way to becoming the unit's own */
+.growpic {
+  position: fixed;
+  z-index: 5;
+  pointer-events: none;
+}
 .burst {
   position: fixed;
   z-index: 9999;
@@ -4762,6 +4797,32 @@ html:has(.fxdlg[open]) {
 .fxopt.bad {
   border-color: var(--bad);
   background: color-mix(in srgb, var(--bad) 14%, var(--surface));
+}
+/* a right answer jumps for joy; a wrong one only shakes its head */
+.fxopt.on.ok,
+.qopt.green {
+  animation: answerjoy 0.5s var(--ease-out);
+}
+.fxopt.bad,
+.qopt.bad {
+  animation: answerno 0.4s ease;
+}
+@keyframes answerjoy {
+  35% {
+    transform: translateY(-9px) scale(1.03);
+  }
+  70% {
+    transform: translateY(2px);
+  }
+}
+@keyframes answerno {
+  25%,
+  75% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
 }
 .fxwhy {
   font-weight: 700;
@@ -7097,6 +7158,87 @@ header.top #backTop {
   transform-origin: 70% 50%;
   animation: skydrift 16s ease-in-out infinite alternate;
 }
+/* what the season sends across the picture; each piece has its own place (--x) and pace (--w, 0 to 9) */
+.season {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+/* the light of the hour on the picture */
+.season::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+}
+.thero.dawn .season::before {
+  background: linear-gradient(to top, #ffd0c0, #ffc4dc 60%, #cfd8ff);
+}
+.thero.gold .season::before {
+  background: linear-gradient(to top, #ffd9a0, #ffc67a);
+}
+.thero.dusk .season::before {
+  background: linear-gradient(to top, #ffb08a, #e08bb4 50%, #7f74cc);
+}
+.season i {
+  position: absolute;
+  left: var(--x);
+  top: -24px;
+  width: calc(7px + var(--w) * 0.5px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.85;
+  animation: seasonfall calc(9s + var(--w) * 1s) linear calc(var(--w) * -2.3s) infinite;
+}
+.season.vasant i {
+  border-radius: 80% 0;
+  background: #ff9fc0;
+}
+.season.grishma i {
+  width: 5px;
+  background: #ffd257;
+  animation-direction: reverse;
+}
+.season.varsha i {
+  width: 2px;
+  height: 30px;
+  border-radius: 2px;
+  background: linear-gradient(transparent, #fff);
+  animation-name: rainfall;
+  animation-duration: calc(0.8s + var(--w) * 0.05s);
+}
+.season.sharad i {
+  filter: blur(1px);
+}
+.season.hemant i {
+  width: 10px;
+  border-radius: 90% 0;
+  background: #f0a63c;
+}
+.season.shishir i {
+  width: calc(60px + var(--w) * 8px);
+  filter: blur(16px);
+  opacity: 0.3;
+  animation-duration: calc(18s + var(--w) * 1s);
+}
+@keyframes rainfall {
+  0% {
+    transform: rotate(10deg);
+  }
+  to {
+    transform: translate(-44px, 260px) rotate(10deg);
+  }
+}
+@keyframes seasonfall {
+  50% {
+    transform: translate(-14px, 130px) rotate(140deg);
+  }
+  to {
+    transform: translate(10px, 270px) rotate(300deg);
+  }
+}
 .thero::after {
   content: "";
   position: absolute;
@@ -7247,6 +7389,20 @@ header.top #backTop {
 }
 .tt.compact .tr.done .tcard {
   background: color-mix(in srgb, var(--good) 14%, var(--surface)) !important;
+}
+/* done and not opened: the card folds to one line */
+.tt.compact .tr.done .tcard:not(:has(.tdet)) {
+  padding-block: 4px;
+}
+.tt.compact .tr.done .tcard:not(:has(.tdet)) .ic.pic {
+  width: 30px;
+  height: 30px;
+}
+.tt.compact .tr.done .tcard:not(:has(.tdet)) :is(.ltags, .inkheart) {
+  display: none;
+}
+.tt.compact .tr.done .tcard:not(:has(.tdet)) .m b {
+  -webkit-line-clamp: 1;
 }
 .tt.compact .tcard .ic.pic {
   width: 52px;
@@ -10107,6 +10263,195 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 8px;
   text-align: center;
 }
+
+/* sims: people */
+.swpose {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.swfrom {
+  animation: swfrom 0.7s var(--ease-out);
+}
+.swish {
+  animation: swish var(--t-med) var(--ease-out) both;
+}
+.swmorph {
+  animation: swmorph 0.6s var(--ease-out);
+}
+@keyframes swfrom {
+  from {
+    transform: var(--from);
+  }
+}
+@keyframes swish {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+}
+@keyframes swmorph {
+  from {
+    d: var(--from);
+  }
+}
+
+/* sims: life */
+.slred0 {
+  fill: color-mix(in srgb, var(--bad) 55%, var(--ink));
+}
+.slred1 {
+  fill: var(--tang);
+}
+.slgrn {
+  fill: var(--forest);
+}
+.slblu {
+  fill: var(--sky);
+}
+.slbrn {
+  fill: var(--soil);
+}
+.slsun {
+  fill: var(--sun);
+}
+.slvio {
+  fill: var(--peri);
+}
+.slstem {
+  fill: none;
+  stroke: var(--forest);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.slpipe,
+.slbl0,
+.slbl1 {
+  fill: none;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.slpipe {
+  stroke: var(--line);
+  stroke-width: 4.4;
+}
+.slbl0 {
+  stroke: color-mix(in srgb, var(--bad) 55%, var(--ink));
+}
+.slbl1 {
+  stroke: var(--tang);
+}
+.slsoil {
+  fill: var(--soil);
+  opacity: 0.22;
+}
+.slwater {
+  fill: var(--sky);
+  opacity: 0.85;
+}
+.sld0 {
+  fill: var(--peri);
+  stroke: color-mix(in srgb, var(--peri) 70%, #fff);
+  stroke-width: 0.5;
+}
+.sld1 {
+  fill: var(--sun);
+  stroke: color-mix(in srgb, var(--sun) 70%, #fff);
+  stroke-width: 0.5;
+}
+.slglow {
+  fill: none;
+  stroke: var(--sun);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.85;
+}
+
+/* sims: numbers */
+.moin {
+  animation: moin 0.45s ease-out both;
+  animation-delay: var(--dl, 0s);
+}
+.mohop {
+  stroke-dasharray: var(--len);
+  animation: mohop var(--per, 0.25s) linear both;
+  animation-delay: var(--dl, 0s);
+}
+.morock {
+  transform-origin: var(--ox) var(--oy);
+  animation: morock 0.7s ease-out both;
+}
+@keyframes moin {
+  from {
+    opacity: 0;
+    transform: translate(var(--dx, 0px), var(--dy, 0px));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes mohop {
+  from {
+    stroke-dashoffset: var(--len);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes morock {
+  from {
+    transform: rotate(var(--a0));
+  }
+  to {
+    transform: rotate(var(--a1));
+  }
+}
+
+/* sims: picture words by size (small, body, head, title, display) */
+.simfs1 {
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+.simfs2 {
+  font-size: var(--fs-body);
+  font-weight: 700;
+}
+.simfs3 {
+  font-size: var(--fs-head);
+  font-weight: 700;
+}
+.simfs4 {
+  font-size: var(--fs-title);
+  font-weight: 700;
+}
+.simfs5 {
+  font-size: var(--fs-display);
+  font-weight: 700;
+}
+/* what we know about the child: a line with its take-away button, and a lesson with how sure it is */
+.kidline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.kidline .sm::first-letter {
+  text-transform: uppercase;
+}
+.kididea {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  justify-items: start;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+}
+.kididea:first-child {
+  border-top: 0;
+}
 </style>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;height:100dvh;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}#dkLoading .dkwait{text-align:center;width:max-content;max-width:90vw}#dkLoading .dkwait i{display:block;box-sizing:border-box;width:56px;height:56px;margin:0 auto 18px;padding:0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:dkpulse 1.2s ease-in-out infinite}#dkLoading .dkwait p{margin:0;padding:0;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440;animation:dkfade 1.2s ease-in-out infinite alternate}@keyframes dkpulse{0%,100%{transform:scale(.82);opacity:.7}50%{transform:scale(1.08);opacity:1}}@keyframes dkfade{from{opacity:.55}to{opacity:1}}@media(prefers-reduced-motion:reduce){#dkLoading .dkwait i,#dkLoading .dkwait p{animation:none}}</style>
 </head>
@@ -10160,9 +10505,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="99b6a82c97694311d8";window.DK_APPV="99b6a82c97";window.DK_DATAV="694369304a";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=99b6a82c97694311d8"></script>
+<script>window.DK_BUILD="ae3177a1af5a9511d8";window.DK_APPV="ae3177a1af";window.DK_DATAV="5a959b3936";window.DK_ITEMPARTS=4;window.DK_SCENES="/scenes.js?v=858f5d48b7"</script>
+<script src="/config.js?v=ae3177a1af5a9511d8"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=99b6a82c97694311d8"></script>
+<script src="/platform.js?v=ae3177a1af5a9511d8"></script>
 </body>
 </html>

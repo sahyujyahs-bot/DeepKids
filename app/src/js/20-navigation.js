@@ -294,6 +294,7 @@ const sheetViews = () => ({
   jr: jrView,
   sky: skyView,
   learn: learnView,
+  knows: knowsView,
   player: playerView,
   chapter: chapterView,
   ws: wsView,
@@ -431,6 +432,7 @@ function renderMain() {
   fixRoutines();
   fixWho();
   fixAnswers();
+  fixMastered();
   dedupeEv();
   rollDay();
   _sess = null;

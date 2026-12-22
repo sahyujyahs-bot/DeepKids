@@ -160,6 +160,15 @@ function fixAnswers() {
   delete S.rfq;
   _answersBy = null;
 }
+// lessons mastered when five right in one sitting was enough stay mastered
+function fixMastered() {
+  if (S.rfDays) return;
+  S.rfDays = 1;
+  Object.entries(answersBy().right).forEach(([k, n]) => {
+    if (n >= RF_PER)
+      S.rfm = { ...(S.rfm || {}), [k]: { ...(S.rfm?.[k] || {}), days: RF_DAYS, gap: RFS().mastered.every } };
+  });
+}
 // the lessons begun, by state
 const BEGUN = ["learning", "completed", "refresh", "mastered"];
 function stateLists() {
@@ -185,12 +194,17 @@ const hsh = (s) => {
   for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
   return h;
 };
-/* The refresher. Every unit a child has finished comes back until they have answered 5 of its questions right and none wrong:
-   then it is mastered, and only returns every few days to keep fresh. A unit whose refresher was started and not finished
+/* The refresher. Every unit a child has finished comes back until 5 of its questions are right, none wrong, on two different
+   days: then it is mastered, and returns just before it may fade. Each time it goes well the wait grows (2 days, then the
+   family's setting, then twice as long each time); a wrong answer brings it back the next day. S.rfm keeps, for each unit,
+   { open, ids, last, days: how many days went well, gap: how long to wait }. A unit whose refresher was started and not finished
    comes first the next day, then the finished ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
-  RF_MAX = 20;
+  RF_MAX = 20,
+  RF_DAYS = 2, // right on this many different days before a unit is mastered: once in one sitting may only be a good memory
+  RF_SOON = 2, // days until the second time
+  RF_FAR = 120; // the longest wait
 const rfIsDk = (k) => k.startsWith("unit|");
 const rfRight = (k) => answersBy().right[k] || 0;
 const rfTitle = (k) => {
@@ -199,11 +213,18 @@ const rfTitle = (k) => {
 };
 // can this lesson be asked about? A DeepKids unit always can; a book chapter only when it has questions on its ideas
 const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
+// the day a finished unit is due back ("" before its first refresher). A question got wrong anywhere, or something IAm noticed
+// was hard, brings it back the next day
+function rfBack(k) {
+  const m = S.rfm?.[k];
+  if (!m?.last) return "";
+  const hard = S.tutor?.units?.[k.slice(5)]?.hardOn > m.last;
+  return addDays(m.last, hard || statusOf(k) === "refresh" ? 1 : m.gap || RFS().mastered.every);
+}
 // the units with a refresher to do: g is open (started, not finished), learn (finished, not mastered) or keep (mastered,
 // due to keep fresh)
 function rfQueue(date) {
   const M = S.rfm || {},
-    gap = RFS().mastered.every,
     seen = new Set(),
     out = [];
   const add = (k, subj) => {
@@ -212,7 +233,7 @@ function rfQueue(date) {
     const m = M[k] || {},
       right = rfRight(k),
       g = m.open ? "open" : statusOf(k) === "mastered" ? "keep" : "learn";
-    if (g === "keep" && m.last && Math.round((parse(date) - parse(m.last)) / 864e5) < gap) return;
+    if (g !== "open" && (rfBack(k) || "") > date) return;
     if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
   };
@@ -353,11 +374,15 @@ function rfPlan(date) {
   };
 }
 // an answer given in a refresher. A unit's refresher is finished when all its questions are answered, and the unit
-// is mastered at 5 right, with none left wrong
+// is mastered at 5 right, with none left wrong, on two different days
 function rfRecord(q, ok) {
   qRecord(q, ok, true);
   const m = (S.rfm || {})[q.k];
-  if (m?.open && (m.ids || []).every((id) => S.qa[id]?.rd >= m.open)) S.rfm[q.k] = { ...m, open: null, last: today };
+  if (!m?.open || !(m.ids || []).every((id) => S.qa[id]?.rd >= m.open)) return;
+  const well = (m.ids || []).every((id) => S.qa[id].rf === 1),
+    days = well ? (m.days || 0) + (m.last === today ? 0 : 1) : Math.min(m.days || 0, RF_DAYS - 1),
+    gap = !well ? 1 : days < RF_DAYS ? RF_SOON : days === RF_DAYS ? RFS().mastered.every : Math.min(RF_FAR, m.gap * 2);
+  S.rfm[q.k] = { ...m, open: null, last: today, days, gap };
 }
 function qCard(q, state) {
   const res = state?.r,
@@ -526,18 +551,18 @@ function rfsetBody() {
       Q.filter((x) => x.g === "learn" && (statusOf(x.k) === "refresh") === needs).map((x) => row(x.k, x.subj, x.right)),
     mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)
-    return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right.</p>`;
-  return `<p class="sm">Every unit your child finishes comes back until they answer ${RF_PER} of its questions right. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
+    return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right on two different days.</p>`;
+  return `<p class="sm">Every unit your child finishes comes back until they answer ${RF_PER} of its questions right on two different days. After that the wait grows each time it goes well. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
    ${box(
      "Refresher not finished",
      "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
    ${box(STATUS.refresh, "A question was answered wrong. It comes back first, until it is right.", learn(true))}
-   ${box(STATUS.completed, `These come back until ${RF_PER} questions are answered right.`, learn(false))}
+   ${box(STATUS.completed, `These come back until ${RF_PER} questions are right on two different days.`, learn(false))}
    ${box(
      STATUS.mastered,
-     `${RF_PER} questions answered right. They come back every ${RFS().mastered.every} days to keep fresh.`,
+     `${RF_PER} questions right, on two different days. They come back just before they may fade: after ${RFS().mastered.every} days, then later and later.`,
      mastered.map((u) => row(u.k, u.subj, rfRight(u.k))),
    )}
 `;
@@ -548,7 +573,7 @@ function rfTiming() {
     EV = [3, 5, 7, 10, 14, 30];
   return `<section class="card"><b class="heading">Refresher</b><p class="xs muted">Already set for you. Change it only if you want to.</p>
    <div class="row" style="align-items:center"><span class="sm">Each day</span><select class="inp" style="width:auto;height:40px" id="rfmins">${[15, 20, 30, 45, 60].map((v) => `<option value="${v}" ${R.mins === v ? "selected" : ""}>${v} min</option>`).join("")}</select></div><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${R.days.includes(d)}" data-act="rfday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
-   <div class="row" style="align-items:center"><span class="sm">Mastered units come back every</span><select class="inp" style="width:auto;height:40px" data-rfe="mastered">${EV.map((v) => `<option value="${v}" ${R.mastered.every === v ? "selected" : ""}>${v} days</option>`).join("")}</select></div></section>`;
+   <div class="row" style="align-items:center"><span class="sm">Mastered units first come back after</span><select class="inp" style="width:auto;height:40px" data-rfe="mastered">${EV.map((v) => `<option value="${v}" ${R.mastered.every === v ? "selected" : ""}>${v} days</option>`).join("")}</select></div></section>`;
 }
 function quizTranscript() {
   const R = S.qzr || [],

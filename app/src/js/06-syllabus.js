@@ -183,7 +183,7 @@ function statusOf(k) {
   const got = k.startsWith("unit|") ? fxUnitSt(k) : S.progress[k]?.status || "none";
   if (rank[got] < 2) return got;
   const A = answersBy();
-  return A.wrong.has(k) ? "refresh" : A.right[k] >= RF_PER ? "mastered" : "completed";
+  return A.wrong.has(k) ? "refresh" : A.right[k] >= RF_PER && S.rfm?.[k]?.days >= RF_DAYS ? "mastered" : "completed";
 }
 const done = (k) => (k.startsWith("unit|") ? fxLogged(k.slice(5)) : S.progress[k]?.sessions || 0);
 const rank = { none: 0, learning: 1, completed: 2, refresh: 2, mastered: 3 };
@@ -267,7 +267,7 @@ function pinOrder(s, q) {
     R = q.filter((x) => x.u.k !== pin && !NX.includes(x.u.k)),
     later = S.later?.[s] || [], // "Do later" holds for a started lesson too
     going = (x) => statusOf(x.u.k) === "learning" && !later.includes(x.u.k);
-  return [...P, ...N, ...R.filter(going), ...R.filter((x) => !going(x))];
+  return [...P, ...N, ...R.filter(going), ...readyFirst(R.filter((x) => !going(x)))];
 }
 // the lessons still to do in a subject, in the order they come up
 const lessonOrder = (s) =>

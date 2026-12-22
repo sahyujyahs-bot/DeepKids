@@ -193,19 +193,8 @@ function tutRecent() {
     .sort((a, b) => b[1].ts - a[1].ts)
     .slice(0, 3);
   if (!L.length) return "";
-  return `\nIAm has been teaching this child by talking, in the Teach-me lessons (newest first). You are the same IAm, so remember them:\n${L.map(([id, m]) => `- ${DATA.units[id].title}, ${m.last || ""}: ${m.sum || "just started"}${m.tail?.length ? ` The last thing said: ${m.tail[m.tail.length - 1].r === "ai" ? "you" : "they"} said "${m.tail[m.tail.length - 1].t}"` : ""}`).join("\n")}\n${tutKid()}`;
+  return `\nIAm has been teaching this child by talking, in the Teach-me lessons (newest first). You are the same IAm, so remember them:\n${L.map(([id, m]) => `- ${DATA.units[id].title}, ${m.last || ""}: ${m.sum || "just started"}${m.tail?.length ? ` The last thing said: ${m.tail[m.tail.length - 1].r === "ai" ? "you" : "they"} said "${m.tail[m.tail.length - 1].t}"` : ""}`).join("\n")}`;
 }
-const tutKid = () => {
-  const k = tutSt().kid;
-  return [
-    k.style && `How they like to learn: ${k.style}.`,
-    k.likes.length && `They like: ${k.likes.join("; ")}.`,
-    k.hard.length && `They find hard: ${k.hard.join("; ")}.`,
-    k.notes.length && `Also: ${k.notes.join("; ")}.`,
-  ]
-    .filter(Boolean)
-    .join(" ");
-};
 // a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
 // the part of a half-written reply that IAm says: after SAY: and before the next label
 function tutSaying(text) {
@@ -311,7 +300,7 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
       .map((x) => tutLine(x, true))
       .join(" | ") || "none left"
   }`;
-  const input = `It is now ${new Date().toLocaleString("en-IN", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })} where the child lives.${M.last ? ` The last sitting on this unit was on ${M.last}.` : ""} The child is about ${age} years old. ${tutKid()}
+  const input = `It is now ${new Date().toLocaleString("en-IN", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })} where the child lives.${M.last ? ` The last sitting on this unit was on ${M.last}.` : ""} The child is about ${age} years old. ${kidSay("unit|" + id)}
 ${tutStuck(said) ? "\nThe child has now said no or can't twice running about this part. Do NOT ask about it again and do not repeat the question or the request. Say that is fine in a few words, then offer a different part of the same kind from the Optional list (or the next part) in this very reply." : ""}
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${now ? `The app has you on ${T.flow.main.includes(now) ? `PART ${T.flow.main.indexOf(now) + 1} of ${T.flow.main.length}` : "an Optional part"}: "${now.title}" (${now.id}). This is the heading on the child's screen. Teach this part${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}. Begin your reply with PART: <id> only when you move to a different part.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
@@ -319,7 +308,7 @@ ${T.skipped?.size ? `\nSet aside for now, not to be taught unless the child asks
 ${tutMetLine()}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
-${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') : ""}
+${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') + kidPlan() : ""}
 
 Talk so far:
 ${talk || "(nothing yet)"}${T.cut ? `\n(You were cut off. You had said: "${T.cut.said}". You had not yet said: "${T.cut.rest}". Answer what the child says now, then pick up again from where you stopped, without repeating what you already said.)` : ""}
@@ -345,12 +334,16 @@ function tutRemember(r) {
     add = (k, v) => {
       const l = (Array.isArray(v) ? v : [])
         .map((x) => String(x).slice(0, 120).trim())
-        .filter((x) => x && !K[k].includes(x));
+        .filter((x) => x && !K[k].includes(x) && !S.kidNo?.[k + ":" + x]);
       K[k] = [...K[k], ...l].slice(-TUTOR_KEEP);
     };
+  if (r.kid?.hard?.length) M.hardOn = today; // the refresher brings the unit back sooner
   if (typeof r.sum === "string" && r.sum.trim()) M.sum = r.sum.trim().slice(0, 500);
   ["likes", "hard", "notes"].forEach((k) => add(k, r.kid?.[k]));
-  if (typeof r.kid?.style === "string" && r.kid.style.trim()) K.style = r.kid.style.trim().slice(0, 120);
+  const style = String(r.kid?.style || "")
+    .trim()
+    .slice(0, 120);
+  if (style && !S.kidNo?.["style:" + style]) K.style = style;
   M.tail = T.chat.slice(-4).map((m) => ({ r: m.r, t: m.t.slice(0, 300) }));
   M.ts = Date.now();
   M.last = today;
@@ -1170,12 +1163,12 @@ function fxTutor(u, focus = null) {
   d.querySelector(".fxmsgs").dataset.up = "0";
   // the long notice is shown twice; after that, one line
   const T0 = tutSt(),
-    full = (T0.intro || 0) < 2;
-  T0.intro = (T0.intro || 0) + 1;
+    full = (T0.told || 0) < 2;
+  T0.told = (T0.told || 0) + 1;
   save();
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok">${iamFace("hero")}<h2 class="tuttitle">${M?.ts ? `Welcome back! Let's carry on with “${esc(u.title)}”.` : `IAm will teach “${esc(u.title)}”.`}</h2>
-    <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name.${keepInMindSay()} The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
+    <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name.${kidGoesToo()} The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
     <button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;

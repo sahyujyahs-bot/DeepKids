@@ -599,7 +599,8 @@ const NOFILES = "Saving photos and files needs you to sign in with Google. You c
 let SAMPLE = null,
   ASSETS = null,
   IMGOK = false;
-let FXCHAT = [];
+// the talk with IAm, kept with the family so he carries on where they stopped (the last 40 lines)
+const iamChat = () => (S.iamchat = (S.iamchat || []).slice(-40));
 function fxChat(about, photo, at = null, think = "") {
   let d = document.getElementById("fxChat");
   if (!d) {
@@ -646,11 +647,12 @@ function fxChat(about, photo, at = null, think = "") {
   }
   d.dataset.about = about || "";
   d.dataset.think = think;
-  if (think) FXCHAT = [];
+  const C = iamChat();
+  if (think) ui.chatFrom = Date.now(); // a big question starts a talk of its own; what was said before stays above it
   d.dataset.where = at?.where || "";
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null;
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-cx="mute"></button><button class="fxx" data-cx="x" aria-label="Close">✕</button></div><p class="iamchap xs muted" hidden></p>
-    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${fxHere() ? `Teach me “${esc(fxHere().title)}”` : tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
+    <div class="fxmsgs">${C.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("")}${ui.chatted ? "" : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${fxHere() ? `Teach me “${esc(fxHere().title)}”` : tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
     <div class="fxcin"><button class="fxb" data-cx="pic" aria-label="Add a photo">📷</button><textarea rows="2" placeholder="${photo ? "Add a photo of the finished worksheet, then tap Send" : "Type a question…"}"></textarea><button class="fxb" data-cx="send">Send</button><input type="file" accept="image/*" capture="environment" hidden></div></div>`;
   d.querySelector("input[type=file]").onchange = (e) => {
     d._pic = e.target.files[0] || null;
@@ -661,6 +663,7 @@ function fxChat(about, photo, at = null, think = "") {
   d._from = window.DK_PLATFORM?.plus?.().credits;
   fxChatCredits(d);
   if (!d.open) d.showModal();
+  d.querySelector(".fxmsgs").scrollTop = 1e9; // the newest line, below what was said before
   d.querySelector("textarea").focus();
   if (photo) d.querySelector("input[type=file]").click();
   if (think) {
@@ -700,7 +703,8 @@ async function fxSend() {
   ta.value = "";
   d._pic = null;
   iamUnlock();
-  FXCHAT.push({ r: "me", t: q || "(photo)" });
+  ui.chatted = true;
+  iamChat().push({ r: "me", t: q || "(photo)", at: Date.now() });
   const box = d.querySelector(".fxmsgs");
   box.insertAdjacentHTML(
     "beforeend",
@@ -716,9 +720,11 @@ async function fxSend() {
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
-${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${keepInMind()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${kidSay(about.k)}${keepInMind()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
 ${u && q === "Explain this simply" ? "\nThey tapped 'Explain this simply': explain the whole unit's big idea, not one card, in two short passages in plain words (what it is, then why it matters), and end with one question for them. Do not start teaching the lesson part by part." : ""}
-Conversation so far:\n${FXCHAT.slice(-8)
+Conversation so far:\n${iamChat()
+    .filter((m) => m.at >= (ui.chatFrom || 0))
+    .slice(-8)
     .map((m) => (m.r === "me" ? "Them: " : "You: ") + m.t)
     .join("\n")}`;
   let txt;
@@ -726,7 +732,7 @@ Conversation so far:\n${FXCHAT.slice(-8)
     const sm = await window.claude?.use?.("sample");
     if (!sm) throw Object.assign(new Error(), { code: "none" });
     const r = await sm(input, {
-      purpose: "DeepKids will ask Claude, an AI model made by Anthropic, to answer your question." + keepInMindSay(),
+      purpose: "DeepKids will ask Claude, an AI model made by Anthropic, to answer your question." + kidGoesToo(),
       images: pic ? [pic] : [],
       log: { kind: "iam", question: q || "(photo)", place: d.dataset.where || "" },
     });
@@ -739,7 +745,8 @@ Conversation so far:\n${FXCHAT.slice(-8)
           ? "Okay, I didn't send it."
           : "I couldn't reach DeepKids AI just now. Please try again in a moment.";
   }
-  FXCHAT.push({ r: "ai", t: txt });
+  iamChat().push({ r: "ai", t: txt, at: Date.now() });
+  save();
   iamSay(d, txt);
   fxChatCredits(d);
   iamSpeak(txt);

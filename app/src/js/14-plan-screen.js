@@ -294,7 +294,8 @@ function planChanges() {
     if (a.days[x] && dayList(a.days[x]) !== dayList(b.days[x])) out.push(`${SUBJ[x]} days: ${dayList(b.days[x])}`);
   });
   if (a.rf.mins !== b.rf.mins) out.push(`Refresher: ${b.rf.mins} min a day`);
-  if (a.rf.mastered.every !== b.rf.mastered.every) out.push(`Mastered topics: every ${b.rf.mastered.every} days`);
+  if (a.rf.mastered.every !== b.rf.mastered.every)
+    out.push(`Mastered topics: first back after ${b.rf.mastered.every} days`);
   if (dayList(a.rf.days) !== dayList(b.rf.days)) out.push(`Refresher days: ${dayList(b.rf.days)}`);
   const add = b.interests.filter((x) => !a.interests.includes(x)),
     drop = a.interests.filter((x) => !b.interests.includes(x));
@@ -1169,9 +1170,12 @@ const keepInMind = () =>
         .map((n) => "- " + (S.child ? n.text.replaceAll(S.child, "the child") : n.text).slice(0, 300))
         .join("\n")}\n`
     : "";
-// said where a parent agrees to AI, only when there are notes to send
+// said where a parent agrees to AI, only when there is something to send. Only IAm is given what DeepKids knows of the child
 const keepInMindSay = () =>
   (S.notes || []).length ? " The notes you asked DeepKids to keep in mind go along with it." : "";
+const kidGoesToo = () =>
+  " What DeepKids knows about how your child learns goes along too, never their name. You can see and correct it in Progress." +
+  keepInMindSay();
 // Planner → Notes you added through chat: what DeepKids keeps in mind, and what you said
 function plansNotes() {
   const N = S.notes || [],

@@ -205,6 +205,8 @@ Object.assign(ACT, {
       return toast("Couldn't delete it just now. Please try again in a moment");
     }
     ui.iamlog = [];
+    S.iamchat = [];
+    save();
     ui.iamSure = false;
     toast("Deleted");
     renderSheet();

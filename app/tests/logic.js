@@ -673,7 +673,8 @@ const say = (ok, what, more) => {
   });
   say(!r[0] && !r[1], "Clear removes the kept drawing", r);
 
-  // the five states: a finished unit needs a refresher while an answer is wrong, and is mastered at 5 right with none wrong
+  // the five states: a finished unit needs a refresher while an answer is wrong, and is mastered at 5 right with none wrong,
+  // on two different days
   r = await p.evaluate(async () => {
     const id = Object.keys(DATA.units).find((x) => x.startsWith("sci") && fxUnitSt("unit|" + x) === "none"),
       k = "unit|" + id,
@@ -687,10 +688,27 @@ const say = (ok, what, more) => {
     const q = { id: qid(k, "Why?"), k, q: "Why?", a: "Because" };
     qRecord(q, false);
     out.push(statusOf(k), rfDkQuestions(await fxLoad(id), k, today)[0].id === q.id);
-    for (let i = 0; i < RF_PER; i++) rfRecord({ id: "t" + i, k }, true);
-    out.push(statusOf(k), rfQueue(today).find((x) => x.k === k)?.g);
+    const sit = (ok = true) => {
+      S.rfm = {
+        ...S.rfm,
+        [k]: { ...S.rfm?.[k], open: today, last: "2020-01-01", ids: ["t0", "t1", "t2", "t3", "t4"] },
+      };
+      for (let i = 0; i < RF_PER; i++) rfRecord({ id: "t" + i, k, q: "t" + i }, ok || i > 0);
+    };
+    const wait = () => Math.round((parse(rfBack(k)) - parse(today)) / 864e5);
+    sit();
+    out.push(statusOf(k), wait());
     qRecord(q, true);
-    out.push(statusOf(k), rfQueue(today).find((x) => x.k === k)?.g);
+    out.push(statusOf(k), wait());
+    sit();
+    out.push(statusOf(k), wait());
+    sit();
+    out.push(wait());
+    sit(false);
+    out.push(statusOf(k), wait());
+    sit();
+    out.push(statusOf(k), wait());
+    S.rfm = {};
     delete fxSt().done[id];
     S.qa = {};
     save();
@@ -698,7 +716,7 @@ const say = (ok, what, more) => {
   });
   say(
     r.join() ===
-      "none,learning,completed,refresh,true,refresh,learn,mastered,keep,Not started,Started,Finished,Needs refresher,Mastered",
+      "none,learning,completed,refresh,true,refresh,1,completed,2,mastered,10,20,refresh,1,mastered,10,Not started,Started,Finished,Needs refresher,Mastered",
     "a lesson goes through the five states, and a wrong answer always comes back first",
     r,
   );
