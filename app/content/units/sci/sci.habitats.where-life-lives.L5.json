@@ -595,7 +595,14 @@
        "b": "Yes: floats. The thick husk is full of air. A coconut can float in the sea for many weeks and still sprout on a beach.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.636,
+        "crop": [
+         0.0,
+         0.185,
+         1.0,
+         0.815
+        ]
        }
       },
       {
@@ -603,7 +610,8 @@
        "b": "Yes: flies. Bats are the only native land mammals on many far islands.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-01.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -611,7 +619,14 @@
        "b": "Almost never. Salt water draws the water out through a frog's thin skin. Far islands have very few frogs.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.139,
+        "crop": [
+         0.0,
+         0.3767,
+         1.0,
+         0.6233
+        ]
        }
       },
       {
@@ -619,7 +634,14 @@
        "b": "Yes: flies. A young spider lets out a silk thread, and the wind carries them. A spider was the first animal found on Krakatau after the volcano exploded.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.731,
+        "crop": [
+         0.2862,
+         0.0,
+         0.4275,
+         0.78
+        ]
        }
       },
       {
@@ -627,7 +649,8 @@
        "b": "No. A river fish lives in fresh water, and the salty sea is a barrier for them.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -635,7 +658,8 @@
        "b": "Yes: rides. Geckos and their hard-shelled eggs travel in floating logs. Geckos live on many far islands.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -643,7 +667,8 @@
        "b": "No. A tiger swims rivers and tidal channels well, but 100 kilometres of open sea is too far.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-06.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -651,7 +676,8 @@
        "b": "Yes: flies. A fern's spores are as fine as dust, and wind carries them for hundreds of kilometres.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -659,7 +685,8 @@
        "b": "Almost never. Yet more than 25 million years ago some monkeys crossed from Africa to South America, probably on a raft of plants.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-08.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -667,7 +694,8 @@
        "b": "Yes: floats. Her long seedlings drop into the water, float away and take root where they settle in mud.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -675,7 +703,14 @@
        "b": "Only with people. Rats reached most of the world's islands by riding on ships.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.99,
+        "crop": [
+         0.0,
+         0.33,
+         1.0,
+         0.67
+        ]
        }
       },
       {
@@ -683,7 +718,8 @@
        "b": "Yes: floats. The mother lets her eggs go in the sea, and the tiny young drift for weeks before they come ashore.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-11.jpg",
-        "credit": "drew_avery, CC BY, via iNaturalist"
+        "credit": "drew_avery, CC BY, via iNaturalist",
+        "ar": 1.501
        }
       },
       {
@@ -691,7 +727,14 @@
        "b": "Sometimes: rides. A nest inside a floating log can cross. Ants live on most islands, though fewer kinds than on the mainland.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.942,
+        "crop": [
+         0.0,
+         0.3133,
+         1.0,
+         0.6867
+        ]
        }
       },
       {
@@ -699,7 +742,8 @@
        "b": "Yes: floats. A tortoise floats, and can live for months without food or fresh water. That is how tortoises reached far islands.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-13.jpg",
-        "credit": "Matthew Morgan, CC BY, via iNaturalist"
+        "credit": "Matthew Morgan, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -707,7 +751,8 @@
        "b": "Sometimes: rides. In 1995 at least fifteen iguanas reached the island of Anguilla on uprooted trees, after about 320 kilometres at sea.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-14.jpg",
-        "credit": "Richard Stovall, CC BY, via iNaturalist"
+        "credit": "Richard Stovall, CC BY, via iNaturalist",
+        "ar": 1.081
        }
       },
       {
@@ -715,7 +760,14 @@
        "b": "Yes: flies. Globe skimmers fly across the open sea between India and East Africa.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.681,
+        "crop": [
+         0.0125,
+         0.1983,
+         0.975,
+         0.7733
+        ]
        }
       },
       {
@@ -723,7 +775,8 @@
        "b": "No. Elephants swim well and cross wide rivers and narrow channels, but not 100 kilometres of open sea.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-16.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.501
        }
       },
       {
@@ -735,7 +788,8 @@
        "b": "No. She lives underground and comes up for about two weeks a year. Her relatives crossed the sea only because the land itself moved.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-18.jpg",
-        "credit": "rajesh rocky, CC BY, via iNaturalist"
+        "credit": "rajesh rocky, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -743,7 +797,8 @@
        "b": "Yes: rides. People reached Australia by sea at least 50,000 years ago, on rafts or boats.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -850,7 +905,14 @@
        "b": "Native. Neem trees have grown in India and nearby lands since long before people planted them.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.791,
+        "crop": [
+         0.285,
+         0.0767,
+         0.505,
+         0.8517
+        ]
        }
       },
       {
@@ -858,7 +920,14 @@
        "b": "Introduced. Chilli came from the Americas about 500 years ago. The plants grow where people sow them and do not spread through forests.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.247,
+        "crop": [
+         0.1362,
+         0.1133,
+         0.6938,
+         0.7417
+        ]
        }
       },
       {
@@ -870,7 +939,8 @@
        "b": "Native. Peafowl have always lived wild in India.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-03.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.399
        }
       },
       {
@@ -878,7 +948,14 @@
        "b": "Introduced. Potatoes came from the Andes mountains of South America. They grow only where farmers plant them.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.53,
+        "crop": [
+         0.0,
+         0.1283,
+         1.0,
+         0.8717
+        ]
        }
       },
       {
@@ -890,7 +967,14 @@
        "b": "Native. Pepper vines grow wild in the forests of the Western Ghats.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.044,
+        "crop": [
+         0.0388,
+         0.0667,
+         0.705,
+         0.9
+        ]
        }
       },
       {
@@ -898,7 +982,14 @@
        "b": "Introduced. Tapioca came from South America. In Kerala it is a much-loved food, and the plants stay in fields.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.966,
+        "crop": [
+         0.225,
+         0.085,
+         0.5712,
+         0.7883
+        ]
        }
       },
       {
@@ -906,7 +997,8 @@
        "b": "Invasive. Parthenium came from tropical America, probably as seeds mixed in grain. The weeds cover roadsides and fields and cause skin rashes.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-08.jpg",
-        "credit": "portioid, CC BY, via iNaturalist"
+        "credit": "portioid, CC BY, via iNaturalist",
+        "ar": 0.822
        }
       },
       {
@@ -914,7 +1006,8 @@
        "b": "Native. The banyan is a fig tree of India, and is the national tree.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -922,7 +1015,14 @@
        "b": "Introduced. Cashew trees came from Brazil with Portuguese sailors. They grow in orchards along the coasts.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.625,
+        "crop": [
+         0.28,
+         0.025,
+         0.3713,
+         0.7917
+        ]
        }
       },
       {
@@ -930,7 +1030,8 @@
        "b": "Invasive. These snails came from East Africa and were brought to India in 1847. They eat a very wide range of garden and farm plants.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-11.jpg",
-        "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 1.778
        }
       },
       {
@@ -938,7 +1039,8 @@
        "b": "Native. The ancestors of India's tigers walked here from the rest of Asia, with no help from people.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-12.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -946,7 +1048,14 @@
        "b": "Introduced. Marigolds came from Mexico. People grow them for garlands, and they do not take over wild land.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.723,
+        "crop": [
+         0.27,
+         0.1167,
+         0.46,
+         0.8483
+        ]
        }
       },
       {
@@ -954,7 +1063,8 @@
        "b": "Invasive. Salvinia came from Brazil and once choked the canals of Kuttanad in Kerala. A weevil from Brazil now keeps the ferns in check.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -962,7 +1072,8 @@
        "b": "Native to India. But in Australia, where people took them in the 1860s, mynas are invasive.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-15.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.266
        }
       },
       {
@@ -970,7 +1081,8 @@
        "b": "Invasive there. Chital are native to mainland India. People took them to the Andamans, where they eat the forest's seedlings.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-16.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -978,7 +1090,8 @@
        "b": "Invasive. These trees came from the Americas and were planted in dry parts of India from 1877. They have spread over large areas of dry land.",
        "img": {
         "src": "media/cards/where-life-lives-L5-g2-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

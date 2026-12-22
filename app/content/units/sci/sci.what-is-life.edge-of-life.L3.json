@@ -586,7 +586,14 @@
        "f": "A water bear: I am a tiny animal. I can dry into a ball and wake years later.",
        "img": {
         "src": "media/cards/edge-of-life-g1-0-03.jpg",
-        "credit": "Jane V Thomas, CC BY, via iNaturalist"
+        "credit": "Jane V Thomas, CC BY, via iNaturalist",
+        "ar": 2.671,
+        "crop": [
+         0.02,
+         0.102,
+         0.9556,
+         0.8214
+        ]
        }
       },
       "A virus: I do nothing alone. Inside a cell, I make thousands of copies of me.",
@@ -602,7 +609,8 @@
        "f": "A mushroom: I have no leaves and no mouth. I eat dead wood.",
        "img": {
         "src": "media/cards/edge-of-life-g1-0-13.jpg",
-        "credit": "Surya, CC0, via iNaturalist"
+        "credit": "Surya, CC0, via iNaturalist",
+        "ar": 1.0
        }
       },
       "Curd: I am full of tiny bacteria.",

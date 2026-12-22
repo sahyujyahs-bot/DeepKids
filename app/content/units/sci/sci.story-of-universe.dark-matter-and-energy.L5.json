@@ -1391,7 +1391,8 @@
        "b": "Box: Best explanation so far. Searches and the old light both limit the amount of atom matter. Most scientists accept this, and it is not proven.",
        "img": {
         "src": "media/cards/dark-matter-and-energy-L5-g1-1-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1415,7 +1416,8 @@
        "b": "Box: Nobody knows. 'Dark energy' is the name of the unknown cause.",
        "img": {
         "src": "media/cards/dark-matter-and-energy-L5-g1-1-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1439,7 +1441,8 @@
        "b": "Box: Nobody knows. It depends on what dark energy is, and nobody knows that.",
        "img": {
         "src": "media/cards/dark-matter-and-energy-L5-g1-1-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

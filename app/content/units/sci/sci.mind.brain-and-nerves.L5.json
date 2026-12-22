@@ -1829,7 +1829,14 @@
        "b": "cortex",
        "img": {
         "src": "media/cards/brain-and-nerves-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.468,
+        "crop": [
+         0.06,
+         0.0,
+         0.8975,
+         0.815
+        ]
        }
       },
       {
@@ -1841,7 +1848,14 @@
        "b": "skull",
        "img": {
         "src": "media/cards/brain-and-nerves-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.051,
+        "crop": [
+         0.205,
+         0.08,
+         0.59,
+         0.7483
+        ]
        }
       },
       {
@@ -1849,7 +1863,14 @@
        "b": "cerebrospinal fluid",
        "img": {
         "src": "media/cards/brain-and-nerves-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.258,
+        "crop": [
+         0.1162,
+         0.0767,
+         0.7675,
+         0.8133
+        ]
        }
       },
       {

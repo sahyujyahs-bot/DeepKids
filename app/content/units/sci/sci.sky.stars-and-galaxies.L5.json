@@ -2170,7 +2170,8 @@
        "b": "Shines for about 6 million years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2178,7 +2179,8 @@
        "b": "Shines for about 11 million years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2186,7 +2188,8 @@
        "b": "Shines for about 30 million years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2194,7 +2197,8 @@
        "b": "Shines for about 55 million years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2202,7 +2206,8 @@
        "b": "Shines for about 180 million years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2210,7 +2215,8 @@
        "b": "Shines for about 640 million years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2218,7 +2224,8 @@
        "b": "Shines for about 1.8 billion years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2226,7 +2233,8 @@
        "b": "Shines for about 3.6 billion years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2234,7 +2242,8 @@
        "b": "Shines for about 10 billion years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2242,7 +2251,8 @@
        "b": "Shines for more than 50 billion years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2250,7 +2260,8 @@
        "b": "Shines for more than 100 billion years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2258,7 +2269,8 @@
        "b": "Shines for trillions of years.",
        "img": {
         "src": "media/cards/stars-and-galaxies-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

@@ -1758,210 +1758,240 @@
        "f": "Square 1: Start. A grass fire season begins, with dry grass for kilometres.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 2: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 3: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 4: Grasses grow back from buds at ground level. Climb to square 12.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 5: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 6: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 7: Argue: some say small fires keep this grassland healthy and others say fire harms it. Say your own view, and the player on your left says the other. No score.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 8: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 9: A chir pine's thick bark protects the living layer. Climb to square 19.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 10: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 11: Dry litter piles up for years. Slide back to square 6.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 12: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 13: Argue: should every wildfire be put out at once? Say your view, and the player on your left says the other. No score.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 14: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 15: People who know the land make small, cool fires early in the dry season. Climb to square 24.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 16: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 17: Embers jump a firebreak. Slide back to square 10.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 18: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 19: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 20: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 21: Seeds that wake after smoke sprout in the burnt ground. Climb to square 27.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 22: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 23: A fire runs uphill much faster than down. Slide back to square 16.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 24: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q24.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 25: Argue: should the Soliga people of Karnataka be allowed to burn their forest as their elders did? Say your view, and the player on your left says the other. No score.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq25.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 26: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q26.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 27: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q27.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 28: Dry wind drives the flames. Slide back to square 22.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq28.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 29: A quiet stretch of dry land. Roll again next turn.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-q29.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Square 30: Home. The land has a green season again.",
        "img": {
         "src": "media/cards/L5-fire-g1-0-sq30.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

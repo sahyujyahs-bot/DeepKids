@@ -296,7 +296,14 @@
        "b": "Wash! Your fingers will carry food to your mouth.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.1433,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -304,7 +311,14 @@
        "b": "Wash! Germs from the toilet can get on your hands.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.919,
+        "crop": [
+         0.2075,
+         0.075,
+         0.585,
+         0.8483
+        ]
        }
       },
       {
@@ -316,7 +330,14 @@
        "b": "Wash! Germs from your nose are now on your hands.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.003,
+        "crop": [
+         0.27,
+         0.2617,
+         0.46,
+         0.6117
+        ]
        }
       },
       {
@@ -324,7 +345,8 @@
        "b": "Wash! A sneeze sprays germs onto your hands.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -332,7 +354,14 @@
        "b": "Wash! Fur carries dirt and tiny beings.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.988,
+        "crop": [
+         0.05,
+         0.3767,
+         0.9375,
+         0.4183
+        ]
        }
       },
       {
@@ -340,7 +369,14 @@
        "b": "Wash! Your hands will touch food that others eat.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.539,
+        "crop": [
+         0.1075,
+         0.21,
+         0.785,
+         0.68
+        ]
        }
       },
       {
@@ -348,7 +384,14 @@
        "b": "Wash! Rubbish is full of germs.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.953,
+        "crop": [
+         0.22,
+         0.1433,
+         0.56,
+         0.7833
+        ]
        }
       },
       {
@@ -356,7 +399,14 @@
        "b": "Wash! You touched many things that many people touched.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.242,
+        "crop": [
+         0.1438,
+         0.16,
+         0.7125,
+         0.765
+        ]
        }
       },
       {
@@ -364,7 +414,14 @@
        "b": "Wash! Even if you peel it, your fingers touch the fruit you eat.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.062,
+        "crop": [
+         0.25,
+         0.135,
+         0.5362,
+         0.6733
+        ]
        }
       },
       {
@@ -372,7 +429,14 @@
        "b": "No wash needed now. Wash before you eat later.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.772,
+        "crop": [
+         0.0812,
+         0.2767,
+         0.8375,
+         0.63
+        ]
        }
       },
       {
@@ -380,7 +444,14 @@
        "b": "No wash needed. Singing does not make hands dirty.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.114,
+        "crop": [
+         0.3188,
+         0.1567,
+         0.55,
+         0.6583
+        ]
        }
       },
       {
@@ -388,7 +459,14 @@
        "b": "No wash needed.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.085,
+        "crop": [
+         0.1325,
+         0.0717,
+         0.735,
+         0.9033
+        ]
        }
       },
       {
@@ -396,7 +474,14 @@
        "b": "No wash needed. They are already clean!",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.212,
+        "crop": [
+         0.1225,
+         0.04,
+         0.7725,
+         0.85
+        ]
        }
       },
       {
@@ -404,7 +489,14 @@
        "b": "No wash needed.",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.772,
+        "crop": [
+         0.0812,
+         0.2767,
+         0.8375,
+         0.63
+        ]
        }
       },
       {
@@ -412,7 +504,14 @@
        "b": "No wash needed yet. Brush your teeth soon!",
        "img": {
         "src": "media/cards/hygiene-L1-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.312,
+        "crop": [
+         0.0825,
+         0.075,
+         0.835,
+         0.8483
+        ]
        }
       }
      ]

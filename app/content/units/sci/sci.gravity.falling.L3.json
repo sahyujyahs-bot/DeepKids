@@ -725,7 +725,14 @@
        "b": "HEAVY FIRST. The coin lands first. The air pushes up on the wide, flat paper and slows it.",
        "img": {
         "src": "media/cards/falling-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.703,
+        "crop": [
+         0.07,
+         0.2783,
+         0.8238,
+         0.645
+        ]
        }
       },
       {
@@ -733,7 +740,14 @@
        "b": "TOGETHER. Nearly. The crumpled ball is compact, so the air hardly slows it. The coin may win by a hair.",
        "img": {
         "src": "media/cards/falling-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.385,
+        "crop": [
+         0.1062,
+         0.165,
+         0.7875,
+         0.7583
+        ]
        }
       },
       {
@@ -741,7 +755,8 @@
        "b": "TOGETHER. The Moon has no air, so nothing slows the feather. This really happened in 1971.",
        "img": {
         "src": "media/cards/falling-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -785,7 +800,8 @@
        "b": "HEAVY FIRST. The fruit stone lands first. The fluff catches the air and slows the seed.",
        "img": {
         "src": "media/cards/falling-g1-0-15.jpg",
-        "credit": "P Jeganathan, CC BY, via iNaturalist"
+        "credit": "P Jeganathan, CC BY, via iNaturalist",
+        "ar": 0.45
        }
       },
       {

@@ -1287,7 +1287,14 @@
        "b": "Anchoring. The crossed-out first number pulls the buyer's sense of the price.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-anchor-tag.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.11,
+        "crop": [
+         0.0771,
+         0.0861,
+         0.7125,
+         0.8556
+        ]
        }
       },
       {
@@ -1295,7 +1302,8 @@
        "b": "Anchoring. The number in the question pulled the guesses, though it was no clue.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-marina.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1303,7 +1311,14 @@
        "b": "Anchoring. The first bid set the starting point for all the others.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-auction.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.221,
+        "crop": [
+         0.1271,
+         0.1417,
+         0.7583,
+         0.8278
+        ]
        }
       },
       {
@@ -1311,7 +1326,14 @@
        "b": "Anchoring. The guide's number became the starting point.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-fort.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.194,
+        "crop": [
+         0.0812,
+         0.0389,
+         0.8583,
+         0.9583
+        ]
        }
       },
       {
@@ -1319,7 +1341,14 @@
        "b": "Easy to recall. Recent stories came to mind quickly, so the thing felt common.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-breakins.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0438,
+         0.1139,
+         0.7562,
+         0.8833
+        ]
        }
       },
       {
@@ -1327,7 +1356,14 @@
        "b": "Easy to recall. One memorable night outweighed many ordinary days.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-lift.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.518,
+        "crop": [
+         0.0979,
+         0.0861,
+         0.8792,
+         0.7722
+        ]
        }
       },
       {
@@ -1335,7 +1371,14 @@
        "b": "Easy to recall. A vivid film made storms feel common.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-cyclone.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.03,
+        "crop": [
+         0.2521,
+         0.0861,
+         0.7042,
+         0.9111
+        ]
        }
       },
       {
@@ -1343,7 +1386,14 @@
        "b": "Easy to recall. Three striking cases felt like all cases.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-scooter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.29,
+        "crop": [
+         0.0729,
+         0.0861,
+         0.8625,
+         0.8917
+        ]
        }
       },
       {
@@ -1351,7 +1401,14 @@
        "b": "Blind spot. He sees the pull in others more easily than in himself.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-ravi-ad.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.36,
+        "crop": [
+         0.1062,
+         0.0861,
+         0.8729,
+         0.8556
+        ]
        }
       },
       {
@@ -1359,7 +1416,14 @@
        "b": "Blind spot. The teacher finds the trap in others and not in herself.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-teacher-price.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.424,
+        "crop": [
+         0.0646,
+         0.0861,
+         0.9167,
+         0.8583
+        ]
        }
       },
       {
@@ -1367,7 +1431,14 @@
        "b": "Blind spot. Each member exempts herself or himself.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-quiz.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.237,
+        "crop": [
+         0.1062,
+         0.0389,
+         0.8375,
+         0.9028
+        ]
        }
       },
       {
@@ -1375,7 +1446,14 @@
        "b": "Blind spot. Her claim about herself and the evidence do not match.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-shopper.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.373,
+        "crop": [
+         0.0542,
+         0.0861,
+         0.8812,
+         0.8556
+        ]
        }
       },
       {
@@ -1383,7 +1461,14 @@
        "b": "Sound thinking. She compares and asks before deciding.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-meena.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.256,
+        "crop": [
+         0.0646,
+         0.0861,
+         0.8583,
+         0.9111
+        ]
        }
       },
       {
@@ -1391,7 +1476,14 @@
        "b": "Sound thinking. He checks a guess against a measure.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-faisal.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.728,
+        "crop": [
+         0.0729,
+         0.3028,
+         0.8208,
+         0.6333
+        ]
        }
       },
       {
@@ -1399,7 +1491,14 @@
        "b": "Sound thinking. A second check guards against a slip.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-doctor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.223,
+        "crop": [
+         0.0562,
+         0.1417,
+         0.7438,
+         0.8111
+        ]
        }
       },
       {
@@ -1407,7 +1506,14 @@
        "b": "Sound thinking. Independent guesses and the middle value reduce one person's pull.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-0-kavya.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.667,
+        "crop": [
+         0.0625,
+         0.225,
+         0.875,
+         0.7
+        ]
        }
       }
      ]
@@ -1420,112 +1526,224 @@
        "f": "Anchoring",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.997,
+        "crop": [
+         0.2021,
+         0.075,
+         0.5958,
+         0.7972
+        ]
        }
       },
       {
        "f": "Easy to recall",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.338,
+        "crop": [
+         0.1208,
+         0.1222,
+         0.7583,
+         0.7556
+        ]
        }
       },
       {
        "f": "Blind spot",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1688,
+         0.1556,
+         0.6625,
+         0.6194
+        ]
        }
       },
       {
        "f": "Sound thinking",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.135,
+        "crop": [
+         0.1667,
+         0.0889,
+         0.6667,
+         0.7833
+        ]
        }
       },
       {
        "f": "Anchoring",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.997,
+        "crop": [
+         0.2021,
+         0.075,
+         0.5958,
+         0.7972
+        ]
        }
       },
       {
        "f": "Easy to recall",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.338,
+        "crop": [
+         0.1208,
+         0.1222,
+         0.7583,
+         0.7556
+        ]
        }
       },
       {
        "f": "Blind spot",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1688,
+         0.1556,
+         0.6625,
+         0.6194
+        ]
        }
       },
       {
        "f": "Sound thinking",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.135,
+        "crop": [
+         0.1667,
+         0.0889,
+         0.6667,
+         0.7833
+        ]
        }
       },
       {
        "f": "Anchoring",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.997,
+        "crop": [
+         0.2021,
+         0.075,
+         0.5958,
+         0.7972
+        ]
        }
       },
       {
        "f": "Easy to recall",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.338,
+        "crop": [
+         0.1208,
+         0.1222,
+         0.7583,
+         0.7556
+        ]
        }
       },
       {
        "f": "Blind spot",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1688,
+         0.1556,
+         0.6625,
+         0.6194
+        ]
        }
       },
       {
        "f": "Sound thinking",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.135,
+        "crop": [
+         0.1667,
+         0.0889,
+         0.6667,
+         0.7833
+        ]
        }
       },
       {
        "f": "Anchoring",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.997,
+        "crop": [
+         0.2021,
+         0.075,
+         0.5958,
+         0.7972
+        ]
        }
       },
       {
        "f": "Easy to recall",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.338,
+        "crop": [
+         0.1208,
+         0.1222,
+         0.7583,
+         0.7556
+        ]
        }
       },
       {
        "f": "Blind spot",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1688,
+         0.1556,
+         0.6625,
+         0.6194
+        ]
        }
       },
       {
        "f": "Sound thinking",
        "img": {
         "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.135,
+        "crop": [
+         0.1667,
+         0.0889,
+         0.6667,
+         0.7833
+        ]
        }
       }
      ]
@@ -1538,14 +1756,28 @@
        "f": "Player name and a mark for each point.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-2-score.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.403,
+        "crop": [
+         0.0646,
+         0.0861,
+         0.8708,
+         0.8278
+        ]
        }
       },
       {
        "f": "A last line for the total.",
        "img": {
         "src": "media/cards/L5-human-nature-g1-2-score-total.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.409,
+        "crop": [
+         0.0625,
+         0.0861,
+         0.875,
+         0.8278
+        ]
        }
       }
      ]

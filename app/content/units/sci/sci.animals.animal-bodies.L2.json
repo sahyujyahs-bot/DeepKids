@@ -409,7 +409,8 @@
        "b": "Walks on two webbed feet, swims by paddling, and flies with wings.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-00.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -417,7 +418,8 @@
        "b": "Hops with long back legs, and swims by kicking webbed feet.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-01.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -425,7 +427,8 @@
        "b": "Swims with a tail fin and steers with side fins. Cannot leave the water.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-02.jpg",
-        "credit": "vaazhaikumar, CC BY, via iNaturalist"
+        "credit": "vaazhaikumar, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -433,7 +436,8 @@
        "b": "Slides by pushing curves of the body on bumps. Swims and climbs too.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-03.jpg",
-        "credit": "Ramit Singal, CC BY, via iNaturalist"
+        "credit": "Ramit Singal, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -441,7 +445,8 @@
        "b": "Walks and hops on two legs, and flies with wings.",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-04.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -449,7 +454,8 @@
        "b": "Runs on four legs, and climbs walls and ceilings with gripping toes.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-05.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -457,7 +463,8 @@
        "b": "Walks on six legs, climbs walls, and fits through tiny cracks.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-06.jpg",
-        "credit": "🪶🐾🍀Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
+        "credit": "🪶🐾🍀Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -465,7 +472,14 @@
        "b": "Walks, runs and jumps on two legs. Climbs with hands and feet.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.211,
+        "crop": [
+         0.1881,
+         0.1151,
+         0.8042,
+         0.8849
+        ]
        }
       }
      ]
@@ -479,7 +493,8 @@
        "b": "Swimmers can cross: duck, frog, rohu fish, snake.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -487,7 +502,8 @@
        "b": "Walkers and sliders can cross: duck, frog, snake, crow, gecko, ant, you. Not the fish.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -495,7 +511,8 @@
        "b": "Climbers and fliers can get over: gecko, ant, crow, duck.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -503,7 +520,8 @@
        "b": "Swimmers and fliers can cross: duck, rohu fish, crow, snake, frog.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -511,7 +529,14 @@
        "b": "Only very small bodies fit: ant, gecko.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.395,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.8483
+        ]
        }
       },
       {
@@ -519,7 +544,8 @@
        "b": "Climbers and fliers can get there: crow, gecko, ant, snake, you.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -527,7 +553,8 @@
        "b": "Divers can get there: rohu fish, frog, snake.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -535,7 +562,8 @@
        "b": "Jumpers and fliers can cross: frog, you, crow, duck.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -543,7 +571,8 @@
        "b": "Only fliers can go: crow, duck.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -551,7 +580,8 @@
        "b": "Only grippers can go: gecko, ant.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -559,7 +589,8 @@
        "b": "Strong swimmers can get there: rohu fish, duck.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -567,7 +598,8 @@
        "b": "Long thin bodies and tiny bodies fit: snake, ant, gecko.",
        "img": {
         "src": "media/cards/animal-bodies-L2-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

@@ -640,7 +640,14 @@
        "b": "No horn. Do not sound your horn here.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -652,7 +659,14 @@
        "b": "Speed limit. Do not go faster than 40 kilometres an hour.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -660,7 +674,14 @@
        "b": "No U-turn.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -672,7 +693,14 @@
        "b": "Cycle track. This path is for cycles.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -680,7 +708,14 @@
        "b": "Stop. Come to a full stop, then go only when it is safe.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.197,
+        "crop": [
+         0.12,
+         0.0767,
+         0.76,
+         0.8467
+        ]
        }
       },
       {
@@ -688,7 +723,14 @@
        "b": "Give way. Let the other traffic go first.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.481,
+        "crop": [
+         0.0575,
+         0.1267,
+         0.885,
+         0.7967
+        ]
        }
       },
       {
@@ -696,7 +738,14 @@
        "b": "School ahead. Slow down and watch for children.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.0864,
+         0.0307,
+         0.7831,
+         0.8824
+        ]
        }
       },
       {
@@ -704,7 +753,14 @@
        "b": "Pedestrian crossing ahead. Slow down for people crossing.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.171,
+        "crop": [
+         0.0019,
+         0.0102,
+         0.8695,
+         0.9898
+        ]
        }
       },
       {
@@ -712,7 +768,14 @@
        "b": "Speed breaker ahead. Slow down.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.1075,
+         0.0883,
+         0.785,
+         0.8017
+        ]
        }
       },
       {
@@ -720,7 +783,14 @@
        "b": "Sharp bend ahead. Slow down.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.1075,
+         0.0883,
+         0.785,
+         0.8017
+        ]
        }
       },
       {
@@ -728,7 +798,14 @@
        "b": "Cattle may be on the road. Drive carefully.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.1075,
+         0.0883,
+         0.785,
+         0.8017
+        ]
        }
       },
       {
@@ -736,7 +813,14 @@
        "b": "Petrol pump this way.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.1062,
+         0.1083,
+         0.7875,
+         0.7833
+        ]
        }
       },
       {
@@ -744,7 +828,14 @@
        "b": "Place to eat this way.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.1062,
+         0.1083,
+         0.7875,
+         0.7833
+        ]
        }
       },
       {
@@ -752,7 +843,14 @@
        "b": "Parking here.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.1062,
+         0.1083,
+         0.7875,
+         0.7833
+        ]
        }
       },
       {
@@ -760,7 +858,14 @@
        "b": "No parking. Do not leave your vehicle here.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -768,7 +873,14 @@
        "b": "Hospital this way.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.1062,
+         0.1083,
+         0.7875,
+         0.7833
+        ]
        }
       },
       {
@@ -776,7 +888,14 @@
        "b": "Pedestrian crossing here. People on foot may cross, and vehicles must stop for them.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.574,
+        "crop": [
+         0.0998,
+         0.1202,
+         0.8522,
+         0.7212
+        ]
        }
       }
      ]
@@ -895,7 +1014,14 @@
        "b": "An aeroplane: the fastest over long distances, though it uses a lot of fuel.",
        "img": {
         "src": "media/cards/transport-and-communication-L3-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.601,
+        "crop": [
+         0.0575,
+         0.1367,
+         0.8725,
+         0.7267
+        ]
        }
       },
       {

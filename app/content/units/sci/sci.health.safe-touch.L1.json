@@ -1813,21 +1813,24 @@
        "f": "Green mat: a safe touch. I like it, it does not hurt me, and nothing is hidden.",
        "img": {
         "src": "media/cards/safe-touch-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Amber mat: I am not sure, or I do not want it. I can say no thank you, and tell a trusted grown-up if it goes on.",
        "img": {
         "src": "media/cards/safe-touch-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Red mat: an unsafe touch. I say No, I Go to other people, and I Tell a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-touch-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       }
      ]
@@ -1841,7 +1844,8 @@
        "b": "Green. A safe touch you are happy to have, and nothing is hidden.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1849,7 +1853,8 @@
        "b": "Green. A safe touch, and everyone can see it.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1857,7 +1862,8 @@
        "b": "Green. A safe touch that keeps you safe.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1865,7 +1871,8 @@
        "b": "Green. The doctor and your parent know, and the doctor says why.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1873,7 +1880,8 @@
        "b": "Green. It hurts a little, but everyone knows, it keeps you well, and nothing is hidden.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1881,7 +1889,8 @@
        "b": "Amber. You can say, 'No thank you, I will say namaste.' If she goes on, tell a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1889,7 +1898,8 @@
        "b": "Amber. You may say no thank you and offer a wave. You are allowed to choose.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1897,7 +1907,8 @@
        "b": "Amber. Say 'Stop' in a big voice. If the friend does not stop, tell a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1905,7 +1916,8 @@
        "b": "Amber. You do not have to. Go to your grown-up and tell them.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1913,7 +1925,8 @@
        "b": "Amber. You can say thank you in your own way. You do not have to hug.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1929,7 +1942,8 @@
        "b": "Red. A person who asks you to hide something is giving you an unsafe secret. Tell a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1937,7 +1951,8 @@
        "b": "Red. A touch that hurts you on purpose is unsafe. Say No. Go. Tell.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1949,7 +1964,8 @@
        "b": "Red. A secret about touch is never kept, even from someone you know. Tell a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1957,7 +1973,8 @@
        "b": "Red. An unsafe secret is never kept. You will not get into trouble. Tell a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1965,7 +1982,8 @@
        "b": "Red. Keep telling until someone helps. A trusted grown-up will believe you.",
        "img": {
         "src": "media/cards/safe-touch-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       }
      ]

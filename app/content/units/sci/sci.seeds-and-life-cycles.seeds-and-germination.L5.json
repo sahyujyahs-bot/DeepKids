@@ -699,7 +699,14 @@
        "b": "GONE. Roasting destroyed the embryo.",
        "img": {
         "src": "media/cards/seeds-and-germination-L5-g2-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.338,
+        "crop": [
+         0.1312,
+         0.4767,
+         0.7688,
+         0.4383
+        ]
        }
       },
       {

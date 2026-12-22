@@ -1237,7 +1237,14 @@
        "b": "Best score: 3. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-drip.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.214,
+        "crop": [
+         0.1167,
+         0.0389,
+         0.8396,
+         0.9222
+        ]
        }
       },
       {
@@ -1245,7 +1252,14 @@
        "b": "Best score: 2. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-patch.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.737,
+        "crop": [
+         0.0562,
+         0.4583,
+         0.8875,
+         0.3167
+        ]
        }
       },
       {
@@ -1253,7 +1267,14 @@
        "b": "Best score: 3. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-spray.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.82,
+        "crop": [
+         0.3938,
+         0.0889,
+         0.5042,
+         0.8194
+        ]
        }
       },
       {
@@ -1261,7 +1282,14 @@
        "b": "Best score: 4. One way: 10 people, follow-up of 10 years, consent talk (cost 6).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-eye.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.797,
+        "crop": [
+         0.0562,
+         0.0667,
+         0.8875,
+         0.6583
+        ]
        }
       },
       {
@@ -1269,7 +1297,14 @@
        "b": "Best score: 2. One way: 1,000 people, follow-up of 1 month, consent talk (cost 7).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-syrup.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.74,
+        "crop": [
+         0.2042,
+         0.2167,
+         0.7938,
+         0.6083
+        ]
        }
       },
       {
@@ -1277,7 +1312,14 @@
        "b": "Best score: 2. One way: 10 people, follow-up of 10 years, consent talk (cost 6). Another way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-gene.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.932,
+        "crop": [
+         0.0812,
+         0.0889,
+         0.5979,
+         0.8556
+        ]
        }
       },
       {
@@ -1285,7 +1327,14 @@
        "b": "Best score: 2. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-sleep.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2312,
+         0.1417,
+         0.5375,
+         0.7167
+        ]
        }
       },
       {
@@ -1293,7 +1342,14 @@
        "b": "Best score: 3. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6). Another way: 100 people, follow-up of 1 year, consent talk (cost 6).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-gel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.086,
+        "crop": [
+         0.1438,
+         0.075,
+         0.7125,
+         0.875
+        ]
        }
       },
       {
@@ -1301,7 +1357,14 @@
        "b": "Best score: 4. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-cream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.865,
+        "crop": [
+         0.0917,
+         0.2722,
+         0.8625,
+         0.6167
+        ]
        }
       },
       {
@@ -1309,7 +1372,14 @@
        "b": "Best score: 3. One way: 100 people, follow-up of 1 year, consent talk (cost 6).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-burn.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.737,
+        "crop": [
+         0.0562,
+         0.4583,
+         0.8875,
+         0.3167
+        ]
        }
       },
       {
@@ -1317,7 +1387,14 @@
        "b": "Best score: 2. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6). Another way: 1,000 people, follow-up of 1 month, consent talk (cost 7).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-tablet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.584,
+        "crop": [
+         0.0,
+         0.1583,
+         1.0,
+         0.8417
+        ]
        }
       },
       {
@@ -1325,7 +1402,14 @@
        "b": "Best score: 2. One way: 10 people, follow-up of 10 years, consent talk (cost 6). Another way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-0-bone.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.321,
+        "crop": [
+         0.1188,
+         0.1583,
+         0.7625,
+         0.7694
+        ]
        }
       }
      ]
@@ -1338,56 +1422,112 @@
        "f": "10 people (cost 1)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-p10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.855,
+        "crop": [
+         0.1146,
+         0.2278,
+         0.7458,
+         0.5361
+        ]
        }
       },
       {
        "f": "100 people (cost 3)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-p100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.376,
+        "crop": [
+         0.0854,
+         0.0972,
+         0.8229,
+         0.7972
+        ]
        }
       },
       {
        "f": "1,000 people (cost 6)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-p1000.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.375,
+        "crop": [
+         0.0188,
+         0.05,
+         0.9542,
+         0.925
+        ]
        }
       },
       {
        "f": "Comparison group (cost 2)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-cmp.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       },
       {
        "f": "Follow-up of 1 year (cost 2)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-y1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.909,
+        "crop": [
+         0.375,
+         0.2417,
+         0.25,
+         0.3667
+        ]
        }
       },
       {
        "f": "Follow-up of 10 years (cost 4)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-y10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.024,
+        "crop": [
+         0.3062,
+         0.2389,
+         0.3604,
+         0.4694
+        ]
        }
       },
       {
        "f": "Blind: nobody knows who got what (cost 1, only useful with a comparison group)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-blind.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.934,
+        "crop": [
+         0.2792,
+         0.2222,
+         0.4417,
+         0.6306
+        ]
        }
       },
       {
        "f": "Consent talk (cost 1, every trial must have one)",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-1-consent.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.18,
+        "crop": [
+         0.2188,
+         0.0917,
+         0.7229,
+         0.8167
+        ]
        }
       }
      ]
@@ -1400,42 +1540,84 @@
        "f": "Round 1",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       },
       {
        "f": "Round 2",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       },
       {
        "f": "Round 3",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       },
       {
        "f": "Round 4",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       },
       {
        "f": "Round 5",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       },
       {
        "f": "Round 6",
        "img": {
         "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0312,
+         0.1083,
+         0.9375,
+         0.7833
+        ]
        }
       }
      ]

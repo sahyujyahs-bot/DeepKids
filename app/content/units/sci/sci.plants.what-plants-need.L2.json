@@ -920,7 +920,14 @@
        "b": "Your plant can make food in their leaves.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.1075,
+         0.0767,
+         0.785,
+         0.8467
+        ]
        }
       },
       {
@@ -928,7 +935,8 @@
        "b": "Leaves use light to make food, even on a balcony.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -936,7 +944,8 @@
        "b": "A little morning sun is enough for leaves to make food.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -944,7 +953,14 @@
        "b": "Your plant's leaves stay firm.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.136,
+        "crop": [
+         0.0,
+         0.0,
+         0.8522,
+         1.0
+        ]
        }
       },
       {
@@ -952,7 +968,8 @@
        "b": "Rain gives water, and the roots take it in.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -960,7 +977,14 @@
        "b": "Roots take in water from the soil.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.641,
+        "crop": [
+         0.345,
+         0.1983,
+         0.2962,
+         0.6167
+        ]
        }
       },
       {
@@ -968,7 +992,14 @@
        "b": "Leaves take in a gas from the air to make food. Roots breathe too.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.1075,
+         0.0767,
+         0.785,
+         0.8467
+        ]
        }
       },
       {
@@ -980,7 +1011,14 @@
        "b": "Leaves take in a gas from the air to make food.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.114,
+        "crop": [
+         0.0175,
+         0.2383,
+         0.88,
+         0.555
+        ]
        }
       },
       {
@@ -988,7 +1026,14 @@
        "b": "Your plant grows well in enough warmth.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.0767,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -996,7 +1041,14 @@
        "b": "Warmth helps a plant grow.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.136,
+        "crop": [
+         0.12,
+         0.11,
+         0.6788,
+         0.7967
+        ]
        }
       },
       {
@@ -1004,7 +1056,8 @@
        "b": "When it gets warmer, seeds sprout and plants grow faster.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1012,7 +1065,14 @@
        "b": "Roots hold on and take in minerals.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.095,
+        "crop": [
+         0.2688,
+         0.26,
+         0.4625,
+         0.5633
+        ]
        }
       },
       {
@@ -1020,7 +1080,14 @@
        "b": "Manure adds minerals to the soil.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.648,
+        "crop": [
+         0.1325,
+         0.2083,
+         0.76,
+         0.615
+        ]
        }
       },
       {
@@ -1028,7 +1095,8 @@
        "b": "Roots hold on to the soil and take in minerals.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1036,7 +1104,8 @@
        "b": "Leaves use light to make food.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1044,7 +1113,14 @@
        "b": "Water keeps the leaves and stem firm.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.098,
+        "crop": [
+         0.16,
+         0.3517,
+         0.8288,
+         0.5267
+        ]
        }
       },
       {
@@ -1052,7 +1128,14 @@
        "b": "The roots breathe the air in the gaps in the soil.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.58,
+        "crop": [
+         0.0575,
+         0.1267,
+         0.885,
+         0.7467
+        ]
        }
       },
       {
@@ -1060,7 +1143,14 @@
        "b": "Seeds sprout fast and plants grow well in enough warmth.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.995,
+        "crop": [
+         0.0,
+         0.3317,
+         1.0,
+         0.6683
+        ]
        }
       },
       {
@@ -1068,7 +1158,14 @@
        "b": "Compost adds minerals to the soil.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.167,
+        "crop": [
+         0.2075,
+         0.2217,
+         0.585,
+         0.6683
+        ]
        }
       },
       {
@@ -1076,7 +1173,14 @@
        "b": "Give back a Light card. In the dark, a plant cannot make food.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.903,
+        "crop": [
+         0.2075,
+         0.0767,
+         0.585,
+         0.8633
+        ]
        }
       },
       {
@@ -1092,7 +1196,14 @@
        "b": "Give back a Warmth card. Frost can kill tender leaves.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.268,
+        "crop": [
+         0.095,
+         0.115,
+         0.8112,
+         0.8533
+        ]
        }
       },
       {
@@ -1181,7 +1292,14 @@
        "b": "Turn slowly to face the window.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.1075,
+         0.0767,
+         0.785,
+         0.8467
+        ]
        }
       },
       {
@@ -1189,7 +1307,14 @@
        "b": "Turn slowly to face the door.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.002,
+        "crop": [
+         0.3062,
+         0.0433,
+         0.6488,
+         0.8633
+        ]
        }
       },
       {
@@ -1197,7 +1322,14 @@
        "b": "Stand up tall and stretch upwards.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.428,
+        "crop": [
+         0.345,
+         0.0,
+         0.31,
+         0.965
+        ]
        }
       },
       {
@@ -1205,7 +1337,8 @@
        "b": "Stay still and rest. Sprouts keep growing slowly at night.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1213,7 +1346,14 @@
        "b": "Stay where you are. Wait for the light to come back.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.595,
+        "crop": [
+         0.245,
+         0.1667,
+         0.6,
+         0.5017
+        ]
        }
       },
       {
@@ -1225,7 +1365,14 @@
        "b": "Lean slowly to your left.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.248,
+        "crop": [
+         0.1305,
+         0.0,
+         0.8695,
+         0.9284
+        ]
        }
       },
       {
@@ -1233,7 +1380,8 @@
        "b": "Lean slowly to your right.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1241,7 +1389,8 @@
        "b": "Crouch down low in the dark. Then stretch up slowly, tall and thin. When the Sun lifts the box and shines the torch, open your arms like leaves and face the light.",
        "img": {
         "src": "media/cards/what-plants-need-L2-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

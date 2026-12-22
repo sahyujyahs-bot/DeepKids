@@ -688,7 +688,14 @@
        "b": "Microwaves. In an oven they shake the water in the food, and the shaking makes heat.",
        "img": {
         "src": "media/cards/what-is-light-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.805,
+        "crop": [
+         0.1075,
+         0.2433,
+         0.785,
+         0.58
+        ]
        }
       },
       {
@@ -720,7 +727,8 @@
        "b": "Visible light. The hot flame gives out visible light as well as infrared.",
        "img": {
         "src": "media/cards/what-is-light-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -728,7 +736,8 @@
        "b": "Visible light. The firefly makes the light with a chemical reaction in her body.",
        "img": {
         "src": "media/cards/what-is-light-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -736,7 +745,8 @@
        "b": "Visible light. Leaves use mostly the red and blue parts of visible light.",
        "img": {
         "src": "media/cards/what-is-light-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

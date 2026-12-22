@@ -473,7 +473,8 @@
        "b": "A mixie blade, a whisk, a bottle cap, a fan...",
        "img": {
         "src": "media/cards/spinning-L3-g1-1-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

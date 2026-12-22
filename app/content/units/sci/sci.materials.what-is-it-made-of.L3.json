@@ -659,7 +659,8 @@
        "f": "SOURCE: cotton plant",
        "img": {
         "src": "media/cards/what-is-it-made-of-g1-0-00.jpg",
-        "credit": "Daniel Cahen, CC BY, via iNaturalist"
+        "credit": "Daniel Cahen, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "RAW: cotton fluff",
@@ -668,7 +669,8 @@
        "f": "SOURCE: sheep",
        "img": {
         "src": "media/cards/what-is-it-made-of-g1-0-03.jpg",
-        "credit": "Ankit Shakya, CC BY, via iNaturalist"
+        "credit": "Ankit Shakya, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "RAW: wool",
@@ -683,14 +685,16 @@
        "f": "SOURCE: rubber tree",
        "img": {
         "src": "media/cards/what-is-it-made-of-g1-0-12.jpg",
-        "credit": "Ashwin A, CC BY, via iNaturalist"
+        "credit": "Ashwin A, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "RAW: milky latex sap",
        "img": {
         "src": "media/cards/what-is-it-made-of-g1-0-13.jpg",
-        "credit": "Ashwin A, CC BY, via iNaturalist"
+        "credit": "Ashwin A, CC BY, via iNaturalist",
+        "ar": 0.45
        }
       },
       "MADE: rubber chappal",
@@ -698,7 +702,8 @@
        "f": "SOURCE: coconut palm",
        "img": {
         "src": "media/cards/what-is-it-made-of-g1-0-15.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "RAW: coir fibre from the husk",
@@ -848,7 +853,8 @@
        "f": "A potted tulsi plant",
        "img": {
         "src": "media/cards/what-is-it-made-of-g2-0-08.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "A cotton shirt",
@@ -856,7 +862,8 @@
        "f": "A coconut",
        "img": {
         "src": "media/cards/what-is-it-made-of-g2-0-10.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "A coir doormat",

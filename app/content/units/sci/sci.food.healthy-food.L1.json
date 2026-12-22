@@ -691,7 +691,8 @@
        "b": "Wet. A cucumber is about 95 parts water out of 100.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-00.jpg",
-        "credit": "Patricia Rose, CC BY, via iNaturalist"
+        "credit": "Patricia Rose, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -699,7 +700,8 @@
        "b": "Wet. Watermelon is more than 90 parts water out of 100.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-01.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -707,7 +709,14 @@
        "b": "Wet. A tomato drips juice when you squeeze it.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.2088,
+         0.1217,
+         0.5825,
+         0.8
+        ]
        }
       },
       {
@@ -715,7 +724,8 @@
        "b": "Wet. Each segment is full of juice.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-03.jpg",
-        "credit": "Jeanene Arrington-Fisher, CC BY, via iNaturalist"
+        "credit": "Jeanene Arrington-Fisher, CC BY, via iNaturalist",
+        "ar": 0.899
        }
       },
       {
@@ -723,7 +733,8 @@
        "b": "Wet. It is a drink that grows inside a coconut.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-04.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -731,7 +742,14 @@
        "b": "Wet. Buttermilk is mostly water, with a little curd.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.641,
+        "crop": [
+         0.31,
+         0.1783,
+         0.38,
+         0.79
+        ]
        }
       },
       {
@@ -739,7 +757,14 @@
        "b": "Wet. Milk is mostly water.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.418,
+        "crop": [
+         0.2062,
+         0.1983,
+         0.78,
+         0.7333
+        ]
        }
       },
       {
@@ -747,7 +772,14 @@
        "b": "Wet. Curd is mostly water, but the water is held inside a thick set, so it does not run.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.679,
+        "crop": [
+         0.13,
+         0.3633,
+         0.7388,
+         0.5867
+        ]
        }
       },
       {
@@ -755,7 +787,8 @@
        "b": "Damp. A banana is about three-quarters water, held in a soft paste.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-08.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
@@ -763,7 +796,14 @@
        "b": "Damp. The grains took in water in the pot.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.714,
+        "crop": [
+         0.095,
+         0.31,
+         0.81,
+         0.63
+        ]
        }
       },
       {
@@ -771,7 +811,14 @@
        "b": "Damp. Idlis are steamed, and hold water inside.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.036,
+        "crop": [
+         0.07,
+         0.3683,
+         0.86,
+         0.5633
+        ]
        }
       },
       {
@@ -779,7 +826,14 @@
        "b": "Damp. A fresh chapati holds some water, but less than rice.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2062,
+         0.1083,
+         0.5875,
+         0.7833
+        ]
        }
       },
       {
@@ -787,7 +841,14 @@
        "b": "Dry. A biscuit is baked until almost all the water is gone.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.143,
+        "crop": [
+         0.2062,
+         0.225,
+         0.6,
+         0.7
+        ]
        }
       },
       {
@@ -795,7 +856,14 @@
        "b": "Dry. Roasting drives out the water.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.465,
+        "crop": [
+         0.15,
+         0.1833,
+         0.7125,
+         0.6483
+        ]
        }
       },
       {
@@ -803,7 +871,14 @@
        "b": "Dry. Puffed rice is crisp and dry.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.456,
+        "crop": [
+         0.135,
+         0.21,
+         0.6662,
+         0.61
+        ]
        }
       },
       {
@@ -811,7 +886,14 @@
        "b": "Dry. Groundnuts hold very little water.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.222,
+        "crop": [
+         0.2238,
+         0.2517,
+         0.5925,
+         0.6467
+        ]
        }
       },
       {
@@ -819,7 +901,14 @@
        "b": "Dry. Papad is dried in the sun before it is fried or roasted.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.22,
+         0.1267,
+         0.56,
+         0.7467
+        ]
        }
       },
       {
@@ -827,7 +916,14 @@
        "b": "Dry. Raw rice grains are hard. They go soft only after cooking in water.",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.994,
+        "crop": [
+         0.095,
+         0.3267,
+         0.81,
+         0.5417
+        ]
        }
       }
      ]
@@ -840,21 +936,42 @@
        "f": "A bowl labelled with three drops: 'Wet: runs or drips, mostly water'",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.114,
+        "crop": [
+         0.1812,
+         0.2367,
+         0.6375,
+         0.7633
+        ]
        }
       },
       {
        "f": "A bowl labelled with one drop: 'Damp: soft, with some water held inside'",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.097,
+        "crop": [
+         0.1812,
+         0.225,
+         0.6375,
+         0.775
+        ]
        }
       },
       {
        "f": "A bowl labelled with a cross: 'Dry: hard or crunchy, almost no water'",
        "img": {
         "src": "media/cards/healthy-food-L1-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.121,
+        "crop": [
+         0.1812,
+         0.2417,
+         0.6375,
+         0.7583
+        ]
        }
       }
      ]
@@ -938,7 +1055,8 @@
        "b": "You sweated. Take out 2 beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -946,7 +1064,8 @@
        "b": "You sweated and breathed hard. Take out 2 beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -954,7 +1073,8 @@
        "b": "Your breath took a little water. Take out 1 bean.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -962,7 +1082,8 @@
        "b": "Water leaves your body when you wee. Take out 1 bean.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -974,7 +1095,8 @@
        "b": "Salt makes you thirsty. Take out 1 bean.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -986,7 +1108,8 @@
        "b": "You sweated and breathed hard. Take out 2 beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -994,7 +1117,14 @@
        "b": "Put in 2 beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.718,
+        "crop": [
+         0.3425,
+         0.2767,
+         0.315,
+         0.585
+        ]
        }
       },
       {
@@ -1002,7 +1132,14 @@
        "b": "Put in 2 beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.718,
+        "crop": [
+         0.3425,
+         0.2767,
+         0.315,
+         0.585
+        ]
        }
       },
       {
@@ -1010,7 +1147,14 @@
        "b": "Put in 2 beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.249,
+        "crop": [
+         0.215,
+         0.185,
+         0.6762,
+         0.7217
+        ]
        }
       },
       {
@@ -1018,7 +1162,14 @@
        "b": "Put in 1 bean.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.683,
+        "crop": [
+         0.1612,
+         0.335,
+         0.6775,
+         0.5367
+        ]
        }
       },
       {
@@ -1026,7 +1177,14 @@
        "b": "Put in 1 bean.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.159,
+        "crop": [
+         0.1612,
+         0.525,
+         0.6775,
+         0.4183
+        ]
        }
       },
       {
@@ -1034,7 +1192,14 @@
        "b": "Put in 1 bean.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -1042,7 +1207,14 @@
        "b": "A biscuit has almost no water. No beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.484,
+        "crop": [
+         0.0,
+         0.0895,
+         1.0,
+         0.8977
+        ]
        }
       },
       {
@@ -1050,7 +1222,8 @@
        "b": "Roasted chana is dry. No beans.",
        "img": {
         "src": "media/cards/healthy-food-L1-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

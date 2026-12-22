@@ -1132,7 +1132,8 @@
        "b": "Pile C. Experiments give the same results whether or not anyone is thinking about them.",
        "img": {
         "src": "media/cards/quantum-L5-g1-1-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1140,7 +1141,8 @@
        "b": "Pile C. Their authors asked different questions. A parallel can help a person think, and it proves nothing about nature.",
        "img": {
         "src": "media/cards/quantum-L5-g1-1-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

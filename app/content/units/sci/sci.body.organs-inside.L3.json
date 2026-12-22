@@ -594,7 +594,8 @@
        "f": "Heart",
        "img": {
         "src": "media/cards/organs-inside-g1-0-01.jpg",
-        "credit": "Patrick J. Lynch, medical illustrator, CC BY 2.5, via Wikimedia Commons"
+        "credit": "Patrick J. Lynch, medical illustrator, CC BY 2.5, via Wikimedia Commons",
+        "ar": 1.092
        }
       },
       "Left lung (smaller, with a dent)",
@@ -810,28 +811,32 @@
        "f": "HEART: you pump blood",
        "img": {
         "src": "media/cards/organs-inside-g2-0-00.jpg",
-        "credit": "OpenStax College, CC BY 3.0, via Wikimedia Commons"
+        "credit": "OpenStax College, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.011
        }
       },
       {
        "f": "LUNGS: you take in oxygen",
        "img": {
         "src": "media/cards/organs-inside-g2-0-01.jpg",
-        "credit": "Courtesy of NIAID Ryan Kissinger, Public domain, via Wikimedia Commons"
+        "credit": "Courtesy of NIAID Ryan Kissinger, Public domain, via Wikimedia Commons",
+        "ar": 0.753
        }
       },
       {
        "f": "STOMACH: you churn food",
        "img": {
         "src": "media/cards/organs-inside-g2-0-02.jpg",
-        "credit": "NIH / National Cancer Institute, Public domain, via Wikimedia Commons"
+        "credit": "NIH / National Cancer Institute, Public domain, via Wikimedia Commons",
+        "ar": 1.857
        }
       },
       {
        "f": "BRAIN: you send and receive messages",
        "img": {
         "src": "media/cards/organs-inside-g2-0-03.jpg",
-        "credit": "Courtesy of NIAID Ryan Kissinger, Public domain, via Wikimedia Commons"
+        "credit": "Courtesy of NIAID Ryan Kissinger, Public domain, via Wikimedia Commons",
+        "ar": 1.247
        }
       }
      ]

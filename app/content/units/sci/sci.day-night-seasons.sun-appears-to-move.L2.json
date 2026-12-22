@@ -336,7 +336,14 @@
        "b": "Morning. The Sun is low in the east, so the shadow is long and points the other way, west.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.0,
+         0.34,
+         1.0,
+         0.66
+        ]
        }
       },
       {
@@ -348,7 +355,8 @@
        "b": "Evening. The Sun is low in the west, so the shadow points east.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -360,7 +368,8 @@
        "b": "Noon. The Sun is nearly overhead.",
        "img": {
         "src": "media/cards/sun-appears-to-move-g1-0-04.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -475,7 +484,14 @@
        "b": "The Sun is very low, by the East sign. The shadow is very long and points to West.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.0,
+         0.34,
+         1.0,
+         0.66
+        ]
        }
       },
       {
@@ -483,7 +499,14 @@
        "b": "The Sun is low in the east. The shadow is long and points west.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.0,
+         0.34,
+         1.0,
+         0.66
+        ]
        }
       },
       {
@@ -491,7 +514,14 @@
        "b": "The Sun is higher in the east. The shadow is shorter, pointing west.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.0,
+         0.1467,
+         1.0,
+         0.8533
+        ]
        }
       },
       {
@@ -499,7 +529,8 @@
        "b": "The Sun is high overhead. The shadow curls up at the person's feet.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -507,7 +538,14 @@
        "b": "The Sun is a little way towards the west. The shadow is short and points east.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.0,
+         0.1467,
+         1.0,
+         0.8533
+        ]
        }
       },
       {
@@ -515,7 +553,14 @@
        "b": "The Sun is lower in the west. The shadow is longer, pointing east.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.0,
+         0.34,
+         1.0,
+         0.66
+        ]
        }
       },
       {
@@ -523,7 +568,8 @@
        "b": "The Sun is very low, by the West sign. The shadow is very long and points to East.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -531,7 +577,8 @@
        "b": "There is no Sun in the sky, so there is no sunshine and no shadow from the Sun. The shadow player hides.",
        "img": {
         "src": "media/cards/sun-appears-to-move-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

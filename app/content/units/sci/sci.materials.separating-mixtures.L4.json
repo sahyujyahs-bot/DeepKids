@@ -3094,7 +3094,14 @@
        "b": "Evaporation. Salt cannot turn into vapour at these temperatures, so it stays when the water goes.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.025,
+        "crop": [
+         0.0,
+         0.3417,
+         1.0,
+         0.6583
+        ]
        }
       },
       {
@@ -3102,7 +3109,14 @@
        "b": "Filtering. A cloth or paper holds the mud back. Settling and pouring off also works, but the finest mud stays in the water.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.0,
+         0.3067,
+         1.0,
+         0.6933
+        ]
        }
       },
       {
@@ -3110,7 +3124,14 @@
        "b": "Picking. Stones and dal are close in size, so a sieve does not work well. Tossing the dal in a winnowing tray can also work, since stones are heavier.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.326,
+        "crop": [
+         0.0,
+         0.4267,
+         1.0,
+         0.5733
+        ]
        }
       },
       {
@@ -3118,7 +3139,14 @@
        "b": "Sieving. The flour is finer than the holes and the bran flakes are bigger.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.326,
+        "crop": [
+         0.0,
+         0.4267,
+         1.0,
+         0.5733
+        ]
        }
       },
       {
@@ -3134,7 +3162,14 @@
        "b": "Magnet. Iron is attracted and sugar is not. Do not dissolve the sugar first, because the dry methods come first.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.083,
+        "crop": [
+         0.0,
+         0.36,
+         1.0,
+         0.64
+        ]
        }
       },
       {
@@ -3142,7 +3177,14 @@
        "b": "Filtering. A strainer holds the leaves back and lets the tea pass.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.798,
+        "crop": [
+         0.0,
+         0.2583,
+         1.0,
+         0.7417
+        ]
        }
       },
       {
@@ -3170,7 +3212,14 @@
        "b": "Filtering. A strainer or cloth holds the pulp back.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -3182,7 +3231,14 @@
        "b": "Evaporation. Let the water leave slowly and the sugar is left.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.025,
+        "crop": [
+         0.0,
+         0.3417,
+         1.0,
+         0.6583
+        ]
        }
       },
       {
@@ -3202,7 +3258,14 @@
        "b": "Filtering. A muslin cloth holds the lumps back and lets the whey through.",
        "img": {
         "src": "media/cards/separating-mixtures-L4-g1-1-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.26,
+        "crop": [
+         0.0,
+         0.41,
+         1.0,
+         0.59
+        ]
        }
       },
       {

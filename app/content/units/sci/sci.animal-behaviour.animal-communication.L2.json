@@ -852,7 +852,14 @@
        "b": "A dog: 'Stay away from my food.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.579,
+        "crop": [
+         0.155,
+         0.1733,
+         0.7738,
+         0.6533
+        ]
        }
       },
       {
@@ -860,7 +867,8 @@
        "b": "A dog: 'Let's play!'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -868,7 +876,8 @@
        "b": "A dog: 'A stranger is here. Stay back.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -876,7 +885,8 @@
        "b": "A cat: 'I am calm. Stay close.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -884,7 +894,14 @@
        "b": "A cat: 'Stay away from me!'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.24,
+        "crop": [
+         0.1788,
+         0.0367,
+         0.7038,
+         0.7567
+        ]
        }
       },
       {
@@ -892,7 +909,14 @@
        "b": "A cat: 'Hello, I am friendly.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.102,
+        "crop": [
+         0.1988,
+         0.0067,
+         0.7325,
+         0.8867
+        ]
        }
       },
       {
@@ -900,7 +924,14 @@
        "b": "A cat: 'I feel safe with you.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.969,
+        "crop": [
+         0.265,
+         0.1267,
+         0.47,
+         0.6467
+        ]
        }
       },
       {
@@ -908,7 +939,14 @@
        "b": "A male koel: 'I am here.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.264,
+        "crop": [
+         0.05,
+         0.3167,
+         0.9,
+         0.53
+        ]
        }
       },
       {
@@ -916,7 +954,14 @@
        "b": "A female koel, with her own call.",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.264,
+        "crop": [
+         0.05,
+         0.3167,
+         0.9,
+         0.53
+        ]
        }
       },
       {
@@ -924,7 +969,14 @@
        "b": "Crows: 'Danger! A cat or an owl is here!'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.238,
+        "crop": [
+         0.07,
+         0.0833,
+         0.8188,
+         0.8817
+        ]
        }
       },
       {
@@ -940,7 +992,8 @@
        "b": "A male cricket: 'Here I am, come and find me.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -948,7 +1001,14 @@
        "b": "A mother hen: 'Come here, there is food.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.078,
+        "crop": [
+         0.01,
+         0.255,
+         0.87,
+         0.5583
+        ]
        }
       },
       {
@@ -960,7 +1020,14 @@
        "b": "A woodpecker: 'This is my place.'",
        "img": {
         "src": "media/cards/animal-communication-L2-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.852,
+        "crop": [
+         0.2162,
+         0.0,
+         0.6388,
+         1.0
+        ]
        }
       }
      ]

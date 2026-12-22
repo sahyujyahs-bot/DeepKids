@@ -465,7 +465,14 @@
        "b": "Fast burning. The wax gas joins with oxygen fast, and gives out heat and light.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.713,
+        "crop": [
+         0.0,
+         0.2217,
+         1.0,
+         0.7783
+        ]
        }
       },
       {
@@ -477,7 +484,14 @@
        "b": "No new substance. Melting only changes the state. The wax is still wax.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.966,
+        "crop": [
+         0.0,
+         0.3217,
+         1.0,
+         0.6783
+        ]
        }
       },
       {
@@ -485,7 +499,14 @@
        "b": "Slow joining with oxygen. Substances in the apple join with oxygen from the air, slowly.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.951,
+        "crop": [
+         0.0,
+         0.3167,
+         1.0,
+         0.6833
+        ]
        }
       },
       {
@@ -493,7 +514,14 @@
        "b": "No new substance. The water becomes steam, which is still water.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.928,
+        "crop": [
+         0.0,
+         0.3083,
+         1.0,
+         0.6917
+        ]
        }
       },
       {
@@ -505,7 +533,14 @@
        "b": "Fast burning. LPG joins with oxygen and gives out heat and light.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.031,
+        "crop": [
+         0.17,
+         0.4567,
+         0.66,
+         0.4333
+        ]
        }
       },
       {
@@ -513,7 +548,8 @@
        "b": "No new substance. The water becomes vapour and leaves the cloth. It is still water.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -521,7 +557,8 @@
        "b": "Fast burning. Tiny bits of metal burn very fast in the air.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -537,7 +574,14 @@
        "b": "No new substance. Ice is only water in its solid state.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -545,7 +589,14 @@
        "b": "No new substance. Electricity heats the wire so that it glows, but the wire is not burning.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.962,
+        "crop": [
+         0.1325,
+         0.1917,
+         0.8312,
+         0.565
+        ]
        }
       },
       {
@@ -553,7 +604,14 @@
        "b": "No new substance. The thin wire inside glows because it is hot. The bulb has no oxygen to burn in.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.996,
+        "crop": [
+         0.1925,
+         0.0,
+         0.615,
+         0.8233
+        ]
        }
       },
       {
@@ -561,7 +619,14 @@
        "b": "No new substance. The sugar mixes with the water. It is still sugar.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.524,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.875
+        ]
        }
       },
       {
@@ -581,7 +646,14 @@
        "b": "No new substance. The salt is only spread out in the water. It is still salt.",
        "img": {
         "src": "media/cards/fire-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.073,
+        "crop": [
+         0.0,
+         0.3567,
+         1.0,
+         0.6433
+        ]
        }
       },
       {

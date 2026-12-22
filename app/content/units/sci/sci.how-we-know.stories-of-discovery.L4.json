@@ -704,7 +704,8 @@
        "b": "Check: put a dot of washable black felt-tip ink near the end of a strip of tissue. Dip the end in a little water. Many black inks spread out into bands of colour.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -712,7 +713,8 @@
        "b": "Check: stand a pencil in clay on a sunny sill. Mark the tip of the shadow every hour. The shortest shadow is around midday. In some towns it comes up to an hour before or after 12 o'clock.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -720,7 +722,14 @@
        "b": "Check: put two equal ice cubes on two plates. Sprinkle a pinch of salt on one. The salted cube melts sooner.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.806,
+        "crop": [
+         0.0562,
+         0.4433,
+         0.8875,
+         0.4217
+        ]
        }
       },
       {
@@ -728,7 +737,8 @@
        "b": "Check: put your ear on a wooden table while a friend taps the far end lightly. Then lift your head and listen to the same tap. It sounds louder through the table.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -736,7 +746,8 @@
        "b": "Check: look at a picture through a water-drop lens or a magnifying glass. You see rows of dots.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -744,7 +755,14 @@
        "b": "Check: stand the end of a strip of paper towel in a glass of coloured water. The colour climbs up the strip.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.644,
+        "crop": [
+         0.3075,
+         0.1267,
+         0.385,
+         0.7967
+        ]
        }
       },
       {
@@ -752,7 +770,8 @@
        "b": "Check: look up a Moon calendar and choose a day near the half Moon. Look at the afternoon sky. You may see the pale Moon.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -768,7 +787,14 @@
        "b": "Check: put one spoon of sugar into a glass of warm water and one into a glass of cold water. Stir the same way. Count the stirs it takes in each. The warm one takes fewer.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.433,
+        "crop": [
+         0.1075,
+         0.1767,
+         0.7862,
+         0.7317
+        ]
        }
       },
       {
@@ -780,7 +806,8 @@
        "b": "Check: hold a finger in front of your nose and look at the far wall. Close one eye, then the other. The finger seems to jump from side to side.",
        "img": {
         "src": "media/cards/stories-of-discovery-L4-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

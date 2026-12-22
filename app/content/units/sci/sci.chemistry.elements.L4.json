@@ -1667,7 +1667,8 @@
        "b": "Carbon. A non-metal solid. Charcoal and pencil lead are carbon.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1675,7 +1676,14 @@
        "b": "Nitrogen. A non-metal gas. It is 78 parts in 100 of the air.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.737,
+        "crop": [
+         0.0,
+         0.2327,
+         1.0,
+         0.7673
+        ]
        }
       },
       {
@@ -1683,7 +1691,8 @@
        "b": "Oxygen. A non-metal gas. It is 65 parts in 100 of your weight.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1691,7 +1700,8 @@
        "b": "Chlorine. A non-metal gas. Joined with sodium, it makes salt.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1699,7 +1709,8 @@
        "b": "Calcium. A metal. It makes bones and teeth hard.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1707,7 +1718,14 @@
        "b": "Zinc. A metal. A thin coat of zinc on an iron bucket stops the iron from rusting.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.714,
+        "crop": [
+         0.0,
+         0.1944,
+         1.0,
+         0.7775
+        ]
        }
       },
       {
@@ -1715,7 +1733,8 @@
        "b": "Sodium. A metal. The symbol comes from natrium, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1723,7 +1742,8 @@
        "b": "Potassium. A metal. The symbol comes from kalium, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1731,7 +1751,8 @@
        "b": "Iron. A metal. The symbol comes from ferrum, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1739,7 +1760,8 @@
        "b": "Copper. A metal. The symbol comes from cuprum, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1747,7 +1769,14 @@
        "b": "Silver. A metal. The symbol comes from argentum, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.0,
+         0.1688,
+         1.0,
+         0.8312
+        ]
        }
       },
       {
@@ -1755,7 +1784,14 @@
        "b": "Gold. A metal. The symbol comes from aurum, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.548,
+        "crop": [
+         0.0,
+         0.4767,
+         1.0,
+         0.5233
+        ]
        }
       },
       {
@@ -1763,7 +1799,14 @@
        "b": "Mercury. A liquid metal. The symbol comes from hydrargyrum, 'liquid silver'.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.546,
+        "crop": [
+         0.0,
+         0.1381,
+         1.0,
+         0.8619
+        ]
        }
       },
       {
@@ -1771,7 +1814,8 @@
        "b": "Lead. A metal. The symbol comes from plumbum, its Latin name.",
        "img": {
         "src": "media/cards/elements-L4-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

@@ -671,7 +671,14 @@
        "b": "C and E. They are chemical and their kind evolves. They do not keep themselves going, so no S.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.998,
+        "crop": [
+         0.1675,
+         0.0567,
+         0.665,
+         0.8883
+        ]
        }
       },
       {
@@ -683,7 +690,14 @@
        "b": "C, S and E. They take in milk sugar, build their own parts, divide and evolve.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.919,
+        "crop": [
+         0.145,
+         0.3967,
+         0.71,
+         0.4933
+        ]
        }
       },
       {
@@ -691,7 +705,8 @@
        "b": "C and S. A flame is chemical and keeps going while wax lasts. A flame has no instructions to pass on, so no E.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -699,7 +714,14 @@
        "b": "C only. A crystal adds more salt to its outside. It uses no energy to build itself and has no instructions that vary.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.089,
+        "crop": [
+         0.0,
+         0.3617,
+         1.0,
+         0.6383
+        ]
        }
       },
       {
@@ -707,7 +729,14 @@
        "b": "C and S for certain. One mule cannot evolve, but horses and donkeys do. The definition is about a kind over generations. Argue E.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
@@ -735,7 +764,14 @@
        "b": "C and E. Even with 1,000 genes, a mimivirus has no ribosomes and makes no energy. No S.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1438,
+         0.025,
+         0.7125,
+         0.95
+        ]
        }
       },
       {
@@ -747,7 +783,14 @@
        "b": "C and S. A red blood cell uses sugar and keeps going for about 120 days. They have no genome and never divide, so no E.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.349,
+        "crop": [
+         0.0775,
+         0.0867,
+         0.87,
+         0.86
+        ]
        }
       },
       {
@@ -755,7 +798,14 @@
        "b": "C and E. A mitochondrion has their own small genome and divides, but cannot live outside a cell. Lynn Margulis argued in 1967 that their ancestors were free bacteria, and DNA later showed she was right.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.598,
+        "crop": [
+         0.1325,
+         0.1933,
+         0.735,
+         0.6133
+        ]
        }
       },
       {
@@ -763,7 +813,14 @@
        "b": "C and S for certain. She almost never has young of her own, but her hive's kind evolves through her mother, the queen. Argue E.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.772,
+        "crop": [
+         0.12,
+         0.2083,
+         0.7375,
+         0.555
+        ]
        }
       },
       {
@@ -783,7 +840,14 @@
        "b": "S only. The Sun keeps itself going for thousands of millions of years, by nuclear reactions and not chemical ones. The Sun makes no copies with small changes.",
        "img": {
         "src": "media/cards/edge-of-life-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2888,
+         0.2183,
+         0.4225,
+         0.5633
+        ]
        }
       }
      ]

@@ -552,7 +552,14 @@
        "b": "VOLUME UP. A bigger pull gives a bigger amplitude. The pitch stays the same.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.228,
+        "crop": [
+         0.02,
+         0.2533,
+         0.905,
+         0.5417
+        ]
        }
       },
       {
@@ -564,7 +571,8 @@
        "b": "VOLUME UP. Less of the sound has spread away before it reaches you.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -576,7 +584,14 @@
        "b": "VOLUME UP. The skin moves further. The pitch stays the same.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.798,
+        "crop": [
+         0.0,
+         0.2583,
+         1.0,
+         0.7417
+        ]
        }
       },
       {
@@ -584,7 +599,14 @@
        "b": "VOLUME UP. The amplifier adds energy from the mains.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -596,7 +618,14 @@
        "b": "VOLUME DOWN. The sound spreads over more space.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.493,
+        "crop": [
+         0.0,
+         0.1067,
+         1.0,
+         0.8933
+        ]
        }
       },
       {
@@ -604,7 +633,14 @@
        "b": "VOLUME DOWN. The door blocks most of the sound.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.341,
+        "crop": [
+         0.0575,
+         0.0767,
+         0.835,
+         0.83
+        ]
        }
       },
       {
@@ -612,7 +648,14 @@
        "b": "VOLUME DOWN. A smaller pull gives a smaller amplitude.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.832,
+        "crop": [
+         0.045,
+         0.3417,
+         0.91,
+         0.3167
+        ]
        }
       },
       {
@@ -624,7 +667,14 @@
        "b": "VOLUME DOWN. The air inside vibrates less strongly.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.942,
+        "crop": [
+         0.1325,
+         0.2533,
+         0.7088,
+         0.4867
+        ]
        }
       },
       {
@@ -632,7 +682,14 @@
        "b": "PITCH UP. A tighter string is pulled back harder and vibrates faster.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.013,
+        "crop": [
+         0.12,
+         0.0617,
+         0.7725,
+         0.5117
+        ]
        }
       },
       {
@@ -660,7 +717,14 @@
        "b": "PITCH DOWN. A looser string is pulled back less hard.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.013,
+        "crop": [
+         0.12,
+         0.0617,
+         0.7725,
+         0.5117
+        ]
        }
       },
       {
@@ -807,7 +871,8 @@
        "b": "About 15 Hz. This is infrasound, too low for humans to hear.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-00.jpg",
-        "credit": "dhfischer, CC BY, via iNaturalist"
+        "credit": "dhfischer, CC BY, via iNaturalist",
+        "ar": 1.501
        }
       },
       {
@@ -815,7 +880,8 @@
        "b": "About 20 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -823,7 +889,14 @@
        "b": "About 25 Hz. You can feel each push with your hand.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.902,
+        "crop": [
+         0.27,
+         0.1267,
+         0.46,
+         0.68
+        ]
        }
       },
       {
@@ -831,7 +904,8 @@
        "b": "About 50 Hz. The wings beat about 50 times a second.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-03.jpg",
-        "credit": "Robert Blackmore, CC BY, via iNaturalist"
+        "credit": "Robert Blackmore, CC BY, via iNaturalist",
+        "ar": 1.603
        }
       },
       {
@@ -839,7 +913,14 @@
        "b": "82 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.747,
+        "crop": [
+         0.2375,
+         0.0,
+         0.5288,
+         0.9433
+        ]
        }
       },
       {
@@ -851,7 +932,8 @@
        "b": "About 120 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -859,7 +941,8 @@
        "b": "About 210 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -867,7 +950,14 @@
        "b": "262 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.729,
+        "crop": [
+         0.0688,
+         0.16,
+         0.8625,
+         0.665
+        ]
        }
       },
       {
@@ -875,7 +965,14 @@
        "b": "440 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.917,
+        "crop": [
+         0.2225,
+         0.0917,
+         0.555,
+         0.8067
+        ]
        }
       },
       {
@@ -883,7 +980,8 @@
        "b": "About 500 Hz. Her wings beat about 500 times a second.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-10.jpg",
-        "credit": "ginko14, CC BY, via iNaturalist"
+        "credit": "ginko14, CC BY, via iNaturalist",
+        "ar": 1.778
        }
       },
       {
@@ -895,7 +993,8 @@
        "b": "About 5,000 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-12.jpg",
-        "credit": "Harald Schnöde (Schnde), CC0, via iNaturalist"
+        "credit": "Harald Schnöde (Schnde), CC0, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -903,7 +1002,8 @@
        "b": "About 20,000 Hz. Above this is ultrasound.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -911,7 +1011,14 @@
        "b": "About 45,000 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.031,
+        "crop": [
+         0.25,
+         0.1433,
+         0.5,
+         0.6467
+        ]
        }
       },
       {
@@ -919,7 +1026,14 @@
        "b": "About 64,000 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.902,
+        "crop": [
+         0.27,
+         0.1267,
+         0.46,
+         0.68
+        ]
        }
       },
       {
@@ -927,7 +1041,8 @@
        "b": "About 110,000 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -935,7 +1050,8 @@
        "b": "About 150,000 Hz.",
        "img": {
         "src": "media/cards/volume-and-pitch-L5-g2-0-17.jpg",
-        "credit": "Sydney Dragon, CC BY, via iNaturalist"
+        "credit": "Sydney Dragon, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       }
      ]

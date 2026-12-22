@@ -1278,7 +1278,14 @@
        "b": "Catches it: the glass of water. Sugar dissolves and the chalk stays as a white cloud and then a white layer. Also: a laboratory, but a home test is enough.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.216,
+        "crop": [
+         0.0,
+         0.3983,
+         1.0,
+         0.6017
+        ]
        }
       },
       {
@@ -1306,7 +1313,14 @@
        "b": "Catches it: the glass of water. Coffee floats for a while, and chicory sinks quickly and leaves brown trails.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       },
       {
@@ -1326,7 +1340,14 @@
        "b": "Catches it: the iodine drop. Starch turns blue-black. The iodine is used by a grown-up and the paneer is never eaten after the test.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.909,
+        "crop": [
+         0.0,
+         0.5417,
+         1.0,
+         0.4583
+        ]
        }
       },
       {
@@ -1346,7 +1367,14 @@
        "b": "No home test is sure. The drop-in-water test checks only thickness, and a thick syrup passes. In 2020 most failing samples had passed the usual tests. Only a laboratory can tell.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.709,
+        "crop": [
+         0.0,
+         0.22,
+         1.0,
+         0.78
+        ]
        }
       },
       {
@@ -1362,7 +1390,14 @@
        "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points, because the test cannot know what was never added or what it cannot see.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.273,
+        "crop": [
+         0.0,
+         0.4133,
+         1.0,
+         0.5867
+        ]
        }
       },
       {
@@ -1370,7 +1405,14 @@
        "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.133,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.625
+        ]
        }
       },
       {
@@ -1378,7 +1420,14 @@
        "b": "Clean card. Any test says 'nothing found by this test'. Say those words. 'Pure' loses points. Milk is still a mixture of water, fat, protein and sugar.",
        "img": {
         "src": "media/cards/is-my-food-pure-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       }
      ]

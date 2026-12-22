@@ -741,7 +741,8 @@
        "b": "STAR paper. Stars make their own light.",
        "img": {
         "src": "media/cards/stargazing-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -765,7 +766,8 @@
        "b": "STAR paper. These stars are the Saptarishi.",
        "img": {
         "src": "media/cards/stargazing-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -785,7 +787,8 @@
        "b": "PLANET paper. It may be Mars.",
        "img": {
         "src": "media/cards/stargazing-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -881,7 +884,8 @@
        "b": "Stand still and twinkle your fingers above your head.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -889,7 +893,8 @@
        "b": "Stand still with your arms in a round circle. Do not twinkle. Shine steadily.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -897,7 +902,14 @@
        "b": "Walk across the room with your arms out, blinking your eyes.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.629,
+        "crop": [
+         0.0425,
+         0.1383,
+         0.89,
+         0.7283
+        ]
        }
       },
       {
@@ -905,7 +917,8 @@
        "b": "Make a big circle with your arms and stay still while the caller walks around you.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -913,7 +926,8 @@
        "b": "First shiver your whole body, like a star in moving air. Then sway only a tiny bit, like a planet.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -921,7 +935,14 @@
        "b": "A grown-up holds a torch or lamp, as the Sun. Stand like the Moon, with your arms in a circle, and turn your face to the light. The side facing the light is the lit side.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.324,
+        "crop": [
+         0.0,
+         0.0,
+         0.9405,
+         0.9463
+        ]
        }
       },
       {
@@ -929,7 +950,8 @@
        "b": "Zoom one hand fast across the sky and say 'whoosh'.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -937,7 +959,8 @@
        "b": "Everyone crouches down and covers their face.",
        "img": {
         "src": "media/cards/stargazing-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

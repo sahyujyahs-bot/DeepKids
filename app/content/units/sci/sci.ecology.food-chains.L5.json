@@ -641,7 +641,8 @@
        "b": "Herbivore. An elephant eats about 150 kilograms of plants a day.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-01.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.501
        }
       },
       {
@@ -653,7 +654,8 @@
        "b": "Herbivore. Fruit, seeds and grain are all parts of plants.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-03.jpg",
-        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+        "credit": "Sunny Joseph, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -661,7 +663,14 @@
        "b": "Carnivore. She eats only other animals.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.914,
+        "crop": [
+         0.0,
+         0.2767,
+         1.0,
+         0.6967
+        ]
        }
       },
       {
@@ -669,7 +678,8 @@
        "b": "Carnivore. Insects are animals, so an insect-eater is a carnivore.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-05.jpg",
-        "credit": "Viral joshi, CC BY, via iNaturalist"
+        "credit": "Viral joshi, CC BY, via iNaturalist",
+        "ar": 1.782
        }
       },
       {
@@ -681,7 +691,8 @@
        "b": "Carnivore. He swallows his prey whole.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-07.jpg",
-        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -689,7 +700,8 @@
        "b": "Carnivore. She hunts at night by listening.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-08.jpg",
-        "credit": "Chandu Bandi, CC BY, via iNaturalist"
+        "credit": "Chandu Bandi, CC BY, via iNaturalist",
+        "ar": 0.967
        }
       },
       {
@@ -737,7 +749,8 @@
        "b": "Decomposer box. She breaks dead leaves into small pieces, and fungi and bacteria finish the work.",
        "img": {
         "src": "media/cards/food-chains-L5-g2-0-19.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.396
        }
       }
      ]

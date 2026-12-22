@@ -503,7 +503,14 @@
        "b": "200 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.381,
+        "crop": [
+         0.0,
+         0.44,
+         1.0,
+         0.56
+        ]
        }
       },
       {
@@ -511,7 +518,14 @@
        "b": "about 100 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.381,
+        "crop": [
+         0.0,
+         0.44,
+         1.0,
+         0.56
+        ]
        }
       },
       {
@@ -519,7 +533,14 @@
        "b": "about 4 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.682,
+        "crop": [
+         0.3375,
+         0.1667,
+         0.3088,
+         0.6033
+        ]
        }
       },
       {
@@ -527,7 +548,14 @@
        "b": "about 110 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.968,
+        "crop": [
+         0.1575,
+         0.3933,
+         0.6975,
+         0.3133
+        ]
        }
       },
       {
@@ -535,7 +563,14 @@
        "b": "about 12 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.99,
+        "crop": [
+         0.0,
+         0.33,
+         1.0,
+         0.67
+        ]
        }
       },
       {
@@ -543,7 +578,14 @@
        "b": "10,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.97,
+        "crop": [
+         0.0,
+         0.3233,
+         1.0,
+         0.6767
+        ]
        }
       },
       {
@@ -551,7 +593,14 @@
        "b": "2,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.339,
+        "crop": [
+         0.0,
+         0.43,
+         1.0,
+         0.57
+        ]
        }
       },
       {
@@ -559,7 +608,14 @@
        "b": "about 600 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.326,
+        "crop": [
+         0.0,
+         0.4267,
+         1.0,
+         0.5733
+        ]
        }
       },
       {
@@ -567,7 +623,14 @@
        "b": "about 30 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.326,
+        "crop": [
+         0.0,
+         0.4267,
+         1.0,
+         0.5733
+        ]
        }
       },
       {
@@ -575,7 +638,14 @@
        "b": "about 2,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.97,
+        "crop": [
+         0.0,
+         0.3233,
+         1.0,
+         0.6767
+        ]
        }
       },
       {
@@ -583,7 +653,14 @@
        "b": "about 50 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -591,7 +668,14 @@
        "b": "about 90 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.661,
+        "crop": [
+         0.2075,
+         0.4683,
+         0.635,
+         0.1817
+        ]
        }
       },
       {
@@ -599,7 +683,14 @@
        "b": "about 12 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.682,
+        "crop": [
+         0.3375,
+         0.1667,
+         0.3088,
+         0.6033
+        ]
        }
       },
       {
@@ -607,7 +698,14 @@
        "b": "about 9,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.361,
+        "crop": [
+         0.0595,
+         0.0793,
+         0.9405,
+         0.9207
+        ]
        }
       },
       {
@@ -615,7 +713,14 @@
        "b": "about 150 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.839,
+        "crop": [
+         0.0,
+         0.275,
+         1.0,
+         0.725
+        ]
        }
       },
       {
@@ -623,7 +728,14 @@
        "b": "about 4,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.567,
+        "crop": [
+         0.0614,
+         0.202,
+         0.9386,
+         0.798
+        ]
        }
       },
       {
@@ -631,7 +743,8 @@
        "b": "about 25,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -639,7 +752,14 @@
        "b": "about 230 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {
@@ -647,7 +767,14 @@
        "b": "about 1,000 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.0,
+         0.3067,
+         1.0,
+         0.6933
+        ]
        }
       },
       {
@@ -655,7 +782,14 @@
        "b": "about 50 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.395,
+        "crop": [
+         0.0,
+         0.4433,
+         1.0,
+         0.5567
+        ]
        }
       },
       {
@@ -663,7 +797,14 @@
        "b": "about 30 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.749,
+        "crop": [
+         0.1075,
+         0.2417,
+         0.785,
+         0.5983
+        ]
        }
       },
       {
@@ -671,7 +812,14 @@
        "b": "about 90 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.968,
+        "crop": [
+         0.1575,
+         0.3933,
+         0.6975,
+         0.3133
+        ]
        }
       },
       {
@@ -679,7 +827,14 @@
        "b": "about 2,700 calories for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.524,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.875
+        ]
        }
       },
       {
@@ -687,7 +842,14 @@
        "b": "less than 1 calorie for each degree",
        "img": {
         "src": "media/cards/heat-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.272,
+        "crop": [
+         0.2075,
+         0.1933,
+         0.585,
+         0.6133
+        ]
        }
       }
      ]

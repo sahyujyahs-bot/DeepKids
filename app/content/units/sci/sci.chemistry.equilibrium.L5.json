@@ -4105,7 +4105,8 @@
        "b": "More product. The forward direction has more to work with, so it speeds up until the rates match again.",
        "img": {
         "src": "media/cards/equilibrium-L5-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -4117,7 +4118,8 @@
        "b": "No change. Both directions get faster by the same amount, so the settling point stays put.",
        "img": {
         "src": "media/cards/equilibrium-L5-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

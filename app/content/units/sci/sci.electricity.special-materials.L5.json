@@ -1725,140 +1725,280 @@
        "f": "Jagadish Chandra Bose. In the 1890s in Calcutta, built detectors for radio waves from a crystal touched by a metal point, and was reluctant to patent them.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-bose.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.748,
+        "crop": [
+         0.2167,
+         0.3083,
+         0.7646,
+         0.5833
+        ]
        }
       },
       {
        "f": "Ferdinand Braun. Found in 1874 that some crystals pass current better one way than the other.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-braun.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.333,
+        "crop": [
+         0.1271,
+         0.3,
+         0.7438,
+         0.425
+        ]
        }
       },
       {
        "f": "Oleg Losev. Studied light from a crystal contact in the 1920s and died in the siege of Leningrad in 1942.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-losev.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.959,
+        "crop": [
+         0.325,
+         0.225,
+         0.3854,
+         0.5361
+        ]
        }
       },
       {
        "f": "John Bardeen. Helped make the first transistor in 1947, and later helped explain superconductivity.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-bardeen.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.615,
+        "crop": [
+         0.1854,
+         0.2611,
+         0.7333,
+         0.6056
+        ]
        }
       },
       {
        "f": "Walter Brattain. Made the first transistor in 1947 with Bardeen at Bell Laboratories.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-brattain.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.068,
+        "crop": [
+         0.2062,
+         0.125,
+         0.5875,
+         0.7333
+        ]
        }
       },
       {
        "f": "William Shockley. Explained the p-n junction in 1949 and added a sturdier transistor design.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-shockley.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.81,
+        "crop": [
+         0.1438,
+         0.3417,
+         0.7125,
+         0.525
+        ]
        }
       },
       {
        "f": "Julius Lilienfeld. Patented the idea of a transistor in the 1920s and could not build one.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-lilienfeld.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.84,
+        "crop": [
+         0.2562,
+         0.1083,
+         0.5146,
+         0.8167
+        ]
        }
       },
       {
        "f": "Herbert Mataré and Heinrich Welker. Made a working transistor in Paris in 1948 without knowing of the American one.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-matare.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.27,
+        "crop": [
+         0.2062,
+         0.2583,
+         0.5875,
+         0.6167
+        ]
        }
       },
       {
        "f": "Mohamed Atalla and Dawon Kahng. Made in 1959 the design that nearly every transistor uses today, and won no Nobel Prize.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-atalla.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.695,
+        "crop": [
+         0.1062,
+         0.2556,
+         0.7875,
+         0.6194
+        ]
        }
       },
       {
        "f": "Jack Kilby and Robert Noyce. Showed in 1958 and 1959 how to make many transistors and wires together on one piece of silicon.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-kilby.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.185,
+        "crop": [
+         0.1938,
+         0.1556,
+         0.6125,
+         0.6889
+        ]
        }
       },
       {
        "f": "Lynn Conway and Carver Mead. Worked out simple rules around 1980 that let students design chips.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-conway.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.485,
+        "crop": [
+         0.1062,
+         0.1417,
+         0.8417,
+         0.7556
+        ]
        }
       },
       {
        "f": "Heike Kamerlingh Onnes. Led the laboratory in Leiden where resistance vanished in 1911, and received the Nobel Prize in 1913.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-onnes.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.417,
+        "crop": [
+         0.1667,
+         0.1417,
+         0.7292,
+         0.6861
+        ]
        }
       },
       {
        "f": "Gilles Holst. Took the electrical readings on the day resistance vanished in 1911.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-holst.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.676,
+        "crop": [
+         0.1438,
+         0.2917,
+         0.7125,
+         0.5667
+        ]
        }
       },
       {
        "f": "Gerrit Flim. Ran the cooling machine on the day resistance vanished in 1911.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-flim.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.985,
+        "crop": [
+         0.2312,
+         0.1306,
+         0.5375,
+         0.7278
+        ]
        }
       },
       {
        "f": "Georg Bednorz and Alex Müller. Found a ceramic that superconducts at about 35 kelvins in 1986.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-bednorz.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.815,
+        "crop": [
+         0.2062,
+         0.3417,
+         0.6125,
+         0.45
+        ]
        }
       },
       {
        "f": "Paul Chu and Maw-Kuen Wu. Found an oxide that superconducts at 93 kelvins in 1987.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-chu.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.234,
+        "crop": [
+         0.0542,
+         0.1222,
+         0.7021,
+         0.7583
+        ]
        }
       },
       {
        "f": "Andre Geim and Konstantin Novoselov. Peeled single sheets of graphene with sticky tape in 2004.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-geim.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.857,
+        "crop": [
+         0.0812,
+         0.3083,
+         0.8125,
+         0.5833
+        ]
        }
       },
       {
        "f": "Philip Wallace. Worked out the theory of a single sheet of graphite in 1947.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-wallace.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.265,
+        "crop": [
+         0.2125,
+         0.1722,
+         0.6854,
+         0.7222
+        ]
        }
       },
       {
        "f": "Isamu Akasaki, Hiroshi Amano and Shuji Nakamura. Made the bright blue LED in the early 1990s.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-nitride.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.902,
+        "crop": [
+         0.1667,
+         0.225,
+         0.8083,
+         0.5667
+        ]
        }
       },
       {
        "f": "The smiths of South India. Made wootz steel in sealed clay pots for about two thousand years.",
        "img": {
         "src": "media/cards/L5-special-materials-g1-0-wootz.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.077,
+        "crop": [
+         0.0938,
+         0.1417,
+         0.6375,
+         0.7889
+        ]
        }
       }
      ]
@@ -1871,56 +2011,112 @@
        "f": "Who made the first transistor?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_transistor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.639,
+        "crop": [
+         0.3104,
+         0.1528,
+         0.3792,
+         0.7917
+        ]
        }
       },
       {
        "f": "Who found superconductivity?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_super.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.155,
+        "crop": [
+         0.2438,
+         0.2389,
+         0.5125,
+         0.5917
+        ]
        }
       },
       {
        "f": "Who gave us the chip?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_chip.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1833,
+         0.0778,
+         0.6333,
+         0.8444
+        ]
        }
       },
       {
        "f": "Who first used a semiconductor crystal to detect radio waves?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_radio.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.814,
+        "crop": [
+         0.1646,
+         0.3028,
+         0.8312,
+         0.6111
+        ]
        }
       },
       {
        "f": "Who gave us the bright blue LED?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_led.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.902,
+        "crop": [
+         0.1667,
+         0.225,
+         0.8083,
+         0.5667
+        ]
        }
       },
       {
        "f": "Who found graphene?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_graphene.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.2229,
+         0.15,
+         0.6208,
+         0.7
+        ]
        }
       },
       {
        "f": "Who let students design chips?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_design.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.362,
+        "crop": [
+         0.1146,
+         0.175,
+         0.6667,
+         0.6528
+        ]
        }
       },
       {
        "f": "Who found the first superconductors that work above the temperature of liquid nitrogen?",
        "img": {
         "src": "media/cards/L5-special-materials-g1-1-p_highT.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.526,
+        "crop": [
+         0.1812,
+         0.2306,
+         0.7375,
+         0.6444
+        ]
        }
       }
      ]

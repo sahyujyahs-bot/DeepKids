@@ -2689,7 +2689,14 @@
        "b": "Solid. Its particles are locked in place.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.896,
+        "crop": [
+         0.3162,
+         0.16,
+         0.3675,
+         0.5467
+        ]
        }
       },
       {
@@ -2697,7 +2704,14 @@
        "b": "Solid. Its particles jiggle in fixed places.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.44,
+        "crop": [
+         0.3575,
+         0.0767,
+         0.285,
+         0.8633
+        ]
        }
       },
       {
@@ -2705,7 +2719,14 @@
        "b": "Solid. Its particles sit in neat rows.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.238,
+        "crop": [
+         0.2762,
+         0.31,
+         0.4688,
+         0.505
+        ]
        }
       },
       {
@@ -2713,7 +2734,14 @@
        "b": "Solid. Its particles are held in place, though a brick has many tiny gaps.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.877,
+        "crop": [
+         0.2325,
+         0.31,
+         0.535,
+         0.38
+        ]
        }
       },
       {
@@ -2721,7 +2749,14 @@
        "b": "Solid. Its particles are held in place.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.729,
+        "crop": [
+         0.17,
+         0.36,
+         0.6225,
+         0.48
+        ]
        }
       },
       {
@@ -2729,7 +2764,14 @@
        "b": "Liquid. Its particles slide past each other.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.824,
+        "crop": [
+         0.295,
+         0.2267,
+         0.41,
+         0.6633
+        ]
        }
       },
       {
@@ -2737,7 +2779,14 @@
        "b": "Liquid. It flows and takes the shape of its bottle.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.561,
+        "crop": [
+         0.3325,
+         0.0933,
+         0.335,
+         0.7967
+        ]
        }
       },
       {
@@ -2745,7 +2794,14 @@
        "b": "Liquid. It flows.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.813,
+        "crop": [
+         0.3075,
+         0.2267,
+         0.385,
+         0.6317
+        ]
        }
       },
       {
@@ -2753,7 +2809,14 @@
        "b": "Liquid. It flows slowly, but it is a liquid.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.761,
+        "crop": [
+         0.345,
+         0.1933,
+         0.35,
+         0.6133
+        ]
        }
       },
       {
@@ -2761,7 +2824,14 @@
        "b": "Liquid. It flows and takes the shape of its container.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.764,
+        "crop": [
+         0.245,
+         0.0,
+         0.51,
+         0.89
+        ]
        }
       },
       {
@@ -2769,7 +2839,14 @@
        "b": "Gas. Its particles fly about and fill the ball.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -2781,7 +2858,14 @@
        "b": "Gas. Its particles fly about and fill the balloon.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.72,
+        "crop": [
+         0.26,
+         0.0683,
+         0.48,
+         0.8883
+        ]
        }
       },
       {
@@ -2789,7 +2873,14 @@
        "b": "Gas. It is squeezed in, but it is still a gas.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.98,
+        "crop": [
+         0.195,
+         0.0767,
+         0.61,
+         0.83
+        ]
        }
       },
       {
@@ -2797,7 +2888,8 @@
        "b": "Plasma. Air along a thin path has been split into ions and free electrons.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2805,7 +2897,14 @@
        "b": "Plasma. Electricity splits some atoms of the gas inside.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.877,
+        "crop": [
+         0.0325,
+         0.2267,
+         0.935,
+         0.4333
+        ]
        }
       },
       {
@@ -2813,7 +2912,14 @@
        "b": "Plasma. It is a huge ball of ions and free electrons.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2412,
+         0.155,
+         0.5175,
+         0.69
+        ]
        }
       },
       {
@@ -2821,7 +2927,14 @@
        "b": "Plasma. Electricity makes the neon gas glow.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.825,
+        "crop": [
+         0.0575,
+         0.1767,
+         0.885,
+         0.6467
+        ]
        }
       },
       {
@@ -2829,7 +2942,8 @@
        "b": "Plasma. Particles from the Sun strike atoms high in the air.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2837,7 +2951,8 @@
        "b": "Plasma. A strong current makes a hot stream of ions and electrons.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2845,7 +2960,14 @@
        "b": "Argue it. It is a hot gas with a very few ions. Some scientists call it a weak plasma, and some call it a gas.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.491,
+        "crop": [
+         0.3562,
+         0.1433,
+         0.2875,
+         0.78
+        ]
        }
       },
       {
@@ -2853,7 +2975,14 @@
        "b": "Argue it. It holds its shape like a solid, yet its particles sit jumbled like those of a liquid. Scientists still discuss where it belongs.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.915,
+        "crop": [
+         0.2325,
+         0.11,
+         0.535,
+         0.78
+        ]
        }
       },
       {
@@ -2861,7 +2990,14 @@
        "b": "Argue it. It flows like a liquid, but its rods line up like a solid.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.646,
+        "crop": [
+         0.295,
+         0.0767,
+         0.41,
+         0.8467
+        ]
        }
       },
       {
@@ -2869,7 +3005,14 @@
        "b": "Argue it. It pours like a liquid, but each grain is a solid, so the heap is a heap of solids.",
        "img": {
         "src": "media/cards/plasma-L4-g1-1-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.102,
+        "crop": [
+         0.145,
+         0.1767,
+         0.6225,
+         0.7533
+        ]
        }
       }
      ]

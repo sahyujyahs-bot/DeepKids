@@ -671,7 +671,14 @@
        "b": "Water. Salt is made of charged particles that water can grip.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.951,
+        "crop": [
+         0.0,
+         0.3167,
+         1.0,
+         0.6833
+        ]
        }
       },
       {
@@ -679,7 +686,14 @@
        "b": "Water. Sugar has many spots that water can hold on to.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.051,
+        "crop": [
+         0.0,
+         0.35,
+         1.0,
+         0.65
+        ]
        }
       },
       {
@@ -687,7 +701,14 @@
        "b": "Oil. It mixes with other oils and fats, and floats on water.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -695,7 +716,14 @@
        "b": "Oil. It is a fat, so it mixes with oil and floats on water.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.487,
+        "crop": [
+         0.0,
+         0.1033,
+         1.0,
+         0.8967
+        ]
        }
       },
       {
@@ -703,7 +731,14 @@
        "b": "Oil. It dissolves in oil far better than in water.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.946,
+        "crop": [
+         0.0,
+         0.315,
+         1.0,
+         0.685
+        ]
        }
       },
       {
@@ -711,7 +746,14 @@
        "b": "Oil. The hot chemical dissolves in fat, which is why curd helps more than water.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.797,
+        "crop": [
+         0.1288,
+         0.1017,
+         0.5337,
+         0.8933
+        ]
        }
       },
       {
@@ -719,7 +761,14 @@
        "b": "Water. In oil it stays in tiny beads.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.606,
+        "crop": [
+         0.0,
+         0.17,
+         1.0,
+         0.83
+        ]
        }
       },
       {
@@ -727,7 +776,14 @@
        "b": "Water. It dissolves well in water and washes out of cloth.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.649,
+        "crop": [
+         0.2762,
+         0.0683,
+         0.4538,
+         0.9317
+        ]
        }
       },
       {
@@ -735,7 +791,14 @@
        "b": "Oil. This colour is carotene, which dissolves in fat.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.714,
+        "crop": [
+         0.3175,
+         0.14,
+         0.3925,
+         0.7333
+        ]
        }
       },
       {
@@ -743,7 +806,14 @@
        "b": "Oil. It dissolves in coconut oil, and hardly dissolves in water.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.266,
+        "crop": [
+         0.0,
+         0.4117,
+         1.0,
+         0.5883
+        ]
        }
       },
       {
@@ -751,7 +821,14 @@
        "b": "Oil. Warm oil can dissolve it, but water cannot.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -759,7 +836,14 @@
        "b": "Water. It is mostly sugar, and it mixes into water when you stir.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.629,
+        "crop": [
+         0.0,
+         0.1817,
+         1.0,
+         0.8183
+        ]
        }
       },
       {
@@ -767,7 +851,14 @@
        "b": "Water. It dissolves, though not as much as sugar.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.619,
+        "crop": [
+         0.0,
+         0.1767,
+         1.0,
+         0.8233
+        ]
        }
       },
       {
@@ -775,7 +866,14 @@
        "b": "Water. The water turns brown and clear.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.802,
+        "crop": [
+         0.0,
+         0.26,
+         1.0,
+         0.74
+        ]
        }
       },
       {
@@ -783,7 +881,14 @@
        "b": "Water. It mixes into water completely.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.835,
+        "crop": [
+         0.0,
+         0.2733,
+         1.0,
+         0.7267
+        ]
        }
       },
       {
@@ -791,7 +896,14 @@
        "b": "Oil. It is a fat, so it dissolves in other fats and not in water.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.145,
+        "crop": [
+         0.0,
+         0.3783,
+         1.0,
+         0.6217
+        ]
        }
       },
       {
@@ -799,7 +911,14 @@
        "b": "Neither. It sinks in both.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.388,
+        "crop": [
+         0.0,
+         0.4417,
+         1.0,
+         0.5583
+        ]
        }
       },
       {
@@ -807,7 +926,14 @@
        "b": "Neither. A very tiny amount dissolves in water, but you cannot see it.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.015,
+        "crop": [
+         0.0,
+         0.3383,
+         1.0,
+         0.6617
+        ]
        }
       },
       {
@@ -815,7 +941,14 @@
        "b": "Neither. It stays whole in water and in oil.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.951,
+        "crop": [
+         0.0,
+         0.3167,
+         1.0,
+         0.6833
+        ]
        }
       },
       {
@@ -823,7 +956,14 @@
        "b": "Neither. They sink in both.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.26,
+        "crop": [
+         0.0,
+         0.41,
+         1.0,
+         0.59
+        ]
        }
       },
       {
@@ -831,7 +971,14 @@
        "b": "Neither. It sinks or floats in both and does not dissolve.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.222,
+        "crop": [
+         0.0,
+         0.4,
+         1.0,
+         0.6
+        ]
        }
       },
       {
@@ -839,7 +986,14 @@
        "b": "Both. Its head dissolves in water and its tail grips oil.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.53,
+        "crop": [
+         0.0,
+         0.1283,
+         1.0,
+         0.8717
+        ]
        }
       },
       {
@@ -847,7 +1001,14 @@
        "b": "Both. It mixes with water and also dissolves many oily things.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -855,7 +1016,14 @@
        "b": "Neither. Mud does not dissolve. It makes the water cloudy, and then it settles to the bottom.",
        "img": {
         "src": "media/cards/dissolving-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.137,
+        "crop": [
+         0.0,
+         0.575,
+         1.0,
+         0.425
+        ]
        }
       }
      ]

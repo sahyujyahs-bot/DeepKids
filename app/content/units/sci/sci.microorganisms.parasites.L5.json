@@ -628,7 +628,14 @@
        "b": "PARASITE ANSWER. A louse has claws that lock around one hair, and glues each egg to a hair near the scalp.",
        "img": {
         "src": "media/cards/parasites-L5-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.474,
+        "crop": [
+         0.0,
+         0.1202,
+         0.9731,
+         0.8798
+        ]
        }
       },
       {
@@ -644,7 +651,14 @@
        "b": "PARASITE ANSWER. Parasites with a small change in one gene survive. Their young spread. In India this was first reported in Assam in 1973.",
        "img": {
         "src": "media/cards/parasites-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.512,
+        "crop": [
+         0.0,
+         0.1202,
+         0.9981,
+         0.8798
+        ]
        }
       },
       {
@@ -814,7 +828,8 @@
        "b": "STILL ARGUED ABOUT. Some studies found small differences. Other large studies found none.",
        "img": {
         "src": "media/cards/parasites-L5-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

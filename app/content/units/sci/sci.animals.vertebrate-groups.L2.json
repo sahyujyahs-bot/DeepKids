@@ -942,7 +942,8 @@
        "b": "Fish. Fins, gills and scales.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-00.jpg",
-        "credit": "Pranav Chandra Bose, CC BY, via iNaturalist"
+        "credit": "Pranav Chandra Bose, CC BY, via iNaturalist",
+        "ar": 1.034
        }
       },
       {
@@ -950,7 +951,8 @@
        "b": "Fish. Fins and gills.",
        "img": {
         "src": "media/cards/vertebrate-groups-g1-0-01.jpg",
-        "credit": "Pauline Walsh Jacobson, CC BY, via iNaturalist"
+        "credit": "Pauline Walsh Jacobson, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -958,7 +960,8 @@
        "b": "Fish. Gills and a small fin on the back.",
        "img": {
         "src": "media/cards/vertebrate-groups-g1-0-02.jpg",
-        "credit": "Pauline Walsh Jacobson, CC BY, via iNaturalist"
+        "credit": "Pauline Walsh Jacobson, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -966,7 +969,8 @@
        "b": "Fish. Fins, gills and scales.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-03.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.546
        }
       },
       {
@@ -974,7 +978,8 @@
        "b": "Amphibian. Smooth damp skin, and starts life as a tadpole.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-04.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -982,7 +987,8 @@
        "b": "Amphibian. Damp, bumpy skin with no scales.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-05.jpg",
-        "credit": "Siya ul haque, CC BY, via iNaturalist"
+        "credit": "Siya ul haque, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -990,7 +996,8 @@
        "b": "Amphibian. Lives underground in the Western Ghats.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-06.jpg",
-        "credit": "rajesh rocky, CC BY, via iNaturalist"
+        "credit": "rajesh rocky, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -998,7 +1005,8 @@
        "b": "Reptile. Dry scales, lays eggs.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-07.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -1006,7 +1014,8 @@
        "b": "Reptile. Dry scales, no legs, lays eggs.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-08.jpg",
-        "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+        "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -1014,7 +1023,8 @@
        "b": "Reptile. Dry scales, lays eggs in a hole in the sand.",
        "img": {
         "src": "media/cards/vertebrate-groups-g1-0-09.jpg",
-        "credit": "Mike Prince, CC BY, via iNaturalist"
+        "credit": "Mike Prince, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1022,7 +1032,8 @@
        "b": "Reptile. A shell and dry scales, lays eggs on a beach.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-10.jpg",
-        "credit": "Sundar Lakshmanan, CC BY, via iNaturalist"
+        "credit": "Sundar Lakshmanan, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -1030,7 +1041,8 @@
        "b": "Bird. Feathers and a beak.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-11.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -1038,7 +1050,14 @@
        "b": "Bird. Feathers and a beak, and can fly up into trees.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-12.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.869,
+        "crop": [
+         0.0208,
+         0.0986,
+         0.9792,
+         0.9014
+        ]
        }
       },
       {
@@ -1046,7 +1065,8 @@
        "b": "Bird. Feathers, lays eggs with hard shells.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-13.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -1054,7 +1074,8 @@
        "b": "Bird. Feathers, and swims with webbed feet.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-14.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1062,7 +1083,8 @@
        "b": "Mammal. Hair, and feeds her calf milk.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-15.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
@@ -1070,7 +1092,8 @@
        "b": "Mammal. Fur, and feeds her baby milk.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-16.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -1078,7 +1101,8 @@
        "b": "Mammal. Breathes air and feeds her baby milk.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-17.jpg",
-        "credit": "Fábio Olmos, CC BY, via iNaturalist"
+        "credit": "Fábio Olmos, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1086,7 +1110,8 @@
        "b": "Mammal. Scales, but some hair too, and feeds her baby milk.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-18.jpg",
-        "credit": "Shedron Mukhumo, CC BY, via iNaturalist"
+        "credit": "Shedron Mukhumo, CC BY, via iNaturalist",
+        "ar": 2.113
        }
       },
       {
@@ -1094,7 +1119,8 @@
        "b": "Mammal. Hair, and feeds her calf milk.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g1-0-19.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]
@@ -1183,7 +1209,8 @@
        "b": "Bat. A bat is a mammal with fur. The others are birds.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1191,7 +1218,8 @@
        "b": "River dolphin. She is a mammal who breathes air. The others are fish.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1199,7 +1227,8 @@
        "b": "House gecko. A gecko is a reptile with dry scales. The others are amphibians.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1207,7 +1236,8 @@
        "b": "Frog. A frog is an amphibian with damp skin. The others are reptiles.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1215,7 +1245,8 @@
        "b": "Cobra. A cobra is a reptile. The others are mammals.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1223,7 +1254,8 @@
        "b": "Butterfly. A butterfly has wings but no backbone. The others are birds.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1231,7 +1263,8 @@
        "b": "Sardine. A sardine has a backbone. The others are invertebrates.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1239,7 +1272,8 @@
        "b": "Crocodile. A crocodile is a reptile. The others are mammals, humans too.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1247,7 +1281,8 @@
        "b": "Turtle. A turtle is a reptile who breathes air. The others are fish.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1255,7 +1290,8 @@
        "b": "Duck. A duck is a bird. The others are mammals.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1263,7 +1299,8 @@
        "b": "Peacock. A peacock is a bird. The others are reptiles.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1271,7 +1308,8 @@
        "b": "Toad. A toad has a backbone. The others are invertebrates.",
        "img": {
         "src": "media/cards/vertebrate-groups-L2-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

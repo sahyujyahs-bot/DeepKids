@@ -927,7 +927,14 @@
        "b": "Push it any way you like: a tap starts it rolling.",
        "img": {
         "src": "media/cards/changing-motion-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.508,
+        "crop": [
+         0.0,
+         0.4683,
+         1.0,
+         0.5317
+        ]
        }
       },
       {
@@ -935,7 +942,8 @@
        "b": "Push against the way she is going: feet out in front, wings spread wide.",
        "img": {
         "src": "media/cards/changing-motion-g1-0-06.jpg",
-        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -1032,7 +1040,14 @@
        "b": "Start walking. Your feet push back on the floor.",
        "img": {
         "src": "media/cards/changing-motion-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.0038,
+         0.0639,
+         0.9155,
+         0.9105
+        ]
        }
       },
       {
@@ -1040,7 +1055,8 @@
        "b": "Walk faster. Push harder with your feet.",
        "img": {
         "src": "media/cards/changing-motion-L1-g2-0-01.jpg",
-        "credit": "martin ingemansson, CC BY, via iNaturalist"
+        "credit": "martin ingemansson, CC BY, via iNaturalist",
+        "ar": 1.465
        }
       },
       {
@@ -1048,7 +1064,14 @@
        "b": "Walk slower. Push less with your feet.",
        "img": {
         "src": "media/cards/changing-motion-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.99,
+        "crop": [
+         0.0,
+         0.33,
+         1.0,
+         0.67
+        ]
        }
       },
       {
@@ -1056,7 +1079,8 @@
        "b": "Stop and freeze. Your feet push forward on the floor to stop you.",
        "img": {
         "src": "media/cards/changing-motion-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

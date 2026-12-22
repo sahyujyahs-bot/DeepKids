@@ -824,21 +824,30 @@
        "f": "Elephant",
        "img": {
         "src": "media/cards/sound-moves-g1-0-00.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Peacock",
        "img": {
         "src": "media/cards/sound-moves-g1-0-01.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.869,
+        "crop": [
+         0.0208,
+         0.0986,
+         0.9792,
+         0.9014
+        ]
        }
       },
       {
        "f": "Coconut",
        "img": {
         "src": "media/cards/sound-moves-g1-0-02.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Dosa",

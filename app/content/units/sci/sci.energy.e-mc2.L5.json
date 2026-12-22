@@ -1511,7 +1511,14 @@
        "b": "Heavier. The heat added to the water carries mass, by an amount far too small to weigh.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-hot-water.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2938,
+         0.0583,
+         0.4625,
+         0.6944
+        ]
        }
       },
       {
@@ -1519,7 +1526,14 @@
        "b": "Lighter. The heat that left carried its mass with it, and the room gained it.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-tea-cools.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.439,
+        "crop": [
+         0.2312,
+         0.1972,
+         0.6833,
+         0.6333
+        ]
        }
       },
       {
@@ -1527,7 +1541,14 @@
        "b": "The same. The light stays inside, so the energy and its mass stay in the box.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-mirror-box.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.075,
+        "crop": [
+         0.1854,
+         0.1111,
+         0.6271,
+         0.7778
+        ]
        }
       },
       {
@@ -1535,7 +1556,14 @@
        "b": "Lighter. The light carried energy out, and its mass with it.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-clear-jar.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.646,
+        "crop": [
+         0.325,
+         0.1417,
+         0.3604,
+         0.7444
+        ]
        }
       },
       {
@@ -1543,7 +1571,14 @@
        "b": "Heavier. The stored energy adds mass, by far too little to weigh.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-phone-battery.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.643,
+        "crop": [
+         0.2938,
+         0.0861,
+         0.4125,
+         0.8556
+        ]
        }
       },
       {
@@ -1551,7 +1586,14 @@
        "b": "Heavier. The energy of the stretch adds a very little mass.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-rubber-band.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.378,
+        "crop": [
+         0.025,
+         0.3917,
+         0.95,
+         0.375
+        ]
        }
       },
       {
@@ -1559,7 +1601,14 @@
        "b": "Heavier. The energy stored in the wound spring adds mass.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-wound-spring.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.708,
+        "crop": [
+         0.2938,
+         0.075,
+         0.4688,
+         0.8833
+        ]
        }
       },
       {
@@ -1567,7 +1616,14 @@
        "b": "The same. The heat stays inside the box, so the total mass is unchanged.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-coal-sealed.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.231,
+        "crop": [
+         0.1667,
+         0.1389,
+         0.6667,
+         0.7222
+        ]
        }
       },
       {
@@ -1575,7 +1631,14 @@
        "b": "Lighter after, by about one part in ten billion. The heat that left took its mass.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-coal-open.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.99,
+        "crop": [
+         0.0667,
+         0.2833,
+         0.8667,
+         0.5806
+        ]
        }
       },
       {
@@ -1583,7 +1646,14 @@
        "b": "Lighter, by about 7 parts in a thousand. The missing mass left as energy.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-fusion.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.643,
+        "crop": [
+         0.0938,
+         0.2917,
+         0.7708,
+         0.3889
+        ]
        }
       },
       {
@@ -1591,7 +1661,14 @@
        "b": "Lighter, by about 1 part in a thousand. The missing mass left as energy.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-fission.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.563,
+        "crop": [
+         0.1021,
+         0.175,
+         0.775,
+         0.6611
+        ]
        }
       },
       {
@@ -1599,7 +1676,14 @@
        "b": "Heavier. It took in heat from the room, and the heat has mass.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-cold-bottle.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.903,
+        "crop": [
+         0.1208,
+         0.1417,
+         0.5229,
+         0.7722
+        ]
        }
       },
       {
@@ -1607,7 +1691,14 @@
        "b": "Heavier. The energy of its spin adds a very little mass.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-spinning-top.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.214,
+        "crop": [
+         0.2438,
+         0.1694,
+         0.6271,
+         0.6889
+        ]
        }
       },
       {
@@ -1615,7 +1706,14 @@
        "b": "The same. The light stays in the box, and carries all the mass.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-particle-pair.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.636,
+        "crop": [
+         0.125,
+         0.1944,
+         0.75,
+         0.6111
+        ]
        }
       },
       {
@@ -1623,7 +1721,14 @@
        "b": "Heavier. The heat added carries mass, about ten trillionths of a gram for ten grams of gold.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-0-hot-gold-bangle.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.277,
+        "crop": [
+         0.125,
+         0.1333,
+         0.75,
+         0.7833
+        ]
        }
       }
      ]
@@ -1636,84 +1741,168 @@
        "f": "Heavier",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.76,
+        "crop": [
+         0.2729,
+         0.0611,
+         0.4542,
+         0.7972
+        ]
        }
       },
       {
        "f": "Lighter",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.835,
+        "crop": [
+         0.2729,
+         0.1333,
+         0.4542,
+         0.725
+        ]
        }
       },
       {
        "f": "Same",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.026,
+        "crop": [
+         0.2521,
+         0.1306,
+         0.4958,
+         0.6444
+        ]
        }
       },
       {
        "f": "Heavier",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.76,
+        "crop": [
+         0.2729,
+         0.0611,
+         0.4542,
+         0.7972
+        ]
        }
       },
       {
        "f": "Lighter",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.835,
+        "crop": [
+         0.2729,
+         0.1333,
+         0.4542,
+         0.725
+        ]
        }
       },
       {
        "f": "Same",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.026,
+        "crop": [
+         0.2521,
+         0.1306,
+         0.4958,
+         0.6444
+        ]
        }
       },
       {
        "f": "Heavier",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.76,
+        "crop": [
+         0.2729,
+         0.0611,
+         0.4542,
+         0.7972
+        ]
        }
       },
       {
        "f": "Lighter",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.835,
+        "crop": [
+         0.2729,
+         0.1333,
+         0.4542,
+         0.725
+        ]
        }
       },
       {
        "f": "Same",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.026,
+        "crop": [
+         0.2521,
+         0.1306,
+         0.4958,
+         0.6444
+        ]
        }
       },
       {
        "f": "Heavier",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.76,
+        "crop": [
+         0.2729,
+         0.0611,
+         0.4542,
+         0.7972
+        ]
        }
       },
       {
        "f": "Lighter",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.835,
+        "crop": [
+         0.2729,
+         0.1333,
+         0.4542,
+         0.725
+        ]
        }
       },
       {
        "f": "Same",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.026,
+        "crop": [
+         0.2521,
+         0.1306,
+         0.4958,
+         0.6444
+        ]
        }
       }
      ]
@@ -1726,84 +1915,168 @@
        "f": "Bet 1",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.669,
+        "crop": [
+         0.3354,
+         0.2806,
+         0.3292,
+         0.6556
+        ]
        }
       },
       {
        "f": "Bet 2",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.105,
+        "crop": [
+         0.2375,
+         0.3028,
+         0.525,
+         0.6333
+        ]
        }
       },
       {
        "f": "Bet 3",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.1438,
+         0.3306,
+         0.7125,
+         0.6083
+        ]
        }
       },
       {
        "f": "Bet 1",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.669,
+        "crop": [
+         0.3354,
+         0.2806,
+         0.3292,
+         0.6556
+        ]
        }
       },
       {
        "f": "Bet 2",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.105,
+        "crop": [
+         0.2375,
+         0.3028,
+         0.525,
+         0.6333
+        ]
        }
       },
       {
        "f": "Bet 3",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.1438,
+         0.3306,
+         0.7125,
+         0.6083
+        ]
        }
       },
       {
        "f": "Bet 1",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.669,
+        "crop": [
+         0.3354,
+         0.2806,
+         0.3292,
+         0.6556
+        ]
        }
       },
       {
        "f": "Bet 2",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.105,
+        "crop": [
+         0.2375,
+         0.3028,
+         0.525,
+         0.6333
+        ]
        }
       },
       {
        "f": "Bet 3",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.1438,
+         0.3306,
+         0.7125,
+         0.6083
+        ]
        }
       },
       {
        "f": "Bet 1",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.669,
+        "crop": [
+         0.3354,
+         0.2806,
+         0.3292,
+         0.6556
+        ]
        }
       },
       {
        "f": "Bet 2",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.105,
+        "crop": [
+         0.2375,
+         0.3028,
+         0.525,
+         0.6333
+        ]
        }
       },
       {
        "f": "Bet 3",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.1438,
+         0.3306,
+         0.7125,
+         0.6083
+        ]
        }
       }
      ]
@@ -1816,21 +2089,42 @@
        "f": "Player name and 15 boxes.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-3-score-grid.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.326,
+        "crop": [
+         0.1021,
+         0.1389,
+         0.7708,
+         0.775
+        ]
        }
       },
       {
        "f": "Write the points won or lost in each box.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-3-score-points.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.388,
+        "crop": [
+         0.1271,
+         0.1139,
+         0.7458,
+         0.7167
+        ]
        }
       },
       {
        "f": "Total at the end.",
        "img": {
         "src": "media/cards/e-mc2-L5-g1-3-score-total.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.452,
+        "crop": [
+         0.125,
+         0.1417,
+         0.75,
+         0.6889
+        ]
        }
       }
      ]

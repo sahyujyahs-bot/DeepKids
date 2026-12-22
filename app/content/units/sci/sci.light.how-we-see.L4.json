@@ -666,7 +666,14 @@
        "b": "BRAIN'S GUESS. The brain is quick to find faces, and sometimes it finds them where there are none.",
        "img": {
         "src": "media/cards/how-we-see-L4-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.467,
+        "crop": [
+         0.0173,
+         0.0,
+         0.9827,
+         0.8926
+        ]
        }
       },
       {

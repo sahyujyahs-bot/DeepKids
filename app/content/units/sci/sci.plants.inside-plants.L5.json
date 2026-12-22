@@ -694,7 +694,8 @@
        "b": "Xylem.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -706,7 +707,14 @@
        "b": "Xylem. Each cell empties and dies before the pipe can carry water.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.123,
+        "crop": [
+         0.0653,
+         0.0,
+         0.8426,
+         1.0
+        ]
        }
       },
       {
@@ -714,7 +722,8 @@
        "b": "Phloem. Sieve tube cells stay alive.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -722,7 +731,8 @@
        "b": "Xylem.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -742,7 +752,14 @@
        "b": "Xylem. Wood is old xylem.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.573,
+        "crop": [
+         0.3325,
+         0.11,
+         0.335,
+         0.78
+        ]
        }
       },
       {
@@ -754,7 +771,8 @@
        "b": "Xylem. Lignin stops the pipe being squashed.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -766,7 +784,8 @@
        "b": "Both. Xylem on the inner side, phloem on the outer side.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -774,7 +793,14 @@
        "b": "Both. Every vein holds xylem and phloem side by side.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.166,
+        "crop": [
+         0.1536,
+         0.0588,
+         0.8234,
+         0.9412
+        ]
        }
       },
       {
@@ -782,7 +808,14 @@
        "b": "Xylem. Each ring is one season's new wood.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -806,7 +839,8 @@
        "b": "Phloem. The companion cell keeps the sieve tube cell alive.",
        "img": {
         "src": "media/cards/inside-plants-L5-g2-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

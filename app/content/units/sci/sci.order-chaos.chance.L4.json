@@ -1892,7 +1892,14 @@
        "b": "1 of the 36 ways. Out of 72 rolls, expect about 2.",
        "img": {
         "src": "media/cards/chance-L4-g1-2-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.878,
+        "crop": [
+         0.0672,
+         0.3504,
+         0.8253,
+         0.5857
+        ]
        }
       },
       {
@@ -1900,7 +1907,14 @@
        "b": "2 of the 36 ways. Out of 72 rolls, expect about 4.",
        "img": {
         "src": "media/cards/chance-L4-g1-2-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.262,
+        "crop": [
+         0.0307,
+         0.0,
+         0.906,
+         0.9565
+        ]
        }
       },
       {
@@ -1908,7 +1922,8 @@
        "b": "3 of the 36 ways. Out of 72 rolls, expect about 6.",
        "img": {
         "src": "media/cards/chance-L4-g1-2-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1916,7 +1931,14 @@
        "b": "4 of the 36 ways. Out of 72 rolls, expect about 8.",
        "img": {
         "src": "media/cards/chance-L4-g1-2-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.27,
+        "crop": [
+         0.048,
+         0.0179,
+         0.8388,
+         0.8798
+        ]
        }
       },
       {
@@ -1948,7 +1970,14 @@
        "b": "1 of the 36 ways. Out of 72 rolls, expect about 2.",
        "img": {
         "src": "media/cards/chance-L4-g1-2-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.336,
+        "crop": [
+         0.0,
+         0.0179,
+         0.9463,
+         0.9437
+        ]
        }
       }
      ]

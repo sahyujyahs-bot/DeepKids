@@ -526,7 +526,8 @@
        "f": "A mango leaf on the tree",
        "img": {
         "src": "media/cards/cells-g1-0-00.jpg",
-        "credit": "Vaishali, CC BY, via iNaturalist"
+        "credit": "Vaishali, CC BY, via iNaturalist",
+        "ar": 0.767
        }
       },
       "A small stone",
@@ -537,7 +538,8 @@
        "f": "An ant",
        "img": {
         "src": "media/cards/cells-g1-0-05.jpg",
-        "credit": "Joss Carr, CC BY, via iNaturalist"
+        "credit": "Joss Carr, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "A grain of salt",
@@ -547,7 +549,8 @@
        "f": "A mushroom",
        "img": {
         "src": "media/cards/cells-g1-0-09.jpg",
-        "credit": "Alan Rockefeller, CC BY, via iNaturalist"
+        "credit": "Alan Rockefeller, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "A plastic bucket",

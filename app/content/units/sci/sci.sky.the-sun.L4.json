@@ -620,7 +620,14 @@
        "b": "The photosphere. Spots are cooler patches held by magnetic fields.",
        "img": {
         "src": "media/cards/the-sun-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -640,7 +647,8 @@
        "b": "The corona. It is so hot that its gas streams away.",
        "img": {
         "src": "media/cards/the-sun-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

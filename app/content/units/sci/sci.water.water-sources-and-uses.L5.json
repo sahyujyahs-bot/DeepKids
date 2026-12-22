@@ -551,7 +551,8 @@
        "b": "SALTY. This is sea water, with about 33 grams of salt in a litre. Big rivers make the bay a little less salty than the open ocean.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -559,7 +560,8 @@
        "b": "SALTY. About 36 grams of salt in a litre. Few rivers flow in and a lot of water evaporates, so this sea is a little saltier than the Bay of Bengal.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -567,7 +569,14 @@
        "b": "FRESH. The Jhelum river flows in at one side and out at the other, and carries the salts onward.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
@@ -575,7 +584,8 @@
        "b": "SALTY. No river flows out. Water leaves only by evaporation, and the salt stays. People make salt here.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -583,7 +593,8 @@
        "b": "IN BETWEEN. Chilika is a lagoon. Rivers bring fresh water in and the tide brings sea water in, so the water is brackish.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -591,7 +602,8 @@
        "b": "FRESH. Rivers flow in and out. Mats of plants called phumdis float on this lake.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -599,7 +611,8 @@
        "b": "IN BETWEEN. The backwaters join the sea, so they are brackish. A barrier at Thanneermukkom keeps one part fresher for rice fields.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -607,7 +620,8 @@
        "b": "SALTY. The lake fills a crater made by a meteorite. It has no outlet, so the salts have built up.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -615,7 +629,8 @@
        "b": "FRESH. A glacier is made from snow, and snow forms from water vapour. The salt stayed in the sea.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -623,7 +638,8 @@
        "b": "FRESH. An iceberg is a piece broken off a glacier or an ice sheet. It is made from old snow.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -635,7 +651,8 @@
        "b": "FRESH. Only water evaporates from the sea. The salt stays behind.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -643,7 +660,8 @@
        "b": "FRESH. This is groundwater: rain and river water that soaked into the soil of the Kaveri delta.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -655,7 +673,14 @@
        "b": "IN BETWEEN. River water and the sea's tide mix here twice a day.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.094,
+        "crop": [
+         0.0,
+         0.3633,
+         1.0,
+         0.6367
+        ]
        }
       },
       {
@@ -663,7 +688,8 @@
        "b": "SALTY. About 340 grams of salt in a litre, nearly ten times as salty as the ocean. No river flows out.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -671,7 +697,14 @@
        "b": "FRESH. It is the deepest lake in the world. It holds about a fifth of the fresh water in all the world's lakes and rivers.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.843,
+        "crop": [
+         0.0,
+         0.2767,
+         1.0,
+         0.7233
+        ]
        }
       },
       {
@@ -679,7 +712,8 @@
        "b": "IN BETWEEN. It is called a sea, but it is a lake with no outlet. It is less than half as salty as the ocean.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -687,7 +721,14 @@
        "b": "IN BETWEEN. Tears, like blood, hold about 9 grams of salt in a litre. That is about a quarter as salty as the sea.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.705,
+        "crop": [
+         0.285,
+         0.1833,
+         0.43,
+         0.8133
+        ]
        }
       },
       {
@@ -695,7 +736,8 @@
        "b": "FRESH. River water is rain that has run off the land. It holds only a small part of a gram of salts in a litre.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -703,7 +745,8 @@
        "b": "SALTY. The sea and the rivers flood this flat land in the monsoon. Then the water evaporates and leaves a white crust of salt.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -715,7 +758,8 @@
        "b": "FRESH. Snow forms in clouds from water vapour. No salt comes up with the vapour.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -723,7 +767,8 @@
        "b": "SALTY. About 40 grams of salt in a litre. The air is hot and dry and almost no rivers flow in, so it is saltier than the ocean.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g1-0-23.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -906,7 +951,14 @@
        "b": "Solid ice, liquid water and water vapour, which is a gas.",
        "img": {
         "src": "media/cards/water-sources-and-uses-L5-g2-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.406,
+        "crop": [
+         0.0688,
+         0.4567,
+         0.8512,
+         0.4717
+        ]
        }
       },
       {

@@ -1321,7 +1321,14 @@
        "b": "B: Many small crystals. Its grains are far too small to see.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.713,
+        "crop": [
+         0.0,
+         0.2217,
+         1.0,
+         0.7783
+        ]
        }
       },
       {
@@ -1329,7 +1336,14 @@
        "b": "C: No repeating pattern. Glass is a solid with no lattice.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.079,
+        "crop": [
+         0.1575,
+         0.0767,
+         0.685,
+         0.8467
+        ]
        }
       },
       {
@@ -1337,7 +1351,14 @@
        "b": "A or B. Either answer counts. Kalkandu is a few big sugar crystals grown together, so some people count one and some count several.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.078,
+        "crop": [
+         0.0,
+         0.3583,
+         1.0,
+         0.6417
+        ]
        }
       },
       {
@@ -1345,7 +1366,14 @@
        "b": "C: No repeating pattern. A boiled sweet is sugar cooled quickly into a glass.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.843,
+        "crop": [
+         0.0,
+         0.2767,
+         1.0,
+         0.7233
+        ]
        }
       },
       {
@@ -1353,7 +1381,14 @@
        "b": "B: Many tiny crystals of graphite, made of flat carbon sheets that slide.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.1,
+        "crop": [
+         0.0,
+         0.365,
+         1.0,
+         0.635
+        ]
        }
       },
       {
@@ -1361,7 +1396,14 @@
        "b": "A: One crystal. All its carbon atoms hold four neighbours in one stack.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.867,
+        "crop": [
+         0.2625,
+         0.1333,
+         0.4812,
+         0.74
+        ]
        }
       },
       {
@@ -1377,7 +1419,8 @@
        "b": "A: One crystal of silicon and oxygen.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1385,7 +1428,8 @@
        "b": "A or B. Either answer counts. Many grains are one piece of quartz, and some are several crystals joined.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1401,7 +1445,14 @@
        "b": "B: Many tiny crystals of calcium carbonate pressed together.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.305,
+        "crop": [
+         0.0,
+         0.4217,
+         1.0,
+         0.5783
+        ]
        }
       },
       {
@@ -1409,7 +1460,14 @@
        "b": "B: Many small crystals of gold, called grains.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1425,7 +1483,14 @@
        "b": "C: No repeating pattern. Glass softens over a range of heat instead of melting at one point.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.598,
+        "crop": [
+         0.1325,
+         0.1933,
+         0.735,
+         0.6133
+        ]
        }
       },
       {
@@ -1433,7 +1498,14 @@
        "b": "B: Tiny crystals of a calcium mineral, laid along ropes of collagen.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.75,
+        "crop": [
+         0.1238,
+         0.2133,
+         0.7525,
+         0.5733
+        ]
        }
       },
       {
@@ -1441,7 +1513,14 @@
        "b": "A: One large crystal, grown on purpose from a seed crystal.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1825,
+         0.0767,
+         0.635,
+         0.8467
+        ]
        }
       },
       {
@@ -1457,7 +1536,14 @@
        "b": "B: Many small crystals, called grains, pressed together.",
        "img": {
         "src": "media/cards/crystals-L5-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.646,
+        "crop": [
+         0.0,
+         0.19,
+         1.0,
+         0.81
+        ]
        }
       },
       {

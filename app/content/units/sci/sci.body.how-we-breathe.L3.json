@@ -1554,7 +1554,8 @@
        "b": "Vehicle exhaust, burning rubbish, firecrackers, factory chimneys or cooking fires.",
        "img": {
         "src": "media/cards/how-we-breathe-L3-g1-2-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

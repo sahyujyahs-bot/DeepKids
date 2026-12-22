@@ -600,35 +600,40 @@
        "f": "Crow",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.402
        }
       },
       {
        "f": "Baya weaver bird",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-01.jpg",
-        "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
+        "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "Tailorbird",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-02.jpg",
-        "credit": "Pearson Scott Foresman, Public domain, via Wikimedia Commons"
+        "credit": "Pearson Scott Foresman, Public domain, via Wikimedia Commons",
+        "ar": 1.079
        }
       },
       {
        "f": "Rock pigeon",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-03.jpg",
-        "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.562
        }
       },
       {
        "f": "Honey bee",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-04.jpg",
-        "credit": "John Severns (Severnjc), Public domain, via Wikimedia Commons"
+        "credit": "John Severns (Severnjc), Public domain, via Wikimedia Commons",
+        "ar": 1.114
        }
       },
       "Termite",
@@ -636,70 +641,80 @@
        "f": "Spider",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-06.jpg",
-        "credit": "Vijay Barve, CC0, via iNaturalist"
+        "credit": "Vijay Barve, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Owl",
        "img": {
         "src": "media/cards/animals-around-us-g1-0-07.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.801
        }
       },
       {
        "f": "Indian grey hornbill",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-08.jpg",
-        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
+        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Rat",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-09.jpg",
-        "credit": "Ansil B.R., CC BY, via iNaturalist"
+        "credit": "Ansil B.R., CC BY, via iNaturalist",
+        "ar": 1.698
        }
       },
       {
        "f": "Fruit bat",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-10.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.402
        }
       },
       {
        "f": "Potter wasp",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-11.jpg",
-        "credit": "Hopeland, CC BY, via iNaturalist"
+        "credit": "Hopeland, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Palm squirrel",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-12.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "House sparrow",
        "img": {
         "src": "media/cards/animals-around-us-g1-0-13.jpg",
-        "credit": "John Brew, CC BY, via iNaturalist"
+        "credit": "John Brew, CC BY, via iNaturalist",
+        "ar": 1.205
        }
       },
       {
        "f": "Black ant",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-14.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Earthworm",
        "img": {
         "src": "media/cards/animals-around-us-L3-g1-0-15.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       }
      ]
@@ -717,7 +732,8 @@
        "f": "A tall mound of soil",
        "img": {
         "src": "media/cards/animals-around-us-g1-1-05.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       "A silk web",
@@ -727,7 +743,8 @@
        "f": "A burrow in the ground, lined with torn cloth or paper",
        "img": {
         "src": "media/cards/animals-around-us-g1-1-09.jpg",
-        "credit": "Siya ul haque, CC BY, via iNaturalist"
+        "credit": "Siya ul haque, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Hanging upside down in a big tree",
@@ -739,7 +756,8 @@
        "f": "A single narrow tunnel in damp soil",
        "img": {
         "src": "media/cards/animals-around-us-g1-1-15.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.372
        }
       }
      ]
@@ -752,14 +770,16 @@
        "f": "Tiger: no fixed home. They rest anywhere in their forest area.",
        "img": {
         "src": "media/cards/animals-around-us-g1-2-00.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Elephant: no fixed home. The herd walks from place to place.",
        "img": {
         "src": "media/cards/animals-around-us-g1-2-01.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "Street dog: a favourite corner, but no house they build.",
@@ -767,7 +787,8 @@
        "f": "Bar-headed goose: one summer home and one winter home.",
        "img": {
         "src": "media/cards/animals-around-us-g1-2-03.jpg",
-        "credit": "Aryan K, CC BY, via iNaturalist"
+        "credit": "Aryan K, CC BY, via iNaturalist",
+        "ar": 1.364
        }
       }
      ]
@@ -906,7 +927,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -914,7 +936,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-01.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -922,7 +945,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-02.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -930,7 +954,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-03.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -938,7 +963,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-04.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -946,7 +972,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-05.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 0.623
        }
       },
       {
@@ -954,7 +981,8 @@
        "b": "SUNSET LINE: many mosquitoes are busiest at dawn and dusk. Some kinds bite by day and some at night.",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-06.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.575
        }
       },
       {
@@ -962,7 +990,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-07.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -970,7 +999,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-08.jpg",
-        "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
@@ -978,7 +1008,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-09.jpg",
-        "credit": "Boson, CC BY, via iNaturalist"
+        "credit": "Boson, CC BY, via iNaturalist",
+        "ar": 0.765
        }
       },
       {
@@ -986,7 +1017,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-10.jpg",
-        "credit": "John Severns (Severnjc), Public domain, via Wikimedia Commons"
+        "credit": "John Severns (Severnjc), Public domain, via Wikimedia Commons",
+        "ar": 1.264
        }
       },
       {
@@ -994,7 +1026,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-11.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.379
        }
       },
       {
@@ -1002,7 +1035,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-12.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.264
        }
       },
       {
@@ -1010,7 +1044,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-13.jpg",
-        "credit": "Jaya Rakesh, CC0, via iNaturalist"
+        "credit": "Jaya Rakesh, CC0, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -1018,7 +1053,8 @@
        "b": "MOON: a night animal. Most frogs call after dark.",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-14.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1026,7 +1062,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-15.jpg",
-        "credit": "egorbirder, CC BY, via iNaturalist"
+        "credit": "egorbirder, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1034,7 +1071,8 @@
        "b": "MOON or SUNSET LINE: hunts at night and at dawn and dusk",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-16.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1042,7 +1080,8 @@
        "b": "MOON or SUNSET LINE: hunts at night and at dawn and dusk",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-17.jpg",
-        "credit": "Raja bandi, CC BY, via iNaturalist"
+        "credit": "Raja bandi, CC BY, via iNaturalist",
+        "ar": 1.546
        }
       },
       {
@@ -1050,7 +1089,8 @@
        "b": "SUNSET LINE: a dawn and dusk animal",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-18.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1058,7 +1098,8 @@
        "b": "MOON: a night animal. Earthworms come up when the ground is cool and damp.",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-19.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.393
        }
       },
       {
@@ -1066,7 +1107,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-20.jpg",
-        "credit": "Mohit Girotra, CC BY, via iNaturalist"
+        "credit": "Mohit Girotra, CC BY, via iNaturalist",
+        "ar": 0.667
        }
       },
       {
@@ -1074,7 +1116,8 @@
        "b": "SUN: a day animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-21.jpg",
-        "credit": "Julie Mount, CC0, via iNaturalist"
+        "credit": "Julie Mount, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -1082,7 +1125,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-g2-0-22.jpg",
-        "credit": "Ansil B.R., CC BY, via iNaturalist"
+        "credit": "Ansil B.R., CC BY, via iNaturalist",
+        "ar": 1.495
        }
       },
       {
@@ -1090,7 +1134,8 @@
        "b": "MOON: a night animal",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-0-23.jpg",
-        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+        "credit": "Sunny Joseph, CC BY, via iNaturalist",
+        "ar": 1.49
        }
       }
      ]
@@ -1103,21 +1148,42 @@
        "f": "SUN: day animals (diurnal)",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.998,
+        "crop": [
+         0.2112,
+         0.1133,
+         0.5775,
+         0.7717
+        ]
        }
       },
       {
        "f": "MOON: night animals (nocturnal)",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.264,
+        "crop": [
+         0.2125,
+         0.1833,
+         0.6225,
+         0.6567
+        ]
        }
       },
       {
        "f": "SUNSET LINE: dawn and dusk animals (crepuscular)",
        "img": {
         "src": "media/cards/animals-around-us-L3-g2-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.174,
+        "crop": [
+         0.0312,
+         0.315,
+         0.9375,
+         0.575
+        ]
        }
       }
      ]

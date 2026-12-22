@@ -362,28 +362,32 @@
        "f": "a cat sitting on a wall",
        "img": {
         "src": "media/cards/me-and-others-g1-0-06.jpg",
-        "credit": "Siya ul haque, CC BY, via iNaturalist"
+        "credit": "Siya ul haque, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "a crow at a window",
        "img": {
         "src": "media/cards/me-and-others-g1-0-07.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "an ant on the kitchen floor",
        "img": {
         "src": "media/cards/me-and-others-g1-0-08.jpg",
-        "credit": "Joss Carr, CC BY, via iNaturalist"
+        "credit": "Joss Carr, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "a dog left alone at home",
        "img": {
         "src": "media/cards/me-and-others-g1-0-09.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       "a train driver at night",
@@ -398,7 +402,8 @@
        "f": "a parrot in a cage",
        "img": {
         "src": "media/cards/me-and-others-g1-0-18.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "a dabbawala in Mumbai carrying lunch boxes",
@@ -407,7 +412,8 @@
        "f": "a cow on a road",
        "img": {
         "src": "media/cards/me-and-others-g1-0-21.jpg",
-        "credit": "Paul Asman, CC BY, via iNaturalist"
+        "credit": "Paul Asman, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "a tourist who speaks no Tamil in Madurai",
@@ -415,7 +421,8 @@
        "f": "a mosquito looking for blood",
        "img": {
         "src": "media/cards/me-and-others-g1-0-23.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.495
        }
       }
      ]

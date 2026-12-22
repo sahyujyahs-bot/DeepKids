@@ -572,7 +572,14 @@
        "b": "Clue: Neighbours",
        "img": {
         "src": "media/cards/perception-L3-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1825,
+         0.0767,
+         0.635,
+         0.8467
+        ]
        }
       },
       {
@@ -584,7 +591,8 @@
        "b": "Clue: Pictures in a row",
        "img": {
         "src": "media/cards/perception-L3-g2-1-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -624,7 +632,8 @@
        "b": "Clue: Far away",
        "img": {
         "src": "media/cards/perception-g2-1-12.jpg",
-        "credit": "Wolfgang Ahlmer, CC BY, via iNaturalist"
+        "credit": "Wolfgang Ahlmer, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {

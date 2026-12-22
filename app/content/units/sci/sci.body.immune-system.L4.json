@@ -591,7 +591,8 @@
        "b": "Quick defence. Tears are always ready, and wash away anything, not one particular germ.",
        "img": {
         "src": "media/cards/immune-system-L4-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -631,7 +632,14 @@
        "b": "Quick defence. The acid works on almost every germ that is swallowed.",
        "img": {
         "src": "media/cards/immune-system-L4-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.111,
+        "crop": [
+         0.1324,
+         0.1023,
+         0.7486,
+         0.8977
+        ]
        }
       },
       {
@@ -647,7 +655,8 @@
        "b": "Quick defence. The skin is a wall that is the same against all germs.",
        "img": {
         "src": "media/cards/immune-system-L4-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

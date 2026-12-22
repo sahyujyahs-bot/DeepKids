@@ -293,7 +293,8 @@
        "b": "Ears",
        "img": {
         "src": "media/cards/body-parts-L1-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -305,7 +306,8 @@
        "b": "Mouth",
        "img": {
         "src": "media/cards/body-parts-L1-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -421,7 +423,14 @@
        "b": "Arms. A crow's wing has bones like the bones in your arm.",
        "img": {
         "src": "media/cards/body-parts-g2-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 2.182,
+        "crop": [
+         0.0189,
+         0.1577,
+         0.9744,
+         0.6341
+        ]
        }
       },
       {
@@ -429,7 +438,8 @@
        "b": "Hands, feet, elbows and knees. A cat has elbows and knees too.",
        "img": {
         "src": "media/cards/body-parts-g2-0-01.jpg",
-        "credit": "Siya ul haque, CC BY, via iNaturalist"
+        "credit": "Siya ul haque, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -437,7 +447,8 @@
        "b": "Arm, standing in for a trunk. A trunk is a nose and upper lip joined together.",
        "img": {
         "src": "media/cards/body-parts-g2-0-02.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -445,7 +456,8 @@
        "b": "Legs and feet. Sparrows hop with both feet together.",
        "img": {
         "src": "media/cards/body-parts-g2-0-03.jpg",
-        "credit": "John Brew, CC BY, via iNaturalist"
+        "credit": "John Brew, CC BY, via iNaturalist",
+        "ar": 1.205
        }
       },
       {
@@ -453,7 +465,8 @@
        "b": "Fingers, standing in for feelers. An ant smells and touches with her feelers.",
        "img": {
         "src": "media/cards/body-parts-g2-0-04.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -461,7 +474,8 @@
        "b": "Neck. A giraffe's long neck has seven bones, the same number as yours.",
        "img": {
         "src": "media/cards/body-parts-g2-0-05.jpg",
-        "credit": "martin ingemansson, CC BY, via iNaturalist"
+        "credit": "martin ingemansson, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -469,7 +483,8 @@
        "b": "Hips. You have a small tailbone, but no tail.",
        "img": {
         "src": "media/cards/body-parts-g2-0-06.jpg",
-        "credit": "Ankit Shakya, CC BY, via iNaturalist"
+        "credit": "Ankit Shakya, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -477,7 +492,8 @@
        "b": "Toes. Monkeys can grip with their feet.",
        "img": {
         "src": "media/cards/body-parts-g2-0-07.jpg",
-        "credit": "Martin Predavec, CC0, via iNaturalist"
+        "credit": "Martin Predavec, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -485,7 +501,8 @@
        "b": "Arms. A sea turtle's flippers have finger bones inside.",
        "img": {
         "src": "media/cards/body-parts-g2-0-08.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -493,7 +510,8 @@
        "b": "Eyelids. Owls blink too.",
        "img": {
         "src": "media/cards/body-parts-g2-0-09.jpg",
-        "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
+        "credit": "white_cheeked_barbet, CC BY, via iNaturalist",
+        "ar": 1.48
        }
       }
      ]

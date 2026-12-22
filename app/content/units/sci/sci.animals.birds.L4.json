@@ -624,7 +624,14 @@
        "b": "Both. Sinosauropteryx, found in China in 1996, had short feathers and could not fly.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.291,
+        "crop": [
+         0.1988,
+         0.15,
+         0.5825,
+         0.6017
+        ]
        }
       },
       {
@@ -632,7 +639,14 @@
        "b": "Both. Fossil nests of theropod eggs have been found in Mongolia and China.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.838,
+        "crop": [
+         0.2025,
+         0.0533,
+         0.595,
+         0.9467
+        ]
        }
       },
       {
@@ -640,7 +654,14 @@
        "b": "Both. Fossils of Citipati were found sitting on nests with the arms spread over the eggs.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.033,
+        "crop": [
+         0.1188,
+         0.2883,
+         0.7625,
+         0.5
+        ]
        }
       },
       {
@@ -648,7 +669,14 @@
        "b": "Both. Velociraptor and Tyrannosaurus had wishbones.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.831,
+        "crop": [
+         0.255,
+         0.1067,
+         0.49,
+         0.7867
+        ]
        }
       },
       {
@@ -656,7 +684,14 @@
        "b": "Both. Theropod bones were hollow, as a hen's leg bones are.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.837,
+        "crop": [
+         0.1188,
+         0.2233,
+         0.7625,
+         0.5533
+        ]
        }
       },
       {
@@ -664,7 +699,14 @@
        "b": "Both. Theropod footprints show the toes only. The heel stayed off the ground.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.588,
+        "crop": [
+         0.0,
+         0.1867,
+         0.9693,
+         0.8133
+        ]
        }
       },
       {
@@ -672,7 +714,14 @@
        "b": "Both. Theropod footprints in rock look like very large bird footprints.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.724,
+        "crop": [
+         0.315,
+         0.1817,
+         0.37,
+         0.6817
+        ]
        }
       },
       {
@@ -680,7 +729,14 @@
        "b": "Both. Skin prints of dinosaurs show scales, and a hen's feet are scaly.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.724,
+        "crop": [
+         0.315,
+         0.1817,
+         0.37,
+         0.6817
+        ]
        }
       },
       {
@@ -688,7 +744,8 @@
        "b": "Only the old dinosaurs. No bird alive today has teeth. Some early birds did.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -696,7 +753,14 @@
        "b": "Only the old dinosaurs. A bird's tail bones are few and joined into one short stump.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.38,
+        "crop": [
+         0.0864,
+         0.0537,
+         0.9136,
+         0.8824
+        ]
        }
       },
       {
@@ -704,7 +768,8 @@
        "b": "Both. Citipati and their relatives had beaks with no teeth, long before today's birds.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -720,7 +785,14 @@
        "b": "Both. Polished stones have been found inside the fossils of some small feathered dinosaurs.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.808,
+        "crop": [
+         0.1075,
+         0.2033,
+         0.7638,
+         0.5633
+        ]
        }
       },
       {
@@ -728,7 +800,14 @@
        "b": "Only the old dinosaurs. The heaviest bird alive, the ostrich, weighs about as much as two grown people.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.321,
+        "crop": [
+         0.175,
+         0.1583,
+         0.6275,
+         0.6333
+        ]
        }
       },
       {
@@ -736,7 +815,14 @@
        "b": "Only birds. Every other dinosaur died out about 66 million years ago.",
        "img": {
         "src": "media/cards/birds-L4-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.667,
+        "crop": [
+         0.0211,
+         0.2174,
+         0.9789,
+         0.7826
+        ]
        }
       }
      ]

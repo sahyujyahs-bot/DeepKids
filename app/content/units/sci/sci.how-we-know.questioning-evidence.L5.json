@@ -1128,7 +1128,14 @@
        "b": "Signs 1 and 4. The effect vanishes when the tester does not know, and the words 'frequency' and 'quantum' have no measurement behind them.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.1062,
+         0.3083,
+         0.7854,
+         0.5444
+        ]
        }
       },
       {
@@ -1136,7 +1143,14 @@
        "b": "Sign 3. It would be counted right whatever happens.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.124,
+        "crop": [
+         0.1062,
+         0.3083,
+         0.7875,
+         0.4944
+        ]
        }
       },
       {
@@ -1144,7 +1158,14 @@
        "b": "Signs 2 and 5. The effect stays at the edge of detection, and the claim is huge. It was told to newspapers before others had seen the details.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.511,
+        "crop": [
+         0.0646,
+         0.1417,
+         0.8438,
+         0.7444
+        ]
        }
       },
       {
@@ -1152,7 +1173,14 @@
        "b": "No signs. This is an honest error, found by others and admitted.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.557,
+        "crop": [
+         0.0625,
+         0.1111,
+         0.8792,
+         0.7528
+        ]
        }
       },
       {
@@ -1160,7 +1188,14 @@
        "b": "Sign 5. A huge claim with no evidence that others can check.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.163,
+        "crop": [
+         0.2104,
+         0.1667,
+         0.5792,
+         0.6639
+        ]
        }
       },
       {
@@ -1168,7 +1203,14 @@
        "b": "Signs 3 and 4. 'Energy' is used for its sound, and the claim cannot be tested.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.245,
+        "crop": [
+         0.1896,
+         0.0639,
+         0.7417,
+         0.7944
+        ]
        }
       },
       {
@@ -1176,7 +1218,14 @@
        "b": "Signs 4 and 5. The words are used for their sound, and the claim is large with no evidence.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.301,
+        "crop": [
+         0.2396,
+         0.1528,
+         0.6667,
+         0.6833
+        ]
        }
       },
       {
@@ -1184,7 +1233,14 @@
        "b": "No signs. Being laughed at proves nothing, and these doctors gave testable predictions that others repeated.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.588,
+        "crop": [
+         0.2083,
+         0.1861,
+         0.7542,
+         0.6333
+        ]
        }
       },
       {
@@ -1192,7 +1248,14 @@
        "b": "Sign 1 is the closest fit. The effect vanishes when the sitters can see their own small movements, so the tester's own hands were moving the table.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.049,
+        "crop": [
+         0.1917,
+         0.1306,
+         0.5771,
+         0.7333
+        ]
        }
       },
       {
@@ -1200,7 +1263,14 @@
        "b": "Sign 1. The effect vanishes when nobody in the room knows.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.269,
+        "crop": [
+         0.1625,
+         0.0861,
+         0.7667,
+         0.8056
+        ]
        }
       },
       {
@@ -1208,7 +1278,14 @@
        "b": "Signs 4 and 5. The word is used for sound, and the evidence is small.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.425,
+        "crop": [
+         0.0812,
+         0.2194,
+         0.7958,
+         0.7444
+        ]
        }
       },
       {
@@ -1216,7 +1293,14 @@
        "b": "No signs. This is a huge claim treated with great care, and the error was found and told openly.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.963,
+        "crop": [
+         0.0,
+         0.2917,
+         1.0,
+         0.45
+        ]
        }
       },
       {
@@ -1224,7 +1308,14 @@
        "b": "Sign 2. The effect shrinks as the studies get larger and better.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.783,
+        "crop": [
+         0.0958,
+         0.2083,
+         0.8396,
+         0.6278
+        ]
        }
       },
       {
@@ -1232,7 +1323,14 @@
        "b": "Sign 5. A huge claim rests on small evidence, since praise is not evidence.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.1062,
+         0.325,
+         0.7875,
+         0.4778
+        ]
        }
       },
       {
@@ -1240,7 +1338,14 @@
        "b": "No signs. A real effect usually grows clearer as the measuring improves.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.136,
+        "crop": [
+         0.2708,
+         0.1944,
+         0.6458,
+         0.7583
+        ]
        }
       },
       {
@@ -1248,7 +1353,14 @@
        "b": "None of the five signs, but a made-up debate. Ask who pays, and whether they gain from doubt.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-0-q15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.632,
+        "crop": [
+         0.0479,
+         0.1972,
+         0.9042,
+         0.7389
+        ]
        }
       }
      ]
@@ -1261,35 +1373,70 @@
        "f": "Sign 1: the effect vanishes when the tester does not know the answer.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-1-s1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.217,
+        "crop": [
+         0.075,
+         0.2361,
+         0.85,
+         0.5111
+        ]
        }
       },
       {
        "f": "Sign 2: the effect stays at the edge of what can be detected, and does not grow clearer when measuring improves.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-1-s2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.29,
+        "crop": [
+         0.0646,
+         0.225,
+         0.8729,
+         0.5083
+        ]
        }
       },
       {
        "f": "Sign 3: the claim is counted right whatever happens.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-1-s3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.465,
+        "crop": [
+         0.1688,
+         0.2806,
+         0.6625,
+         0.6028
+        ]
        }
       },
       {
        "f": "Sign 4: scientific words are used for their sound, with no way of measuring.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-1-s4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.526,
+        "crop": [
+         0.1042,
+         0.1694,
+         0.7917,
+         0.6917
+        ]
        }
       },
       {
        "f": "Sign 5: a huge claim rests on small evidence.",
        "img": {
         "src": "media/cards/L5-questioning-evidence-g1-1-s5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.043,
+        "crop": [
+         0.1479,
+         0.0861,
+         0.7042,
+         0.9
+        ]
        }
       }
      ]

@@ -1966,7 +1966,14 @@
        "b": "About 7 million years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -1982,7 +1989,8 @@
        "b": "About 3.7 million years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2006,7 +2014,8 @@
        "b": "About 1.76 million years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2026,7 +2035,14 @@
        "b": "About 4 lakh years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.685,
+        "crop": [
+         0.0,
+         0.5033,
+         1.0,
+         0.4967
+        ]
        }
       },
       {
@@ -2038,7 +2054,14 @@
        "b": "About 1.7 lakh years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.272,
+        "crop": [
+         0.0575,
+         0.47,
+         0.8862,
+         0.52
+        ]
        }
       },
       {
@@ -2054,7 +2077,8 @@
        "b": "About 75,000 years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2066,7 +2090,8 @@
        "b": "About 45,000 years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2074,7 +2099,8 @@
        "b": "About 36,000 years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2082,7 +2108,8 @@
        "b": "At least 15,000 years ago",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2094,7 +2121,14 @@
        "b": "About 750 years ago, between 1250 CE and 1300 CE",
        "img": {
         "src": "media/cards/human-origins-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.643,
+        "crop": [
+         0.0,
+         0.1883,
+         1.0,
+         0.8117
+        ]
        }
       }
      ]

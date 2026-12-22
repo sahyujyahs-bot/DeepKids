@@ -432,14 +432,16 @@
        "f": "Banana",
        "img": {
         "src": "media/cards/nutrients-g1-1-03.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
        "f": "Guava",
        "img": {
         "src": "media/cards/nutrients-g1-1-04.jpg",
-        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+        "ar": 1.505
        }
       },
       "Keerai poriyal",
@@ -450,7 +452,14 @@
        "f": "Egg",
        "img": {
         "src": "media/cards/nutrients-g1-1-09.jpg",
-        "credit": "Justus Blümer from Deutschland, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Justus Blümer from Deutschland, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.537,
+        "crop": [
+         0.0967,
+         0.11,
+         0.7856,
+         0.7667
+        ]
        }
       },
       "Machher jhol (fish curry)",
@@ -460,7 +469,8 @@
        "f": "Paneer",
        "img": {
         "src": "media/cards/nutrients-g1-1-13.jpg",
-        "credit": "Sonja Pauen - Stanhopea, CC BY 2.0 de, via Wikimedia Commons"
+        "credit": "Sonja Pauen - Stanhopea, CC BY 2.0 de, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "Buttermilk",
@@ -468,14 +478,16 @@
        "f": "Ghee",
        "img": {
         "src": "media/cards/nutrients-g1-1-15.jpg",
-        "credit": "Midori, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Midori, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
        "f": "Coconut",
        "img": {
         "src": "media/cards/nutrients-g1-1-16.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Peanuts",
@@ -483,7 +495,8 @@
        "f": "Jaggery",
        "img": {
         "src": "media/cards/nutrients-g1-1-18.jpg",
-        "credit": "Sushant Medhe Pawar of Kolhapur Agricultural Produce Market (Kolhapur Sheti Utpa, CC0, via Wikimedia Commons"
+        "credit": "Sushant Medhe Pawar of Kolhapur Agricultural Produce Market (Kolhapur Sheti Utpa, CC0, via Wikimedia Commons",
+        "ar": 0.798
        }
       },
       "Til laddoo"
@@ -588,7 +601,8 @@
        "f": "Watermelon",
        "img": {
         "src": "media/cards/nutrients-g2-1-00.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       "Plain curd",
@@ -598,7 +612,8 @@
        "f": "Almonds",
        "img": {
         "src": "media/cards/nutrients-g2-1-04.jpg",
-        "credit": "Danielle Keller (Danielle_dk), Public domain, via Wikimedia Commons"
+        "credit": "Danielle Keller (Danielle_dk), Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "Ragi flour",

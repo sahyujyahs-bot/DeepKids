@@ -265,7 +265,8 @@
        "b": "Heads: round ears, like Amma Gumbi. Tails: pointy ears, like Appa Gumbi.",
        "img": {
         "src": "media/cards/inheritance-L1-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -273,7 +274,8 @@
        "b": "Heads: blue, like Amma Gumbi. Tails: yellow, like Appa Gumbi.",
        "img": {
         "src": "media/cards/inheritance-L1-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -281,7 +283,8 @@
        "b": "Heads: spots, like Amma Gumbi. Tails: stripes, like Appa Gumbi.",
        "img": {
         "src": "media/cards/inheritance-L1-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -289,7 +292,8 @@
        "b": "Heads: three eyes, like Amma Gumbi. Tails: two eyes, like Appa Gumbi.",
        "img": {
         "src": "media/cards/inheritance-L1-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -297,7 +301,8 @@
        "b": "Heads: a curly tail, like Amma Gumbi. Tails: a straight tail, like Appa Gumbi.",
        "img": {
         "src": "media/cards/inheritance-L1-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -429,7 +434,8 @@
        "b": "Alike: maybe the same eyes or smile. Different: you are smaller, and you are a new mix.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -437,7 +443,14 @@
        "b": "Alike: both green and round. Different: their size.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.915,
+        "crop": [
+         0.0888,
+         0.2967,
+         0.8138,
+         0.5667
+        ]
        }
       },
       {
@@ -445,7 +458,8 @@
        "b": "Alike: both cats, with fur and whiskers. Different: the kitten is small, and may be another colour.",
        "img": {
         "src": "media/cards/inheritance-g2-0-02.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -453,7 +467,8 @@
        "b": "Alike: two eyes, a nose, a mouth. Different: your hair, your height, your voice.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -461,7 +476,8 @@
        "b": "Alike: the same kind of leaves. Different: the seedling is tiny.",
        "img": {
         "src": "media/cards/inheritance-g2-0-04.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -469,7 +485,8 @@
        "b": "Alike: the same face. Different: their fingerprints, and what each one likes.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -477,7 +494,8 @@
        "b": "Alike: the same smell and shape. Different: size, and the exact edge.",
        "img": {
         "src": "media/cards/inheritance-g2-0-06.jpg",
-        "credit": "Aruna Gamuz, CC0, via iNaturalist"
+        "credit": "Aruna Gamuz, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -485,7 +503,14 @@
        "b": "Alike: both birds, with wings and feathers. Different: their colour and their call.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.545,
+        "crop": [
+         0.0988,
+         0.39,
+         0.84,
+         0.44
+        ]
        }
       },
       {
@@ -493,7 +518,14 @@
        "b": "Alike: features from the same family. Different: each of you got a different mix.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.381,
+        "crop": [
+         0.0537,
+         0.087,
+         0.9463,
+         0.913
+        ]
        }
       },
       {
@@ -501,7 +533,14 @@
        "b": "Alike: four legs, a tail, a wet nose. Different: their colour and their bark.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.309,
+        "crop": [
+         0.07,
+         0.4217,
+         0.86,
+         0.4967
+        ]
        }
       },
       {
@@ -509,7 +548,8 @@
        "b": "Alike: almost everything, because the stem has only one parent. Different: the cut stem is younger and smaller.",
        "img": {
         "src": "media/cards/inheritance-g2-0-10.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -517,7 +557,14 @@
        "b": "Alike: five fingers each. Different: one is left and one is right, and their lines differ.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.279,
+        "crop": [
+         0.1788,
+         0.185,
+         0.6425,
+         0.67
+        ]
        }
       },
       {
@@ -525,7 +572,14 @@
        "b": "Alike: both birds, with a beak and two legs. Different: the chick has soft fluff.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.735,
+        "crop": [
+         0.1038,
+         0.31,
+         0.735,
+         0.565
+        ]
        }
       },
       {
@@ -533,7 +587,8 @@
        "b": "Alike: maybe your hair, nose or laugh. Different: your age, and your own mix.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -541,7 +596,14 @@
        "b": "Alike: the same colour and taste. Different: their size and their curve.",
        "img": {
         "src": "media/cards/inheritance-L1-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.116,
+        "crop": [
+         0.3,
+         0.1883,
+         0.4212,
+         0.5033
+        ]
        }
       },
       {
@@ -549,7 +611,8 @@
        "b": "Alike: a trunk, big ears, grey skin. Different: the calf is small and has more hair.",
        "img": {
         "src": "media/cards/inheritance-g2-0-15.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]

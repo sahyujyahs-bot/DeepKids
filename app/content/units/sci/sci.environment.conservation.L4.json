@@ -817,7 +817,14 @@
        "b": "A rice of Kerala with a red-brown grain, used in food and in traditional Ayurvedic treatment.",
        "img": {
         "src": "media/cards/conservation-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       },
       {
@@ -825,7 +832,14 @@
        "b": "A red rice of Tamil Nadu. Its name means the groom's samba.",
        "img": {
         "src": "media/cards/conservation-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       },
       {
@@ -833,7 +847,14 @@
        "b": "A small, sweet-smelling white rice of West Bengal, used for payesh. In this game it sells for double.",
        "img": {
         "src": "media/cards/conservation-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       },
       {
@@ -841,7 +862,14 @@
        "b": "A black rice of Manipur that turns purple when cooked.",
        "img": {
         "src": "media/cards/conservation-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       },
       {
@@ -849,7 +877,14 @@
        "b": "A scented rice grown in the Terai region of Uttar Pradesh.",
        "img": {
         "src": "media/cards/conservation-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       }
      ]

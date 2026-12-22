@@ -1051,7 +1051,14 @@
        "b": "Carbohydrate. A chain of glucose that a plant stores as fuel.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.0,
+         0.34,
+         1.0,
+         0.66
+        ]
        }
       },
       {
@@ -1059,7 +1066,8 @@
        "b": "Carbohydrate. A chain of glucose that an animal stores as fuel between meals.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1067,7 +1075,14 @@
        "b": "Carbohydrate. A straight, strong chain of glucose that makes plant fibre.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.202,
+        "crop": [
+         0.2075,
+         0.1633,
+         0.685,
+         0.76
+        ]
        }
       },
       {
@@ -1075,7 +1090,8 @@
        "b": "Carbohydrate. One glucose joined to one fructose. It tastes sweet.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1083,7 +1099,14 @@
        "b": "Carbohydrate. One glucose joined to one galactose.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {
@@ -1091,7 +1114,14 @@
        "b": "Carbohydrate. A single sugar that cells use for energy.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.192,
+        "crop": [
+         0.1288,
+         0.1167,
+         0.73,
+         0.8167
+        ]
        }
       },
       {
@@ -1099,7 +1129,14 @@
        "b": "Lipid. A fat that stores energy and does not mix with water.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -1107,7 +1144,14 @@
        "b": "Lipid. A liquid fat that stores energy.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.754,
+        "crop": [
+         0.0,
+         0.24,
+         1.0,
+         0.76
+        ]
        }
       },
       {
@@ -1115,7 +1159,14 @@
        "b": "Lipid. A wax that sheds water, so raindrops roll off.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.58,
+        "crop": [
+         0.0575,
+         0.1933,
+         0.885,
+         0.7467
+        ]
        }
       },
       {
@@ -1123,7 +1174,8 @@
        "b": "Lipid. A wax that worker bees make and build into comb.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1131,7 +1183,14 @@
        "b": "Lipid. Phospholipids with water-loving heads and water-avoiding tails.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.672,
+        "crop": [
+         0.04,
+         0.1667,
+         0.93,
+         0.7417
+        ]
        }
       },
       {
@@ -1139,7 +1198,8 @@
        "b": "Lipid. Keeps the membrane from being too runny or too stiff.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1147,7 +1207,14 @@
        "b": "Protein. Carries oxygen from the lungs to the rest of the body.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.291,
+        "crop": [
+         0.1488,
+         0.1567,
+         0.7212,
+         0.745
+        ]
        }
       },
       {
@@ -1155,7 +1222,8 @@
        "b": "Protein. A strong, rope-like protein that holds the body together.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1163,7 +1231,8 @@
        "b": "Protein, and an enzyme. Starts to cut starch into sugars.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1171,7 +1240,14 @@
        "b": "Protein. Grips one particular germ and marks the germ for removal.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.735,
+        "crop": [
+         0.2588,
+         0.0983,
+         0.4825,
+         0.875
+        ]
        }
       },
       {
@@ -1179,7 +1255,8 @@
        "b": "Proteins. They slide past each other to shorten the muscle.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1187,7 +1264,14 @@
        "b": "Protein. Silk is a chain of amino acids spun into a thread.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.533,
+        "crop": [
+         0.0,
+         0.13,
+         1.0,
+         0.87
+        ]
        }
       },
       {
@@ -1195,7 +1279,14 @@
        "b": "Nucleic acid. DNA stores the instructions for making proteins.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.421,
+        "crop": [
+         0.0525,
+         0.2533,
+         0.8988,
+         0.495
+        ]
        }
       },
       {
@@ -1203,7 +1294,14 @@
        "b": "Nucleic acid. The copy carries the instruction out to a ribosome.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.045,
+        "crop": [
+         0.0638,
+         0.3183,
+         0.905,
+         0.2983
+        ]
        }
       },
       {
@@ -1211,7 +1309,8 @@
        "b": "Nucleic acid family. ATP is a nucleotide with extra phosphates, and carries energy.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1219,7 +1318,8 @@
        "b": "Nucleic acid. This RNA does the joining of the amino acids.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1227,7 +1327,14 @@
        "b": "Joined. A ribosome is made of RNA and proteins working together.",
        "img": {
         "src": "media/cards/molecules-of-life-L5-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.644,
+        "crop": [
+         0.015,
+         0.1033,
+         0.97,
+         0.7867
+        ]
        }
       },
       {

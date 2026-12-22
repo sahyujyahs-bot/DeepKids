@@ -282,7 +282,14 @@
        "b": "True. People in ancient Greece and India worked this out long ago. Today, photos from space show it.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.27,
+         0.1933,
+         0.46,
+         0.6133
+        ]
        }
       },
       {
@@ -290,7 +297,14 @@
        "b": "False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.994,
+        "crop": [
+         0.0562,
+         0.2333,
+         0.7975,
+         0.5333
+        ]
        }
       },
       {
@@ -298,7 +312,8 @@
        "b": "True. The Sun is our closest star. The other stars are suns very far away.",
        "img": {
         "src": "media/cards/stories-of-discovery-g1-0-02.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.271
        }
       },
       {
@@ -306,7 +321,8 @@
        "b": "False. The Moon shines because sunlight falls on it.",
        "img": {
         "src": "media/cards/stories-of-discovery-g1-0-03.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -314,7 +330,8 @@
        "b": "True. Clouds are made of tiny drops of water, or tiny bits of ice.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -322,7 +339,8 @@
        "b": "False. Air is very light, but it does weigh something.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -330,7 +348,8 @@
        "b": "True. An octopus has three hearts and blue blood.",
        "img": {
         "src": "media/cards/stories-of-discovery-g1-0-06.jpg",
-        "credit": "Donald Davesne, CC BY, via iNaturalist"
+        "credit": "Donald Davesne, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -338,7 +357,8 @@
        "b": "True. Touch-me-not plants fold up their leaves when you touch them.",
        "img": {
         "src": "media/cards/stories-of-discovery-g1-0-07.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.243
        }
       },
       {
@@ -346,7 +366,14 @@
        "b": "True. One spin makes one day and one night.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.898,
+        "crop": [
+         0.2062,
+         0.0733,
+         0.5975,
+         0.8867
+        ]
        }
       },
       {
@@ -354,7 +381,8 @@
        "b": "True. They grow a tiny bit each year, too slowly to see.",
        "img": {
         "src": "media/cards/stories-of-discovery-g1-0-09.jpg",
-        "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -362,7 +390,8 @@
        "b": "False. Birds are dinosaurs. The crow at your window is one.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -370,7 +399,14 @@
        "b": "True. You can test this one yourself.",
        "img": {
         "src": "media/cards/stories-of-discovery-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.396,
+        "crop": [
+         0.0825,
+         0.435,
+         0.8475,
+         0.4717
+        ]
        }
       }
      ]

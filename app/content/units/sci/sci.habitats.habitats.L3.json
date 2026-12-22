@@ -600,133 +600,152 @@
        "f": "Frog",
        "img": {
         "src": "media/cards/habitats-g1-0-00.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Lotus",
        "img": {
         "src": "media/cards/habitats-g1-0-01.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       {
        "f": "Dragonfly",
        "img": {
         "src": "media/cards/habitats-g1-0-02.jpg",
-        "credit": "Siya ul haque, CC BY, via iNaturalist"
+        "credit": "Siya ul haque, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       {
        "f": "Water snail",
        "img": {
         "src": "media/cards/habitats-g1-0-03.jpg",
-        "credit": "Dr. Nasser Halaweh, CC BY, via iNaturalist"
+        "credit": "Dr. Nasser Halaweh, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Hornbill",
        "img": {
         "src": "media/cards/habitats-g1-0-04.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.236
        }
       },
       {
        "f": "Tailorbird",
        "img": {
         "src": "media/cards/habitats-g1-0-05.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.573
        }
       },
       {
        "f": "Owl",
        "img": {
         "src": "media/cards/habitats-g1-0-06.jpg",
-        "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
+        "credit": "white_cheeked_barbet, CC BY, via iNaturalist",
+        "ar": 1.48
        }
       },
       {
        "f": "Mushroom",
        "img": {
         "src": "media/cards/habitats-g1-0-07.jpg",
-        "credit": "Surya, CC0, via iNaturalist"
+        "credit": "Surya, CC0, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Camel",
        "img": {
         "src": "media/cards/habitats-g1-0-08.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Desert fox",
        "img": {
         "src": "media/cards/habitats-g1-0-09.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Khejri tree",
        "img": {
         "src": "media/cards/habitats-g1-0-10.jpg",
-        "credit": "Siddarth Machado, CC BY, via iNaturalist"
+        "credit": "Siddarth Machado, CC BY, via iNaturalist",
+        "ar": 0.667
        }
       },
       {
        "f": "Chinkara gazelle",
        "img": {
         "src": "media/cards/habitats-g1-0-11.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
        "f": "Olive ridley turtle",
        "img": {
         "src": "media/cards/habitats-g1-0-12.jpg",
-        "credit": "Ramnarayan K, CC BY, via iNaturalist"
+        "credit": "Ramnarayan K, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Coral",
        "img": {
         "src": "media/cards/habitats-g1-0-13.jpg",
-        "credit": "Rohan Arthur, CC BY, via iNaturalist"
+        "credit": "Rohan Arthur, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Dolphin",
        "img": {
         "src": "media/cards/habitats-g1-0-14.jpg",
-        "credit": "Omar Haroon, CC0, via iNaturalist"
+        "credit": "Omar Haroon, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Crab",
        "img": {
         "src": "media/cards/habitats-g1-0-15.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Centipede",
        "img": {
         "src": "media/cards/habitats-g1-0-16.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Earthworm",
        "img": {
         "src": "media/cards/habitats-g1-0-17.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
        "f": "Tube worm at a deep sea vent",
        "img": {
         "src": "media/cards/habitats-g1-0-18.jpg",
-        "credit": "null, CC BY 4.0, via Wikimedia Commons"
+        "credit": "null, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       "Bacteria in your tummy",

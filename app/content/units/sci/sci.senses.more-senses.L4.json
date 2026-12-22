@@ -608,7 +608,8 @@
        "b": "INNER EARS are fooled. The liquid in the canals keeps swirling, so they say you are still turning.",
        "img": {
         "src": "media/cards/more-senses-L4-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -644,7 +645,8 @@
        "b": "INNER EARS give odd messages. In free fall the ear crystals do not press down on their jelly, so they cannot say which way is down.",
        "img": {
         "src": "media/cards/more-senses-L4-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

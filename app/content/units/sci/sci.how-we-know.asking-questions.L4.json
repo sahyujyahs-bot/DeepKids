@@ -567,7 +567,14 @@
        "b": "I THINK. It may be true, but you would need to smell it or check how long it sat out. 'Gone off' is a guess made from what you saw.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.534,
+        "crop": [
+         0.335,
+         0.0917,
+         0.33,
+         0.8233
+        ]
        }
       },
       {
@@ -575,7 +582,14 @@
        "b": "I SAW. You can see where the crow is.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.865,
+        "crop": [
+         0.0,
+         0.285,
+         1.0,
+         0.715
+        ]
        }
       },
       {
@@ -583,7 +597,8 @@
        "b": "I THINK. Nobody saw what the crow wanted. The crow may be resting, or watching the street.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -603,7 +618,8 @@
        "b": "I THINK. It is a story that fits what we see. Careful tests show that the Earth is turning, and that is why the Sun seems to move.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -611,7 +627,14 @@
        "b": "I SAW. You can count them, and someone else can count too.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.358,
+        "crop": [
+         0.1938,
+         0.2217,
+         0.6075,
+         0.5967
+        ]
        }
       },
       {
@@ -619,7 +642,8 @@
        "b": "I THINK. Nobody saw the smell travel. It is a good guess, and you could test it with a deciding question.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -631,7 +655,8 @@
        "b": "I THINK. The lean is what we saw. 'Wants' is a guess about why. Plants do bend towards light, and a test with a lamp can show it.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -639,7 +664,8 @@
        "b": "I SAW. There is no reply on the screen.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -647,7 +673,8 @@
        "b": "I THINK. There are many other stories, such as a flat battery, a busy day or a missed message. You would need to ask.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -655,7 +682,14 @@
        "b": "I SAW. You counted drips and watched the clock.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.78,
+        "crop": [
+         0.0575,
+         0.0,
+         0.585,
+         1.0
+        ]
        }
       },
       {
@@ -663,7 +697,8 @@
        "b": "I THINK. It could be, but nobody has looked inside. A plumber could check.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -675,7 +710,14 @@
        "b": "I THINK. It is a story about where the drops came from. A test with coloured water could check it.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.691,
+        "crop": [
+         0.0,
+         0.2117,
+         1.0,
+         0.7883
+        ]
        }
       },
       {
@@ -683,7 +725,14 @@
        "b": "I SAW. You measured them with a ruler.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.741,
+        "crop": [
+         0.0562,
+         0.4417,
+         0.8875,
+         0.4317
+        ]
        }
       },
       {
@@ -699,7 +748,14 @@
        "b": "I THINK. The times are the evidence. 'Lazy' is a story added to them. Traffic or a different route may explain it.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.397,
+        "crop": [
+         0.0403,
+         0.0,
+         0.9597,
+         0.9156
+        ]
        }
       },
       {
@@ -707,7 +763,8 @@
        "b": "I SAW. You can look at the smudge.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -715,7 +772,8 @@
        "b": "I THINK. Wind, rain or a passing cat may also have smudged the kolam. Footprints or a small camera would settle it.",
        "img": {
         "src": "media/cards/asking-questions-L4-g1-0-23.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

@@ -1896,112 +1896,224 @@
        "f": "New York in winter, from November to March: 10 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-ny-winter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.164,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8125,
+         0.9306
+        ]
        }
       },
       {
        "f": "New York in summer, from March to November: 9 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-ny-summer.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.089,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8125,
+         0.9944
+        ]
        }
       },
       {
        "f": "London in winter: 5 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-london-winter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.158,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.9306
+        ]
        }
       },
       {
        "f": "London in summer: 4 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-london-summer.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.084,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.9944
+        ]
        }
       },
       {
        "f": "Dubai: 1 hour 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-dubai.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.8222
+        ]
        }
       },
       {
        "f": "Nairobi: 2 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-nairobi.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.8222
+        ]
        }
       },
       {
        "f": "Johannesburg: 3 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-johannesburg.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.289,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.8361
+        ]
        }
       },
       {
        "f": "Colombo: the same time as India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-colombo.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.8222
+        ]
        }
       },
       {
        "f": "Kathmandu: 15 minutes ahead of India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-kathmandu.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.368,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8438,
+         0.8222
+        ]
        }
       },
       {
        "f": "Singapore: 2 hours 30 minutes ahead of India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-singapore.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.312,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8229,
+         0.8361
+        ]
        }
       },
       {
        "f": "Tokyo: 3 hours 30 minutes ahead of India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-tokyo.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.289,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.8361
+        ]
        }
       },
       {
        "f": "Sydney in winter, from April to October: 4 hours 30 minutes ahead of India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-sydney-winter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.158,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.9306
+        ]
        }
       },
       {
        "f": "Sydney in summer, from October to April: 5 hours 30 minutes ahead of India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-sydney-summer.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.084,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.9944
+        ]
        }
       },
       {
        "f": "Los Angeles in winter: 13 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-la-winter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.224,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8542,
+         0.9306
+        ]
        }
       },
       {
        "f": "Los Angeles in summer: 12 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-la-summer.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.145,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8542,
+         0.9944
+        ]
        }
       },
       {
        "f": "Honolulu: 15 hours 30 minutes behind India",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-0-city-honolulu.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0958,
+         0.0056,
+         0.8083,
+         0.8222
+        ]
        }
       }
      ]
@@ -2014,84 +2126,168 @@
        "f": "In India it is 6:00 in the morning.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-0600.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 8:30 in the morning.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-0830.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 9:30 in the morning.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-0930.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 11:00 in the morning.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-1100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 1:30 in the afternoon.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-1330.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 3:00 in the afternoon.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-1500.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 4:00 in the afternoon.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-1600.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.0354,
+         0.0472,
+         0.9292,
+         0.8389
+        ]
        }
       },
       {
        "f": "In India it is 6:30 in the evening.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-1830.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.0771,
+         0.1028,
+         0.8396,
+         0.7833
+        ]
        }
       },
       {
        "f": "In India it is 9:00 at night.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-2100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.0771,
+         0.1028,
+         0.8396,
+         0.7833
+        ]
        }
       },
       {
        "f": "In India it is 11:30 at night.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-2330.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.0771,
+         0.1028,
+         0.8396,
+         0.7833
+        ]
        }
       },
       {
        "f": "In India it is 1:00 after midnight.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-0100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.0771,
+         0.1028,
+         0.8396,
+         0.7833
+        ]
        }
       },
       {
        "f": "In India it is 3:30 in the early morning.",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-1-time-0330.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.0771,
+         0.1028,
+         0.8396,
+         0.7833
+        ]
        }
       }
      ]
@@ -2104,35 +2300,70 @@
        "f": "Round 1: India time, city played, local time, points",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-2-score-round1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.659,
+        "crop": [
+         0.0646,
+         0.1972,
+         0.85,
+         0.6833
+        ]
        }
       },
       {
        "f": "Round 2: India time, city played, local time, points",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-2-score-round2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.659,
+        "crop": [
+         0.0646,
+         0.1972,
+         0.85,
+         0.6833
+        ]
        }
       },
       {
        "f": "Round 3: India time, city played, local time, points",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-2-score-round3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.652,
+        "crop": [
+         0.0646,
+         0.1972,
+         0.85,
+         0.6861
+        ]
        }
       },
       {
        "f": "Round 4: India time, city played, local time, points",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-2-score-round4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.659,
+        "crop": [
+         0.0646,
+         0.1972,
+         0.85,
+         0.6833
+        ]
        }
       },
       {
        "f": "Total points and number of 3-point calls",
        "img": {
         "src": "media/cards/day-and-night-L5-g1-2-score-total.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.378,
+        "crop": [
+         0.1021,
+         0.1389,
+         0.7979,
+         0.7722
+        ]
        }
       }
      ]

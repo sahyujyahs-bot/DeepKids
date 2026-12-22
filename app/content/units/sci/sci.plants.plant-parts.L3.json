@@ -679,7 +679,14 @@
        "b": "ROOT",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.709,
+        "crop": [
+         0.235,
+         0.0,
+         0.53,
+         0.9967
+        ]
        }
       },
       {
@@ -687,7 +694,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-01.jpg",
-        "credit": "Zihao Wang, CC BY, via iNaturalist"
+        "credit": "Zihao Wang, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -695,7 +703,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-02.jpg",
-        "credit": "Diogo Luiz, CC BY, via iNaturalist"
+        "credit": "Diogo Luiz, CC BY, via iNaturalist",
+        "ar": 0.462
        }
       },
       {
@@ -707,7 +716,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-g1-0-04.jpg",
-        "credit": "Diogo Luiz, CC BY, via iNaturalist"
+        "credit": "Diogo Luiz, CC BY, via iNaturalist",
+        "ar": 0.667
        }
       },
       {
@@ -723,7 +733,8 @@
        "b": "LEAF",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-07.jpg",
-        "credit": "vaazhaikumar, CC BY, via iNaturalist"
+        "credit": "vaazhaikumar, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -731,7 +742,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-08.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 0.603
        }
       },
       {
@@ -739,7 +751,8 @@
        "b": "ROOT",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-09.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -747,7 +760,14 @@
        "b": "ROOT",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.151,
+        "crop": [
+         0.0,
+         0.38,
+         1.0,
+         0.62
+        ]
        }
       },
       {
@@ -755,7 +775,8 @@
        "b": "ROOT",
        "img": {
         "src": "media/cards/plant-parts-g1-0-11.jpg",
-        "credit": "Navin Sasikumar, CC BY, via iNaturalist"
+        "credit": "Navin Sasikumar, CC BY, via iNaturalist",
+        "ar": 0.558
        }
       },
       {
@@ -763,7 +784,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-g1-0-12.jpg",
-        "credit": "Carlos Domínguez-Rodríguez, CC BY, via iNaturalist"
+        "credit": "Carlos Domínguez-Rodríguez, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -771,7 +793,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-g1-0-13.jpg",
-        "credit": "Simon Scotland, CC BY, via iNaturalist"
+        "credit": "Simon Scotland, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -779,7 +802,8 @@
        "b": "LEAF",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-14.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -787,7 +811,8 @@
        "b": "LEAF",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-15.jpg",
-        "credit": "T R Shankar Raman, CC BY, via iNaturalist"
+        "credit": "T R Shankar Raman, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       {
@@ -795,7 +820,8 @@
        "b": "LEAF",
        "img": {
         "src": "media/cards/plant-parts-g1-0-16.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -803,7 +829,14 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.374,
+        "crop": [
+         0.135,
+         0.2383,
+         0.73,
+         0.7083
+        ]
        }
       },
       {
@@ -811,7 +844,14 @@
        "b": "ROOT",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.984,
+        "crop": [
+         0.1188,
+         0.3917,
+         0.7762,
+         0.5217
+        ]
        }
       },
       {
@@ -823,7 +863,8 @@
        "b": "STEM",
        "img": {
         "src": "media/cards/plant-parts-L3-g1-0-20.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {

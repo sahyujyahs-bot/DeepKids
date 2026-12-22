@@ -673,7 +673,14 @@
        "b": "Not only us. Chimpanzees crack nuts with stones, crows bend twigs into hooks, and other humans made stone tools long before our species existed.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -681,7 +688,8 @@
        "b": "Not only us. Neanderthals kept fires, and older humans used fire before them.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -689,7 +697,8 @@
        "b": "Not only us. A Neanderthal man from Shanidar Cave lived for years with a useless arm and a damaged eye. Others must have helped him.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -697,7 +706,8 @@
        "b": "Not only us, most scientists think. Neanderthals buried at least some of their dead.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -705,7 +715,8 @@
        "b": "Only us. No other human and no other ape has a chin that sticks out. Nobody is sure what the chin is for.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -713,7 +724,14 @@
        "b": "Only us, as far as we know. Writing is only about 5,000 years old, so the other humans were gone long before.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.619,
+        "crop": [
+         0.0,
+         0.1767,
+         1.0,
+         0.8233
+        ]
        }
       },
       {
@@ -721,7 +739,8 @@
        "b": "Nobody knows. Neanderthals had the same version of a speech gene, FOXP2, as we have. But speech leaves no fossil.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -729,7 +748,8 @@
        "b": "Only us, as far as we know. The oldest known pictures of animals, in Sulawesi in Indonesia, are more than 45,000 years old and are credited to our species.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -737,7 +757,8 @@
        "b": "Argued about. Red marks in three Spanish caves were dated to before our species arrived. Some scientists doubt the dating.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -749,7 +770,8 @@
        "b": "Not only us. The ancestors of Homo floresiensis reached Flores more than 700,000 years ago. Nobody knows how they crossed.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -757,7 +779,8 @@
        "b": "Not only us. Neanderthal brains were as large as ours, and a little larger on average.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -765,7 +788,8 @@
        "b": "Only us. No other kind of human reached Australia or the Americas, as far as anyone has found.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -773,7 +797,8 @@
        "b": "Not only us. Meerkats teach their pups to handle scorpions. Teaching with words is ours alone, as far as we know.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -781,7 +806,14 @@
        "b": "Not only us. Neanderthals heated birch bark to make a sticky tar and used it to fix stone points to handles.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.932,
+        "crop": [
+         0.0,
+         0.31,
+         1.0,
+         0.69
+        ]
        }
       },
       {
@@ -789,7 +821,8 @@
        "b": "Not only us. Young chimpanzees, gorillas, bonobos and orangutans laugh when they are tickled.",
        "img": {
         "src": "media/cards/human-origins-L5-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

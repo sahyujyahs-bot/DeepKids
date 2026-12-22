@@ -726,7 +726,8 @@
        "b": "My telescope shows moons round Jupiter, the phases of Venus, mountains on the Moon and countless stars. Ptolemy's Venus is wrong.",
        "img": {
         "src": "media/cards/history-of-astronomy-L4-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

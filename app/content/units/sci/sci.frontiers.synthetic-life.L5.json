@@ -1155,7 +1155,14 @@
        "b": "Printed a genome. All 1,080,000 letters were made in a machine.",
        "img": {
         "src": "media/cards/synthetic-life-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.467,
+        "crop": [
+         0.1075,
+         0.1767,
+         0.785,
+         0.7133
+        ]
        }
       },
       {
@@ -1163,7 +1170,14 @@
        "b": "Printed a genome. The small genome was built from chemicals after genes were knocked out.",
        "img": {
         "src": "media/cards/synthetic-life-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.427,
+        "crop": [
+         0.2075,
+         0.26,
+         0.585,
+         0.5467
+        ]
        }
       },
       {
@@ -1183,7 +1197,14 @@
        "b": "Moved a gene. One gene for a glowing protein was added.",
        "img": {
         "src": "media/cards/synthetic-life-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.176,
+        "crop": [
+         0.1188,
+         0.13,
+         0.7113,
+         0.8067
+        ]
        }
       },
       {

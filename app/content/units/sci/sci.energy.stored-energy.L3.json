@@ -406,7 +406,8 @@
        "b": "Waiting. Store: HEIGHT. If it drops, the energy becomes movement.",
        "img": {
         "src": "media/cards/stored-energy-g1-0-01.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -414,7 +415,8 @@
        "b": "Moving. The stored energy of its height is now movement.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -422,7 +424,14 @@
        "b": "Waiting. Store: FOOD AND FUEL. Your body lets the energy out as you digest it.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1825,
+         0.1267,
+         0.635,
+         0.8467
+        ]
        }
       },
       {
@@ -430,7 +439,14 @@
        "b": "Waiting. Store: FOOD AND FUEL. Burning the gas lets the energy out.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.517,
+        "crop": [
+         0.3325,
+         0.0433,
+         0.335,
+         0.8633
+        ]
        }
       },
       {
@@ -438,7 +454,14 @@
        "b": "Moving. The energy is coming out as heat and light.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.326,
+        "crop": [
+         0.17,
+         0.545,
+         0.66,
+         0.3783
+        ]
        }
       },
       {
@@ -450,7 +473,14 @@
        "b": "Moving. The wound spring's energy is now movement.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.083,
+        "crop": [
+         0.0,
+         0.36,
+         1.0,
+         0.64
+        ]
        }
       },
       {
@@ -458,7 +488,14 @@
        "b": "Waiting. Store: HEIGHT. Opening a tap below lets the energy out.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.128,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.78
+        ]
        }
       },
       {
@@ -466,7 +503,14 @@
        "b": "Moving. The energy of the water's height is now movement.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.498,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.89
+        ]
        }
       },
       {
@@ -474,7 +518,8 @@
        "b": "Waiting. Store: CELL. A circuit lets the energy out.",
        "img": {
         "src": "media/cards/stored-energy-g1-0-10.jpg",
-        "credit": "Lukas A, CZE, Public domain, via Wikimedia Commons"
+        "credit": "Lukas A, CZE, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
@@ -482,7 +527,14 @@
        "b": "Moving. The cell's energy is coming out as light.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.738,
+        "crop": [
+         0.2062,
+         0.3083,
+         0.7837,
+         0.3817
+        ]
        }
       },
       {
@@ -494,7 +546,8 @@
        "b": "Moving. The energy of the height is now speed.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -502,7 +555,14 @@
        "b": "Waiting. Store: SHAPE (bent). Letting go lets the energy out.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.071,
+        "crop": [
+         0.155,
+         0.0783,
+         0.6788,
+         0.845
+        ]
        }
       },
       {
@@ -510,7 +570,14 @@
        "b": "Moving. The bow's energy is now the arrow's movement.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.723,
+        "crop": [
+         0.0562,
+         0.2933,
+         0.8238,
+         0.4033
+        ]
        }
       },
       {
@@ -518,7 +585,14 @@
        "b": "Moving. Energy is flowing from the wall into the phone's battery, filling a CELL store.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.772,
+        "crop": [
+         0.3075,
+         0.11,
+         0.515,
+         0.89
+        ]
        }
       },
       {
@@ -526,7 +600,8 @@
        "b": "Waiting. Store: SHAPE (squashed). When the child gets up, it springs back.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -534,7 +609,14 @@
        "b": "Waiting. Store: FOOD AND FUEL (oil). The oil feeds the young plant while they grow.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.588,
+        "crop": [
+         0.17,
+         0.33,
+         0.66,
+         0.34
+        ]
        }
       },
       {
@@ -542,7 +624,14 @@
        "b": "Moving. Electricity's energy is now movement.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.796,
+        "crop": [
+         0.31,
+         0.0,
+         0.545,
+         0.9133
+        ]
        }
       },
       {
@@ -550,7 +639,14 @@
        "b": "Waiting. Store: FOOD AND FUEL (wax). Lighting it lets the energy out as heat and light.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.774,
+        "crop": [
+         0.295,
+         0.2567,
+         0.41,
+         0.7067
+        ]
        }
       },
       {
@@ -558,7 +654,8 @@
        "b": "Waiting. Store: SHAPE (twisted). Letting go lets the jar roll back.",
        "img": {
         "src": "media/cards/stored-energy-L3-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

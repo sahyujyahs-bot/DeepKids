@@ -600,7 +600,8 @@
        "b": "Problem: food can be scarce for weeks, and fat all over her body would trap heat. Price: the hump is heavy to carry, and it flops when food is short.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-00.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -608,7 +609,8 @@
        "b": "Problem: sinking into loose sand. The wide pad shares her weight over more sand. Price: the pad slips on wet clay.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-01.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -616,7 +618,8 @@
        "b": "Problem: sweating wastes scarce water. A hotter body needs less sweating. Price: it works best in dry air with cool nights, where she can cool down again.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-02.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -624,7 +627,8 @@
        "b": "Problem: blowing sand in her eyes and nose. Price: with the nostrils closed she cannot breathe or smell, so she can only close them for a short time.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-03.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -632,7 +636,14 @@
        "b": "Problem: clinging to a straight trunk without falling backwards. Price: she is clumsy on the ground, and her tail feathers wear against rough bark.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-04.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.157,
+        "crop": [
+         0.0,
+         0.1486,
+         0.92,
+         0.8514
+        ]
        }
       },
       {
@@ -640,7 +651,14 @@
        "b": "Problem: opening hard wood to reach food inside. Price: hammering uses a lot of energy, so she must find plenty of insects every day.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-05.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.157,
+        "crop": [
+         0.0,
+         0.1486,
+         0.92,
+         0.8514
+        ]
        }
       },
       {
@@ -648,7 +666,14 @@
        "b": "Problem: reaching insects deep in narrow tunnels. Price: she depends on insects in wood, and goes hungry if the trees die.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-06.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.157,
+        "crop": [
+         0.0,
+         0.1486,
+         0.92,
+         0.8514
+        ]
        }
       },
       {
@@ -656,7 +681,14 @@
        "b": "Problem: a dry, safe place for the eggs. Price: she needs big, old or dead trees, so she cannot live where there are none.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-07.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.157,
+        "crop": [
+         0.0,
+         0.1486,
+         0.92,
+         0.8514
+        ]
        }
       },
       {
@@ -664,7 +696,8 @@
        "b": "Problem: hiding in cracks and gaps. Price: she has no armour and no stiff levers, so she cannot run or swim far.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -672,7 +705,8 @@
        "b": "Problem: escaping a hunter very fast. Price: jet swimming tires her quickly, because the heart that feeds her body slows down.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -680,7 +714,8 @@
        "b": "Problem: carrying oxygen in cold sea water. Price: blue blood carries less oxygen than red blood in warm water, so she tires easily.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -688,7 +723,8 @@
        "b": "Problem: finding food in dark cracks by touch. Price: so many arms need a huge number of nerve cells, and nerves cost a lot of food energy.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -696,7 +732,8 @@
        "b": "Problem: reaching leaves high up in trees. Price: she needs a very strong heart to push blood up to her head, and it is hard for her to drink.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-12.jpg",
-        "credit": "martin ingemansson, CC BY, via iNaturalist"
+        "credit": "martin ingemansson, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -704,7 +741,8 @@
        "b": "Problem: walking up walls and across the ceiling. Price: dust and water on the hairs make her sticky grip weaker.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-13.jpg",
-        "credit": "Barbara Terhal, CC0, via iNaturalist"
+        "credit": "Barbara Terhal, CC0, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -712,7 +750,8 @@
        "b": "Problem: cooling down in the heat, because blood in thin ears loses heat to the air. Price: thin ears tear easily.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-14.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.501
        }
       },
       {
@@ -720,7 +759,8 @@
        "b": "Problem: digesting tough grass, with help from microbes. Price: it is slow, and she must spend hours chewing her cud.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-15.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -728,7 +768,8 @@
        "b": "Problem: slipping into burrows, cracks and grass. Price: she cannot carry anything, and she must swallow her food whole.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-16.jpg",
-        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -736,7 +777,8 @@
        "b": "Problem: catching insects in the air at night. Price: she walks very badly on the ground.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-17.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -744,7 +786,8 @@
        "b": "Problem: spearing fish under the water. Price: she needs clear water to see the fish, and goes hungry in muddy water.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-18.jpg",
-        "credit": "egorbirder, CC BY, via iNaturalist"
+        "credit": "egorbirder, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -752,7 +795,14 @@
        "b": "Problem: finding food in a city where it changes every day. Price: she is not the best at any one food. A sunbird sips nectar better, and an eagle tears meat better.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-19.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 2.185,
+        "crop": [
+         0.0188,
+         0.1578,
+         0.975,
+         0.633
+        ]
        }
       },
       {
@@ -760,7 +810,8 @@
        "b": "Problem: sipping nectar from deep flowers. Price: she depends on flowers with the right shape, and has trouble when there are none.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-20.jpg",
-        "credit": "Shiva Shenoy, CC BY, via iNaturalist"
+        "credit": "Shiva Shenoy, CC BY, via iNaturalist",
+        "ar": 1.778
        }
       },
       {
@@ -768,7 +819,8 @@
        "b": "Problem: freeing the hands to carry and to make tools. Price: many people get backache and sore hips.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -776,7 +828,14 @@
        "b": "Problem: learning, planning and making things. Price: the brain is only about 2 percent of the body's weight, but it uses about 20 percent of the body's energy.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.397,
+        "crop": [
+         0.1713,
+         0.1267,
+         0.6862,
+         0.655
+        ]
        }
       },
       {
@@ -784,7 +843,8 @@
        "b": "Problem: attracting a peahen. Price: the tail is heavy and easy for hunters to see, so it makes flying and hiding harder.",
        "img": {
         "src": "media/cards/animal-bodies-L4-g1-0-23.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.399
        }
       }
      ]

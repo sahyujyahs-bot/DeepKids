@@ -167,10 +167,10 @@ function uwPicksFresh(day, first) {
   return out;
 }
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
-function uwUnit({ id, why }, i) {
+function uwUnit({ id, why }) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
 }
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
@@ -424,7 +424,7 @@ function uwWidgets(picks, day = dayNo) {
     ...(now ? dayJokes(1) : []).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
     uwGame(picks, day),
     uwPrepCard(day - dayNo),
-    ...picks.map((p, i) => uwUnit(p, i)),
+    ...picks.map(uwUnit),
     uwMake(day),
     uwLens(day),
     uwWhy(day),

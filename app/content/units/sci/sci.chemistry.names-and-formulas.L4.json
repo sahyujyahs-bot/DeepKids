@@ -2158,7 +2158,14 @@
        "b": "Water. 2 hydrogen atoms and 1 oxygen atom. 3 atoms in each molecule.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.488,
+        "crop": [
+         0.275,
+         0.3133,
+         0.45,
+         0.4033
+        ]
        }
       },
       {
@@ -2166,7 +2173,14 @@
        "b": "Carbon dioxide. 1 carbon atom and 2 oxygen atoms. You breathe it out.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.5,
+        "crop": [
+         0.185,
+         0.38,
+         0.63,
+         0.24
+        ]
        }
       },
       {
@@ -2174,7 +2188,14 @@
        "b": "Sodium chloride, which is table salt. 1 sodium for every 1 chlorine.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.402,
+        "crop": [
+         0.0,
+         0.0972,
+         0.9501,
+         0.9028
+        ]
        }
       },
       {
@@ -2182,7 +2203,14 @@
        "b": "Oxygen gas. 2 oxygen atoms. About one fifth of the air.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.389,
+        "crop": [
+         0.285,
+         0.38,
+         0.43,
+         0.24
+        ]
        }
       },
       {
@@ -2190,7 +2218,14 @@
        "b": "Nitrogen gas. 2 nitrogen atoms. About four fifths of the air.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.471,
+        "crop": [
+         0.29,
+         0.3867,
+         0.42,
+         0.2267
+        ]
        }
       },
       {
@@ -2198,7 +2233,14 @@
        "b": "Hydrogen gas. 2 hydrogen atoms. The lightest gas of all.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.4,
+        "crop": [
+         0.35,
+         0.4167,
+         0.3,
+         0.1667
+        ]
        }
       },
       {
@@ -2206,7 +2248,14 @@
        "b": "Carbon monoxide. 1 carbon atom and 1 oxygen atom. A poisonous gas.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.444,
+        "crop": [
+         0.2875,
+         0.38,
+         0.44,
+         0.24
+        ]
        }
       },
       {
@@ -2214,7 +2263,14 @@
        "b": "Hydrogen peroxide. 2 hydrogen atoms and 2 oxygen atoms. It bleaches hair.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.733,
+        "crop": [
+         0.175,
+         0.25,
+         0.65,
+         0.5
+        ]
        }
       },
       {
@@ -2222,7 +2278,14 @@
        "b": "Ozone. 3 oxygen atoms. It blocks harmful rays high above the Earth.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.37,
+        "crop": [
+         0.2225,
+         0.2467,
+         0.555,
+         0.54
+        ]
        }
       },
       {
@@ -2230,7 +2293,14 @@
        "b": "Methane. 1 carbon atom and 4 hydrogen atoms. The main gas in CNG.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.914,
+        "crop": [
+         0.2488,
+         0.1333,
+         0.5025,
+         0.7333
+        ]
        }
       },
       {
@@ -2238,7 +2308,14 @@
        "b": "Ammonia. 1 nitrogen atom and 3 hydrogen atoms. A gas with a sharp smell.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.226,
+        "crop": [
+         0.2488,
+         0.3033,
+         0.5025,
+         0.5467
+        ]
        }
       },
       {
@@ -2250,7 +2327,14 @@
        "b": "Table sugar. 12 carbon, 22 hydrogen and 11 oxygen atoms. 45 atoms in each molecule.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.932,
+        "crop": [
+         0.0173,
+         0.2967,
+         0.9827,
+         0.6777
+        ]
        }
       },
       {
@@ -2258,7 +2342,14 @@
        "b": "Sodium hydrogen carbonate, which is baking soda. 1 sodium, 1 hydrogen and 1 carbon for every 3 oxygen.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.0154,
+         0.1739,
+         0.9846,
+         0.8235
+        ]
        }
       },
       {
@@ -2266,7 +2357,14 @@
        "b": "Sodium carbonate, which is washing soda. 2 sodium and 1 carbon for every 3 oxygen.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.572,
+        "crop": [
+         0.0,
+         0.156,
+         0.9597,
+         0.8133
+        ]
        }
       },
       {
@@ -2274,7 +2372,14 @@
        "b": "Calcium carbonate. 1 calcium and 1 carbon for every 3 oxygen. Chalk, marble and eggshell.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.907,
+        "crop": [
+         0.0,
+         0.2583,
+         0.9846,
+         0.688
+        ]
        }
       },
       {
@@ -2282,7 +2387,14 @@
        "b": "Silicon dioxide, which is quartz. 1 silicon for every 2 oxygen. Most sand is quartz.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.66,
+        "crop": [
+         0.0154,
+         0.2097,
+         0.9846,
+         0.7903
+        ]
        }
       },
       {
@@ -2290,7 +2402,14 @@
        "b": "Propane. 3 carbon atoms and 8 hydrogen atoms. One of the gases in an LPG cylinder.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.944,
+        "crop": [
+         0.0625,
+         0.2,
+         0.875,
+         0.6
+        ]
        }
       },
       {
@@ -2298,7 +2417,14 @@
        "b": "Potassium chloride. 1 potassium for every 1 chlorine. It is in ORS packets.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.66,
+        "crop": [
+         0.0154,
+         0.087,
+         0.9846,
+         0.7903
+        ]
        }
       },
       {
@@ -2306,7 +2432,14 @@
        "b": "Gold. Only gold atoms, packed together. A metal is written with its symbol alone.",
        "img": {
         "src": "media/cards/names-and-formulas-L4-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.548,
+        "crop": [
+         0.0,
+         0.4767,
+         1.0,
+         0.5233
+        ]
        }
       }
      ]

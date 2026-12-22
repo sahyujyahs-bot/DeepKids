@@ -590,7 +590,8 @@
        "f": "Square 8: a row of mango trees",
        "img": {
         "src": "media/cards/static-and-charge-g2-0-07.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Square 9: STORM: a dark cloud overhead",

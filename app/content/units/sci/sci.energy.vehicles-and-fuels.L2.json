@@ -2416,7 +2416,8 @@
        "f": "Cycle family: sunlight falling on the rice and lentil plants that made the food",
        "img": {
         "src": "media/cards/vehicles-and-fuels-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       "Bullock cart family: the bullock cart rolling along a village road",

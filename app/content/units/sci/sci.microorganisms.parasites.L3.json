@@ -571,7 +571,8 @@
        "b": "PARASITE. The louse lives in the child's hair and drinks blood.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -583,7 +584,14 @@
        "b": "PARASITE. The flea lives in the cat's fur and drinks blood.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.385,
+        "crop": [
+         0.0512,
+         0.06,
+         0.9488,
+         0.9133
+        ]
        }
       },
       {
@@ -591,7 +599,14 @@
        "b": "NOT A PARASITE. The bee drinks nectar and carries pollen, so both gain.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.941,
+        "crop": [
+         0.1988,
+         0.09,
+         0.6338,
+         0.8983
+        ]
        }
       },
       {
@@ -599,7 +614,14 @@
        "b": "PARASITE. The tick holds on to the cow's skin and drinks blood.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.253,
+        "crop": [
+         0.0875,
+         0.0767,
+         0.835,
+         0.8883
+        ]
        }
       },
       {
@@ -607,7 +629,14 @@
        "b": "PREDATOR. The tiger kills and eats the deer.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.583,
+        "crop": [
+         0.0188,
+         0.2083,
+         0.9025,
+         0.76
+        ]
        }
       },
       {
@@ -615,7 +644,8 @@
        "b": "PARASITE. The roundworm lives in the person's gut and takes food from them.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -623,7 +653,14 @@
        "b": "NOT A PARASITE. Milk is not a living being, so it is not a host.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.316,
+        "crop": [
+         0.1075,
+         0.1279,
+         0.8464,
+         0.8568
+        ]
        }
       },
       {
@@ -631,7 +668,14 @@
        "b": "PARASITE. The hookworm lives in the person's gut and drinks blood.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.517,
+        "crop": [
+         0.0,
+         0.0767,
+         0.9578,
+         0.8414
+        ]
        }
       },
       {
@@ -639,7 +683,14 @@
        "b": "PARASITE. Dodder pushes suckers into the plant's stem and takes food from the stem.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.726,
+        "crop": [
+         0.2312,
+         0.0133,
+         0.5375,
+         0.9867
+        ]
        }
       },
       {
@@ -651,7 +702,8 @@
        "b": "PARASITE (a tricky one). She does not live on the person, but she feeds from them and leaves, so many scientists call her a parasite.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -659,7 +711,14 @@
        "b": "NOT A PARASITE. The egret eats insects the buffalo stirs up and takes no food from the buffalo.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.091,
+        "crop": [
+         0.0588,
+         0.0517,
+         0.7762,
+         0.9483
+        ]
        }
       },
       {
@@ -667,7 +726,8 @@
        "b": "PARASITE. The malaria parasite lives in the person's liver and blood.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -679,7 +739,14 @@
        "b": "PREDATOR. The cat kills and eats the mouse.",
        "img": {
         "src": "media/cards/parasites-L3-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.689,
+        "crop": [
+         0.1125,
+         0.28,
+         0.8675,
+         0.685
+        ]
        }
       }
      ]

@@ -299,7 +299,14 @@
        "b": "I can see it and feel it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.669,
+        "crop": [
+         0.14,
+         0.295,
+         0.705,
+         0.5633
+        ]
        }
       },
       {
@@ -307,7 +314,14 @@
        "b": "I can see it and feel it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.03,
+        "crop": [
+         0.1988,
+         0.1567,
+         0.6025,
+         0.78
+        ]
        }
       },
       {
@@ -315,7 +329,14 @@
        "b": "I can see it and feel it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.578,
+        "crop": [
+         0.1013,
+         0.2267,
+         0.795,
+         0.6717
+        ]
        }
       },
       {
@@ -323,7 +344,14 @@
        "b": "I can see it and feel it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.219,
+        "crop": [
+         0.07,
+         0.4183,
+         0.86,
+         0.5167
+        ]
        }
       },
       {
@@ -331,7 +359,14 @@
        "b": "I can feel it, but I can't see it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.412,
+        "crop": [
+         0.0462,
+         0.0,
+         0.9088,
+         0.8583
+        ]
        }
       },
       {
@@ -339,7 +374,14 @@
        "b": "I can feel it, but I can't see it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.715,
+        "crop": [
+         0.0275,
+         0.1833,
+         0.8725,
+         0.6783
+        ]
        }
       },
       {
@@ -347,7 +389,8 @@
        "b": "I can feel it, but I can't see it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -355,7 +398,8 @@
        "b": "I can feel it, but I can't see it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -363,7 +407,14 @@
        "b": "I can see it, but I can't touch it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.822,
+        "crop": [
+         0.0,
+         0.2683,
+         1.0,
+         0.7317
+        ]
        }
       },
       {
@@ -371,7 +422,8 @@
        "b": "I can see it, but I can't touch it.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -379,7 +431,8 @@
        "b": "I can see it, but I can't touch it. It is too far away.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-10.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -387,7 +440,8 @@
        "b": "I can see it, but I can't touch it. It is very, very far away.",
        "img": {
         "src": "media/cards/air-around-us-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

@@ -494,7 +494,8 @@
        "b": "The humpback whale.",
        "img": {
         "src": "media/cards/migration-L3-g1-1-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -657,7 +658,14 @@
        "b": "GO. She flies all the way to Antarctica, where summer is beginning.",
        "img": {
         "src": "media/cards/migration-g2-0-00.jpg",
-        "credit": "tcantrell52, CC BY, via iNaturalist"
+        "credit": "tcantrell52, CC BY, via iNaturalist",
+        "ar": 1.378,
+        "crop": [
+         0.0378,
+         0.29,
+         0.9567,
+         0.6944
+        ]
        }
       },
       {
@@ -665,7 +673,8 @@
        "b": "STAY. Food is there all year, so there is no need for a long journey.",
        "img": {
         "src": "media/cards/migration-g2-0-01.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -673,7 +682,8 @@
        "b": "GO. She swims thousands of kilometres to warm seas, where the calf is born.",
        "img": {
         "src": "media/cards/migration-g2-0-02.jpg",
-        "credit": "Lawrence Hylton, CC BY, via iNaturalist"
+        "credit": "Lawrence Hylton, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -681,7 +691,8 @@
        "b": "STAY. These humpbacks stay in the Arabian Sea all year, unlike most humpbacks.",
        "img": {
         "src": "media/cards/migration-g2-0-03.jpg",
-        "credit": "Charlotte Kirchner, CC BY, via iNaturalist"
+        "credit": "Charlotte Kirchner, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -689,7 +700,8 @@
        "b": "GO. She flies over the Himalayas to spend the winter in India.",
        "img": {
         "src": "media/cards/migration-g2-0-04.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -697,7 +709,8 @@
        "b": "GO. She flies south alone, in the direction she was born with.",
        "img": {
         "src": "media/cards/migration-g2-0-05.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.206
        }
       },
       {
@@ -705,7 +718,8 @@
        "b": "GO. This autumn generation flies all the way to the mountains of Mexico.",
        "img": {
         "src": "media/cards/migration-g2-0-06.jpg",
-        "credit": "Shirley Zundell, CC BY, via iNaturalist"
+        "credit": "Shirley Zundell, CC BY, via iNaturalist",
+        "ar": 1.433
        }
       },
       {
@@ -713,7 +727,8 @@
        "b": "STAY. House sparrows stay near the same homes all year.",
        "img": {
         "src": "media/cards/migration-g2-0-07.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.801
        }
       },
       {
@@ -721,7 +736,8 @@
        "b": "GO. Many hilsa swim up rivers like the Hooghly to lay their eggs.",
        "img": {
         "src": "media/cards/migration-g2-0-08.jpg",
-        "credit": "Sabarni Sarker, CC BY, via iNaturalist"
+        "credit": "Sabarni Sarker, CC BY, via iNaturalist",
+        "ar": 1.625
        }
       },
       {
@@ -729,7 +745,8 @@
        "b": "GO. Huge numbers of olive ridleys come to beaches like Rushikulya and Gahirmatha in Odisha to lay their eggs.",
        "img": {
         "src": "media/cards/migration-g2-0-09.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -741,7 +758,8 @@
        "b": "STAY. She lives near the same wall and bushes all her life.",
        "img": {
         "src": "media/cards/migration-g2-0-11.jpg",
-        "credit": "OnePlanet, CC BY, via iNaturalist"
+        "credit": "OnePlanet, CC BY, via iNaturalist",
+        "ar": 1.071
        }
       }
      ]

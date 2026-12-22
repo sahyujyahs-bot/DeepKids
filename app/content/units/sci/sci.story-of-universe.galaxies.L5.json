@@ -1381,224 +1381,448 @@
        "f": "A cold stream runs in along a filament. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0062,
+         0.1333,
+         0.85,
+         0.7694
+        ]
        }
       },
       {
        "f": "A cold stream runs in along a filament. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0062,
+         0.1333,
+         0.85,
+         0.7694
+        ]
        }
       },
       {
        "f": "A cold stream runs in along a filament. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0062,
+         0.1333,
+         0.85,
+         0.7694
+        ]
        }
       },
       {
        "f": "A cold stream runs in along a filament. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0062,
+         0.1333,
+         0.85,
+         0.7694
+        ]
        }
       },
       {
        "f": "A cold stream runs in along a filament. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0062,
+         0.1333,
+         0.85,
+         0.7694
+        ]
        }
       },
       {
        "f": "A cold stream runs in along a filament. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0062,
+         0.1333,
+         0.85,
+         0.7694
+        ]
        }
       },
       {
        "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-small.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.405,
+        "crop": [
+         0.0875,
+         0.1889,
+         0.7521,
+         0.7139
+        ]
        }
       },
       {
        "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-small.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.405,
+        "crop": [
+         0.0875,
+         0.1889,
+         0.7521,
+         0.7139
+        ]
        }
       },
       {
        "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-small.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.405,
+        "crop": [
+         0.0875,
+         0.1889,
+         0.7521,
+         0.7139
+        ]
        }
       },
       {
        "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-small.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.405,
+        "crop": [
+         0.0875,
+         0.1889,
+         0.7521,
+         0.7139
+        ]
        }
       },
       {
        "f": "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-merger.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.216,
+        "crop": [
+         0.0604,
+         0.0833,
+         0.775,
+         0.85
+        ]
        }
       },
       {
        "f": "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-merger.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.216,
+        "crop": [
+         0.0604,
+         0.0833,
+         0.775,
+         0.85
+        ]
        }
       },
       {
        "f": "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-merger.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.216,
+        "crop": [
+         0.0604,
+         0.0833,
+         0.775,
+         0.85
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A quiet year. Gain 1 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0688,
+         0.0778,
+         0.8333,
+         0.8472
+        ]
        }
       },
       {
        "f": "A dark cloud cools. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-dark.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.0646,
+         0.0861,
+         0.7854,
+         0.8472
+        ]
        }
       },
       {
        "f": "A dark cloud cools. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-dark.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.0646,
+         0.0861,
+         0.7854,
+         0.8472
+        ]
        }
       },
       {
        "f": "A dark cloud cools. Gain 2 gas.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-dark.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.0646,
+         0.0861,
+         0.7854,
+         0.8472
+        ]
        }
       },
       {
        "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.151,
+        "crop": [
+         0.15,
+         0.0444,
+         0.825,
+         0.9556
+        ]
        }
       },
       {
        "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.151,
+        "crop": [
+         0.15,
+         0.0444,
+         0.825,
+         0.9556
+        ]
        }
       },
       {
        "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.151,
+        "crop": [
+         0.15,
+         0.0444,
+         0.825,
+         0.9556
+        ]
        }
       },
       {
        "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.151,
+        "crop": [
+         0.15,
+         0.0444,
+         0.825,
+         0.9556
+        ]
        }
       },
       {
        "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.151,
+        "crop": [
+         0.15,
+         0.0444,
+         0.825,
+         0.9556
+        ]
        }
       },
       {
        "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.1667,
+         1.0,
+         0.825
+        ]
        }
       },
       {
        "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.1667,
+         1.0,
+         0.825
+        ]
        }
       },
       {
        "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.1667,
+         1.0,
+         0.825
+        ]
        }
       },
       {
        "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.1667,
+         1.0,
+         0.825
+        ]
        }
       }
      ]
@@ -1611,14 +1835,28 @@
        "f": "Left half: Gas. Put gas beans here.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-1-gasbeans.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.047,
+        "crop": [
+         0.1375,
+         0.0583,
+         0.6938,
+         0.8833
+        ]
        }
       },
       {
        "f": "Right half: Stars. Gas that becomes a star goes here and stays for good.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-1-starhalf.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1688,
+         0.0583,
+         0.6625,
+         0.8833
+        ]
        }
       }
      ]
@@ -1631,7 +1869,14 @@
        "f": "Player name. Stars made. Plus 2 if you made a star in round 7 or round 8. Total.",
        "img": {
         "src": "media/cards/L5-galaxies-g1-2-score.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.383,
+        "crop": [
+         0.0938,
+         0.1083,
+         0.8125,
+         0.7833
+        ]
        }
       }
      ]

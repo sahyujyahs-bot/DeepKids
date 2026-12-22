@@ -559,7 +559,8 @@
        "b": "TRUE. Crows scolded a researcher's mask for years, even crows that were never caught.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -567,7 +568,8 @@
        "b": "TALL TALE. Goldfish learn to swim to a sound or a light for food, and remember it for weeks or months.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-01.jpg",
-        "credit": "Mohammad Amin Ghaffari, CC BY, via iNaturalist"
+        "credit": "Mohammad Amin Ghaffari, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -575,7 +577,8 @@
        "b": "TRUE. Bumblebees rolled wooden balls again and again, with no food as a prize.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-02.jpg",
-        "credit": "Lauren McLaurin, CC BY, via iNaturalist"
+        "credit": "Lauren McLaurin, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -583,7 +586,8 @@
        "b": "TALL TALE. Chimpanzees and crows make tools too.",
        "img": {
         "src": "media/cards/animal-minds-L3-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -591,7 +595,8 @@
        "b": "TRUE. Dogs in Vienna learned to tell happy and angry faces, even of strangers.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-04.jpg",
-        "credit": "M. B., CC0, via iNaturalist"
+        "credit": "M. B., CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -599,7 +604,8 @@
        "b": "TALL TALE. Elephants have very good memories, but no animal remembers everything.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-05.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -607,7 +613,8 @@
        "b": "TRUE. The chirp is so high that people hear it only with a special microphone.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-06.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.36
        }
       },
       {
@@ -615,7 +622,8 @@
        "b": "TRUE. Betty, a New Caledonian crow, did this in 2002.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-07.jpg",
-        "credit": "Donald Davesne, CC BY, via iNaturalist"
+        "credit": "Donald Davesne, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -623,7 +631,8 @@
        "b": "TRUE. Jane Goodall saw this in 1960.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-08.jpg",
-        "credit": "Wairambar Rainforest, CC BY, via iNaturalist"
+        "credit": "Wairambar Rainforest, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -631,7 +640,8 @@
        "b": "TRUE. They could even sort new paintings they had never seen.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-09.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.071
        }
       },
       {
@@ -639,7 +649,8 @@
        "b": "TALL TALE. Hans could not do sums. He read tiny changes in the faces of the people asking.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-10.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -647,7 +658,8 @@
        "b": "TALL TALE. Crows have small brains packed with neurons, and they make tools.",
        "img": {
         "src": "media/cards/animal-minds-L3-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -655,7 +667,8 @@
        "b": "TRUE. About two thirds of an octopus's neurons are in their arms.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-12.jpg",
-        "credit": "Justin Philbois, CC0, via iNaturalist"
+        "credit": "Justin Philbois, CC0, via iNaturalist",
+        "ar": 1.51
        }
       },
       {
@@ -667,7 +680,8 @@
        "b": "TRUE. Young crows learned to scold a 'dangerous' mask from older crows.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-14.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -675,7 +689,8 @@
        "b": "TALL TALE. In a test, dogs looked most 'guilty' when they were scolded, even if they had done nothing wrong.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-15.jpg",
-        "credit": "M. B., CC0, via iNaturalist"
+        "credit": "M. B., CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -683,7 +698,8 @@
        "b": "TRUE. Scrub jays in a test remembered all three.",
        "img": {
         "src": "media/cards/animal-minds-g1-0-16.jpg",
-        "credit": "Ben, CC0, via iNaturalist"
+        "credit": "Ben, CC0, via iNaturalist",
+        "ar": 1.0
        }
       },
       {

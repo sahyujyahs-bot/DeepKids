@@ -1293,21 +1293,42 @@
        "f": "Lines 1 to 13, each with room for a pattern such as S S L S.",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-0-score-lines.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.301,
+        "crop": [
+         0.0854,
+         0.0861,
+         0.8292,
+         0.85
+        ]
        }
       },
       {
        "f": "A column for the player's name.",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-0-score-names.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.599,
+        "crop": [
+         0.1062,
+         0.0861,
+         0.7896,
+         0.6583
+        ]
        }
       },
       {
        "f": "A row at the bottom for each player's total.",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-0-score-totals.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.238,
+        "crop": [
+         0.1271,
+         0.0389,
+         0.6833,
+         0.7361
+        ]
        }
       }
      ]
@@ -1320,91 +1341,182 @@
        "f": "S S S S S S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-ssssss.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "S S S S L",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-ssssl.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "S S S L S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-sssls.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "S S L S S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-sslss.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.039,
+        "crop": [
+         0.0917,
+         0.3639,
+         0.8167,
+         0.3583
+        ]
        }
       },
       {
        "f": "S S L L",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-ssll.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.039,
+        "crop": [
+         0.0917,
+         0.3639,
+         0.8167,
+         0.3583
+        ]
        }
       },
       {
        "f": "S L S S S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-slsss.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "S L S L",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-slsl.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "S L L S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-slls.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.039,
+        "crop": [
+         0.0917,
+         0.3639,
+         0.8167,
+         0.3583
+        ]
        }
       },
       {
        "f": "L S S S S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-lssss.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "L S S L",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-lssl.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "L S L S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-lsls.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.015,
+        "crop": [
+         0.0917,
+         0.3611,
+         0.8167,
+         0.3611
+        ]
        }
       },
       {
        "f": "L L S S",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-llss.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.039,
+        "crop": [
+         0.0917,
+         0.3639,
+         0.8167,
+         0.3583
+        ]
        }
       },
       {
        "f": "L L L",
        "img": {
         "src": "media/cards/counting-ways-L5-g1-1-pat-lll.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.039,
+        "crop": [
+         0.0917,
+         0.3639,
+         0.8167,
+         0.3583
+        ]
        }
       }
      ]

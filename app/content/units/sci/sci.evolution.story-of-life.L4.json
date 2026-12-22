@@ -1380,7 +1380,8 @@
        "b": "Roughly 450 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1396,7 +1397,14 @@
        "b": "At least roughly 160 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.342,
+        "crop": [
+         0.1075,
+         0.11,
+         0.785,
+         0.78
+        ]
        }
       },
       {
@@ -1416,7 +1424,14 @@
        "b": "About 42 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.162,
+        "crop": [
+         0.0,
+         0.3833,
+         1.0,
+         0.6167
+        ]
        }
       },
       {
@@ -1428,7 +1443,14 @@
        "b": "About 36 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.59,
+        "crop": [
+         0.0,
+         0.1617,
+         1.0,
+         0.8383
+        ]
        }
       },
       {
@@ -1436,7 +1458,8 @@
        "b": "About 25 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1444,7 +1467,8 @@
        "b": "About 23 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1452,7 +1476,8 @@
        "b": "About 13 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1460,7 +1485,8 @@
        "b": "About 6.6 crore years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1476,7 +1502,8 @@
        "b": "About 3 lakh years ago, which is 0.03 crore years.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1484,7 +1511,14 @@
        "b": "About 5,000 years ago.",
        "img": {
         "src": "media/cards/story-of-life-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.521,
+        "crop": [
+         0.17,
+         0.16,
+         0.825,
+         0.7233
+        ]
        }
       }
      ]

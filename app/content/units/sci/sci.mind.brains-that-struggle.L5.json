@@ -1368,7 +1368,14 @@
        "b": "Alzheimer's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.855,
+        "crop": [
+         0.1062,
+         0.2528,
+         0.7458,
+         0.5361
+        ]
        }
       },
       {
@@ -1376,7 +1383,14 @@
        "b": "Alzheimer's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.882,
+        "crop": [
+         0.2208,
+         0.1139,
+         0.5583,
+         0.8444
+        ]
        }
       },
       {
@@ -1384,7 +1398,14 @@
        "b": "Alzheimer's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.914,
+        "crop": [
+         0.0625,
+         0.1972,
+         0.8812,
+         0.6139
+        ]
        }
       },
       {
@@ -1392,7 +1413,14 @@
        "b": "Alzheimer's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.538,
+        "crop": [
+         0.1042,
+         0.1389,
+         0.8333,
+         0.7222
+        ]
        }
       },
       {
@@ -1400,7 +1428,14 @@
        "b": "Parkinson's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.243,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7458,
+         0.8
+        ]
        }
       },
       {
@@ -1408,7 +1443,14 @@
        "b": "Parkinson's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.223,
+        "crop": [
+         0.1667,
+         0.125,
+         0.6854,
+         0.7472
+        ]
        }
       },
       {
@@ -1416,7 +1458,14 @@
        "b": "Parkinson's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.494,
+        "crop": [
+         0.075,
+         0.3583,
+         0.8104,
+         0.4333
+        ]
        }
       },
       {
@@ -1424,7 +1473,14 @@
        "b": "Parkinson's disease",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.786,
+        "crop": [
+         0.0229,
+         0.2222,
+         0.7479,
+         0.5583
+        ]
        }
       },
       {
@@ -1432,7 +1488,14 @@
        "b": "Depression",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.0229,
+         0.0472,
+         0.9333,
+         0.9528
+        ]
        }
       },
       {
@@ -1440,7 +1503,14 @@
        "b": "Depression",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.634,
+        "crop": [
+         0.0438,
+         0.1417,
+         0.9125,
+         0.7444
+        ]
        }
       },
       {
@@ -1448,7 +1518,14 @@
        "b": "Depression",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.052,
+        "crop": [
+         0.0729,
+         0.2444,
+         0.8979,
+         0.5833
+        ]
        }
       },
       {
@@ -1456,7 +1533,14 @@
        "b": "Depression",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.29,
+        "crop": [
+         0.1271,
+         0.1306,
+         0.7042,
+         0.7278
+        ]
        }
       },
       {
@@ -1464,7 +1548,14 @@
        "b": "Built differently",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.422,
+        "crop": [
+         0.0438,
+         0.0861,
+         0.8562,
+         0.8028
+        ]
        }
       },
       {
@@ -1472,7 +1563,14 @@
        "b": "Built differently",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.401,
+        "crop": [
+         0.0417,
+         0.125,
+         0.8729,
+         0.8306
+        ]
        }
       },
       {
@@ -1480,7 +1578,14 @@
        "b": "Built differently",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.7,
+        "crop": [
+         0.0438,
+         0.1139,
+         0.9562,
+         0.75
+        ]
        }
       },
       {
@@ -1488,7 +1593,14 @@
        "b": "Built differently",
        "img": {
         "src": "media/cards/L5-brains-that-struggle-g1-0-b15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.439,
+        "crop": [
+         0.1583,
+         0.2111,
+         0.6833,
+         0.6333
+        ]
        }
       }
      ]

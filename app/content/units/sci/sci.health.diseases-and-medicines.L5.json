@@ -857,7 +857,8 @@
        "b": "TALE. Age is not evidence. Bloodletting was used for 2,000 years and did harm.",
        "img": {
         "src": "media/cards/diseases-and-medicines-L5-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -897,7 +898,14 @@
        "b": "HINT. Mice are not people. Many medicines that work in mice fail in humans.",
        "img": {
         "src": "media/cards/diseases-and-medicines-L5-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.623,
+        "crop": [
+         0.0,
+         0.179,
+         1.0,
+         0.821
+        ]
        }
       },
       {

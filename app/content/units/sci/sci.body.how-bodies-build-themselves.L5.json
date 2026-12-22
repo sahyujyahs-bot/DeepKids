@@ -700,7 +700,14 @@
        "b": "1. REGROWS. A full leg grows back, with bones, muscles, nerves and toes.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -712,7 +719,14 @@
        "b": "3. SCAR. The wound closes with a scar, and no new hand grows.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.26,
+        "crop": [
+         0.1152,
+         0.0,
+         0.8848,
+         0.9361
+        ]
        }
       },
       {
@@ -724,7 +738,14 @@
        "b": "1. REGROWS. A stag grows a full new pair of antlers, made of bone, every year.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.59,
+        "crop": [
+         0.0,
+         0.1617,
+         1.0,
+         0.8383
+        ]
        }
       },
       {
@@ -732,7 +753,8 @@
        "b": "1. REGROWS. A new arm grows from the stump over some months.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -744,7 +766,8 @@
        "b": "2. HALF REGROWS. The part that is left grows back to the full weight in weeks, but not to the old shape.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -752,7 +775,14 @@
        "b": "1. REGROWS. The fin grows back with its bony rays, usually within a few weeks.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -764,7 +794,14 @@
        "b": "1. REGROWS. Sharks grow new teeth all their lives, row behind row.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.803,
+        "crop": [
+         0.2862,
+         0.195,
+         0.4275,
+         0.71
+        ]
        }
       },
       {
@@ -772,7 +809,8 @@
        "b": "1. REGROWS. A new claw appears at the next moults, small at first.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -792,7 +830,14 @@
        "b": "1. REGROWS. In about two months the missing heart muscle is replaced.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -804,7 +849,14 @@
        "b": "3. SCAR. Grown frogs do not regrow legs. In the clawed frog, only a plain spike of cartilage grows.",
        "img": {
         "src": "media/cards/how-bodies-build-themselves-L5-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.942,
+        "crop": [
+         0.0,
+         0.3133,
+         1.0,
+         0.6867
+        ]
        }
       }
      ]

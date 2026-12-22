@@ -865,7 +865,8 @@
        "b": "DAY. When we can see the Sun, it is day where we are.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-00.jpg",
-        "credit": "NASA/JPL-Caltech/GSFC/JAXA, public domain"
+        "credit": "NASA/JPL-Caltech/GSFC/JAXA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -873,7 +874,8 @@
        "b": "DAY. Sunlight lights up the air and makes the sky blue.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -881,7 +883,8 @@
        "b": "NIGHT is when we can see them. The stars are there all day too, but the bright sky hides them.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -889,7 +892,8 @@
        "b": "NIGHT. A full Moon rises as the Sun sets, and shines all night with sunlight.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-03.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -897,7 +901,8 @@
        "b": "BOTH. A half Moon can often be seen in the afternoon sky, and in the evening too.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -905,7 +910,8 @@
        "b": "DAY. The Sun's heat dries them.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -913,7 +919,8 @@
        "b": "NIGHT. Many owls hunt at night, with their big eyes and sharp ears.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-06.jpg",
-        "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
+        "credit": "white_cheeked_barbet, CC BY, via iNaturalist",
+        "ar": 1.48
        }
       },
       {
@@ -921,7 +928,8 @@
        "b": "DAY. Crows sit in the morning sun to get warm.",
        "img": {
         "src": "media/cards/sun-moon-stars-g1-0-07.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -929,7 +937,8 @@
        "b": "NIGHT. We switch on lights when the Sun's light is gone.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -937,7 +946,14 @@
        "b": "DAY. Sunlight through the window makes the shadow.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.449,
+        "crop": [
+         0.045,
+         0.1083,
+         0.9238,
+         0.85
+        ]
        }
       },
       {
@@ -945,7 +961,8 @@
        "b": "BOTH. Clouds float in the sky by day and by night.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -953,7 +970,8 @@
        "b": "NIGHT. Many bats fly out at dusk to find food.",
        "img": {
         "src": "media/cards/sun-moon-stars-g1-0-11.jpg",
-        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -961,7 +979,8 @@
        "b": "NIGHT. Fireflies make their own light. We see it best in the dark.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -1027,7 +1046,8 @@
        "b": "Stand tall and stretch your arms wide. Light and heat are coming.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1035,7 +1055,8 @@
        "b": "Crouch down low. It is getting dark.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1043,7 +1064,8 @@
        "b": "Open and close your fingers fast, like twinkling stars.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1051,7 +1073,8 @@
        "b": "Keep twinkling, but hide your hands behind your back. You still shine, but nobody can see you.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1059,7 +1082,8 @@
        "b": "Make a big circle with your arms. Turn your face towards the paper Sun, because your light comes from the Sun.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1067,7 +1091,14 @@
        "b": "Fan your face. Phew, it is warm.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.97,
+        "crop": [
+         0.1725,
+         0.1283,
+         0.605,
+         0.8317
+        ]
        }
       },
       {
@@ -1075,7 +1106,8 @@
        "b": "Hold your hands over your head like a roof. Ahh, cooler.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1083,7 +1115,8 @@
        "b": "Melt slowly down to the floor.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1091,7 +1124,8 @@
        "b": "Puff yourself up and flap once. Warm feathers!",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1099,7 +1133,8 @@
        "b": "Lean your whole body towards the window, like leaves turning to the light.",
        "img": {
         "src": "media/cards/sun-moon-stars-L1-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

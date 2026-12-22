@@ -3576,7 +3576,14 @@
        "b": "All three. Air holds water vapour, the sea is mostly water, and soil holds water in its gaps.",
        "img": {
         "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.706,
+        "crop": [
+         0.2975,
+         0.205,
+         0.405,
+         0.765
+        ]
        }
       },
       {
@@ -3584,7 +3591,14 @@
        "b": "All three. I am 4 parts in 10,000 of air. I dissolve in the sea, and roots and microbes breathe me out in soil.",
        "img": {
         "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.655,
+        "crop": [
+         0.1459,
+         0.1637,
+         0.8292,
+         0.6675
+        ]
        }
       },
       {
@@ -3592,7 +3606,14 @@
        "b": "All three. I am 21 parts in 100 of air. Fish breathe me dissolved in the sea, and roots breathe me in the gaps of soil.",
        "img": {
         "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.738,
+        "crop": [
+         0.0768,
+         0.1355,
+         0.8407,
+         0.6445
+        ]
        }
       },
       {
@@ -3604,7 +3625,14 @@
        "b": "Air. Soot and dust float in air and settle slowly on leaves, walls and lungs.",
        "img": {
         "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
@@ -3632,7 +3660,14 @@
        "b": "All three. Microbes float in air, fill the sea and crowd the soil.",
        "img": {
         "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.449,
+        "crop": [
+         0.14,
+         0.1833,
+         0.6775,
+         0.6233
+        ]
        }
       },
       {
@@ -3810,7 +3845,8 @@
        "b": "Any one of these: fish in lakes, soil, forests, marble or limestone buildings.",
        "img": {
         "src": "media/cards/chemistry-of-earth-and-space-L4-g2-1-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

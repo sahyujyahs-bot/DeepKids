@@ -755,7 +755,14 @@
        "b": "Ready. A calf stands within about an hour and follows her mother.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.418,
+        "crop": [
+         0.1938,
+         0.1717,
+         0.7288,
+         0.685
+        ]
        }
       },
       {
@@ -763,7 +770,14 @@
        "b": "Ready. A goat kid stands and drinks milk within about an hour.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.44,
+        "crop": [
+         0.1938,
+         0.1817,
+         0.7288,
+         0.675
+        ]
        }
       },
       {
@@ -771,7 +785,14 @@
        "b": "Ready. A chick walks and pecks on the day she hatches. Her mother still keeps her warm.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.822,
+        "crop": [
+         0.28,
+         0.15,
+         0.49,
+         0.795
+        ]
        }
       },
       {
@@ -779,7 +800,14 @@
        "b": "Ready. A duckling walks and swims within a day of hatching.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.569,
+        "crop": [
+         0.0,
+         0.15,
+         1.0,
+         0.85
+        ]
        }
       },
       {
@@ -787,7 +815,14 @@
        "b": "Ready. A baby gecko hatches and hunts insects alone.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.412,
+        "crop": [
+         0.0162,
+         0.2633,
+         0.8562,
+         0.4733
+        ]
        }
       },
       {
@@ -795,7 +830,14 @@
        "b": "Ready. Most baby fish swim off and feed alone.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.514,
+        "crop": [
+         0.2037,
+         0.1267,
+         0.5888,
+         0.5183
+        ]
        }
       },
       {
@@ -803,7 +845,8 @@
        "b": "Ready. An elephant calf stands within a few hours, but drinks milk and learns from the herd for years.",
        "img": {
         "src": "media/cards/animal-babies-g1-0-06.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -811,7 +854,14 @@
        "b": "Ready. Baby spiders hatch and soon spread out to live alone.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.981,
+        "crop": [
+         0.215,
+         0.0,
+         0.57,
+         0.775
+        ]
        }
       },
       {
@@ -819,7 +869,14 @@
        "b": "Needs help. A newborn kitten has shut eyes and cannot walk properly.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.948,
+        "crop": [
+         0.27,
+         0.1267,
+         0.46,
+         0.6467
+        ]
        }
       },
       {
@@ -827,7 +884,14 @@
        "b": "Needs help. A newborn puppy has shut eyes and drinks only milk.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.195,
+        "crop": [
+         0.27,
+         0.2433,
+         0.46,
+         0.5133
+        ]
        }
       },
       {
@@ -835,7 +899,14 @@
        "b": "Needs help. A sparrow chick hatches with almost no feathers and shut eyes.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.962,
+        "crop": [
+         0.1325,
+         0.39,
+         0.785,
+         0.5333
+        ]
        }
       },
       {
@@ -843,7 +914,14 @@
        "b": "Needs help. A crow chick is fed by both parents in the nest for weeks.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.962,
+        "crop": [
+         0.1325,
+         0.39,
+         0.785,
+         0.5333
+        ]
        }
       },
       {
@@ -851,7 +929,14 @@
        "b": "Needs help. A baby mouse is born pink, with no fur and shut eyes.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.943,
+        "crop": [
+         0.0788,
+         0.22,
+         0.85,
+         0.5833
+        ]
        }
       },
       {
@@ -859,7 +944,14 @@
        "b": "Needs help. A bat pup clings to the mother and drinks her milk.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.1013,
+         0.0667,
+         0.7975,
+         0.6833
+        ]
        }
       },
       {
@@ -867,7 +959,14 @@
        "b": "Needs help. A young bee is a tiny grub, fed by older sister bees.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.037,
+        "crop": [
+         0.2225,
+         0.1433,
+         0.555,
+         0.7133
+        ]
        }
       },
       {
@@ -875,7 +974,14 @@
        "b": "Needs help. A human baby cannot hold up their head at first, and needs care for years.",
        "img": {
         "src": "media/cards/animal-babies-L2-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.412,
+        "crop": [
+         0.0633,
+         0.1176,
+         0.9347,
+         0.8824
+        ]
        }
       }
      ]

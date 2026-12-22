@@ -470,7 +470,8 @@
        "b": "Skipping, cycling, swimming, kho-kho or running.",
        "img": {
         "src": "media/cards/exercise-and-rest-L3-g1-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -478,7 +479,8 @@
        "b": "Climbing, carrying or wall push-ups.",
        "img": {
         "src": "media/cards/exercise-and-rest-L3-g1-1-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -486,7 +488,8 @@
        "b": "Yoga or stretching.",
        "img": {
         "src": "media/cards/exercise-and-rest-L3-g1-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

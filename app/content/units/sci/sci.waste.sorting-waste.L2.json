@@ -307,7 +307,8 @@
        "b": "Wet bin. It rots.",
        "img": {
         "src": "media/cards/sorting-waste-g1-1-00.jpg",
-        "credit": "Priwo, Public domain, via Wikimedia Commons"
+        "credit": "Priwo, Public domain, via Wikimedia Commons",
+        "ar": 1.066
        }
       },
       {
@@ -315,7 +316,14 @@
        "b": "Wet bin. It feels dry, but it rots.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.35,
+        "crop": [
+         0.2575,
+         0.1667,
+         0.685,
+         0.6767
+        ]
        }
       },
       {
@@ -323,7 +331,14 @@
        "b": "Dry bin. Plastic does not rot.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.444,
+        "crop": [
+         0.1825,
+         0.2267,
+         0.6825,
+         0.63
+        ]
        }
       },
       {
@@ -331,7 +346,14 @@
        "b": "Rinse it first. Then dry bin.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.454,
+        "crop": [
+         0.1525,
+         0.2267,
+         0.7125,
+         0.6533
+        ]
        }
       },
       {
@@ -339,7 +361,14 @@
        "b": "Dry bin. It can be made into new paper.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.085,
+        "crop": [
+         0.1825,
+         0.11,
+         0.635,
+         0.78
+        ]
        }
       },
       {
@@ -347,7 +376,14 @@
        "b": "Wet bin. It rots.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.245,
+        "crop": [
+         0.1825,
+         0.1933,
+         0.635,
+         0.68
+        ]
        }
       },
       {
@@ -355,7 +391,14 @@
        "b": "Wet bin. They rot.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.12,
+        "crop": [
+         0.27,
+         0.0933,
+         0.7225,
+         0.86
+        ]
        }
       },
       {
@@ -363,7 +406,14 @@
        "b": "Wet bin. It feels dry, but it rots.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.842,
+        "crop": [
+         0.1425,
+         0.2133,
+         0.7163,
+         0.5183
+        ]
        }
       },
       {
@@ -371,7 +421,14 @@
        "b": "Dry bin. Glass does not rot.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.824,
+        "crop": [
+         0.295,
+         0.2267,
+         0.41,
+         0.6633
+        ]
        }
       },
       {
@@ -379,7 +436,14 @@
        "b": "Dry bin. Metal does not rot.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.931,
+        "crop": [
+         0.32,
+         0.1717,
+         0.4725,
+         0.6767
+        ]
        }
       },
       {
@@ -387,7 +451,14 @@
        "b": "Wet bin. They feel dry, but they rot.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.185,
+        "crop": [
+         0.1675,
+         0.16,
+         0.6888,
+         0.775
+        ]
        }
       },
       {
@@ -395,7 +466,14 @@
        "b": "Wet bin. It rots slowly.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.131,
+        "crop": [
+         0.2075,
+         0.1933,
+         0.5488,
+         0.6467
+        ]
        }
       },
       {
@@ -403,7 +481,8 @@
        "b": "Wet bin. Flowers rot. Take out the thread first.",
        "img": {
         "src": "media/cards/sorting-waste-g1-1-12.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -411,7 +490,14 @@
        "b": "Dry bin. It can be made into new cardboard.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.23,
+        "crop": [
+         0.13,
+         0.1717,
+         0.6625,
+         0.7183
+        ]
        }
       },
       {
@@ -419,7 +505,14 @@
        "b": "Dry bin. Paper, plastic and foil stuck together do not rot quickly.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.416,
+        "crop": [
+         0.0326,
+         0.0,
+         0.9674,
+         0.9105
+        ]
        }
       },
       {
@@ -427,7 +520,14 @@
        "b": "Wet bin. It rots, slowly.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1562,
+         0.2467,
+         0.6362,
+         0.595
+        ]
        }
       },
       {
@@ -435,7 +535,14 @@
        "b": "Dry bin. Cloth can be reused as rags.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.421,
+        "crop": [
+         0.12,
+         0.1433,
+         0.76,
+         0.7133
+        ]
        }
       },
       {
@@ -443,7 +550,14 @@
        "b": "Dry bin. Plastic does not rot.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.132,
+        "crop": [
+         0.1438,
+         0.2867,
+         0.7275,
+         0.455
+        ]
        }
       },
       {
@@ -451,7 +565,8 @@
        "b": "Wet bin. They rot.",
        "img": {
         "src": "media/cards/sorting-waste-g1-1-18.jpg",
-        "credit": "Aruna Gamuz, CC0, via iNaturalist"
+        "credit": "Aruna Gamuz, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -459,7 +574,14 @@
        "b": "Greasy paper is soaked with food, so it goes with wet waste.",
        "img": {
         "src": "media/cards/sorting-waste-L2-g1-1-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.512,
+        "crop": [
+         0.14,
+         0.1833,
+         0.72,
+         0.635
+        ]
        }
       }
      ]

@@ -586,7 +586,8 @@
        "f": "Rice: 2 energy",
        "img": {
         "src": "media/cards/balanced-diet-g1-0-00.jpg",
-        "credit": "Utain Pummarin, CC BY, via iNaturalist"
+        "credit": "Utain Pummarin, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       "Chapati: 2 energy, 1 fibre",
@@ -596,7 +597,8 @@
        "f": "Banana: 1 energy, 1 fibre",
        "img": {
         "src": "media/cards/balanced-diet-g1-0-04.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       "Moong dal: 2 protein, 1 iron, 1 fibre",
@@ -615,14 +617,16 @@
        "f": "Amla: 1 vitamin C",
        "img": {
         "src": "media/cards/balanced-diet-g1-0-17.jpg",
-        "credit": "rajesh rocky, CC BY, via iNaturalist"
+        "credit": "rajesh rocky, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Guava: 1 vitamin C, 1 fibre",
        "img": {
         "src": "media/cards/balanced-diet-g1-0-18.jpg",
-        "credit": "Ashwin A, CC BY, via iNaturalist"
+        "credit": "Ashwin A, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       "Mango: 1 energy, 1 vitamin A, 1 vitamin C",
@@ -774,7 +778,14 @@
        "b": "Missing: grow (red) and glow (green). Either colour scores. Add dal or curd, and a green poriyal or salad. Potato is mostly starch, like rice.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -782,7 +793,14 @@
        "b": "Missing: glow (green). Add a poriyal or a salad.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.264,
+        "crop": [
+         0.1075,
+         0.1267,
+         0.795,
+         0.8383
+        ]
        }
       },
       {
@@ -790,7 +808,14 @@
        "b": "Missing: grow (red) and glow (green). Either colour scores. Add sambar with vegetables.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -798,7 +823,14 @@
        "b": "Missing: grow (red) and glow (green). Either colour scores. Add peanuts, peas or a fruit.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.358,
+        "crop": [
+         0.1075,
+         0.1267,
+         0.8538,
+         0.8383
+        ]
        }
       },
       {
@@ -806,7 +838,14 @@
        "b": "Missing: glow (green). Add a vegetable dish.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.264,
+        "crop": [
+         0.1075,
+         0.1267,
+         0.795,
+         0.8383
+        ]
        }
       },
       {
@@ -814,7 +853,14 @@
        "b": "Missing: grow (red) and glow (green). Either colour scores. Add curd and a salad.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -822,7 +868,14 @@
        "b": "Only a little missing: glow (green). Pitla is made from besan, a pulse, so it gives protein. Add a green leaf.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -830,7 +883,14 @@
        "b": "Missing: glow (green). Add cucumber or a fruit.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.264,
+        "crop": [
+         0.1075,
+         0.1267,
+         0.795,
+         0.8383
+        ]
        }
       },
       {
@@ -838,7 +898,14 @@
        "b": "Missing: glow (green). Add a vegetable or a salad.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -846,7 +913,14 @@
        "b": "Missing: glow (green). Add a fruit or a vegetable.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.491,
+        "crop": [
+         0.1488,
+         0.2933,
+         0.7512,
+         0.6717
+        ]
        }
       },
       {
@@ -854,7 +928,14 @@
        "b": "Missing: grow (red) and glow (green). Either colour scores. Add an egg or peanuts, and vegetables.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.233,
+        "crop": [
+         0.1988,
+         0.3133,
+         0.6025,
+         0.6517
+        ]
        }
       },
       {
@@ -862,7 +943,14 @@
        "b": "Missing: glow (green). Add a salad or a vegetable.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -870,7 +958,14 @@
        "b": "Missing: grow (red). Add peanuts or curd.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -878,7 +973,14 @@
        "b": "Missing: glow (green). Cook vegetables into the pongal, or add a salad.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -886,7 +988,14 @@
        "b": "Missing: glow (green). Add a salad or a vegetable.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.971,
+        "crop": [
+         0.1825,
+         0.0933,
+         0.635,
+         0.8717
+        ]
        }
       },
       {
@@ -894,7 +1003,8 @@
        "b": "Balanced! Nothing is missing. Everyone who held up all three tokens scores 2 points.",
        "img": {
         "src": "media/cards/balanced-diet-L3-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

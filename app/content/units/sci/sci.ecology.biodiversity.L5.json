@@ -557,7 +557,8 @@
        "b": "Lives in 2 squares. She is lost only if both squares are cleared.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-04.jpg",
-        "credit": "Laura Liedtke, CC BY, via iNaturalist"
+        "credit": "Laura Liedtke, CC BY, via iNaturalist",
+        "ar": 1.626
        }
       },
       {
@@ -565,7 +566,8 @@
        "b": "Lives in 2 squares. She is lost only if both squares are cleared.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-05.jpg",
-        "credit": "Subash Jeyan, CC0, via iNaturalist"
+        "credit": "Subash Jeyan, CC0, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -573,7 +575,8 @@
        "b": "Lives in one square only. If square D is cleared, she is gone for ever.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-06.jpg",
-        "credit": "Kishore, CC BY, via iNaturalist"
+        "credit": "Kishore, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -581,7 +584,8 @@
        "b": "Lives in one square only. If square D is cleared, she is gone for ever.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-07.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -589,7 +593,8 @@
        "b": "Lives in one square only. If square D is cleared, she is gone for ever.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -597,7 +602,8 @@
        "b": "Lives in one square only. If square I is cleared, she is gone for ever.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-09.jpg",
-        "credit": "Ahirbudhnyan M, CC BY, via iNaturalist"
+        "credit": "Ahirbudhnyan M, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -605,7 +611,8 @@
        "b": "Lives in one square only. If square F is cleared, she is gone for ever.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-10.jpg",
-        "credit": "Meghaa, CC BY, via iNaturalist"
+        "credit": "Meghaa, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -613,7 +620,8 @@
        "b": "Lives in one square only. If square B is cleared, she is gone for ever.",
        "img": {
         "src": "media/cards/biodiversity-L5-g1-1-11.jpg",
-        "credit": "kalyanvarma, CC BY, via iNaturalist"
+        "credit": "kalyanvarma, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       }
      ]

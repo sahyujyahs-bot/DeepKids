@@ -1735,7 +1735,8 @@
        "b": "Good choices: a barge on a canal, or a goods train. A load this big needs the cheap carrying of water or rails.",
        "img": {
         "src": "media/cards/transport-and-communication-L4-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1755,7 +1756,8 @@
        "b": "Good choices: a satellite signal. Satellites send exact times, and a receiver works out its place from them.",
        "img": {
         "src": "media/cards/transport-and-communication-L4-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1763,7 +1765,8 @@
        "b": "Good choices: a fire or a torch signal, or a drum. The two sides must agree a code, and the path must be clear.",
        "img": {
         "src": "media/cards/transport-and-communication-L4-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1779,7 +1782,8 @@
        "b": "Good choice: radio. No message can go faster than light, and the delay is minutes, so the rover works from a list.",
        "img": {
         "src": "media/cards/transport-and-communication-L4-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

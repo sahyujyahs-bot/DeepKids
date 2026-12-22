@@ -281,7 +281,14 @@
        "b": "Plant. Rice grains are the seeds of the rice plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -289,7 +296,8 @@
        "b": "Animal. A cow, a buffalo or a goat makes milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-01.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
@@ -297,7 +305,8 @@
        "b": "Plant. A banana is the fruit of the banana plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-02.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -305,7 +314,14 @@
        "b": "Animal. A hen lays the egg.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.1612,
+         0.2133,
+         0.6775,
+         0.6917
+        ]
        }
       },
       {
@@ -313,7 +329,8 @@
        "b": "Plant. A coconut is the fruit of the coconut palm.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-04.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -321,7 +338,14 @@
        "b": "Animal. Curd is made from milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -329,7 +353,8 @@
        "b": "Plant. Palak is the leaf of the palak plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-06.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist"
+        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -337,7 +362,14 @@
        "b": "Animal. Ghee is made from the cream of milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.877,
+        "crop": [
+         0.295,
+         0.26,
+         0.41,
+         0.6233
+        ]
        }
       },
       {
@@ -345,7 +377,8 @@
        "b": "Plant. A carrot is the root of the carrot plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-08.jpg",
-        "credit": "Peter de Lange, CC0, via iNaturalist"
+        "credit": "Peter de Lange, CC0, via iNaturalist",
+        "ar": 0.656
        }
       },
       {
@@ -353,7 +386,14 @@
        "b": "Animal. Paneer is made from milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.459,
+        "crop": [
+         0.1362,
+         0.2433,
+         0.7275,
+         0.665
+        ]
        }
       },
       {
@@ -361,7 +401,14 @@
        "b": "Plant. A mango is the fruit of the mango tree.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.95,
+        "crop": [
+         0.2362,
+         0.1533,
+         0.5275,
+         0.74
+        ]
        }
       },
       {
@@ -369,7 +416,8 @@
        "b": "Animal. A fish lives in the sea, a river or a pond.",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-11.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.546
        }
       },
       {
@@ -377,7 +425,14 @@
        "b": "Plant. Peanuts are seeds. Their pods grow under the soil.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.272,
+        "crop": [
+         0.1612,
+         0.195,
+         0.6775,
+         0.71
+        ]
        }
       },
       {
@@ -385,7 +440,14 @@
        "b": "Plant. Moong are the seeds of the moong plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -393,7 +455,14 @@
        "b": "Plant. Jaggery is made from sugarcane juice. Sugarcane is a stem.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.848,
+        "crop": [
+         0.1362,
+         0.3833,
+         0.7275,
+         0.525
+        ]
        }
       },
       {
@@ -401,7 +470,14 @@
        "b": "Plant. A tomato is the fruit of the tomato plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.029,
+        "crop": [
+         0.2362,
+         0.21,
+         0.5275,
+         0.6833
+        ]
        }
       },
       {
@@ -409,7 +485,8 @@
        "b": "Plant. Ragi grains are the seeds of the ragi plant.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-16.jpg",
-        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -417,7 +494,14 @@
        "b": "Animal. Buttermilk is made from curd, and curd from milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.718,
+        "crop": [
+         0.3425,
+         0.2767,
+         0.315,
+         0.585
+        ]
        }
       },
       {
@@ -425,7 +509,14 @@
        "b": "Both. A flower made the nectar, and bees made it into honey.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.877,
+        "crop": [
+         0.295,
+         0.26,
+         0.41,
+         0.6233
+        ]
        }
       },
       {
@@ -433,7 +524,14 @@
        "b": "Both. The rice is from a plant, and the curd is from milk.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -441,7 +539,14 @@
        "b": "Both. Rice and jaggery are from plants, and the milk is from an animal.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -449,7 +554,14 @@
        "b": "Neither. Salt comes from sea water or from the ground. No plant or animal made salt.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.506,
+        "crop": [
+         0.1612,
+         0.2717,
+         0.6775,
+         0.6
+        ]
        }
       },
       {
@@ -457,7 +569,14 @@
        "b": "Neither. No plant or animal makes water. It comes from rain, rivers and wells.",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.05,
+        "crop": [
+         0.1825,
+         0.1233,
+         0.635,
+         0.8067
+        ]
        }
       },
       {
@@ -465,7 +584,8 @@
        "b": "Neither. A mushroom is a fungus, not a plant and not an animal.",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-23.jpg",
-        "credit": "Lucian Clanet, CC BY, via iNaturalist"
+        "credit": "Lucian Clanet, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       }
      ]
@@ -559,140 +679,220 @@
        "f": "Milk",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.418,
+        "crop": [
+         0.2062,
+         0.1983,
+         0.78,
+         0.7333
+        ]
        }
       },
       {
        "f": "A cow",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-01.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
        "f": "Egg",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.179,
+        "crop": [
+         0.1862,
+         0.2683,
+         0.6012,
+         0.68
+        ]
        }
       },
       {
        "f": "A hen",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-03.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Honey",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.897,
+        "crop": [
+         0.2112,
+         0.1417,
+         0.5775,
+         0.8583
+        ]
        }
       },
       {
        "f": "Honey bees",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-05.jpg",
-        "credit": "Harshad Sharma, CC BY, via iNaturalist"
+        "credit": "Harshad Sharma, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Rice",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.182,
+        "crop": [
+         0.1312,
+         0.1517,
+         0.7375,
+         0.8317
+        ]
        }
       },
       {
        "f": "A rice plant",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-07.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Coconut",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.1575,
+         0.2767,
+         0.71,
+         0.5467
+        ]
        }
       },
       {
        "f": "A coconut palm",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-09.jpg",
-        "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
+        "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Peanuts",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.308,
+        "crop": [
+         0.2075,
+         0.2583,
+         0.5575,
+         0.5683
+        ]
        }
       },
       {
        "f": "A peanut plant",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-11.jpg",
-        "credit": "Agnes, CC BY, via iNaturalist"
+        "credit": "Agnes, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Jaggery",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.805,
+        "crop": [
+         0.1762,
+         0.2733,
+         0.6362,
+         0.47
+        ]
        }
       },
       {
        "f": "Sugarcane",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-13.jpg",
-        "credit": "Guillaume Delaitre, CC BY, via iNaturalist"
+        "credit": "Guillaume Delaitre, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Palak",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1062,
+         0.0783,
+         0.7862,
+         0.735
+        ]
        }
       },
       {
        "f": "A palak plant",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-15.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist"
+        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Banana",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.255,
+        "crop": [
+         0.2088,
+         0.2667,
+         0.51,
+         0.5417
+        ]
        }
       },
       {
        "f": "A banana plant",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-17.jpg",
-        "credit": "Patricia Rose, CC BY, via iNaturalist"
+        "credit": "Patricia Rose, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Mango",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.891,
+        "crop": [
+         0.2275,
+         0.0683,
+         0.5638,
+         0.8433
+        ]
        }
       },
       {
        "f": "A mango tree",
        "img": {
         "src": "media/cards/where-food-comes-from-L1-g2-0-19.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 0.75
        }
       }
      ]

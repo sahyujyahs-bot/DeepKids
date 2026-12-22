@@ -1482,112 +1482,224 @@
        "f": "Forest",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-forest.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Forest",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-forest.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Forest",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-forest.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Forest",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-forest.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Grassland",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-grassland.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Grassland",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-grassland.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Grassland",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-grassland.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Village",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-village.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Village",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-village.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Village",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-village.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Mine",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-mine.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Mine",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-mine.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Solar farm",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-solar-farm.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Solar farm",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-solar-farm.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Dam",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-dam.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
        "f": "Road",
        "img": {
         "src": "media/cards/L5-conservation-g1-0-road.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       }
      ]
@@ -1601,7 +1713,14 @@
        "b": "+1 for each pair of Forest and Forest, Forest and Grassland, or Grassland and Grassland. Minus 1 for each pair of Mine and Forest, Mine and Grassland, or Solar farm and Grassland.",
        "img": {
         "src": "media/cards/L5-conservation-g1-1-wildlife-keeper.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
@@ -1609,7 +1728,14 @@
        "b": "+1 for each pair of Village and Village, Village and Forest, or Village and Road. Minus 1 for each pair of Village and Mine, or Village and Dam.",
        "img": {
         "src": "media/cards/L5-conservation-g1-1-villager.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       },
       {
@@ -1617,7 +1743,14 @@
        "b": "+1 for each pair of Mine and Road, Solar farm and Village, Solar farm and Road, or Dam and Village. Minus 1 for each pair of Forest and Solar farm.",
        "img": {
         "src": "media/cards/L5-conservation-g1-1-power-maker.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0438,
+         0.0583,
+         0.9125,
+         0.8833
+        ]
        }
       }
      ]

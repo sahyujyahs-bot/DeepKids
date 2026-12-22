@@ -390,49 +390,56 @@
        "f": "SUN",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-00.jpg",
-        "credit": "NASA/SDO/AIA, public domain"
+        "credit": "NASA/SDO/AIA, public domain",
+        "ar": 1.0
        }
       },
       {
        "f": "SUN",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-01.jpg",
-        "credit": "NASA/SDO/AIA, public domain"
+        "credit": "NASA/SDO/AIA, public domain",
+        "ar": 1.0
        }
       },
       {
        "f": "SUN",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-02.jpg",
-        "credit": "NASA/SDO/AIA, public domain"
+        "credit": "NASA/SDO/AIA, public domain",
+        "ar": 1.0
        }
       },
       {
        "f": "SUN",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-03.jpg",
-        "credit": "NASA/SDO/AIA, public domain"
+        "credit": "NASA/SDO/AIA, public domain",
+        "ar": 1.0
        }
       },
       {
        "f": "rice plant",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-04.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "urad dal plant",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-05.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 2.113
        }
       },
       {
        "f": "sesame plant",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-06.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.466
        }
       },
       "wind blowing",
@@ -440,7 +447,8 @@
        "f": "rain filling a dam",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-08.jpg",
-        "credit": "Jaseem Hamza, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Jaseem Hamza, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "tiny sea creatures long ago",
@@ -448,7 +456,8 @@
        "f": "idli",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-10.jpg",
-        "credit": "user:Sarvagnya, CC BY 2.5, via Wikimedia Commons"
+        "credit": "user:Sarvagnya, CC BY 2.5, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "sesame oil",
@@ -456,35 +465,40 @@
        "f": "wind turbine",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-12.jpg",
-        "credit": "Nikhil0000711, Public domain, via Wikimedia Commons"
+        "credit": "Nikhil0000711, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
        "f": "water power station",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-13.jpg",
-        "credit": "Government of Odisha, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Government of Odisha, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.779
        }
       },
       {
        "f": "cooking gas",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-14.jpg",
-        "credit": "Bhaskaranaidu, Public domain, via Wikimedia Commons"
+        "credit": "Bhaskaranaidu, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
        "f": "electricity in the wires",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-15.jpg",
-        "credit": "Travelling Slacker from Mumbai, India, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Travelling Slacker from Mumbai, India, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.601
        }
       },
       {
        "f": "electricity in the wires",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-16.jpg",
-        "credit": "Ganesh Dhamodkar, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Ganesh Dhamodkar, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "you running",
@@ -492,14 +506,16 @@
        "f": "diya flame",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-18.jpg",
-        "credit": "Saral Shots, CC0, via Wikimedia Commons"
+        "credit": "Saral Shots, CC0, via Wikimedia Commons",
+        "ar": 0.709
        }
       },
       {
        "f": "ceiling fan turning",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-19.jpg",
-        "credit": "Veera.sj, CC0, via Wikimedia Commons"
+        "credit": "Veera.sj, CC0, via Wikimedia Commons",
+        "ar": 1.505
        }
       },
       "mixie grinding",
@@ -507,7 +523,8 @@
        "f": "pressure cooker whistling",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-21.jpg",
-        "credit": "Ashish Bhatnagar, Public domain, via Wikimedia Commons"
+        "credit": "Ashish Bhatnagar, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "URANIUM (a chain without the Sun)",
@@ -515,7 +532,8 @@
        "f": "nuclear power station",
        "img": {
         "src": "media/cards/energy-around-us-g1-0-23.jpg",
-        "credit": "Petr Pavlicek/IAEA, Attribution, via Wikimedia Commons"
+        "credit": "Petr Pavlicek/IAEA, Attribution, via Wikimedia Commons",
+        "ar": 1.772
        }
       }
      ]
@@ -606,14 +624,16 @@
        "f": "SUN",
        "img": {
         "src": "media/cards/energy-around-us-g2-0-00.jpg",
-        "credit": "NASA/JPL-Caltech/JAXA, public domain"
+        "credit": "NASA/JPL-Caltech/JAXA, public domain",
+        "ar": 1.0
        }
       },
       {
        "f": "RICE PLANT",
        "img": {
         "src": "media/cards/energy-around-us-g2-0-01.jpg",
-        "credit": "Nihal Mahesh, CC BY, via iNaturalist"
+        "credit": "Nihal Mahesh, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "IDLI",

@@ -1558,7 +1558,8 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Mercator draws steady compass lines straight. The globe is true but hard to use at a chart table.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1566,7 +1567,14 @@
        "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. An equal-area map and a globe keep sizes true. Mercator swells the lands near the poles.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.342,
+        "crop": [
+         0.0729,
+         0.1194,
+         0.7521,
+         0.7472
+        ]
        }
       },
       {
@@ -1574,7 +1582,14 @@
        "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Sizes must be fair, so an equal-area map or a globe works best.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.85
+        ]
        }
       },
       {
@@ -1582,7 +1597,14 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Straight compass lines are Mercator's strength.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.85
+        ]
        }
       },
       {
@@ -1590,7 +1612,14 @@
        "b": "Points: Mercator map 1, Equal-area map 2, Compromise map 3, Globe 1. A compromise map is a little wrong in every way and badly wrong in none.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.667,
+        "crop": [
+         0.0312,
+         0.125,
+         0.9375,
+         0.75
+        ]
        }
       },
       {
@@ -1598,7 +1627,14 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 2, Globe 0. Mercator keeps street corners square at every zoom level, and a globe is useless for a single street.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.6,
+        "crop": [
+         0.2938,
+         0.0417,
+         0.4125,
+         0.9167
+        ]
        }
       },
       {
@@ -1606,7 +1642,14 @@
        "b": "Points: Mercator map 2, Equal-area map 2, Compromise map 3, Globe 0. A globe cannot be folded into a bag. A compromise map is the most pleasing to look at.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.376,
+        "crop": [
+         0.1833,
+         0.125,
+         0.7854,
+         0.7611
+        ]
        }
       },
       {
@@ -1614,7 +1657,14 @@
        "b": "Points: Mercator map 0, Equal-area map 1, Compromise map 1, Globe 3. A tight thread on a globe follows the shortest path. On a flat map the straight line is usually not the shortest.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1938,
+         0.0917,
+         0.6125,
+         0.8167
+        ]
        }
       },
       {
@@ -1622,7 +1672,14 @@
        "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Shares need true areas, so an equal-area map or a globe works best.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1938,
+         0.0917,
+         0.6125,
+         0.8167
+        ]
        }
       },
       {
@@ -1630,7 +1687,14 @@
        "b": "Points: Mercator map 2, Equal-area map 2, Compromise map 3, Globe 1. A compromise map keeps shapes and sizes close enough and has room for names.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.388,
+        "crop": [
+         0.0562,
+         0.1083,
+         0.8875,
+         0.8528
+        ]
        }
       },
       {
@@ -1638,7 +1702,14 @@
        "b": "Points: Mercator map 1, Equal-area map 1, Compromise map 1, Globe 3. Only the globe can be turned and shows the poles and equator as they are.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.471,
+        "crop": [
+         0.0583,
+         0.0833,
+         0.8917,
+         0.8083
+        ]
        }
       },
       {
@@ -1646,7 +1717,14 @@
        "b": "Points: Mercator map 2, Equal-area map 1, Compromise map 2, Globe 3. Mercator keeps local shapes. Equal-area maps pull shapes, so the globe and the other maps are fairer to shape.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.121,
+        "crop": [
+         0.1646,
+         0.1139,
+         0.6542,
+         0.7778
+        ]
        }
       },
       {
@@ -1654,7 +1732,14 @@
        "b": "Points: Mercator map 0, Equal-area map 1, Compromise map 2, Globe 3. Mercator cannot show the poles at all. The globe shows them best.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1688,
+         0.0583,
+         0.6625,
+         0.8833
+        ]
        }
       },
       {
@@ -1662,7 +1747,14 @@
        "b": "Points: Mercator map 2, Equal-area map 1, Compromise map 3, Globe 1. A compromise map looks familiar and is nowhere badly wrong.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.444,
+        "crop": [
+         0.0938,
+         0.0917,
+         0.8125,
+         0.75
+        ]
        }
       },
       {
@@ -1670,7 +1762,14 @@
        "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Sizes are the question, so an equal-area map or a globe works best.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.663,
+        "crop": [
+         0.0792,
+         0.2194,
+         0.8417,
+         0.675
+        ]
        }
       },
       {
@@ -1678,7 +1777,14 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 1, Globe 1. Mercator keeps directions and shapes at every zoom, so it suits a zooming screen.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.383,
+        "crop": [
+         0.0562,
+         0.0917,
+         0.8875,
+         0.8556
+        ]
        }
       },
       {
@@ -1686,7 +1792,8 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 2, Globe 2. Over short distances Mercator's compass lines are true and its stretching is small.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1694,7 +1801,8 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 3, Globe 1. Both the Mercator map and a compromise map are familiar to most people.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1702,7 +1810,14 @@
        "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 1, Globe 3. Sizes must be fair, so an equal-area map or a globe works best.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.85
+        ]
        }
       },
       {
@@ -1710,7 +1825,14 @@
        "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Straight compass lines are what a steering sailor needs, and Mercator provides them.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-0-job20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.524,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.875
+        ]
        }
       }
      ]
@@ -1724,7 +1846,14 @@
        "b": "Keeps steady compass directions as straight lines and keeps small shapes. Stretches sizes more towards the poles, and cannot show the poles.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-1-mer.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.465,
+        "crop": [
+         0.1062,
+         0.1417,
+         0.7875,
+         0.7167
+        ]
        }
       },
       {
@@ -1732,7 +1861,14 @@
        "b": "Keeps every country's size true. Changes shapes, and pulls some of them long.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-1-eqa.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.558,
+        "crop": [
+         0.0812,
+         0.1417,
+         0.8375,
+         0.7167
+        ]
        }
       },
       {
@@ -1740,7 +1876,14 @@
        "b": "A little wrong in sizes, shapes and distances, and badly wrong in none. Pleasing to look at.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-1-cmp.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.439,
+        "crop": [
+         0.1312,
+         0.1583,
+         0.7375,
+         0.6833
+        ]
        }
       },
       {
@@ -1748,7 +1891,14 @@
        "b": "Keeps sizes, shapes, distances and directions all true. Cannot be folded, can be seen only half at a time, and is large if it must show detail.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-1-glo.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.915,
+        "crop": [
+         0.2312,
+         0.075,
+         0.5375,
+         0.7833
+        ]
        }
       }
      ]
@@ -1761,28 +1911,56 @@
        "f": "Hand 1. Job number, map chosen and points, four rows.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-2-sc1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.85
+        ]
        }
       },
       {
        "f": "Hand 1 total for each player.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-2-tot1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.326,
+        "crop": [
+         0.1438,
+         0.1417,
+         0.7125,
+         0.7167
+        ]
        }
       },
       {
        "f": "Hand 2. Job number, map chosen and points, four rows.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-2-sc2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.85
+        ]
        }
       },
       {
        "f": "Hand 2 total and the grand total for each player.",
        "img": {
         "src": "media/cards/L5-maps-and-directions-g1-2-tot2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.326,
+        "crop": [
+         0.1438,
+         0.1417,
+         0.7125,
+         0.7167
+        ]
        }
       }
      ]

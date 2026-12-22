@@ -434,7 +434,14 @@
        "b": "Thin, flat front teeth. They bite and cut.",
        "img": {
         "src": "media/cards/teeth-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.524,
+        "crop": [
+         0.37,
+         0.1767,
+         0.2612,
+         0.665
+        ]
        }
       },
       {
@@ -442,7 +449,14 @@
        "b": "Pointed corner teeth. They grip and tear.",
        "img": {
         "src": "media/cards/teeth-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.544,
+        "crop": [
+         0.3575,
+         0.16,
+         0.285,
+         0.6983
+        ]
        }
       },
       {
@@ -450,7 +464,14 @@
        "b": "Teeth with two points, behind the canines. They crush. Children don't have them yet.",
        "img": {
         "src": "media/cards/teeth-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.656,
+        "crop": [
+         0.345,
+         0.21,
+         0.31,
+         0.63
+        ]
        }
       },
       {
@@ -458,7 +479,14 @@
        "b": "Wide, bumpy back teeth. They grind.",
        "img": {
         "src": "media/cards/teeth-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.837,
+        "crop": [
+         0.3075,
+         0.2267,
+         0.385,
+         0.6133
+        ]
        }
       }
      ]
@@ -472,7 +500,8 @@
        "b": "Incisors",
        "img": {
         "src": "media/cards/teeth-g1-1-00.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -480,7 +509,8 @@
        "b": "Incisors",
        "img": {
         "src": "media/cards/teeth-g1-1-01.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -488,7 +518,14 @@
        "b": "Incisors",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.469,
+        "crop": [
+         0.145,
+         0.3767,
+         0.715,
+         0.2133
+        ]
        }
       },
       {
@@ -496,7 +533,8 @@
        "b": "Canines",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -504,7 +542,14 @@
        "b": "Canines",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.11,
+        "crop": [
+         0.2662,
+         0.1933,
+         0.4675,
+         0.5617
+        ]
        }
       },
       {
@@ -512,7 +557,14 @@
        "b": "Canines",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.427,
+        "crop": [
+         0.38,
+         0.0767,
+         0.24,
+         0.75
+        ]
        }
       },
       {
@@ -520,7 +572,14 @@
        "b": "Premolars",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.134,
+        "crop": [
+         0.2225,
+         0.2233,
+         0.55,
+         0.6467
+        ]
        }
       },
       {
@@ -528,7 +587,14 @@
        "b": "Premolars",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.519,
+        "crop": [
+         0.22,
+         0.2933,
+         0.585,
+         0.5133
+        ]
        }
       },
       {
@@ -536,7 +602,14 @@
        "b": "Molars",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.342,
+        "crop": [
+         0.1075,
+         0.1933,
+         0.785,
+         0.78
+        ]
        }
       },
       {
@@ -544,7 +617,8 @@
        "b": "Molars",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -552,7 +626,14 @@
        "b": "Molars",
        "img": {
         "src": "media/cards/teeth-L2-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.707,
+        "crop": [
+         0.1075,
+         0.2933,
+         0.785,
+         0.6133
+        ]
        }
       },
       {
@@ -644,7 +725,14 @@
        "b": "Acid time. The drink gives the bacteria sugar. The drink also has acid. Your teeth get both again and again for hours.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.548,
+        "crop": [
+         0.345,
+         0.0367,
+         0.3162,
+         0.77
+        ]
        }
       },
       {
@@ -652,7 +740,14 @@
        "b": "Helper. It takes away plaque and makes enamel harder for acid to wear away.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.807,
+        "crop": [
+         0.145,
+         0.3867,
+         0.6738,
+         0.32
+        ]
        }
       },
       {
@@ -660,7 +755,14 @@
        "b": "Helper. Water rinses food away and has no sugar or acid.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.693,
+        "crop": [
+         0.345,
+         0.2267,
+         0.31,
+         0.5967
+        ]
        }
       },
       {
@@ -668,7 +770,14 @@
        "b": "Acid time. A toffee keeps sugar on the teeth for a long time.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.058,
+        "crop": [
+         0.2325,
+         0.3267,
+         0.535,
+         0.3467
+        ]
        }
       },
       {
@@ -676,7 +785,14 @@
        "b": "Acid time. Raw mango is sour, so it has acid.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.789,
+        "crop": [
+         0.2688,
+         0.0917,
+         0.4625,
+         0.7817
+        ]
        }
       },
       {
@@ -684,7 +800,14 @@
        "b": "Helper. It has little sugar, and chewing makes plenty of saliva.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.188,
+        "crop": [
+         0.115,
+         0.3033,
+         0.815,
+         0.4967
+        ]
        }
       },
       {
@@ -692,7 +815,8 @@
        "b": "Helper. A dentist can find a small cavity before it grows.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -700,7 +824,14 @@
        "b": "Acid time, but only one. Eating a sweet with a meal is better than eating it later on its own.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.746,
+        "crop": [
+         0.2075,
+         0.3933,
+         0.585,
+         0.4467
+        ]
        }
       },
       {
@@ -708,7 +839,14 @@
        "b": "Acid time. Many small snacks give the bacteria many acid times.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.106,
+        "crop": [
+         0.2262,
+         0.2017,
+         0.5225,
+         0.63
+        ]
        }
       },
       {
@@ -716,7 +854,8 @@
        "b": "Helper. Saliva washes acid away and puts minerals back in enamel.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -724,7 +863,14 @@
        "b": "Neither. It does not clean better, and it can hurt the gums. Brush gently.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.256,
+        "crop": [
+         0.145,
+         0.465,
+         0.7163,
+         0.4233
+        ]
        }
       },
       {
@@ -732,7 +878,14 @@
        "b": "Acid time. Lemon juice is sour. Eaten with a meal, it is one short acid time.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.475,
+        "crop": [
+         0.2075,
+         0.2483,
+         0.5863,
+         0.53
+        ]
        }
       },
       {
@@ -748,7 +901,14 @@
        "b": "Acid time. Sugarcane juice is full of sugar. The bacteria eat the sugar and make acid.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.427,
+        "crop": [
+         0.38,
+         0.0767,
+         0.24,
+         0.75
+        ]
        }
       },
       {
@@ -756,7 +916,14 @@
        "b": "Helper. Peanuts have little sugar, and chewing them makes plenty of saliva.",
        "img": {
         "src": "media/cards/teeth-L2-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.134,
+        "crop": [
+         0.2225,
+         0.2233,
+         0.55,
+         0.6467
+        ]
        }
       }
      ]

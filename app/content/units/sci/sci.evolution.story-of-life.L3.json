@@ -606,7 +606,8 @@
        "b": "The Earth forms: 4.5 billion years ago",
        "img": {
         "src": "media/cards/story-of-life-g2-0-00.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.779
        }
       },
       {
@@ -614,7 +615,8 @@
        "b": "The first oceans: about 4.4 billion years ago",
        "img": {
         "src": "media/cards/story-of-life-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -622,7 +624,8 @@
        "b": "The oldest stromatolites: about 3.5 billion years ago",
        "img": {
         "src": "media/cards/story-of-life-g2-0-02.jpg",
-        "credit": "Animalculum, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Animalculum, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       {
@@ -630,7 +633,8 @@
        "b": "Oxygen starts to fill the air: about 2.4 billion years ago",
        "img": {
         "src": "media/cards/story-of-life-L3-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -638,7 +642,8 @@
        "b": "Stromatolites grow at Vempalle, in India: about 2 billion years ago",
        "img": {
         "src": "media/cards/story-of-life-g2-0-04.jpg",
-        "credit": "Shyamal L., CC BY 4.0, via Wikimedia Commons"
+        "credit": "Shyamal L., CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.347
        }
       },
       {
@@ -646,7 +651,8 @@
        "b": "The first animals: about 600 million years ago",
        "img": {
         "src": "media/cards/story-of-life-L3-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -654,7 +660,8 @@
        "b": "The first land plants: about 470 million years ago",
        "img": {
         "src": "media/cards/story-of-life-g2-0-06.jpg",
-        "credit": "Pranav Chandra Bose, CC BY, via iNaturalist"
+        "credit": "Pranav Chandra Bose, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -662,7 +669,8 @@
        "b": "Dinosaurs die out: 66 million years ago",
        "img": {
         "src": "media/cards/story-of-life-L3-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -670,7 +678,8 @@
        "b": "The first people like us: about 300,000 years ago",
        "img": {
         "src": "media/cards/story-of-life-L3-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

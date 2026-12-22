@@ -595,7 +595,14 @@
        "b": "Floats. Most woods are less dense than water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.153,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.7633
+        ]
        }
       },
       {
@@ -607,7 +614,14 @@
        "b": "Sinks. Clay is denser than water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.153,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.7633
+        ]
        }
       },
       {
@@ -623,7 +637,14 @@
        "b": "Sinks. A potato is a little denser than plain water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.153,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.7633
+        ]
        }
       },
       {
@@ -647,7 +668,14 @@
        "b": "Floats. A coconut has a lot of air inside its shell and husk.",
        "img": {
         "src": "media/cards/floating-and-sinking-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.153,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.7633
+        ]
        }
       },
       {
@@ -655,7 +683,14 @@
        "b": "Sinks. A brick is denser than water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.153,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.7633
+        ]
        }
       },
       {
@@ -699,7 +734,14 @@
        "b": "Sinks. The coin is made of steel, which is almost 8 times denser than water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.148,
+        "crop": [
+         0.17,
+         0.1267,
+         0.66,
+         0.7667
+        ]
        }
       }
      ]

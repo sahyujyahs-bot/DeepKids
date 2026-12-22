@@ -1732,7 +1732,14 @@
        "b": "Gravity field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-g-src.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.758,
+        "crop": [
+         0.1688,
+         0.225,
+         0.725,
+         0.55
+        ]
        }
       },
       {
@@ -1740,7 +1747,14 @@
        "b": "Gravity field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-g-arr.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1438,
+         0.025,
+         0.7125,
+         0.95
+        ]
        }
       },
       {
@@ -1748,7 +1762,14 @@
        "b": "Gravity field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-g-unit.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.423,
+        "crop": [
+         0.3938,
+         0.0417,
+         0.2688,
+         0.8472
+        ]
        }
       },
       {
@@ -1756,7 +1777,14 @@
        "b": "Gravity field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-g-ex.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.421,
+        "crop": [
+         0.0438,
+         0.15,
+         0.8438,
+         0.7917
+        ]
        }
       },
       {
@@ -1764,7 +1792,14 @@
        "b": "Electric field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-e-src.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.028,
+        "crop": [
+         0.2,
+         0.2056,
+         0.6,
+         0.3944
+        ]
        }
       },
       {
@@ -1772,7 +1807,14 @@
        "b": "Electric field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-e-arr.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.086,
+        "crop": [
+         0.0708,
+         0.225,
+         0.8604,
+         0.55
+        ]
        }
       },
       {
@@ -1780,7 +1822,14 @@
        "b": "Electric field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-e-unit.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.62,
+        "crop": [
+         0.1562,
+         0.3222,
+         0.6604,
+         0.3361
+        ]
        }
       },
       {
@@ -1788,7 +1837,14 @@
        "b": "Electric field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-e-ex.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.574,
+        "crop": [
+         0.0,
+         0.1528,
+         1.0,
+         0.8472
+        ]
        }
       },
       {
@@ -1796,7 +1852,14 @@
        "b": "Magnetic field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-m-src.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.901,
+        "crop": [
+         0.1688,
+         0.225,
+         0.7562,
+         0.5306
+        ]
        }
       },
       {
@@ -1804,7 +1867,8 @@
        "b": "Magnetic field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-m-arr.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1812,7 +1876,14 @@
        "b": "Magnetic field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-m-unit.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.93,
+        "crop": [
+         0.375,
+         0.2944,
+         0.25,
+         0.3583
+        ]
        }
       },
       {
@@ -1820,7 +1891,14 @@
        "b": "Magnetic field",
        "img": {
         "src": "media/cards/L5-fields-g1-0-m-ex.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.169,
+        "crop": [
+         0.0688,
+         0.0139,
+         0.8646,
+         0.9861
+        ]
        }
       },
       {
@@ -1828,7 +1906,14 @@
        "b": "Light and radio waves",
        "img": {
         "src": "media/cards/L5-fields-g1-0-w-src.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.492,
+        "crop": [
+         0.2,
+         0.1611,
+         0.7583,
+         0.6778
+        ]
        }
       },
       {
@@ -1836,7 +1921,14 @@
        "b": "Light and radio waves",
        "img": {
         "src": "media/cards/L5-fields-g1-0-w-arr.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.905,
+        "crop": [
+         0.0521,
+         0.2556,
+         0.9208,
+         0.6444
+        ]
        }
       },
       {
@@ -1844,7 +1936,14 @@
        "b": "Light and radio waves",
        "img": {
         "src": "media/cards/L5-fields-g1-0-w-unit.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.434,
+        "crop": [
+         0.0792,
+         0.1528,
+         0.7917,
+         0.7361
+        ]
        }
       },
       {
@@ -1852,7 +1951,14 @@
        "b": "Light and radio waves",
        "img": {
         "src": "media/cards/L5-fields-g1-0-w-ex.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.906,
+        "crop": [
+         0.0938,
+         0.0667,
+         0.7146,
+         0.5
+        ]
        }
       }
      ]

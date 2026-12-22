@@ -964,7 +964,14 @@
        "b": "PULL. The tissue comes towards you.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.982,
+        "crop": [
+         0.27,
+         0.1217,
+         0.5538,
+         0.7517
+        ]
        }
       },
       {
@@ -976,7 +983,14 @@
        "b": "PUSH. Your foot sends the ball away.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.094,
+        "crop": [
+         0.0,
+         0.3633,
+         1.0,
+         0.6367
+        ]
        }
       },
       {
@@ -996,7 +1010,14 @@
        "b": "PUSH. Your finger presses it away.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.856,
+        "crop": [
+         0.3075,
+         0.0433,
+         0.5863,
+         0.9133
+        ]
        }
       },
       {
@@ -1008,7 +1029,14 @@
        "b": "PULL. The drawer slides out towards you.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.987,
+        "crop": [
+         0.17,
+         0.1083,
+         0.66,
+         0.8917
+        ]
        }
       },
       {
@@ -1016,7 +1044,14 @@
        "b": "PUSH. Your hand sends the ball away.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.845,
+        "crop": [
+         0.0762,
+         0.3267,
+         0.7912,
+         0.5717
+        ]
        }
       },
       {
@@ -1024,7 +1059,14 @@
        "b": "PULL. You pull the string towards you.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.448,
+        "crop": [
+         0.3212,
+         0.0433,
+         0.3212,
+         0.9567
+        ]
        }
       },
       {
@@ -1032,7 +1074,14 @@
        "b": "BOTH. You push the pin away and pull it back.",
        "img": {
         "src": "media/cards/push-and-pull-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.44,
+        "crop": [
+         0.1075,
+         0.1633,
+         0.785,
+         0.7267
+        ]
        }
       }
      ]

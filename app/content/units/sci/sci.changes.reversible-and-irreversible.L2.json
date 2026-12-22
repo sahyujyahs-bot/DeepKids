@@ -1067,7 +1067,14 @@
        "b": "Can go back. Roll it into a ball again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.498,
+        "crop": [
+         0.0988,
+         0.3683,
+         0.8025,
+         0.4283
+        ]
        }
       },
       {
@@ -1075,7 +1082,14 @@
        "b": "Cannot go back. Heat made a new material.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.205,
+        "crop": [
+         0.1362,
+         0.135,
+         0.7288,
+         0.8067
+        ]
        }
       },
       {
@@ -1083,7 +1097,14 @@
        "b": "Can go back. The ice melts into water.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.193,
+        "crop": [
+         0.16,
+         0.1783,
+         0.68,
+         0.76
+        ]
        }
       },
       {
@@ -1091,7 +1112,14 @@
        "b": "Cannot go back. Heat changed the batter for good.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.83,
+        "crop": [
+         0.1075,
+         0.3433,
+         0.7825,
+         0.57
+        ]
        }
       },
       {
@@ -1099,7 +1127,8 @@
        "b": "Can go back. It springs back straight.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1107,7 +1136,14 @@
        "b": "Cannot go back. The pieces cannot join again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.956,
+        "crop": [
+         0.0575,
+         0.31,
+         0.885,
+         0.6033
+        ]
        }
       },
       {
@@ -1115,7 +1151,14 @@
        "b": "Can go back. It springs back.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.1737,
+         0.3583,
+         0.6525,
+         0.545
+        ]
        }
       },
       {
@@ -1123,7 +1166,14 @@
        "b": "Cannot go back. It will never be a soft raw papad again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.14,
+        "crop": [
+         0.1488,
+         0.1183,
+         0.7025,
+         0.8217
+        ]
        }
       },
       {
@@ -1131,7 +1181,14 @@
        "b": "Can go back. It melts when warmed.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.798,
+        "crop": [
+         0.285,
+         0.2,
+         0.43,
+         0.7183
+        ]
        }
       },
       {
@@ -1139,7 +1196,14 @@
        "b": "Cannot go back. Heat changed the egg for good.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2112,
+         0.16,
+         0.5775,
+         0.77
+        ]
        }
       },
       {
@@ -1147,7 +1211,8 @@
        "b": "Can go back. Shake it out flat.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1155,7 +1220,14 @@
        "b": "Cannot go back. Popcorn cannot become a kernel again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.322,
+        "crop": [
+         0.1737,
+         0.2783,
+         0.6525,
+         0.6583
+        ]
        }
       },
       {
@@ -1163,7 +1235,14 @@
        "b": "Can go back. It springs back to its length.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.594,
+        "crop": [
+         0.1325,
+         0.41,
+         0.735,
+         0.2133
+        ]
        }
       },
       {
@@ -1171,7 +1250,14 @@
        "b": "Cannot go back. Fired clay never becomes soft clay again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.041,
+        "crop": [
+         0.1988,
+         0.1767,
+         0.6025,
+         0.7717
+        ]
        }
       },
       {
@@ -1179,7 +1265,14 @@
        "b": "Can go back. It creases again when you wear it.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.154,
+        "crop": [
+         0.12,
+         0.0933,
+         0.76,
+         0.8783
+        ]
        }
       },
       {
@@ -1187,7 +1280,14 @@
        "b": "Cannot go back. The wood has turned to ash and smoke.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.217,
+        "crop": [
+         0.16,
+         0.2267,
+         0.68,
+         0.745
+        ]
        }
       }
      ]
@@ -1288,7 +1388,14 @@
        "b": "Crouch down low and flat. You can stand up again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.213,
+        "crop": [
+         0.1593,
+         0.0742,
+         0.81,
+         0.89
+        ]
        }
       },
       {
@@ -1296,7 +1403,8 @@
        "b": "Bend over sideways like a ruler. You can stand straight again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1304,7 +1412,8 @@
        "b": "Twist your body round like a wet towel. You can untwist.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1312,7 +1421,8 @@
        "b": "Stretch up tall like a rubber band. You can shrink back.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1320,7 +1430,8 @@
        "b": "Go stiff and still, like frozen dough. When the caller says 'Warm hands!', go soft again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1328,7 +1439,14 @@
        "b": "Go soft and floppy again, like dough warming up.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.565,
+        "crop": [
+         0.096,
+         0.0946,
+         0.904,
+         0.7698
+        ]
        }
       },
       {
@@ -1336,7 +1454,14 @@
        "b": "Jump back to how you started.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.592,
+        "crop": [
+         0.0345,
+         0.0844,
+         0.9655,
+         0.8082
+        ]
        }
       },
       {
@@ -1344,7 +1469,14 @@
        "b": "Freeze in the shape you are in now. Cooked dough cannot go back, so stay still until the round ends.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.428,
+        "crop": [
+         0.0,
+         0.0921,
+         0.9731,
+         0.9079
+        ]
        }
       }
      ]

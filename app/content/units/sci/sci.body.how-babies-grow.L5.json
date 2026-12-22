@@ -630,7 +630,8 @@
        "b": "TRUE. The sperm cell's mitochondria are taken apart in the early embryo.",
        "img": {
         "src": "media/cards/how-babies-grow-L5-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -646,7 +647,8 @@
        "b": "FALSE. Only about 4 or 5 in 100 are. Most come within two weeks either side.",
        "img": {
         "src": "media/cards/how-babies-grow-L5-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -666,7 +668,14 @@
        "b": "FALSE. It usually begins between 8 and 13 in girls and between 9 and 14 in boys.",
        "img": {
         "src": "media/cards/how-babies-grow-L5-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.494,
+        "crop": [
+         0.0,
+         0.1458,
+         0.9578,
+         0.8542
+        ]
        }
       },
       {
@@ -674,7 +683,14 @@
        "b": "TRUE. So does an egg cell. Together they make 46.",
        "img": {
         "src": "media/cards/how-babies-grow-L5-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.833,
+        "crop": [
+         0.0384,
+         0.1765,
+         0.9251,
+         0.6726
+        ]
        }
       },
       {

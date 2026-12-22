@@ -284,28 +284,32 @@
        "f": "Bat",
        "img": {
         "src": "media/cards/sleep-g1-0-00.jpg",
-        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "House crow",
        "img": {
         "src": "media/cards/sleep-g1-0-01.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "Cat",
        "img": {
         "src": "media/cards/sleep-g1-0-02.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Honeybee",
        "img": {
         "src": "media/cards/sleep-g1-0-03.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.98
        }
       },
       "Upside-down jellyfish",
@@ -313,7 +317,8 @@
        "f": "Parrot",
        "img": {
         "src": "media/cards/sleep-g1-0-05.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "Newborn baby",
@@ -321,7 +326,8 @@
        "f": "Fish",
        "img": {
         "src": "media/cards/sleep-g1-0-07.jpg",
-        "credit": "Utain Pummarin, CC BY, via iNaturalist"
+        "credit": "Utain Pummarin, CC BY, via iNaturalist",
+        "ar": 1.495
        }
       }
      ]
@@ -411,7 +417,14 @@
        "b": "Helps. A wash is calm, and the body cools down after it, which helps sleep.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.547,
+        "crop": [
+         0.1075,
+         0.23,
+         0.785,
+         0.6767
+        ]
        }
       },
       {
@@ -419,7 +432,14 @@
        "b": "Helps. It is a calm step that tells your body bedtime is near.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.211,
+        "crop": [
+         0.065,
+         0.365,
+         0.8125,
+         0.49
+        ]
        }
       },
       {
@@ -427,7 +447,14 @@
        "b": "Helps. Soft, loose clothes are comfortable to sleep in.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.134,
+        "crop": [
+         0.1825,
+         0.1433,
+         0.635,
+         0.7467
+        ]
        }
       },
       {
@@ -435,7 +462,8 @@
        "b": "Helps. Dim light and a calm story get you ready to sleep.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -443,7 +471,8 @@
        "b": "Helps. A dark room tells your body it is night.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -455,7 +484,14 @@
        "b": "Helps. Quiet, slow sounds calm the body.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.045,
+        "crop": [
+         0.2412,
+         0.16,
+         0.4312,
+         0.55
+        ]
        }
       },
       {
@@ -463,7 +499,8 @@
        "b": "Helps. Talking about worries can calm you down.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -471,7 +508,8 @@
        "b": "Keeps you awake. Bright light and exciting shows push sleep later.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -479,7 +517,8 @@
        "b": "Keeps you awake. Running makes your heart beat fast. Play hard earlier in the day.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -487,7 +526,14 @@
        "b": "Keeps you awake. A big meal just before bed can make sleep hard, and sugar on teeth at night is bad for them.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.982,
+        "crop": [
+         0.0825,
+         0.2933,
+         0.835,
+         0.5617
+        ]
        }
       },
       {
@@ -495,7 +541,8 @@
        "b": "Keeps you awake. Bright light tells your body it is still day.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -503,7 +550,14 @@
        "b": "Keeps you awake. Noise can stop you falling asleep and wake you up.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.526,
+        "crop": [
+         0.1325,
+         0.2,
+         0.7612,
+         0.665
+        ]
        }
       },
       {
@@ -511,7 +565,14 @@
        "b": "Keeps you awake. Your body clock cannot learn when to make you sleepy.",
        "img": {
         "src": "media/cards/sleep-L2-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.101,
+        "crop": [
+         0.0388,
+         0.3017,
+         0.9225,
+         0.3967
+        ]
        }
       }
      ]

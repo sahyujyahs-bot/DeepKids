@@ -522,7 +522,14 @@
        "b": "About 120 days, which is four months.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.349,
+        "crop": [
+         0.0775,
+         0.0867,
+         0.87,
+         0.86
+        ]
        }
       },
       {
@@ -530,7 +537,14 @@
        "b": "206.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.033,
+        "crop": [
+         0.1975,
+         0.1017,
+         0.625,
+         0.8067
+        ]
        }
       },
       {
@@ -538,7 +552,14 @@
        "b": "About 700 kinds. One mouth holds a few hundred of them.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.505,
+        "crop": [
+         0.14,
+         0.2033,
+         0.6888,
+         0.61
+        ]
        }
       },
       {
@@ -558,7 +579,8 @@
        "b": "More than 140 crore, which is 1.4 billion.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -566,7 +588,14 @@
        "b": "About 800 crore, which is 8 billion.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.778,
+        "crop": [
+         0.0,
+         0.2506,
+         1.0,
+         0.7494
+        ]
        }
       },
       {
@@ -574,7 +603,14 @@
        "b": "About 86 billion, which is 8,600 crore. Suzana Herculano-Houzel's team counted them in 2009.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2175,
+         0.0583,
+         0.7012,
+         0.935
+        ]
        }
       },
       {
@@ -586,7 +622,8 @@
        "b": "About 3 trillion, which is 3 lakh crore.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -598,7 +635,14 @@
        "b": "About 38 trillion, which is 38 lakh crore.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.288,
+        "crop": [
+         0.0775,
+         0.1033,
+         0.8325,
+         0.8617
+        ]
        }
       },
       {
@@ -606,7 +650,14 @@
        "b": "About 100 trillion. One cell has more atoms than your body has cells.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.122,
+        "crop": [
+         0.1562,
+         0.0917,
+         0.6875,
+         0.8167
+        ]
        }
       },
       {
@@ -614,7 +665,14 @@
        "b": "About 20,000 trillion. A team counted samples from all over the world in 2022.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.835,
+        "crop": [
+         0.0,
+         0.2737,
+         1.0,
+         0.7263
+        ]
        }
       },
       {
@@ -622,7 +680,14 @@
        "b": "About 1 followed by 30 zeros. That is a million trillion trillion.",
        "img": {
         "src": "media/cards/cells-L5-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.226,
+        "crop": [
+         0.096,
+         0.0435,
+         0.8119,
+         0.8824
+        ]
        }
       }
      ]
@@ -728,7 +793,14 @@
        "b": "My own living cell. She has no nucleus, but she is alive and carries oxygen.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.349,
+        "crop": [
+         0.0775,
+         0.0867,
+         0.87,
+         0.86
+        ]
        }
       },
       {
@@ -736,7 +808,14 @@
        "b": "A living guest. She is a single cell with her own instructions.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.505,
+        "crop": [
+         0.14,
+         0.2033,
+         0.6888,
+         0.61
+        ]
        }
       },
       {
@@ -744,7 +823,14 @@
        "b": "Not alive. Cells built it before the tooth came through, and it has no cells in it.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.776,
+        "crop": [
+         0.245,
+         0.085,
+         0.51,
+         0.8767
+        ]
        }
       },
       {
@@ -752,7 +838,8 @@
        "b": "Not alive. It is made of dead cells packed with a tough material. The root under the skin is alive.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -760,7 +847,14 @@
        "b": "My own living cell. Most of them are as old as you are.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2175,
+         0.0583,
+         0.7012,
+         0.935
+        ]
        }
       },
       {
@@ -768,7 +862,14 @@
        "b": "A living guest. Yeasts are single-celled fungi, and they live on everyone's skin.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.146,
+        "crop": [
+         0.1925,
+         0.1233,
+         0.6975,
+         0.8117
+        ]
        }
       },
       {
@@ -780,7 +881,14 @@
        "b": "Not alive. That is why cutting it does not hurt.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.692,
+        "crop": [
+         0.295,
+         0.21,
+         0.41,
+         0.79
+        ]
        }
       },
       {
@@ -788,7 +896,14 @@
        "b": "My own living cell. She senses, follows and swallows.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.825,
+        "crop": [
+         0.1325,
+         0.2467,
+         0.6637,
+         0.485
+        ]
        }
       },
       {
@@ -800,7 +915,14 @@
        "b": "Not alive. More than half of your body is water, and your cells live in it.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.253,
+        "crop": [
+         0.095,
+         0.135,
+         0.81,
+         0.8617
+        ]
        }
       },
       {
@@ -808,7 +930,8 @@
        "b": "Not alive now. It was one of your living cells a few weeks ago.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -816,7 +939,14 @@
        "b": "Argue it. Bone is hard mineral, which is not alive, with living bone cells sitting inside it.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.033,
+        "crop": [
+         0.1975,
+         0.1017,
+         0.625,
+         0.8067
+        ]
        }
       },
       {
@@ -824,7 +954,14 @@
        "b": "Argue it. It is part of your cell. But its ancestors were free bacteria, and it still has its own instructions.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.598,
+        "crop": [
+         0.1325,
+         0.1933,
+         0.735,
+         0.6133
+        ]
        }
       },
       {
@@ -840,7 +977,14 @@
        "b": "Argue it. She is a living guest, but she may only be passing through.",
        "img": {
         "src": "media/cards/cells-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.919,
+        "crop": [
+         0.145,
+         0.3967,
+         0.71,
+         0.4933
+        ]
        }
       },
       {

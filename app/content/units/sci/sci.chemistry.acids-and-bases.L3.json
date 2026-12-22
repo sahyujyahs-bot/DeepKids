@@ -1993,7 +1993,14 @@
        "b": "Sour (acid). Cabbage water turns pink or red.",
        "img": {
         "src": "media/cards/acids-and-bases-g1-0-00.jpg",
-        "credit": "liz west from Boxborough, MA, USA, CC BY 2.0, via Wikimedia Commons"
+        "credit": "liz west from Boxborough, MA, USA, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.482,
+        "crop": [
+         0.0256,
+         0.0567,
+         0.9322,
+         0.9433
+        ]
        }
       },
       {
@@ -2001,7 +2008,14 @@
        "b": "Sour (acid). Cabbage water turns pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.404,
+        "crop": [
+         0.3688,
+         0.09,
+         0.2625,
+         0.8667
+        ]
        }
       },
       {
@@ -2009,7 +2023,14 @@
        "b": "Sour (acid). Cabbage water turns pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.383,
+        "crop": [
+         0.2562,
+         0.2933,
+         0.6225,
+         0.6
+        ]
        }
       },
       {
@@ -2017,7 +2038,14 @@
        "b": "Sour (acid). Cabbage water turns pink-purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.857,
+        "crop": [
+         0.0,
+         0.5333,
+         1.0,
+         0.4667
+        ]
        }
       },
       {
@@ -2025,7 +2053,14 @@
        "b": "Sour (acid), a weak one. Cabbage water turns pink-purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.658,
+        "crop": [
+         0.3175,
+         0.1583,
+         0.3775,
+         0.765
+        ]
        }
       },
       {
@@ -2033,7 +2068,14 @@
        "b": "Sour (acid). Cabbage water turns pinkish.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.295,
+        "crop": [
+         0.245,
+         0.2933,
+         0.6038,
+         0.6217
+        ]
        }
       },
       {
@@ -2041,7 +2083,8 @@
        "b": "Sour (acid). Cabbage water turns pink.",
        "img": {
         "src": "media/cards/acids-and-bases-g1-0-06.jpg",
-        "credit": "rajesh rocky, CC BY, via iNaturalist"
+        "credit": "rajesh rocky, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -2049,7 +2092,8 @@
        "b": "Soapy (base). Cabbage water turns blue-green.",
        "img": {
         "src": "media/cards/acids-and-bases-g1-0-07.jpg",
-        "credit": "No machine-readable author provided. Lacrimosus assumed (based on copyright clai, Public domain, via Wikimedia Commons"
+        "credit": "No machine-readable author provided. Lacrimosus assumed (based on copyright clai, Public domain, via Wikimedia Commons",
+        "ar": 1.531
        }
       },
       {
@@ -2057,7 +2101,14 @@
        "b": "Soapy (base). Cabbage water turns green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.24,
+        "crop": [
+         0.22,
+         0.22,
+         0.685,
+         0.7367
+        ]
        }
       },
       {
@@ -2065,7 +2116,14 @@
        "b": "Soapy (base), a weak one. Cabbage water turns blue.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.382,
+        "crop": [
+         0.22,
+         0.3267,
+         0.6012,
+         0.58
+        ]
        }
       },
       {
@@ -2073,7 +2131,14 @@
        "b": "Soapy (base). Cabbage water turns green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.22,
+        "crop": [
+         0.22,
+         0.3267,
+         0.5962,
+         0.6517
+        ]
        }
       },
       {
@@ -2081,7 +2146,14 @@
        "b": "Soapy (base), a strong one. Grown-ups only: it burns.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.271,
+        "crop": [
+         0.195,
+         0.1167,
+         0.7212,
+         0.7567
+        ]
        }
       },
       {
@@ -2089,7 +2161,14 @@
        "b": "Sour (acid): many are a strong acid. Grown-ups only: it burns.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.027,
+        "crop": [
+         0.3012,
+         0.1433,
+         0.6275,
+         0.815
+        ]
        }
       },
       {
@@ -2097,7 +2176,14 @@
        "b": "Neutral. Cabbage water stays purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.301,
+        "crop": [
+         0.1425,
+         0.1933,
+         0.7125,
+         0.73
+        ]
        }
       },
       {
@@ -2105,7 +2191,14 @@
        "b": "Neutral. Cabbage water stays purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.35,
+        "crop": [
+         0.1888,
+         0.31,
+         0.6312,
+         0.6233
+        ]
        }
       },
       {
@@ -2113,7 +2206,14 @@
        "b": "Neutral. Salty is not sour. Cabbage water stays purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.324,
+        "crop": [
+         0.2013,
+         0.3083,
+         0.6288,
+         0.6333
+        ]
        }
       },
       {
@@ -2121,7 +2221,14 @@
        "b": "Neutral. Milk is almost neutral, only a tiny bit acidic. Cabbage water stays purple or lilac.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.376,
+        "crop": [
+         0.1888,
+         0.2983,
+         0.6538,
+         0.6333
+        ]
        }
       },
       {
@@ -2129,7 +2236,14 @@
        "b": "Sour (acid), but only just. Rainwater takes in carbon dioxide from the air. Cabbage water turns pale pink-purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.102,
+        "crop": [
+         0.1512,
+         0.0733,
+         0.7163,
+         0.8667
+        ]
        }
       }
      ]
@@ -2237,7 +2351,8 @@
        "b": "Put your token on square 2.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2245,7 +2360,8 @@
        "b": "Put your token on square 3.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2253,7 +2369,8 @@
        "b": "Put your token on square 5.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-1-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2261,7 +2378,8 @@
        "b": "Put your token on square 9.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-1-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2269,7 +2387,8 @@
        "b": "Put your token on square 10.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2277,7 +2396,8 @@
        "b": "Put your token on square 12.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-1-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -2291,7 +2411,8 @@
        "b": "Move 2 squares towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2299,7 +2420,8 @@
        "b": "Move 2 squares towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2307,7 +2429,8 @@
        "b": "Move 2 squares towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2315,7 +2438,8 @@
        "b": "Move 2 squares towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2323,7 +2447,8 @@
        "b": "Move 2 squares towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2331,7 +2456,8 @@
        "b": "Move 1 square towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2339,7 +2465,8 @@
        "b": "Move 1 square towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2347,7 +2474,8 @@
        "b": "Move 1 square towards pink.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2355,7 +2483,8 @@
        "b": "Move 1 square towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2363,7 +2492,8 @@
        "b": "Move 1 square towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2371,7 +2501,8 @@
        "b": "Move 1 square towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2379,7 +2510,8 @@
        "b": "Move 2 squares towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2387,7 +2519,8 @@
        "b": "Move 2 squares towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2395,7 +2528,8 @@
        "b": "Move 2 squares towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2403,7 +2537,8 @@
        "b": "Move 2 squares towards green.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2411,7 +2546,8 @@
        "b": "Sugar is neutral. Stay where you are.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2419,7 +2555,8 @@
        "b": "Sugar is neutral. Stay where you are.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2427,7 +2564,8 @@
        "b": "Salt is neutral. Stay where you are.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2435,7 +2573,8 @@
        "b": "Salt is neutral. Stay where you are.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2443,7 +2582,8 @@
        "b": "Lots of water makes it weaker. Move 1 square towards purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2451,7 +2591,8 @@
        "b": "Lots of water makes it weaker. Move 1 square towards purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2459,7 +2600,8 @@
        "b": "Lots of water makes it weaker. Move 1 square towards purple.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2467,7 +2609,8 @@
        "b": "Move 1 square towards pink or 1 square towards green. You choose.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2475,7 +2618,8 @@
        "b": "Move 1 square towards pink or 1 square towards green. You choose.",
        "img": {
         "src": "media/cards/acids-and-bases-L3-g2-2-23.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

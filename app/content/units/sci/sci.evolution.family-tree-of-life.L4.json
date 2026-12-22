@@ -1030,7 +1030,8 @@
        "b": "No backbone. A bee is an insect, and an insect's skeleton is a hard shell on the outside.",
        "img": {
         "src": "media/cards/family-tree-of-life-L4-g1-1-00.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.979
        }
       },
       {
@@ -1038,7 +1039,8 @@
        "b": "No backbone. She has a soft body of rings and no bones at all.",
        "img": {
         "src": "media/cards/family-tree-of-life-L4-g1-1-01.jpg",
-        "credit": "José Garrido, CC BY, via iNaturalist"
+        "credit": "José Garrido, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -1114,7 +1116,8 @@
        "b": "Hair and milk. A bat has wings, but she also has hair and feeds her baby milk. Her wing is a hand with skin stretched between long fingers.",
        "img": {
         "src": "media/cards/family-tree-of-life-L4-g1-1-19.jpg",
-        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {

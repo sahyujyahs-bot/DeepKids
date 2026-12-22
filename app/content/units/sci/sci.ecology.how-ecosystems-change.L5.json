@@ -553,7 +553,8 @@
        "b": "Pioneer. Grasshoppers follow the grass as soon as it grows.",
        "img": {
         "src": "media/cards/how-ecosystems-change-L5-g1-0-06.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.518
        }
       },
       {
@@ -617,7 +618,8 @@
        "b": "Old forest. Big dead trunks exist only where big trees have lived and died.",
        "img": {
         "src": "media/cards/how-ecosystems-change-L5-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

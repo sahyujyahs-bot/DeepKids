@@ -1032,7 +1032,14 @@
        "b": "Solid. It keeps its own shape.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.773,
+        "crop": [
+         0.2888,
+         0.1117,
+         0.4738,
+         0.8167
+        ]
        }
       },
       {
@@ -1040,7 +1047,14 @@
        "b": "Solid. Ice is water as a solid.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.877,
+        "crop": [
+         0.2762,
+         0.1767,
+         0.4475,
+         0.68
+        ]
        }
       },
       {
@@ -1048,7 +1062,14 @@
        "b": "Solid. It keeps its own shape.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.029,
+        "crop": [
+         0.145,
+         0.1767,
+         0.71,
+         0.4667
+        ]
        }
       },
       {
@@ -1056,7 +1077,14 @@
        "b": "Solid. It keeps its own shape.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.851,
+        "crop": [
+         0.1338,
+         0.3317,
+         0.7412,
+         0.3467
+        ]
        }
       },
       {
@@ -1064,7 +1092,14 @@
        "b": "Solid. It keeps its own shape.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.145,
+         0.26,
+         0.6975,
+         0.58
+        ]
        }
       },
       {
@@ -1072,7 +1107,14 @@
        "b": "Solid, while it is frozen. When it melts, it becomes a liquid.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.44,
+        "crop": [
+         0.3575,
+         0.11,
+         0.285,
+         0.8633
+        ]
        }
       },
       {
@@ -1080,7 +1122,14 @@
        "b": "Liquid. It flows and takes the shape of the glass.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.706,
+        "crop": [
+         0.345,
+         0.1767,
+         0.36,
+         0.68
+        ]
        }
       },
       {
@@ -1088,7 +1137,14 @@
        "b": "Liquid. It takes the shape of each bowl.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.17,
+         0.225,
+         0.66,
+         0.665
+        ]
        }
       },
       {
@@ -1096,7 +1152,14 @@
        "b": "Liquid. It takes the shape of the inside of the coconut.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.779,
+        "crop": [
+         0.245,
+         0.0333,
+         0.51,
+         0.8733
+        ]
        }
       },
       {
@@ -1104,7 +1167,14 @@
        "b": "Liquid. It flows slowly, but it still takes the shape of its jar.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.745,
+        "crop": [
+         0.2825,
+         0.2217,
+         0.435,
+         0.7783
+        ]
        }
       },
       {
@@ -1112,7 +1182,14 @@
        "b": "Liquid. When it cools, it can set into a soft solid.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.312,
+        "crop": [
+         0.195,
+         0.2367,
+         0.61,
+         0.62
+        ]
        }
       },
       {
@@ -1120,7 +1197,8 @@
        "b": "Liquid. Rain is drops of liquid water.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1128,7 +1206,14 @@
        "b": "Gas. It fills the whole balloon.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.633,
+        "crop": [
+         0.2888,
+         0.11,
+         0.4225,
+         0.89
+        ]
        }
       },
       {
@@ -1136,7 +1221,14 @@
        "b": "Gas. The bubbles are a gas called carbon dioxide.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.707,
+        "crop": [
+         0.3325,
+         0.1517,
+         0.3912,
+         0.7383
+        ]
        }
       },
       {
@@ -1144,7 +1236,14 @@
        "b": "Gas. That is real steam, which is invisible.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.53,
+        "crop": [
+         0.0588,
+         0.0567,
+         0.8988,
+         0.7833
+        ]
        }
       },
       {
@@ -1152,7 +1251,14 @@
        "b": "Gas. You breathe out air.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g1-1-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.269,
+        "crop": [
+         0.0,
+         0.0,
+         0.9155,
+         0.9616
+        ]
        }
       }
      ]
@@ -1234,7 +1340,8 @@
        "b": "Freeze close together and hold hands or shoulders. Do not move from your spot.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1242,7 +1349,8 @@
        "b": "Stay close and touch shoulders, but slide past each other slowly.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1250,7 +1358,14 @@
        "b": "Let go and spread out to every corner of the room.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.413,
+        "crop": [
+         0.0,
+         0.1151,
+         0.9386,
+         0.8849
+        ]
        }
       },
       {
@@ -1258,7 +1373,14 @@
        "b": "Water turns to ice. Freeze close together.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.364,
+        "crop": [
+         0.0,
+         0.1228,
+         0.8983,
+         0.8772
+        ]
        }
       },
       {
@@ -1266,7 +1388,14 @@
        "b": "Water turns to steam. Spread out to the corners.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.267,
+        "crop": [
+         0.0979,
+         0.0512,
+         0.9021,
+         0.9488
+        ]
        }
       },
       {
@@ -1274,7 +1403,14 @@
        "b": "Ice melts into water. Loosen up and slide.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.0576,
+         0.0512,
+         0.9424,
+         0.9488
+        ]
        }
       },
       {
@@ -1282,7 +1418,14 @@
        "b": "Steam turns back into water drops. Come close and slide.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.317,
+        "crop": [
+         0.0,
+         0.0512,
+         0.9328,
+         0.9437
+        ]
        }
       },
       {
@@ -1290,7 +1433,14 @@
        "b": "Water takes the shape of the bowl. Move to fill a circle on the floor.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.269,
+        "crop": [
+         0.0,
+         0.0486,
+         0.906,
+         0.9514
+        ]
        }
       },
       {
@@ -1298,7 +1448,14 @@
        "b": "Water takes the shape of the bottle. Line up close in a thin line.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.298,
+        "crop": [
+         0.096,
+         0.0,
+         0.904,
+         0.9284
+        ]
        }
       },
       {
@@ -1306,7 +1463,14 @@
        "b": "Ice keeps its shape. Hold on tight. You cannot squeeze into a line.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.409,
+        "crop": [
+         0.0345,
+         0.0,
+         0.9655,
+         0.913
+        ]
        }
       },
       {
@@ -1314,7 +1478,14 @@
        "b": "A gas fills all the space. Spread out across the whole room.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.384,
+        "crop": [
+         0.094,
+         0.1279,
+         0.906,
+         0.8721
+        ]
        }
       },
       {
@@ -1322,7 +1493,14 @@
        "b": "Liquid milk freezes into a solid. Freeze close together.",
        "img": {
         "src": "media/cards/solids-liquids-gases-L2-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.423,
+        "crop": [
+         0.0633,
+         0.1228,
+         0.9367,
+         0.8772
+        ]
        }
       }
      ]

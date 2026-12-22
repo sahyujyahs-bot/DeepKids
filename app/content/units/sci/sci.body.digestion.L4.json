@@ -518,7 +518,8 @@
        "b": "Small intestine. The fingers are villi.",
        "img": {
         "src": "media/cards/digestion-L4-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -538,7 +539,8 @@
        "b": "Large intestine. The bacteria also make gases and vitamin K.",
        "img": {
         "src": "media/cards/digestion-L4-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

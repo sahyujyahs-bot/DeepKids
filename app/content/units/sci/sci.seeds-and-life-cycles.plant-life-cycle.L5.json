@@ -816,7 +816,14 @@
        "b": "About 3 months. An annual.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.128,
+        "crop": [
+         0.0,
+         0.3733,
+         1.0,
+         0.6267
+        ]
        }
       },
       {
@@ -824,7 +831,14 @@
        "b": "About 4 months. An annual.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.575,
+        "crop": [
+         0.0,
+         0.1533,
+         1.0,
+         0.8467
+        ]
        }
       },
       {
@@ -832,7 +846,14 @@
        "b": "About 5 months. An annual.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.874,
+        "crop": [
+         0.0,
+         0.2883,
+         1.0,
+         0.7117
+        ]
        }
       },
       {
@@ -840,7 +861,8 @@
        "b": "About 1 year. The stem flowers once and dies. The clump is a perennial and sends up new stems.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -848,7 +870,14 @@
        "b": "2 years. A biennial.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.688,
+        "crop": [
+         0.0,
+         0.21,
+         1.0,
+         0.79
+        ]
        }
       },
       {
@@ -864,7 +893,14 @@
        "b": "About 48 years. A perennial that flowers once and dies.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.498,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.89
+        ]
        }
       },
       {
@@ -872,7 +908,8 @@
        "b": "Many decades, often put at 30 to 80 years. A perennial that flowers once and dies.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -880,7 +917,14 @@
        "b": "About 80 years. A perennial that flowers every month once grown.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.493,
+        "crop": [
+         0.0,
+         0.1067,
+         1.0,
+         0.8933
+        ]
        }
       },
       {
@@ -888,7 +932,14 @@
        "b": "About 100 years, and sometimes much more. A perennial.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.937,
+        "crop": [
+         0.0,
+         0.3117,
+         1.0,
+         0.6883
+        ]
        }
       },
       {
@@ -900,7 +951,14 @@
        "b": "Said to be more than 550 years so far. A perennial.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.025,
+        "crop": [
+         0.0,
+         0.3417,
+         1.0,
+         0.6583
+        ]
        }
       },
       {
@@ -908,7 +966,8 @@
        "b": "More than 2,000 years, measured by carbon dating. A perennial.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -916,7 +975,14 @@
        "b": "More than 2,200 years so far. The old chronicles of Sri Lanka record the planting.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.626,
+        "crop": [
+         0.0,
+         0.18,
+         1.0,
+         0.82
+        ]
        }
       },
       {
@@ -924,7 +990,14 @@
        "b": "More than 3,000 years, counted in rings. A perennial and a conifer.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -932,7 +1005,8 @@
        "b": "About 4,800 years, counted in rings. A perennial and a conifer.",
        "img": {
         "src": "media/cards/plant-life-cycle-L5-g2-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

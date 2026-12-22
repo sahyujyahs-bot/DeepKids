@@ -1795,7 +1795,14 @@
        "b": "Shadow 2, from above: a circle. The object is a ball.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1811,7 +1818,14 @@
        "b": "Shadow 2, from above: a circle. The object is a cone standing on its flat base.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1819,7 +1833,14 @@
        "b": "Shadow 2, from above: a square. The object is a pyramid with a square base, standing on its base.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1827,7 +1848,14 @@
        "b": "Shadow 2, from above: a square. The object is a cube.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1839,7 +1867,14 @@
        "b": "Shadow 2, from above: a ring, which is a circle with a hole in it. The object is a tube of rolled paper standing upright.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1855,7 +1890,14 @@
        "b": "Shadow 2, from above: a rectangle. The object is a tent-shaped box, like a roof, sitting on the table.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1863,7 +1905,14 @@
        "b": "Shadow 2, from above: a long rectangle. The object is a long rolling pin lying left to right.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1871,7 +1920,14 @@
        "b": "Shadow 2, from above: a triangle. The object is a cone lying on its side.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {
@@ -1879,7 +1935,14 @@
        "b": "Shadow 2, from above: a thin line. The object is a plate standing on its edge, facing you.",
        "img": {
         "src": "media/cards/perception-and-reality-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.785,
+         0.8133
+        ]
        }
       },
       {

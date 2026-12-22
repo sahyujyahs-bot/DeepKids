@@ -513,7 +513,14 @@
        "b": "A laddu is mostly sugar and fat. The sugar enters the blood fast.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.997,
+        "crop": [
+         0.2562,
+         0.1733,
+         0.4875,
+         0.6517
+        ]
        }
       },
       {
@@ -533,7 +540,8 @@
        "b": "Working muscles take in lots of sugar to burn.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -553,7 +561,14 @@
        "b": "A guava has little sugar and a lot of fibre, which slows the rise.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.837,
+        "crop": [
+         0.28,
+         0.1283,
+         0.4488,
+         0.715
+        ]
        }
       },
       {
@@ -565,7 +580,14 @@
        "b": "Hours of running burn a lot of sugar.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.23,
+        "crop": [
+         0.175,
+         0.1933,
+         0.6012,
+         0.6517
+        ]
        }
       },
       {
@@ -605,7 +627,14 @@
        "b": "A banana has natural sugar, so the level rises.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-1-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.134,
+        "crop": [
+         0.1062,
+         0.22,
+         0.7738,
+         0.4833
+        ]
        }
       },
       {
@@ -613,7 +642,8 @@
        "b": "Swimming works your whole body and burns sugar quickly.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-1-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -631,7 +661,14 @@
        "b": "The pancreas releases a small amount of insulin, and cells take a little sugar from the blood.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.678,
+        "crop": [
+         0.1248,
+         0.2353,
+         0.8407,
+         0.6675
+        ]
        }
       },
       {
@@ -639,7 +676,14 @@
        "b": "A medium amount of insulin. Cells take in a fair amount of sugar.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.487,
+        "crop": [
+         0.094,
+         0.2174,
+         0.8733,
+         0.7826
+        ]
        }
       },
       {
@@ -647,7 +691,8 @@
        "b": "A large amount of insulin. Cells take in a lot of sugar, and the level falls fast.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -655,7 +700,14 @@
        "b": "The pancreas releases a small amount of glucagon. The liver releases a little stored sugar.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.599,
+        "crop": [
+         0.1344,
+         0.179,
+         0.8656,
+         0.7212
+        ]
        }
       },
       {
@@ -663,7 +715,14 @@
        "b": "A medium amount of glucagon. The liver releases a fair amount of sugar.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.475,
+        "crop": [
+         0.142,
+         0.1432,
+         0.8407,
+         0.7596
+        ]
        }
       },
       {
@@ -675,7 +734,14 @@
        "b": "Insulin tells the liver to turn spare sugar into glycogen, a starchy store.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.311,
+        "crop": [
+         0.0,
+         0.0128,
+         0.9309,
+         0.9463
+        ]
        }
       },
       {
@@ -683,7 +749,14 @@
        "b": "Glucagon tells the liver to break glycogen down into sugar and release it.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.232,
+        "crop": [
+         0.094,
+         0.0,
+         0.8964,
+         0.9693
+        ]
        }
       },
       {
@@ -691,7 +764,14 @@
        "b": "Insulin helps muscle cells take in sugar for the work they are doing.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.5,
+        "crop": [
+         0.023,
+         0.0639,
+         0.9501,
+         0.844
+        ]
        }
       },
       {
@@ -699,7 +779,8 @@
        "b": "Sometimes the best response is none, because the level is already near right.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -707,7 +788,14 @@
        "b": "The pancreas releases a small amount of insulin, and cells take a little sugar from the blood.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.678,
+        "crop": [
+         0.1248,
+         0.2353,
+         0.8407,
+         0.6675
+        ]
        }
       },
       {
@@ -715,7 +803,14 @@
        "b": "The pancreas releases a small amount of glucagon. The liver releases a little stored sugar.",
        "img": {
         "src": "media/cards/keeping-balance-L4-g1-2-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.599,
+        "crop": [
+         0.1344,
+         0.179,
+         0.8656,
+         0.7212
+        ]
        }
       }
      ]

@@ -280,7 +280,8 @@
        "b": "A bird. She has feathers, even though she can hardly fly.",
        "img": {
         "src": "media/cards/birds-g1-0-00.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -288,7 +289,8 @@
        "b": "Not a bird. A bat flies, but has fur and no feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-01.jpg",
-        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -296,7 +298,8 @@
        "b": "A bird. An ostrich cannot fly, but has feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-02.jpg",
-        "credit": "Andrew Allen, CC BY, via iNaturalist"
+        "credit": "Andrew Allen, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -304,7 +307,8 @@
        "b": "Not a bird. A butterfly is an insect, with tiny scales on the wings.",
        "img": {
         "src": "media/cards/birds-g1-0-03.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -312,7 +316,14 @@
        "b": "A bird. Feathers, a beak, two wings, two legs.",
        "img": {
         "src": "media/cards/birds-g1-0-04.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 2.182,
+        "crop": [
+         0.0189,
+         0.1577,
+         0.9744,
+         0.6341
+        ]
        }
       },
       {
@@ -320,7 +331,8 @@
        "b": "Not a bird. A fly is an insect with six legs and no feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-05.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -328,7 +340,14 @@
        "b": "A bird. A penguin swims instead of flying, and has feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-06.jpg",
-        "credit": "Seig, CC BY, via iNaturalist"
+        "credit": "Seig, CC BY, via iNaturalist",
+        "ar": 0.758,
+        "crop": [
+         0.4711,
+         0.2284,
+         0.4778,
+         0.7662
+        ]
        }
       },
       {
@@ -336,7 +355,14 @@
        "b": "A bird. His long tail is made of feathers.",
        "img": {
         "src": "media/cards/birds-g1-0-07.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.869,
+        "crop": [
+         0.0208,
+         0.0986,
+         0.9792,
+         0.9014
+        ]
        }
       },
       {
@@ -344,7 +370,14 @@
        "b": "Not a bird. A paper kite flies, but was never alive.",
        "img": {
         "src": "media/cards/birds-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.635,
+        "crop": [
+         0.2825,
+         0.0767,
+         0.435,
+         0.9133
+        ]
        }
       },
       {
@@ -352,7 +385,8 @@
        "b": "A bird. This kite is a bird of prey with feathers. The paper kite is a different thing.",
        "img": {
         "src": "media/cards/birds-g1-0-09.jpg",
-        "credit": "Tero Linjama, CC0, via iNaturalist"
+        "credit": "Tero Linjama, CC0, via iNaturalist",
+        "ar": 1.355
        }
       },
       {
@@ -360,7 +394,8 @@
        "b": "A bird. Her feathers keep her dry in the water.",
        "img": {
         "src": "media/cards/birds-g1-0-10.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -368,7 +403,14 @@
        "b": "Not a bird. An aeroplane flies, but has no feathers and is a machine.",
        "img": {
         "src": "media/cards/birds-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.69,
+        "crop": [
+         0.07,
+         0.085,
+         0.8725,
+         0.6883
+        ]
        }
       }
      ]
@@ -470,7 +512,8 @@
        "b": "Call 'pit-pit-pit-pit' fast. Birds fly to the safe place.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -478,7 +521,8 @@
        "b": "Call one long 'seeee'. Birds freeze and stay still.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -486,7 +530,14 @@
        "b": "Call 'chuk-chuk'. Birds come to the lookout.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.432,
+        "crop": [
+         0.0461,
+         0.0,
+         0.9539,
+         0.8875
+        ]
        }
       },
       {
@@ -498,7 +549,8 @@
        "b": "Sing a long, happy tune. Birds go back to pecking.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -506,7 +558,14 @@
        "b": "Call 'cheep cheep'. The nearest bird brings you a paper scrap as a pretend worm.",
        "img": {
         "src": "media/cards/birds-L1-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.48,
+        "crop": [
+         0.0,
+         0.0,
+         0.9885,
+         0.89
+        ]
        }
       }
      ]

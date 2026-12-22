@@ -412,7 +412,8 @@
        "b": "YES. Thermus aquaticus bacteria live here. Liquid water, and energy from the chemicals.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-00.jpg",
-        "credit": "Jim Peaco, National Park Service, Public domain, via Wikimedia Commons"
+        "credit": "Jim Peaco, National Park Service, Public domain, via Wikimedia Commons",
+        "ar": 1.568
        }
       },
       {
@@ -428,7 +429,8 @@
        "b": "YES. Bacteria and tiny algae live in the liquid channels, not in the solid ice.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-03.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 2.105
        }
       },
       {
@@ -440,7 +442,8 @@
        "b": "YES. Tardigrades live in damp moss.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-05.jpg",
-        "credit": "muddytortoise, CC BY, via iNaturalist"
+        "credit": "muddytortoise, CC BY, via iNaturalist",
+        "ar": 1.424
        }
       },
       {
@@ -448,7 +451,14 @@
        "b": "YES. Curd bacteria live and grow here, in the liquid part of the curd.",
        "img": {
         "src": "media/cards/life-beyond-earth-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.67,
+        "crop": [
+         0.0,
+         0.2017,
+         1.0,
+         0.7983
+        ]
        }
       },
       {
@@ -456,7 +466,8 @@
        "b": "YES. Hundreds of kinds of bacteria live in the water of your saliva.",
        "img": {
         "src": "media/cards/life-beyond-earth-L3-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -472,7 +483,8 @@
        "b": "NO. With no air and no liquid water, nothing could grow. No life has ever been found there.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-10.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 0.987
        }
       },
       {
@@ -480,7 +492,8 @@
        "b": "NO. It is far too hot for liquid water, so life could not grow there.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-11.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.268
        }
       },
       {
@@ -488,7 +501,8 @@
        "b": "UNKNOWN. No life has been found, but Mars once had lakes. Nobody knows if anything lived there.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-12.jpg",
-        "credit": "NASA/JPL-Caltech/ASU/MSSS, public domain"
+        "credit": "NASA/JPL-Caltech/ASU/MSSS, public domain",
+        "ar": 5.769
        }
       },
       {
@@ -500,7 +514,8 @@
        "b": "UNKNOWN. Liquid salty water, so it is one of the best places to look.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-14.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -508,7 +523,8 @@
        "b": "UNKNOWN. Salty water and chemicals that life uses, but nobody has looked inside.",
        "img": {
         "src": "media/cards/life-beyond-earth-g1-0-15.jpg",
-        "credit": "NASA/JPL-Caltech, public domain"
+        "credit": "NASA/JPL-Caltech, public domain",
+        "ar": 0.795
        }
       }
      ]
@@ -630,7 +646,8 @@
        "b": "HOT",
        "img": {
         "src": "media/cards/life-beyond-earth-L3-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -642,7 +659,8 @@
        "b": "COLD and SALTY. Stand between the two corners.",
        "img": {
         "src": "media/cards/life-beyond-earth-L3-g2-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -670,7 +688,8 @@
        "b": "DRY",
        "img": {
         "src": "media/cards/life-beyond-earth-L3-g2-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -678,7 +697,8 @@
        "b": "COLD",
        "img": {
         "src": "media/cards/life-beyond-earth-g2-1-10.jpg",
-        "credit": "John Barkla, CC BY, via iNaturalist"
+        "credit": "John Barkla, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -686,7 +706,8 @@
        "b": "DRY",
        "img": {
         "src": "media/cards/life-beyond-earth-g2-1-11.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]

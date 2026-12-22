@@ -1759,7 +1759,14 @@
        "b": "Year: 1498",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-ship.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.543,
+        "crop": [
+         0.0,
+         0.1361,
+         1.0,
+         0.8639
+        ]
        }
       },
       {
@@ -1767,7 +1774,14 @@
        "b": "Year: 1600",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-charter.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.581,
+        "crop": [
+         0.1542,
+         0.2083,
+         0.6917,
+         0.5833
+        ]
        }
       },
       {
@@ -1775,7 +1789,14 @@
        "b": "Year: 1757",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-cannon-tree.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.739,
+        "crop": [
+         0.0,
+         0.2333,
+         1.0,
+         0.7667
+        ]
        }
       },
       {
@@ -1783,7 +1804,14 @@
        "b": "Year: 1764",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-swords.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.524,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.875
+        ]
        }
       },
       {
@@ -1791,7 +1819,14 @@
        "b": "Year: 1765",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-diwani.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.695,
+        "crop": [
+         0.0771,
+         0.2639,
+         0.9042,
+         0.7111
+        ]
        }
       },
       {
@@ -1807,7 +1842,14 @@
        "b": "Year: 1806",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-vellore.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.45,
+        "crop": [
+         0.0646,
+         0.1972,
+         0.8729,
+         0.8028
+        ]
        }
       },
       {
@@ -1815,7 +1857,8 @@
        "b": "Year: 1824",
        "img": {
         "src": "media/cards/freedom-struggle-L5-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1823,7 +1866,14 @@
        "b": "Year: 1848",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-slate.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.234,
+        "crop": [
+         0.1479,
+         0.1694,
+         0.7042,
+         0.7611
+        ]
        }
       },
       {
@@ -1831,7 +1881,14 @@
        "b": "Year: 1857",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-meerut.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.767,
+        "crop": [
+         0.0583,
+         0.2861,
+         0.8833,
+         0.6667
+        ]
        }
       },
       {
@@ -1839,7 +1896,14 @@
        "b": "Year: 1858",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-crown.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.049,
+        "crop": [
+         0.2104,
+         0.1361,
+         0.5792,
+         0.7361
+        ]
        }
       },
       {
@@ -1847,7 +1911,14 @@
        "b": "Year: 1885",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-hall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.553,
+        "crop": [
+         0.0,
+         0.1417,
+         1.0,
+         0.8583
+        ]
        }
       },
       {
@@ -1855,7 +1926,14 @@
        "b": "Year: 1905",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-bengal-split.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.088,
+        "crop": [
+         0.1917,
+         0.1694,
+         0.6208,
+         0.7611
+        ]
        }
       },
       {
@@ -1863,7 +1941,14 @@
        "b": "Year: 1917",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-indigo.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.096,
+        "crop": [
+         0.0,
+         0.3639,
+         1.0,
+         0.6361
+        ]
        }
       },
       {
@@ -1875,7 +1960,14 @@
        "b": "Year: 1920",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-charkha.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.0396,
+         0.1083,
+         0.6646,
+         0.6611
+        ]
        }
       },
       {
@@ -1887,7 +1979,14 @@
        "b": "Year: 1930",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-salt.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.853,
+        "crop": [
+         0.0,
+         0.2806,
+         1.0,
+         0.7194
+        ]
        }
       },
       {
@@ -1899,7 +1998,8 @@
        "b": "Year: 1942",
        "img": {
         "src": "media/cards/freedom-struggle-L5-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1907,7 +2007,14 @@
        "b": "Year: 1943",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-famine.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.008,
+        "crop": [
+         0.0,
+         0.3361,
+         1.0,
+         0.6639
+        ]
        }
       },
       {
@@ -1915,7 +2022,8 @@
        "b": "Year: 1947",
        "img": {
         "src": "media/cards/freedom-struggle-L5-g1-0-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1923,7 +2031,14 @@
        "b": "Year: 1950",
        "img": {
         "src": "media/cards/L5-freedom-struggle-g1-0-book.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.187,
+        "crop": [
+         0.1688,
+         0.1694,
+         0.6625,
+         0.7444
+        ]
        }
       }
      ]

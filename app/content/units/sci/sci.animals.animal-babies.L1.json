@@ -241,7 +241,8 @@
        "b": "Like the parent. A kitten looks like a small cat, with a big head and big eyes.",
        "img": {
         "src": "media/cards/animal-babies-g1-0-00.jpg",
-        "credit": "Apalce365, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Apalce365, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
@@ -249,7 +250,14 @@
        "b": "Like the parent. A puppy looks like a small dog.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.482,
+        "crop": [
+         0.1612,
+         0.23,
+         0.7912,
+         0.7117
+        ]
        }
       },
       {
@@ -257,7 +265,14 @@
        "b": "Like the parent. A calf looks like a small cow, with long legs.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.409,
+        "crop": [
+         0.1612,
+         0.265,
+         0.715,
+         0.6767
+        ]
        }
       },
       {
@@ -265,7 +280,14 @@
        "b": "Like the parent. A baby elephant has a short trunk and a hairy head.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.274,
+        "crop": [
+         0.2112,
+         0.255,
+         0.6738,
+         0.705
+        ]
        }
       },
       {
@@ -273,7 +295,8 @@
        "b": "Like the parent. A baby gecko hatches looking just like a tiny grown-up gecko.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -281,7 +304,8 @@
        "b": "Like the parent. A baby crocodile hatches from an egg, looking like a small crocodile.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -289,7 +313,14 @@
        "b": "A bit of both. A human baby has the same parts as a grown-up, but a big head and short legs.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.497,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.89
+        ]
        }
       },
       {
@@ -297,7 +328,14 @@
        "b": "A bit of both. A duckling has the same shape as a duck, but soft yellow fluff, not feathers.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.113,
+        "crop": [
+         0.23,
+         0.15,
+         0.6538,
+         0.7833
+        ]
        }
       },
       {
@@ -305,7 +343,14 @@
        "b": "Very different. A tadpole has a tail and no legs, and lives in water. The tadpole grows up into a frog.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.498,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.89
+        ]
        }
       },
       {
@@ -313,7 +358,14 @@
        "b": "Very different. A caterpillar has no wings. The caterpillar grows up into a butterfly or a moth.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.423,
+        "crop": [
+         0.0562,
+         0.41,
+         0.8875,
+         0.4883
+        ]
        }
       },
       {
@@ -321,7 +373,14 @@
        "b": "Very different. A maggot has no legs and no wings. The maggot grows up into a fly.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.28,
+        "crop": [
+         0.1188,
+         0.4733,
+         0.7725,
+         0.4517
+        ]
        }
       },
       {
@@ -329,7 +388,14 @@
        "b": "Very different. A silkworm is a caterpillar. The silkworm grows up into a silk moth.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.409,
+        "crop": [
+         0.07,
+         0.38,
+         0.8612,
+         0.4767
+        ]
        }
       },
       {
@@ -337,7 +403,14 @@
        "b": "Very different at first. A pigeon chick has pink skin and yellow fluff. Grey feathers grow in about four weeks.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.628,
+        "crop": [
+         0.0762,
+         0.3067,
+         0.765,
+         0.6267
+        ]
        }
       },
       {
@@ -345,7 +418,14 @@
        "b": "Very different. Ant young are white and soft, with no legs. Grown-up ants feed them.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.146,
+        "crop": [
+         0.1305,
+         0.2609,
+         0.6027,
+         0.7008
+        ]
        }
       },
       {
@@ -353,7 +433,14 @@
        "b": "Very different at first. The chick is grey and white, and slowly turns pink from the food they eat.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.364,
+        "crop": [
+         0.0499,
+         0.0,
+         0.9501,
+         0.9284
+        ]
        }
       },
       {
@@ -361,7 +448,8 @@
        "b": "Like the parent. Many baby snakes hatch from eggs, looking like small snakes.",
        "img": {
         "src": "media/cards/animal-babies-L1-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -455,7 +543,8 @@
        "b": "She carries her kitten gently in her mouth, by the loose skin on the back of the neck. Pinch the toy gently behind the neck with two fingers, like a cat's mouth.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -463,7 +552,8 @@
        "b": "Her baby holds on tight to her belly while she climbs. Hold the toy against your tummy and walk on all fours.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-01.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.091
        }
       },
       {
@@ -471,7 +561,8 @@
        "b": "Her babies ride on her back. Put the toy on your back and crawl slowly.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-02.jpg",
-        "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+        "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -479,7 +570,8 @@
        "b": "He carries the eggs in a pouch on his belly until they hatch. Tuck the toy inside the front of your shirt.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-03.jpg",
-        "credit": "Robin White, CC BY, via iNaturalist"
+        "credit": "Robin White, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -487,7 +579,8 @@
        "b": "He keeps the egg on his feet, under a warm fold of his belly, for about two months. Put the toy on your feet and shuffle.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-04.jpg",
-        "credit": "Julien Renoult, CC BY, via iNaturalist"
+        "credit": "Julien Renoult, CC BY, via iNaturalist",
+        "ar": 0.667
        }
       },
       {
@@ -495,7 +588,8 @@
        "b": "She carries her hatchlings to the water in her mouth, very gently. Hold the toy in both hands like jaws, and walk slowly.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-05.jpg",
-        "credit": "Paul Asman, CC BY, via iNaturalist"
+        "credit": "Paul Asman, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -503,7 +597,8 @@
        "b": "Her baby lives in a pouch on her belly. Hold the toy in front of your tummy and hop.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-06.jpg",
-        "credit": "Rolf Lawrenz, CC BY, via iNaturalist"
+        "credit": "Rolf Lawrenz, CC BY, via iNaturalist",
+        "ar": 1.507
        }
       },
       {
@@ -511,7 +606,8 @@
        "b": "Many carry their baby in their arms, in a sling or tied in a saree. Rock the toy gently in your arms.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -519,7 +615,14 @@
        "b": "She does not carry her calf. The calf walks close under her belly, and the aunts walk around them. Walk slowly with the toy between your feet.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.366,
+        "crop": [
+         0.0638,
+         0.0933,
+         0.8625,
+         0.8417
+        ]
        }
       },
       {
@@ -527,7 +630,8 @@
        "b": "She lays her eggs in the sand and goes back to the sea. The babies hatch and go to the sea alone. Put the toy down and walk away.",
        "img": {
         "src": "media/cards/animal-babies-L1-g2-0-09.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       }
      ]

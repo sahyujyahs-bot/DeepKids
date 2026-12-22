@@ -2074,7 +2074,14 @@
        "b": "Dull. Net cells: 1. Bulbs: 1. One cell for each bulb.",
        "img": {
         "src": "media/cards/circuits-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.095,
+         0.21,
+         0.7725,
+         0.6467
+        ]
        }
       },
       {

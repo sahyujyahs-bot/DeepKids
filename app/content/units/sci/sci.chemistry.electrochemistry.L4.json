@@ -1574,7 +1574,14 @@
        "b": "Battery. A chemical change inside the cells pushes electrons through the remote.",
        "img": {
         "src": "media/cards/electrochemistry-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.27,
+        "crop": [
+         0.1525,
+         0.06,
+         0.7525,
+         0.79
+        ]
        }
       },
       {
@@ -1626,7 +1633,14 @@
        "b": "Corrosion. The iron gives electrons to oxygen, with rainwater present, and rust forms.",
        "img": {
         "src": "media/cards/electrochemistry-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.379,
+        "crop": [
+         0.1062,
+         0.1417,
+         0.7875,
+         0.7617
+        ]
        }
       },
       {
@@ -1634,7 +1648,14 @@
        "b": "Corrosion. The copper slowly gives electrons to oxygen and joins with things in the air and water.",
        "img": {
         "src": "media/cards/electrochemistry-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.942,
+        "crop": [
+         0.0,
+         0.3133,
+         1.0,
+         0.6867
+        ]
        }
       },
       {
@@ -1642,7 +1663,14 @@
        "b": "Corrosion. The silver gives electrons to sulfur in the air and forms a dark layer.",
        "img": {
         "src": "media/cards/electrochemistry-L4-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.412,
+        "crop": [
+         0.0269,
+         0.0818,
+         0.9731,
+         0.9182
+        ]
        }
       },
       {

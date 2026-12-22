@@ -1135,7 +1135,14 @@
        "b": "Covalent. The oxygen atom shares electrons with two hydrogen atoms.",
        "img": {
         "src": "media/cards/bonds-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.488,
+        "crop": [
+         0.275,
+         0.3133,
+         0.45,
+         0.4033
+        ]
        }
       },
       {

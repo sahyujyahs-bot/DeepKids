@@ -1190,7 +1190,8 @@
        "b": "June. The usual date is about 1 June.",
        "img": {
         "src": "media/cards/monsoon-and-oceans-L4-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1206,7 +1207,8 @@
        "b": "June. The usual date is about 10 June.",
        "img": {
         "src": "media/cards/monsoon-and-oceans-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1218,7 +1220,8 @@
        "b": "June. The usual date is about the end of June.",
        "img": {
         "src": "media/cards/monsoon-and-oceans-L4-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1246,7 +1249,8 @@
        "b": "September. It leaves over about six weeks.",
        "img": {
         "src": "media/cards/monsoon-and-oceans-L4-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

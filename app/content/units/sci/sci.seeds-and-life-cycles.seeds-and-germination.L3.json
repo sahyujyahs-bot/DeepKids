@@ -761,7 +761,8 @@
        "b": "Seed, could sprout. The coat and the baby plant are whole.",
        "img": {
         "src": "media/cards/seeds-and-germination-g2-0-00.jpg",
-        "credit": "Maduixa at Serbian Wikipedia, Public domain, via Wikimedia Commons"
+        "credit": "Maduixa at Serbian Wikipedia, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
@@ -769,7 +770,14 @@
        "b": "Seed, but could not sprout. The coat is off and the seed is split, so the baby plant is usually lost.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.837,
+        "crop": [
+         0.1325,
+         0.3483,
+         0.7325,
+         0.5317
+        ]
        }
       },
       {
@@ -777,7 +785,14 @@
        "b": "Seed, could sprout. Each bean holds a living baby plant.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.878,
+        "crop": [
+         0.135,
+         0.3617,
+         0.73,
+         0.5183
+        ]
        }
       },
       {
@@ -785,7 +800,8 @@
        "b": "Seed, could sprout. The baby plant is the small pointed tip between the two halves.",
        "img": {
         "src": "media/cards/seeds-and-germination-g2-0-03.jpg",
-        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain, via Wikimedia Commons"
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Public domain, via Wikimedia Commons",
+        "ar": 0.674
        }
       },
       {
@@ -793,7 +809,14 @@
        "b": "Seed, but could not sprout. Roasting cooked the baby plant.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.738,
+        "crop": [
+         0.135,
+         0.3533,
+         0.73,
+         0.56
+        ]
        }
       },
       {
@@ -801,7 +824,8 @@
        "b": "Seed, could sprout. The husk is on and the baby plant is whole.",
        "img": {
         "src": "media/cards/seeds-and-germination-g2-0-05.jpg",
-        "credit": "Utain Pummarin, CC BY, via iNaturalist"
+        "credit": "Utain Pummarin, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -809,7 +833,14 @@
        "b": "Seed, but could not sprout. Milling took off the husk and the baby plant.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.147,
+        "crop": [
+         0.135,
+         0.4267,
+         0.73,
+         0.4533
+        ]
        }
       },
       {
@@ -817,7 +848,14 @@
        "b": "Seed, could sprout. Tiny, but the baby plant is alive.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.174,
+        "crop": [
+         0.135,
+         0.5733,
+         0.73,
+         0.3067
+        ]
        }
       },
       {
@@ -825,7 +863,14 @@
        "b": "Seed, could sprout, but slowly. Jeera is a tiny dry fruit with a seed inside, and spices are dried and stored for a long time.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.842,
+        "crop": [
+         0.135,
+         0.3517,
+         0.73,
+         0.5283
+        ]
        }
       },
       {
@@ -833,7 +878,14 @@
        "b": "Seed, but could not sprout. A dry fruit with a seed inside. Pepper is picked unripe and dried, so it usually cannot sprout.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.966,
+        "crop": [
+         0.135,
+         0.4017,
+         0.73,
+         0.495
+        ]
        }
       },
       {
@@ -841,7 +893,14 @@
        "b": "Seed, could sprout. The small pale patch on one face is the baby plant.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.871,
+        "crop": [
+         0.235,
+         0.135,
+         0.53,
+         0.8117
+        ]
        }
       },
       {
@@ -849,7 +908,14 @@
        "b": "Seed, but could not sprout. The kernel burst open when it popped.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.755,
+        "crop": [
+         0.16,
+         0.41,
+         0.68,
+         0.5167
+        ]
        }
       },
       {
@@ -857,7 +923,14 @@
        "b": "Not a seed. A swollen underground stem. It can grow into a new plant, but it is not a seed.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.605,
+        "crop": [
+         0.1288,
+         0.3083,
+         0.7262,
+         0.6033
+        ]
        }
       },
       {
@@ -865,7 +938,14 @@
        "b": "Not a seed. A bulb, a short stem with fat leaves.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.849,
+        "crop": [
+         0.2225,
+         0.085,
+         0.555,
+         0.8717
+        ]
        }
       },
       {
@@ -873,7 +953,14 @@
        "b": "Not a seed. One part of a bulb. A clove can grow into a new plant, but a clove is not a seed.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.915,
+        "crop": [
+         0.2112,
+         0.0917,
+         0.5775,
+         0.8417
+        ]
        }
       },
       {
@@ -881,7 +968,14 @@
        "b": "Not a seed. Made from the starch of the tapioca root.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.281,
+        "crop": [
+         0.135,
+         0.4867,
+         0.73,
+         0.4267
+        ]
        }
       },
       {
@@ -889,7 +983,14 @@
        "b": "Seed, but could not sprout. The cashews we buy have been heated to take off the shell.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.344,
+        "crop": [
+         0.1725,
+         0.2567,
+         0.655,
+         0.65
+        ]
        }
       },
       {
@@ -897,7 +998,8 @@
        "b": "Seed, could sprout. A whole coconut in the husk can sprout, but this takes months.",
        "img": {
         "src": "media/cards/seeds-and-germination-g2-0-17.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -905,7 +1007,14 @@
        "b": "Seed, could sprout.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.902,
+        "crop": [
+         0.135,
+         0.385,
+         0.73,
+         0.5117
+        ]
        }
       },
       {
@@ -913,7 +1022,14 @@
        "b": "Not a seed. Made from sugarcane juice.",
        "img": {
         "src": "media/cards/seeds-and-germination-L3-g2-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.144,
+        "crop": [
+         0.1475,
+         0.4567,
+         0.705,
+         0.4383
+        ]
        }
       }
      ]

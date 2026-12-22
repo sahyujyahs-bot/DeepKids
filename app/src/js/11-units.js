@@ -61,6 +61,16 @@ function fxImgBad(i) {
   i.dataset.again = 1;
   navigator.serviceWorker.ready.then(() => i.setAttribute("src", i.getAttribute("src")));
 }
+// ar is the shape of the part of a picture worth showing; crop [left, top, width, height] (fractions of the file) cuts
+// plain margins off. This is the img attributes that show just that part, filling a box of that shape
+const fxTrim = (p) => {
+  if (!p?.crop) return "";
+  const [l, t, w, h] = p.crop;
+  return ` class="trim" style="left:${(-l / w) * 100}%;top:${(-t / h) * 100}%;width:${100 / w}%;height:${100 / h}%"`;
+};
+// a card's picture in a printed sheet: whole, at most 30 mm high, in a box of its own shape
+const fxPrintPic = (p) =>
+  `<div class="pic"${p.ar ? ` style="--ar:${p.ar}"` : ""}><img${fxTrim(p)} src="${esc(p.src)}" alt=""></div>`;
 function fxImg(u, key, brief, cls) {
   // a picture is a url, or {src, credit} for a free-licence picture, shown whole with its credit. A picture not drawn yet
   // shows nothing at all, not an empty tile
@@ -68,10 +78,7 @@ function fxImg(u, key, brief, cls) {
     url = p?.src || p,
     em = FXE[key.split(".")[0]] || FXSTEPE[key.split(".")[1]?.[0]] || "🎨";
   if (!url) return "";
-  // ar is the shape of the part worth showing; crop [left, top, width, height] (fractions) cuts plain margins off
-  const [l, t, w, h] = p?.crop || [0, 0, 1, 1],
-    pos = p?.crop ? ` style="left:${(-l / w) * 100}%;top:${(-t / h) * 100}%;width:${100 / w}%;height:${100 / h}%"` : "";
-  return `<div class="fximg ${cls || ""}${p?.credit ? " free" : ""}"${p?.ar ? ` style="--ar:${p.ar}"` : ""} data-e="${em}"><img${p?.crop ? ` class="trim"` : ""}${pos} loading="lazy" alt="${esc(brief || "")}" src="${esc(url)}" onerror="fxImgBad(this)" onload="this.parentNode.classList.remove('broken')">${p?.credit ? `<small class="fxcredit">${esc(p.credit)}</small>` : ""}</div>`;
+  return `<div class="fximg ${cls || ""}${p?.credit ? " free" : ""}"${p?.ar ? ` style="--ar:${p.ar}"` : ""} data-e="${em}"><img${fxTrim(p)} loading="lazy" alt="${esc(brief || "")}" src="${esc(url)}" onerror="fxImgBad(this)" onload="this.parentNode.classList.remove('broken')">${p?.credit ? `<small class="fxcredit">${esc(p.credit)}</small>` : ""}</div>`;
 }
 const FXPAL = ["#FD8326", "#4CC9C0", "#8C93C7", "#53A373", "#FF8BB4", "#6DB4F2", "#FFD65C", "#B6D693"];
 /* one shape for a "row" chart: "circle:red", "square", "triangle:blue", "rectangle", or "?" for the gap to fill */
@@ -1790,7 +1797,7 @@ function fxWsPrintDoc(u, w) {
 function fxPiece(it, j, kind) {
   // an item is text, {f, img} for a card with a picture, or {f, b, img?} for a two-sided card
   const two = it.b != null,
-    front = it.f != null ? `${it.img ? `<img src="${esc(it.img.src)}" alt="">` : ""}${esc(it.f)}` : esc(it);
+    front = it.f != null ? `${it.img ? fxImg({ img: { c: it.img } }, "c", "", "fxcard") : ""}${esc(it.f)}` : esc(it);
   return `<div class="fxpc${two ? " two" : ""}" data-fx="flip" style="--h:${(j * 47) % 360}">${two ? `<span class="pcf">${front}</span><span class="pcb">${esc(it.b)}</span>` : front}</div>`;
 }
 /* The game's print-out. Two-sided cards come first, a page of fronts then a page of their backs, each row mirrored so a
@@ -1798,7 +1805,7 @@ function fxPiece(it, j, kind) {
    the rules and the one-sided pieces follow */
 function fxGamePrintDoc(g) {
   const PER = 20,
-    cell = (t, img) => `<div class="pc">${img ? `<img src="${esc(img.src)}" alt="">` : ""}${esc(t)}</div>`,
+    cell = (t, img) => `<div class="pc">${img ? fxPrintPic(img) : ""}${esc(t)}</div>`,
     two = g.printables.filter((p) => p.items.some((it) => it.b != null)),
     one = g.printables.filter((p) => !two.includes(p));
   let sheets = "";
@@ -1823,7 +1830,7 @@ function fxGamePrintDoc(g) {
     : "";
   const credits = [...new Set(g.printables.flatMap((p) => p.items.map((x) => x.img?.credit).filter(Boolean)))],
     rest = `<section><h1>${esc(g.title)}</h1>${tip}<h3>Rules</h3><ol>${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>${one.map((p) => `<h3>${esc(p.title)}</h3><div class="grid loose">${p.items.map((x) => cell(x.f ?? x, x.img)).join("")}</div>`).join("")}${credits.length ? `<p class="credit">Pictures: ${credits.map(esc).join(" · ")}</p>` : ""}</section>`;
-  return `<!doctype html><meta charset="utf-8"><title>DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 Nunito,system-ui,sans-serif;margin:0}li{margin:10px 0}.sheet{page-break-after:always}.tag{font:700 12px sans-serif;color:#666;margin:0 0 6px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}.sheet .pc{height:48mm}.pc{border:2px dashed #999;border-radius:10px;padding:8px;min-height:90px;font:600 14px sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box}.pc.blank{border-color:transparent}.sheet .pc{flex-direction:column;gap:4px}.pc img{width:100%;height:30mm;object-fit:cover;border-radius:6px}.credit{font-size:10px;color:#777}.loose .pc{display:block;text-align:left}.tip{border:2px solid #e8a317;border-radius:10px;padding:10px;margin:10px 0}</style>${sheets}${rest}`;
+  return `<!doctype html><meta charset="utf-8"><title>DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 Nunito,system-ui,sans-serif;margin:0}li{margin:10px 0}.sheet{page-break-after:always}.tag{font:700 12px sans-serif;color:#666;margin:0 0 6px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}.sheet .pc{height:48mm}.pc{border:2px dashed #999;border-radius:10px;padding:8px;min-height:90px;font:600 14px sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box}.pc.blank{border-color:transparent}.sheet .pc{flex-direction:column;gap:4px}.pic{position:relative;overflow:hidden;width:min(100%,calc(30mm*var(--ar,1.333)));aspect-ratio:var(--ar,1.333);border-radius:6px}.pic img{position:absolute;width:100%;height:100%}.pic img.trim{max-width:none}.credit{font-size:10px;color:#777}.loose .pc{display:block;text-align:left}.tip{border:2px solid #e8a317;border-radius:10px;padding:10px;margin:10px 0}</style>${sheets}${rest}`;
 }
 function fxPrint(id) {
   const u = FXU,

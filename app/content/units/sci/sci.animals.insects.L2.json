@@ -895,7 +895,8 @@
        "b": "Six legs. An ant is an insect.",
        "img": {
         "src": "media/cards/insects-g1-0-00.jpg",
-        "credit": "stli_, CC BY, via iNaturalist"
+        "credit": "stli_, CC BY, via iNaturalist",
+        "ar": 1.402
        }
       },
       {
@@ -903,7 +904,8 @@
        "b": "Six legs. A honeybee is an insect, with four wings.",
        "img": {
         "src": "media/cards/insects-g1-0-01.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.98
        }
       },
       {
@@ -911,7 +913,8 @@
        "b": "Six legs, though many butterflies keep the two front legs folded up. A butterfly is an insect.",
        "img": {
         "src": "media/cards/insects-g1-0-02.jpg",
-        "credit": "Abhimanyu.A, CC BY, via iNaturalist"
+        "credit": "Abhimanyu.A, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -919,7 +922,8 @@
        "b": "Six long, thin legs. A mosquito is an insect, with two wings.",
        "img": {
         "src": "media/cards/insects-g1-0-03.jpg",
-        "credit": "Ashwin Viswanathan, CC BY, via iNaturalist"
+        "credit": "Ashwin Viswanathan, CC BY, via iNaturalist",
+        "ar": 0.936
        }
       },
       {
@@ -927,7 +931,8 @@
        "b": "Six legs. A housefly is an insect, with two wings.",
        "img": {
         "src": "media/cards/insects-g1-0-04.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -935,7 +940,8 @@
        "b": "Six legs. A cockroach is an insect.",
        "img": {
         "src": "media/cards/insects-g1-0-05.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 0.623
        }
       },
       {
@@ -943,7 +949,8 @@
        "b": "Six short legs. A ladybird beetle is an insect. Her red spotted back covers her wings.",
        "img": {
         "src": "media/cards/insects-g1-0-06.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -951,7 +958,8 @@
        "b": "Six legs. A dragonfly is an insect, with four long wings.",
        "img": {
         "src": "media/cards/insects-g1-0-07.jpg",
-        "credit": "Siya ul haque, CC BY, via iNaturalist"
+        "credit": "Siya ul haque, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       {
@@ -959,7 +967,8 @@
        "b": "Eight legs. A spider is not an insect.",
        "img": {
         "src": "media/cards/insects-g1-0-08.jpg",
-        "credit": "Kyle Elshoff, CC BY, via iNaturalist"
+        "credit": "Kyle Elshoff, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -967,7 +976,8 @@
        "b": "Eight legs. A jumping spider has no web, and jumps on her food.",
        "img": {
         "src": "media/cards/insects-g1-0-09.jpg",
-        "credit": "Kartikey Tiwari, CC BY, via iNaturalist"
+        "credit": "Kartikey Tiwari, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -975,7 +985,8 @@
        "b": "Eight legs, plus two big claws at the front. A scorpion belongs to the spider group.",
        "img": {
         "src": "media/cards/insects-g1-0-10.jpg",
-        "credit": "Jaya Rakesh, CC0, via iNaturalist"
+        "credit": "Jaya Rakesh, CC0, via iNaturalist",
+        "ar": 1.585
        }
       },
       {
@@ -983,7 +994,8 @@
        "b": "Eight legs as a grown-up. A tick belongs to the spider group.",
        "img": {
         "src": "media/cards/insects-g1-0-11.jpg",
-        "credit": "@dineshphotography7797, CC BY, via iNaturalist"
+        "credit": "@dineshphotography7797, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -991,7 +1003,8 @@
        "b": "No legs. An earthworm moves with muscles and tiny bristles.",
        "img": {
         "src": "media/cards/insects-g1-0-12.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.393
        }
       },
       {
@@ -999,7 +1012,8 @@
        "b": "No legs. A snail glides on one big, flat, slimy foot.",
        "img": {
         "src": "media/cards/insects-g1-0-13.jpg",
-        "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
@@ -1007,7 +1021,8 @@
        "b": "Lots of legs: one pair on each part of the body. A centipede is not an insect.",
        "img": {
         "src": "media/cards/insects-g1-0-14.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -1015,7 +1030,8 @@
        "b": "Lots of legs: two pairs on most parts of the body. A millipede is not an insect.",
        "img": {
         "src": "media/cards/insects-g1-0-15.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       }
      ]

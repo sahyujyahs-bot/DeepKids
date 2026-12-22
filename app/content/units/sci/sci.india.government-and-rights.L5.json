@@ -1704,63 +1704,126 @@
        "f": "Gram sabha",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.04,
+        "crop": [
+         0.1896,
+         0.1222,
+         0.6479,
+         0.8306
+        ]
        }
       },
       {
        "f": "Gram panchayat",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.847,
+        "crop": [
+         0.1396,
+         0.2528,
+         0.7771,
+         0.5611
+        ]
        }
       },
       {
        "f": "Panchayat samiti",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.597,
+        "crop": [
+         0.1125,
+         0.1833,
+         0.775,
+         0.6472
+        ]
        }
       },
       {
        "f": "Zila parishad",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.526,
+        "crop": [
+         0.0771,
+         0.1583,
+         0.8458,
+         0.7389
+        ]
        }
       },
       {
        "f": "Municipal body",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.32,
+        "crop": [
+         0.1167,
+         0.1417,
+         0.85,
+         0.8583
+        ]
        }
       },
       {
        "f": "State legislature",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.824,
+        "crop": [
+         0.2312,
+         0.1306,
+         0.5375,
+         0.8694
+        ]
        }
       },
       {
        "f": "Lok Sabha",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.371,
+        "crop": [
+         0.15,
+         0.2917,
+         0.7,
+         0.6806
+        ]
        }
       },
       {
        "f": "Rajya Sabha",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.97,
+        "crop": [
+         0.1062,
+         0.2722,
+         0.8083,
+         0.5472
+        ]
        }
       },
       {
        "f": "Courts",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-0-b8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.313,
+        "crop": [
+         0.1458,
+         0.1833,
+         0.7083,
+         0.7194
+        ]
        }
       }
      ]
@@ -1774,7 +1837,14 @@
        "b": "Answer: Gram sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.257,
+        "crop": [
+         0.2521,
+         0.1694,
+         0.5708,
+         0.6056
+        ]
        }
       },
       {
@@ -1782,7 +1852,14 @@
        "b": "Answer: Gram sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.708,
+        "crop": [
+         0.2104,
+         0.0861,
+         0.4542,
+         0.8556
+        ]
        }
       },
       {
@@ -1790,7 +1867,14 @@
        "b": "Answer: Gram sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.934,
+        "crop": [
+         0.1271,
+         0.2472,
+         0.7292,
+         0.5028
+        ]
        }
       },
       {
@@ -1798,7 +1882,14 @@
        "b": "Answer: Gram panchayat.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.549,
+        "crop": [
+         0.1604,
+         0.3722,
+         0.6292,
+         0.5417
+        ]
        }
       },
       {
@@ -1806,7 +1897,14 @@
        "b": "Answer: Gram panchayat.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.631,
+        "crop": [
+         0.1062,
+         0.2944,
+         0.7917,
+         0.6472
+        ]
        }
       },
       {
@@ -1814,7 +1912,14 @@
        "b": "Answer: Panchayat samiti.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.053,
+        "crop": [
+         0.0667,
+         0.0861,
+         0.5771,
+         0.7306
+        ]
        }
       },
       {
@@ -1822,7 +1927,14 @@
        "b": "Answer: Panchayat samiti.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.574,
+        "crop": [
+         0.0,
+         0.1528,
+         1.0,
+         0.8472
+        ]
        }
       },
       {
@@ -1830,7 +1942,14 @@
        "b": "Answer: Zila parishad.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.148,
+        "crop": [
+         0.1438,
+         0.1417,
+         0.7125,
+         0.8278
+        ]
        }
       },
       {
@@ -1838,7 +1957,14 @@
        "b": "Answer: Zila parishad.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.1292,
+         0.0806,
+         0.8271,
+         0.8889
+        ]
        }
       },
       {
@@ -1846,7 +1972,14 @@
        "b": "Answer: Municipal body.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.968,
+        "crop": [
+         0.1062,
+         0.2528,
+         0.8938,
+         0.6056
+        ]
        }
       },
       {
@@ -1854,7 +1987,14 @@
        "b": "Answer: Municipal body.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.612,
+        "crop": [
+         0.0688,
+         0.4778,
+         0.8,
+         0.4083
+        ]
        }
       },
       {
@@ -1862,7 +2002,14 @@
        "b": "Answer: Municipal body.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.1375,
+         0.2528,
+         0.7917,
+         0.6583
+        ]
        }
       },
       {
@@ -1870,7 +2017,14 @@
        "b": "Answer: State legislature.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.25,
+        "crop": [
+         0.0854,
+         0.0583,
+         0.75,
+         0.8
+        ]
        }
       },
       {
@@ -1878,7 +2032,14 @@
        "b": "Answer: State legislature.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.55,
+        "crop": [
+         0.0667,
+         0.2167,
+         0.875,
+         0.7528
+        ]
        }
       },
       {
@@ -1886,7 +2047,14 @@
        "b": "Answer: Lok Sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.64,
+        "crop": [
+         0.0667,
+         0.2361,
+         0.9021,
+         0.7333
+        ]
        }
       },
       {
@@ -1894,7 +2062,14 @@
        "b": "Answer: Lok Sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.17,
+        "crop": [
+         0.1771,
+         0.1972,
+         0.6438,
+         0.7333
+        ]
        }
       },
       {
@@ -1902,7 +2077,14 @@
        "b": "Answer: Lok Sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.063,
+        "crop": [
+         0.2938,
+         0.1694,
+         0.5938,
+         0.7444
+        ]
        }
       },
       {
@@ -1910,7 +2092,14 @@
        "b": "Answer: Rajya Sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.554,
+        "crop": [
+         0.0646,
+         0.2028,
+         0.9292,
+         0.7972
+        ]
        }
       },
       {
@@ -1918,7 +2107,14 @@
        "b": "Answer: Rajya Sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.844,
+        "crop": [
+         0.2625,
+         0.1694,
+         0.5062,
+         0.8
+        ]
        }
       },
       {
@@ -1926,7 +2122,14 @@
        "b": "Answer: Rajya Sabha.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.514,
+        "crop": [
+         0.1062,
+         0.2667,
+         0.7979,
+         0.7028
+        ]
        }
       },
       {
@@ -1934,7 +2137,14 @@
        "b": "Answer: Courts.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.104,
+        "crop": [
+         0.1375,
+         0.2667,
+         0.7146,
+         0.4528
+        ]
        }
       },
       {
@@ -1942,7 +2152,14 @@
        "b": "Answer: Courts.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.906,
+        "crop": [
+         0.1521,
+         0.3667,
+         0.8021,
+         0.5611
+        ]
        }
       },
       {
@@ -1950,7 +2167,14 @@
        "b": "Answer: Courts.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.397,
+        "crop": [
+         0.1667,
+         0.2028,
+         0.6667,
+         0.6361
+        ]
        }
       },
       {
@@ -1958,7 +2182,14 @@
        "b": "Answer: Courts.",
        "img": {
         "src": "media/cards/L5-government-and-rights-g1-1-t23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.155,
+        "crop": [
+         0.2938,
+         0.1417,
+         0.6688,
+         0.7722
+        ]
        }
       }
      ]

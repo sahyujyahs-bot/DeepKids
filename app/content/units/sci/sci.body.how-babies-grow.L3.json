@@ -764,35 +764,40 @@
        "f": "Giraffe: about 450 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-00.jpg",
-        "credit": "scaup, CC BY, via iNaturalist"
+        "credit": "scaup, CC BY, via iNaturalist",
+        "ar": 0.772
        }
       },
       {
        "f": "Pig: about 114 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-01.jpg",
-        "credit": "Aryan K, CC BY, via iNaturalist"
+        "credit": "Aryan K, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Cow: about 280 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-02.jpg",
-        "credit": "Paul Asman, CC BY, via iNaturalist"
+        "credit": "Paul Asman, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Rabbit: about 31 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-03.jpg",
-        "credit": "Alexis Lours, CC BY, via iNaturalist"
+        "credit": "Alexis Lours, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Indian elephant: about 650 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-04.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "Human: about 270 days",
@@ -800,42 +805,48 @@
        "f": "Cat: about 65 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-06.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Camel: about 390 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-07.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "House mouse: about 20 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-08.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Horse: about 340 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-09.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Dog: about 63 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-10.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       {
        "f": "Goat: about 150 days",
        "img": {
         "src": "media/cards/how-babies-grow-g2-0-11.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       }
      ]

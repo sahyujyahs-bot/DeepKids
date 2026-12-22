@@ -827,7 +827,8 @@
        "f": "The Earth",
        "img": {
         "src": "media/cards/push-and-pull-g1-0-03.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       "A magnet",
@@ -835,7 +836,8 @@
        "f": "An ant",
        "img": {
         "src": "media/cards/push-and-pull-g1-0-05.jpg",
-        "credit": "Jake Nitta, CC BY, via iNaturalist"
+        "credit": "Jake Nitta, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "A rubber band",
@@ -852,7 +854,8 @@
        "f": "A bullock",
        "img": {
         "src": "media/cards/push-and-pull-g1-1-01.jpg",
-        "credit": "Paul Asman, CC BY, via iNaturalist"
+        "credit": "Paul Asman, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "A foot",
@@ -860,7 +863,8 @@
        "f": "The Earth",
        "img": {
         "src": "media/cards/push-and-pull-g1-1-03.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       "A spring",
@@ -870,7 +874,8 @@
        "f": "A crow",
        "img": {
         "src": "media/cards/push-and-pull-g1-1-07.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       "Running water"
@@ -885,7 +890,14 @@
        "b": "The Earth",
        "img": {
         "src": "media/cards/push-and-pull-L2-g1-2-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.553,
+        "crop": [
+         0.0,
+         0.03,
+         1.0,
+         0.8583
+        ]
        }
       },
       {
@@ -893,7 +905,14 @@
        "b": "The wind",
        "img": {
         "src": "media/cards/push-and-pull-L2-g1-2-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.217,
+        "crop": [
+         0.0825,
+         0.0767,
+         0.835,
+         0.915
+        ]
        }
       },
       {
@@ -909,7 +928,14 @@
        "b": "Running water",
        "img": {
         "src": "media/cards/push-and-pull-L2-g1-2-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.688,
+        "crop": [
+         0.0,
+         0.21,
+         1.0,
+         0.79
+        ]
        }
       },
       {
@@ -921,7 +947,14 @@
        "b": "Your breath",
        "img": {
         "src": "media/cards/push-and-pull-L2-g1-2-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.38,
+        "crop": [
+         0.22,
+         0.16,
+         0.635,
+         0.6133
+        ]
        }
       },
       {
@@ -945,7 +978,14 @@
        "b": "A spring",
        "img": {
         "src": "media/cards/push-and-pull-L2-g1-2-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.0562,
+         0.06,
+         0.8875,
+         0.83
+        ]
        }
       }
      ]
@@ -1030,7 +1070,8 @@
        "b": "Big force. Lean and step forward.",
        "img": {
         "src": "media/cards/push-and-pull-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1042,7 +1083,8 @@
        "b": "Big force. Sink down slowly to the floor.",
        "img": {
         "src": "media/cards/push-and-pull-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1050,7 +1092,8 @@
        "b": "Big force. Rock forward and back.",
        "img": {
         "src": "media/cards/push-and-pull-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1066,7 +1109,14 @@
        "b": "Small force. Pull one arm back a little.",
        "img": {
         "src": "media/cards/push-and-pull-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.1975,
+         0.2517,
+         0.605,
+         0.5033
+        ]
        }
       },
       {
@@ -1078,7 +1128,14 @@
        "b": "Big force. Bend one arm down low.",
        "img": {
         "src": "media/cards/push-and-pull-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.974,
+        "crop": [
+         0.27,
+         0.2017,
+         0.46,
+         0.63
+        ]
        }
       },
       {
@@ -1086,7 +1143,8 @@
        "b": "Freeze where you are.",
        "img": {
         "src": "media/cards/push-and-pull-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

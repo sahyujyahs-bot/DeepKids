@@ -534,7 +534,14 @@
        "b": "Different. It is about 20 newtons on Earth and about 3 newtons on the Moon.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.266,
+        "crop": [
+         0.0,
+         0.4117,
+         1.0,
+         0.5883
+        ]
        }
       },
       {
@@ -558,7 +565,14 @@
        "b": "Same on the Moon. It depends on the shape of the ring, not on how hard the world pulls.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -574,7 +588,14 @@
        "b": "Same on the Moon. You carry all of your matter with you.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.158,
+        "crop": [
+         0.023,
+         0.0102,
+         0.8599,
+         0.9898
+        ]
        }
       },
       {
@@ -586,7 +607,14 @@
        "b": "Same on the Moon. It is still 1 kilogram of iron.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -602,7 +630,14 @@
        "b": "Different. With less pull, it swings back more slowly, about 2.5 times as long.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.091,
+        "crop": [
+         0.17,
+         0.0767,
+         0.66,
+         0.8067
+        ]
        }
       },
       {
@@ -614,7 +649,14 @@
        "b": "Same on the Moon. It is still about 1 kilogram of water.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.878,
+        "crop": [
+         0.0,
+         0.29,
+         1.0,
+         0.71
+        ]
        }
       },
       {
@@ -634,7 +676,14 @@
        "b": "Same on the Moon. Sugar does not change with the world.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.381,
+        "crop": [
+         0.0,
+         0.44,
+         1.0,
+         0.56
+        ]
        }
       },
       {
@@ -642,7 +691,14 @@
        "b": "Different. It falls more slowly on the Moon, so it takes longer to land.",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.817,
+        "crop": [
+         0.0,
+         0.4183,
+         1.0,
+         0.4733
+        ]
        }
       }
      ]
@@ -656,7 +712,8 @@
        "b": "about 9.8 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -664,7 +721,8 @@
        "b": "about 1.6 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -672,7 +730,8 @@
        "b": "about 3.7 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -680,7 +739,8 @@
        "b": "about 8.9 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -688,7 +748,8 @@
        "b": "about 25 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -696,7 +757,8 @@
        "b": "about 10 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -704,7 +766,8 @@
        "b": "about 3.7 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -712,7 +775,8 @@
        "b": "about 274 newtons for each kilogram",
        "img": {
         "src": "media/cards/weight-and-mass-L4-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

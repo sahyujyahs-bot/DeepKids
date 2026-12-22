@@ -572,21 +572,24 @@
        "f": "An ant falls in and struggles. You feel the ripples. Skate 3 squares to catch them.",
        "img": {
         "src": "media/cards/liquids-up-close-g2-1-00.jpg",
-        "credit": "Joss Carr, CC BY, via iNaturalist"
+        "credit": "Joss Carr, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "A small fly lands on the water. Their kicks make tiny ripples. Skate 2 squares.",
        "img": {
         "src": "media/cards/liquids-up-close-g2-1-01.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "A moth falls in after flying around lights all night. They make big ripples. Skate 4 squares.",
        "img": {
         "src": "media/cards/liquids-up-close-g2-1-02.jpg",
-        "credit": "Raja bandi, CC BY, via iNaturalist"
+        "credit": "Raja bandi, CC BY, via iNaturalist",
+        "ar": 1.347
        }
       },
       "You make ripples with your legs to send a signal to another strider. Every player moves 1 square.",
@@ -595,7 +598,8 @@
        "f": "A kingfisher dives nearby. Stay very still: miss a turn.",
        "img": {
         "src": "media/cards/liquids-up-close-g2-1-05.jpg",
-        "credit": "danpatrick, CC BY, via iNaturalist"
+        "credit": "danpatrick, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Wind blows ripples across the whole tank. You cannot tell where food is. Miss a turn.",
@@ -608,7 +612,8 @@
        "f": "A dragonfly lands on a lotus leaf. Dragonflies are not food for you, so you skate on. Roll again.",
        "img": {
         "src": "media/cards/liquids-up-close-g2-1-12.jpg",
-        "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 0.654
        }
       },
       "A baby water strider hatches nearby. Move 1 square to make room.",

@@ -601,7 +601,14 @@
        "b": "MADE INTO SOMETHING NEW. Glass can be crushed, melted and remade again and again. It may have been many bottles by now.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.295,
+        "crop": [
+         0.4125,
+         0.0367,
+         0.175,
+         0.79
+        ]
        }
       },
       {
@@ -609,7 +616,8 @@
        "b": "STILL THERE. Nobody eats glass, and water does not dissolve it. It may be broken, but it is still glass.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -621,7 +629,14 @@
        "b": "MADE INTO SOMETHING NEW. The paper became a box or an egg tray. After five to seven rounds its fibres were too short, and they rotted.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.217,
+        "crop": [
+         0.255,
+         0.2317,
+         0.49,
+         0.5367
+        ]
        }
       },
       {
@@ -629,7 +644,14 @@
        "b": "MADE INTO SOMETHING NEW. Aluminium can be melted and remade without end. Remelting takes about one twentieth of the energy of making new metal.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.623,
+        "crop": [
+         0.345,
+         0.1933,
+         0.31,
+         0.6633
+        ]
        }
       },
       {
@@ -637,7 +659,8 @@
        "b": "ROTTED AWAY. Cotton is made by a plant, so fungi and bacteria can eat it. It was gone within a few years.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -661,7 +684,14 @@
        "b": "ROTTED AWAY. A coconut shell is hard and rots slowly, over some years. But a plant made it, so decomposers can eat it.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.533,
+        "crop": [
+         0.0,
+         0.13,
+         1.0,
+         0.87
+        ]
        }
       },
       {
@@ -669,7 +699,8 @@
        "b": "IN SMALL PIECES. Waves broke the plate into tiny beads. Fish and birds may have swallowed some. Each bead is still plastic.",
        "img": {
         "src": "media/cards/compost-and-disposal-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

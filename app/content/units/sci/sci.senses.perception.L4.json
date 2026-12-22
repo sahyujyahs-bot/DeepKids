@@ -647,7 +647,14 @@
        "b": "Reading 1: I saw her pet duck. Reading 2: I saw her bend down quickly.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.928,
+        "crop": [
+         0.0,
+         0.3083,
+         1.0,
+         0.6917
+        ]
        }
       },
       {
@@ -655,7 +662,14 @@
        "b": "Reading 1: She used an umbrella to hit him. Reading 2: She hit the boy who was holding the umbrella.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.445,
+        "crop": [
+         0.1325,
+         0.2267,
+         0.735,
+         0.6783
+        ]
        }
       },
       {
@@ -663,7 +677,14 @@
        "b": "Reading 1: Meena used binoculars to see the girl. Reading 2: The girl was the one holding the binoculars.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.088,
+        "crop": [
+         0.2075,
+         0.1767,
+         0.585,
+         0.7167
+        ]
        }
       },
       {
@@ -671,7 +692,8 @@
        "b": "Without a comma, it sounds as if Paati is the food. With a comma, 'Let's eat, Paati!' means let us eat together. One comma changes the reading.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -679,7 +701,14 @@
        "b": "Reading 1: The cooked chicken is ready to be eaten. Reading 2: The live chicken is hungry and ready to have her own food.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.051,
+        "crop": [
+         0.1325,
+         0.1133,
+         0.6725,
+         0.8533
+        ]
        }
       },
       {
@@ -687,7 +716,8 @@
        "b": "Reading 1: Going to visit relatives is tiring. Reading 2: Relatives who come to visit us are tiring.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -695,7 +725,14 @@
        "b": "Reading 1: Flying a plane can be dangerous. Reading 2: Planes that are flying can be dangerous.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.685,
+        "crop": [
+         0.0325,
+         0.1033,
+         0.935,
+         0.74
+        ]
        }
       },
       {
@@ -703,7 +740,14 @@
        "b": "Read 'the old' as 'old people' and 'man' as an action: to be the crew of a boat. Old people are the crew of the boat. Most readers first take 'the old man' as one person, and then the sentence stops making sense.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.501,
+        "crop": [
+         0.0,
+         0.1125,
+         1.0,
+         0.8875
+        ]
        }
       },
       {
@@ -715,7 +759,14 @@
        "b": "'She' could be Tara or Anitha. The sentence does not say, so readers guess from what they expect.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.267,
+        "crop": [
+         0.0345,
+         0.0895,
+         0.8656,
+         0.9105
+        ]
        }
       },
       {
@@ -723,7 +774,8 @@
        "b": "Reading 1: the edge of a river. Reading 2: a place that keeps money.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -731,7 +783,14 @@
        "b": "Reading 1: spectacles. Reading 2: drinking glasses.",
        "img": {
         "src": "media/cards/perception-L4-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.79,
+        "crop": [
+         0.0888,
+         0.31,
+         0.7788,
+         0.58
+        ]
        }
       }
      ]

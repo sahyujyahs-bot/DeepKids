@@ -438,7 +438,8 @@
        "b": "Wave. The energy of the stone travels to the edge. The water only bobs up and down.",
        "img": {
         "src": "media/cards/waves-g1-0-00.jpg",
-        "credit": "Georgios Orfeas Katsouris, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Georgios Orfeas Katsouris, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -446,7 +447,14 @@
        "b": "Not a wave. The ball itself travels from the bowler to the batter.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.245,
+         0.16,
+         0.51,
+         0.68
+        ]
        }
       },
       {
@@ -454,7 +462,8 @@
        "b": "Wave. The standing up travels round the stadium. Every person stays in their seat.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -462,7 +471,8 @@
        "b": "Not a wave. The water itself travels all the way to the sea.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -474,7 +484,14 @@
        "b": "Not a wave. The air itself is moving.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.627,
+        "crop": [
+         0.295,
+         0.0883,
+         0.4288,
+         0.9117
+        ]
        }
       },
       {
@@ -486,7 +503,14 @@
        "b": "Not a wave. The train itself travels from one city to the other.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.395,
+        "crop": [
+         0.0,
+         0.4433,
+         1.0,
+         0.5567
+        ]
        }
       },
       {
@@ -494,7 +518,14 @@
        "b": "Wave. The shaking travels through the rock. The rock only shakes in its place.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.81,
+        "crop": [
+         0.0,
+         0.2633,
+         1.0,
+         0.7367
+        ]
        }
       },
       {
@@ -502,7 +533,14 @@
        "b": "Not a wave. The water itself travels from the tap to the bucket.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.133,
+        "crop": [
+         0.145,
+         0.0767,
+         0.7475,
+         0.88
+        ]
        }
       },
       {
@@ -510,7 +548,8 @@
        "b": "Wave. The squeeze travels along the coils. Each coil only moves a little and comes back.",
        "img": {
         "src": "media/cards/waves-g1-0-10.jpg",
-        "credit": "Gotfryd, Bernard, photographer, Public domain, via Wikimedia Commons"
+        "credit": "Gotfryd, Bernard, photographer, Public domain, via Wikimedia Commons",
+        "ar": 1.471
        }
       },
       {
@@ -518,7 +557,8 @@
        "b": "Not a wave. The auto itself travels along the road.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -526,7 +566,8 @@
        "b": "Wave. The twist travels from straw to straw. Each straw only turns a little and turns back.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -534,7 +575,14 @@
        "b": "Not a wave. The crow herself travels from place to place.",
        "img": {
         "src": "media/cards/waves-g1-0-13.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 2.182,
+        "crop": [
+         0.0189,
+         0.1577,
+         0.9744,
+         0.6341
+        ]
        }
       },
       {
@@ -542,7 +590,8 @@
        "b": "Wave, of a special kind. Light can cross empty space, so it needs no material to travel through.",
        "img": {
         "src": "media/cards/waves-g1-0-14.jpg",
-        "credit": "NASA/SDO/AIA, public domain"
+        "credit": "NASA/SDO/AIA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -550,7 +599,14 @@
        "b": "Not a wave. The grains themselves move from the sack to the floor.",
        "img": {
         "src": "media/cards/waves-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.707,
+        "crop": [
+         0.2575,
+         0.0417,
+         0.485,
+         0.915
+        ]
        }
       },
       {
@@ -558,7 +614,8 @@
        "b": "Wave. The energy of the earthquake travels. The water only rises and falls.",
        "img": {
         "src": "media/cards/waves-g1-0-16.jpg",
-        "credit": "Unknown, Public domain, via Wikimedia Commons"
+        "credit": "Unknown, Public domain, via Wikimedia Commons",
+        "ar": 1.098
        }
       },
       {

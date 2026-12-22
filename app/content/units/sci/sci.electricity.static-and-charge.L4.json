@@ -593,7 +593,8 @@
        "b": "Rung 1 of 12. The top. It gives electrons to nearly everything.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -601,7 +602,14 @@
        "b": "Rung 2 of 12. Near the top. It gives electrons to almost everything below it.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.991,
+        "crop": [
+         0.2575,
+         0.1933,
+         0.5675,
+         0.7633
+        ]
        }
       },
       {
@@ -609,7 +617,8 @@
        "b": "Rung 3 of 12. It gives electrons to everything below it, and takes them from hair and wool.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -617,7 +626,14 @@
        "b": "Rung 4 of 12. Gives to the rungs below it, takes from the rungs above it.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.377,
+        "crop": [
+         0.0614,
+         0.0,
+         0.9386,
+         0.9079
+        ]
        }
       },
       {
@@ -625,7 +641,8 @@
        "b": "Rung 5 of 12. In the middle. It charges weakly with its close neighbours.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -633,7 +650,14 @@
        "b": "Rung 6 of 12. In the middle. It takes from wool and gives to polythene.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.781,
+        "crop": [
+         0.0325,
+         0.2567,
+         0.935,
+         0.7
+        ]
        }
       },
       {
@@ -641,7 +665,14 @@
        "b": "Rung 7 of 12. In the lower middle. Damp wood loses its charge quickly.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.316,
+        "crop": [
+         0.1325,
+         0.36,
+         0.66,
+         0.38
+        ]
        }
       },
       {
@@ -649,7 +680,14 @@
        "b": "Rung 8 of 12. Tables disagree about where rubber sits, so trust it only against far-away rungs.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.61,
+        "crop": [
+         0.2962,
+         0.11,
+         0.4075,
+         0.89
+        ]
        }
       },
       {
@@ -657,7 +695,14 @@
        "b": "Rung 9 of 12. Many clothes are made of it. It takes electrons from most materials above it.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.409,
+        "crop": [
+         0.0,
+         0.0,
+         0.9712,
+         0.9182
+        ]
        }
       },
       {
@@ -665,7 +710,14 @@
        "b": "Rung 10 of 12. Near the bottom. It takes electrons from most materials above it.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.305,
+        "crop": [
+         0.0562,
+         0.2433,
+         0.8875,
+         0.5133
+        ]
        }
       },
       {
@@ -673,7 +725,14 @@
        "b": "Rung 11 of 12. Near the bottom. It takes electrons from nearly everything above it.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.772,
+        "crop": [
+         0.2825,
+         0.1717,
+         0.435,
+         0.7517
+        ]
        }
       },
       {
@@ -681,7 +740,14 @@
        "b": "Rung 12 of 12. The bottom. It takes electrons from nearly everything. Some tables put Teflon even lower.",
        "img": {
         "src": "media/cards/static-and-charge-L4-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.34,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.3133
+        ]
        }
       }
      ]

@@ -1621,7 +1621,14 @@
        "b": "Kingdom: animal. Black and grey bird, bigger than a myna, flies, eats scraps, lives in towns.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.005,
+        "crop": [
+         0.0325,
+         0.335,
+         0.935,
+         0.6217
+        ]
        }
       },
       {
@@ -1629,7 +1636,14 @@
        "b": "Kingdom: plant. Makes her own food in her leaves from light. Stands in one place and has hanging roots.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.365,
+        "crop": [
+         0.0325,
+         0.0433,
+         0.935,
+         0.9133
+        ]
        }
       },
       {
@@ -1637,7 +1651,14 @@
        "b": "Kingdom: plant. Young leaves are coppery red. Makes fruit with one big stone. Stands in one place.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.502,
+        "crop": [
+         0.0325,
+         0.1267,
+         0.935,
+         0.83
+        ]
        }
       },
       {
@@ -1645,7 +1666,14 @@
        "b": "Kingdom: fungus. No leaves. Makes no food from light. Grows from fine threads in soil or compost.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.633,
+        "crop": [
+         0.0325,
+         0.1933,
+         0.935,
+         0.7633
+        ]
        }
       },
       {
@@ -1653,7 +1681,14 @@
        "b": "Kingdom: fungus. Fuzzy patches on old bread. Grows fine threads and soaks up food from the bread.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.309,
+        "crop": [
+         0.2062,
+         0.2267,
+         0.5875,
+         0.5983
+        ]
        }
       },
       {
@@ -1661,7 +1696,8 @@
        "b": "Kingdom: fungus. A single cell, too small to see alone. Makes dough puff up.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1669,7 +1705,14 @@
        "b": "A microbe. A single cell, too small to see without a microscope. Turns warm milk into curd. Not a plant, animal or fungus.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.375,
+        "crop": [
+         0.0365,
+         0.0,
+         0.9635,
+         0.9335
+        ]
        }
       },
       {
@@ -1677,7 +1720,14 @@
        "b": "Kingdom: animal. Four legs, chews grass, gives milk to her calf.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.033,
+        "crop": [
+         0.0325,
+         0.3433,
+         0.935,
+         0.6133
+        ]
        }
       },
       {
@@ -1685,7 +1735,14 @@
        "b": "Kingdom: animal. Six legs, two pairs of wings. Collects nectar and pollen from flowers.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.118,
+        "crop": [
+         0.2588,
+         0.2067,
+         0.4962,
+         0.5917
+        ]
        }
       },
       {
@@ -1693,7 +1750,14 @@
        "b": "Kingdom: animal. Long soft body made of rings, no legs, lives in damp soil.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.149,
+        "crop": [
+         0.0325,
+         0.36,
+         0.935,
+         0.58
+        ]
        }
       },
       {
@@ -1701,7 +1765,14 @@
        "b": "Kingdom: animal. Looks like a flower, but sticks to a rock in the sea and catches small prey with stinging arms.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.321,
+        "crop": [
+         0.145,
+         0.2233,
+         0.71,
+         0.7167
+        ]
        }
       },
       {
@@ -1709,7 +1780,14 @@
        "b": "Kingdom: plant. Round leaves float on water. Big flower with many petals. Makes her own food from light.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.833,
+        "crop": [
+         0.0325,
+         0.26,
+         0.935,
+         0.68
+        ]
        }
       },
       {
@@ -1717,7 +1795,14 @@
        "b": "Kingdom: animal. Lives in rivers and ponds. Has scales and gills.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.47,
+        "crop": [
+         0.0325,
+         0.075,
+         0.935,
+         0.8483
+        ]
        }
       },
       {
@@ -1725,7 +1810,14 @@
        "b": "Kingdom: animal. Starts life as a tadpole in water. The adult has four legs and moist skin.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.24,
+        "crop": [
+         0.0325,
+         0.3667,
+         0.935,
+         0.5567
+        ]
        }
       },
       {
@@ -1733,7 +1825,14 @@
        "b": "Kingdom: animal. Green bird with a red curved beak. Often seen in towns.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.494,
+        "crop": [
+         0.0538,
+         0.16,
+         0.8925,
+         0.7967
+        ]
        }
       },
       {
@@ -1741,7 +1840,14 @@
        "b": "Kingdom: plant. Many small leaflets on one stalk. Bitter leaves. Stands in one place.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.533,
+        "crop": [
+         0.0325,
+         0.1433,
+         0.935,
+         0.8133
+        ]
        }
       },
       {
@@ -1749,7 +1855,14 @@
        "b": "Kingdom: plant. A small herb with a strong smell, often grown in a pot.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.502,
+        "crop": [
+         0.0325,
+         0.1267,
+         0.935,
+         0.83
+        ]
        }
       },
       {
@@ -1757,7 +1870,14 @@
        "b": "Kingdom: plant. Heart-shaped leaves with a long tip that flutter in a breeze.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.549,
+        "crop": [
+         0.3113,
+         0.0433,
+         0.3775,
+         0.9167
+        ]
        }
       },
       {
@@ -1765,7 +1885,14 @@
        "b": "Kingdom: animal. Eight legs, spins silk. Not an insect.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.889,
+        "crop": [
+         0.2062,
+         0.0,
+         0.5888,
+         0.8833
+        ]
        }
       },
       {
@@ -1773,7 +1900,8 @@
        "b": "Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae. On this card, any kingdom call earns the extra point.",
        "img": {
         "src": "media/cards/keys-and-kingdoms-L4-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

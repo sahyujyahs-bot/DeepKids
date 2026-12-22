@@ -683,14 +683,16 @@
        "f": "a steel spoon",
        "img": {
         "src": "media/cards/transparent-opaque-L3-g2-0-00.jpg",
-        "credit": "Abraham, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Abraham, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
        "f": "a glass of water",
        "img": {
         "src": "media/cards/transparent-opaque-g2-0-01.jpg",
-        "credit": "Derek Jensen (Tysto), Public domain, via Wikimedia Commons"
+        "credit": "Derek Jensen (Tysto), Public domain, via Wikimedia Commons",
+        "ar": 0.683
        }
       },
       "a leaf",
@@ -703,14 +705,16 @@
        "f": "a pair of sunglasses",
        "img": {
         "src": "media/cards/transparent-opaque-g2-0-08.jpg",
-        "credit": "ShyAndroid, CC0, via Wikimedia Commons"
+        "credit": "ShyAndroid, CC0, via Wikimedia Commons",
+        "ar": 2.5
        }
       },
       {
        "f": "an onion",
        "img": {
         "src": "media/cards/transparent-opaque-g2-0-09.jpg",
-        "credit": "Tomwsulcer, CC0, via Wikimedia Commons"
+        "credit": "Tomwsulcer, CC0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       "a cling film sheet in a cardboard frame",

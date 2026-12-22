@@ -451,28 +451,44 @@
        "f": "DAWN: the first light",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.1,
+        "crop": [
+         0.0,
+         0.365,
+         1.0,
+         0.635
+        ]
        }
       },
       {
        "f": "DAY: bright sunshine",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "DUSK: the Sun is setting",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.509,
+        "crop": [
+         0.0,
+         0.1167,
+         1.0,
+         0.8833
+        ]
        }
       },
       {
        "f": "NIGHT: dark",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -486,7 +502,8 @@
        "b": "DAWN. The lotus opens in the early morning.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-00.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       {
@@ -494,7 +511,8 @@
        "b": "DAWN. A rooster often crows before the sky gets light.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-01.jpg",
-        "credit": "egorbirder, CC BY, via iNaturalist"
+        "credit": "egorbirder, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -502,7 +520,8 @@
        "b": "DAWN. They open at night and fall around dawn.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-02.jpg",
-        "credit": "portioid, CC BY, via iNaturalist"
+        "credit": "portioid, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -510,7 +529,8 @@
        "b": "DAY. Crows feed in the day and roost at night.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-03.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -518,7 +538,8 @@
        "b": "DAY. Bees fly by day.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-04.jpg",
-        "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist"
+        "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -526,7 +547,8 @@
        "b": "DAY. Sunbirds feed in daylight.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-05.jpg",
-        "credit": "Shiva Shenoy, CC BY, via iNaturalist"
+        "credit": "Shiva Shenoy, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
@@ -534,7 +556,14 @@
        "b": "DAY. Bean leaves are held out flat in the day.",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.982,
+        "crop": [
+         0.2638,
+         0.2867,
+         0.4725,
+         0.6417
+        ]
        }
       },
       {
@@ -542,7 +571,8 @@
        "b": "DAY. Squirrels are busy by day.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-07.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -550,7 +580,8 @@
        "b": "DUSK. They open in the late afternoon, as the light begins to fade.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-08.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -558,7 +589,14 @@
        "b": "DUSK. Crows fly to the big trees together at sunset.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-09.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 2.182,
+        "crop": [
+         0.0189,
+         0.1577,
+         0.9744,
+         0.6341
+        ]
        }
       },
       {
@@ -566,7 +604,8 @@
        "b": "DUSK. Fruit bats hang in trees all day and fly out at dusk.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-10.jpg",
-        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -574,7 +613,8 @@
        "b": "DUSK. Jasmine buds open in the evening.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-11.jpg",
-        "credit": "Nathasha K V, CC BY, via iNaturalist"
+        "credit": "Nathasha K V, CC BY, via iNaturalist",
+        "ar": 1.541
        }
       },
       {
@@ -582,7 +622,8 @@
        "b": "DUSK. Many frogs start calling as the light fades.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-12.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -590,7 +631,8 @@
        "b": "NIGHT. Owls are nocturnal.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-13.jpg",
-        "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
+        "credit": "white_cheeked_barbet, CC BY, via iNaturalist",
+        "ar": 1.48
        }
       },
       {
@@ -598,7 +640,8 @@
        "b": "NIGHT. Many moths fly at night.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-14.jpg",
-        "credit": "Hannes Dahm, CC BY, via iNaturalist"
+        "credit": "Hannes Dahm, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -606,7 +649,8 @@
        "b": "NIGHT. They open at night and fall at dawn.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-15.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -614,7 +658,8 @@
        "b": "NIGHT. Geckos hunt insects that gather round lights at night.",
        "img": {
         "src": "media/cards/rhythms-of-nature-g1-1-16.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -622,7 +667,14 @@
        "b": "NIGHT. Bean leaves droop at night.",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.408,
+        "crop": [
+         0.3988,
+         0.305,
+         0.2025,
+         0.6617
+        ]
        }
       },
       {
@@ -630,7 +682,8 @@
        "b": "NIGHT. Many small birds migrate at night and rest and eat by day.",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-1-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -638,7 +691,8 @@
        "b": "NIGHT. People sleep at night, when the body is coolest.",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g1-1-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -787,7 +841,8 @@
        "b": "Pavazhamalli (shiuli), or Brahma kamal",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g2-1-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -795,7 +850,14 @@
        "b": "Lotus",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g2-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.303,
+        "crop": [
+         0.0,
+         0.046,
+         0.9328,
+         0.954
+        ]
        }
       },
       {
@@ -839,7 +901,8 @@
        "b": "Blue tiger",
        "img": {
         "src": "media/cards/rhythms-of-nature-L3-g2-1-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

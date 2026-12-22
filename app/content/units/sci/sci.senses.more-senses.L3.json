@@ -434,49 +434,56 @@
        "f": "ANIMAL: Sardine (mathi)",
        "img": {
         "src": "media/cards/more-senses-g1-0-00.jpg",
-        "credit": "Ameet Mandavia, CC BY, via iNaturalist"
+        "credit": "Ameet Mandavia, CC BY, via iNaturalist",
+        "ar": 1.772
        }
       },
       {
        "f": "ANIMAL: Prawn",
        "img": {
         "src": "media/cards/more-senses-g1-0-01.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.376
        }
       },
       {
        "f": "ANIMAL: Female mosquito",
        "img": {
         "src": "media/cards/more-senses-g1-0-02.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "ANIMAL: Python",
        "img": {
         "src": "media/cards/more-senses-g1-0-03.jpg",
-        "credit": "Subhasish Arandhara, CC BY, via iNaturalist"
+        "credit": "Subhasish Arandhara, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "ANIMAL: Spider",
        "img": {
         "src": "media/cards/more-senses-g1-0-04.jpg",
-        "credit": "Jean-Paul Boerekamps, CC0, via iNaturalist"
+        "credit": "Jean-Paul Boerekamps, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "ANIMAL: Cat",
        "img": {
         "src": "media/cards/more-senses-g1-0-05.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "ANIMAL: Bat",
        "img": {
         "src": "media/cards/more-senses-g1-0-06.jpg",
-        "credit": "T R Shankar Raman, CC BY, via iNaturalist"
+        "credit": "T R Shankar Raman, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       "ANIMAL: You",
@@ -617,7 +624,8 @@
        "b": "Balance",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -625,7 +633,8 @@
        "b": "Body position",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -633,7 +642,8 @@
        "b": "Warm and cold",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -645,7 +655,8 @@
        "b": "Inside senses",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -665,7 +676,8 @@
        "b": "Pain",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -673,7 +685,8 @@
        "b": "Inside senses",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -685,7 +698,8 @@
        "b": "Body position",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -693,7 +707,8 @@
        "b": "Warm and cold",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -701,7 +716,8 @@
        "b": "Inside senses",
        "img": {
         "src": "media/cards/more-senses-L3-g2-1-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

@@ -429,7 +429,8 @@
        "f": "SOURCE: Burning rubbish and plastic",
        "img": {
         "src": "media/cards/pollution-g1-0-01.jpg",
-        "credit": "Mike Prince from Bangalore, India, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Mike Prince from Bangalore, India, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "SOURCE: A diesel bus giving off black smoke",
@@ -440,7 +441,8 @@
        "f": "SOURCE: Sewage pouring into a river",
        "img": {
         "src": "media/cards/pollution-g1-0-06.jpg",
-        "credit": "George Burns, Public domain, via Wikimedia Commons"
+        "credit": "George Burns, Public domain, via Wikimedia Commons",
+        "ar": 1.495
        }
       },
       "SOURCE: Plastic bags thrown in the drain",

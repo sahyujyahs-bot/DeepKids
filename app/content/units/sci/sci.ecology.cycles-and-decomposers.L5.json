@@ -549,7 +549,14 @@
        "b": "1 or 2: the plant respires. Go to Air. 3: an animal eats the plant. Go to Animal. 4 or 5: a leaf falls. Go to Soil. 6: you are built into wood. Stay in Plant.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g1-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.061,
+        "crop": [
+         0.0845,
+         0.0,
+         0.7965,
+         1.0
+        ]
        }
       },
       {
@@ -565,7 +572,8 @@
        "b": "1 or 2: you escape back to the Air. 3 or 4: a sea snail builds you into a shell. Go to Shell and Rock. 5 or 6: you sink into deep water. Stay in Sea Water.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g1-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -698,7 +706,8 @@
        "b": "Brown. Dry and tough, with much carbon and little nitrogen.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -706,7 +715,14 @@
        "b": "Brown. Paper is made from wood, so it is nearly all carbon-rich fibre.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
@@ -714,7 +730,8 @@
        "b": "Brown. Cardboard is thick paper. Tear it small so that decomposers can reach it.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -722,7 +739,14 @@
        "b": "Brown. It is dry and tough, and it keeps air spaces open in the bin.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.628,
+        "crop": [
+         0.0,
+         0.1176,
+         1.0,
+         0.8184
+        ]
        }
       },
       {
@@ -730,7 +754,14 @@
        "b": "Brown. Wood has a great deal of carbon and very little nitrogen.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.76,
+        "crop": [
+         0.0712,
+         0.2033,
+         0.7962,
+         0.6033
+        ]
        }
       },
       {
@@ -738,7 +769,14 @@
        "b": "Brown. The grain took most of the plant's nitrogen. The dry straw is mostly carbon.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.5,
+        "crop": [
+         0.2925,
+         0.075,
+         0.3075,
+         0.82
+        ]
        }
       },
       {
@@ -746,7 +784,14 @@
        "b": "Green. Soft and wet, with more nitrogen than dry leaves.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.731,
+        "crop": [
+         0.0,
+         0.1355,
+         1.0,
+         0.7698
+        ]
        }
       },
       {
@@ -754,7 +799,14 @@
        "b": "Green. Tea leaves are rich in nitrogen, though they look brown.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.562,
+        "crop": [
+         0.0019,
+         0.0,
+         0.9981,
+         0.8517
+        ]
        }
       },
       {
@@ -762,7 +814,14 @@
        "b": "Green. Wet and soft. Decomposers eat them quickly.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.56,
+        "crop": [
+         0.0,
+         0.046,
+         1.0,
+         0.8542
+        ]
        }
       },
       {
@@ -770,7 +829,14 @@
        "b": "Green. Fresh petals are soft and wet. Take out the thread first.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.804,
+        "crop": [
+         0.075,
+         0.25,
+         0.8412,
+         0.4
+        ]
        }
       },
       {
@@ -778,7 +844,8 @@
        "b": "Green. Fresh grass is rich in nitrogen. A pile of only grass turns slimy and smells.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -786,7 +853,14 @@
        "b": "Green. The colour is brown, but used coffee powder is wet and rich in nitrogen.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.667,
+        "crop": [
+         0.0,
+         0.2,
+         1.0,
+         0.8
+        ]
        }
       },
       {
@@ -794,7 +868,14 @@
        "b": "Keep out. Very few decomposers have enzymes for plastic. It stays for hundreds of years.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.0,
+         0.1683,
+         1.0,
+         0.8317
+        ]
        }
       },
       {
@@ -802,7 +883,8 @@
        "b": "Keep out. Glass was never alive. No decomposer eats it, and it can cut your hand.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -810,7 +892,14 @@
        "b": "Keep out of a small home bin. Oil coats the pieces and keeps air out, and the smell brings rats.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.26,
+        "crop": [
+         0.0,
+         0.41,
+         1.0,
+         0.59
+        ]
        }
       },
       {
@@ -818,7 +907,14 @@
        "b": "Keep out of a small home bin. They do rot, but they smell strongly and bring rats and flies.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.748,
+        "crop": [
+         0.0,
+         0.1918,
+         1.0,
+         0.7621
+        ]
        }
       },
       {
@@ -826,7 +922,14 @@
        "b": "Keep out. A battery holds metals that poison soil life. Give it to a battery collection point.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.623,
+        "crop": [
+         0.0,
+         0.1783,
+         1.0,
+         0.8217
+        ]
        }
       },
       {
@@ -834,7 +937,14 @@
        "b": "Keep out. They can carry germs and worms that make people ill.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L5-g2-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.748,
+        "crop": [
+         0.0,
+         0.1611,
+         1.0,
+         0.7621
+        ]
        }
       }
      ]

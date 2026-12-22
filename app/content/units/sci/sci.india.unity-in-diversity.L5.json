@@ -1645,210 +1645,420 @@
        "f": "Mango. First grown in South Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-mango.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.777,
+        "crop": [
+         0.2938,
+         0.075,
+         0.4271,
+         0.7333
+        ]
        }
       },
       {
        "f": "Brinjal. First grown in South Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-brinjal.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.443,
+        "crop": [
+         0.2688,
+         0.25,
+         0.55,
+         0.5083
+        ]
        }
       },
       {
        "f": "Black pepper. First grown in South Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-pepper.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.604,
+        "crop": [
+         0.1292,
+         0.1389,
+         0.7542,
+         0.3861
+        ]
        }
       },
       {
        "f": "Moong. First grown in South Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-moong.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.989,
+        "crop": [
+         0.1312,
+         0.4444,
+         0.7396,
+         0.2472
+        ]
        }
       },
       {
        "f": "Curry leaf. First grown in South Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-curry.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.581,
+        "crop": [
+         0.1667,
+         0.0,
+         0.3896,
+         0.8944
+        ]
        }
       },
       {
        "f": "Jackfruit. First grown in South Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-jackfruit.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.289,
+        "crop": [
+         0.1938,
+         0.175,
+         0.6125,
+         0.6333
+        ]
        }
       },
       {
        "f": "Banana. First grown elsewhere in Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-banana.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.777,
+        "crop": [
+         0.3292,
+         0.125,
+         0.4271,
+         0.7333
+        ]
        }
       },
       {
        "f": "Garlic. First grown elsewhere in Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-garlic.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.812,
+        "crop": [
+         0.3021,
+         0.175,
+         0.3958,
+         0.65
+        ]
        }
       },
       {
        "f": "Litchi. First grown elsewhere in Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-litchi.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.755,
+        "crop": [
+         0.2917,
+         0.075,
+         0.4167,
+         0.7361
+        ]
        }
       },
       {
        "f": "Soybean. First grown elsewhere in Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-soybean.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.574,
+        "crop": [
+         0.1312,
+         0.4611,
+         0.7521,
+         0.2806
+        ]
        }
       },
       {
        "f": "Apricot. First grown elsewhere in Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-apricot.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.868,
+        "crop": [
+         0.2938,
+         0.1583,
+         0.4125,
+         0.6333
+        ]
        }
       },
       {
        "f": "Peach. First grown elsewhere in Asia.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-peach.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.88,
+        "crop": [
+         0.2938,
+         0.1667,
+         0.4125,
+         0.625
+        ]
        }
       },
       {
        "f": "Wheat. First grown in West Asia and the Mediterranean.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-wheat.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.268,
+        "crop": [
+         0.4083,
+         0.0,
+         0.1833,
+         0.9111
+        ]
        }
       },
       {
        "f": "Chana. First grown in West Asia and the Mediterranean.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-chana.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.015,
+        "crop": [
+         0.2625,
+         0.2667,
+         0.4188,
+         0.55
+        ]
        }
       },
       {
        "f": "Masoor. First grown in West Asia and the Mediterranean.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-masoor.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.2625,
+         0.35,
+         0.5,
+         0.4667
+        ]
        }
       },
       {
        "f": "Coriander. First grown in West Asia and the Mediterranean.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-coriander.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.488,
+        "crop": [
+         0.3854,
+         0.325,
+         0.2208,
+         0.6028
+        ]
        }
       },
       {
        "f": "Cumin. First grown in West Asia and the Mediterranean.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-cumin.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.275,
+         0.4583,
+         0.5,
+         0.4667
+        ]
        }
       },
       {
        "f": "Peas. First grown in West Asia and the Mediterranean.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-peas.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.812,
+        "crop": [
+         0.1188,
+         0.4167,
+         0.7625,
+         0.2667
+        ]
        }
       },
       {
        "f": "Ragi. First grown in Africa.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-ragi.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.717,
+        "crop": [
+         0.2938,
+         0.1611,
+         0.4125,
+         0.7667
+        ]
        }
       },
       {
        "f": "Bajra. First grown in Africa.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-bajra.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.352,
+        "crop": [
+         0.4208,
+         0.075,
+         0.225,
+         0.8528
+        ]
        }
       },
       {
        "f": "Okra. First grown in Africa.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-okra.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.529,
+        "crop": [
+         0.3562,
+         0.1333,
+         0.2875,
+         0.725
+        ]
        }
       },
       {
        "f": "Coffee. First grown in Africa.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-coffee.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.875,
+        "crop": [
+         0.3021,
+         0.0694,
+         0.4792,
+         0.7306
+        ]
        }
       },
       {
        "f": "Watermelon. First grown in Africa.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-watermelon.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.903,
+        "crop": [
+         0.1312,
+         0.2417,
+         0.7375,
+         0.5167
+        ]
        }
       },
       {
        "f": "Cowpea. First grown in Africa.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-cowpea.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.0,
+        "crop": [
+         0.1,
+         0.2583,
+         0.8125,
+         0.5417
+        ]
        }
       },
       {
        "f": "Chilli. First grown in the Americas. It reached India after about 1500 CE.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-chilli.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.126,
+        "crop": [
+         0.2312,
+         0.0917,
+         0.6125,
+         0.725
+        ]
        }
       },
       {
        "f": "Potato. First grown in the Americas. It reached India after about 1500 CE.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-potato.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.804,
+        "crop": [
+         0.2188,
+         0.3417,
+         0.575,
+         0.425
+        ]
        }
       },
       {
        "f": "Tomato. First grown in the Americas. It reached India after about 1500 CE.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-tomato.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.897,
+        "crop": [
+         0.2812,
+         0.1917,
+         0.4375,
+         0.65
+        ]
        }
       },
       {
        "f": "Groundnut. First grown in the Americas. It reached India after about 1500 CE.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-groundnut.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.108,
+        "crop": [
+         0.2812,
+         0.225,
+         0.45,
+         0.5417
+        ]
        }
       },
       {
        "f": "Cashew. First grown in the Americas. It reached India after about 1500 CE.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-cashew.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.76,
+        "crop": [
+         0.3562,
+         0.1417,
+         0.4021,
+         0.7056
+        ]
        }
       },
       {
        "f": "Tapioca. First grown in the Americas. It reached India after about 1500 CE.",
        "img": {
         "src": "media/cards/L5-unity-in-diversity-g1-0-tapioca.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.783,
+        "crop": [
+         0.2917,
+         0.1417,
+         0.4208,
+         0.7167
+        ]
        }
       }
      ]

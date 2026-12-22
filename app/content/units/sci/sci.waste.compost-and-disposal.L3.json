@@ -395,7 +395,8 @@
        "f": "GREEN: banana peel",
        "img": {
         "src": "media/cards/compost-and-disposal-g1-0-00.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       "GREEN: tomato skins",

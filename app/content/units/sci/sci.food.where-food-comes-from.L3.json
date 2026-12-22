@@ -682,49 +682,56 @@
        "f": "Grass",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g1-0-04.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Rice plant",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-05.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Wheat plant",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g1-0-06.jpg",
-        "credit": "Юлия Медведько, CC BY, via iNaturalist"
+        "credit": "Юлия Медведько, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Mango tree",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-07.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Sugarcane",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g1-0-08.jpg",
-        "credit": "Diogo Luiz, CC BY, via iNaturalist"
+        "credit": "Diogo Luiz, CC BY, via iNaturalist",
+        "ar": 0.656
        }
       },
       {
        "f": "Mustard flower",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-09.jpg",
-        "credit": "Sergey Basalaev, CC BY, via iNaturalist"
+        "credit": "Sergey Basalaev, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Coconut palm",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-10.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Tiny algae in the sea",
@@ -733,42 +740,48 @@
        "f": "Cow",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-13.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
        "f": "Hen",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-14.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Goat",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-15.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Honeybee",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g1-0-16.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Small fish",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-17.jpg",
-        "credit": "Zakqary Roy, CC BY, via iNaturalist"
+        "credit": "Zakqary Roy, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Big fish",
        "img": {
         "src": "media/cards/where-food-comes-from-g1-0-18.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.402
        }
       },
       "Milk",
@@ -881,21 +894,24 @@
        "f": "Sugarcane",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g2-0-03.jpg",
-        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Palak",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-04.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist"
+        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Tea",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g2-0-05.jpg",
-        "credit": "Kristof Zyskowski, CC BY, via iNaturalist"
+        "credit": "Kristof Zyskowski, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "Tamarind",
@@ -906,14 +922,16 @@
        "f": "Bhindi",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-10.jpg",
-        "credit": "Sham dattatray chavhan, CC0, via iNaturalist"
+        "credit": "Sham dattatray chavhan, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Rice",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g2-0-11.jpg",
-        "credit": "Utain Pummarin, CC BY, via iNaturalist"
+        "credit": "Utain Pummarin, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Chana",
@@ -927,14 +945,16 @@
        "f": "Fish",
        "img": {
         "src": "media/cards/where-food-comes-from-L3-g2-0-19.jpg",
-        "credit": "vaazhaikumar, CC BY, via iNaturalist"
+        "credit": "vaazhaikumar, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Mushroom",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-20.jpg",
-        "credit": "Lucian Clanet, CC BY, via iNaturalist"
+        "credit": "Lucian Clanet, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Curd",
@@ -943,7 +963,8 @@
        "f": "Chilli",
        "img": {
         "src": "media/cards/where-food-comes-from-g2-0-23.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.066
        }
       }
      ]

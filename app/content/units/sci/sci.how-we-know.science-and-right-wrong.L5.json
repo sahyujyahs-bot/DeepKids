@@ -1336,7 +1336,14 @@
        "b": "The hidden step could be: fish should be sold near where they are caught. Or: markets should be easy to reach.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-lake.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.752,
+        "crop": [
+         0.0,
+         0.2389,
+         1.0,
+         0.7611
+        ]
        }
       },
       {
@@ -1344,7 +1351,14 @@
        "b": "The hidden step could be: whatever can be done is worth doing. Or: the best animal's genes are worth copying.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-clone.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.674,
+        "crop": [
+         0.1479,
+         0.3528,
+         0.7688,
+         0.3833
+        ]
        }
       },
       {
@@ -1352,7 +1366,14 @@
        "b": "The hidden step could be: curing is good. Or: a one in ten chance of no cure is acceptable.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-medicine.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.117,
+        "crop": [
+         0.0271,
+         0.0944,
+         0.9042,
+         0.5694
+        ]
        }
       },
       {
@@ -1360,7 +1381,14 @@
        "b": "The hidden step could be: jobs matter more than a clean river. Or: the river can be protected some other way.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-factory.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.505,
+        "crop": [
+         0.0,
+         0.1139,
+         1.0,
+         0.8861
+        ]
        }
       },
       {
@@ -1368,7 +1396,14 @@
        "b": "The hidden step could be: crops count for more than the elephant's home. Or: moving is kinder than harm.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-elephant.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.518,
+        "crop": [
+         0.0646,
+         0.3611,
+         0.8708,
+         0.4611
+        ]
        }
       },
       {
@@ -1376,7 +1411,14 @@
        "b": "The hidden step could be: causing pain is wrong whatever the gain. Or: avoiding pain is more important than medical need.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-rat.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.52,
+        "crop": [
+         0.1667,
+         0.4611,
+         0.525,
+         0.2778
+        ]
        }
       },
       {
@@ -1384,7 +1426,14 @@
        "b": "The hidden step could be: ending malaria outweighs the loss of a species. Or: the risk to nature is worth taking.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-mosquito.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.0854,
+         0.3417,
+         0.7146,
+         0.5944
+        ]
        }
       },
       {
@@ -1392,7 +1441,14 @@
        "b": "The hidden step could be: the majority should decide. Or: those who lose their homes matter less.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-vote.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.558,
+        "crop": [
+         0.0,
+         0.1444,
+         1.0,
+         0.8556
+        ]
        }
       },
       {
@@ -1400,7 +1456,14 @@
        "b": "The hidden step could be: usefulness outweighs the donor's say. Or: a donor has no claim on cells once they are taken.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-cells.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1958,
+         0.0944,
+         0.6083,
+         0.8111
+        ]
        }
       },
       {
@@ -1408,7 +1471,14 @@
        "b": "The hidden step could be: the result matters more than the volunteers' right to know. Or: telling later is unnecessary.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-deceit.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.23,
+        "crop": [
+         0.1562,
+         0.2611,
+         0.6875,
+         0.4111
+        ]
        }
       },
       {
@@ -1416,7 +1486,14 @@
        "b": "The hidden step could be: the need for vitamin A outweighs other worries. Or: genetically modified food is safe enough for all.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-rice.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.264,
+        "crop": [
+         0.1708,
+         0.1944,
+         0.6583,
+         0.6944
+        ]
        }
       },
       {
@@ -1424,7 +1501,14 @@
        "b": "The hidden step could be: saving travel time matters more than the forest. Or: the forest can spare a strip.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-0-road.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.605,
+        "crop": [
+         0.0,
+         0.1694,
+         1.0,
+         0.8306
+        ]
        }
       }
      ]
@@ -1437,14 +1521,28 @@
        "f": "Player name and a mark for each point.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-1-player.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.767,
+        "crop": [
+         0.0583,
+         0.1889,
+         0.7729,
+         0.5833
+        ]
        }
       },
       {
        "f": "A last line for the total.",
        "img": {
         "src": "media/cards/L5-science-and-right-wrong-g1-1-total.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.295,
+        "crop": [
+         0.1521,
+         0.2361,
+         0.6646,
+         0.3861
+        ]
        }
       }
      ]

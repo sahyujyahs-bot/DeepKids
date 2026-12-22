@@ -827,7 +827,14 @@
        "b": "A map with a grid of latitude and longitude lines, or a phone map app.",
        "img": {
         "src": "media/cards/maps-and-directions-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {

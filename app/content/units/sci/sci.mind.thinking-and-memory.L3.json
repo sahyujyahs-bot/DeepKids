@@ -402,35 +402,40 @@
        "f": "a jackfruit",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-03.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 0.993
        }
       },
       {
        "f": "drumsticks",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-04.jpg",
-        "credit": "Shonali Chenzira, CC0, via iNaturalist"
+        "credit": "Shonali Chenzira, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "curry leaves",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-05.jpg",
-        "credit": "haemanthus, CC BY, via iNaturalist"
+        "credit": "haemanthus, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "coconut",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-06.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "jasmine flowers",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-07.jpg",
-        "credit": "Nathasha K V, CC BY, via iNaturalist"
+        "credit": "Nathasha K V, CC BY, via iNaturalist",
+        "ar": 1.541
        }
       },
       "a clay pot",
@@ -440,7 +445,8 @@
        "f": "brinjals",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-11.jpg",
-        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
+        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
+        "ar": 1.002
        }
       },
       "lemons",
@@ -462,7 +468,8 @@
        "f": "a comb",
        "img": {
         "src": "media/cards/thinking-and-memory-g1-0-27.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       "a towel",

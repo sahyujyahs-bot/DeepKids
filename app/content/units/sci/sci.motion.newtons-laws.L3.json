@@ -423,7 +423,8 @@
        "b": "Change. Friction from the grass slows it down.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-00.jpg",
-        "credit": "Peter Glaser baraida, CC0, via Wikimedia Commons"
+        "credit": "Peter Glaser baraida, CC0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -435,7 +436,8 @@
        "b": "Keep going: their bodies carry on forward, so they lurch forward. The brakes act on the tram, not on them.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-02.jpg",
-        "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -443,7 +445,8 @@
        "b": "Keep going: it moves on at the same speed. Nothing is there to slow it.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-03.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.779
        }
       },
       {
@@ -451,7 +454,8 @@
        "b": "Keep going: the body carries on straight, so the passenger leans to the right, the outside of the turn.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-04.jpg",
-        "credit": "shankar s. from sharjah, united arab emirates, CC BY 2.0, via Wikimedia Commons"
+        "credit": "shankar s. from sharjah, united arab emirates, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
@@ -459,7 +463,8 @@
        "b": "Change. Friction in the fan's bearings and the air slow the blades until they stop.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-05.jpg",
-        "credit": "Veera.sj, CC0, via Wikimedia Commons"
+        "credit": "Veera.sj, CC0, via Wikimedia Commons",
+        "ar": 1.505
        }
       },
       {
@@ -475,7 +480,8 @@
        "b": "Keep going, almost. The powder gives very little friction.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-08.jpg",
-        "credit": "Unknown, Public domain, via Wikimedia Commons"
+        "credit": "Unknown, Public domain, via Wikimedia Commons",
+        "ar": 1.333
        }
       },
       {
@@ -491,7 +497,8 @@
        "b": "Change. Gravity and the ropes keep changing its motion.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-11.jpg",
-        "credit": "Mschel, Public domain, via Wikimedia Commons"
+        "credit": "Mschel, Public domain, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -499,7 +506,8 @@
        "b": "Change. The kick starts it moving.",
        "img": {
         "src": "media/cards/newtons-laws-g1-0-12.jpg",
-        "credit": "James Boyes from UK, CC BY 2.0, via Wikimedia Commons"
+        "credit": "James Boyes from UK, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {

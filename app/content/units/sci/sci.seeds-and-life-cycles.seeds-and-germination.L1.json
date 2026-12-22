@@ -241,112 +241,170 @@
        "f": "A mango stone",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.799,
+        "crop": [
+         0.245,
+         0.065,
+         0.4925,
+         0.8217
+        ]
        }
       },
       {
        "f": "A mango tree",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-01.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "A coconut",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-02.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "A coconut palm",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-03.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
        "f": "A chana seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.85,
+        "crop": [
+         0.2612,
+         0.0933,
+         0.475,
+         0.745
+        ]
        }
       },
       {
        "f": "A chana plant",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-05.jpg",
-        "credit": "Nico Hernandez, CC BY, via iNaturalist"
+        "credit": "Nico Hernandez, CC BY, via iNaturalist",
+        "ar": 1.51
        }
       },
       {
        "f": "A tamarind seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.092,
+        "crop": [
+         0.2262,
+         0.2,
+         0.5612,
+         0.685
+        ]
        }
       },
       {
        "f": "A tamarind tree",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-07.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "A pumpkin seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2625,
+         0.1067,
+         0.4775,
+         0.7867
+        ]
        }
       },
       {
        "f": "A pumpkin plant",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-09.jpg",
-        "credit": "Shami Narayanan, CC BY, via iNaturalist"
+        "credit": "Shami Narayanan, CC BY, via iNaturalist",
+        "ar": 1.456
        }
       },
       {
        "f": "A sunflower seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.633,
+        "crop": [
+         0.3,
+         0.0783,
+         0.4138,
+         0.8717
+        ]
        }
       },
       {
        "f": "A sunflower",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-11.jpg",
-        "credit": "Manav Dhamani, CC BY, via iNaturalist"
+        "credit": "Manav Dhamani, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
        "f": "A tiny banyan seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.164,
+        "crop": [
+         0.2075,
+         0.1133,
+         0.6838,
+         0.7833
+        ]
        }
       },
       {
        "f": "A huge banyan tree",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-13.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "A chilli seed",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.133,
+        "crop": [
+         0.1838,
+         0.225,
+         0.6175,
+         0.7267
+        ]
        }
       },
       {
        "f": "A chilli plant",
        "img": {
         "src": "media/cards/seeds-and-germination-g1-0-15.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.066
        }
       }
      ]
@@ -432,7 +490,8 @@
        "b": "Curl up small and keep still. A dry seed waits.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -440,7 +499,8 @@
        "b": "Puff out your cheeks and stretch a little. The seed soaks up water and swells.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -448,7 +508,8 @@
        "b": "Push one foot down and out. The root comes out first and grows down.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -456,7 +517,8 @@
        "b": "Make a slurping sound. The root drinks water from the soil.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -464,7 +526,8 @@
        "b": "Press both feet hard into the floor. The root holds the plant in place.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -472,7 +535,8 @@
        "b": "Bend your back and push up slowly, head down, like a bent finger. The shoot comes up curled.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -480,7 +544,14 @@
        "b": "Straighten up and lift your head. The shoot reaches the light.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.464,
+        "crop": [
+         0.0499,
+         0.0,
+         0.9501,
+         0.8645
+        ]
        }
       },
       {
@@ -488,7 +559,14 @@
        "b": "Open both hands wide above your head. The seed leaves open.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.835,
+        "crop": [
+         0.0,
+         0.1253,
+         1.0,
+         0.7263
+        ]
        }
       },
       {
@@ -496,7 +574,14 @@
        "b": "Droop down slowly. A young plant with no water wilts.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.569,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.8491
+        ]
        }
       },
       {
@@ -504,7 +589,14 @@
        "b": "Stand up tall again. A drink helps the young plant stand up.",
        "img": {
         "src": "media/cards/seeds-and-germination-L1-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.0,
+         0.9731,
+         0.8491
+        ]
        }
       }
      ]

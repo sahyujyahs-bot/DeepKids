@@ -747,7 +747,8 @@
        "b": "CATCH",
        "img": {
         "src": "media/cards/living-light-g2-0-00.jpg",
-        "credit": "kbkash, CC0, via iNaturalist"
+        "credit": "kbkash, CC0, via iNaturalist",
+        "ar": 1.293
        }
       },
       {
@@ -755,7 +756,8 @@
        "b": "HIDE",
        "img": {
         "src": "media/cards/living-light-g2-0-01.jpg",
-        "credit": "Daniel Benák, CC BY, via iNaturalist"
+        "credit": "Daniel Benák, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -763,7 +765,8 @@
        "b": "SCARE",
        "img": {
         "src": "media/cards/living-light-g2-0-02.jpg",
-        "credit": "Leïla Brunner, CC BY, via iNaturalist"
+        "credit": "Leïla Brunner, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -771,7 +774,8 @@
        "b": "TALK",
        "img": {
         "src": "media/cards/living-light-g2-0-03.jpg",
-        "credit": "Isaac Collibee, CC0, via iNaturalist"
+        "credit": "Isaac Collibee, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -779,7 +783,8 @@
        "b": "SCARE",
        "img": {
         "src": "media/cards/living-light-L3-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -787,7 +792,8 @@
        "b": "HIDE",
        "img": {
         "src": "media/cards/living-light-g2-0-05.jpg",
-        "credit": "Dan Schofield, CC BY, via iNaturalist"
+        "credit": "Dan Schofield, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -795,7 +801,8 @@
        "b": "CATCH",
        "img": {
         "src": "media/cards/living-light-g2-0-06.jpg",
-        "credit": "Julien Savoie, CC BY, via iNaturalist"
+        "credit": "Julien Savoie, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -807,7 +814,8 @@
        "b": "HIDE",
        "img": {
         "src": "media/cards/living-light-g2-0-08.jpg",
-        "credit": "kamataryo, CC0, via iNaturalist"
+        "credit": "kamataryo, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -823,7 +831,8 @@
        "b": "SCARE",
        "img": {
         "src": "media/cards/living-light-g2-0-11.jpg",
-        "credit": "Cheng-Tao Lin, CC BY, via iNaturalist"
+        "credit": "Cheng-Tao Lin, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {

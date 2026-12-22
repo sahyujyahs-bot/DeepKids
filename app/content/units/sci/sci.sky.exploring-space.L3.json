@@ -487,7 +487,8 @@
        "b": "Aryabhata",
        "img": {
         "src": "media/cards/exploring-space-L3-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -624,7 +625,8 @@
        "b": "MYTH: gravity there is about nine tenths as strong as on the ground",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -632,7 +634,8 @@
        "b": "REAL",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -640,7 +643,8 @@
        "b": "REAL",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -656,7 +660,8 @@
        "b": "MYTH: Chandrayaan-1 helped show it has water",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -672,7 +677,8 @@
        "b": "REAL",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -680,7 +686,8 @@
        "b": "MYTH: sound needs air to travel",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -688,7 +695,8 @@
        "b": "REAL",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -700,7 +708,8 @@
        "b": "REAL",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -708,7 +717,8 @@
        "b": "REAL",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -716,7 +726,8 @@
        "b": "MYTH: there is no air outside",
        "img": {
         "src": "media/cards/exploring-space-L3-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

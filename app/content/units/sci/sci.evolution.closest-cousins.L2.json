@@ -1120,7 +1120,14 @@
        "b": "Grooming. All the great apes groom, chimpanzees and bonobos most of all.",
        "img": {
         "src": "media/cards/closest-cousins-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.308,
+        "crop": [
+         0.0,
+         0.0614,
+         0.9213,
+         0.9386
+        ]
        }
       },
       {
@@ -1148,7 +1155,8 @@
        "b": "A young chimpanzee laughing while being tickled.",
        "img": {
         "src": "media/cards/closest-cousins-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

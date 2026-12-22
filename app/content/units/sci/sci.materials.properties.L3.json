@@ -641,7 +641,8 @@
        "f": "EXAMPLE: A rubber band (Elastic)",
        "img": {
         "src": "media/cards/properties-g1-0-11.jpg",
-        "credit": "Fructibus, CC0, via Wikimedia Commons"
+        "credit": "Fructibus, CC0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "WORD: Brittle",
@@ -650,7 +651,8 @@
        "f": "EXAMPLE: A glass bangle (Brittle)",
        "img": {
         "src": "media/cards/properties-g1-0-14.jpg",
-        "credit": "meenakshi madhavan from New Delhi, india, CC BY 2.0, via Wikimedia Commons"
+        "credit": "meenakshi madhavan from New Delhi, india, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "WORD: Strong",
@@ -671,7 +673,8 @@
        "f": "EXAMPLE: A plastic raincoat (Waterproof)",
        "img": {
         "src": "media/cards/properties-g1-0-29.jpg",
-        "credit": "B. Kroll, Public domain, via Wikimedia Commons"
+        "credit": "B. Kroll, Public domain, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       "WORD: Absorbent",
@@ -847,7 +850,8 @@
        "f": "Bamboo: hard 3, flexible 3, transparent 0, absorbent 1, strong 4",
        "img": {
         "src": "media/cards/properties-g2-0-06.jpg",
-        "credit": "Jyotsna Nag, CC BY, via iNaturalist"
+        "credit": "Jyotsna Nag, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Cotton cloth: hard 1, flexible 5, transparent 1, absorbent 5, strong 3",
@@ -858,14 +862,16 @@
        "f": "Rubber: hard 1, flexible 5, transparent 0, absorbent 0, strong 3",
        "img": {
         "src": "media/cards/properties-g2-0-11.jpg",
-        "credit": "Dean Hochman, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Dean Hochman, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.59
        }
       },
       {
        "f": "Granite: hard 5, flexible 0, transparent 0, absorbent 0, strong 2",
        "img": {
         "src": "media/cards/properties-g2-0-12.jpg",
-        "credit": "Sisters.seamless, CC0, via Wikimedia Commons"
+        "credit": "Sisters.seamless, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       "Brick: hard 4, flexible 0, transparent 0, absorbent 3, strong 2",
@@ -874,7 +880,8 @@
        "f": "Diamond: hard 5, flexible 0, transparent 5, absorbent 0, strong 4",
        "img": {
         "src": "media/cards/properties-g2-0-15.jpg",
-        "credit": "Tõnu Pani, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Tõnu Pani, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.335
        }
       }
      ]

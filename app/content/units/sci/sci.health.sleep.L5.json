@@ -1836,7 +1836,14 @@
        "b": "Active: Dawn, Day. The flower opens in the morning.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.309,
+        "crop": [
+         0.0862,
+         0.1083,
+         0.8525,
+         0.8683
+        ]
        }
       },
       {
@@ -1844,7 +1851,8 @@
        "b": "Active: Dusk, Night. The flowers open after dark and are gone by morning.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1852,7 +1860,14 @@
        "b": "Active: Day. The leaves open in the morning and fold in the evening, even in a dark cupboard.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.777,
+        "crop": [
+         0.265,
+         0.1317,
+         0.5062,
+         0.8683
+        ]
        }
       },
       {
@@ -1860,7 +1875,14 @@
        "b": "Active: Day. The leaflets fold every evening and open after sunrise.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.917,
+        "crop": [
+         0.32,
+         0.0367,
+         0.6488,
+         0.9433
+        ]
        }
       },
       {
@@ -1868,7 +1890,8 @@
        "b": "Active: Dusk, Night. A bat leaves the roost at sunset.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-04.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -1876,7 +1899,8 @@
        "b": "Active: Dawn, Day. A crow wakes before sunrise.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-05.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.218
        }
       },
       {
@@ -1884,7 +1908,8 @@
        "b": "Active: Dawn, Day. The koel calls loudly in the early morning.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-06.jpg",
-        "credit": "Darren Obbard, CC BY, via iNaturalist"
+        "credit": "Darren Obbard, CC BY, via iNaturalist",
+        "ar": 1.116
        }
       },
       {
@@ -1892,7 +1917,14 @@
        "b": "Active: Dawn, Dusk. This kind bites mostly in the early morning and before dusk.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.477,
+        "crop": [
+         0.11,
+         0.33,
+         0.635,
+         0.5733
+        ]
        }
       },
       {
@@ -1900,7 +1932,14 @@
        "b": "Active: Night. This kind bites mostly at night.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.162,
+        "crop": [
+         0.0,
+         0.3833,
+         1.0,
+         0.6167
+        ]
        }
       },
       {
@@ -1908,7 +1947,8 @@
        "b": "Active: Night. Many kinds swim up towards the surface each night and sink again by day.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1916,7 +1956,8 @@
        "b": "Active: Dusk, Night. Owlets hunt in the dark.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-10.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.801
        }
       },
       {
@@ -1924,7 +1965,8 @@
        "b": "Active: Dusk, Night. Fireflies flash after dark.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-11.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -1932,7 +1974,8 @@
        "b": "Active: Day. Squirrels run about in the daylight.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-12.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -1940,7 +1983,8 @@
        "b": "Active: Dusk, Night. Moths fly at night and circle lamps.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1948,7 +1992,8 @@
        "b": "Active: Night. Hatchlings come out of the sand at night and head for the brightest part of their view.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-14.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -1956,7 +2001,8 @@
        "b": "Active: Dawn, Day. A lark wakes early and bright. This is a clock setting and not a fault.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1964,7 +2010,14 @@
        "b": "Active: Dusk, Night. An owl is at their best late in the evening. This is a clock setting and not a fault.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.254,
+        "crop": [
+         0.0,
+         0.0,
+         0.9194,
+         0.977
+        ]
        }
       },
       {
@@ -1972,7 +2025,14 @@
        "b": "Active: Night. People who work night shifts are awake at night, so their body clock is working against the day.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 0.736,
+        "crop": [
+         0.2956,
+         0.0307,
+         0.4549,
+         0.8235
+        ]
        }
       },
       {
@@ -1980,7 +2040,8 @@
        "b": "Active: Day. Pigeons feed in the daylight.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-18.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.08
        }
       },
       {
@@ -1988,7 +2049,8 @@
        "b": "Active: Day. Bees fly to flowers by day and rest at night.",
        "img": {
         "src": "media/cards/sleep-L5-g1-0-19.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.979
        }
       }
      ]

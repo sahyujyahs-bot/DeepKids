@@ -1814,7 +1814,8 @@
        "b": "Heat, light and water here: hot, bright, dry.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1822,7 +1823,8 @@
        "b": "Heat, light and water here: cool, dark, damp.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1830,7 +1832,8 @@
        "b": "Heat, light and water here: warm, bright, wet.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1838,7 +1841,8 @@
        "b": "Heat, light and water here: warm, dim, wet.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1846,7 +1850,8 @@
        "b": "Heat, light and water here: cold, bright, dry.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1854,7 +1859,8 @@
        "b": "Heat, light and water here: warm, dark, dry.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1862,7 +1868,8 @@
        "b": "Heat, light and water here: cool, dim, damp.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1870,7 +1877,8 @@
        "b": "Heat, light and water here: cold, bright, damp.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1878,7 +1886,8 @@
        "b": "Heat, light and water here: cold, dark, wet.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1886,7 +1895,8 @@
        "b": "Heat, light and water here: cool, dark, dry.",
        "img": {
         "src": "media/cards/habitats-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -1908,7 +1918,8 @@
        "b": "Fits: Shaded side of a compound wall.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1916,7 +1927,8 @@
        "b": "Fits: Under an upturned flowerpot.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1924,7 +1936,14 @@
        "b": "Fits: Pond edge in Madurai or Rainforest floor in the Western Ghats.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.091,
+        "crop": [
+         0.07,
+         0.4083,
+         0.86,
+         0.5483
+        ]
        }
       },
       {
@@ -1932,7 +1951,14 @@
        "b": "Fits: Pond edge in Madurai.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.666,
+        "crop": [
+         0.0325,
+         0.2517,
+         0.935,
+         0.7483
+        ]
        }
       },
       {
@@ -1940,7 +1966,8 @@
        "b": "Fits: Rainforest floor in the Western Ghats.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1952,7 +1979,8 @@
        "b": "Fits: Sunny rock top.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1960,7 +1988,8 @@
        "b": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her).",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1968,7 +1997,8 @@
        "b": "Fits: Cold desert of Ladakh or Himalayan meadow in snow-melt time.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1976,7 +2006,8 @@
        "b": "Fits: The deep sea, one kilometre down.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1984,7 +2015,14 @@
        "b": "Fits: Pond edge in Madurai or Rainforest floor in the Western Ghats.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.51,
+        "crop": [
+         0.0325,
+         0.4933,
+         0.935,
+         0.4967
+        ]
        }
       },
       {
@@ -1992,7 +2030,8 @@
        "b": "Fits: Shaded side of a compound wall or Under an upturned flowerpot.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2000,7 +2039,8 @@
        "b": "Fits: Pond edge in Madurai.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2008,7 +2048,8 @@
        "b": "Fits: Shaded side of a compound wall or Under an upturned flowerpot.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2016,7 +2057,8 @@
        "b": "Fits: Rainforest floor in the Western Ghats.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2024,7 +2066,14 @@
        "b": "Fits: Himalayan meadow in snow-melt time.",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.66,
+        "crop": [
+         0.0,
+         0.1967,
+         1.0,
+         0.8033
+        ]
        }
       },
       {
@@ -2036,7 +2085,8 @@
        "b": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her).",
        "img": {
         "src": "media/cards/habitats-L4-g1-1-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

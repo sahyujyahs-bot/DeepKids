@@ -1149,7 +1149,8 @@
        "b": "Computer. A chip takes billions of steps each second.",
        "img": {
         "src": "media/cards/brains-and-computers-L5-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1165,7 +1166,8 @@
        "b": "Computer. Stored text stays exactly the same.",
        "img": {
         "src": "media/cards/brains-and-computers-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1173,7 +1175,8 @@
        "b": "Both. Brains do this easily, and picture programs can sort faces too, with mistakes.",
        "img": {
         "src": "media/cards/brains-and-computers-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1185,7 +1188,8 @@
        "b": "Brain. Illusions trick the way our brains fill in what we see.",
        "img": {
         "src": "media/cards/brains-and-computers-L5-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1197,7 +1201,8 @@
        "b": "Both. Synapses change in brains, and weights change in networks.",
        "img": {
         "src": "media/cards/brains-and-computers-L5-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1229,7 +1234,14 @@
        "b": "Brain. An octopus has most of her neurons in her arms, and each arm works partly by itself.",
        "img": {
         "src": "media/cards/brains-and-computers-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.581,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.8433
+        ]
        }
       }
      ]

@@ -730,7 +730,14 @@
        "b": "Next meal for people. A grown-up keeps it, heats it until it steams and eats it soon.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.272,
+        "crop": [
+         0.17,
+         0.2067,
+         0.66,
+         0.6917
+        ]
        }
       },
       {
@@ -738,7 +745,14 @@
        "b": "Compost pot. Worms and tiny living beings turn peels into food for the soil.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.301,
+        "crop": [
+         0.1112,
+         0.1267,
+         0.7775,
+         0.7967
+        ]
        }
       },
       {
@@ -746,7 +760,14 @@
        "b": "Next meal for people. A grown-up can make them into idli upma.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.491,
+        "crop": [
+         0.145,
+         0.4433,
+         0.71,
+         0.38
+        ]
        }
       },
       {
@@ -758,7 +779,14 @@
        "b": "Animals, with a grown-up. Clean water in summer helps birds and street dogs.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.452,
+        "crop": [
+         0.0862,
+         0.4667,
+         0.8275,
+         0.45
+        ]
        }
       },
       {
@@ -774,7 +802,14 @@
        "b": "Compost pot. Tea leaves feed the soil.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.813,
+        "crop": [
+         0.1325,
+         0.5267,
+         0.735,
+         0.3483
+        ]
        }
       },
       {
@@ -782,7 +817,14 @@
        "b": "Not saved. Salty and spicy food is not good for street animals, and the plate was eaten from.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.974,
+        "crop": [
+         0.145,
+         0.505,
+         0.71,
+         0.3183
+        ]
        }
       },
       {
@@ -790,7 +832,14 @@
        "b": "Next meal for people. A grown-up can tear them up and cook them with dal.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.319,
+        "crop": [
+         0.1362,
+         0.49,
+         0.7275,
+         0.4183
+        ]
        }
       },
       {
@@ -798,7 +847,14 @@
        "b": "Compost pot. Peels are not wasted food. They feed the soil.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.654,
+        "crop": [
+         0.0,
+         0.1944,
+         1.0,
+         0.8056
+        ]
        }
       },
       {
@@ -806,7 +862,14 @@
        "b": "Not saved. If food smells or looks odd, nobody eats it.",
        "img": {
         "src": "media/cards/caring-for-food-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.099,
+        "crop": [
+         0.195,
+         0.2083,
+         0.61,
+         0.74
+        ]
        }
       }
      ]

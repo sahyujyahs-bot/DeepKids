@@ -414,7 +414,14 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.269,
+        "crop": [
+         0.14,
+         0.175,
+         0.7262,
+         0.7633
+        ]
        }
       },
       {
@@ -430,7 +437,14 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.713,
+        "crop": [
+         0.0,
+         0.2217,
+         1.0,
+         0.7783
+        ]
        }
       },
       {
@@ -450,7 +464,8 @@
        "b": "Summer, in most of India",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -458,7 +473,14 @@
        "b": "Rainy season",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.595,
+        "crop": [
+         0.0075,
+         0.1767,
+         0.985,
+         0.8233
+        ]
        }
       },
       {
@@ -470,7 +492,8 @@
        "b": "Rainy season",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -494,7 +517,14 @@
        "b": "Rainy season",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.332,
+        "crop": [
+         0.0,
+         0.4283,
+         1.0,
+         0.5717
+        ]
        }
       },
       {
@@ -506,7 +536,14 @@
        "b": "Winter",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.946,
+        "crop": [
+         0.0625,
+         0.1417,
+         0.8588,
+         0.5883
+        ]
        }
       },
       {
@@ -522,7 +559,8 @@
        "b": "Winter",
        "img": {
         "src": "media/cards/seasons-L3-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -642,42 +680,48 @@
        "f": "Neem tree",
        "img": {
         "src": "media/cards/seasons-g2-0-00.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Koel",
        "img": {
         "src": "media/cards/seasons-L3-g2-0-01.jpg",
-        "credit": "Tom Heijnen, CC BY, via iNaturalist"
+        "credit": "Tom Heijnen, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
        "f": "Frog",
        "img": {
         "src": "media/cards/seasons-g2-0-02.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Pintail duck",
        "img": {
         "src": "media/cards/seasons-L3-g2-0-03.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "Buffalo",
        "img": {
         "src": "media/cards/seasons-g2-0-04.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Sevanthi plant",
        "img": {
         "src": "media/cards/seasons-g2-0-05.jpg",
-        "credit": "Diane, CC0, via iNaturalist"
+        "credit": "Diane, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Rice farmer",
@@ -686,7 +730,8 @@
        "f": "Olive ridley turtle",
        "img": {
         "src": "media/cards/seasons-g2-0-08.jpg",
-        "credit": "Ramnarayan K, CC BY, via iNaturalist"
+        "credit": "Ramnarayan K, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Himalayan black bear"

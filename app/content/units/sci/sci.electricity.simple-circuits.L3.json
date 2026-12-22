@@ -502,56 +502,88 @@
        "f": "CELL: a 1.5 V AA cell, with + at the bump and − at the flat end",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-00.jpg",
-        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.413,
+        "crop": [
+         0.1211,
+         0.1296,
+         0.7067,
+         0.7475
+        ]
        }
       },
       {
        "f": "CELL: a 1.5 V AA cell, with + at the bump and − at the flat end",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-01.jpg",
-        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.413,
+        "crop": [
+         0.1211,
+         0.1296,
+         0.7067,
+         0.7475
+        ]
        }
       },
       {
        "f": "CELL: a 1.5 V AA cell, with + at the bump and − at the flat end",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-02.jpg",
-        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.413,
+        "crop": [
+         0.1211,
+         0.1296,
+         0.7067,
+         0.7475
+        ]
        }
       },
       {
        "f": "CELL: a 1.5 V AA cell, with + at the bump and − at the flat end",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-03.jpg",
-        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Asim18, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.413,
+        "crop": [
+         0.1211,
+         0.1296,
+         0.7067,
+         0.7475
+        ]
        }
       },
       {
        "f": "BULB: a torch bulb",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-04.jpg",
-        "credit": "Juliancolton, Public domain, via Wikimedia Commons"
+        "credit": "Juliancolton, Public domain, via Wikimedia Commons",
+        "ar": 1.495
        }
       },
       {
        "f": "BULB: a torch bulb",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-05.jpg",
-        "credit": "Juliancolton, Public domain, via Wikimedia Commons"
+        "credit": "Juliancolton, Public domain, via Wikimedia Commons",
+        "ar": 1.495
        }
       },
       {
        "f": "BULB: a torch bulb",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-06.jpg",
-        "credit": "Juliancolton, Public domain, via Wikimedia Commons"
+        "credit": "Juliancolton, Public domain, via Wikimedia Commons",
+        "ar": 1.495
        }
       },
       {
        "f": "BULB: a torch bulb",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-07.jpg",
-        "credit": "Juliancolton, Public domain, via Wikimedia Commons"
+        "credit": "Juliancolton, Public domain, via Wikimedia Commons",
+        "ar": 1.495
        }
       },
       "WIRE: copper wire in plastic",
@@ -572,28 +604,38 @@
        "f": "CONDUCTOR: a steel spoon. Works like a wire.",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-22.jpg",
-        "credit": "MKFI, Public domain, via Wikimedia Commons"
+        "credit": "MKFI, Public domain, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
        "f": "CONDUCTOR: a coin. Works like a wire.",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-23.jpg",
-        "credit": "FlagKBwiki, CC0, via Wikimedia Commons"
+        "credit": "FlagKBwiki, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
        "f": "CONDUCTOR: aluminium foil. Works like a wire.",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-24.jpg",
-        "credit": "images-of-elements.com (site says that \"Most element samples came from smart-ele, CC BY 3.0, via Wikimedia Commons"
+        "credit": "images-of-elements.com (site says that \"Most element samples came from smart-ele, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.208,
+        "crop": [
+         0.0,
+         0.06,
+         1.0,
+         0.8275
+        ]
        }
       },
       {
        "f": "CONDUCTOR: a steel key. Works like a wire.",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-25.jpg",
-        "credit": "Unknown artistUnknown artist, Public domain, via Wikimedia Commons"
+        "credit": "Unknown artistUnknown artist, Public domain, via Wikimedia Commons",
+        "ar": 0.523
        }
       },
       "INSULATOR: a wooden stick. Play it on another player's loop to make a gap.",
@@ -611,21 +653,24 @@
        "f": "SWITCH: part of your loop. If a GAP! or INSULATOR lands on you, turn the switch face down instead of losing a card",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-37.jpg",
-        "credit": "McNairBF, CC0, via Wikimedia Commons"
+        "credit": "McNairBF, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
        "f": "SWITCH: part of your loop. If a GAP! or INSULATOR lands on you, turn the switch face down instead of losing a card",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-38.jpg",
-        "credit": "McNairBF, CC0, via Wikimedia Commons"
+        "credit": "McNairBF, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
        "f": "SWITCH: part of your loop. If a GAP! or INSULATOR lands on you, turn the switch face down instead of losing a card",
        "img": {
         "src": "media/cards/simple-circuits-g1-0-39.jpg",
-        "credit": "McNairBF, CC0, via Wikimedia Commons"
+        "credit": "McNairBF, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       }
      ]
@@ -839,7 +884,8 @@
        "b": "Safe. Lightning is very strong electricity, and indoors is safer than open ground.",
        "img": {
         "src": "media/cards/simple-circuits-L3-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

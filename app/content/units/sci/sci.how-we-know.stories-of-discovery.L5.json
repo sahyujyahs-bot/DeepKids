@@ -1041,7 +1041,14 @@
        "b": "Fits well: Kuhn, because a problem piled up and was solved by a new picture. Fits partly: Popper, because Newton's law failed a test. People still argue about how the change really happened. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.956,
+        "crop": [
+         0.2312,
+         0.2194,
+         0.5375,
+         0.75
+        ]
        }
       },
       {
@@ -1049,7 +1056,14 @@
        "b": "Fits well: Kuhn, because a puzzle was solved inside the shared picture. Fits partly: Popper, because a risky prediction passed its test. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.28,
+        "crop": [
+         0.1021,
+         0.1639,
+         0.8,
+         0.8333
+        ]
        }
       },
       {
@@ -1057,7 +1071,14 @@
        "b": "Fits well: Popper, because a guess failed its test. Fits partly: Kuhn, because the old picture was being patched. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.31,
+        "crop": [
+         0.0562,
+         0.2167,
+         0.7396,
+         0.7528
+        ]
        }
       },
       {
@@ -1065,7 +1086,14 @@
        "b": "Fits well: Popper, because the patch failed a new test. Fits partly: Kuhn, because patching is what scientists do inside a shared picture. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.62,
+        "crop": [
+         0.0646,
+         0.2528,
+         0.8708,
+         0.7167
+        ]
        }
       },
       {
@@ -1073,7 +1101,14 @@
        "b": "Fits well: Kuhn, because a shared picture was held and patched for a long time. Fits partly: Planck, because the old picture only gave way to new ones slowly. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.209,
+        "crop": [
+         0.1271,
+         0.175,
+         0.7458,
+         0.8222
+        ]
        }
       },
       {
@@ -1081,7 +1116,14 @@
        "b": "Fits well: Kuhn, because early objections did not yet pile up enough to swap the picture. Fits partly: Planck, because opponents are seldom convinced. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.121,
+        "crop": [
+         0.1625,
+         0.1806,
+         0.675,
+         0.8028
+        ]
        }
       },
       {
@@ -1089,7 +1131,8 @@
        "b": "Fits well: Popper, because it was a risky prediction that could have failed. Fits partly: Kuhn, because a new picture was being tested for its fit. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1097,7 +1140,8 @@
        "b": "Fits well: Planck, because an old authority resisted and later work won the day. Fits partly: Popper, because later observations tested the limit. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1105,7 +1149,14 @@
        "b": "Fits well: Popper, because finding helium on Earth was a test that could have failed. Fits partly: Planck, because the doubters were not persuaded until the later find. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.462,
+        "crop": [
+         0.0646,
+         0.175,
+         0.8708,
+         0.7944
+        ]
        }
       },
       {
@@ -1113,7 +1164,8 @@
        "b": "Fits well: Popper, because evidence went against the idea. Fits partly: Kuhn, because the term was a patch that was dropped. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1121,7 +1173,14 @@
        "b": "Fits well: the debate tradition, because the critics stated and answered his case. Fits partly: Kuhn, because the shared picture held. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333,
+        "crop": [
+         0.1042,
+         0.2056,
+         0.7917,
+         0.7917
+        ]
        }
       },
       {
@@ -1129,7 +1188,14 @@
        "b": "Fits well: the debate tradition, because it draws out what a claim leads to until it contradicts itself. Fits partly: Popper, because the claim fails a test of reasoning. People who study science still disagree about which view fits best.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-0-c11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.692,
+        "crop": [
+         0.3146,
+         0.1694,
+         0.3417,
+         0.6583
+        ]
        }
       }
      ]
@@ -1142,28 +1208,56 @@
        "f": "Popper: put a bold idea forward and attack it with tests. It lasts only until it fails one.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-1-v0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.957,
+        "crop": [
+         0.1229,
+         0.025,
+         0.6875,
+         0.9583
+        ]
        }
       },
       {
        "f": "Kuhn: scientists work inside a shared picture and patch its problems. When too many pile up, the picture is swapped.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-1-v1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.949,
+        "crop": [
+         0.1896,
+         0.1111,
+         0.6208,
+         0.8722
+        ]
        }
       },
       {
        "f": "Planck: opponents are seldom won over. The old generation fades away, and the young grow up with the new idea.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-1-v2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.1021,
+         0.2972,
+         0.8167,
+         0.6861
+        ]
        }
       },
       {
        "f": "India's debate tradition: state the rival view at its strongest first. Only then answer it.",
        "img": {
         "src": "media/cards/L5-stories-of-discovery-g1-1-v3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.174,
+        "crop": [
+         0.1354,
+         0.1694,
+         0.7292,
+         0.8278
+        ]
        }
       }
      ]

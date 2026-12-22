@@ -417,7 +417,8 @@
        "b": "Hunts by ambush: waits, then strikes",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-00.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.8
        }
       },
       {
@@ -425,7 +426,8 @@
        "b": "Hunts by chasing, together",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-01.jpg",
-        "credit": "Barry Stewart, CC BY, via iNaturalist"
+        "credit": "Barry Stewart, CC BY, via iNaturalist",
+        "ar": 1.496
        }
       },
       {
@@ -433,7 +435,8 @@
        "b": "Hunts with a trap",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-02.jpg",
-        "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+        "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -441,7 +444,8 @@
        "b": "Hunts with a trap",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-03.jpg",
-        "credit": "Ian Manning, CC BY, via iNaturalist"
+        "credit": "Ian Manning, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -449,7 +453,8 @@
        "b": "Grazes",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-04.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.343
        }
       },
       {
@@ -457,7 +462,8 @@
        "b": "Browses",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-05.jpg",
-        "credit": "portioid, CC BY, via iNaturalist"
+        "credit": "portioid, CC BY, via iNaturalist",
+        "ar": 1.335
        }
       },
       {
@@ -465,7 +471,8 @@
        "b": "Scavenges",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-06.jpg",
-        "credit": "Wolfgang Ahlmer, CC BY, via iNaturalist"
+        "credit": "Wolfgang Ahlmer, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -473,7 +480,8 @@
        "b": "Filters tiny food from water",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-07.jpg",
-        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist",
+        "ar": 0.863
        }
       },
       {
@@ -481,7 +489,8 @@
        "b": "Hunts by ambush",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-08.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -489,7 +498,8 @@
        "b": "Hunts by ambush: watches, then dives",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-09.jpg",
-        "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
+        "credit": "white_cheeked_barbet, CC BY, via iNaturalist",
+        "ar": 1.438
        }
       },
       {
@@ -497,7 +507,8 @@
        "b": "Stays safe: camouflage",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-10.jpg",
-        "credit": "Vijay Barve, CC0, via iNaturalist"
+        "credit": "Vijay Barve, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -505,7 +516,8 @@
        "b": "Stays safe: camouflage and keeping still",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-11.jpg",
-        "credit": "Joel correa, CC BY, via iNaturalist"
+        "credit": "Joel correa, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -517,7 +529,8 @@
        "b": "Stays safe: armour",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-13.jpg",
-        "credit": "SUBHASHGHULE, CC0, via iNaturalist"
+        "credit": "SUBHASHGHULE, CC0, via iNaturalist",
+        "ar": 1.122
        }
       },
       {
@@ -525,7 +538,8 @@
        "b": "Stays safe: a group with many eyes and ears",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-14.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -533,7 +547,8 @@
        "b": "Stays safe: camouflage, then running to a burrow",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-15.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -541,7 +556,8 @@
        "b": "Omnivore: eats almost anything",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-16.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -549,7 +565,8 @@
        "b": "Hunts by shooting water",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-17.jpg",
-        "credit": "Pierre Pericard, CC BY, via iNaturalist"
+        "credit": "Pierre Pericard, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       {
@@ -557,7 +574,8 @@
        "b": "Stays safe: spines and a warning",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-18.jpg",
-        "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+        "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -565,7 +583,8 @@
        "b": "Stays safe: keeping still",
        "img": {
         "src": "media/cards/foraging-and-survival-g1-0-19.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]

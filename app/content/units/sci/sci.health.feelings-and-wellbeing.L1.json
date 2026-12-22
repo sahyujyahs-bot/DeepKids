@@ -866,7 +866,14 @@
        "b": "Many children feel sad or cross. Some laugh!",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.548,
+        "crop": [
+         0.0,
+         0.4767,
+         1.0,
+         0.5233
+        ]
        }
       },
       {
@@ -874,7 +881,14 @@
        "b": "Most children feel happy or excited.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.675,
+        "crop": [
+         0.0,
+         0.2046,
+         1.0,
+         0.7954
+        ]
        }
       },
       {
@@ -882,7 +896,14 @@
        "b": "Many children feel scared. Some feel excited by storms.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.805,
+        "crop": [
+         0.2438,
+         0.03,
+         0.525,
+         0.87
+        ]
        }
       },
       {
@@ -890,7 +911,14 @@
        "b": "Most children feel angry. That is fair: it was not kind.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.261,
+        "crop": [
+         0.1312,
+         0.11,
+         0.7375,
+         0.78
+        ]
        }
       },
       {
@@ -902,7 +930,14 @@
        "b": "Many children feel sad or cross. Some feel proud they tried.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.675,
+        "crop": [
+         0.0,
+         0.2046,
+         1.0,
+         0.7954
+        ]
        }
       },
       {
@@ -918,7 +953,14 @@
        "b": "Most children feel proud and happy.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.555,
+        "crop": [
+         0.12,
+         0.2217,
+         0.76,
+         0.6517
+        ]
        }
       },
       {
@@ -926,7 +968,14 @@
        "b": "Many children feel scared. Children who love dogs may feel happy.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.553,
+        "crop": [
+         0.0,
+         0.1483,
+         0.9025,
+         0.775
+        ]
        }
       },
       {
@@ -934,7 +983,14 @@
        "b": "Most children feel angry, and sad too. Two feelings can come at once.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.31,
+        "crop": [
+         0.1325,
+         0.1417,
+         0.735,
+         0.7483
+        ]
        }
       },
       {
@@ -954,7 +1010,14 @@
        "b": "Many children feel worried, then cross.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.928,
+        "crop": [
+         0.1875,
+         0.1017,
+         0.625,
+         0.8983
+        ]
        }
       },
       {
@@ -972,7 +1035,14 @@
        "b": "A smiling face with bright eyes.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -980,7 +1050,14 @@
        "b": "A face with the mouth turned down and a tear.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -988,7 +1065,14 @@
        "b": "A face with eyebrows pulled down and lips pressed tight.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -996,7 +1080,14 @@
        "b": "A face with wide eyes and raised eyebrows.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1004,7 +1095,14 @@
        "b": "A face with soft eyes and a small, quiet smile.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1012,7 +1110,14 @@
        "b": "A face with a big open smile and eyebrows up.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       }
      ]
@@ -1098,7 +1203,14 @@
        "b": "Helper call: Share your happy with someone. Give them a high five.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1106,7 +1218,14 @@
        "b": "Helper call: Give yourself a hug.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1114,7 +1233,14 @@
        "b": "Helper call: Breathe out slowly, like blowing on hot rasam.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1122,7 +1248,14 @@
        "b": "Helper call: Hold a grown-up's hand.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1130,7 +1263,14 @@
        "b": "Helper call: Sit down and stay still for three counts.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1138,7 +1278,14 @@
        "b": "Helper call: Jump three times, then stand still.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1146,7 +1293,14 @@
        "b": "Helper call: Lie down and close your eyes for three counts.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.036,
+        "crop": [
+         0.2075,
+         0.11,
+         0.6062,
+         0.78
+        ]
        }
       },
       {
@@ -1154,7 +1308,14 @@
        "b": "Helper call: Stand tall and say, 'I did it!'",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.876,
+        "crop": [
+         0.2075,
+         0.0,
+         0.585,
+         0.89
+        ]
        }
       }
      ]

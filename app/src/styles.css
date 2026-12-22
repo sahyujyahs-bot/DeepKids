@@ -5277,6 +5277,7 @@ body:has(#fxTutor[open]) #fxFab {
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   text-align: center;
   cursor: pointer;
@@ -5287,13 +5288,18 @@ body:has(#fxTutor[open]) #fxFab {
   box-shadow: 0 6px 16px #0003;
   border-color: var(--tang);
 }
-.fxpc .pcf img {
-  display: block;
+.fxpc .fximg {
+  --mh: 30dvh;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
   border-radius: 10px;
   margin-bottom: 6px;
+}
+.fxpc .pcf {
+  display: block;
+  width: 100%;
+}
+.fxpc .fxcredit {
+  display: none;
 }
 .fxpc.two .pcb,
 .fxpc.two.on .pcf {
@@ -5703,11 +5709,12 @@ body:has(#fxTutor[open]) #fxFab {
   margin-top: 4px;
 }
 .fxslide img.fximg {
-  width: 100%;
-  max-height: 52vh;
-  object-fit: contain;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 52dvh;
+  margin: 0 auto;
   border-radius: 12px;
-  background: #fff;
 }
 body.ai-locked [data-fx="askcard"]::after,
 body.ai-locked [data-fx="thinkcard"]::after,
@@ -7498,11 +7505,11 @@ header.top #backTop {
 }
 .fxopenbtn img {
   width: 92px;
-  height: 92px;
+  height: auto;
+  max-height: 130px;
   border-radius: 14px;
   object-fit: contain;
   flex: none;
-  background: var(--sunk);
 }
 .fxuc {
   display: grid;
@@ -9189,17 +9196,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 0;
 }
 .uw-unit img {
+  display: block;
   width: 100%;
-  object-fit: cover;
-}
-.uw-unit.shape0 img {
-  aspect-ratio: 4 / 3;
-}
-.uw-unit.shape1 img {
-  aspect-ratio: 1;
-}
-.uw-unit.shape2 img {
-  aspect-ratio: 4 / 5;
+  height: auto;
 }
 .uwb {
   display: grid;

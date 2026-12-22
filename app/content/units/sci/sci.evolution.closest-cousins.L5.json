@@ -544,7 +544,14 @@
        "b": "OTHERS DO IT TOO. Chimpanzees strip twigs to fish for termites and fray stems into brushes. Jane Goodall saw the first case at Gombe in 1960.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.61,
+        "crop": [
+         0.0,
+         0.1717,
+         1.0,
+         0.8283
+        ]
        }
       },
       {
@@ -560,7 +567,8 @@
        "b": "OTHERS DO IT TOO. After a fight, a chimpanzee who took no part often puts an arm round the loser.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -568,7 +576,8 @@
        "b": "OTHERS DO IT TOO. In 2022 an orangutan named Rakus chewed the leaves of a healing plant and put them on a wound on his face. The wound closed in five days.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -576,7 +585,8 @@
        "b": "OTHERS DO IT TOO. From 1974 to 1978 at Gombe, the males of one chimpanzee group killed the males of a neighbouring group, one by one.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -584,7 +594,8 @@
        "b": "OTHERS DO IT TOO. Young chimpanzees, bonobos, gorillas and orangutans all laugh when they are tickled or chased in play.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -596,7 +607,8 @@
        "b": "OTHERS DO IT TOO. Wild chimpanzees use dozens of gestures. An open hand asks for food. A loud scratch on the arm asks to be groomed there.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -608,7 +620,8 @@
        "b": "STILL ARGUED ABOUT. In 2016 apes watching a film looked at the place where a person wrongly believed an object was. Scientists disagree about how much this shows.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -616,7 +629,8 @@
        "b": "STILL ARGUED ABOUT. Apes taught by people have learned hundreds of signs or symbols. Whether they use grammar, as language needs, is not agreed.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -624,7 +638,8 @@
        "b": "STILL ARGUED ABOUT. In a 2003 test, monkeys called capuchins refused cucumber when a partner got a grape for the same job. Some scientists say they only wanted the grape they could see.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -632,7 +647,8 @@
        "b": "NOT SEEN IN OTHER APES SO FAR. No wild ape makes fire, keeps a fire going or cooks.",
        "img": {
         "src": "media/cards/closest-cousins-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

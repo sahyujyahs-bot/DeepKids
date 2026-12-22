@@ -1035,7 +1035,14 @@
        "b": "Best: the bottom strip starts under letter 5 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1043,7 +1050,14 @@
        "b": "Best: the bottom strip starts under letter 2 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1051,7 +1065,14 @@
        "b": "Best: the bottom strip starts under letter 4 of the top strip, with a gap after its letter 3. Score 7 (8 matches, 1 gap).",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1059,7 +1080,14 @@
        "b": "Best: the bottom strip starts under letter 2 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1067,7 +1095,14 @@
        "b": "Best: the bottom strip starts under letter 4 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1075,7 +1110,14 @@
        "b": "Best: the bottom strip starts under letter 5 of the top strip, with a gap after its letter 6. Score 7 (8 matches, 1 gap).",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1083,7 +1125,14 @@
        "b": "Best: the bottom strip starts under letter 3 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1091,7 +1140,14 @@
        "b": "Best: the bottom strip starts under letter 5 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1099,7 +1155,14 @@
        "b": "Best: the bottom strip starts under letter 2 of the top strip, with a gap after its letter 2. Score 7 (8 matches, 1 gap).",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1107,7 +1170,14 @@
        "b": "Best: the bottom strip starts under letter 2 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1115,7 +1185,14 @@
        "b": "Best: the bottom strip starts under letter 5 of the top strip, with no gap. Score 7.",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       },
       {
@@ -1123,7 +1200,14 @@
        "b": "Best: the bottom strip starts under letter 4 of the top strip, with a gap after its letter 6. Score 7 (8 matches, 1 gap).",
        "img": {
         "src": "media/cards/L5-reading-genomes-g1-0-p12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.686,
+        "crop": [
+         0.0438,
+         0.1,
+         0.9062,
+         0.7167
+        ]
        }
       }
      ]

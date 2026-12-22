@@ -581,7 +581,14 @@
        "b": "Mouth. Amylase in saliva starts to cut starch. The small intestine finishes the job, and the starch ends as glucose.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.565,
+        "crop": [
+         0.1538,
+         0.305,
+         0.6925,
+         0.59
+        ]
        }
       },
       {
@@ -589,7 +596,14 @@
        "b": "Mouth. Amylase in saliva starts to cut starch. Amylase from the pancreas does most of the cutting in the small intestine.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.841,
+        "crop": [
+         0.1412,
+         0.2817,
+         0.725,
+         0.525
+        ]
        }
       },
       {
@@ -597,7 +611,14 @@
        "b": "Mouth. Amylase in saliva starts on it, then amylase from the pancreas. It ends as glucose.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.457,
+        "crop": [
+         0.1412,
+         0.2383,
+         0.7175,
+         0.6567
+        ]
        }
       },
       {
@@ -605,7 +626,14 @@
        "b": "Mouth. Amylase in saliva starts on it. Chewing well gives the amylase more surface to work on.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.243,
+        "crop": [
+         0.1162,
+         0.1217,
+         0.7675,
+         0.8233
+        ]
        }
       },
       {
@@ -613,7 +641,14 @@
        "b": "Stomach. Pepsin, working in acid, cuts the protein into shorter chains. Proteases in the small intestine finish, giving amino acids.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.866,
+        "crop": [
+         0.1162,
+         0.3467,
+         0.7675,
+         0.5483
+        ]
        }
       },
       {
@@ -621,7 +656,14 @@
        "b": "Stomach. Pepsin starts on it. Proteases from the pancreas finish in the small intestine.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.775,
+        "crop": [
+         0.2412,
+         0.055,
+         0.5175,
+         0.89
+        ]
        }
       },
       {
@@ -629,7 +671,14 @@
        "b": "Stomach. Pepsin starts on it, and it ends as amino acids in the small intestine.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.785,
+        "crop": [
+         0.1288,
+         0.3883,
+         0.7675,
+         0.5733
+        ]
        }
       },
       {
@@ -637,7 +686,14 @@
        "b": "Stomach. Pepsin starts on it. The amino acids are absorbed through the villi into the blood.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.928,
+        "crop": [
+         0.0,
+         0.3083,
+         1.0,
+         0.6917
+        ]
        }
       },
       {
@@ -645,7 +701,14 @@
        "b": "Small intestine. Bile breaks the fat into tiny droplets, and lipase from the pancreas cuts it.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.156,
+        "crop": [
+         0.2225,
+         0.2217,
+         0.555,
+         0.64
+        ]
        }
       },
       {
@@ -653,7 +716,14 @@
        "b": "Small intestine. Bile first, then lipase. Fat is not cut in the mouth or the stomach to any great extent.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1912,
+         0.0883,
+         0.6175,
+         0.8233
+        ]
        }
       },
       {
@@ -661,7 +731,14 @@
        "b": "Small intestine. Bile breaks it into droplets, and lipase cuts it. The pieces pass into lymph vessels.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.289,
+        "crop": [
+         0.1737,
+         0.2283,
+         0.63,
+         0.6517
+        ]
        }
       },
       {
@@ -669,7 +746,14 @@
        "b": "Small intestine. Bile and lipase work on it. A fatty meal stays longer in the stomach first.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.695,
+        "crop": [
+         0.1412,
+         0.2633,
+         0.7012,
+         0.5517
+        ]
        }
       },
       {
@@ -677,7 +761,14 @@
        "b": "Small intestine. Lactase on the villi cuts it in two. With little lactase, it passes on, and bacteria in the large intestine ferment it.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.025,
+        "crop": [
+         0.2412,
+         0.2217,
+         0.5175,
+         0.6733
+        ]
        }
       },
       {
@@ -685,7 +776,14 @@
        "b": "Small intestine. An enzyme on the villi cuts it into two small sugars, which are absorbed at once.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1912,
+         0.1217,
+         0.6175,
+         0.8233
+        ]
        }
       },
       {
@@ -693,7 +791,14 @@
        "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment it into small acids and gas.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.928,
+        "crop": [
+         0.0,
+         0.3083,
+         1.0,
+         0.6917
+        ]
        }
       },
       {
@@ -701,7 +806,14 @@
        "b": "Large intestine. No human enzyme cuts it. Bacteria ferment part of the bran, and the rest holds water.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.312,
+        "crop": [
+         0.0,
+         0.4233,
+         1.0,
+         0.5767
+        ]
        }
       },
       {
@@ -709,7 +821,14 @@
        "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment the fibre.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1788,
+         0.0883,
+         0.6425,
+         0.8567
+        ]
        }
       },
       {
@@ -717,7 +836,14 @@
        "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment it, and the cells of the large intestine use the acids they make.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.088,
+        "crop": [
+         0.1762,
+         0.1017,
+         0.6475,
+         0.7933
+        ]
        }
       },
       {
@@ -725,7 +851,14 @@
        "b": "Nowhere. Water is already small, so it is not cut. Most of it is absorbed in the small intestine.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.928,
+        "crop": [
+         0.0,
+         0.3083,
+         1.0,
+         0.6917
+        ]
        }
       },
       {
@@ -733,7 +866,14 @@
        "b": "Nowhere. Salt is already small, so it is not cut. It is absorbed in the small intestine.",
        "img": {
         "src": "media/cards/digestion-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.856,
+        "crop": [
+         0.245,
+         0.1433,
+         0.4825,
+         0.7517
+        ]
        }
       }
      ]

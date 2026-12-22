@@ -696,7 +696,8 @@
        "b": "VACCINE. In India, the measles and rubella vaccine is given to babies at about this age.",
        "img": {
         "src": "media/cards/germs-L4-g1-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
