@@ -128,6 +128,17 @@
   "drawn": true,
   "ar": 1.501
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0562,
+   0.06,
+   0.8862,
+   0.88
+  ]
+ },
  "setup.a2.0": {
   "src": "media/img/sci.evolution.natural-selection.L5/setup.a2.0.webp",
   "drawn": true,

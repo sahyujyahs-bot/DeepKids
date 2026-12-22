@@ -225,6 +225,39 @@
    0.8875
   ]
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.energy.work-and-power.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.332,
+  "crop": [
+   0.0312,
+   0.02,
+   0.9375,
+   0.9383
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.energy.work-and-power.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.2112,
+   0.0917,
+   0.7438,
+   0.9083
+  ]
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.energy.work-and-power.L5/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.83
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.work-and-power.L5/setup.e1.0.webp",
   "drawn": true,
@@ -293,6 +326,17 @@
    0.0217,
    0.835,
    0.885
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.energy.work-and-power.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 0.885,
+  "crop": [
+   0.18,
+   0.01,
+   0.645,
+   0.9717
   ]
  },
  "story.0": {

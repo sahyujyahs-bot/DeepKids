@@ -314,6 +314,32 @@
    0.93
   ]
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.112,
+  "crop": [
+   0.12,
+   0.0183,
+   0.76,
+   0.9117
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -175,6 +175,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.evolution.human-origins.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.1062,
+   0.015,
+   0.7875,
+   0.9467
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.human-origins.L5/setup.e1.0.webp",
   "drawn": true,

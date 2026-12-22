@@ -244,6 +244,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.light.shadows.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.1": {
   "src": "media/img/sci.light.shadows.L4/setup.a3.1.webp",
   "drawn": true,

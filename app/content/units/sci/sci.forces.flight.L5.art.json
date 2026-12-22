@@ -342,6 +342,11 @@
    0.5567
   ]
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.forces.flight.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.ch1.1": {
   "src": "media/img/sci.forces.flight.L5/setup.ch1.1.webp",
   "drawn": true,
@@ -400,6 +405,17 @@
    0.6783
   ]
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.forces.flight.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.17,
+   0.0133,
+   0.7612,
+   0.915
+  ]
+ },
  "setup.p1.1": {
   "src": "media/img/sci.forces.flight.L5/setup.p1.1.webp",
   "drawn": true,
@@ -410,6 +426,11 @@
    0.935,
    0.9083
   ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.forces.flight.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.forces.flight.L5/spot.2.webp",

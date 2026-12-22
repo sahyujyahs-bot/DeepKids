@@ -623,6 +623,22 @@
    0.6688
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.087,
+  "crop": [
+   0.1075,
+   0.015,
+   0.785,
+   0.9633
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/spot.3.webp",
   "drawn": true,

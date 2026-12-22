@@ -189,6 +189,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.095,
+   0.0133,
+   0.81,
+   0.9867
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.0.webp",
   "drawn": true,
@@ -231,6 +242,17 @@
    0.1783,
    1.0,
    0.8217
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 0.905,
+  "crop": [
+   0.1612,
+   0.015,
+   0.6688,
+   0.985
   ]
  },
  "spot.4": {

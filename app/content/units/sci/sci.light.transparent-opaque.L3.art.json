@@ -524,8 +524,24 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.light.transparent-opaque.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 0.835,
+  "crop": [
+   0.1962,
+   0.0183,
+   0.6088,
+   0.9717
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.light.transparent-opaque.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.light.transparent-opaque.L3/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -539,6 +555,11 @@
    0.8875,
    0.825
   ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.light.transparent-opaque.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.light.transparent-opaque.L3/spot.5.webp",

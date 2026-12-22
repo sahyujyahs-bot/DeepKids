@@ -276,6 +276,17 @@
    0.7954
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.health.exercise-and-rest.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.118,
+  "crop": [
+   0.13,
+   0.02,
+   0.8025,
+   0.9567
+  ]
+ },
  "setup.p1.1": {
   "src": "media/img/sci.health.exercise-and-rest.L4/setup.p1.1.webp",
   "drawn": true,
@@ -297,6 +308,11 @@
    0.75,
    0.935
   ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.health.exercise-and-rest.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.health.exercise-and-rest.L4/story.0.webp",

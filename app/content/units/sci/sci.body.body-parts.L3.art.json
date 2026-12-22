@@ -336,6 +336,11 @@
    0.7028
   ]
  },
+ "setup.a2.3": {
+  "src": "media/img/sci.body.body-parts.L3/setup.a2.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.0": {
   "src": "media/img/sci.body.body-parts.L3/setup.a3.0.webp",
   "drawn": true,
@@ -661,6 +666,11 @@
    0.8325,
    0.975
   ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.body.body-parts.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.body.body-parts.L3/spot.3.webp",

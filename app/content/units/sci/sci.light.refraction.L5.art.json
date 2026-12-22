@@ -275,6 +275,17 @@
    0.835
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.light.refraction.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.04,
+  "crop": [
+   0.1775,
+   0.0133,
+   0.74,
+   0.9483
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.light.refraction.L5/spot.3.webp",
   "drawn": true,
@@ -288,6 +299,11 @@
  },
  "spot.4": {
   "src": "media/img/sci.light.refraction.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.refraction.L5/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

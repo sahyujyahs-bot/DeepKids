@@ -256,6 +256,39 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.ecology.populations.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.22,
+  "crop": [
+   0.095,
+   0.0933,
+   0.81,
+   0.885
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.ecology.populations.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.1,
+   0.0217,
+   0.8,
+   0.9067
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.ecology.populations.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.238,
+  "crop": [
+   0.0588,
+   0.0183,
+   0.8725,
+   0.94
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.ecology.populations.L4/setup.a3.1.webp",
   "drawn": true,
@@ -266,6 +299,11 @@
    0.935,
    0.88
   ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.ecology.populations.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.populations.L4/setup.e1.0.webp",
@@ -341,6 +379,17 @@
    0.0333,
    0.8275,
    0.7917
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.ecology.populations.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.067,
+  "crop": [
+   0.1438,
+   0.0133,
+   0.7612,
+   0.9517
   ]
  },
  "setup.p1.2": {

@@ -231,6 +231,17 @@
    0.8767
   ]
  },
+ "setup.c1.1": {
+  "src": "media/img/sci.animal-behaviour.born-knowing.L5/setup.c1.1.webp",
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.9617
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.born-knowing.L5/setup.e1.0.webp",
   "drawn": true,

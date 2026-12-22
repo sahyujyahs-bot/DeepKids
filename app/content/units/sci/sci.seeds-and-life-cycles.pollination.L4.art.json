@@ -222,6 +222,39 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.0575,
+   0.02,
+   0.91,
+   0.9167
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.0825,
+   0.015,
+   0.835,
+   0.985
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.0838,
+   0.0133,
+   0.8125,
+   0.95
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/setup.e1.0.webp",
   "drawn": true,

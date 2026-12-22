@@ -406,6 +406,17 @@
    0.8186
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.energy.energy-around-us.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 0.86,
+  "crop": [
+   0.1812,
+   0.0117,
+   0.6375,
+   0.9883
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

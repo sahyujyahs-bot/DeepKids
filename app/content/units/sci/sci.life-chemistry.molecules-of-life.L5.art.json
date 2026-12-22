@@ -337,6 +337,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.3": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a1.3.webp",
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0762,
+   0.0183,
+   0.8388,
+   0.7433
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a2.2.webp",
   "drawn": true,
@@ -348,8 +359,46 @@
    0.7433
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.436,
+  "crop": [
+   0.02,
+   0.015,
+   0.96,
+   0.8917
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.046,
+  "crop": [
+   0.2288,
+   0.0217,
+   0.7675,
+   0.9783
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.636,
+  "crop": [
+   0.0,
+   0.185,
+   1.0,
+   0.815
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.ch1.0.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -425,6 +474,32 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.0": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.121,
+  "crop": [
+   0.1062,
+   0.0183,
+   0.7875,
+   0.9367
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },

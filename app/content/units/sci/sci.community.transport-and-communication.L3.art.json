@@ -359,6 +359,17 @@
    0.9133
   ]
  },
+ "setup.a7.1": {
+  "src": "media/img/sci.community.transport-and-communication.L3/setup.a7.1.webp",
+  "drawn": true,
+  "ar": 1.11,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.785,
+   0.9433
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.community.transport-and-communication.L3/setup.c1.0.webp",
   "drawn": true,
@@ -505,6 +516,22 @@
  },
  "spot.0": {
   "src": "media/img/sci.community.transport-and-communication.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.community.transport-and-communication.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.1262,
+   0.01,
+   0.7475,
+   0.99
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.community.transport-and-communication.L3/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

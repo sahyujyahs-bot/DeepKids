@@ -293,6 +293,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.space-time.dimensions.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.285,
+  "crop": [
+   0.0388,
+   0.02,
+   0.8688,
+   0.9017
+  ]
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.space-time.dimensions.L4/setup.ch1.0.webp",
   "drawn": true,
@@ -352,6 +363,17 @@
    0.91
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.space-time.dimensions.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.8862,
+   0.945
+  ]
+ },
  "setup.p1.1": {
   "src": "media/img/sci.space-time.dimensions.L4/setup.p1.1.webp",
   "drawn": true,
@@ -362,6 +384,11 @@
    0.7912,
    0.8483
   ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.space-time.dimensions.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.space-time.dimensions.L4/spot.3.webp",

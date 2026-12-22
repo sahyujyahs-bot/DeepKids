@@ -599,6 +599,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g2.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.g2.2.webp",
+  "drawn": true,
+  "ar": 1.012,
+  "crop": [
+   0.1188,
+   0.015,
+   0.7338,
+   0.9667
+  ]
+ },
  "setup.p1.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.p1.0.webp",
   "drawn": true,

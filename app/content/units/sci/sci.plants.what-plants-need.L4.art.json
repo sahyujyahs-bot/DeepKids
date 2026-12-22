@@ -539,6 +539,27 @@
    0.7937
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.plants.what-plants-need.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.1": {
+  "src": "media/img/sci.plants.what-plants-need.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 0.917,
+  "crop": [
+   0.0675,
+   0.015,
+   0.6637,
+   0.965
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.plants.what-plants-need.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/story.0.webp",
   "drawn": true,

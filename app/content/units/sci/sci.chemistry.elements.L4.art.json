@@ -490,10 +490,32 @@
    0.9784
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.chemistry.elements.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.485,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8875,
+   0.7967
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.chemistry.elements.L4/spot.2.webp",
   "credit": "Wilson Hui, CC BY 2.0, via Flickr",
   "ar": 1.331
+ },
+ "spot.4": {
+  "src": "media/img/sci.chemistry.elements.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.1188,
+   0.02,
+   0.7875,
+   0.9417
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.chemistry.elements.L4/spot.5.webp",

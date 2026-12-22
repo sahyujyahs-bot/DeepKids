@@ -252,6 +252,11 @@
    0.9467
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.mind.brain-habits.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -310,6 +315,28 @@
   "src": "media/img/sci.mind.brain-habits.L4/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.mind.brain-habits.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 0.961,
+  "crop": [
+   0.145,
+   0.015,
+   0.71,
+   0.985
+  ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.mind.brain-habits.L4/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.103,
+  "crop": [
+   0.12,
+   0.0183,
+   0.76,
+   0.9183
+  ]
  },
  "story.0": {
   "src": "media/img/sci.mind.brain-habits.L4/story.0.webp",

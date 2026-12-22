@@ -276,6 +276,16 @@
    0.9767
   ]
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.sources-and-saving.L4/setup.e1.0.webp",
   "drawn": true,
@@ -349,6 +359,27 @@
    0.0183,
    0.8788,
    0.9767
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.501,
+  "crop": [
+   0.0,
+   0.1117,
+   1.0,
+   0.8883
   ]
  },
  "spot.5": {

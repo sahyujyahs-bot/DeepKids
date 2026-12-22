@@ -156,6 +156,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 0.944,
+  "crop": [
+   0.165,
+   0.0133,
+   0.6712,
+   0.9483
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -221,6 +232,11 @@
  },
  "spot.2": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L5/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

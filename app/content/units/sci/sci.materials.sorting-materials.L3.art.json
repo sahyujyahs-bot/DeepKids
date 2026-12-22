@@ -643,6 +643,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.1": {
+  "src": "media/img/sci.materials.sorting-materials.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 0.966,
+  "crop": [
+   0.1475,
+   0.0217,
+   0.705,
+   0.9733
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.materials.sorting-materials.L3/spot.2.webp",
   "drawn": true,

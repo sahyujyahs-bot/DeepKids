@@ -433,6 +433,11 @@
    0.8902
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.chemistry.polymers.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.chemistry.polymers.L4/spot.2.webp",
   "drawn": true,
@@ -442,6 +447,17 @@
    0.015,
    0.8625,
    0.8733
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.chemistry.polymers.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.146,
+  "crop": [
+   0.15,
+   0.015,
+   0.8038,
+   0.935
   ]
  },
  "story.0": {

@@ -329,6 +329,17 @@
    0.7917
   ]
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.motion.describing-motion.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.219,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.9683
+  ]
+ },
  "setup.p1.3": {
   "src": "media/img/sci.motion.describing-motion.L4/setup.p1.3.webp",
   "drawn": true,

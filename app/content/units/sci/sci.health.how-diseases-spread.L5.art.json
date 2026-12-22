@@ -202,6 +202,55 @@
    0.9233
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0762,
+   0.0217,
+   0.8475,
+   0.8983
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.768,
+  "crop": [
+   0.02,
+   0.0183,
+   0.9412,
+   0.71
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.337,
+  "crop": [
+   0.02,
+   0.0183,
+   0.9425,
+   0.94
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.222,
+  "crop": [
+   0.065,
+   0.0183,
+   0.8875,
+   0.9683
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.health.how-diseases-spread.L5/setup.e1.0.webp",
   "drawn": true,
@@ -240,8 +289,24 @@
    0.9017
   ]
  },
+ "setup.g1.0": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 1.036,
+  "crop": [
+   0.1175,
+   0.0133,
+   0.7588,
+   0.9767
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.health.how-diseases-spread.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/spot.3.webp",
   "drawn": true,
   "ar": 1.333
  },

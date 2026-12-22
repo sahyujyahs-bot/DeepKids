@@ -231,6 +231,17 @@
    0.8798
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0,
+   0.16,
+   1.0,
+   0.84
+  ]
+ },
  "setup.a1.1": {
   "src": "media/img/sci.genetics.reading-genomes.L4/setup.a1.1.webp",
   "drawn": true,
@@ -240,6 +251,17 @@
    0.1433,
    0.8438,
    0.685
+  ]
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.1062,
+   0.08,
+   0.7875,
+   0.915
   ]
  },
  "setup.a2.1": {
@@ -350,6 +372,28 @@
    0.0333,
    0.61,
    0.9117
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 0.741,
+  "crop": [
+   0.2438,
+   0.075,
+   0.5138,
+   0.925
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.1188,
+   0.0183,
+   0.8225,
+   0.96
   ]
  },
  "spot.2": {

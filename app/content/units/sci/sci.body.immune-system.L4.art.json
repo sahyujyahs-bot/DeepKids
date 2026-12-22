@@ -613,6 +613,17 @@
   "drawn": true,
   "ar": 1.6
  },
+ "spot.1": {
+  "src": "media/img/sci.body.immune-system.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 0.764,
+  "crop": [
+   0.2175,
+   0.0133,
+   0.565,
+   0.9867
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.body.immune-system.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

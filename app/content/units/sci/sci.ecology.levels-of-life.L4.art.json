@@ -218,6 +218,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.ecology.levels-of-life.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.252,
+  "crop": [
+   0.0688,
+   0.02,
+   0.8625,
+   0.9183
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.ecology.levels-of-life.L4/setup.ch1.2.webp",
   "drawn": true,
@@ -251,6 +262,11 @@
  },
  "spot.2": {
   "src": "media/img/sci.ecology.levels-of-life.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.ecology.levels-of-life.L4/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

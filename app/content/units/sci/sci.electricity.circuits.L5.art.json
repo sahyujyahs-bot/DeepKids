@@ -295,6 +295,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.electricity.circuits.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.196,
+  "crop": [
+   0.1188,
+   0.0917,
+   0.7625,
+   0.85
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.electricity.circuits.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.048,
+  "crop": [
+   0.12,
+   0.0133,
+   0.76,
+   0.9667
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.electricity.circuits.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

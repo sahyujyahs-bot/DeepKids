@@ -209,6 +209,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.9467
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -303,6 +314,28 @@
    0.0946,
    0.952,
    0.9054
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.31,
+  "crop": [
+   0.0562,
+   0.0217,
+   0.8875,
+   0.9033
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 0.534,
+  "crop": [
+   0.3075,
+   0.015,
+   0.3862,
+   0.965
   ]
  },
  "story.0": {

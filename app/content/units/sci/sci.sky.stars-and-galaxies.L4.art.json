@@ -250,6 +250,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.02,
+   0.0283,
+   0.96,
+   0.9283
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.a3.0.webp",
   "drawn": true,
@@ -329,6 +340,11 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L4/setup.e2.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.2": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/spot.5.webp",

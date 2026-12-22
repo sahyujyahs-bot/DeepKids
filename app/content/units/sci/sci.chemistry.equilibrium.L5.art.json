@@ -248,6 +248,17 @@
    0.8133
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.045,
+   0.015,
+   0.91,
+   0.9467
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.equilibrium.L5/setup.e1.0.webp",
   "drawn": true,
@@ -290,6 +301,17 @@
    0.0333,
    0.86,
    0.855
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 0.875,
+  "crop": [
+   0.245,
+   0.0283,
+   0.6312,
+   0.9617
   ]
  },
  "story.0": {

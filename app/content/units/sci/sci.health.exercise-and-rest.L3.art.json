@@ -412,6 +412,11 @@
   "drawn": true,
   "ar": 1.429
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.health.exercise-and-rest.L3/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.g2.0": {
   "src": "media/img/sci.health.exercise-and-rest.L3/setup.g2.0.webp",
   "drawn": true,

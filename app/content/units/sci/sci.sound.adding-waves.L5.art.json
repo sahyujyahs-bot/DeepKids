@@ -320,6 +320,11 @@
    0.8568
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.sound.adding-waves.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.2": {
   "src": "media/img/sci.sound.adding-waves.L5/setup.a3.2.webp",
   "drawn": true,
@@ -340,6 +345,17 @@
    0.0317,
    0.8862,
    0.9633
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.sound.adding-waves.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.8917
   ]
  },
  "setup.e1.0": {
@@ -411,6 +427,17 @@
   "src": "media/img/sci.sound.adding-waves.L5/setup.e2.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.sound.adding-waves.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 0.938,
+  "crop": [
+   0.195,
+   0.0217,
+   0.61,
+   0.8667
+  ]
  },
  "setup.p1.0": {
   "src": "media/img/sci.sound.adding-waves.L5/setup.p1.0.webp",

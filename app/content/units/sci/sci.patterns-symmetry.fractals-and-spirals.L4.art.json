@@ -491,6 +491,28 @@
    0.625
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.23,
+  "crop": [
+   0.0788,
+   0.02,
+   0.8688,
+   0.9417
+  ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 1.047,
+  "crop": [
+   0.1075,
+   0.0,
+   0.785,
+   1.0
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.patterns-symmetry.fractals-and-spirals.L4/spot.7.webp",
   "drawn": true,

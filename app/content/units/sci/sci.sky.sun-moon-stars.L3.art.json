@@ -443,8 +443,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.sky.sun-moon-stars.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/spot.6.webp",
   "drawn": true,
   "ar": 1.333
  },

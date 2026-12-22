@@ -271,10 +271,43 @@
    0.885
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.428,
+  "crop": [
+   0.02,
+   0.0133,
+   0.98,
+   0.915
+  ]
+ },
  "setup.a2.3": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a2.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.9467
+  ]
+ },
+ "setup.ch1.3": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.ch1.3.webp",
+  "drawn": true,
+  "ar": 1.623,
+  "crop": [
+   0.0575,
+   0.0217,
+   0.86,
+   0.7067
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.e1.0.webp",
@@ -307,6 +340,22 @@
    0.8675,
    0.7833
   ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.4,
+  "crop": [
+   0.0575,
+   0.0283,
+   0.9225,
+   0.8783
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/spot.4.webp",

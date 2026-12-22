@@ -565,6 +565,11 @@
    0.6212
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.plants.photosynthesis.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.plants.photosynthesis.L3/spot.3.webp",
   "drawn": true,

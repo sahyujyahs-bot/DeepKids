@@ -345,6 +345,17 @@
   "credit": "Barbara Terhal, CC0, via iNaturalist",
   "ar": 1.333
  },
+ "spot.1": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0562,
+   0.0283,
+   0.8888,
+   0.9133
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L3/spot.5.webp",
   "credit": "sam-rajnikant, CC BY, via iNaturalist",

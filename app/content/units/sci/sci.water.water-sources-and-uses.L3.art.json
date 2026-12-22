@@ -379,6 +379,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a6.1": {
+  "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a6.1.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.9467
+  ]
+ },
  "setup.a6.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L3/setup.a6.2.webp",
   "drawn": true,

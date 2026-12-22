@@ -258,6 +258,11 @@
    0.8467
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.light.shadows.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.light.shadows.L5/spot.2.webp",
   "drawn": true,

@@ -293,6 +293,33 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.145,
+   0.015,
+   0.71,
+   0.8917
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 0.99,
+  "crop": [
+   0.135,
+   0.015,
+   0.7312,
+   0.985
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.light-carries-messages.L4/setup.e1.0.webp",
   "drawn": true,
@@ -341,13 +368,45 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.0": {
+  "src": "media/img/sci.light.light-carries-messages.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.light.light-carries-messages.L4/spot.1.webp",
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.light.light-carries-messages.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.1325,
+   0.0133,
+   0.745,
+   0.9867
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.light.light-carries-messages.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.light.light-carries-messages.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.9133
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.light-carries-messages.L4/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

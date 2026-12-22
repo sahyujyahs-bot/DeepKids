@@ -322,6 +322,60 @@
    0.8933
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.light.lasers.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.271,
+  "crop": [
+   0.0812,
+   0.0133,
+   0.8375,
+   0.8783
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.light.lasers.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.light.lasers.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0575,
+   0.015,
+   0.8975,
+   0.91
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.light.lasers.L4/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.1462,
+   0.0217,
+   0.7075,
+   0.9367
+  ]
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.light.lasers.L4/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.0825,
+   0.02,
+   0.835,
+   0.8867
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.light.lasers.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.lasers.L4/setup.e1.0.webp",
   "drawn": true,
@@ -386,6 +440,11 @@
    0.6983
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.light.lasers.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.light.lasers.L4/spot.1.webp",
   "drawn": true,
@@ -393,6 +452,22 @@
  },
  "spot.3": {
   "src": "media/img/sci.light.lasers.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.light.lasers.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.273,
+  "crop": [
+   0.0712,
+   0.0133,
+   0.8575,
+   0.8983
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.lasers.L4/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

@@ -298,6 +298,22 @@
    0.9872
   ]
  },
+ "setup.a4.0": {
+  "src": "media/img/sci.magnets.electromagnets.L4/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.247,
+  "crop": [
+   0.0588,
+   0.0183,
+   0.8462,
+   0.905
+  ]
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.magnets.electromagnets.L4/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.magnets.electromagnets.L4/setup.e1.0.webp",
   "drawn": true,

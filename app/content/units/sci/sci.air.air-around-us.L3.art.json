@@ -450,6 +450,22 @@
    0.89
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.air.air-around-us.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 0.966,
+  "crop": [
+   0.2288,
+   0.015,
+   0.7138,
+   0.985
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.air.air-around-us.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.7": {
   "src": "media/img/sci.air.air-around-us.L3/spot.7.webp",
   "drawn": true,

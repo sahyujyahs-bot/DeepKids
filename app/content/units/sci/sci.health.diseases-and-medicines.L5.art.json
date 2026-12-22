@@ -603,6 +603,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.2": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.1312,
+   0.015,
+   0.7388,
+   0.845
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

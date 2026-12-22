@@ -301,6 +301,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 0.905,
+  "crop": [
+   0.3188,
+   0.0183,
+   0.6587,
+   0.97
+  ]
+ },
  "setup.a2.1": {
   "src": "media/img/sci.energy.laws-of-energy.L5/setup.a2.1.webp",
   "drawn": true,
@@ -364,6 +375,33 @@
    0.156,
    0.9424,
    0.844
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.24,
+  "crop": [
+   0.0862,
+   0.02,
+   0.86,
+   0.925
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.0888,
+   0.0133,
+   0.6862,
+   0.815
   ]
  },
  "story.0": {

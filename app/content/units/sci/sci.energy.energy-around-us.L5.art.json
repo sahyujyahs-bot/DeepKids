@@ -423,6 +423,17 @@
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief",
   "ar": 1.331
  },
+ "spot.3": {
+  "src": "media/img/sci.energy.energy-around-us.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.143,
+  "crop": [
+   0.1075,
+   0.01,
+   0.8488,
+   0.99
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.energy.energy-around-us.L5/spot.7.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief",

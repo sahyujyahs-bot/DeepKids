@@ -335,6 +335,22 @@
    0.8338
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.space-time.dimensions.L2/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.space-time.dimensions.L2/spot.2.webp",
+  "drawn": true,
+  "ar": 1.029,
+  "crop": [
+   0.1188,
+   0.0033,
+   0.7625,
+   0.9883
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.space-time.dimensions.L2/spot.3.webp",
   "credit": "Dirk Ingo Franke, CC BY 3.0, via Wikimedia Commons",

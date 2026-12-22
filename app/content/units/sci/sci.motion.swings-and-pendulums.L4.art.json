@@ -516,6 +516,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.1": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 0.836,
+  "crop": [
+   0.1262,
+   0.02,
+   0.5662,
+   0.9033
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/spot.2.webp",
   "drawn": true,
@@ -531,6 +542,17 @@
   "src": "media/img/sci.motion.swings-and-pendulums.L4/spot.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 0.803,
+  "crop": [
+   0.2275,
+   0.02,
+   0.5775,
+   0.9583
+  ]
  },
  "story.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L4/story.0.webp",

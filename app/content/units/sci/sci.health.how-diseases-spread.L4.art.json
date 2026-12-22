@@ -233,6 +233,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.health.how-diseases-spread.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 0.771,
+  "crop": [
+   0.245,
+   0.015,
+   0.51,
+   0.8817
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.health.how-diseases-spread.L4/setup.e1.0.webp",
   "drawn": true,

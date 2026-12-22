@@ -320,6 +320,17 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.1": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.127,
+  "crop": [
+   0.1075,
+   0.0117,
+   0.785,
+   0.9283
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

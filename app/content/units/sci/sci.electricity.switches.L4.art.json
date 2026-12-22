@@ -272,6 +272,22 @@
    0.913
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.electricity.switches.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.electricity.switches.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.1312,
+   0.1033,
+   0.7375,
+   0.825
+  ]
+ },
  "setup.a2.1": {
   "src": "media/img/sci.electricity.switches.L4/setup.a2.1.webp",
   "drawn": true,
@@ -337,6 +353,11 @@
    0.96,
    0.8533
   ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.electricity.switches.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.electricity.switches.L4/spot.3.webp",

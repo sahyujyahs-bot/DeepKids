@@ -278,6 +278,17 @@
    0.8767
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.609,
+  "crop": [
+   0.0312,
+   0.0183,
+   0.9375,
+   0.7767
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e1.0.webp",
   "drawn": true,

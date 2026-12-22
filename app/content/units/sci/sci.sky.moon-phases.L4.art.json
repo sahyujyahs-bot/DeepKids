@@ -359,6 +359,38 @@
    0.8357
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.sky.moon-phases.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0812,
+   0.0083,
+   0.8788,
+   0.9917
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.sky.moon-phases.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.sky.moon-phases.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.193,
+  "crop": [
+   0.1175,
+   0.125,
+   0.7638,
+   0.8533
+  ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.sky.moon-phases.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.7": {
   "src": "media/img/sci.sky.moon-phases.L4/spot.7.webp",
   "drawn": true,

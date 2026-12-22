@@ -445,6 +445,11 @@
    0.9384
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.gravity.falling.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.gravity.falling.L4/story.0.webp",
   "drawn": true,

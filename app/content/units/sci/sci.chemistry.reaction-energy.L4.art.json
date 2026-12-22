@@ -299,8 +299,40 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.1325,
+   0.0133,
+   0.735,
+   0.825
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.07,
+   0.02,
+   0.86,
+   0.98
+  ]
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.chemistry.reaction-energy.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.ch1.1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -372,6 +404,28 @@
    0.035,
    0.8662,
    0.5367
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.0562,
+   0.02,
+   0.9012,
+   0.8883
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.229,
+  "crop": [
+   0.06,
+   0.015,
+   0.88,
+   0.955
   ]
  },
  "story.0": {

@@ -239,6 +239,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.204,
+  "crop": [
+   0.1625,
+   0.0667,
+   0.8125,
+   0.9
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.food.where-food-comes-from.L4/setup.ch1.2.webp",
   "drawn": true,

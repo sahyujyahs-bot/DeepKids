@@ -325,6 +325,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.body.gut-and-bladder-health.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 0.758,
+  "crop": [
+   0.2325,
+   0.0133,
+   0.5362,
+   0.9433
+  ]
+ },
  "setup.a4.1": {
   "src": "media/img/sci.body.gut-and-bladder-health.L4/setup.a4.1.webp",
   "drawn": true,
@@ -404,6 +415,17 @@
    0.035,
    0.9475,
    0.7933
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.body.gut-and-bladder-health.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.06,
+  "crop": [
+   0.22,
+   0.0283,
+   0.7113,
+   0.895
   ]
  },
  "story.0": {

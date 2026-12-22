@@ -425,9 +425,30 @@
    0.78
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.environment.caring.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.005,
+  "crop": [
+   0.1325,
+   0.02,
+   0.735,
+   0.975
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.environment.caring.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.environment.caring.L3/spot.3.webp",
   "credit": "Barbara Terhal, CC0, via iNaturalist",
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.environment.caring.L3/spot.5.webp",
+  "drawn": true,
   "ar": 1.333
  },
  "story.0": {

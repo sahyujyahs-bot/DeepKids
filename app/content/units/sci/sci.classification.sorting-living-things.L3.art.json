@@ -511,6 +511,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.7": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0325,
+   0.02,
+   0.935,
+   0.935
+  ]
+ },
  "spot.8": {
   "src": "media/img/sci.classification.sorting-living-things.L3/spot.8.webp",
   "drawn": true,

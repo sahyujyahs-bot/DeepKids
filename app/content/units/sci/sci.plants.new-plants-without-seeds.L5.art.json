@@ -250,6 +250,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.9367
+  ]
+ },
  "setup.ch2.1": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.ch2.1.webp",
   "drawn": true,
@@ -325,6 +336,33 @@
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0188,
+   0.0183,
+   0.95,
+   0.9433
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.plants.new-plants-without-seeds.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.175,
+  "crop": [
+   0.085,
+   0.015,
+   0.83,
+   0.9417
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.plants.new-plants-without-seeds.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/story.0.webp",

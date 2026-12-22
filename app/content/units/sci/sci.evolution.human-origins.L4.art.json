@@ -258,6 +258,11 @@
    0.913
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.evolution.human-origins.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.human-origins.L4/setup.e1.0.webp",
   "drawn": true,
@@ -294,6 +299,17 @@
    0.1433,
    0.885,
    0.7517
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.evolution.human-origins.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 0.909,
+  "crop": [
+   0.17,
+   0.0183,
+   0.66,
+   0.9683
   ]
  },
  "story.0": {

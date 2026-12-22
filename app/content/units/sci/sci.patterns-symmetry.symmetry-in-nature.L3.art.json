@@ -297,6 +297,11 @@
    0.948
   ]
  },
+ "setup.a6.1": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a6.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.c1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.c1.0.webp",
   "drawn": true,
@@ -459,6 +464,17 @@
    0.2037,
    0.9475,
    0.71
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 0.985,
+  "crop": [
+   0.1362,
+   0.015,
+   0.7275,
+   0.985
   ]
  },
  "spot.4": {

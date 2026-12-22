@@ -316,6 +316,17 @@
    0.8645
   ]
  },
+ "setup.a7.1": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/setup.a7.1.webp",
+  "drawn": true,
+  "ar": 1.065,
+  "crop": [
+   0.1325,
+   0.02,
+   0.735,
+   0.92
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.food.is-my-food-pure.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -380,6 +391,22 @@
    0.835,
    0.815
   ]
+ },
+ "setup.p2.1": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/setup.p2.1.webp",
+  "drawn": true,
+  "ar": 1.419,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.8317
+  ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.food.is-my-food-pure.L5/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.food.is-my-food-pure.L5/story.0.webp",

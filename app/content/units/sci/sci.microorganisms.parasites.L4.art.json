@@ -503,6 +503,27 @@
    0.8436
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.microorganisms.parasites.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.microorganisms.parasites.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.microorganisms.parasites.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.0688,
+   0.015,
+   0.8625,
+   0.925
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.microorganisms.parasites.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

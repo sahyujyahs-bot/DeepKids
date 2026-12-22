@@ -351,6 +351,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.the-very-small.waves-of-matter.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.091,
+  "crop": [
+   0.145,
+   0.0933,
+   0.7175,
+   0.8767
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/spot.5.webp",
   "drawn": true,

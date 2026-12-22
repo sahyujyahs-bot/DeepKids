@@ -500,6 +500,17 @@
    0.8783
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.chemistry.bonds.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.1562,
+   0.015,
+   0.6875,
+   0.7633
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.chemistry.bonds.L3/spot.1.webp",
   "drawn": true,

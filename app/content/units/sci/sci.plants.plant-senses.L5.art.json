@@ -215,6 +215,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.plants.plant-senses.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.plants.plant-senses.L5/setup.e1.0.webp",
   "drawn": true,
@@ -272,6 +277,11 @@
   "src": "media/img/sci.plants.plant-senses.L5/setup.e2.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.1": {
+  "src": "media/img/sci.plants.plant-senses.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.plants.plant-senses.L5/story.0.webp",

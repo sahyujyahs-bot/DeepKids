@@ -278,6 +278,11 @@
    0.954
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.energy.stored-energy.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.0": {
   "src": "media/img/sci.energy.stored-energy.L5/setup.a2.0.webp",
   "drawn": true,

@@ -288,6 +288,11 @@
    0.9517
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.energy.heat-moves.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.energy.heat-moves.L5/spot.3.webp",
   "drawn": true,

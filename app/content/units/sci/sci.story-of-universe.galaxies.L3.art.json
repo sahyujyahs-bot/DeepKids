@@ -333,6 +333,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.3": {
+  "src": "media/img/sci.story-of-universe.galaxies.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.9133
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.story-of-universe.galaxies.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

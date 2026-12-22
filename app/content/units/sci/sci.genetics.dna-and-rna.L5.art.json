@@ -294,6 +294,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.genetics.dna-and-rna.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.0825,
+   0.015,
+   0.8525,
+   0.8733
+  ]
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.genetics.dna-and-rna.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.635,
+  "crop": [
+   0.035,
+   0.02,
+   0.93,
+   0.7583
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.genetics.dna-and-rna.L5/setup.e1.0.webp",
   "drawn": true,
@@ -358,6 +380,17 @@
    0.0217,
    0.7625,
    0.9383
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.genetics.dna-and-rna.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.798,
+  "crop": [
+   0.0,
+   0.1367,
+   1.0,
+   0.7417
   ]
  },
  "spot.5": {

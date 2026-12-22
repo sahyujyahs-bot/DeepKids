@@ -383,6 +383,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.energy.stored-energy.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.energy.stored-energy.L4/spot.1.webp",
   "drawn": true,
@@ -392,6 +397,33 @@
    0.125,
    0.9375,
    0.8617
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.stored-energy.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.882,
+  "crop": [
+   0.0,
+   0.2917,
+   1.0,
+   0.7083
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.energy.stored-energy.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.energy.stored-energy.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.0,
+   0.0,
+   0.8425,
+   1.0
   ]
  },
  "story.0": {

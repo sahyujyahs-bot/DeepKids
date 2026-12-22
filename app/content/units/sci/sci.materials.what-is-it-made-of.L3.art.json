@@ -473,6 +473,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.c2.2": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/setup.c2.2.webp",
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.0775,
+   0.0183,
+   0.865,
+   0.9717
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/setup.e1.0.webp",
   "drawn": true,
@@ -666,6 +677,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.4": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.5": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/spot.5.webp",
   "drawn": true,
@@ -673,6 +689,11 @@
  },
  "spot.6": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.7": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/spot.7.webp",
   "drawn": true,
   "ar": 1.333
  },

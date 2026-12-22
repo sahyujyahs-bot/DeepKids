@@ -511,6 +511,28 @@
    0.8581
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.137,
+  "crop": [
+   0.1062,
+   0.015,
+   0.7887,
+   0.925
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0775,
+   0.02,
+   0.8488,
+   0.8683
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/story.0.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief",

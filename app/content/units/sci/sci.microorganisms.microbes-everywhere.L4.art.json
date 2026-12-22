@@ -307,6 +307,17 @@
    0.8933
   ]
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.27,
+  "crop": [
+   0.0562,
+   0.0217,
+   0.8875,
+   0.9317
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/setup.e1.0.webp",
   "drawn": true,
@@ -395,6 +406,16 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.0": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.1": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L4/spot.1.webp",
   "drawn": true,
   "ar": 1.333
  },
