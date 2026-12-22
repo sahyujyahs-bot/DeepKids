@@ -665,7 +665,14 @@
       "Coconut shell",
       "Glass marble",
       "Cotton lungi",
-      "Stone",
+      {
+       "f": "Stone",
+       "img": {
+        "src": "media/cards/magnetic-materials-L3-g1-0-11.jpg",
+        "credit": "PublicDomainPictures, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Rubber band",
       "Steel safety pin",
       "Iron dosa tawa",

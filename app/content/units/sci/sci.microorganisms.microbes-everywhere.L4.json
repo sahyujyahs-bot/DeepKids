@@ -2131,9 +2131,23 @@
      "kind": "cards",
      "title": "5 family cards",
      "items": [
-      "Bacteria",
+      {
+       "f": "Bacteria",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L4-g1-0-00.jpg",
+        "credit": "geralt, via Pixabay",
+        "ar": 1.382
+       }
+      },
       "Archaea",
-      "Fungi",
+      {
+       "f": "Fungi",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L4-g1-0-02.jpg",
+        "credit": "jggrz, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Protists",
       "Viruses"
      ]

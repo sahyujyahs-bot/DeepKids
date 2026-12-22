@@ -289,6 +289,17 @@
    0.821
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.states.crystals.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 0.596,
+  "crop": [
+   0.2938,
+   0.0183,
+   0.4125,
+   0.9233
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.states.crystals.L5/setup.e1.0.webp",
   "drawn": true,

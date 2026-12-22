@@ -369,6 +369,17 @@
    0.7117
   ]
  },
+ "spot.4": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.798,
+  "crop": [
+   0.0,
+   0.2583,
+   1.0,
+   0.7417
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

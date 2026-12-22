@@ -252,6 +252,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.community.festivals.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.community.festivals.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -266,6 +271,17 @@
   "src": "media/img/sci.community.festivals.L4/setup.e1.2.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.community.festivals.L4/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.1438,
+   0.0183,
+   0.755,
+   0.94
+  ]
  },
  "story.0": {
   "src": "media/img/sci.community.festivals.L4/story.0.webp",

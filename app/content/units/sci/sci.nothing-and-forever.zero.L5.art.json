@@ -454,6 +454,17 @@
    0.88
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.nothing-and-forever.zero.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.1188,
+   0.015,
+   0.7625,
+   0.76
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.nothing-and-forever.zero.L5/spot.1.webp",
   "drawn": true,

@@ -629,6 +629,11 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.4": {
+  "src": "media/img/sci.body.organs-inside.L3/spot.4.webp",
+  "credit": "phiroza, CC BY, via iNaturalist",
+  "ar": 1.363
+ },
  "story.0": {
   "src": "media/img/sci.body.organs-inside.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

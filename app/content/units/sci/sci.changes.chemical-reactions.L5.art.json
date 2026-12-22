@@ -342,6 +342,17 @@
    0.695
   ]
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.changes.chemical-reactions.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.1438,
+   0.0183,
+   0.755,
+   0.94
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

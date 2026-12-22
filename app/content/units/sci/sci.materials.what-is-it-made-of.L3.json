@@ -873,7 +873,14 @@
       "A concrete road",
       "A mango from a farm",
       "A rubber band",
-      "Rain",
+      {
+       "f": "Rain",
+       "img": {
+        "src": "media/cards/what-is-it-made-of-L3-g2-0-18.jpg",
+        "credit": "Mylene2401, via Pixabay",
+        "ar": 1.778
+       }
+      },
       "A rock made of melted plastic, sand and stones, found on a beach"
      ]
     },

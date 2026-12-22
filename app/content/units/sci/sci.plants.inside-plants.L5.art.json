@@ -314,6 +314,17 @@
    0.92
   ]
  },
+ "spot.5": {
+  "src": "media/img/sci.plants.inside-plants.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 2.078,
+  "crop": [
+   0.0,
+   0.3583,
+   1.0,
+   0.6417
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.plants.inside-plants.L5/spot.7.webp",
   "drawn": true,

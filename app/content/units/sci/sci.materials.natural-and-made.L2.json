@@ -1027,7 +1027,14 @@
      "kind": "cards",
      "title": "10 start cards to cut out",
      "items": [
-      "Sand",
+      {
+       "f": "Sand",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g1-1-00.jpg",
+        "credit": "nike159, via Pixabay",
+        "ar": 1.493
+       }
+      },
       {
        "f": "A tree",
        "img": {

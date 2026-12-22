@@ -870,7 +870,14 @@
        }
       },
       "Hand pump",
-      "Nutcracker",
+      {
+       "f": "Nutcracker",
+       "img": {
+        "src": "media/cards/simple-machines-L3-g2-0-03.jpg",
+        "credit": "Bluesnap, via Pixabay",
+        "ar": 1.501
+       }
+      },
       {
        "f": "Wheelbarrow",
        "img": {
@@ -889,7 +896,14 @@
        }
       },
       "Chimta or idukki tongs",
-      "Broom",
+      {
+       "f": "Broom",
+       "img": {
+        "src": "media/cards/simple-machines-L3-g2-0-08.jpg",
+        "credit": "manfredrichter, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Cricket bat",
       "Your forearm",
       "Your jaw",
@@ -900,13 +914,40 @@
       "Slide in the park",
       "Zigzag ghat road",
       "Loading plank on a truck",
-      "Doorknob",
+      {
+       "f": "Doorknob",
+       "img": {
+        "src": "media/cards/simple-machines-L3-g2-0-19.jpg",
+        "credit": "selenee51, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Tap handle",
-      "Screwdriver",
+      {
+       "f": "Screwdriver",
+       "img": {
+        "src": "media/cards/simple-machines-L3-g2-0-21.jpg",
+        "credit": "Vijesh_Panchal, via Pixabay",
+        "ar": 1.958,
+        "crop": [
+         0.0112,
+         0.3175,
+         0.9888,
+         0.505
+        ]
+       }
+      },
       "Bicycle wheel",
       "Rolling pin",
       "Well winch with a handle",
-      "Knife",
+      {
+       "f": "Knife",
+       "img": {
+        "src": "media/cards/simple-machines-L3-g2-0-25.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 1.524
+       }
+      },
       "Axe",
       "Jar lid",
       "Spiral staircase",

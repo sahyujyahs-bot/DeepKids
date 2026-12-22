@@ -330,6 +330,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.g1.3": {
+  "src": "media/img/sci.the-very-small.waves-of-matter.L5/setup.g1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.the-very-small.waves-of-matter.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.1312,
+   0.0917,
+   0.7375,
+   0.855
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

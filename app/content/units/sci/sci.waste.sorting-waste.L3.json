@@ -438,7 +438,14 @@
      "items": [
       "A banana peel",
       "Used tea leaves",
-      "Eggshells",
+      {
+       "f": "Eggshells",
+       "img": {
+        "src": "media/cards/sorting-waste-L3-g1-0-02.jpg",
+        "credit": "stevepb, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Leftover rice",
       "A wilted jasmine garland",
       "Coconut scrapings",

@@ -240,6 +240,17 @@
    0.7617
   ]
  },
+ "setup.a5.0": {
+  "src": "media/img/sci.water.saving-water.L5/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.0,
+   0.125,
+   1.0,
+   0.875
+  ]
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.water.saving-water.L5/setup.ch1.0.webp",
   "drawn": true,

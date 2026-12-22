@@ -850,9 +850,30 @@
         "ar": 0.75
        }
       },
-      "Dosa",
-      "Kite",
-      "Boat"
+      {
+       "f": "Dosa",
+       "img": {
+        "src": "media/cards/sound-moves-L1-g1-0-03.jpg",
+        "credit": "nurabooo, via Pixabay",
+        "ar": 1.778
+       }
+      },
+      {
+       "f": "Kite",
+       "img": {
+        "src": "media/cards/sound-moves-L1-g1-0-04.jpg",
+        "credit": "Malu6, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Boat",
+       "img": {
+        "src": "media/cards/sound-moves-L1-g1-0-05.jpg",
+        "credit": "pen_ash, via Pixabay",
+        "ar": 1.509
+       }
+      }
      ]
     }
    ],

@@ -295,6 +295,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a6.2": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L3/setup.a6.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.c1.0": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L3/setup.c1.0.webp",
   "drawn": true,

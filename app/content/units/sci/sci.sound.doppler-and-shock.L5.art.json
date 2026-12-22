@@ -271,6 +271,17 @@
    0.8133
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 2.168,
+  "crop": [
+   0.0,
+   0.385,
+   1.0,
+   0.615
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sound.doppler-and-shock.L5/setup.e1.0.webp",
   "drawn": true,

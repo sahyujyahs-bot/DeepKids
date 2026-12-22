@@ -1108,7 +1108,14 @@
       "Cotton rags",
       "Pine wood, cooked",
       "Eucalyptus wood",
-      "Bamboo",
+      {
+       "f": "Bamboo",
+       "img": {
+        "src": "media/cards/paper-L4-g1-1-03.jpg",
+        "credit": "fietzfotos, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Bagasse (sugarcane stalk)",
       "Old newspaper",
       "Wheat straw",

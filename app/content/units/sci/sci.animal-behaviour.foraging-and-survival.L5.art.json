@@ -262,6 +262,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.0": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/spot.0.webp",
+  "credit": "Rajesh Balakrishnan, CC BY, via iNaturalist",
+  "ar": 1.329
+ },
  "spot.2": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/spot.2.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",

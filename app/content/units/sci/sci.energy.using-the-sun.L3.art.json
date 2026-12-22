@@ -332,6 +332,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.3": {
+  "src": "media/img/sci.energy.using-the-sun.L3/spot.3.webp",
+  "credit": "Devika M B, CC BY, via iNaturalist",
+  "ar": 0.974
+ },
  "story": {
   "src": "media/img/sci.energy.using-the-sun.L3/story.webp",
   "credit": "Illustration made with Canva AI",

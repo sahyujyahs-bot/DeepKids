@@ -700,7 +700,14 @@
       "Kolkata, West Bengal",
       "Bhubaneswar, Odisha",
       "Chennai, Tamil Nadu",
-      "Delhi",
+      {
+       "f": "Delhi",
+       "img": {
+        "src": "media/cards/day-and-night-L3-g1-0-05.jpg",
+        "credit": "vikram__siingh, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Mumbai, Maharashtra",
       "Bhuj, Kutch, Gujarat (far west of India)",
       "Tokyo, Japan (east of India)",

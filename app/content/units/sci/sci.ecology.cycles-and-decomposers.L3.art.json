@@ -465,6 +465,33 @@
    0.8833
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 0.987,
+  "crop": [
+   0.0412,
+   0.0,
+   0.74,
+   1.0
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.387,
+  "crop": [
+   0.0562,
+   0.1417,
+   0.8875,
+   0.8533
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -535,6 +535,17 @@
    0.8833
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.materials.magnetic-materials.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0,
+   0.1733,
+   1.0,
+   0.8267
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.materials.magnetic-materials.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
