@@ -1018,10 +1018,7 @@ function queuesView() {
   const all = plannedUnits(s).filter((u) => rank[statusOf(u.k)] < 2).length;
   if (all > 12)
     h += `<button class="btn soft sm self-start" data-act="qall">${ui.qall ? "Show only the next 12" : `Show the whole year · ${all - L.length} more`}</button>`;
-  return (
-    h +
-    `<button class="link self-start" data-act="lt2">Find more chapters and topics in the Library →</button></section>`
-  );
+  return h + `<button class="link self-start" data-act="lt2">Find more in the Library →</button></section>`;
 }
 function qzsView() {
   const P = ui.sheet,
