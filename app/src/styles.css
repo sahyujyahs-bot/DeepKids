@@ -8640,9 +8640,6 @@ select.inp {
 .cp .fxcover {
   padding-top: 0;
 }
-.cp .fximg.broken {
-  background: color-mix(in srgb, var(--c, var(--sky)) 22%, var(--surface));
-}
 .cp .fxhd {
   min-width: 0;
 }

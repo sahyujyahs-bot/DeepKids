@@ -167,7 +167,7 @@ function uwPicksFresh(day, first) {
   return out;
 }
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
-function uwUnit({ id, why }) {
+function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
   return `<div class="uw uw-unit ${subjClass(id.split(".")[0])}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
@@ -423,7 +423,7 @@ function uwWidgets(picks, day = dayNo) {
     ...(now ? dayJokes(1) : []).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
     uwGame(picks, day),
     uwPrepCard(day - dayNo),
-    ...picks.map(uwUnit),
+    ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
     uwLens(day),
     uwWhy(day),
