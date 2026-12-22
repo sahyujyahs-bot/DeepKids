@@ -245,6 +245,33 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.body.how-babies-grow.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0312,
+   0.015,
+   0.9375,
+   0.8767
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.body.how-babies-grow.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.117,
+  "crop": [
+   0.1188,
+   0.0183,
+   0.7625,
+   0.91
+  ]
+ },
+ "spot.7": {
+  "src": "media/img/sci.body.how-babies-grow.L5/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.body.how-babies-grow.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

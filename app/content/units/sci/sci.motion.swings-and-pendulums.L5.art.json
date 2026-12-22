@@ -252,6 +252,49 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 0.94,
+  "crop": [
+   0.17,
+   0.02,
+   0.66,
+   0.9367
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.122,
+  "crop": [
+   0.0825,
+   0.0133,
+   0.78,
+   0.9267
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.325,
+  "crop": [
+   0.0562,
+   0.0167,
+   0.8862,
+   0.8917
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.e1.0.webp",
   "drawn": true,
@@ -326,6 +369,17 @@
    0.0217,
    0.785,
    0.9317
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.91
   ]
  },
  "spot.1": {

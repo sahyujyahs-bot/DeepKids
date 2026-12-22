@@ -205,6 +205,16 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.energy.transfers.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.energy.transfers.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a4.0": {
   "src": "media/img/sci.energy.transfers.L4/setup.a4.0.webp",
   "drawn": true,
@@ -289,6 +299,22 @@
   "src": "media/img/sci.energy.transfers.L4/setup.e2.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.0": {
+  "src": "media/img/sci.energy.transfers.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.transfers.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.08,
+  "crop": [
+   0.13,
+   0.02,
+   0.79,
+   0.975
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.energy.transfers.L4/spot.4.webp",

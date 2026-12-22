@@ -265,6 +265,17 @@
    0.8517
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.food.junk-food.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.016,
+  "crop": [
+   0.1325,
+   0.0217,
+   0.735,
+   0.965
+  ]
+ },
  "setup.a4.2": {
   "src": "media/img/sci.food.junk-food.L5/setup.a4.2.webp",
   "drawn": true,
@@ -350,6 +361,39 @@
    0.1033,
    0.935,
    0.795
+  ]
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.food.junk-food.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.481,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.935,
+   0.8417
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.food.junk-food.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0325,
+   0.02,
+   0.935,
+   0.9583
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.food.junk-food.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.0312,
+   0.02,
+   0.8862,
+   0.975
   ]
  },
  "spot.2": {

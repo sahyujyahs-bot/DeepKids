@@ -298,6 +298,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/setup.e1.0.webp",
   "drawn": true,
@@ -361,6 +366,11 @@
    0.76,
    0.7133
   ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/spot.5.webp",

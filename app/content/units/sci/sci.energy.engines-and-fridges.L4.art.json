@@ -275,6 +275,17 @@
    0.8967
   ]
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.237,
+  "crop": [
+   0.07,
+   0.02,
+   0.86,
+   0.9267
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -328,6 +339,11 @@
    0.87
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.p1.1": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/setup.p1.1.webp",
   "drawn": true,
@@ -339,8 +355,18 @@
    0.9583
   ]
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.energy.engines-and-fridges.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.energy.engines-and-fridges.L4/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },

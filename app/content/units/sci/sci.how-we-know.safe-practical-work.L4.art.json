@@ -256,6 +256,43 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.55,
+  "crop": [
+   0.0,
+   0.0133,
+   1.0,
+   0.86
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.384,
+  "crop": [
+   0.0575,
+   0.015,
+   0.9062,
+   0.8733
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch2.2": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.ch2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -313,6 +350,11 @@
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.1": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/spot.4.webp",

@@ -302,6 +302,28 @@
    0.8772
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 0.988,
+  "crop": [
+   0.2075,
+   0.015,
+   0.6975,
+   0.9417
+  ]
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.0375,
+   0.015,
+   0.9238,
+   0.8233
+  ]
+ },
  "setup.a2.0": {
   "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a2.0.webp",
   "drawn": true,
@@ -313,6 +335,17 @@
    0.8583
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.389,
+  "crop": [
+   0.02,
+   0.0183,
+   0.96,
+   0.9217
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a2.2.webp",
   "drawn": true,
@@ -322,6 +355,28 @@
    0.015,
    0.94,
    0.745
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.449,
+  "crop": [
+   0.045,
+   0.0217,
+   0.9475,
+   0.8717
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.247,
+  "crop": [
+   0.0575,
+   0.02,
+   0.91,
+   0.9733
   ]
  },
  "setup.ch1.0": {
@@ -404,8 +459,29 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.291,
+  "crop": [
+   0.07,
+   0.0183,
+   0.86,
+   0.8883
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.genetics.dna-and-rna.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -419,6 +495,11 @@
    0.885,
    0.9717
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.genetics.dna-and-rna.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.genetics.dna-and-rna.L4/story.0.webp",

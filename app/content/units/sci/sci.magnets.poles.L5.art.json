@@ -260,6 +260,39 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.magnets.poles.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.92,
+  "crop": [
+   0.0825,
+   0.115,
+   0.835,
+   0.58
+  ]
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.magnets.poles.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.145,
+   0.0133,
+   0.81,
+   0.8517
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.magnets.poles.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.8883
+  ]
+ },
  "setup.ch1.1": {
   "src": "media/img/sci.magnets.poles.L5/setup.ch1.1.webp",
   "drawn": true,
@@ -375,6 +408,28 @@
    0.9817
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.magnets.poles.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.374,
+  "crop": [
+   0.1325,
+   0.0983,
+   0.735,
+   0.7133
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.magnets.poles.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.1533,
+   1.0,
+   0.8467
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.magnets.poles.L5/spot.3.webp",
   "drawn": true,
@@ -396,6 +451,11 @@
    0.86,
    0.9583
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.magnets.poles.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.magnets.poles.L5/story.0.webp",

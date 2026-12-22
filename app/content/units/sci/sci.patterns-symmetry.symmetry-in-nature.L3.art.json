@@ -226,6 +226,17 @@
    0.896
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 0.912,
+  "crop": [
+   0.17,
+   0.015,
+   0.66,
+   0.965
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L3/setup.a3.0.webp",
   "drawn": true,

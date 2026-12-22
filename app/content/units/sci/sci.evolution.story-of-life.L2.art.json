@@ -374,6 +374,11 @@
    0.7688
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.evolution.story-of-life.L2/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.evolution.story-of-life.L2/spot.3.webp",
   "drawn": true,

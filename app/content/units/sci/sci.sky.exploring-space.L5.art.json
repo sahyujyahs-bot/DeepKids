@@ -298,6 +298,11 @@
    0.7633
   ]
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.sky.exploring-space.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.exploring-space.L5/setup.e1.0.webp",
   "drawn": true,
@@ -386,6 +391,11 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.sky.exploring-space.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.sky.exploring-space.L5/setup.p1.3.webp",
   "drawn": true,
   "ar": 1.333
  },

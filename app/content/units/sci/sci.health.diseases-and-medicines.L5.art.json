@@ -603,6 +603,22 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.006,
+  "crop": [
+   0.17,
+   0.02,
+   0.66,
+   0.875
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/spot.2.webp",
   "drawn": true,
@@ -613,6 +629,11 @@
    0.7388,
    0.845
   ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.health.diseases-and-medicines.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.health.diseases-and-medicines.L5/story.0.webp",

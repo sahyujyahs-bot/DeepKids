@@ -262,6 +262,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.motion.newtons-laws.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.503,
+  "crop": [
+   0.1188,
+   0.0133,
+   0.8362,
+   0.7417
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.motion.newtons-laws.L5/setup.a2.2.webp",
   "drawn": true,
@@ -407,6 +418,17 @@
    0.0433,
    0.96,
    0.93
+  ]
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.motion.newtons-laws.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 0.776,
+  "crop": [
+   0.235,
+   0.02,
+   0.5288,
+   0.9083
   ]
  },
  "setup.g1.2": {

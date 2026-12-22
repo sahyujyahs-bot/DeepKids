@@ -255,6 +255,22 @@
    0.94
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.1075,
+   0.015,
+   0.785,
+   0.885
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L4/setup.e1.0.webp",
   "drawn": true,
@@ -319,6 +335,17 @@
   "src": "media/img/sci.sky.sun-moon-stars.L4/spot.2.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.1188,
+   0.015,
+   0.7625,
+   0.9283
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L4/story.0.webp",

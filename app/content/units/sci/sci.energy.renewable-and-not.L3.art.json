@@ -337,6 +337,22 @@
    0.9309
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.21,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.975
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.a3.1.webp",
   "drawn": true,
@@ -421,6 +437,11 @@
    0.9038,
    0.95
   ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.energy.renewable-and-not.L3/spot.2.webp",

@@ -530,6 +530,17 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.1": {
+  "src": "media/img/sci.forces.simple-machines.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.105,
+   0.015,
+   0.785,
+   0.8733
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.forces.simple-machines.L4/spot.3.webp",
   "drawn": true,

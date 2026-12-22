@@ -299,6 +299,22 @@
    0.8183
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.the-very-small.inside-the-atom.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 0.991,
+  "crop": [
+   0.145,
+   0.0183,
+   0.71,
+   0.955
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.the-very-small.inside-the-atom.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.the-very-small.inside-the-atom.L4/setup.ch1.2.webp",
   "drawn": true,

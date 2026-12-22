@@ -315,8 +315,35 @@
    0.9267
   ]
  },
+ "setup.g1.0": {
+  "src": "media/img/sci.planet-earth.landforms.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 0.692,
+  "crop": [
+   0.2662,
+   0.0133,
+   0.4662,
+   0.8983
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.planet-earth.landforms.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0825,
+   0.0767,
+   0.835,
+   0.88
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.planet-earth.landforms.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.planet-earth.landforms.L5/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },

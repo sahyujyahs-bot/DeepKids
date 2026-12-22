@@ -517,6 +517,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.energy.heat-moves.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.energy.heat-moves.L4/spot.1.webp",
   "drawn": true,
@@ -527,6 +532,21 @@
    0.6688,
    0.9433
   ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.heat-moves.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.energy.heat-moves.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.7": {
+  "src": "media/img/sci.energy.heat-moves.L4/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.energy.heat-moves.L4/story.0.webp",

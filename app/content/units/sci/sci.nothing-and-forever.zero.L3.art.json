@@ -475,6 +475,28 @@
    0.7438
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.nothing-and-forever.zero.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.0575,
+   0.1267,
+   0.88,
+   0.8133
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.nothing-and-forever.zero.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.083,
+  "crop": [
+   0.025,
+   0.0417,
+   0.7788,
+   0.9583
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.nothing-and-forever.zero.L3/spot.2.webp",
   "drawn": true,
@@ -495,6 +517,17 @@
    0.0133,
    0.735,
    0.815
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.nothing-and-forever.zero.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.201,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8875,
+   0.985
   ]
  },
  "story.0": {

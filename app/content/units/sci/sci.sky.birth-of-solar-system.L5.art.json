@@ -286,6 +286,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.052,
+  "crop": [
+   0.1188,
+   0.015,
+   0.7775,
+   0.985
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L5/setup.e1.0.webp",
   "drawn": true,
@@ -336,6 +352,17 @@
    0.0433,
    0.96,
    0.93
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.943,
+  "crop": [
+   0.0325,
+   0.22,
+   0.935,
+   0.6417
   ]
  },
  "spot.0": {

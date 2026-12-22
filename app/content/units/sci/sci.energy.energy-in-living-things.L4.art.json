@@ -351,6 +351,11 @@
    0.75
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.energy.energy-in-living-things.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.energy.energy-in-living-things.L4/story.0.webp",
   "drawn": true,

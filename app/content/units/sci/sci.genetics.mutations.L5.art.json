@@ -281,6 +281,39 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.039,
+  "crop": [
+   0.1325,
+   0.0183,
+   0.735,
+   0.9433
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 0.975,
+  "crop": [
+   0.095,
+   0.0133,
+   0.6738,
+   0.9217
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.057,
+  "crop": [
+   0.0325,
+   0.02,
+   0.7662,
+   0.9667
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.genetics.mutations.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -301,6 +334,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.genetics.mutations.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.1262,
+   0.0217,
+   0.7488,
+   0.94
+  ]
+ },
  "setup.p1.2": {
   "src": "media/img/sci.genetics.mutations.L5/setup.p1.2.webp",
   "drawn": true,
@@ -311,6 +355,11 @@
    0.8862,
    0.895
   ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.genetics.mutations.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.genetics.mutations.L5/story.0.webp",

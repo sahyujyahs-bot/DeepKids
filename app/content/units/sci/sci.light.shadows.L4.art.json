@@ -244,6 +244,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.light.shadows.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.0": {
   "src": "media/img/sci.light.shadows.L4/setup.a3.0.webp",
   "drawn": true,
@@ -253,6 +258,17 @@
   "src": "media/img/sci.light.shadows.L4/setup.a3.1.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.light.shadows.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.136,
+  "crop": [
+   0.1325,
+   0.015,
+   0.8062,
+   0.9467
+  ]
  },
  "setup.e1.0": {
   "src": "media/img/sci.light.shadows.L4/setup.e1.0.webp",
@@ -305,6 +321,17 @@
    0.0133,
    1.0,
    0.8817
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.shadows.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.035,
+   0.0533,
+   0.93,
+   0.9167
   ]
  },
  "story.0": {

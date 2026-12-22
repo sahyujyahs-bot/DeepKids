@@ -359,6 +359,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.5": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.6": {
   "src": "media/img/sci.energy.sources-and-saving.L5/spot.6.webp",
   "drawn": true,

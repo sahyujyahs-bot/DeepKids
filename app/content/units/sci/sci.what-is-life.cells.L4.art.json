@@ -454,6 +454,28 @@
    0.6596
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.what-is-life.cells.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.039,
+  "crop": [
+   0.1312,
+   0.015,
+   0.7375,
+   0.9467
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.what-is-life.cells.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.0688,
+   0.0183,
+   0.8638,
+   0.9683
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.what-is-life.cells.L4/spot.3.webp",
   "drawn": true,

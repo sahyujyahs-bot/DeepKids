@@ -388,6 +388,11 @@
    0.8188
   ]
  },
+ "setup.c1.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.c1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.c2.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.c2.0.webp",
   "drawn": true,
@@ -646,6 +651,17 @@
    0.1375,
    0.8538,
    0.6712
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 2.128,
+  "crop": [
+   0.0,
+   0.3733,
+   1.0,
+   0.6267
   ]
  },
  "story.0": {

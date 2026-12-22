@@ -383,6 +383,11 @@
    0.885
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/spot.1.webp",
   "drawn": true,
@@ -398,6 +403,17 @@
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/spot.2.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.9783
+  ]
  },
  "story.0": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/story.0.webp",

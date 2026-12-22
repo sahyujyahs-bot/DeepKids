@@ -498,6 +498,28 @@
    0.7
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.606,
+  "crop": [
+   0.0,
+   0.17,
+   1.0,
+   0.83
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.1533,
+   1.0,
+   0.8467
+  ]
+ },
  "spot.6": {
   "src": "media/img/sci.what-is-life.signs-of-life.L3/spot.6.webp",
   "drawn": true,

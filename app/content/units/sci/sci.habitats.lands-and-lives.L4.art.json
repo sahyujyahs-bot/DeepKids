@@ -314,6 +314,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0188,
+   0.0133,
+   0.9488,
+   0.9433
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.habitats.lands-and-lives.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.habitats.lands-and-lives.L4/spot.2.webp",
   "drawn": true,

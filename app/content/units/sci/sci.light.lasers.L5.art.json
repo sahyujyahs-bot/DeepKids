@@ -281,6 +281,33 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.light.lasers.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 0.879,
+  "crop": [
+   0.1825,
+   0.015,
+   0.6362,
+   0.965
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.light.lasers.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.light.lasers.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.144,
+  "crop": [
+   0.1575,
+   0.1433,
+   0.735,
+   0.8567
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.light.lasers.L5/setup.a3.0.webp",
   "drawn": true,

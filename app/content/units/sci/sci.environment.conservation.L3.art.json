@@ -235,6 +235,22 @@
   "drawn": true,
   "ar": 1.501
  },
+ "setup.a5.0": {
+  "src": "media/img/sci.environment.conservation.L3/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 1.504,
+  "crop": [
+   0.0,
+   0.1133,
+   1.0,
+   0.8867
+  ]
+ },
+ "setup.a5.2": {
+  "src": "media/img/sci.environment.conservation.L3/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.c1.0": {
   "src": "media/img/sci.environment.conservation.L3/setup.c1.0.webp",
   "drawn": true,

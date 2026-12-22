@@ -453,6 +453,22 @@
   "drawn": true,
   "ar": 1.501
  },
+ "spot.0": {
+  "src": "media/img/sci.food.nutrients.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.9567
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.food.nutrients.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.food.nutrients.L3/spot.2.webp",
   "drawn": true,
@@ -468,6 +484,17 @@
   "src": "media/img/sci.food.nutrients.L3/spot.4.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.food.nutrients.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.1062,
+   0.075,
+   0.7875,
+   0.8333
+  ]
  },
  "story.0": {
   "src": "media/img/sci.food.nutrients.L3/story.0.webp",

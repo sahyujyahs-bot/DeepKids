@@ -311,6 +311,28 @@
    0.7917
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.forces.how-toys-work.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.9133
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.forces.how-toys-work.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.433,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.8233
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.forces.how-toys-work.L4/spot.0.webp",
   "drawn": true,
@@ -321,6 +343,11 @@
    1.0,
    0.7433
   ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.forces.how-toys-work.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.forces.how-toys-work.L4/spot.3.webp",

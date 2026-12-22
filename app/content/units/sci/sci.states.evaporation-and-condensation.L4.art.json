@@ -468,6 +468,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L4/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.p1.0": {
   "src": "media/img/sci.states.evaporation-and-condensation.L4/setup.p1.0.webp",
   "drawn": true,
@@ -499,6 +504,38 @@
    0.8875,
    0.8388
   ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.258,
+  "crop": [
+   0.0575,
+   0.0183,
+   0.885,
+   0.9383
+  ]
+ },
+ "spot.7": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L4/spot.7.webp",
+  "drawn": true,
+  "ar": 0.679,
+  "crop": [
+   0.2537,
+   0.015,
+   0.4862,
+   0.955
+  ]
+ },
+ "spot.8": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L4/spot.8.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.states.evaporation-and-condensation.L4/story.0.webp",

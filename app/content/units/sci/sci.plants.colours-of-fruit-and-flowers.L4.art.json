@@ -341,6 +341,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.1": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.a3.1.webp",
   "drawn": true,
@@ -372,6 +377,17 @@
    0.0133,
    0.66,
    0.9117
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.357,
+  "crop": [
+   0.0312,
+   0.015,
+   0.9125,
+   0.8967
   ]
  },
  "setup.ch1.1": {
@@ -441,6 +457,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.p1.1": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/setup.p1.1.webp",
   "drawn": true,
@@ -481,6 +502,11 @@
  },
  "spot.0": {
   "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.1": {
+  "src": "media/img/sci.plants.colours-of-fruit-and-flowers.L4/spot.1.webp",
   "drawn": true,
   "ar": 1.333
  },

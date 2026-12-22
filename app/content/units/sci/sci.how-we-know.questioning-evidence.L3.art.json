@@ -370,6 +370,17 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.1": {
+  "src": "media/img/sci.how-we-know.questioning-evidence.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 0.918,
+  "crop": [
+   0.17,
+   0.015,
+   0.6262,
+   0.91
+  ]
+ },
  "spot.4": {
   "src": "media/img/sci.how-we-know.questioning-evidence.L3/spot.4.webp",
   "drawn": true,

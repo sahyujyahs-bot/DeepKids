@@ -306,6 +306,17 @@
    0.88
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.story-of-universe.fate-of-universe.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.1075,
+   0.015,
+   0.81,
+   0.98
+  ]
+ },
  "setup.c1.1": {
   "src": "media/img/sci.story-of-universe.fate-of-universe.L5/setup.c1.1.webp",
   "drawn": true,

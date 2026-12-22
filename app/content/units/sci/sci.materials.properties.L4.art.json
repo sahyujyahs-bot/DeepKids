@@ -642,6 +642,22 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.2": {
+  "src": "media/img/sci.materials.properties.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.materials.properties.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
+ },
  "spot.8": {
   "src": "media/img/sci.materials.properties.L4/spot.8.webp",
   "drawn": true,

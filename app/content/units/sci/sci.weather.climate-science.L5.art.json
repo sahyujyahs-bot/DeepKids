@@ -261,6 +261,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.weather.climate-science.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.91
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.climate-science.L5/setup.e1.0.webp",
   "drawn": true,
@@ -325,6 +336,28 @@
    0.0333,
    0.735,
    0.9283
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.weather.climate-science.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0825,
+   0.0933,
+   0.835,
+   0.88
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.weather.climate-science.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.229,
+  "crop": [
+   0.12,
+   0.1267,
+   0.785,
+   0.8517
   ]
  },
  "spot.4": {

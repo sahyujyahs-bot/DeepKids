@@ -333,6 +333,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.c2.2": {
+  "src": "media/img/sci.weather.weather.L3/setup.c2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.weather.L3/setup.e1.0.webp",
   "drawn": true,
@@ -443,6 +448,22 @@
    0.9388,
    0.85
   ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.weather.weather.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.75,
+   0.96
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.weather.weather.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.weather.weather.L3/spot.5.webp",

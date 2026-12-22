@@ -147,6 +147,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.motion.speed.L2/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.673,
+  "crop": [
+   0.02,
+   0.0133,
+   0.96,
+   0.765
+  ]
+ },
  "setup.a2.0": {
   "src": "media/img/sci.motion.speed.L2/setup.a2.0.webp",
   "drawn": true,

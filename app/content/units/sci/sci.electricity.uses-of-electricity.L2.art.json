@@ -236,6 +236,11 @@
    0.9325
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.electricity.uses-of-electricity.L2/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.electricity.uses-of-electricity.L2/spot.1.webp",
   "drawn": true,

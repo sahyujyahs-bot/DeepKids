@@ -250,6 +250,17 @@
   "drawn": true,
   "ar": 1.429
  },
+ "setup.old1.1": {
+  "src": "media/img/sci.environment.caring.L2/setup.old1.1.webp",
+  "drawn": true,
+  "ar": 1.131,
+  "crop": [
+   0.0925,
+   0.0133,
+   0.81,
+   0.955
+  ]
+ },
  "setup.p1.0": {
   "src": "media/img/sci.environment.caring.L2/setup.p1.0.webp",
   "drawn": true,

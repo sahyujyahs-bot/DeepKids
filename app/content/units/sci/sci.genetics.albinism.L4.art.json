@@ -290,6 +290,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a4.0": {
+  "src": "media/img/sci.genetics.albinism.L4/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.93,
+  "crop": [
+   0.0362,
+   0.2333,
+   0.9238,
+   0.6383
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.genetics.albinism.L4/setup.e1.0.webp",
   "drawn": true,
@@ -343,6 +354,16 @@
  },
  "setup.e3.2": {
   "src": "media/img/sci.genetics.albinism.L4/setup.e3.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.genetics.albinism.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.genetics.albinism.L4/spot.4.webp",
   "drawn": true,
   "ar": 1.333
  },

@@ -428,6 +428,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g2.1": {
+  "src": "media/img/sci.microorganisms.germs.L3/setup.g2.1.webp",
+  "drawn": true,
+  "ar": 0.982,
+  "crop": [
+   0.1538,
+   0.0217,
+   0.6925,
+   0.94
+  ]
+ },
  "setup.p1.0": {
   "src": "media/img/sci.microorganisms.germs.L3/setup.p1.0.webp",
   "drawn": true,
@@ -443,6 +454,11 @@
   "src": "media/img/sci.microorganisms.germs.L3/setup.p1.1.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "spot.1": {
+  "src": "media/img/sci.microorganisms.germs.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.3": {
   "src": "media/img/sci.microorganisms.germs.L3/spot.3.webp",

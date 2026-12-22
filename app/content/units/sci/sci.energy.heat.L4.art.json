@@ -416,6 +416,17 @@
    0.8088
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.energy.heat.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.166,
+  "crop": [
+   0.0912,
+   0.0217,
+   0.8512,
+   0.9733
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.energy.heat.L4/spot.1.webp",
   "credit": "nevil zaveri, CC BY 2.0, via Flickr",
@@ -425,6 +436,11 @@
   "src": "media/img/sci.energy.heat.L4/spot.2.webp",
   "credit": "Juhana Leinonen, CC BY 2.0, via Flickr",
   "ar": 1.495
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.heat.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.energy.heat.L4/spot.5.webp",

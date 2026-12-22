@@ -339,6 +339,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.story-of-universe.galaxies-and-big-bang.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 0.895,
+  "crop": [
+   0.1688,
+   0.0133,
+   0.6625,
+   0.9867
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.story-of-universe.galaxies-and-big-bang.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.14,
+  "crop": [
+   0.1188,
+   0.1083,
+   0.7625,
+   0.8917
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.story-of-universe.galaxies-and-big-bang.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

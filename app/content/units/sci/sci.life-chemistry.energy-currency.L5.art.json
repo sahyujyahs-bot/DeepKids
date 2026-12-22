@@ -270,6 +270,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.life-chemistry.energy-currency.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.466,
+  "crop": [
+   0.02,
+   0.0133,
+   0.96,
+   0.8733
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.life-chemistry.energy-currency.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

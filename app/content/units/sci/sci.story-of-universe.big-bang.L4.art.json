@@ -276,6 +276,17 @@
    0.9258
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.1688,
+   0.015,
+   0.7775,
+   0.88
+  ]
+ },
  "setup.ch1.1": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/setup.ch1.1.webp",
   "drawn": true,
@@ -341,6 +352,17 @@
    0.8967
   ]
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.686,
+  "crop": [
+   0.0575,
+   0.0217,
+   0.885,
+   0.7
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/spot.1.webp",
   "drawn": true,
@@ -355,6 +377,17 @@
    0.015,
    0.9288,
    0.8733
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.1188,
+   0.0183,
+   0.875,
+   0.9367
   ]
  },
  "spot.5": {

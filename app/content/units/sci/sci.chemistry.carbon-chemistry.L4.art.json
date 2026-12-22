@@ -465,6 +465,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.3": {
+  "src": "media/img/sci.chemistry.carbon-chemistry.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.165,
+  "crop": [
+   0.0775,
+   0.0183,
+   0.8462,
+   0.9683
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.chemistry.carbon-chemistry.L4/spot.5.webp",
   "drawn": true,

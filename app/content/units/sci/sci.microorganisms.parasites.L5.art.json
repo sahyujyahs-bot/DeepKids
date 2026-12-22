@@ -246,6 +246,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.microorganisms.parasites.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.0562,
+   0.0933,
+   0.8875,
+   0.8017
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.microorganisms.parasites.L5/setup.a2.2.webp",
   "drawn": true,

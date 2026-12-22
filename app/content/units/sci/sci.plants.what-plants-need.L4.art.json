@@ -338,6 +338,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a6.2": {
+  "src": "media/img/sci.plants.what-plants-need.L4/setup.a6.2.webp",
+  "drawn": true,
+  "ar": 1.518,
+  "crop": [
+   0.0,
+   0.1217,
+   1.0,
+   0.8783
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.plants.what-plants-need.L4/setup.c1.0.webp",
   "drawn": true,

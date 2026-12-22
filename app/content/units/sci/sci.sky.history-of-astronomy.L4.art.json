@@ -238,6 +238,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.sky.history-of-astronomy.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 0.599,
+  "crop": [
+   0.295,
+   0.0433,
+   0.41,
+   0.9133
+  ]
+ },
  "setup.a4.1": {
   "src": "media/img/sci.sky.history-of-astronomy.L4/setup.a4.1.webp",
   "drawn": true,
@@ -411,6 +422,11 @@
    0.8888,
    0.98
   ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.sky.history-of-astronomy.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.6": {
   "src": "media/img/sci.sky.history-of-astronomy.L4/spot.6.webp",

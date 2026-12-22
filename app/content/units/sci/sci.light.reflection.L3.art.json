@@ -358,6 +358,17 @@
   "drawn": true,
   "ar": 1.429
  },
+ "setup.a7.1": {
+  "src": "media/img/sci.light.reflection.L3/setup.a7.1.webp",
+  "drawn": true,
+  "ar": 1.162,
+  "crop": [
+   0.0825,
+   0.02,
+   0.835,
+   0.9583
+  ]
+ },
  "setup.a8.0": {
   "src": "media/img/sci.light.reflection.L3/setup.a8.0.webp",
   "drawn": true,
@@ -563,6 +574,33 @@
    1.0,
    0.79
   ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.light.reflection.L3/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 0.834,
+  "crop": [
+   0.195,
+   0.02,
+   0.61,
+   0.975
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.light.reflection.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.12,
+   0.0183,
+   0.76,
+   0.9767
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.light.reflection.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.7": {
   "src": "media/img/sci.light.reflection.L3/spot.7.webp",

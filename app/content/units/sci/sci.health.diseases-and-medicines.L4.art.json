@@ -258,6 +258,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.health.diseases-and-medicines.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.784,
+  "crop": [
+   0.045,
+   0.015,
+   0.91,
+   0.68
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.health.diseases-and-medicines.L4/setup.a3.1.webp",
   "drawn": true,
@@ -267,6 +278,17 @@
    0.0217,
    0.925,
    0.6833
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.health.diseases-and-medicines.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0325,
+   0.0183,
+   0.9488,
+   0.9433
   ]
  },
  "setup.ch1.1": {

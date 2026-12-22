@@ -317,6 +317,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a5.0": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 0.825,
+  "crop": [
+   0.3525,
+   0.0183,
+   0.5525,
+   0.8933
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.662,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.71
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.laws-of-energy.L5/setup.e1.0.webp",
   "drawn": true,
@@ -387,6 +409,11 @@
    0.86,
    0.925
   ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.laws-of-energy.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.energy.laws-of-energy.L5/spot.4.webp",

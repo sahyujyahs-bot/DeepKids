@@ -278,6 +278,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a4.0": {
+  "src": "media/img/sci.energy.using-the-sun.L3/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.399,
+  "crop": [
+   0.1,
+   0.0067,
+   0.8938,
+   0.8517
+  ]
+ },
  "setup.a4.1": {
   "src": "media/img/sci.energy.using-the-sun.L3/setup.a4.1.webp",
   "drawn": true,
@@ -299,6 +310,16 @@
    0.9462,
    0.895
   ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.energy.using-the-sun.L3/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch2.1": {
+  "src": "media/img/sci.energy.using-the-sun.L3/setup.ch2.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.ch2.2": {
   "src": "media/img/sci.energy.using-the-sun.L3/setup.ch2.2.webp",
@@ -382,6 +403,11 @@
  },
  "setup.p1.3": {
   "src": "media/img/sci.energy.using-the-sun.L3/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.energy.using-the-sun.L3/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },

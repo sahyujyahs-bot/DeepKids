@@ -417,6 +417,38 @@
    0.9883
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.energy.energy-around-us.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.energy-around-us.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.082,
+  "crop": [
+   0.0412,
+   0.0133,
+   0.7388,
+   0.91
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.energy.energy-around-us.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.energy.energy-around-us.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.079,
+  "crop": [
+   0.1075,
+   0.0183,
+   0.785,
+   0.97
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.energy.energy-around-us.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
