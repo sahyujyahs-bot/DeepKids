@@ -133,18 +133,7 @@ function doneItems() {
       seen.add(t + "|" + u.k);
       out.push({ ty: "les", u, title: t, date: l.date, open: `data-act="chapter" data-k="${u.k}"` });
     });
-  Object.entries(rsSt().read).forEach(([id, d]) => {
-    const p = rsBy(id);
-    if (p)
-      out.push({
-        ty: "paper",
-        title: p.title,
-        sub: p.source.name,
-        pic: p.cover?.src,
-        date: d,
-        open: `data-act="paper" data-p="${esc(p.id)}"`,
-      });
-  });
+  out.push(...exploreDone());
   lifeSt().forEach((m) =>
     out.push({
       ty: "life",
@@ -157,8 +146,146 @@ function doneItems() {
   );
   return out.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 }
-// the kinds in History: the kinds of work, plus research papers and things done outside lessons
-const DONE_TYPES = { ...WORK_TYPES, paper: ["Research papers", "📄"], life: ["Things they did", "🧺"] };
+/* Everything done in the app apart from lessons and units: things made, lenses, journeys, trivia, why questions, games, books,
+   papers and websites. The one list of them: History, Tracking and the transcript all read it, so a new kind of activity is
+   added here and shows in all three. Each is { ty, sub2 (its name), title (what it was part of), date, u, open }. */
+function exploreDone() {
+  const out = [],
+    unitOf = (id) => (id && unitBy("unit|" + id)) || null;
+  Object.entries(triedSt().done).forEach(([key, date]) => {
+    const [kind, id] = [key.slice(0, key.indexOf(":")), key.slice(key.indexOf(":") + 1)];
+    if (kind === "make") {
+      const B = strmItems().find((x) => x.id === id);
+      if (B)
+        out.push({
+          ty: "make",
+          sub2: B.name,
+          title: strmOf(B).name,
+          date,
+          u: unitOf(strmUnits(B)[0]),
+          open: `data-act="strmopen" data-id="${esc(id)}"`,
+        });
+    } else if (kind === "lens") {
+      const L = lensAll().find((x) => id.startsWith(x.k + ":")),
+        m = L?.moments.find((x) => lensKey(L, x) === key);
+      if (m)
+        out.push({
+          ty: "lens",
+          sub2: m.t,
+          title: "Learn through " + L.name.toLowerCase(),
+          date,
+          u: unitOf(lensUnit(m)),
+          open: `data-act="lens" data-k="${esc(L.k)}" data-m="${L.moments.indexOf(m)}"`,
+        });
+    } else if (kind === "why") {
+      const x = whyBy(id);
+      if (x)
+        out.push({
+          ty: "why",
+          sub2: x.q,
+          title: WHYCARD.name,
+          date,
+          u: unitOf(x.u),
+          open: `data-act="why" data-n="${x.n}"`,
+        });
+    } else if (kind === "game") {
+      const [uid, gid] = id.split("|"),
+        g = DATA.units?.[uid]?.games?.find((x) => x.id === gid);
+      if (g)
+        out.push({
+          ty: "game",
+          sub2: g.t,
+          title: DATA.units[uid].title,
+          date,
+          u: unitOf(uid),
+          open: `data-act="fxopen" data-u="${esc(uid)}" data-part="flow.${esc(gid)}"`,
+        });
+    }
+  });
+  Object.entries(shelfSt()).forEach(([id, st]) => {
+    const b = st === "read" && (DATA.books || []).find((x) => x.id === id);
+    if (b)
+      out.push({
+        ty: "book",
+        sub2: b.title,
+        title: b.author,
+        date: triedSt().done["book:" + id] || "",
+        u: null,
+        open: `data-act="shelfgo"`,
+      });
+  });
+  (triedSt().rounds || []).forEach((r) => {
+    const P = trivPack(r.k);
+    if (P)
+      out.push({
+        ty: "triv",
+        sub2: P.name,
+        title: `Level ${r.lv}: ${r.r} of ${r.n} right`,
+        date: r.d,
+        u: null,
+        open: `data-act="trivgo" data-k="${esc(r.k)}" data-l="${r.lv}"`,
+      });
+  });
+  (DATA.journeys || []).forEach((J) =>
+    Object.entries(S.jny?.[J.id]?.done || {}).forEach(([sid, date]) => {
+      const i = J.sessions.findIndex((x) => x.id === sid);
+      if (i >= 0)
+        out.push({
+          ty: "jny",
+          sub2: J.sessions[i].title,
+          title: `${J.name}: session ${i + 1} of ${J.sessions.length}`,
+          date,
+          u: null,
+          open: `data-act="jnygo" data-k="${esc(J.id)}" data-s="${esc(sid)}"`,
+        });
+    }),
+  );
+  Object.entries(rsSt().read).forEach(([id, date]) => {
+    const p = rsBy(id);
+    if (p)
+      out.push({
+        ty: "paper",
+        sub2: p.title,
+        title: p.source.name,
+        pic: p.cover?.src,
+        date,
+        u: null,
+        open: `data-act="paper" data-p="${esc(p.id)}"`,
+      });
+  });
+  Object.entries(wbSt().seen).forEach(([id, date]) => {
+    const p = wbAll().find((x) => x.id === id);
+    if (p)
+      out.push({
+        ty: "web",
+        sub2: p.title,
+        title: p.site,
+        date,
+        u: null,
+        open: `data-act="webgo" data-w="${esc(p.id)}"`,
+      });
+  });
+  return out.sort((a, b) => (a.date < b.date ? -1 : 1));
+}
+const EXPLORE_TYPES = {
+  make: ["Things made", "✋"],
+  lens: ["Things noticed", "🔎"],
+  jny: ["Journeys", "🧭"],
+  why: ["Why questions", "❔"],
+  triv: ["Trivia rounds", "🎲"],
+  game: ["Games", "🎯"],
+  book: ["Books read", "📖"],
+  paper: ["Research papers", "📄"],
+  web: ["Websites", "🌐"],
+};
+const exploreTranscript = () => {
+  const L = exploreDone();
+  return L.length
+    ? `<h2>Explored beyond lessons</h2><table><tr><th>Date</th><th>What</th><th>Kind</th><th>Part of</th></tr>${L.map((x) => `<tr><td>${x.date ? esc(fmt(x.date)) : ""}</td><td>${esc(x.sub2)}</td><td>${EXPLORE_TYPES[x.ty][0]}</td><td>${esc(x.title)}</td></tr>`).join("")}</table>`
+    : "";
+};
+// the kinds in History: the kinds of work, what was explored, and things done outside the app
+const DONE_TYPES = { ...WORK_TYPES, ...EXPLORE_TYPES, life: ["Things they did", "🧺"] };
 // everything finished, newest first, grouped by day: each row shows the lesson's picture, the lesson, and the part done
 function doneHistory() {
   const ty = DONE_TYPES[ui.hty] ? ui.hty : "all",
@@ -1086,6 +1213,7 @@ function trackData() {
       e = evFind(k.slice(j + 1));
     day(k.slice(0, j)).did.push({ t: "ev", title: e?.title || "Class", r });
   });
+  exploreDone().forEach((x) => x.date && day(x.date).did.push({ t: "explore", x }));
   (S.exps || []).forEach((e) => (e.checks || []).forEach((d) => day(d).did.push({ t: "check", title: e.title })));
   lifeSt().forEach((m) => {
     day(m.date).l += +m.mins || 0;
@@ -1104,6 +1232,7 @@ const DID_LINE = {
   proj: (x, ch) => `<li>Finished: ${esc(x.title)} <span class="xs muted">${ch}</span></li>`,
   start: (x, ch) => `<li>Started: ${esc(x.title)} <span class="xs muted">${ch}</span></li>`,
   ev: (x) => evLogLine(x),
+  explore: ({ x }) => `<li>${EXPLORE_TYPES[x.ty][1]} ${esc(x.sub2)} <span class="xs muted">${esc(x.title)}</span></li>`,
   check: (x) => `<li>Checked on: ${esc(x.title)}</li>`,
   life: (x) =>
     `<li>${LIFEK[x.m.kind][0]} ${esc(x.title)}${x.m.mins ? ` <span class="xs muted">${hmin(x.m.mins)}</span>` : ""}</li>`,
@@ -1537,7 +1666,7 @@ function transcriptDoc() {
     )
     .join("")}</table>
   ${I.note ? `<h2>Note from the parent</h2><p>${esc(I.note).replace(/\n/g, "<br>")}</p>` : ""}
-  ${lifeTranscript()}${quizTranscript()}${testTranscript()}<h2>How scores are worked out</h2><p class="sm">${SCORE_NOTE}</p><p class="sm">Study time is measured while lessons are open in the app; days without timing use the planned lesson length and are included in totals.</p>
+  ${lifeTranscript()}${exploreTranscript()}${quizTranscript()}${testTranscript()}<h2>How scores are worked out</h2><p class="sm">${SCORE_NOTE}</p><p class="sm">Study time is measured while lessons are open in the app; days without timing use the planned lesson length and are included in totals.</p>
   <h2>Declaration</h2><p class="sm">I confirm that this record reflects my child's home learning.</p><div class="sig"><div>Parent / guardian signature</div><div>Date</div></div></body></html>`;
 }
 async function saveDoc(html, name) {

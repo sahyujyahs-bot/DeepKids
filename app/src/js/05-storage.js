@@ -5,6 +5,7 @@ let ACC = null,
   unsub = null;
 const LSK_GUEST = "dk-state-guest";
 const LSK = () => "dk-state-" + (ACC || "guest");
+const LSK_BASE = () => "dk-base-" + ACC; // the copy this device and the account last agreed on (05-join.js)
 const lsGet = (k) => {
     try {
       return localStorage.getItem(k);
@@ -12,10 +13,14 @@ const lsGet = (k) => {
       return null;
     }
   },
+  // false when the phone has no room left
   lsSet = (k, v) => {
     try {
       localStorage.setItem(k, v);
-    } catch (e) {}
+      return true;
+    } catch (e) {
+      return false;
+    }
   },
   lsDel = (k) => {
     try {
@@ -67,6 +72,7 @@ async function openAccount(acct, name) {
     unsub = null;
   }
   store = null;
+  seenAt = "";
   let local = null;
   try {
     const ls = lsGet(LSK());
@@ -117,35 +123,26 @@ async function openAccount(acct, name) {
       // into it. An account that already has its own family never takes another log-in's family, whatever the session says
       const hasOwn = [local, remote, legacy].some((x) => x?.setup),
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
-      let cands = [local, remote, legacy]
-        .filter((x) => x && x.setup !== undefined)
-        .sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
-      if (older.length)
-        cands = [...older, ...cands.filter((x) => x.setup)].sort(
-          (a, b) => JSON.stringify(b).length - JSON.stringify(a).length,
-        );
-      if (cands.length) {
-        let m = cands[0];
-        cands.slice(1).forEach((c) => (m = mergeIn(m, c)));
+      let m = joinFamily(baseGet(), local, remote?.setup !== undefined ? remote : null);
+      if (remote) baseKeep(JSON.stringify(remote)); // joined now: joining it again must change nothing
+      const more = [legacy, ...older]
+        .filter((x) => x?.setup)
+        .sort((a, b) => JSON.stringify(b).length - JSON.stringify(a).length);
+      if (older.length && more.length) m = joinFamily(null, more.shift(), m);
+      more.forEach((x) => (m = joinFamily(null, m, { ...x, updatedAt: 0 }))); // the fullest family's own answers win
+      if (m) {
         S = { ...fresh(), ...m };
         ob = null;
       }
       if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
       S.acct = acct;
       S.updatedAt = older.length ? Date.now() : Math.max(S.updatedAt || 0, 1);
-      await store.set(JSON.parse(JSON.stringify(S)));
+      await writeNow(remote);
       await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
-      lsSet(LSK(), JSON.stringify(S));
-      syncMode = "account";
-      lastSaved = Date.now();
       unsub = store.onSnapshot(
         (s) => {
           const r = s.exists ? s.data() : null;
-          if (r && r.setup !== undefined && (r.updatedAt || 0) > (S.updatedAt || 0)) {
-            S = { ...fresh(), ...r };
-            lsSet(LSK(), JSON.stringify(S));
-            render();
-          }
+          if (r && takeIn(r)) save(); // this device had something of its own: the account gets it too
         },
         () => {},
       );
@@ -158,7 +155,7 @@ async function openAccount(acct, name) {
   } else {
     if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
     S.acct = acct;
-    lsSet(LSK(), JSON.stringify(S));
+    keepHere();
   }
   const k = JSON.parse(lsGet("dk-known") || "[]").filter((x) => x.acct !== acct);
   k.unshift({ acct, name: S.parent?.name || name || "", child: S.child || "" });
@@ -175,59 +172,6 @@ async function olderFamilies(acct) {
   } catch (e) {
     return [];
   }
-}
-// two copies of a list of records with ids (work photos, moments): every record, the newer copy's fields winning
-function mergeById(a, b) {
-  if (!Array.isArray(a) && !Array.isArray(b)) return a;
-  const m = new Map();
-  [...(Array.isArray(b) ? b : []), ...(Array.isArray(a) ? a : [])].forEach(
-    (w) => w && w.id && m.set(w.id, { ...(m.get(w.id) || {}), ...w }),
-  );
-  return [...m.values()];
-}
-function mergeIn(a, b) {
-  const key = (l) => l.date + "|" + l.key + "|" + l.kind,
-    seen = new Set((a.log || []).map(key));
-  const log = [...(a.log || []), ...(b.log || []).filter((l) => !seen.has(key(l)))]
-    .sort((x, y) => (x.date < y.date ? 1 : x.date > y.date ? -1 : 0))
-    .slice(0, 3000);
-  const progress = { ...(b.progress || {}), ...(a.progress || {}) };
-  Object.entries(b.progress || {}).forEach(([k, q]) => {
-    const p = (a.progress || {})[k];
-    if (p && (q.sessions || 0) > (p.sessions || 0))
-      progress[k] = { ...p, sessions: q.sessions, status: rank[q.status] > rank[p.status] ? q.status : p.status };
-  });
-  const keep = (o) => Object.fromEntries(Object.entries(o || {}).filter(([, v]) => v !== "" && v != null));
-  return {
-    ...a,
-    log,
-    progress,
-    steps: { ...(b.steps || {}), ...(a.steps || {}) },
-    prep: { ...(b.prep || {}), ...(a.prep || {}) },
-    tasks: { ...(b.tasks || {}), ...(a.tasks || {}) },
-    ans: { ...(b.ans || {}), ...(a.ans || {}) },
-    games: { ...(b.games || {}), ...(a.games || {}) },
-    wk: { ...(b.wk || {}), ...(a.wk || {}) },
-    quiz: { ...(b.quiz || {}), ...(a.quiz || {}) },
-    work: mergeById(a.work, b.work),
-    moments: mergeById(a.moments, b.moments),
-    interests: mergeById(a.interests, b.interests),
-    mins: (() => {
-      const m = { ...(b.mins || {}) };
-      Object.entries(a.mins || {}).forEach(([k, v]) => {
-        m[k] = Math.max(v, m[k] || 0);
-      });
-      return m;
-    })(),
-    cal: (a.cal?.at || 0) >= (b.cal?.at || 0) ? a.cal : b.cal,
-    school: { ...(b.school || {}), ...(a.school || {}) },
-    evlog: { ...(b.evlog || {}), ...(a.evlog || {}) },
-    evoff: { ...(b.evoff || {}), ...(a.evoff || {}) },
-    snz: { ...(b.snz || {}), ...(a.snz || {}) },
-    rem: { ...(b.rem || {}), ...(a.rem || {}) },
-    parent: { ...keep(b.parent), ...keep(a.parent) },
-    tutor: mergeTutor(a.tutor, b.tutor),
-  };
 }
 // wipes this log-in's family (plan, progress, classes, notes), so the welcome slides, sign-in and set-up can be tried afresh
 async function deleteProfile() {
@@ -269,29 +213,80 @@ async function logout() {
   ob = null;
   render();
 }
-let lastSaved = 0;
-function writeNow() {
-  const body = JSON.parse(JSON.stringify(S));
-  const p = saving
-    .then(() => store.set(body))
-    .then(
-      () => {
-        syncMode = "account";
-        lastSaved = Date.now();
-        return true;
-      },
-      () => {
-        syncMode = "device";
-        return false;
-      },
-    );
+let lastSaved = 0,
+  seenAt = ""; // when the account's copy was last written by this device
+function baseGet() {
+  try {
+    return JSON.parse(lsGet(LSK_BASE()));
+  } catch (e) {
+    return null;
+  }
+}
+// the copy on this phone; a phone with no room left says so, once each time the app is open
+let roomTold = false;
+function keepHere() {
+  const body = JSON.stringify(S);
+  if (lsSet(LSK(), body)) return;
+  lsDel(LSK_BASE()); // the family itself comes before the copy it is compared with
+  if (lsSet(LSK(), body) || roomTold) return;
+  roomTold = true;
+  toast(
+    store
+      ? "This phone has no room left, so DeepKids is saving to your account only. Stay online, or free some space."
+      : "This phone has no room left, so new work can't be saved. Please free some space.",
+    9000,
+  );
+}
+const baseKeep = (json) => lsSet(LSK_BASE(), json) || lsDel(LSK_BASE()); // no room: better no base than an old one
+// the account's copy joins what is on this device; true when this device had something the account does not
+function takeIn(r) {
+  if (r.setup === undefined) return !sameData(r, S);
+  const m = joinFamily(baseGet(), S, r),
+    news = !sameData(m, S);
+  baseKeep(JSON.stringify(r));
+  if (news) {
+    S = { ...fresh(), ...m };
+    keepHere();
+    render();
+  }
+  return !sameData(m, r);
+}
+// Every save to the account goes through here, one at a time. It reads the account first, so another device's work is joined
+// in and never written over. `known` is the account's copy when it was read a moment ago
+function writeNow(known) {
+  const to = store,
+    p = saving
+      .then(async () => {
+        // nothing new in the account since this device last read or wrote it: no need to download the family again
+        const same = known === undefined && seenAt && to.stamp && (await to.stamp()) === seenAt,
+          snap = known === undefined && !same ? await to.get() : null,
+          r = snap ? (snap.exists ? snap.data() : null) : known;
+        if (store !== to) return;
+        if (r && !takeIn(r)) return;
+        const body = JSON.stringify(S);
+        const at = await to.set(JSON.parse(body));
+        if (store !== to) return;
+        seenAt = at || "";
+        baseKeep(body);
+      })
+      .then(
+        () => {
+          syncMode = "account";
+          lastSaved = Date.now();
+          return true;
+        },
+        () => {
+          syncMode = "device";
+          return false;
+        },
+      );
   saving = p.then(() => {});
   return p;
 }
 function save() {
   _unitIdx = null;
   if (!ACC) return;
-  lsSet(LSK(), JSON.stringify(S));
+  keepHere();
   if (!store) return;
   clearTimeout(saveTimer);
   saveTimer = setTimeout(writeNow, 600);
@@ -299,7 +294,7 @@ function save() {
 async function saveNow() {
   _unitIdx = null;
   if (!ACC) return false;
-  lsSet(LSK(), JSON.stringify(S));
+  keepHere();
   if (!store) return false;
   clearTimeout(saveTimer);
   return writeNow();

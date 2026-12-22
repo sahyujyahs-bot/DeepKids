@@ -979,8 +979,9 @@ const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
 const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
 // the level whose cards are showing: the one tapped, or else the child's own
-/* What the child has made (a thing from a stream), tried (a lens moment) or played right through (a trivia pack at a
-   level), and what they said is not for them. The keys are "make:<id>", "lens:<lens>:<unit>" and "triv:<pack>". Nobody
+/* What the child has made (a thing from a stream), tried (a lens moment), looked into (a why question), read (a book) or
+   played (a unit's game), each with its day; the trivia rounds played; and what they said is not for them. The keys are
+   "make:<id>", "lens:<lens>:<unit>", "why:<n>", "book:<id>", "game:<unit>|<id>" and "triv:<pack>". Nobody
    can see a child fold paper, so a thing counts as made when the family taps "We made this". Until then it can come back. */
 const triedSt = () => (S.tried = S.tried || { done: {}, no: {}, seen: {} });
 const triedDone = (k) => !!triedSt().done[k];

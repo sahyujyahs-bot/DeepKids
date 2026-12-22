@@ -41,9 +41,21 @@ Object.assign(ACT, {
       s = b.dataset.s;
     if (m[id] === s) delete m[id];
     else m[id] = s;
+    if (m[id] === "read") triedSt().done["book:" + id] = today;
+    else delete triedSt().done["book:" + id];
     sfx(m[id] ? "ok" : "tap");
     commit();
     toast(m[id] === "read" ? "Marked as read" : m[id] ? "Added to Want to read" : "Unmarked");
+  },
+  // from a book in History: the page of books, with the ones already read
+  shelfgo() {
+    navPush();
+    tab = "library";
+    ui.lt = "suggest";
+    ui.shelf = { age: "all", st: "read", kind: "" };
+    sfx("tap");
+    render();
+    scrollTo(0, 0);
   },
   shelffilter(b) {
     const f = ui.shelf;

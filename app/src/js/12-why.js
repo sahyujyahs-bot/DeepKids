@@ -48,6 +48,8 @@ function whyView() {
 }
 Object.assign(ACT, {
   why(b) {
+    triedSt().done["why:" + b.dataset.n] ||= today;
+    save();
     sfx("flip");
     openSheet({ mode: "why", n: +b.dataset.n });
   },

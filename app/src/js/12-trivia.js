@@ -130,6 +130,8 @@ Object.assign(ACT, {
       ok = q.opts[(T.pick = +b.dataset.c)][1],
       seen = trivSeen(T.k, T.lv);
     if (!seen.includes(q.n)) seen.push(q.n);
+    const k = "unit|" + q.u;
+    qRecord({ id: qid(k, q.p), k, q: q.p, a: q.opts.find((o) => o[1])[0] }, ok);
     save();
     T.score += ok ? 1 : 0;
     sfx(ok ? "ok" : "no");
@@ -139,6 +141,13 @@ Object.assign(ACT, {
     const T = ui.triv;
     T.i++;
     T.pick = null;
+    if (T.i === T.qs.length) {
+      triedSt().rounds = [
+        ...(triedSt().rounds || []),
+        { id: newId(), k: T.k, lv: T.lv, r: T.score, n: T.qs.length, d: today },
+      ];
+      save();
+    }
     sfx(T.i < T.qs.length ? "flip" : "win");
     render();
     scrollTo(0, 0);

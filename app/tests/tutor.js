@@ -285,10 +285,15 @@ const ID = "sci.food.healthy-food.L1";
   ok(
     "two devices' memories merge",
     await p.evaluate(() => {
-      const m = mergeTutor(
-        { kid: { likes: ["a"], hard: [], notes: [], style: "" }, units: { x: { ts: 2, sum: "new" } } },
-        { kid: { likes: ["b"], hard: [], notes: [], style: "" }, units: { x: { ts: 1, sum: "old" }, y: { ts: 1 } } },
-      );
+      const side = (updatedAt, tutor) => ({ setup: true, updatedAt, tutor }),
+        m = joinFamily(
+          null,
+          side(2, { kid: { likes: ["a"], hard: [], notes: [], style: "" }, units: { x: { ts: 2, sum: "new" } } }),
+          side(1, {
+            kid: { likes: ["b"], hard: [], notes: [], style: "" },
+            units: { x: { ts: 1, sum: "old" }, y: { ts: 1 } },
+          }),
+        ).tutor;
       return m.units.x.sum === "new" && !!m.units.y && m.kid.likes.includes("a") && m.kid.likes.includes("b");
     }),
   );

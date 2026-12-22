@@ -63,7 +63,7 @@ function learnedUnits() {
 // on the DeepKids track, science quizzes and refreshers come from DeepKids lessons, never from a board book's chapter
 const bookScience = (u) =>
   S.board === "combined" && u.subj === "sci" && ["ncert", "cambridge", "nios"].includes(u.board);
-/* every answer to every question, from part quizzes, quick quizzes and refreshers; the latest one counts */
+/* every answer to every question, from part quizzes, units, trivia, quick quizzes and refreshers; the latest one counts */
 function lastAnswers() {
   const M = {};
   Object.entries(S.quiz || {}).forEach(([kk, o]) => {
@@ -78,12 +78,26 @@ function lastAnswers() {
   Object.entries(S.qa || {}).forEach(([id, x]) => {
     if (!M[id] || (x.d || "") >= (M[id].d || "")) M[id] = x;
   });
+  // a unit's questions answered wrong before every answer was kept here
+  Object.entries(fxSt().ref).forEach(([u, L]) =>
+    (L || []).forEach((x) => {
+      const k = "unit|" + u,
+        id = qid(k, x.q);
+      if (x.k && !M[id]) M[id] = { k, q: x.q, a: x.ans, r: 0, d: x.at ? iso(new Date(x.at)) : "" };
+    }),
+  );
   return M;
 }
+// the one place an answer is kept, wherever the question was asked. A unit's question got right leaves its "to go over" list
 function qRecord(o, r) {
   S.qa = S.qa || {};
   const p = S.qa[o.id];
   S.qa[o.id] = { k: o.k, q: o.q, a: o.a, r: r ? 1 : 0, d: today, n: (p?.n || 0) + 1, w: (p?.w || 0) + (r ? 0 : 1) };
+  if (r && o.fx) {
+    const F = fxSt(),
+      id = o.k.slice(5);
+    F.ref[id] = (F.ref[id] || []).filter((x) => (x.k || x) !== o.fx);
+  }
 }
 /* Not grasped: a question's latest answer is wrong. Mastered: chapter done, all its work done, nothing wrong. Grasped: the rest */
 function masteryOf(u, M) {
@@ -197,7 +211,8 @@ function rfDkQuestions(u, k) {
     else if (it.t === "truefalse") o = { opts: ["True", "False"], ans: it.a ? 0 : 1, a: it.a ? "True" : "False" };
     if (o) out.push({ id: qid(k, it.p), k, q: it.p, ...o, why: it.why, kind: "mcq", fx: kk });
   }
-  return out;
+  const M = lastAnswers();
+  return out.sort((x, y) => (M[y.id]?.r === 0) - (M[x.id]?.r === 0));
 }
 // the questions a book chapter can give: wrong ones first, then new ones, then the rest
 function rfBookQuestions(u, date) {
@@ -273,10 +288,6 @@ function rfPlan(date) {
 // is mastered at 5 right
 function rfRecord(q, ok) {
   S.rfq = { ...(S.rfq || {}), [q.id]: { k: q.k, r: ok ? 1 : 0, d: today } };
-  if (q.fx && ok) {
-    const id = q.k.slice(5);
-    fxSt().ref[id] = (fxSt().ref[id] || []).filter((r) => (r.k || r) !== q.fx);
-  }
   const m = (S.rfm || {})[q.k];
   if (m?.open && (m.ids || []).every((id) => S.rfq[id] && S.rfq[id].d >= m.open))
     S.rfm[q.k] = { ...m, open: null, last: today };

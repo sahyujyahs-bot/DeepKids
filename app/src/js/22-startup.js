@@ -716,6 +716,7 @@ document.addEventListener(
     if (undo) {
       delete D["man:" + id];
       delete D["sec:" + id];
+      delete triedSt().done["game:" + FXU.id + "|" + id];
     } else {
       D["man:" + id] = 1;
       D["sec:" + id] = 1;

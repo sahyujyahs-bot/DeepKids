@@ -1595,48 +1595,36 @@ function fxCardText(sec) {
   el?.querySelectorAll(`.fxeb,.fxkp`).forEach((x) => x.remove());
   return readable(el);
 }
+// a question's right answer, in words
+function fxAnswerText(it) {
+  const o = it.opts || it.options;
+  if (it.t === "truefalse") return it.a ? "True" : "False";
+  return String(o && typeof it.a === "number" ? o[it.a] : Array.isArray(it.a) ? it.a[0] : it.a);
+}
 function fxRecordAnswer(u, key, ok, q) {
-  const F = fxSt();
-  if (key.startsWith("rf.")) {
-    const k = key.split("~")[1];
-    if (ok) {
-      F.ref[u.id] = (F.ref[u.id] || []).filter((r) => (r.k || r) !== k);
-      save();
-    }
+  const F = fxSt(),
+    again = key.startsWith("rf."),
+    qk = again ? key.split("~")[1] : key,
+    it = fxFindItem(u, qk),
+    ans = it ? fxAnswerText(it) : "",
+    k = "unit|" + u.id,
+    text = it?.p || q;
+  if (again) {
+    qRecord({ id: qid(k, text), k, q: text, a: ans, fx: qk }, ok);
+    save();
     return ok;
   }
   const sc = (F.score[u.id] = F.score[u.id] || { r: 0, w: 0 });
   const D = (F.done[u.id] = F.done[u.id] || {});
   if (D["q:" + key]) return null;
   D["q:" + key] = ok ? 1 : -1;
+  qRecord({ id: qid(k, text), k, q: text, a: ans, fx: key }, ok);
   if (ok) sc.r++;
   else {
     sc.w++;
     const R = (F.ref[u.id] = (F.ref[u.id] || []).map((r) => (typeof r === "string" ? { k: "", q: r } : r)));
-    if (!R.some((r) => r.k === key)) {
-      const it = fxFindItem(u, key),
-        o = it && (it.opts || it.options);
-      R.push({
-        k: key,
-        q,
-        sec: FXALL.sections?.[FXSI]?.title || "",
-        at: Date.now(),
-        ans: it
-          ? String(
-              it.t === "truefalse"
-                ? it.a
-                  ? "True"
-                  : "False"
-                : o && typeof it.a === "number"
-                  ? o[it.a]
-                  : Array.isArray(it.a)
-                    ? it.a[0]
-                    : it.a,
-            )
-          : "",
-        why: it?.why || "",
-      });
-    }
+    if (!R.some((r) => r.k === key))
+      R.push({ k: key, q: text, sec: FXALL.sections?.[FXSI]?.title || "", at: Date.now(), ans, why: it?.why || "" });
   }
   save();
   return ok;
@@ -2324,7 +2312,7 @@ function fxLogSession(id) {
 // Dates every part that is now done; a part done just now also adds its linked units to the plan
 function fxStamp(id) {
   const F = fxSt(),
-    D = (F.done[id] = F.done[id] || {}),
+    D = F.done[id] || {}, // kept only once there is something in it: History asks this of every unit
     parts = DATA.units?.[id]?.parts || [],
     before = new Set(Object.keys(D).filter((k) => k.startsWith("at:")));
   let changed = 0,
@@ -2332,6 +2320,7 @@ function fxStamp(id) {
   parts.forEach((p) => {
     if (!D["at:" + p[0]] && fxPS(id, p) === "done") {
       D["at:" + p[0]] = today;
+      F.done[id] = D;
       changed = 1;
     }
   });

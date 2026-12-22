@@ -11,20 +11,6 @@ function tutSt() {
   S.tutor = S.tutor || { kid: { likes: [], hard: [], style: "", notes: [] }, units: {} };
   return S.tutor;
 }
-// two devices' memories join: the newer talk about a unit wins; what a child likes and finds hard is kept from both
-function mergeTutor(a, b) {
-  if (!a || !b) return a || b;
-  const units = { ...b.units };
-  Object.entries(a.units || {}).forEach(
-    ([id, m]) => (!units[id] || (m.ts || 0) >= (units[id].ts || 0)) && (units[id] = m),
-  );
-  const join = (k) => [...new Set([...(a.kid?.[k] || []), ...(b.kid?.[k] || [])])].slice(-TUTOR_KEEP);
-  return {
-    kid: { likes: join("likes"), hard: join("hard"), notes: join("notes"), style: a.kid?.style || b.kid?.style || "" },
-    units,
-    intro: Math.max(a.intro || 0, b.intro || 0),
-  };
-}
 // what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
 // each card of a section is one idea; IAm teaches them one at a time
 // a card that shows something (a picture, a drawing, a table, an equation) is marked with its number, so IAm can point at it
@@ -1042,7 +1028,6 @@ function tutMic() {
   b.setAttribute("aria-pressed", !!TUT?.hands);
   b.classList.toggle("on", !!TUT?.rec);
   // while the microphone is open, the box says so: speak when it does, and take your time
-  const ta = document.querySelector("#fxTutor textarea");
   tutMicSay(TUT?.rec ? "Listening… take your time" : "");
 }
 // what the microphone is doing, in the box where the child is looking
