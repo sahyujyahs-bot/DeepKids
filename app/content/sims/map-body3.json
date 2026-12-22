@@ -1,0 +1,112 @@
+{
+  "sci.body.body-parts": [
+    {
+      "id": "skin-renews",
+      "title": "Skin that renews itself",
+      "why": "Follow one skin cell from birth at the bottom to flaking off at the top, past a hair and a sweat gland."
+    }
+  ],
+  "sci.body.growing-old": [
+    {
+      "id": "reading-moves-away",
+      "title": "Why the page moves away",
+      "why": "Change the age and the page distance to see why an older eye cannot focus on a close page, and what reading glasses do."
+    }
+  ],
+  "sci.body.gut-and-bladder-health": [
+    {
+      "id": "bladder-balloon",
+      "title": "The bladder: a bag that stretches",
+      "why": "Watch urine trickle from the kidneys into the bladder, see the signal to the brain grow, and let it go."
+    }
+  ],
+  "sci.food.food-through-life": [
+    {
+      "id": "newborn-stomach",
+      "title": "A newborn's tiny stomach",
+      "why": "Fill a newborn's stomach spoon by spoon, next to a marble, a ber and an egg, and see why new babies feed so often."
+    }
+  ],
+  "sci.food.healthy-food": [
+    {
+      "id": "spit-cuts-starch",
+      "title": "Spit and the starch chain",
+      "why": "See enzymes in spit break a long starch chain into short sugar pieces, while plain water breaks nothing."
+    }
+  ],
+  "sci.food.where-food-comes-from": [
+    {
+      "id": "winnowing-wind",
+      "title": "Winnowing: wind sorts grain from husk",
+      "why": "Set the wind and watch light husk fly off while heavy grain falls almost straight down."
+    }
+  ],
+  "sci.health.breathe-and-stretch": [
+    {
+      "id": "chest-bellows",
+      "title": "How the chest fills the lungs",
+      "why": "Slide a breath in and out to see the flat muscle under the lungs do the work, and compare it with a bottle and balloon."
+    }
+  ],
+  "sci.health.diseases-and-medicines": [
+    {
+      "id": "dose-by-dose",
+      "title": "Dose by dose: why a medicine has times",
+      "why": "Space the doses closer or further apart and see the medicine in the blood pile up, dip too low, or stay where it helps."
+    }
+  ],
+  "sci.health.diseases-of-modern-living": [
+    {
+      "id": "sugar-and-insulin",
+      "title": "Sugar, insulin and the cell's doors",
+      "why": "Follow glucose after a meal, and see what changes when cells answer insulin weakly or a muscle is working."
+    }
+  ],
+  "sci.health.feelings-and-wellbeing": [
+    {
+      "id": "settling-bottle",
+      "title": "The settling bottle",
+      "why": "Shake the bottle and breathe slowly while the bits swirl and settle, the way a big feeling settles with time."
+    }
+  ],
+  "sci.health.medicines-and-poisons": [
+    {
+      "id": "same-spoon-two-pots",
+      "title": "The same spoon in a tumbler and a bucket",
+      "why": "Put the same spoons of salt in a small and a big pot to see why the same dose is stronger in a smaller body."
+    }
+  ],
+  "sci.health.safe-at-home": [
+    {
+      "id": "thin-edge-dough",
+      "title": "Why a thin edge cuts",
+      "why": "Press dough with the same push and a wider or thinner edge, and see why thin edges cut."
+    }
+  ],
+  "sci.health.safe-touch": [
+    {
+      "id": "two-point-touch",
+      "title": "Two points or one? Sensors in the skin",
+      "why": "Move two pencil points apart on fingertip skin and back skin to see why a fingertip feels two and the back feels one."
+    }
+  ],
+  "sci.genetics.reading-genomes": [
+    {
+      "id": "read-through-pore",
+      "title": "Reading DNA through a tiny hole",
+      "why": "Pull a DNA strand through a nanopore and watch the electric current step up and down, letter by letter."
+    }
+  ],
+  "sci.frontiers.medicine-of-tomorrow": [
+    {
+      "id": "body-remembers",
+      "title": "The body remembers a germ",
+      "why": "Run the same illness with and without a vaccine and compare how fast the defender cells answer."
+    },
+    {
+      "id": "outbreak-town",
+      "title": "An outbreak in a town",
+      "why": "Change how many people are vaccinated and see the outbreak stop sooner, which also protects those who are not."
+    }
+  ]
+}
