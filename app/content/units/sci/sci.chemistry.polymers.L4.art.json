@@ -433,6 +433,17 @@
    0.8902
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.chemistry.polymers.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0688,
+   0.015,
+   0.8625,
+   0.8733
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.chemistry.polymers.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

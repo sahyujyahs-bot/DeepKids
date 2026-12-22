@@ -265,6 +265,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.mind.thinking-without-brains.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.559,
+  "crop": [
+   0.02,
+   0.0133,
+   0.9725,
+   0.8317
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.mind.thinking-without-brains.L5/setup.e1.0.webp",
   "drawn": true,

@@ -258,6 +258,11 @@
    0.8467
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.light.shadows.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.light.shadows.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

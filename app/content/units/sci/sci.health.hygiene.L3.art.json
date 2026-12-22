@@ -523,6 +523,11 @@
    0.8562
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.health.hygiene.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.health.hygiene.L3/spot.1.webp",
   "drawn": true,

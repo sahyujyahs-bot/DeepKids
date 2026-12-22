@@ -443,6 +443,22 @@
    0.95
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.states.liquids-up-close.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.07,
+   0.015,
+   0.8688,
+   0.985
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.states.liquids-up-close.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.states.liquids-up-close.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

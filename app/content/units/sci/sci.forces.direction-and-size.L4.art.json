@@ -270,6 +270,11 @@
    1.0
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.forces.direction-and-size.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.forces.direction-and-size.L4/setup.e1.0.webp",
   "drawn": true,

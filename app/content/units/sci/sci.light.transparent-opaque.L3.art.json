@@ -524,6 +524,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.1": {
+  "src": "media/img/sci.light.transparent-opaque.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.light.transparent-opaque.L3/spot.3.webp",
   "drawn": true,
@@ -533,6 +538,17 @@
    0.0117,
    0.8875,
    0.825
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.transparent-opaque.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8875,
+   0.96
   ]
  },
  "story.0": {

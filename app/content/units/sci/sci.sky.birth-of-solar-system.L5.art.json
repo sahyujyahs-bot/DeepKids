@@ -333,6 +333,17 @@
    0.93
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 0.535,
+  "crop": [
+   0.32,
+   0.0217,
+   0.3612,
+   0.9
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

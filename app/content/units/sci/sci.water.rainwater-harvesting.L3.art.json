@@ -225,6 +225,28 @@
    0.8212
   ]
  },
+ "setup.a4.0": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.061,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.785,
+   0.9867
+  ]
+ },
+ "setup.ch3.2": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.ch3.2.webp",
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.9367
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e1.0.webp",
   "drawn": true,

@@ -311,6 +311,22 @@
    0.9175
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.food.caring-for-food.L1/spot.0.webp",
+  "drawn": true,
+  "ar": 1.375,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.9067
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.food.caring-for-food.L1/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.food.caring-for-food.L1/spot.3.webp",
   "drawn": true,

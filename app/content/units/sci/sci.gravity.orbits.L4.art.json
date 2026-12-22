@@ -288,6 +288,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.2": {
+  "src": "media/img/sci.gravity.orbits.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0575,
+   0.0117,
+   0.885,
+   0.9617
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.gravity.orbits.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

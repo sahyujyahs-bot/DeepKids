@@ -199,6 +199,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a4.1": {
+  "src": "media/img/sci.planet-earth.landforms.L4/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.09,
+  "crop": [
+   0.145,
+   0.015,
+   0.7275,
+   0.89
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.landforms.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -254,6 +254,17 @@
    0.7067
   ]
  },
+ "setup.ch2.2": {
+  "src": "media/img/sci.food.junk-food.L5/setup.ch2.2.webp",
+  "drawn": true,
+  "ar": 1.168,
+  "crop": [
+   0.095,
+   0.015,
+   0.81,
+   0.925
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.food.junk-food.L5/setup.e1.0.webp",
   "drawn": true,

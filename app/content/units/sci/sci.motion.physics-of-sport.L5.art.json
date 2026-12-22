@@ -316,6 +316,22 @@
    0.8233
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.motion.physics-of-sport.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 0.831,
+  "crop": [
+   0.2425,
+   0.0217,
+   0.61,
+   0.9783
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.motion.physics-of-sport.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.motion.physics-of-sport.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

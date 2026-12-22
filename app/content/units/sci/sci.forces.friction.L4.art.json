@@ -447,6 +447,17 @@
   "credit": "nationalrural, CC BY 2.0, via Flickr and TerryJohnston, CC BY 2.0, via Flickr",
   "ar": 1.501
  },
+ "spot.6": {
+  "src": "media/img/sci.forces.friction.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 1.233,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8875,
+   0.96
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.forces.friction.L4/spot.7.webp",
   "credit": "Walt Stoneburner, CC BY 2.0, via Flickr",

@@ -271,6 +271,33 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.changes.chemical-reactions.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.613,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.7317
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.changes.chemical-reactions.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.changes.chemical-reactions.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.292,
+  "crop": [
+   0.04,
+   0.015,
+   0.9062,
+   0.935
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.changes.chemical-reactions.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

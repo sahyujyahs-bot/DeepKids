@@ -293,6 +293,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.forces.four-forces.L4/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0688,
+   0.0217,
+   0.8625,
+   0.8733
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.forces.four-forces.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

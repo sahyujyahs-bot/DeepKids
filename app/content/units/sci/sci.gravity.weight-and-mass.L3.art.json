@@ -688,6 +688,17 @@
    0.8686
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.gravity.weight-and-mass.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.1062,
+   0.01,
+   0.7875,
+   0.7483
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.gravity.weight-and-mass.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

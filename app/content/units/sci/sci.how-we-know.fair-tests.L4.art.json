@@ -505,6 +505,17 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.1": {
+  "src": "media/img/sci.how-we-know.fair-tests.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.0812,
+   0.0217,
+   0.8375,
+   0.94
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.how-we-know.fair-tests.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

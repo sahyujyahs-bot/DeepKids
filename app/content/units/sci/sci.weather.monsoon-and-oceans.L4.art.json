@@ -258,6 +258,17 @@
    0.913
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.0812,
+   0.015,
+   0.7113,
+   0.9283
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/setup.e1.0.webp",
   "drawn": true,

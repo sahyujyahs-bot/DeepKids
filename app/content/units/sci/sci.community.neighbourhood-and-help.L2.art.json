@@ -265,6 +265,17 @@
    0.805
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/spot.3.webp",
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8875,
+   0.9267
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

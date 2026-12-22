@@ -256,6 +256,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.ecology.populations.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.88
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.ecology.populations.L4/setup.e1.0.webp",
   "drawn": true,
@@ -330,6 +341,17 @@
    0.0333,
    0.8275,
    0.7917
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.ecology.populations.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.095,
+   0.0133,
+   0.81,
+   0.91
   ]
  },
  "story.0": {

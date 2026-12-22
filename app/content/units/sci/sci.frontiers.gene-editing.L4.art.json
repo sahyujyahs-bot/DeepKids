@@ -239,6 +239,17 @@
    0.585
   ]
  },
+ "setup.a4.1": {
+  "src": "media/img/sci.frontiers.gene-editing.L4/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.234,
+  "crop": [
+   0.0575,
+   0.02,
+   0.8712,
+   0.9417
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L4/setup.ch1.2.webp",
   "drawn": true,
@@ -326,6 +337,11 @@
    0.7925,
    0.8417
   ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.frontiers.gene-editing.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.frontiers.gene-editing.L4/spot.2.webp",

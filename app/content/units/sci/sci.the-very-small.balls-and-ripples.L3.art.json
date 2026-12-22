@@ -271,6 +271,11 @@
    0.885
   ]
  },
+ "setup.a2.3": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a2.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.e1.0.webp",
   "drawn": true,
@@ -312,6 +317,17 @@
    0.02,
    0.67,
    0.95
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 0.801,
+  "crop": [
+   0.2075,
+   0.0217,
+   0.585,
+   0.9733
   ]
  },
  "story.0": {

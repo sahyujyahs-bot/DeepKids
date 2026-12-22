@@ -276,6 +276,28 @@
    0.7954
   ]
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.health.exercise-and-rest.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.179,
+  "crop": [
+   0.1125,
+   0.02,
+   0.855,
+   0.9667
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.health.exercise-and-rest.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.07,
+  "crop": [
+   0.1438,
+   0.02,
+   0.75,
+   0.935
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.health.exercise-and-rest.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
