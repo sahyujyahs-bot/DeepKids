@@ -275,6 +275,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a5.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 1.343,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.94,
+   0.9333
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/setup.e1.0.webp",
   "drawn": true,

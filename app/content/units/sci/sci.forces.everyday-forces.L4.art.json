@@ -356,6 +356,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.forces.everyday-forces.L4/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.785,
+   0.9467
+  ]
+ },
  "setup.a6.0": {
   "src": "media/img/sci.forces.everyday-forces.L4/setup.a6.0.webp",
   "drawn": true,

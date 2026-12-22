@@ -382,6 +382,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.5": {
+  "src": "media/img/sci.how-we-know.asking-questions.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 0.792,
+  "crop": [
+   0.2188,
+   0.0117,
+   0.5625,
+   0.9467
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

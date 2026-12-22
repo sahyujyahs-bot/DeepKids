@@ -556,6 +556,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 0.943,
+  "crop": [
+   0.11,
+   0.0217,
+   0.6762,
+   0.9567
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/spot.2.webp",
   "credit": "Gerry van Tonder, CC BY, via iNaturalist",

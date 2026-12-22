@@ -303,6 +303,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.light.living-light.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.239,
+  "crop": [
+   0.105,
+   0.0,
+   0.895,
+   0.9633
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.light.living-light.L5/spot.3.webp",
   "drawn": true,

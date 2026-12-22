@@ -273,6 +273,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.1": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.147,
+  "crop": [
+   0.0712,
+   0.015,
+   0.8475,
+   0.985
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L5/spot.2.webp",
   "drawn": true,

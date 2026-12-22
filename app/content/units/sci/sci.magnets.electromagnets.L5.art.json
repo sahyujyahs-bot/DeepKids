@@ -347,6 +347,17 @@
    0.7333
   ]
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.magnets.electromagnets.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.113,
+  "crop": [
+   0.1075,
+   0.0217,
+   0.785,
+   0.94
+  ]
+ },
  "spot.4": {
   "src": "media/img/sci.magnets.electromagnets.L5/spot.4.webp",
   "drawn": true,

@@ -332,6 +332,11 @@
    0.8117
   ]
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.2": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a2.2.webp",
   "drawn": true,
@@ -342,6 +347,11 @@
    0.885,
    0.7433
   ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.e1.0.webp",
@@ -427,6 +437,17 @@
    0.36,
    1.0,
    0.64
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 0.904,
+  "crop": [
+   0.22,
+   0.02,
+   0.635,
+   0.9367
   ]
  },
  "story.0": {

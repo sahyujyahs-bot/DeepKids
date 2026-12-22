@@ -587,6 +587,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.6": {
+  "src": "media/img/sci.making-things.biomimicry.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.935,
+   0.9567
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.making-things.biomimicry.L3/spot.7.webp",
   "drawn": true,

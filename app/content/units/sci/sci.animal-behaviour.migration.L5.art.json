@@ -188,6 +188,33 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.animal-behaviour.migration.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.animal-behaviour.migration.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.362,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.915
+  ]
+ },
+ "setup.c1.0": {
+  "src": "media/img/sci.animal-behaviour.migration.L5/setup.c1.0.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8862,
+   0.9483
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.migration.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -245,6 +272,17 @@
    0.0,
    0.8862,
    1.0
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.animal-behaviour.migration.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.149,
+  "crop": [
+   0.0662,
+   0.0133,
+   0.8175,
+   0.9483
   ]
  },
  "story.0": {

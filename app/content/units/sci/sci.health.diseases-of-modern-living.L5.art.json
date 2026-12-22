@@ -355,6 +355,17 @@
    0.8567
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.346,
+  "crop": [
+   0.0325,
+   0.015,
+   0.9388,
+   0.93
+  ]
+ },
  "setup.p1.2": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.p1.2.webp",
   "drawn": true,

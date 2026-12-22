@@ -438,6 +438,11 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.0": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.sky.sun-moon-stars.L3/spot.3.webp",
   "drawn": true,

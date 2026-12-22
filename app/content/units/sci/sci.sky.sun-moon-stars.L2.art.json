@@ -138,6 +138,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 0.884,
+  "crop": [
+   0.1812,
+   0.0133,
+   0.6375,
+   0.9617
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e1.0.webp",
   "drawn": true,
@@ -179,6 +190,22 @@
   "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e2.2.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/spot.6.webp",
+  "drawn": true,
+  "ar": 0.918,
+  "crop": [
+   0.17,
+   0.02,
+   0.66,
+   0.9583
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/story.0.webp",

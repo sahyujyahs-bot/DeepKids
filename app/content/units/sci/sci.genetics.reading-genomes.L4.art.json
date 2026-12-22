@@ -374,6 +374,17 @@
    0.82
   ]
  },
+ "spot.5": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.0312,
+   0.0133,
+   0.96,
+   0.9283
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.genetics.reading-genomes.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

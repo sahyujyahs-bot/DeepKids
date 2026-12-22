@@ -329,6 +329,11 @@
   "ar": 1.538
  },
  "setup.p1.2": "media/img/sci.magnets.magnets-and-materials.L3/setup.p1.2.svg",
+ "spot.0": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L3/spot.1.webp",
   "drawn": true,

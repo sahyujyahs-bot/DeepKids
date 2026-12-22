@@ -428,6 +428,17 @@
    0.8752
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.microorganisms.parasites.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0288,
+   0.0183,
+   0.9425,
+   0.93
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.microorganisms.parasites.L3/spot.1.webp",
   "drawn": true,

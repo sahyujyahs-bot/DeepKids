@@ -235,6 +235,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.mind.thinking-and-memory.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.445,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.8167
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.mind.thinking-and-memory.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.062,
+  "crop": [
+   0.0488,
+   0.0117,
+   0.7875,
+   0.9883
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.mind.thinking-and-memory.L5/setup.e1.0.webp",
   "drawn": true,

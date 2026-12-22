@@ -519,6 +519,17 @@
    0.815
   ]
  },
+ "spot.5": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.063,
+  "crop": [
+   0.1075,
+   0.015,
+   0.785,
+   0.985
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

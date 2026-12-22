@@ -282,6 +282,33 @@
    0.7317
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.234,
+  "crop": [
+   0.095,
+   0.015,
+   0.81,
+   0.875
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 0.723,
+  "crop": [
+   0.255,
+   0.015,
+   0.4925,
+   0.9083
+  ]
+ },
  "setup.a3.2": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L4/setup.a3.2.webp",
   "drawn": true,
@@ -361,6 +388,17 @@
    0.0133,
    0.815,
    0.9733
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 0.938,
+  "crop": [
+   0.2325,
+   0.015,
+   0.6775,
+   0.9633
   ]
  },
  "story.0": {

@@ -223,6 +223,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.water.saving-water.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.1": {
   "src": "media/img/sci.water.saving-water.L5/setup.a2.1.webp",
   "drawn": true,
@@ -231,6 +236,17 @@
    0.0388,
    0.0133,
    0.9038,
+   0.9267
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.water.saving-water.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.257,
+  "crop": [
+   0.045,
+   0.0133,
+   0.8738,
    0.9267
   ]
  },

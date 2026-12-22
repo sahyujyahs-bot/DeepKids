@@ -265,6 +265,17 @@
    0.96
   ]
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.mind.brain-and-nerves.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0325,
+   0.02,
+   0.935,
+   0.9583
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.mind.brain-and-nerves.L5/setup.ch1.2.webp",
   "drawn": true,
@@ -312,6 +323,17 @@
    0.0433,
    0.96,
    0.93
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.mind.brain-and-nerves.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 0.945,
+  "crop": [
+   0.1688,
+   0.02,
+   0.6625,
+   0.935
   ]
  },
  "story.0": {

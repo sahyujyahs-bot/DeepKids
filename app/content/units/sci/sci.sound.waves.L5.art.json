@@ -237,6 +237,17 @@
    0.9017
   ]
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.sound.waves.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.875
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sound.waves.L5/setup.e1.0.webp",
   "drawn": true,
@@ -311,6 +322,17 @@
    0.0333,
    0.8862,
    0.9533
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.sound.waves.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.245,
+  "crop": [
+   0.0812,
+   0.015,
+   0.8375,
+   0.8967
   ]
  },
  "story.0": {

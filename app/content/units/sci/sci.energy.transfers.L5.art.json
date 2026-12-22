@@ -224,6 +224,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.energy.transfers.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 0.97,
+  "crop": [
+   0.1875,
+   0.0217,
+   0.6438,
+   0.885
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.energy.transfers.L5/setup.e1.0.webp",
   "drawn": true,
@@ -293,6 +304,11 @@
    0.86,
    0.93
   ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.energy.transfers.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.4": {
   "src": "media/img/sci.energy.transfers.L5/spot.4.webp",

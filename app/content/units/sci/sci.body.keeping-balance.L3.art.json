@@ -419,6 +419,17 @@
    0.8083
   ]
  },
+ "setup.a5.2": {
+  "src": "media/img/sci.body.keeping-balance.L3/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.1138,
+   0.015,
+   0.825,
+   0.9633
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.body.keeping-balance.L3/setup.c1.0.webp",
   "drawn": true,

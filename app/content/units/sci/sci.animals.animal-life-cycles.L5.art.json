@@ -205,6 +205,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.039,
+  "crop": [
+   0.1312,
+   0.0167,
+   0.7388,
+   0.9483
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L5/setup.a3.1.webp",
   "drawn": true,

@@ -338,6 +338,11 @@
    0.83
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.plants.inside-plants.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.4": {
   "src": "media/img/sci.plants.inside-plants.L4/spot.4.webp",
   "drawn": true,

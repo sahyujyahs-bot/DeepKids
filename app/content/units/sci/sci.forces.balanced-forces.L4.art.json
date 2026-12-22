@@ -344,6 +344,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.0": {
+  "src": "media/img/sci.forces.balanced-forces.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 0.934,
+  "crop": [
+   0.295,
+   0.0033,
+   0.6388,
+   0.9117
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.forces.balanced-forces.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

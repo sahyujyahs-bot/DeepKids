@@ -255,6 +255,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.472,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.935,
+   0.8467
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/setup.e1.0.webp",
   "drawn": true,
@@ -338,6 +349,11 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.chemistry.reaction-energy.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.chemistry.reaction-energy.L5/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },
