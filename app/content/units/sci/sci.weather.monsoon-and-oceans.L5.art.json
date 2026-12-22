@@ -504,6 +504,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.32": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.32.webp",
+  "drawn": true,
+  "ar": 1.308,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.935,
+   0.9533
+  ]
+ },
  "term.33": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/term.33.webp",
   "drawn": true,

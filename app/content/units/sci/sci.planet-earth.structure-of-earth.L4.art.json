@@ -704,6 +704,17 @@
    0.7817
   ]
  },
+ "term.46": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.46.webp",
+  "credit": "Plate positions: Merdith et al. 2021 and Müller et al. 2019 plate models (CC BY 4.0); coastlines Natural Earth (public domain). Drawn for DeepKids",
+  "ar": 1.041,
+  "crop": [
+   0.1162,
+   0.0183,
+   0.7662,
+   0.9817
+  ]
+ },
  "term.47": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L4/term.47.webp",
   "credit": "r-z, CC BY, via Openverse (flickr)",

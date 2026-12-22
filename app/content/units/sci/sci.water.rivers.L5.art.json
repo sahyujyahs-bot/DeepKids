@@ -262,6 +262,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.13": {
+  "src": "media/img/sci.water.rivers.L5/term.13.webp",
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8875,
+   0.9867
+  ]
+ },
  "term.14": {
   "src": "media/img/sci.water.rivers.L5/term.14.webp",
   "drawn": true,
@@ -526,6 +537,17 @@
    0.1267,
    1.0,
    0.87
+  ]
+ },
+ "term.50": {
+  "src": "media/img/sci.water.rivers.L5/term.50.webp",
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.0575,
+   0.015,
+   0.855,
+   0.9283
   ]
  },
  "term.51": {

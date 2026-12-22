@@ -37,6 +37,28 @@
    0.8067
   ]
  },
+ "expl.12": {
+  "src": "media/img/sci.space-time.dimensions.L4/expl.12.webp",
+  "drawn": true,
+  "ar": 1.424,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8862,
+   0.83
+  ]
+ },
+ "expl.13": {
+  "src": "media/img/sci.space-time.dimensions.L4/expl.13.webp",
+  "drawn": true,
+  "ar": 1.294,
+  "crop": [
+   0.045,
+   0.015,
+   0.9125,
+   0.94
+  ]
+ },
  "expl.14": {
   "src": "media/img/sci.space-time.dimensions.L4/expl.14.webp",
   "drawn": true,

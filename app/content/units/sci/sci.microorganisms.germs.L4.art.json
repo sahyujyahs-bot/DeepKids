@@ -585,6 +585,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "term.1": {
+  "src": "media/img/sci.microorganisms.germs.L4/term.1.webp",
+  "drawn": true,
+  "ar": 1.705,
+  "crop": [
+   0.0325,
+   0.0583,
+   0.9462,
+   0.74
+  ]
+ },
  "term.10": {
   "src": "media/img/sci.microorganisms.germs.L4/term.10.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

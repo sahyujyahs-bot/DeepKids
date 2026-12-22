@@ -711,6 +711,28 @@
    0.4033
   ]
  },
+ "term.33": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.33.webp",
+  "drawn": true,
+  "ar": 1.119,
+  "crop": [
+   0.0938,
+   0.0183,
+   0.8125,
+   0.9683
+  ]
+ },
+ "term.34": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.34.webp",
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.0312,
+   0.0183,
+   0.9375,
+   0.9417
+  ]
+ },
  "term.4": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L5/term.4.webp",
   "drawn": true,

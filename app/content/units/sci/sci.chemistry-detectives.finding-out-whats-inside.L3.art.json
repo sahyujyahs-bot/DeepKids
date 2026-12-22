@@ -459,6 +459,17 @@
    0.9812
   ]
  },
+ "story.0": {
+  "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.0.webp",
+  "drawn": true,
+  "ar": 0.891,
+  "crop": [
+   0.1688,
+   0.0083,
+   0.6625,
+   0.9917
+  ]
+ },
  "story.2": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

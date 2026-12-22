@@ -1,4 +1,15 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.body.organs-inside.L4/expl.0.webp",
+  "drawn": true,
+  "ar": 1.178,
+  "crop": [
+   0.0175,
+   0.015,
+   0.8512,
+   0.9633
+  ]
+ },
  "expl.1": {
   "src": "media/img/sci.body.organs-inside.L4/expl.1.webp",
   "drawn": true,

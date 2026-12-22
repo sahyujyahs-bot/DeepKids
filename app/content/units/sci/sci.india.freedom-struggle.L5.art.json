@@ -447,6 +447,11 @@
    0.7417
   ]
  },
+ "term.10": {
+  "src": "media/img/sci.india.freedom-struggle.L5/term.10.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "term.11": {
   "src": "media/img/sci.india.freedom-struggle.L5/term.11.webp",
   "drawn": true,
@@ -477,6 +482,17 @@
    0.1304,
    1.0,
    0.8542
+  ]
+ },
+ "term.15": {
+  "src": "media/img/sci.india.freedom-struggle.L5/term.15.webp",
+  "drawn": true,
+  "ar": 1.537,
+  "crop": [
+   0.0325,
+   0.01,
+   0.955,
+   0.8283
   ]
  },
  "term.16": {

@@ -488,6 +488,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "story.2": {
+  "src": "media/img/sci.weather.forecasting.L3/story.2.webp",
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.0875,
+   0.0133,
+   0.7662,
+   0.89
+  ]
+ },
  "story.3": {
   "src": "media/img/sci.weather.forecasting.L3/story.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

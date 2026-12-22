@@ -466,6 +466,17 @@
    0.9335
   ]
  },
+ "story.3": {
+  "src": "media/img/sci.weather.weather.L3/story.3.webp",
+  "drawn": true,
+  "ar": 1.358,
+  "crop": [
+   0.075,
+   0.1083,
+   0.8438,
+   0.8283
+  ]
+ },
  "summary": {
   "src": "media/img/sci.weather.weather.L3/summary.webp",
   "drawn": true,

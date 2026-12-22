@@ -607,6 +607,11 @@
    0.92
   ]
  },
+ "term.42": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.42.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "term.43": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.43.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -669,5 +674,10 @@
   "src": "media/img/sci.ecology.biodiversity.L4/term.8.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.9": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.9.webp",
+  "drawn": true,
+  "ar": 1.333
  }
 }

@@ -130,6 +130,17 @@
    0.7767
   ]
  },
+ "expl.20": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/expl.20.webp",
+  "drawn": true,
+  "ar": 1.281,
+  "crop": [
+   0.055,
+   0.0283,
+   0.9288,
+   0.9667
+  ]
+ },
  "expl.21": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/expl.21.webp",
   "drawn": true,
@@ -599,6 +610,17 @@
    0.1167,
    0.645,
    0.845
+  ]
+ },
+ "term.30": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.30.webp",
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.8862,
+   0.8467
   ]
  },
  "term.31": {

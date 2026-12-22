@@ -276,6 +276,17 @@
    0.96
   ]
  },
+ "setup.e3.1": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/setup.e3.1.webp",
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.9212,
+   0.9267
+  ]
+ },
  "setup.e3.2": {
   "src": "media/img/sci.day-night-seasons.seasons.L5/setup.e3.2.webp",
   "drawn": true,

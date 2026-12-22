@@ -294,6 +294,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "story.3": {
+  "src": "media/img/sci.the-very-small.quantum.L5/story.3.webp",
+  "drawn": true,
+  "ar": 1.552,
+  "crop": [
+   0.02,
+   0.015,
+   0.96,
+   0.825
+  ]
+ },
  "summary": {
   "src": "media/img/sci.the-very-small.quantum.L5/summary.webp",
   "drawn": true,

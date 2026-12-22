@@ -573,6 +573,17 @@
    0.85
   ]
  },
+ "term.32": {
+  "src": "media/img/sci.planet-earth.rocks.L4/term.32.webp",
+  "drawn": true,
+  "ar": 1.395,
+  "crop": [
+   0.0512,
+   0.0183,
+   0.9175,
+   0.8767
+  ]
+ },
  "term.33": {
   "src": "media/img/sci.planet-earth.rocks.L4/term.33.webp",
   "drawn": true,

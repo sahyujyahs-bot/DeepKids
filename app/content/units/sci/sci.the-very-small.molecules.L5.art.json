@@ -665,6 +665,17 @@
    0.9283
   ]
  },
+ "term.39": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.39.webp",
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.105,
+   0.015,
+   0.7612,
+   0.88
+  ]
+ },
  "term.4": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.4.webp",
   "drawn": true,
@@ -674,6 +685,17 @@
    0.0333,
    0.7925,
    0.805
+  ]
+ },
+ "term.40": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.40.webp",
+  "drawn": true,
+  "ar": 1.45,
+  "crop": [
+   0.0575,
+   0.015,
+   0.8575,
+   0.7883
   ]
  },
  "term.41": {
@@ -810,6 +832,17 @@
   "src": "media/img/sci.the-very-small.molecules.L5/term.54.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.55": {
+  "src": "media/img/sci.the-very-small.molecules.L5/term.55.webp",
+  "drawn": true,
+  "ar": 1.425,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.9175,
+   0.8583
+  ]
  },
  "term.56": {
   "src": "media/img/sci.the-very-small.molecules.L5/term.56.webp",

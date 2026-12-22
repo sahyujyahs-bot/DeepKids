@@ -63,6 +63,17 @@
    0.8267
   ]
  },
+ "expl.6": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L4/expl.6.webp",
+  "credit": "Plate positions: Merdith et al. 2021 and Müller et al. 2019 plate models (CC BY 4.0); coastlines Natural Earth (public domain). Drawn for DeepKids",
+  "ar": 1.288,
+  "crop": [
+   0.045,
+   0.0583,
+   0.91,
+   0.9417
+  ]
+ },
  "expl.7": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L4/expl.7.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

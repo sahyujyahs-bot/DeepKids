@@ -37,6 +37,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.12": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0075,
+   0.0933,
+   0.985,
+   0.8633
+  ]
+ },
  "expl.13": {
   "src": "media/img/sci.light.invisible-light.L5/expl.13.webp",
   "drawn": true,

@@ -1,4 +1,15 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.life-chemistry.enzymes.L5/expl.0.webp",
+  "drawn": true,
+  "ar": 1.313,
+  "crop": [
+   0.0312,
+   0.0483,
+   0.9375,
+   0.9517
+  ]
+ },
  "expl.1": {
   "src": "media/img/sci.life-chemistry.enzymes.L5/expl.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

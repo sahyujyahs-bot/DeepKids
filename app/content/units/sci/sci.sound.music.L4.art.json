@@ -558,6 +558,17 @@
    0.7826
   ]
  },
+ "term.32": {
+  "src": "media/img/sci.sound.music.L4/term.32.webp",
+  "drawn": true,
+  "ar": 1.354,
+  "crop": [
+   0.0312,
+   0.0183,
+   0.9375,
+   0.9233
+  ]
+ },
  "term.33": {
   "src": "media/img/sci.sound.music.L4/term.33.webp",
   "drawn": true,

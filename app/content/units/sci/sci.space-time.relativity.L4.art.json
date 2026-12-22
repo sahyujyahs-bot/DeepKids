@@ -451,6 +451,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.20": {
+  "src": "media/img/sci.space-time.relativity.L4/term.20.webp",
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.105,
+   0.0133,
+   0.8025,
+   0.965
+  ]
+ },
  "term.21": {
   "src": "media/img/sci.space-time.relativity.L4/term.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

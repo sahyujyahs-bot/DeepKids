@@ -37,6 +37,11 @@
    0.9433
   ]
  },
+ "expl.12": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.13": {
   "src": "media/img/sci.states.phase-maps.L5/expl.13.webp",
   "drawn": true,
@@ -70,6 +75,39 @@
    0.6283
   ]
  },
+ "expl.16": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.065,
+   0.0133,
+   0.8662,
+   0.9817
+  ]
+ },
+ "expl.17": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.17.webp",
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.065,
+   0.0133,
+   0.865,
+   0.98
+  ]
+ },
+ "expl.18": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.18.webp",
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.065,
+   0.015,
+   0.89,
+   0.9083
+  ]
+ },
  "expl.2": {
   "src": "media/img/sci.states.phase-maps.L5/expl.2.webp",
   "drawn": true,
@@ -79,6 +117,28 @@
    0.0333,
    0.8388,
    0.93
+  ]
+ },
+ "expl.20": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.20.webp",
+  "drawn": true,
+  "ar": 1.427,
+  "crop": [
+   0.0262,
+   0.0133,
+   0.9738,
+   0.91
+  ]
+ },
+ "expl.21": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.21.webp",
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.065,
+   0.015,
+   0.89,
+   0.9083
   ]
  },
  "expl.22": {
@@ -281,6 +341,11 @@
    0.9309
   ]
  },
+ "story.2": {
+  "src": "media/img/sci.states.phase-maps.L5/story.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "summary": {
   "src": "media/img/sci.states.phase-maps.L5/summary.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -295,6 +360,17 @@
    0.035,
    0.8362,
    0.7533
+  ]
+ },
+ "term.1": {
+  "src": "media/img/sci.states.phase-maps.L5/term.1.webp",
+  "drawn": true,
+  "ar": 1.306,
+  "crop": [
+   0.065,
+   0.015,
+   0.89,
+   0.9083
   ]
  },
  "term.10": {
@@ -570,6 +646,17 @@
   "src": "media/img/sci.states.phase-maps.L5/term.33.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.34": {
+  "src": "media/img/sci.states.phase-maps.L5/term.34.webp",
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.0775,
+   0.015,
+   0.84,
+   0.9717
+  ]
  },
  "term.35": {
   "src": "media/img/sci.states.phase-maps.L5/term.35.webp",

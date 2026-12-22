@@ -273,6 +273,17 @@
    0.89
   ]
  },
+ "setup.e2.0": {
+  "src": "media/img/sci.forces.balanced-forces.L5/setup.e2.0.webp",
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.1312,
+   0.015,
+   0.7125,
+   0.9467
+  ]
+ },
  "setup.e2.1": {
   "src": "media/img/sci.forces.balanced-forces.L5/setup.e2.1.webp",
   "drawn": true,
