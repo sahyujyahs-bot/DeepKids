@@ -20,6 +20,17 @@
    0.97
   ]
  },
+ "expl.11": {
+  "src": "media/img/sci.light.shadows.L5/expl.11.webp",
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.0175,
+   0.0067,
+   0.8812,
+   0.9933
+  ]
+ },
  "expl.12": {
   "src": "media/img/sci.light.shadows.L5/expl.12.webp",
   "drawn": true,

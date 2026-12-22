@@ -228,6 +228,17 @@
    0.8533
   ]
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.frontiers.gene-editing.L4/setup.e1.1.webp",
+  "drawn": true,
+  "ar": 1.478,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.935,
+   0.8433
+  ]
+ },
  "setup.e1.2": {
   "src": "media/img/sci.frontiers.gene-editing.L4/setup.e1.2.webp",
   "drawn": true,
@@ -259,6 +270,17 @@
    0.035,
    0.885,
    0.7933
+  ]
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.frontiers.gene-editing.L4/setup.e2.1.webp",
+  "drawn": true,
+  "ar": 1.319,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.945
   ]
  },
  "setup.e2.2": {
@@ -657,6 +679,11 @@
   "src": "media/img/sci.frontiers.gene-editing.L4/term.41.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.42": {
+  "src": "media/img/sci.frontiers.gene-editing.L4/term.42.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "term.43": {
   "src": "media/img/sci.frontiers.gene-editing.L4/term.43.webp",

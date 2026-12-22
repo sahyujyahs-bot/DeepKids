@@ -632,6 +632,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.37": {
+  "src": "media/img/sci.motion.spinning.L5/term.37.webp",
+  "drawn": true,
+  "ar": 1.161,
+  "crop": [
+   0.09,
+   0.015,
+   0.82,
+   0.9417
+  ]
+ },
  "term.38": {
   "src": "media/img/sci.motion.spinning.L5/term.38.webp",
   "credit": "NASA, public domain",

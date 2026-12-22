@@ -422,6 +422,17 @@
    0.9433
   ]
  },
+ "term.19": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.19.webp",
+  "drawn": true,
+  "ar": 1.36,
+  "crop": [
+   0.0438,
+   0.015,
+   0.9112,
+   0.8933
+  ]
+ },
  "term.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.2.webp",
   "drawn": true,
@@ -596,6 +607,17 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.4.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.40": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.40.webp",
+  "drawn": true,
+  "ar": 0.888,
+  "crop": [
+   0.2112,
+   0.0133,
+   0.5775,
+   0.8667
+  ]
  },
  "term.41": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.41.webp",

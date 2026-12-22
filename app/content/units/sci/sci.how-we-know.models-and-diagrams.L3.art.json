@@ -676,6 +676,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "term.43": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.43.webp",
+  "drawn": true,
+  "ar": 1.56,
+  "crop": [
+   0.0075,
+   0.065,
+   0.985,
+   0.8417
+  ]
+ },
  "term.44": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.44.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

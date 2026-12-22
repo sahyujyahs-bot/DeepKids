@@ -99,6 +99,17 @@
    0.9467
   ]
  },
+ "expl.21": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.21.webp",
+  "drawn": true,
+  "ar": 1.524,
+  "crop": [
+   0.0,
+   0.0183,
+   1.0,
+   0.875
+  ]
+ },
  "expl.22": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.22.webp",
   "drawn": true,
@@ -573,6 +584,17 @@
    0.0133,
    0.6175,
    0.9433
+  ]
+ },
+ "term.9": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.9.webp",
+  "drawn": true,
+  "ar": 1.327,
+  "crop": [
+   0.0312,
+   0.0183,
+   0.9375,
+   0.9417
   ]
  }
 }

@@ -150,6 +150,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.7": {
+  "src": "media/img/sci.evolution.human-origins.L4/expl.7.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.8": {
   "src": "media/img/sci.evolution.human-origins.L4/expl.8.webp",
   "drawn": true,
@@ -520,6 +525,11 @@
   "src": "media/img/sci.evolution.human-origins.L4/term.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.30": {
+  "src": "media/img/sci.evolution.human-origins.L4/term.30.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.evolution.human-origins.L4/term.31.webp",

@@ -275,6 +275,17 @@
    0.8967
   ]
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/setup.e1.2.webp",
+  "drawn": true,
+  "ar": 0.996,
+  "crop": [
+   0.1912,
+   0.015,
+   0.62,
+   0.83
+  ]
+ },
  "setup.e1.3": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/setup.e1.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

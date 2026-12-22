@@ -282,6 +282,17 @@
    0.9483
   ]
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.energy.heat.L5/setup.e1.2.webp",
+  "drawn": true,
+  "ar": 1.328,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.9362,
+   0.94
+  ]
+ },
  "setup.e2.0": {
   "src": "media/img/sci.energy.heat.L5/setup.e2.0.webp",
   "drawn": true,

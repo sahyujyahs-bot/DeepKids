@@ -58,6 +58,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.16": {
+  "src": "media/img/sci.animal-behaviour.migration.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.38,
+  "crop": [
+   0.0213,
+   0.015,
+   0.9575,
+   0.925
+  ]
+ },
  "expl.17": {
   "src": "media/img/sci.animal-behaviour.migration.L5/expl.17.webp",
   "drawn": true,

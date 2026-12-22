@@ -70,6 +70,17 @@
    0.745
   ]
  },
+ "expl.15": {
+  "src": "media/img/sci.genetics.reading-genomes.L5/expl.15.webp",
+  "drawn": true,
+  "ar": 1.491,
+  "crop": [
+   0.0,
+   0.0133,
+   0.9988,
+   0.8933
+  ]
+ },
  "expl.16": {
   "src": "media/img/sci.genetics.reading-genomes.L5/expl.16.webp",
   "drawn": true,

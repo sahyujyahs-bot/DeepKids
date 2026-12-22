@@ -97,6 +97,17 @@
    0.8483
   ]
  },
+ "expl.8": {
+  "src": "media/img/sci.body.skeleton.L4/expl.8.webp",
+  "drawn": true,
+  "ar": 1.371,
+  "crop": [
+   0.0075,
+   0.0133,
+   0.96,
+   0.9333
+  ]
+ },
  "expl.9": {
   "src": "media/img/sci.body.skeleton.L4/expl.9.webp",
   "drawn": true,

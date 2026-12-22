@@ -10,6 +10,17 @@
    0.81
   ]
  },
+ "expl.1": {
+  "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.1.webp",
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.1075,
+   0.015,
+   0.7988,
+   0.955
+  ]
+ },
  "expl.10": {
   "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.10.webp",
   "drawn": true,
@@ -63,6 +74,17 @@
    0.0333,
    0.8788,
    0.8667
+  ]
+ },
+ "expl.15": {
+  "src": "media/img/sci.the-very-small.waves-of-matter.L5/expl.15.webp",
+  "drawn": true,
+  "ar": 1.571,
+  "crop": [
+   0.01,
+   0.0133,
+   0.98,
+   0.8317
   ]
  },
  "expl.16": {

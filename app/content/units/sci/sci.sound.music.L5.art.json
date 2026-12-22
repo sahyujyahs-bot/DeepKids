@@ -316,6 +316,17 @@
    0.8639
   ]
  },
+ "setup.e1.3": {
+  "src": "media/img/sci.sound.music.L5/setup.e1.3.webp",
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0575,
+   0.0183,
+   0.885,
+   0.93
+  ]
+ },
  "setup.e2.0": {
   "src": "media/img/sci.sound.music.L5/setup.e2.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -325,6 +336,17 @@
   "src": "media/img/sci.sound.music.L5/setup.e2.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.sound.music.L5/setup.e2.2.webp",
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0262,
+   0.0183,
+   0.9325,
+   0.9533
+  ]
  },
  "story.0": {
   "src": "media/img/sci.sound.music.L5/story.0.webp",
@@ -388,6 +410,28 @@
    0.0217,
    0.835,
    0.85
+  ]
+ },
+ "term.12": {
+  "src": "media/img/sci.sound.music.L5/term.12.webp",
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.095,
+   0.0183,
+   0.785,
+   0.9383
+  ]
+ },
+ "term.13": {
+  "src": "media/img/sci.sound.music.L5/term.13.webp",
+  "drawn": true,
+  "ar": 1.115,
+  "crop": [
+   0.095,
+   0.0183,
+   0.785,
+   0.9383
   ]
  },
  "term.14": {
@@ -521,6 +565,28 @@
    0.6533
   ]
  },
+ "term.26": {
+  "src": "media/img/sci.sound.music.L5/term.26.webp",
+  "drawn": true,
+  "ar": 1.032,
+  "crop": [
+   0.0662,
+   0.0183,
+   0.755,
+   0.975
+  ]
+ },
+ "term.27": {
+  "src": "media/img/sci.sound.music.L5/term.27.webp",
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.045,
+   0.0183,
+   0.8775,
+   0.9217
+  ]
+ },
  "term.28": {
   "src": "media/img/sci.sound.music.L5/term.28.webp",
   "drawn": true,
@@ -532,6 +598,17 @@
    0.8317
   ]
  },
+ "term.29": {
+  "src": "media/img/sci.sound.music.L5/term.29.webp",
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.0812,
+   0.0183,
+   0.8362,
+   0.9767
+  ]
+ },
  "term.3": {
   "src": "media/img/sci.sound.music.L5/term.3.webp",
   "drawn": true,
@@ -541,6 +618,28 @@
    0.02,
    0.6038,
    0.8917
+  ]
+ },
+ "term.30": {
+  "src": "media/img/sci.sound.music.L5/term.30.webp",
+  "drawn": true,
+  "ar": 1.142,
+  "crop": [
+   0.0825,
+   0.0183,
+   0.8362,
+   0.9767
+  ]
+ },
+ "term.31": {
+  "src": "media/img/sci.sound.music.L5/term.31.webp",
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.07,
+   0.0183,
+   0.86,
+   0.9433
   ]
  },
  "term.32": {

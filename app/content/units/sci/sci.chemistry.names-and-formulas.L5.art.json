@@ -578,6 +578,17 @@
    0.9079
   ]
  },
+ "story.2": {
+  "src": "media/img/sci.chemistry.names-and-formulas.L5/story.2.webp",
+  "drawn": true,
+  "ar": 1.445,
+  "crop": [
+   0.0575,
+   0.115,
+   0.8812,
+   0.8133
+  ]
+ },
  "story.3": {
   "src": "media/img/sci.chemistry.names-and-formulas.L5/story.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

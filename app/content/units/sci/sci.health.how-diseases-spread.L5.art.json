@@ -353,6 +353,17 @@
    0.885
   ]
  },
+ "term.17": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/term.17.webp",
+  "drawn": true,
+  "ar": 1.548,
+  "crop": [
+   0.02,
+   0.0467,
+   0.96,
+   0.8267
+  ]
+ },
  "term.18": {
   "src": "media/img/sci.health.how-diseases-spread.L5/term.18.webp",
   "drawn": true,
@@ -443,6 +454,17 @@
   "src": "media/img/sci.health.how-diseases-spread.L5/term.27.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.28": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/term.28.webp",
+  "drawn": true,
+  "ar": 1.355,
+  "crop": [
+   0.0325,
+   0.0367,
+   0.935,
+   0.92
+  ]
  },
  "term.29": {
   "src": "media/img/sci.health.how-diseases-spread.L5/term.29.webp",
@@ -599,6 +621,17 @@
    0.0333,
    0.9038,
    0.7283
+  ]
+ },
+ "term.5": {
+  "src": "media/img/sci.health.how-diseases-spread.L5/term.5.webp",
+  "drawn": true,
+  "ar": 1.328,
+  "crop": [
+   0.0488,
+   0.0367,
+   0.9312,
+   0.935
   ]
  },
  "term.6": {

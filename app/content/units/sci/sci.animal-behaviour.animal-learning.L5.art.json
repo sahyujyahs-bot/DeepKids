@@ -352,6 +352,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "term.18": {
+  "src": "media/img/sci.animal-behaviour.animal-learning.L5/term.18.webp",
+  "drawn": true,
+  "ar": 0.972,
+  "crop": [
+   0.1812,
+   0.0133,
+   0.6925,
+   0.95
+  ]
+ },
  "term.19": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/term.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

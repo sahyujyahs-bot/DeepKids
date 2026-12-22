@@ -109,6 +109,28 @@
    0.89
   ]
  },
+ "expl.18": {
+  "src": "media/img/sci.motion.momentum.L5/expl.18.webp",
+  "drawn": true,
+  "ar": 1.336,
+  "crop": [
+   0.03,
+   0.0183,
+   0.945,
+   0.9433
+  ]
+ },
+ "expl.19": {
+  "src": "media/img/sci.motion.momentum.L5/expl.19.webp",
+  "drawn": true,
+  "ar": 1.403,
+  "crop": [
+   0.01,
+   0.0183,
+   0.9712,
+   0.9233
+  ]
+ },
  "expl.2": {
   "src": "media/img/sci.motion.momentum.L5/expl.2.webp",
   "drawn": true,

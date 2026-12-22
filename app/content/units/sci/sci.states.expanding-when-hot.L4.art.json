@@ -345,6 +345,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "story.3": {
+  "src": "media/img/sci.states.expanding-when-hot.L4/story.3.webp",
+  "drawn": true,
+  "ar": 1.393,
+  "crop": [
+   0.03,
+   0.0133,
+   0.94,
+   0.9
+  ]
+ },
  "summary": {
   "src": "media/img/sci.states.expanding-when-hot.L4/summary.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -417,6 +428,17 @@
    0.18,
    1.0,
    0.82
+  ]
+ },
+ "term.17": {
+  "src": "media/img/sci.states.expanding-when-hot.L4/term.17.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.1212,
+   0.0133,
+   0.6962,
+   0.745
   ]
  },
  "term.18": {
@@ -633,6 +655,17 @@
    0.0467,
    0.89,
    0.915
+  ]
+ },
+ "term.9": {
+  "src": "media/img/sci.states.expanding-when-hot.L4/term.9.webp",
+  "drawn": true,
+  "ar": 0.938,
+  "crop": [
+   0.165,
+   0.015,
+   0.665,
+   0.945
   ]
  }
 }

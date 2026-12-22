@@ -126,6 +126,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.7": {
+  "src": "media/img/sci.india.unity-in-diversity.L5/expl.7.webp",
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.0325,
+   0.015,
+   0.87,
+   0.9617
+  ]
+ },
  "expl.8": {
   "src": "media/img/sci.india.unity-in-diversity.L5/expl.8.webp",
   "drawn": true,
@@ -566,6 +577,17 @@
    0.6133
   ]
  },
+ "term.13": {
+  "src": "media/img/sci.india.unity-in-diversity.L5/term.13.webp",
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.035,
+   0.015,
+   0.8638,
+   0.9583
+  ]
+ },
  "term.14": {
   "src": "media/img/sci.india.unity-in-diversity.L5/term.14.webp",
   "drawn": true,
@@ -730,6 +752,17 @@
   "src": "media/img/sci.india.unity-in-diversity.L5/term.32.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.33": {
+  "src": "media/img/sci.india.unity-in-diversity.L5/term.33.webp",
+  "drawn": true,
+  "ar": 1.019,
+  "crop": [
+   0.1325,
+   0.0067,
+   0.7262,
+   0.95
+  ]
  },
  "term.34": {
   "src": "media/img/sci.india.unity-in-diversity.L5/term.34.webp",

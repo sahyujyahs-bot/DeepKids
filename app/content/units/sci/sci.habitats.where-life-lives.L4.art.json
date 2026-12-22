@@ -289,10 +289,32 @@
   "drawn": true,
   "ar": 1.333
  },
+ "summary": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/summary.webp",
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.02,
+   0.04,
+   0.9162,
+   0.9567
+  ]
+ },
  "term.1": {
   "src": "media/img/sci.habitats.where-life-lives.L4/term.1.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.10": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.10.webp",
+  "drawn": true,
+  "ar": 0.876,
+  "crop": [
+   0.1875,
+   0.015,
+   0.625,
+   0.9517
+  ]
  },
  "term.11": {
   "src": "media/img/sci.habitats.where-life-lives.L4/term.11.webp",

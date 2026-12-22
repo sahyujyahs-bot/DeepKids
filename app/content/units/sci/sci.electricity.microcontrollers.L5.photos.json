@@ -1,0 +1,17 @@
+[
+ {
+  "src": "media/img/sci.electricity.microcontrollers.L5/photo.0.webp",
+  "caption": "An Arduino board. The black chip on it is a microcontroller, a tiny computer that follows a list of steps.",
+  "credit": "Tomasz_Mikolajczyk, via Pixabay"
+ },
+ {
+  "src": "media/img/sci.electricity.microcontrollers.L5/photo.1.webp",
+  "caption": "An Arduino board wired to a breadboard with a small light: the microcontroller can switch the light on and off.",
+  "credit": "Tomasz_Mikolajczyk, via Pixabay"
+ },
+ {
+  "src": "media/img/sci.electricity.microcontrollers.L5/photo.2.webp",
+  "caption": "A traffic light shows red, yellow and green in turn. A small controller follows a list of steps to change the lights.",
+  "credit": "Didgeman, via Pixabay"
+ }
+]

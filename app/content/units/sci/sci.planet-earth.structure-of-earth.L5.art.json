@@ -53,6 +53,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.14": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/expl.14.webp",
+  "credit": "Plate positions: Merdith et al. 2021 and Müller et al. 2019 plate models (CC BY 4.0); coastlines Natural Earth (public domain). Drawn for DeepKids",
+  "ar": 1.145,
+  "crop": [
+   0.1638,
+   0.0183,
+   0.8288,
+   0.965
+  ]
+ },
+ "expl.15": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/expl.15.webp",
+  "credit": "Plate positions: Merdith et al. 2021 and Müller et al. 2019 plate models (CC BY 4.0); coastlines Natural Earth (public domain). Drawn for DeepKids",
+  "ar": 1.333
+ },
  "expl.16": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L5/expl.16.webp",
   "drawn": true,
@@ -128,6 +144,17 @@
    0.0333,
    0.975,
    0.745
+  ]
+ },
+ "expl.22": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/expl.22.webp",
+  "credit": "Plate positions: Merdith et al. 2021 and Müller et al. 2019 plate models (CC BY 4.0); coastlines Natural Earth (public domain). Drawn for DeepKids",
+  "ar": 1.032,
+  "crop": [
+   0.12,
+   0.0183,
+   0.76,
+   0.9817
   ]
  },
  "expl.23": {
@@ -449,6 +476,17 @@
   "src": "media/img/sci.planet-earth.structure-of-earth.L5/term.25.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.26": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/term.26.webp",
+  "credit": "Plate positions: Merdith et al. 2021 and Müller et al. 2019 plate models (CC BY 4.0); coastlines Natural Earth (public domain). Drawn for DeepKids",
+  "ar": 0.92,
+  "crop": [
+   0.1638,
+   0.0183,
+   0.6775,
+   0.9817
+  ]
  },
  "term.27": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L5/term.27.webp",

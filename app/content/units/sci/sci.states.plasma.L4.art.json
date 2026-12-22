@@ -408,6 +408,17 @@
    0.5583
   ]
  },
+ "term.16": {
+  "src": "media/img/sci.states.plasma.L4/term.16.webp",
+  "drawn": true,
+  "ar": 1.237,
+  "crop": [
+   0.075,
+   0.015,
+   0.8938,
+   0.9633
+  ]
+ },
  "term.17": {
   "src": "media/img/sci.states.plasma.L4/term.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

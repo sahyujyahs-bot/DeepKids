@@ -9,6 +9,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L4/expl.2.webp",
+  "drawn": true,
+  "ar": 1.447,
+  "crop": [
+   0.0375,
+   0.015,
+   0.9188,
+   0.8467
+  ]
+ },
  "expl.3": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L4/expl.3.webp",
   "drawn": true,

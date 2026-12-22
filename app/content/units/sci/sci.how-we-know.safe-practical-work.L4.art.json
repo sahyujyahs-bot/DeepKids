@@ -127,6 +127,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.6": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.6.webp",
+  "drawn": true,
+  "ar": 1.375,
+  "crop": [
+   0.0475,
+   0.0767,
+   0.9075,
+   0.88
+  ]
+ },
  "expl.7": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.7.webp",
   "drawn": true,
