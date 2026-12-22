@@ -1,0 +1,114 @@
+{
+  "sci.how-we-know.asking-questions": [
+    {
+      "id": "mystery-dabba",
+      "title": "The mystery dabba",
+      "why": "Tilt a shut dabba, use the clues of sound and weight to guess what is inside, then lift the lid."
+    }
+  ],
+  "sci.how-we-know.fair-tests": [
+    {
+      "id": "paper-spinner-drops",
+      "title": "The paper spinner: drop it again and again",
+      "why": "Change only the wing length, drop each spinner many times and see why one drop is not enough."
+    }
+  ],
+  "sci.how-we-know.measuring-things": [
+    {
+      "id": "water-clock",
+      "title": "The dripping bottle clock",
+      "why": "Run a bottle with a hole and see that the water level falls fast at first and slowly at the end."
+    }
+  ],
+  "sci.how-we-know.stories-of-discovery": [
+    {
+      "id": "water-drop-lens",
+      "title": "The water-drop lens",
+      "why": "Change the size of the hole and see how a smaller, rounder drop makes the dots of a photo look bigger."
+    }
+  ],
+  "sci.nothing-and-forever.zero": [
+    {
+      "id": "katori-abacus",
+      "title": "The katori abacus: what the 0 holds",
+      "why": "Put beans in katoris for hundreds, tens and ones, then take the empty katori away and see the number change."
+    }
+  ],
+  "sci.order-chaos.chance": [
+    {
+      "id": "toss-lab",
+      "title": "The toss lab: one toss, many tosses",
+      "why": "Toss a coin, a die or two dice up to a thousand times and watch the tally jump about at first and then settle."
+    }
+  ],
+  "sci.order-chaos.counting-ways": [
+    {
+      "id": "meru-board",
+      "title": "The Meru Prastara board",
+      "why": "Drop balls through rows of pegs and see that the bins with more paths leading to them fill up most."
+    }
+  ],
+  "sci.space-time.relativity": [
+    {
+      "id": "find-the-phone",
+      "title": "Find the phone: times into distances",
+      "why": "Three satellites draw circles that meet at the phone, until a wrong clock pulls the circles apart."
+    }
+  ],
+  "sci.space-time.time": [
+    {
+      "id": "light-clock",
+      "title": "The light clock",
+      "why": "Slide a clock made of light sideways and see its light take a longer path, so it ticks more slowly."
+    }
+  ],
+  "sci.story-of-universe.fate-of-universe": [
+    {
+      "id": "three-futures",
+      "title": "Three futures for the universe",
+      "why": "Run time forward under three ideas about dark energy and see galaxy groups thin out, come apart or fall back together."
+    }
+  ],
+  "sci.the-very-small.particle-zoo": [
+    {
+      "id": "build-from-quarks",
+      "title": "Build it from quarks",
+      "why": "Choose up and down quarks, add their thirds of charge to a whole number, then try to pull one quark out."
+    }
+  ],
+  "sci.the-very-small.quantum": [
+    {
+      "id": "ramp-or-staircase",
+      "title": "Ramp or staircase: counted amounts",
+      "why": "An eraser rests anywhere on a ramp but only on the steps of a staircase, and tiny steps look like a ramp."
+    }
+  ],
+  "sci.frontiers.human-enhancement": [
+    {
+      "id": "pacemaker-beat",
+      "title": "A pacemaker keeps time",
+      "why": "Slow the heart's own signal, switch the pacemaker on and see it send a pulse only when a beat is late."
+    }
+  ],
+  "sci.frontiers.synthetic-life": [
+    {
+      "id": "strips-overlap",
+      "title": "Ten strips, one page",
+      "why": "Join ten short DNA strips by their matching ends, then see why strips with no overlaps cannot be put in order."
+    }
+  ],
+  "sci.how-we-know.safe-practical-work": [
+    {
+      "id": "read-it-right",
+      "title": "Read it right",
+      "why": "Look at a scale from above, from below and at eye level, and see the reading shift."
+    }
+  ],
+  "sci.the-very-small.unfinished-theories": [
+    {
+      "id": "sheet-and-marbles",
+      "title": "Stretched sheet and marbles",
+      "why": "Roll a marble past a heavy ball on a sheet, then see the three ways this famous model misleads."
+    }
+  ]
+}
