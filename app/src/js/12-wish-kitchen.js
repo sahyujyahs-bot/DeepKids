@@ -429,7 +429,7 @@ Object.assign(MOSIM, {
           6: "3 to 1: Pa, in the octave above",
           7: "7 to 2: not one of the usual twelve notes, so it may sound a little off",
           8: "4 to 1: Sa, two octaves above",
-          9: "9 to 2: Ri, in the octave above",
+          9: "9 to 2: Ri, two octaves above",
         };
       KITCHEN_SOUND.vals = v;
       if (el.dataset.hum) kitchenHumTune(v);
@@ -449,11 +449,11 @@ Object.assign(MOSIM, {
   bow: {
     sliders: () => [
       ["press", "Bow pressure", [0, 100, 45], ""],
-      ["near", "From the bridge", [4, 30, 15], " %"],
+      ["near", "From the bridge", [5, 30, 15], " %"],
     ],
     draw(p, v) {
-      const lo = 300 / v.near,
-        hi = 15750 / v.near ** 2,
+      const lo = 4500 / v.near ** 2,
+        hi = 1050 / v.near,
         mode = v.press < lo ? "light" : v.press > hi ? "heavy" : "good",
         ub = 1 - v.near / 100,
         xb = kitNum(10 + 100 * ub),

@@ -435,7 +435,7 @@
      "views": [
       {
        "who": "L. S. Rao and other excavators of the Archaeological Survey of India at Bhirrana, Haryana, and a team led by Anindya Sarkar at IIT Kharagpur (2016)",
-       "view": "Charcoal from the lowest layers at Bhirrana gave dates of 9,000 years ago or more, so village life there began very early and grew into the Indus cities."
+       "view": "Charcoal from the lowest layers at Bhirrana gave radiocarbon dates of about 8,000 years ago, and the team estimated that the first village there was more than 9,000 years old, so village life there began very early and grew into the Indus cities."
       },
       {
        "who": "Other archaeologists who have reviewed those dates",
@@ -856,7 +856,7 @@
     {
      "type": "know",
      "title": "Three cities you can visit in India",
-     "text": "Dholavira stands on Khadir island in the salt desert of Kutch, Gujarat, where almost no rain falls for most of the year. Its people built dams across two seasonal streams and cut a chain of huge tanks into the rock, so that every drop of monsoon rain was led into storage. Unlike the brick cities, Dholavira is built largely of stone. Near one gate, diggers found ten large signs of the Indus script, each about 37 cm high, that had once been set on a board: perhaps the oldest signboard in the world. Dholavira became a UNESCO World Heritage Site in 2021.\n\nLothal, near the Gulf of Khambhat in Gujarat, was a small town of bead-makers and traders. Beside it lies a brick basin more than 200 metres long. S. R. Rao, who dug Lothal, said it was a dockyard where boats came in at high tide. Others, beginning with Lawrence Leshnik in 1968, argued it was a tank for drinking water or for fields. In 2024 a team at IIT Gandhinagar studied old river channels in satellite pictures and reported that a branch of the Sabarmati once flowed past the town, which supports the dockyard. The question is not closed for everyone.\n\nRakhigarhi in Haryana is the largest Indus site in India, spread over several mounds with a living village on top. In 2019 scientists read DNA from a woman buried there about 4,500 years ago. Hers is the only Indus-city genome read so far, and what it means for the story of India's peoples is argued about: we return to it in session eleven.",
+     "text": "Dholavira stands on Khadir island in the salt desert of Kutch, Gujarat, where almost no rain falls for most of the year. Its people built dams across two seasonal streams and cut a chain of huge tanks into the rock, so that every drop of monsoon rain was led into storage. Unlike the brick cities, Dholavira is built largely of stone. Near one gate, diggers found ten large signs of the Indus script, each about 37 cm high, that had once been set on a board: perhaps the oldest signboard in the world. Dholavira became a UNESCO World Heritage Site in 2021.\n\nLothal, near the Gulf of Khambhat in Gujarat, was a small town of bead-makers and traders. Beside it lies a brick basin more than 200 metres long. S. R. Rao, who dug Lothal, said it was a dockyard where boats came in at high tide. Others, beginning with Lawrence Leshnik in 1968, argued it was a tank for drinking water or for fields. In 2024 a team at IIT Gandhinagar studied old river channels in satellite pictures and reported that a branch of the Sabarmati once flowed past the town, which supports the dockyard. The question is not closed for everyone.\n\nRakhigarhi in Haryana is the largest Indus site in India, spread over several mounds with a living village on top. In 2019 scientists read DNA from a woman buried there about 4,500 years ago. Hers was the first genome read from an Indus city (in 2019, from the one burial out of 61 tested that kept enough DNA), and what it means for the story of India's peoples is argued about: we return to it in session eleven.",
      "unit": "sci.water.rainwater-harvesting"
     },
     {
@@ -1066,7 +1066,7 @@
     {
      "type": "know",
      "title": "The stone cubes",
-     "text": "All across the Indus region, diggers find small cubes of a hard banded stone called chert, cut very exactly and polished, with no marks on them. They are weights.\n\nWhen they are put in order, the smaller ones follow a pattern. Call the lightest common one 1. Then come 2, 4, 8, 16, 32 and 64: seven cubes, each double the one before. The unit weighs about 0.87 of a gram, less than a paper clip. The cube found most often is the '16', about 13.7 grams. Above 64, the heavier weights change to steps like 160, 200, 320 and 640: doubling mixed with tens.\n\nThe weights found at Harappa match those found at Dholavira and Lothal, over a thousand kilometres away, and they stayed the same for about 700 years. No ancient neighbour had a system this even.\n\nWhy start at about 0.87 gram? Many researchers think the base was a seed. The small red-and-black seed of the gunja plant (kundumani in Tamil, ratti in Hindi) is famous for being nearly the same weight from seed to seed, and Indian jewellers weighed gold in ratti until recent times. About eight ratti make one Harappan unit. This is a reasonable idea, not a proven one. The Harappans measured length carefully too: a piece of an ivory scale found at Lothal has lines only about 1.7 millimetres apart.",
+     "text": "All across the Indus region, diggers find small cubes of a hard banded stone called chert, cut very exactly and polished, with no marks on them. They are weights.\n\nWhen they are put in order, the smaller ones follow a pattern. Call the lightest common one 1. Then come 2, 4, 8, 16, 32 and 64: seven cubes, each double the one before. The unit weighs about 0.86 of a gram, less than a paper clip. The cube found most often is the '16', about 13.7 grams. Above 64, the heavier weights change to steps like 160, 200, 320 and 640: doubling mixed with tens.\n\nThe weights found at Harappa match those found at Dholavira and Lothal, over a thousand kilometres away, and they stayed the same for about 700 years. No ancient neighbour had a system this even.\n\nWhy start at about 0.87 gram? Many researchers think the base was a seed. The small red-and-black seed of the gunja plant (kundumani in Tamil, ratti in Hindi) is famous for being nearly the same weight from seed to seed, and Indian jewellers weighed gold in ratti until recent times. One idea is that about eight ratti seeds, each roughly a tenth of a gram, make one Harappan unit. This is a reasonable idea, not a proven one. The Harappans measured length carefully too: a piece of an ivory scale found at Lothal has lines only about 1.7 millimetres apart.",
      "unit": "math.weight-capacity.weight"
     },
     {
@@ -1087,8 +1087,8 @@
        "eq": "45 = 32 + 8 + 4 + 1"
       },
       {
-       "t": "In grams, the '16' cube is 16 units of about 0.87 g.",
-       "eq": "16 × 0.87 = 13.92, about 14 g"
+       "t": "In grams, the '16' cube is 16 units of about 0.86 g.",
+       "eq": "16 × 0.86 = 13.76, about 14 g"
       }
      ],
      "ask": [
@@ -1316,7 +1316,7 @@
      "who": "Alice Kober",
      "when": "1906–1950",
      "where": "Brooklyn, New York, USA",
-     "text": "Linear B is a script found on clay tablets in Crete and Greece. Alice Kober, a college teacher, worked on it at her dining table after her classes, for years. Paper was scarce during the war, so she cut tens of thousands of small cards by hand from old greeting cards and book covers and filed them in empty cigarette cartons. Without guessing at the language, she proved that the words changed their endings in regular sets, the way 'walk, walks, walked' do. That showed how the signs must be linked. She died in 1950, aged 43. Two years later Michael Ventris used her method to read Linear B as an early form of Greek.",
+     "text": "Linear B is a script found on clay tablets in Crete and Greece. Alice Kober, a college teacher, worked on it at her dining table after her classes, for years. Paper was scarce during the war, so she cut tens of thousands of small cards by hand from old exam books, greeting cards and envelopes and filed them in empty cigarette cartons. Without guessing at the language, she proved that the words changed their endings in regular sets, the way 'walk, walks, walked' do. That showed how the signs must be linked. She died in 1950, aged 43. Two years later Michael Ventris used her method to read Linear B as an early form of Greek.",
      "credit": "For decades the story was told as Ventris's alone. Kober's part was restored largely by later writers who went back to her papers."
     },
     {
@@ -1490,7 +1490,7 @@
     {
      "type": "know",
      "title": "Three river lands",
-     "text": "Mesopotamia means 'between the rivers': the Tigris and Euphrates, in today's Iraq. By about 3300 BCE the city of Uruk held tens of thousands of people. There was little stone or timber, so people built with mud brick and wrote on clay. Floods came at the wrong time for the crops, so farmers dug canals, and canals need many hands and much agreement. The land was a patchwork of city-states (Ur, Uruk, Lagash and others) that traded and fought. Their traders knew the Indus people: Indus seals and carnelian beads have been found at Ur, and Mesopotamian tablets speak of ships from a land called Meluhha, which most scholars think was the Indus region.\n\nEgypt lay along the Nile, which rose every summer and left a coat of black mud on the fields. The Egyptians called their country Kemet, 'the black land'. It was joined into one kingdom about 3100 BCE, and the largest pyramids were built between about 2600 and 2500 BCE, in the very years when Mohenjo-daro was being laid out.\n\nIn China, farmers along the Yellow River grew millet in soft yellow soil that the river carries by the tonne. The river also changed course and drowned whole districts, again and again. By about 1600 BCE the Shang kings ruled there, with bronze-casting of great skill. Further south, on the Yangtze, the rice-growing city of Liangzhu, with large dams and fine jade work, had risen and ended a thousand years before the Shang.\n\nFour river lands, then, counting the Indus. They shared the big ideas: stored grain, cities, record-keeping. They did not share a plan. Egypt put its wealth into tombs for kings. The Indus cities put theirs into wells and drains.",
+     "text": "Mesopotamia means 'between the rivers': the Tigris and Euphrates, in today's Iraq. By about 3000 BCE the city of Uruk held tens of thousands of people. There was little stone or timber, so people built with mud brick and wrote on clay. Floods came at the wrong time for the crops, so farmers dug canals, and canals need many hands and much agreement. The land was a patchwork of city-states (Ur, Uruk, Lagash and others) that traded and fought. Their traders knew the Indus people: Indus seals and carnelian beads have been found at Ur, and Mesopotamian tablets speak of ships from a land called Meluhha, which most scholars think was the Indus region.\n\nEgypt lay along the Nile, which rose every summer and left a coat of black mud on the fields. The Egyptians called their country Kemet, 'the black land'. It was joined into one kingdom about 3100 BCE, and the largest pyramids were built between about 2600 and 2500 BCE, in the very years when Mohenjo-daro was being laid out.\n\nIn China, farmers along the Yellow River grew millet in soft yellow soil that the river carries by the tonne. The river also changed course and drowned whole districts, again and again. By about 1600 BCE the Shang kings ruled there, with bronze-casting of great skill. Further south, on the Yangtze, the rice-growing city of Liangzhu, with large dams and fine jade work, had risen and ended about seven hundred years before the Shang.\n\nFour river lands, then, counting the Indus. They shared the big ideas: stored grain, cities, record-keeping. They did not share a plan. Egypt put its wealth into tombs for kings. The Indus cities put theirs into wells and drains.",
      "unit": "sci.water.rivers"
     },
     {
@@ -2544,7 +2544,7 @@
          -600,
          -322
         ],
-        "say": "Many states share the north; Magadha in Bihar grows strongest. The Buddha and Mahavira teach. Far south, a brick-built town stands by the Vaigai river at Keeladi. Iron is in use across the land."
+        "say": "Many states share the north; Magadha in Bihar grows strongest. The Buddha and Mahavira teach. Far south, a brick-built town stands by the Vaigai river at Keeladi (its earliest date is argued over: see the end of this session). Iron is in use across the land."
        },
        {
         "at": [
@@ -2641,7 +2641,7 @@
       },
       {
        "who": "The Archaeological Survey of India, in 2025",
-       "view": "It asked for the report to be revised, saying the earliest dates need more evidence and that the first phase may begin no earlier than about 300 BCE. He declined to change his findings. The matter has become a public dispute between the state and the central government."
+       "view": "It asked for the report to be revised, saying the proposed 8th to 5th century BCE dates needed stronger justification, and that the earliest phase may fall around 300 BCE. He declined to change his findings. The matter has become a public dispute between the state and the central government."
       },
       {
        "who": "Specialists in scripts",

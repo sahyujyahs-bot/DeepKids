@@ -211,7 +211,7 @@
      "who": "Kanada and the Vaisheshika thinkers, Jain thinkers, and Leucippus and Democritus",
      "when": "Somewhere between about 2,600 and 2,200 years ago; the exact dates are not known",
      "where": "India and Greece, separately",
-     "text": "These thinkers did your halving race in their heads. In India, Kanada, who is named as the founder of the Vaisheshika school, reasoned that cutting cannot go on for ever, so there must be a last, smallest piece. The Sanskrit word is paramanu. The Vaisheshika texts say that paramanus cannot be seen, are never destroyed, and join in twos and then in threes to build the things we see. Jain thinkers also taught that matter is built of paramanus. In Greece, Leucippus and his student Democritus reached a similar idea and called the piece atomos.\n\nNone of them could test the idea. It was careful reasoning, not experiment, and their atoms are not the same as the atoms of today's science. Other great thinkers, such as Aristotle in Greece, argued just as carefully that matter is smooth and can be cut for ever. For two thousand years nobody could say who was right.",
+     "text": "These thinkers did your halving race in their heads. In India, Kanada, who is named as the founder of the Vaisheshika school, reasoned that cutting cannot go on for ever, so there must be a last, smallest piece. The Sanskrit word is paramanu. The Vaisheshika texts say that paramanus cannot be seen and are never destroyed, and later writers of the school explained how they join in twos and then in threes to build the things we see. Jain thinkers also taught that matter is built of paramanus. In Greece, Leucippus and his student Democritus reached a similar idea and called the piece atomos.\n\nNone of them could test the idea. It was careful reasoning, not experiment, and their atoms are not the same as the atoms of today's science. Other great thinkers, such as Aristotle in Greece, argued just as carefully that matter is smooth and can be cut for ever. For two thousand years nobody could say who was right.",
      "credit": "Many books begin the story of the atom with Democritus alone. The Indian schools reasoned their way to the idea on their own, and Leucippus, who taught Democritus, is hardly ever mentioned."
     },
     {
@@ -338,7 +338,7 @@
       "Nearly all went through, but about 1 in 8,000 bounced back towards the source"
      ],
      "answer": 2,
-     "why": "Nearly all went through, and about 1 in 8,000 came back. Nobody had expected even one. It was like your round two: most marbles pass, and now and then one hits something small and hard. The surprise told them that an atom has a tiny, heavy centre."
+     "why": "Nearly all went through, and about 1 in 8,000 came back. (That share is from their first count, made with platinum; thin gold gave a share of the same tiny size.) Nobody had expected even one. It was like your round two: most marbles pass, and now and then one hits something small and hard. The surprise told them that an atom has a tiny, heavy centre."
     },
     {
      "type": "play",
@@ -476,7 +476,7 @@
      "type": "history",
      "title": "Thirty-five years to take the atom apart",
      "when": "1897 to 1932",
-     "text": "1897: Thomson finds the electron. 1909: Geiger and Marsden see alpha particles bounce back. 1911: Rutherford explains it with the nucleus. 1920: the proton gets its name. 1932: Chadwick finds the neutron.\n\nOne person usually left out of this story is Harriet Brooks (1876 to 1933), Rutherford's first research student, in Canada. She did early work on radioactivity, including on the radioactive gas now called radon. When she became engaged to be married, the women's college where she taught told her she would have to give up her post. She wrote back that it was her duty to her work and to women not to accept that. In those years many women scientists were pushed out in the same way."
+     "text": "1897: Thomson finds the electron. 1909: Geiger and Marsden see alpha particles bounce back. 1911: Rutherford explains it with the nucleus. 1920: the proton gets its name. 1932: Chadwick finds the neutron.\n\nOne person usually left out of this story is Harriet Brooks (1876 to 1933), Rutherford's first research student, in Canada. She did early work on radioactivity, including on the radioactive gas now called radon. When she became engaged to be married, the women's college where she taught told her she would have to give up her post. She wrote back that it was her duty to her profession and to her sex not to accept that. In those years many women scientists were pushed out in the same way."
     },
     {
      "type": "notebook",
@@ -676,8 +676,8 @@
      "who": "Jagadish Chandra Bose",
      "when": "1858 to 1937; his short-wave experiments were done from 1894 to 1900",
      "where": "Presidency College, Calcutta (now Kolkata)",
-     "text": "Bose taught physics at Presidency College, where he was at first offered much less pay than British professors for the same work. He refused to accept any salary for three years in protest, and went on teaching, until the college gave way. He had no proper laboratory, so he built his instruments himself in a very small room.\n\nWith them he made and detected waves only 5 millimetres long, far shorter than anyone else was using, and showed that they behave just as light does: they reflect, bend and can be blocked or turned by the right materials. In 1895, at a public showing in Calcutta, his waves passed through walls, rang a bell and set off a small charge of gunpowder in another room. Waves of this length are used today in radar and in fast phone networks. Bose did not want to earn money from patents; he believed discoveries should be free for all to use.",
-     "credit": "A study published in 1998 by the engineers' society IEEE found that the detector used for Guglielmo Marconi's famous radio signal across the Atlantic in 1901 was a design of Bose's, used without his name. Marconi shared the Nobel Prize in 1909. Bose is not the S. N. Bose you will meet next session: there are two great physicists called Bose in this story."
+     "text": "Bose taught physics at Presidency College, where he was at first offered much less pay than British professors for the same work. In protest he is said to have refused any salary for three years, and went on teaching, until the college gave way. He had no proper laboratory, so he built his instruments himself in a very small room.\n\nWith them he made and detected waves only 5 millimetres long, far shorter than anyone else was using, and showed that they behave just as light does: they reflect, bend and can be blocked or turned by the right materials. In 1895, at a public showing in Calcutta, his waves passed through walls, rang a bell and set off a small charge of gunpowder in another room. Waves of this length are used today in radar and in fast phone networks. Bose was uneasy about earning money from patents; he believed discoveries should be free for all to use.",
+     "credit": "A study published in 1998 by the engineers' society IEEE argued that the detector used for Guglielmo Marconi's famous radio signal across the Atlantic in 1901 was a design of Bose's, used without his name. Not every historian agrees on how large Bose's part was. Marconi shared the Nobel Prize in 1909. Bose is not the S. N. Bose you will meet next session: there are two great physicists called Bose in this story."
     },
     {
      "type": "history",
@@ -847,7 +847,7 @@
     {
      "type": "know",
      "title": "Planck's lumps and Einstein's packets",
-     "text": "In 1900 Max Planck, in Berlin, was trying to explain the colour of the glow from hot things: why iron in a forge goes from dull red to orange to yellow-white as it heats. The best physics of the day gave a nonsense answer. Planck found that the sums came out right only if hot matter gives out light energy in fixed lumps, never in between. The size of a lump is set by the colour of the light: the faster the wave wiggles, the bigger the lump. Planck did not like his own idea. He called it an act of desperation.\n\nIn 1905 Albert Einstein took it seriously. He proposed that light itself travels as separate packets of energy. Violet packets carry nearly twice the energy of red ones. One electron is knocked out by one packet. A red packet is too small for sodium, and a million red packets do not help, because each electron meets them one at a time. That explains the sharp edge you found with the slider.\n\nRobert Millikan, in Chicago, thought the idea must be wrong and spent ten years measuring in order to show it. By 1916 his measurements had proved Einstein right, and he said so. In 1923 Arthur Compton showed that X-ray packets bounce off electrons like one ball off another. The packets were named photons in 1926.",
+     "text": "In 1900 Max Planck, in Berlin, was trying to explain the colour of the glow from hot things: why iron in a forge goes from dull red to orange to yellow-white as it heats. The best physics of the day gave a nonsense answer. Planck found that the sums came out right only if hot matter gives out light energy in fixed lumps, never in between. The size of a lump is set by the colour of the light: the faster the wave wiggles, the bigger the lump. Planck did not like his own idea. Years later he called it an act of desperation.\n\nIn 1905 Albert Einstein took it seriously. He proposed that light itself travels as separate packets of energy. Violet packets carry nearly twice the energy of red ones. One electron is knocked out by one packet. A red packet is too small for sodium, and a million red packets do not help, because each electron meets them one at a time. That explains the sharp edge you found with the slider.\n\nRobert Millikan, in Chicago, thought the idea must be wrong and spent ten years measuring in order to show it. By 1916 his measurements had proved Einstein right, and he said so. In 1923 Arthur Compton showed that X-ray packets bounce off electrons like one ball off another. The packets were named photons in 1926.",
      "unit": "sci.the-very-small.light-wave-or-packet"
     },
     {
@@ -1553,7 +1553,7 @@
      "type": "history",
      "title": "Who was allowed into the laboratory",
      "when": "1933 to 1945",
-     "text": "In 1933 Raman became director of the Indian Institute of Science in Bangalore. That year Kamala Bhagvat, who had topped her class in Bombay, applied to do research there. Raman refused her because she was a woman. She would not accept that. She went to him and demanded a reason, and he let her in on trial for a year. Her work was so good that he opened the institute to women afterwards. As Kamala Sohonie she became, in 1939, the first Indian woman to earn a PhD in a science, at Cambridge, and she spent her life studying the food value of the pulses and palm sap that poor families depend on.\n\nAnna Mani, born in Peermade in Kerala in 1918, did research in Raman's laboratory in the 1940s on the light given out by diamonds and rubies. She published five papers and handed in her thesis. The university refused her the PhD, because she did not hold a master's degree. She went on to lead the making of India's weather instruments and to map the sunshine and wind of the whole country, work that India's solar and wind power still builds on.\n\nA person can make a great discovery and also be unfair. Both things are true of Raman, and a fair history says both."
+     "text": "In 1933 Raman became director of the Indian Institute of Science in Bangalore. That year Kamala Bhagvat, who had topped her class in Bombay, applied to do research there. Raman refused her because she was a woman. She would not accept that. She went to him and demanded a reason, and he let her in on trial for a year, with restrictions. Later he took a few more women into his laboratory, but kept them apart from the men. As Kamala Sohonie she became, in 1939, one of the first Indian women to earn a PhD in a science, at Cambridge (the botanist Janaki Ammal had earned one in the USA in 1931), and she spent her life studying the food value of the pulses and palm sap that poor families depend on.\n\nAnna Mani, born in Peermade in Kerala in 1918, did research in Raman's laboratory in the 1940s on the light given out by diamonds and rubies. She published five papers and handed in her thesis. The university refused her the PhD, because she did not hold a master's degree. She went on to lead the making of India's weather instruments and to map the sunshine and wind of the whole country, work that India's solar and wind power still builds on.\n\nA person can make a great discovery and also be unfair. Both things are true of Raman, and a fair history says both."
     },
     {
      "type": "open",
@@ -1726,7 +1726,7 @@
     {
      "type": "know",
      "title": "Half-life",
-     "text": "The nuclei of some atoms are unstable. Sooner or later such a nucleus throws out a particle and becomes a different element. This is radioactive decay.\n\nFor one nucleus, nobody can say when. And a nucleus does not wear out with time: one that has lasted a million years is exactly as likely to decay in the next second as one made a moment ago. Your coins were like that. A coin that had survived three shakes still had an even chance on the fourth.\n\nFor a crowd, the rule is exact. In a fixed time, half of them decay, whichever half that turns out to be. That time is the half-life, and each kind of nucleus has its own. For one kind of iodine used in hospitals it is 8 days. For carbon-14 it is about 5,730 years. For potassium-40, which is in bananas, in coconut water and in you, it is about 1.25 billion years.\n\nCarbon-14 is how the ages of old wood, cloth, seeds and bone are measured. Every living being takes in carbon-14 while alive and stops at death, and after that the amount halves every 5,730 years. Samples from the dig at Keezhadi in Tamil Nadu were dated in this way to about 2,600 years ago.",
+     "text": "The nuclei of some atoms are unstable. Sooner or later such a nucleus throws out a particle and becomes a different element. This is radioactive decay.\n\nFor one nucleus, nobody can say when. And a nucleus does not wear out with time: one that has lasted a million years is exactly as likely to decay in the next second as one made a moment ago. Your coins were like that. A coin that had survived three shakes still had an even chance on the fourth.\n\nFor a crowd, the rule is exact. In a fixed time, half of them decay, whichever half that turns out to be. That time is the half-life, and each kind of nucleus has its own. For one kind of iodine used in hospitals it is 8 days. For carbon-14 it is about 5,730 years. For potassium-40, which is in bananas, in coconut water and in you, it is about 1.25 billion years.\n\nCarbon-14 is how the ages of old wood, cloth, seeds and bone are measured. Every living being takes in carbon-14 while alive and stops at death, and after that the amount halves every 5,730 years. Samples from the dig at Keezhadi in Tamil Nadu were dated in this way to between about 2,200 and 2,600 years ago, depending on the sample.",
      "unit": "sci.the-very-small.nucleus"
     },
     {
@@ -1930,7 +1930,7 @@
     {
      "type": "know",
      "title": "Tunnelling",
-     "text": "A particle that meets a wall it has too little energy to cross is nearly always turned back. But its wave does not end sharply at the wall. Inside the wall the wave fades quickly, and if the wall is thin enough a little of it is left on the far side. That means there is a small chance of finding the particle there. This is called tunnelling. Nothing is dug and no hole is left. The particle did not borrow energy and climb. It is simply found on the far side, some of the time.\n\nYou saw a cousin of this in your glass. Where there was air between your skin and the glass, the light was turned back completely. Where a ridge touched, light got through. If the gap of air is thinner than one wave of light, some light leaks across a gap it 'cannot' cross. In 1897 Jagadish Chandra Bose, whom you met in session 3, measured exactly this in Calcutta with two prisms and his short radio waves, moving the prisms apart and watching the leak die away. The maths of his leaking waves is the same maths as tunnelling, thirty years before anyone wrote of tunnelling.\n\nIn 1928 George Gamow, a young physicist born in Odessa, and separately Ronald Gurney and Edward Condon, used tunnelling to explain the radioactive decay you modelled with coins. An alpha particle is shut inside a nucleus by a wall it cannot climb. Every so often one tunnels out. A wall only a little thicker makes the wait enormously longer, which is why half-lives run from less than a second to billions of years.\n\nYour phone or pen drive stores what you save by pushing electrons through a very thin wall by tunnelling, and they stay trapped on the other side. And the microscope from session 1 that feels single atoms works by measuring electrons tunnelling across the gap between its needle and the surface.",
+     "text": "A particle that meets a wall it has too little energy to cross is nearly always turned back. But its wave does not end sharply at the wall. Inside the wall the wave fades quickly, and if the wall is thin enough a little of it is left on the far side. That means there is a small chance of finding the particle there. This is called tunnelling. Nothing is dug and no hole is left. The particle did not borrow energy and climb. It is simply found on the far side, some of the time.\n\nYou saw a cousin of this in your glass. Where there was air between your skin and the glass, the light was turned back completely. Where a ridge touched, light got through. If the gap of air is thinner than one wave of light, some light leaks across a gap it 'cannot' cross. In 1897 Jagadish Chandra Bose, whom you met in session 3, measured exactly this in Calcutta with two prisms and his short radio waves, moving the prisms apart and watching the leak die away. Historians of physics now call it the earliest of the tunnelling-type experiments, made thirty years before anyone wrote of tunnelling.\n\nIn 1928 George Gamow, a young physicist born in Odessa, and separately Ronald Gurney and Edward Condon, used tunnelling to explain the radioactive decay you modelled with coins. An alpha particle is shut inside a nucleus by a wall it cannot climb. Every so often one tunnels out. A wall only a little thicker makes the wait enormously longer, which is why half-lives run from less than a second to billions of years.\n\nYour phone or pen drive stores what you save by pushing electrons through a very thin wall by tunnelling, and they stay trapped on the other side. And the microscope from session 1 that feels single atoms works by measuring electrons tunnelling across the gap between its needle and the surface.",
      "unit": "sci.the-very-small.quantum"
     },
     {
@@ -1989,7 +1989,7 @@
      "views": [
       {
        "who": "Aephraim Steinberg's group, University of Toronto (2020)",
-       "view": "They used very cold rubidium atoms and a wall made of laser light, and found that the atoms spend a short but real time inside the wall: well under a thousandth of a second."
+       "view": "They used very cold rubidium atoms and a wall made of laser light, and found that the atoms spend a short but real time inside the wall: about six ten-thousandths of a second."
       },
       {
        "who": "Igor Litvinyuk, Robert Sang and their team, Griffith University, Australia (2019)",
@@ -2233,7 +2233,7 @@
    "blocks": [
     {
      "type": "notice",
-     "text": "Hold out your hand, palm up. Particles from space strike the top of the air all the time and set off showers of other particles that rain down to the ground. About one of these, a muon, passes through every square centimetre each minute. So dozens go through your hand every minute, day and night, and you feel nothing. They are called cosmic rays. Before there were giant machines, this free rain was how new particles were found, by people patient enough to climb mountains and wait.",
+     "text": "Hold out your hand, palm up. Particles from space strike the top of the air all the time and set off showers of other particles that rain down to the ground. About one of these, a muon, passes through every square centimetre each minute. So about a hundred go through your hand every minute, day and night, and you feel nothing. They are called cosmic rays. Before there were giant machines, this free rain was how new particles were found, by people patient enough to climb mountains and wait.",
      "pic": {
       "k": "draw",
       "w": 120,
@@ -2384,7 +2384,7 @@
      "who": "Bibha Chowdhuri",
      "when": "1913 to 1991; the mountain experiments were done from 1938 to 1942",
      "where": "Kolkata, Darjeeling and Sandakphu",
-     "text": "Bibha Chowdhuri was the only woman in her master's class in physics at Calcutta University. She joined Debendra Mohan Bose at the Bose Institute to study cosmic rays. They had no costly equipment, so they used photographic plates: a fast particle passing through leaves a faint line of dark grains. She and D. M. Bose carried plates up to Darjeeling and higher still to Sandakphu, left them for months, and then studied the tracks under a microscope. From the tracks they worked out the mass of a new kind of particle, about 200 times the mass of an electron, and published the results in the journal Nature in 1941 and 1942.\n\nTo go further they needed more sensitive plates, and during the Second World War none could be had in India. In England, Cecil Powell used the same method with the better plates and in 1947 found the particle called the pion. He received the Nobel Prize in 1950.\n\nChowdhuri took her PhD in Manchester and in 1949 became the first woman researcher at the Tata Institute of Fundamental Research. She later took part in the experiments more than two kilometres underground in the Kolar Gold Fields in Karnataka. There, in 1965, a team from Bombay, Osaka and Durham caught some of the first neutrinos ever seen that were made by cosmic rays in the air, in the same months as a team in a South African mine. She went on working into her old age and received no major award. In 2019 a star was named Bibha after her.",
+     "text": "Bibha Chowdhuri was the only woman in her master's class in physics at Calcutta University. She joined Debendra Mohan Bose at the Bose Institute to study cosmic rays. They had no costly equipment, so they used photographic plates: a fast particle passing through leaves a faint line of dark grains. She and D. M. Bose carried plates up to Darjeeling and higher still to Sandakphu, left them for months, and then studied the tracks under a microscope. From the tracks they estimated the mass of the cosmic-ray particle of that time, then called the mesotron and now the muon, at about 200 times the mass of an electron, and published the results in the journal Nature in 1941 and 1942.\n\nTo go further they needed more sensitive plates, and during the Second World War none could be had in India. In England, Cecil Powell used the same method with the better plates and in 1947 found the particle called the pion. He received the Nobel Prize in 1950.\n\nChowdhuri took her PhD in Manchester and in 1949 became, it is said, the first woman researcher at the Tata Institute of Fundamental Research. She later took part in the experiments more than two kilometres underground in the Kolar Gold Fields in Karnataka. There, in 1965, a team from Bombay, Osaka and Durham caught some of the first neutrinos ever seen that were made by cosmic rays in the air, in the same months as a team in a South African mine. She went on working into her old age, and was little honoured in her lifetime. In 2019 a star was named Bibha after her.",
      "credit": "Powell named Bose and Chowdhuri's work in his own book, but his prize was not shared with them, nor with César Lattes of Brazil and Giuseppe Occhialini of Italy, who worked with him on the discovery. The plate method itself had been developed in Vienna by Marietta Blau with Hertha Wambacher. Blau, who was Jewish, had to flee in 1938 and lost her place in research. Erwin Schrödinger proposed her for the Nobel Prize, and she never received it."
     },
     {
@@ -2536,7 +2536,7 @@
        "t": "Make the zoom ladder. Mark 19 equal steps along the long strip. Step 0 is you, about 1 metre. Each step down is ten times smaller. Write: 1, your hand; 2, a fingernail; 3, a mustard seed; 4, the width of a hair; 5, a red blood cell; 6, a bacterium; 7, a virus; 8, the skin of a cell; 9, a sugar molecule; 10, an atom."
       },
       {
-       "t": "Leave steps 11 to 14 blank: nothing is known that is that size. At step 15 write 'a proton'. Leave 16 and 17 blank. At step 18 write 'quarks and electrons are smaller than this. No size has been found.'"
+       "t": "Leave steps 11 to 13 blank: nothing is known that is that size. At step 14 write 'the nucleus of a big atom, such as gold'. At step 15 write 'a proton'. Leave 16 and 17 blank. At step 18 write 'quarks and electrons are smaller than this. No size has been found.'"
       },
       {
        "t": "Choose three experiments from earlier sessions to be your museum's stations. Good ones are the hidden shape (session 2), the cloth and the far light (session 3), the CD rainbow (session 6), dot by dot (session 5) and the coin atoms (session 8)."
@@ -2620,9 +2620,16 @@
        {
         "at": [
          11,
-         14
+         13
         ],
         "say": "Nothing. Between the size of an atom and the size of its nucleus there are no known objects at all. Remember the mustard seed on the cricket pitch."
+       },
+       {
+        "at": [
+         14,
+         14
+        ],
+        "say": "The nucleus of a big atom such as gold, about one twenty-thousandth of the atom's width. Several times wider than a proton."
        },
        {
         "at": [
@@ -2636,7 +2643,7 @@
          16,
          18
         ],
-        "say": "Smaller than a thousandth of a proton. Experiments have looked down to here for any size or parts in a quark or an electron, and have found none so far."
+        "say": "Below the proton. Experiments have looked down to about a thousandth of a proton (step 18) for any size or parts in a quark or an electron, and have found none so far."
        }
       ]
      },
@@ -2725,7 +2732,7 @@
        "view": "Every particle is a tiny vibrating string, and one way of vibrating gives gravity. The maths needs more directions of space than the three we know. No experiment has confirmed it so far."
       },
       {
-       "who": "Loop quantum gravity, begun in 1986 by Abhay Ashtekar, who was born in Maharashtra, with Carlo Rovelli and Lee Smolin",
+       "who": "Loop quantum gravity, which grew from new variables found in 1986 by Abhay Ashtekar, who was born in Maharashtra, and from the work of Carlo Rovelli and Lee Smolin",
        "view": "Space itself is made of tiny separate pieces, so there is a smallest possible length. If so, your halving in session 1 really would have to stop. No experiment has confirmed this either."
       },
       {

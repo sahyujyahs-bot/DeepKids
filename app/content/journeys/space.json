@@ -198,7 +198,7 @@
          20,
          26
         ],
-        "say": "Bhubaneswar, Nagpur, Kolkata and Ahmedabad lie in this band. Dhruva is between two and a half fists high."
+        "say": "Bhubaneswar, Nagpur, Kolkata and Ahmedabad lie in this band. Dhruva is about two to two and a half fists high."
        },
        {
         "at": [
@@ -266,7 +266,7 @@
      "who": "Mau Piailug (1932 to 2010) and Nainoa Thompson",
      "when": "1976",
      "where": "Satawal (Micronesia), Hawaii and Tahiti",
-     "text": "Mau Piailug was a master navigator from the tiny island of Satawal, who learned from his elders how to cross the open Pacific with no compass, no map and no instrument, using the rising and setting places of stars, the swell of the waves and the flights of birds. In 1976 he guided the canoe Hōkūle‘a from Hawaii to Tahiti, more than 4,000 kilometres, using only these. He then taught the Hawaiian Nainoa Thompson, who became a navigator in his turn. The voyage helped many people to see that islanders of the Pacific had planned their journeys with great knowledge, and had not simply drifted.",
+     "text": "Mau Piailug was a master navigator from the tiny island of Satawal, who learned from his elders how to cross the open Pacific with no compass, no map and no instrument, using the rising and setting places of stars, the swell of the waves and the flights of birds. In 1976 he guided the canoe Hōkūle‘a from Hawaii to Tahiti, about 4,000 kilometres, using only these. He then taught the Hawaiian Nainoa Thompson, who became a navigator in his turn. The voyage helped many people to see that islanders of the Pacific had planned their journeys with great knowledge, and had not simply drifted.",
      "credit": "Earlier western writers often said the islands were settled by drifting or by accident. Pacific navigators and the Polynesian Voyaging Society, with scientists such as Ben Finney, showed this was knowledge handed down by many people over many generations."
     },
     {
@@ -535,7 +535,7 @@
        "eq": "13.2 ÷ 15 ≈ 0.88 hours, about 53 minutes"
       },
       {
-       "t": "So the Moon rises about 50 minutes later every night, on average. The time from one moonrise to the next is about 24 hours and 50 minutes, and that is also why high tides come about 50 minutes later each day."
+       "t": "So the Moon rises roughly 50 minutes later every night. (This quick sum gives 53; the careful average, which also allows for the Earth moving round the Sun, is about 50.) The time from one moonrise to the next is about 24 hours and 50 minutes, and that is also why high tides come about 50 minutes later each day."
       }
      ],
      "ask": [
@@ -561,7 +561,7 @@
      "who": "Mylswamy Annadurai, P. Veeramuthuvel and Carle Pieters",
      "when": "2008 and 2023",
      "where": "Bengaluru, Sriharikota, and Providence in the USA",
-     "text": "Mylswamy Annadurai, from a village near Pollachi in Tamil Nadu, led India's first Moon mission, Chandrayaan-1, launched in October 2008. A small probe from it landed on the Moon, and an instrument on board, the Moon Mineralogy Mapper built by a NASA team led by Carle Pieters, found signs of water in the Moon's dust, reported in 2009. Chandrayaan-3 landed near the Moon's south pole on 23 August 2023, a place no one had landed before, and its project director was P. Veeramuthuvel, from Villupuram in Tamil Nadu. India became the fourth country to land on the Moon.",
+     "text": "Mylswamy Annadurai, from a village near Pollachi in Tamil Nadu, led India's first Moon mission, Chandrayaan-1, launched in October 2008. A small probe from it was sent down to hit the Moon's surface on purpose, and an instrument on board, the Moon Mineralogy Mapper built by a NASA team led by Carle Pieters, found signs of water in the Moon's dust, reported in 2009. Chandrayaan-3 landed near the Moon's south pole on 23 August 2023, a place no one had landed before, and its project director was P. Veeramuthuvel, from Villupuram in Tamil Nadu. India became the fourth country to land on the Moon.",
      "credit": "Thousands of engineers, many of them women, built these missions. Carle Pieters, a woman scientist, led the team that built the instrument which found the water signs, and her name is easy to miss in the story of the mission."
     },
     {
@@ -697,7 +697,7 @@
       "About 10,000"
      ],
      "answer": 1,
-     "why": "About 109. The Sun is a ball of gas about 1.4 million kilometres across, and the Earth is about 12,700 kilometres across. Divide them and you get about 109. If the Sun were hollow, about 1.3 million Earths could fit inside it. Yet the Sun is a middle-sized star: many stars are much bigger and many are smaller."
+     "why": "About 109. The Sun is a ball of gas about 1.4 million kilometres across, and the Earth is about 12,700 kilometres across. Divide them and you get about 109. If the Sun were hollow, about 1.3 million Earths could fit inside it. Yet the Sun is an ordinary star: many stars are much bigger, though most are smaller and dimmer."
     },
     {
      "type": "play",
@@ -762,7 +762,7 @@
     {
      "type": "know",
      "title": "A ball of gas, shining by fusion",
-     "text": "The Sun is a huge ball of hot gas, mostly hydrogen and helium. Its surface is about 5,500 degrees Celsius, and its centre is about 15 million degrees. The weight of all the Sun's layers squeezes the centre so hard and so hot that hydrogen atoms join together to make helium. This is called fusion. It turns a little of their mass into a huge amount of energy: about four million tonnes of the Sun are turned into light and heat every second. The Sun has so much to spare that it has been shining for about 4.6 billion years and has about as long again to go.\n\nThat energy takes thousands of years to work its way out from the centre. Then light crosses the 150 million kilometres to us in about 8 minutes and 20 seconds, the number you may have met in the Light journey. Plants use it, and so do you: nearly all the energy in your food was sunshine first.\n\nThe Sun is a star of a common kind, sometimes called a yellow dwarf (it looks white if you could see it clearly; yellow is our sky's doing). It is the same stuff as the stars of the Saptarishi. The reason it looks so different is its distance: the next nearest star, Proxima Centauri, is about 270,000 times farther.\n\nThe Sun's magnetism makes sunspots, and flares of hot gas, and a stream of charged particles called the solar wind. The wind makes the glow of aurora near the poles, and it can disturb satellites. Sunspots come and go in a cycle of roughly 11 years, and the most recent peak was in the middle of the 2020s.",
+     "text": "The Sun is a huge ball of hot gas, mostly hydrogen and helium. Its surface is about 5,500 degrees Celsius, and its centre is about 15 million degrees. The weight of all the Sun's layers squeezes the centre so hard and so hot that hydrogen atoms join together to make helium. This is called fusion. It turns a little of their mass into a huge amount of energy: about four million tonnes of the Sun are turned into light and heat every second. The Sun has so much to spare that it has been shining for about 4.6 billion years and has about as long again to go.\n\nThat energy takes tens of thousands of years to work its way out from the centre. Then light crosses the 150 million kilometres to us in about 8 minutes and 20 seconds, the number you may have met in the Light journey. Plants use it, and so do you: nearly all the energy in your food was sunshine first.\n\nThe Sun is an ordinary star, sometimes called a yellow dwarf (most stars are smaller and dimmer red dwarfs; it looks white if you could see it clearly; yellow is our sky's doing). It is the same stuff as the stars of the Saptarishi. The reason it looks so different is its distance: the next nearest star, Proxima Centauri, is about 270,000 times farther.\n\nThe Sun's magnetism makes sunspots, and flares of hot gas, and a stream of charged particles called the solar wind. The wind makes the glow of aurora near the poles, and it can disturb satellites. Sunspots come and go in a cycle of roughly 11 years, and the most recent peak was around 2024 to 2025.",
      "unit": "sci.sky.the-sun"
     },
     {
@@ -808,7 +808,7 @@
      "who": "Aryabhata (born 476 CE)",
      "when": "499 CE",
      "where": "Kusumapura (near modern Patna), Bihar",
-     "text": "Aryabhata wrote the Aryabhatiya in verse in 499 CE. He wrote that the Moon and the planets shine by reflected sunlight, that eclipses are shadows, and that the Earth turns on its axis. His words are well known: as a man in a moving boat sees the still trees on the bank go backwards, so do people on the Earth see the still stars go westwards. His number for one turn of the Earth against the stars is extremely close to the modern one, 23 hours, 56 minutes and 4 seconds. What is debated is how widely his idea of a turning Earth was taken up. Later Indian astronomers such as Brahmagupta (seventh century) argued against it, and some commentators read the verses another way. A few modern historians, among them the Dutch mathematician B. L. van der Waerden, have said that the way Aryabhata worked out the planets shows signs of a Sun-centred idea, but many scholars do not accept that. Most agree he taught the turning Earth and was far ahead of the time.",
+     "text": "Aryabhata wrote the Aryabhatiya in verse in 499 CE. He wrote that the Moon and the planets shine by reflected sunlight, that eclipses are shadows, and that the Earth turns on its axis. His words are well known: as a man in a moving boat sees the still trees on the bank go backwards, so do people on the Earth see the still stars go westwards. His number for one turn of the Earth against the stars is extremely close to the modern one, 23 hours, 56 minutes and 4 seconds. What is debated is how widely his idea of a turning Earth was taken up. Later Indian astronomers such as Brahmagupta (seventh century) argued against it, and some commentators read the verses another way. The Dutch mathematician B. L. van der Waerden suggested that the numbers Aryabhata used for the planets may come from an older Sun-centred scheme, but Aryabhata's own model puts the Earth at the centre, and many scholars, such as Noel Swerdlow, reject the Sun-centred reading. Most historians who have studied the text read it as teaching a turning Earth, and he was far ahead of his time.",
      "credit": "Aryabhata is rightly famous. But his work was made possible by earlier astronomers of the Vedic and Siddhanta traditions, whose names are mostly lost, and by the later scholars who preserved and explained it, such as Bhaskara I and the commentators of Kerala."
     },
     {
@@ -1025,7 +1025,7 @@
          5,
          5
         ],
-        "say": "Jupiter, 5.2 AU. It is more than 11 Earths wide and has dozens of known moons."
+        "say": "Jupiter, 5.2 AU. It is more than 11 Earths wide and has about a hundred known moons."
        },
        {
         "at": [
@@ -1077,7 +1077,7 @@
     {
      "type": "know",
      "title": "Eight planets, many neighbours, and mostly empty space",
-     "text": "The Sun holds almost all (about 99.8 per cent) of the mass of the Solar System. The planets formed from a spinning disc of gas and dust around the young Sun about 4.6 billion years ago. Near the Sun it was hot, so only rock and metal could stay solid, which is why the four planets close to it, Mercury, Venus, Earth and Mars, are small and rocky. Far out it was cold enough for ice, and the big planets could gather a lot of gas, so Jupiter and Saturn are giants of hydrogen and helium, and Uranus and Neptune are giants with more ice.\n\nAlong with the planets there are moons (Jupiter alone has dozens), the asteroid belt, the Kuiper belt, and countless comets. The Earth is the only one we know to have life, and it is a small blue dot in a very large place. Mercury, Venus, Mars, Jupiter and Saturn can be seen with the naked eye as bright steady points: they do not twinkle the way stars do. In Sanskrit they are Budha, Shukra, Mangala, Brihaspati (Guru) and Shani; in Tamil, Mars is Chevvai and Venus is Velli. These names, and the idea that they wander among the stars, are very old: the word 'planet' itself comes from a Greek word for wanderer.\n\nUranus and Neptune can only be seen with a telescope, and were found only in 1781 (William Herschel, helped by his sister Caroline) and 1846. Some astronomers think there might be another large planet far beyond Neptune, but it has not been found.",
+     "text": "The Sun holds almost all (about 99.8 per cent) of the mass of the Solar System. The planets formed from a spinning disc of gas and dust around the young Sun about 4.6 billion years ago. Near the Sun it was hot, so only rock and metal could stay solid, which is why the four planets close to it, Mercury, Venus, Earth and Mars, are small and rocky. Far out it was cold enough for ice, and the big planets could gather a lot of gas, so Jupiter and Saturn are giants of hydrogen and helium, and Uranus and Neptune are giants with more ice.\n\nAlong with the planets there are moons (Jupiter alone has about a hundred known so far), the asteroid belt, the Kuiper belt, and countless comets. The Earth is the only one we know to have life, and it is a small blue dot in a very large place. Mercury, Venus, Mars, Jupiter and Saturn can be seen with the naked eye as bright points that shine more steadily than stars and twinkle less. In Sanskrit they are Budha, Shukra, Mangala, Brihaspati (Guru) and Shani; in Tamil, Mars is Chevvai and Venus is Velli. These names, and the idea that they wander among the stars, are very old: the word 'planet' itself comes from a Greek word for wanderer.\n\nUranus and Neptune can only be seen with a telescope, and were found only in 1781 (William Herschel, helped by his sister Caroline) and 1846. Some astronomers think there might be another large planet far beyond Neptune, but it has not been found.",
      "unit": "sci.sky.solar-system"
     },
     {
@@ -1554,7 +1554,7 @@
     {
      "type": "know",
      "title": "Gravity pulls everything towards everything",
-     "text": "Gravity is a pull between anything that has mass. You pull on the Earth, and the Earth pulls on you; because it is so big, you feel the pull and it hardly notices yours. In 1687 Isaac Newton showed that the same pull that makes an apple fall holds the Moon in its path. The Moon is falling towards us all the time: in each second it drops about one and a half millimetres from the straight line it would otherwise follow. But it is also moving sideways at about 1 kilometre a second, so it keeps missing.\n\nA satellite close to the Earth has to move at about 7.7 kilometres a second, nearly 28,000 kilometres an hour, to go round without falling back. To go on a one-way trip away from the Earth altogether, a rocket needs about 11 kilometres a second, the escape speed. A rocket works by throwing hot gas backward very fast, which pushes it forwards. It does not push against the air: it works in empty space.\n\nAstronauts in the International Space Station look weightless. But gravity there is still nearly as strong as on the ground (about 9 tenths). They float because they and the station are falling together, always missing the Earth.\n\nSome satellites sit 35,786 kilometres above the equator. There, one round takes exactly a day, so a satellite stays above the same place. India's INSAT and GSAT satellites, which carry television, weather pictures and phone links, are in this kind of orbit. Satellites in low orbits, a few hundred kilometres up, take pictures of crops, floods and cities and go round in about 90 minutes.",
+     "text": "Gravity is a pull between anything that has mass. You pull on the Earth, and the Earth pulls on you; because it is so big, you feel the pull and it hardly notices yours. In 1687 Isaac Newton showed that the same pull that makes an apple fall holds the Moon in its path. The Moon is falling towards us all the time: in each second it drops about 1.4 millimetres from the straight line it would otherwise follow. But it is also moving sideways at about 1 kilometre a second, so it keeps missing.\n\nA satellite close to the Earth has to move at about 7.7 kilometres a second, nearly 28,000 kilometres an hour, to go round without falling back. To go on a one-way trip away from the Earth altogether, a rocket needs about 11 kilometres a second, the escape speed. A rocket works by throwing hot gas backward very fast, which pushes it forwards. It does not push against the air: it works in empty space.\n\nAstronauts in the International Space Station look weightless. But gravity there is still nearly as strong as on the ground (about 9 tenths). They float because they and the station are falling together, always missing the Earth.\n\nSome satellites sit 35,786 kilometres above the equator. There, one round takes exactly a day, so a satellite stays above the same place. India's INSAT and GSAT satellites, which carry television, weather pictures and phone links, are in this kind of orbit. Satellites in low orbits, a few hundred kilometres up, take pictures of crops, floods and cities and go round in about 90 minutes.",
      "unit": "sci.gravity.orbits"
     },
     {
@@ -1809,7 +1809,7 @@
      "who": "Caroline Herschel (1750 to 1848) and Maria Mitchell (1818 to 1889)",
      "when": "1786 and 1847",
      "where": "Slough, England; Nantucket, USA",
-     "text": "Caroline Herschel was brought up poor in Hannover (now in Germany), and at 22 went to join her brother William in England. She became his assistant, and then an astronomer in her own right, searching the sky with a small telescope while he looked with the large one. She discovered eight comets, the first in 1786, and is often described as the first woman in England to be paid for scientific work, by the King. Maria Mitchell, a librarian's daughter on the island of Nantucket in the USA, found a comet on 1 October 1847 and won a gold medal from the King of Denmark for it; she then became the first professor of astronomy at the new Vassar College, where she taught young women and spoke up for women to be paid fairly.",
+     "text": "Caroline Herschel was brought up poor in Hannover (now in Germany), and at 22 went to join her brother William in England. She became his assistant, and then an astronomer in her own right, searching the sky with a small telescope while he looked with the large one. She discovered eight comets, the first in 1786, and is often described as the first woman in England to be paid for scientific work, by the King. Maria Mitchell, the daughter of a schoolteacher and amateur astronomer on the island of Nantucket in the USA, and herself a librarian there, found a comet on 1 October 1847 and won a gold medal from the King of Denmark for it; she then became the first professor of astronomy at the new Vassar College, where she taught young women and spoke up for women to be paid fairly.",
      "credit": "Caroline spent much of her life copying and tidying her brother's results. She is remembered less than William, though she found things he did not. Maria Mitchell was one of the first to teach women astronomy at a college."
     },
     {
@@ -1828,7 +1828,7 @@
       },
       {
        "who": "Gerta Keller and others",
-       "view": "The huge volcanic eruptions that made the Deccan Traps in western India, which poured out lava over hundreds of thousands of years, were the main cause or at least a large part of it, and the impact came too late or was not alone."
+       "view": "The huge volcanic eruptions that made the Deccan Traps in western India, which poured out lava over a very long time, perhaps around a million years, were the main cause or at least a large part of it, and the impact came too late or was not alone."
       },
       {
        "who": "Many scientists today",
@@ -1984,7 +1984,7 @@
          4,
          8
         ],
-        "say": "Four to eight times the Sun: roughly a few hundred million years."
+        "say": "Four to eight times the Sun: roughly 50 to 300 million years."
        },
        {
         "at": [
@@ -2056,14 +2056,14 @@
      "who": "Subrahmanyan Chandrasekhar (1910 to 1995) and Jocelyn Bell Burnell (born 1943)",
      "when": "1930 and 1967",
      "where": "Lahore, Madras, Cambridge and Chicago; Cambridge, England",
-     "text": "Subrahmanyan Chandrasekhar, born in Lahore into a Tamil family and educated in Madras (now Chennai), worked out on a ship to England in 1930, aged 19, that a white dwarf heavier than about 1.4 Suns cannot hold itself up and must collapse. In 1935 the famous astronomer Arthur Eddington publicly mocked the idea and it was set aside for years. It is now called the Chandrasekhar limit, and in 1983 he shared the Nobel Prize for it. Jocelyn Bell, a graduate student in Cambridge, noticed in 1967 a strange regular pulse of radio waves in the printouts from her radio telescope. She insisted it was real. These pulses came from spinning neutron stars, called pulsars, and she had found the first ones. The Nobel Prize in 1974 went to her supervisor Antony Hewish and to Martin Ryle, and not to her.",
+     "text": "Subrahmanyan Chandrasekhar, born in Lahore into a Tamil family and educated in Madras (now Chennai), worked out on a ship to England in 1930, aged 19, that a white dwarf heavier than about 1.4 Suns cannot hold itself up and must collapse. In 1935 the famous astronomer Arthur Eddington publicly mocked the idea and it was set aside for years. It is now called the Chandrasekhar limit, and in 1983 he shared the Nobel Prize in Physics for his work on how stars are built and how they end, which included it. Jocelyn Bell, a graduate student in Cambridge, noticed in 1967 a strange regular pulse of radio waves in the printouts from her radio telescope. She insisted it was real. These pulses came from spinning neutron stars, called pulsars, and she had found the first ones. The Nobel Prize in 1974 went to her supervisor Antony Hewish and to Martin Ryle, and not to her.",
      "credit": "Jocelyn Bell Burnell later gave away a large prize of her own, the 2018 Breakthrough Prize money, to help women, refugees and other under-represented students to study physics. Chandrasekhar was badly treated by a famous senior scientist for an idea that was later proved right."
     },
     {
      "type": "history",
      "title": "Stardust: a paper with four authors",
      "when": "1957",
-     "text": "In 1957 four scientists, Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle, published a long paper known as B2FH, from their initials, showing how each of the elements is made in stars. It said that we are literally made of material cooked in earlier generations of stars. Margaret Burbidge (1919 to 2020) had, in her early career, been refused time at a big telescope in California because she was a woman, and she got in by listing her husband as the observer and herself as his assistant. Later she became a director of the Royal Greenwich Observatory, and she declined a prize from an American society because it was open only to women."
+     "text": "In 1957 four scientists, Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle, published a long paper known as B2FH, from their initials, showing how most of the elements are made in stars. It said that we are literally made of material cooked in earlier generations of stars. Margaret Burbidge (1919 to 2020) had, in her early career, been refused time at a big telescope in California because she was a woman, and she got in by listing her husband as the observer and herself as his assistant. Later she became a director of the Royal Greenwich Observatory, and she declined a prize from an American society because it was open only to women."
     },
     {
      "type": "open",
@@ -2139,7 +2139,7 @@
         "seen from above"
        ]
       ],
-      "caption": "Our galaxy, drawn as if seen from above, with its curling arms of stars. The Sun lies about two thirds of the way from the centre to the edge."
+      "caption": "Our galaxy, drawn as if seen from above, with its curling arms of stars. The Sun lies a little more than halfway from the centre to the edge."
      }
     },
     {
@@ -2148,7 +2148,7 @@
      "need": "A dark plate or tray, a spoon of salt or flour, a stick or a spoon, sticky notes or small stones, a tape measure, a long safe place to walk (a corridor, a lane, a field), a grown-up.",
      "steps": [
       {
-       "t": "Part A. Sprinkle a thin layer of flour or salt on a dark plate. Stir it once, slowly, round and round, with a spoon in the middle. Look at the pattern. Where is the flour thick and where thin? Make a small dot with a pencil about two thirds of the way from the middle to the edge. That is where the Sun would be."
+       "t": "Part A. Sprinkle a thin layer of flour or salt on a dark plate. Stir it once, slowly, round and round, with a spoon in the middle. Look at the pattern. Where is the flour thick and where thin? Make a small dot with a pencil a little over halfway from the middle to the edge. That is where the Sun would be."
       },
       {
        "t": "Part B. Now we shrink space so that 1 light year (the distance light travels in a year, nearly 10 million million km) is 1 metre. Mark the Sun with a sticky note at your starting point. Walk 4 metres and mark Proxima Centauri, the nearest star (4.2 light years)."
@@ -2157,7 +2157,7 @@
        "t": "Walk on and mark Sirius at about 9 metres (8.6 light years), and Vega at 25 metres (25 light years). Count how many of your own steps each is. Notice how few stars there are within a hundred paces: the space between stars is mostly empty."
       },
       {
-       "t": "Now imagine the rest on this scale. The centre of the galaxy would be 26 kilometres away, about as far as a drive from one end of a big city to the other. The far edge of the galaxy would be about 100 kilometres away, a couple of hours by road. And the nearest large galaxy, Andromeda, would be about 2,500 kilometres from where you stand."
+       "t": "Now imagine the rest on this scale. The centre of the galaxy would be 26 kilometres away, about as far as a drive from one end of a big city to the other. The far edge of the galaxy would be about 75 kilometres away (the whole galaxy is about 100 kilometres across), an hour or two by road. And the nearest large galaxy, Andromeda, would be about 2,500 kilometres from where you stand."
       },
       {
        "t": "Measure the length of one step of yours in centimetres."
@@ -2291,7 +2291,7 @@
     },
     {
      "type": "notebook",
-     "prompt": "Stick or draw your plate galaxy. Draw your road model as a line with sticky notes: Sun, Proxima, Sirius, Vega, and an arrow for the galaxy's edge at 100 km. Write what surprised you most.",
+     "prompt": "Stick or draw your plate galaxy. Draw your road model as a line with sticky notes: Sun, Proxima, Sirius, Vega, and an arrow for the galaxy's far edge at about 75 km. Write what surprised you most.",
      "kind": "draw"
     }
    ]
@@ -2506,7 +2506,7 @@
        "eq": "440 × 10 to the power 15 ÷ 31.5 × 10 to the power 6 ≈ 14 billion years"
       },
       {
-       "t": "This is quite close to the best figure, 13.8 billion years. That is not a coincidence: the speed of the expansion has changed a little over time, but not by a lot."
+       "t": "This is quite close to the best figure, 13.8 billion years. The two are close because the expansion slowed for billions of years and then began to speed up again, so the speed has changed only a little overall."
       }
      ],
      "ask": [
@@ -2558,7 +2558,7 @@
        "view": "Their measurements hint that dark energy might not be constant but may change with time. The hint is not yet strong enough to be sure."
       },
       {
-       "who": "Jayant Narlikar (born 1938) and a few others",
+       "who": "Jayant Narlikar (1938 to 2025) and a few others",
        "view": "Narlikar, a founder of IUCAA in Pune, long argued for other ideas, such as a quasi-steady-state universe that keeps making matter. Most cosmologists think the evidence favours the Big Bang model, but he kept asking what the evidence is."
       }
      ]
@@ -2864,7 +2864,7 @@
        "t": "Look for the Moon. With binoculars, if you have them, look at its craters along the edge of the dark part, where the shadows are longest. Only look at the Moon or at the sky when the Sun is completely down, and never at the Sun."
       },
       {
-       "t": "Find the bright steady lights that do not twinkle: they are planets. A phone sky app or a planetarium website can tell you which are up tonight. Write down which ones you saw."
+       "t": "Find the bright, steadier lights that twinkle little: they are usually planets. A phone sky app or a planetarium website can tell you which are up tonight. Write down which ones you saw."
       },
       {
        "t": "Find out when the International Space Station passes overhead tonight, from a sky app or a website of passes for your town. Watch it cross the sky as a bright steady light that does not blink, for about four to six minutes. Wave: the astronauts on board may be looking down at you."

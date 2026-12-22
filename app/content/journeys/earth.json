@@ -173,7 +173,7 @@
     {
      "type": "know",
      "title": "The Earth rings like a bell",
-     "text": "When an earthquake happens, it sends waves through the whole planet, like a bell when it is struck. Seismometers all over the world record them. There are two kinds that matter here. P waves push and pull the rock, like a push along a row of coins. They are the fastest and can travel through solid rock and liquid. S waves shake the rock from side to side, like a rope flicked sideways. They travel through solid rock, but not through a liquid.\n\nIn 1906 the Irish-born geologist Richard Oldham noticed that S waves never arrived on the far side of the Earth. Something in the middle must be liquid. Around 1914 Beno Gutenberg worked out how deep that liquid starts, about 2,900 km. In 1909 the Croatian scientist Andrija Mohorovičić saw that waves speed up at a certain depth, where the crust ends and the mantle begins.\n\nNobody drilled to any of these places. They read the planet like a doctor with an ultrasound, from the outside."
+     "text": "When an earthquake happens, it sends waves through the whole planet, like a bell when it is struck. Seismometers all over the world record them. There are two kinds that matter here. P waves push and pull the rock, like a push along a row of coins. They are the fastest and can travel through solid rock and liquid. S waves shake the rock from side to side, like a rope flicked sideways. They travel through solid rock, but not through a liquid.\n\nIn 1906 the Irish-born geologist Richard Oldham noticed that the waves from an earthquake reached the far side of the Earth late, as if they had slowed down in something at the centre: the Earth has a core. Around 1914 Beno Gutenberg worked out how deep the core starts, about 2,900 km. S waves cannot cross a liquid and do not come through it, and in 1926 Harold Jeffreys showed that the core must be liquid. In 1909 the Croatian scientist Andrija Mohorovičić saw that waves speed up at a certain depth, where the crust ends and the mantle begins.\n\nNobody drilled to any of these places. They read the planet like a doctor with an ultrasound, from the outside."
     },
     {
      "type": "people",
@@ -197,8 +197,8 @@
        "eq": "483 ÷ 60 = about 8 minutes"
       },
       {
-       "t": "Real waves speed up with depth, so the real trip is a little shorter.",
-       "eq": "about 7 to 8 minutes"
+       "t": "Real waves speed up with depth, so the real trip is shorter.",
+       "eq": "about 4 to 5 minutes"
       }
      ],
      "ask": [
@@ -327,7 +327,7 @@
       "a fingernail growing"
      ],
      "answer": 2,
-     "why": "A fingernail growing. At 5 cm a year it is far too slow to see, but over millions of years it adds up to thousands of kilometres. For part of its journey India was moving much faster than that, perhaps three times as fast, and slowed down after it met Asia."
+     "why": "A fingernail growing. At 5 cm a year it is far too slow to see, but over millions of years it adds up to thousands of kilometres. For part of its journey India was moving much faster than that, several times as fast, and slowed down after it met Asia."
     },
     {
      "type": "play",
@@ -807,7 +807,7 @@
      "who": "Katia Krafft and Maurice Krafft",
      "when": "Katia 1942 to 1991, Maurice 1946 to 1991",
      "where": "France, and volcanoes all over the world",
-     "text": "The Krafts, a married pair of volcanologists, filmed and photographed eruptions from close up, to show people how volcanoes behave and to warn them. They made videos that helped governments understand risks. They died together in 1991 at Mount Unzen in Japan, when a flow of hot ash came down. Their films are still used to teach.",
+     "text": "The Kraffts, a married pair of volcanologists, filmed and photographed eruptions from close up, to show people how volcanoes behave and to warn them. They made videos that helped governments understand risks. They died together in 1991 at Mount Unzen in Japan, when a flow of hot ash came down. Their films are still used to teach.",
      "credit": "Katia was a geochemist as well as a filmmaker; the work was shared, but she is often named second."
     },
     {
@@ -1446,7 +1446,7 @@
     },
     {
      "type": "history",
-     "title": "Kallanai: a dam older than almost anything in India",
+     "title": "Kallanai: a dam still working after 2,000 years",
      "text": "About 2,000 years ago, the Tamil engineers of the Chola country built a long barrier of stone across the Kaveri near Tiruchirappalli, the Kallanai, also called the Grand Anicut. It splits the flood water into the many channels of the delta so that it spreads to the farms rather than rushing to the sea, and it is still in use. In the 1800s, the British engineer Arthur Cotton studied it and learned from it when he designed barrages on the Godavari and other rivers. The old builders, whose names are not kept, solved a problem we still study.",
      "when": "about 2,000 years ago, and 1800s"
     },
@@ -1680,7 +1680,7 @@
     {
      "type": "history",
      "title": "Peak XV, and who measured it",
-     "text": "In the 1850s, the Great Trigonometrical Survey of India found that one peak was the highest on Earth, and it was first called Peak XV. Radhanath Sikdar, a Bengali mathematician who worked for the Survey, is often credited with the calculation. It was later named Everest after the Survey's former head, George Everest. Local peoples had their own names long before: Sagarmatha in Nepali, Chomolungma in Tibetan.",
+     "text": "In the 1850s, the Great Trigonometrical Survey of India found that one peak was the highest on Earth, and it was first called Peak XV. Radhanath Sikdar, a Bengali mathematician who worked for the Survey, is often credited with the calculation. It was later named Everest after the Survey's former head, George Everest. Local peoples had their own names long before: Chomolungma in Tibetan, and Sagarmatha, the name Nepal uses today.",
      "when": "1850s"
     },
     {
@@ -1699,7 +1699,7 @@
    "blocks": [
     {
      "type": "notice",
-     "text": "The first rain on dry ground has a smell. Scientists have a name for it: petrichor, a word made in 1964 by two Australian scientists, Isabel Joy Bear and Richard Thomas. That smell is the sign that the monsoon, one of the biggest weather patterns on Earth, has come. Where does that rain come from, and why does it come back, year after year, nearly on time?",
+     "text": "The first rain on dry ground has a smell. Scientists have a name for it: petrichor, a word made in 1964 by two Australian scientists, Isabel Joy Bear and Richard Thomas. In India that smell often comes with the first showers of the monsoon, one of the biggest weather patterns on Earth. Where does that rain come from, and why does it come back, year after year, nearly on time?",
      "pic": {
       "k": "draw",
       "w": 120,
@@ -1803,7 +1803,7 @@
     {
      "type": "know",
      "title": "Two monsoons",
-     "text": "In summer (June to September), the south-west monsoon blows from the Indian Ocean. It normally reaches Kerala around the start of June, a few days either side, and moves north over the country. In winter, the winds turn round and blow from the north-east. The north-east monsoon picks up water over the Bay of Bengal and brings most of Tamil Nadu's rain, from October to December.\n\nMonsoon rains do not fall evenly. There are wet spells and breaks. Rain varies with place, as you saw with the Ghats. Edmond Halley (of the comet) wrote in 1686 an early scientific explanation of the monsoon winds as a result of the sun's heating land and sea differently.\n\nFor at least 2,000 years, sailors from Tamil country, Kerala, Gujarat, Arabia and East Africa have used these winds to cross the Indian Ocean: out with the south-west winds, home with the north-east. Ships from Muziris on the Kerala coast traded pepper to the Roman world, and about 1025 CE the Chola king Rajendra I sent a fleet across the Bay of Bengal to Srivijaya. Greek and Roman writers wrote about the winds, but Indian and Arab sailors knew them long before.",
+     "text": "In summer (June to September), the south-west monsoon blows from the Indian Ocean. It normally reaches Kerala around the start of June, a few days either side, and moves north over the country. In winter, the winds turn round and blow from the north-east. The north-east monsoon picks up water over the Bay of Bengal and brings about half of Tamil Nadu's rain, from October to December.\n\nMonsoon rains do not fall evenly. There are wet spells and breaks. Rain varies with place, as you saw with the Ghats. Edmond Halley (of the comet) wrote in 1686 an early scientific explanation of the monsoon winds as a result of the sun's heating land and sea differently.\n\nFor at least 2,000 years, sailors from Tamil country, Kerala, Gujarat, Arabia and East Africa have used these winds to cross the Indian Ocean: out with the south-west winds, home with the north-east. Ships from Muziris on the Kerala coast traded pepper to the Roman world, and about 1025 CE the Chola king Rajendra I sent a fleet across the Bay of Bengal to Srivijaya. Greek and Roman writers wrote about the winds, but Indian and Arab sailors knew them long before.",
      "unit": "sci.weather.monsoon-and-oceans"
     },
     {
@@ -2103,7 +2103,7 @@
    "blocks": [
     {
      "type": "notice",
-     "text": "The ocean covers about 7 parts in 10 of the Earth's surface. It stores heat, makes half our rain, carries ships and feeds millions. The Indian Ocean touches Kerala, Tamil Nadu and Odisha and many more. It is salty, it rises and falls twice a day, and it moves in great rivers. Who moves it?",
+     "text": "The ocean covers about 7 parts in 10 of the Earth's surface. It stores heat, makes much of our rain, carries ships and feeds millions. The Indian Ocean touches Kerala, Tamil Nadu and Odisha and many more. It is salty, it rises and falls twice a day, and it moves in great rivers. Who moves it?",
      "pic": {
       "k": "draw",
       "w": 120,
@@ -2256,7 +2256,7 @@
     {
      "type": "know",
      "title": "Salt, tides and currents",
-     "text": "The sea is salty because rain and rivers wash tiny amounts of salt out of rocks and carry it to the sea over millions of years, and because the sea's water evaporates but the salt stays. Tides are caused mostly by the Moon's pull, with the Sun's help; the Gulf of Khambhat in Gujarat has one of the biggest tidal ranges in India, several metres. A day for the Moon is 24 hours 50 minutes, so each tide comes about 50 minutes later each day.\n\nThe Indian Ocean has an unusual feature. Because of the monsoon, its surface currents change direction with the season, something the large oceans such as the Atlantic and Pacific do not do so strongly. Sailors have used that for centuries. Sea level is also rising: water expands as it warms, and melting land ice runs into the sea. The global average has risen by about 20 cm since 1900 and the rate is increasing. Locally it depends on the land rising or sinking, and on storms. For Mumbai, Chennai, Kolkata and the Sundarbans, this raises the risk from surges and floods.",
+     "text": "The sea is salty because rain and rivers wash tiny amounts of salt out of rocks and carry it to the sea over millions of years, and because the sea's water evaporates but the salt stays. Tides are caused mostly by the Moon's pull, with the Sun's help; the Gulf of Khambhat in Gujarat has one of the biggest tidal ranges in India, about ten metres at its head. A day for the Moon is 24 hours 50 minutes, so each tide comes about 50 minutes later each day.\n\nThe Indian Ocean has an unusual feature. Because of the monsoon, its surface currents change direction with the season, something the large oceans such as the Atlantic and Pacific do not do so strongly. Sailors have used that for centuries. Sea level is also rising: water expands as it warms, and melting land ice runs into the sea. The global average has risen by about 20 cm since 1900 and the rate is increasing. Locally it depends on the land rising or sinking, and on storms. For Mumbai, Chennai, Kolkata and the Sundarbans, this raises the risk from surges and floods.",
      "unit": "sci.weather.monsoon-and-oceans"
     },
     {

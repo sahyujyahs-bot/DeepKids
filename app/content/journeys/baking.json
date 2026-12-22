@@ -451,7 +451,7 @@
        "unit": "clues"
       }
      ],
-     "safety": "The tawa, the flame, the flipping and the boiling water are your grown-up's jobs. Your jobs are the mixing, the watching and the record."
+     "safety": "The tawa, the flame, the flipping and the boiling water are your grown-up's jobs. Your jobs are the mixing, the watching and the record. Do not taste raw batter or dough: raw flour, like raw egg, can carry germs that make people ill, and only baking or cooking kills them. Taste only what is fully cooked, and first check that nobody tasting is allergic to anything in it (wheat, milk, egg, nuts)."
     },
     {
      "type": "predict",
@@ -653,7 +653,7 @@
        "unit": "pancakes"
       }
      ],
-     "safety": "Your grown-up does the tawa and the flipping. You measure, mix and count."
+     "safety": "Your grown-up does the tawa and the flipping. You measure, mix and count. Taste only cooked pancakes, never raw batter, and check for allergies first."
     },
     {
      "type": "predict",
@@ -894,7 +894,7 @@
        "t": "Cover the dough with the damp cloth for twenty minutes. Meanwhile, press a small piece flat right away and watch whether the piece shrinks back. After the rest, press another piece flat. Which one stays where you put it?"
       },
       {
-       "t": "The wash. Hold a lemon-sized ball of the wheat dough under the water in the bowl and squeeze and knead gently for three or four minutes. The water turns white. Keep going with fresh water until what is left in your hand is a small, pale, rubbery lump. Pull the lump. Let go."
+       "t": "The wash. Hold a lemon-sized ball of the wheat dough under the water in the bowl and squeeze and knead gently for three or four minutes. The water turns white. Keep going with fresh water until what is left in your hand is a small, pale, rubbery lump. Pull the lump. Let go. Do not taste the raw dough or the lump, and wash your hands afterwards."
       },
       {
        "t": "Make a dough of rice flour and water and wash that the same way."
@@ -991,7 +991,7 @@
      "when": "Beccari lived 1682 to 1766; he described his test in 1728",
      "where": "Bologna, Italy; China",
      "text": "In 1728 Jacopo Beccari, a doctor and professor in Bologna, told his academy about the experiment you did today. He washed wheat dough in water and separated two things: a white powder that settled, which was starch, and a sticky, stretchy mass, which was later named gluten, from the Latin word for glue. He noticed that the sticky part behaved like substances from animals, such as meat, more than like other plant matter. It was one of the first times anyone had pulled a protein out of a plant, long before the word protein existed. His report was printed in 1745.",
-     "credit": "Cooks in China had been washing dough for the same stretchy mass for centuries before Beccari. The mass is called mian jin, 'the muscle of flour', and Chinese writings from around a thousand years ago mention it. Buddhist monastery cooks, who ate no meat, turned mian jin into a food of their own. European science books usually begin the story of gluten with Beccari and leave them out."
+     "credit": "Cooks in China had been washing dough for the same stretchy mass for centuries before Beccari. The mass is called mian jin, 'the muscle of flour', and Chinese writings from around a thousand years ago mention it, and an even older book may too. Buddhist monastery cooks, who ate no meat, are said to have turned mian jin into a food of their own. European science books usually begin the story of gluten with Beccari and leave them out."
     },
     {
      "type": "open",
@@ -1142,7 +1142,7 @@
       "They are cut by steam at the very end"
      ],
      "answer": 1,
-     "why": "As tiny air bubbles that were folded in during mixing. Carbon dioxide from yeast or soda dissolves in the wet dough and then moves into the nearest air bubble and swells it, much as breath swells a balloon that already exists. Starting a brand new bubble inside a thick dough is very hard. Bakery scientists showed this in the 1940s by mixing dough with the air pumped out: the bread came out heavy, with few, coarse holes. 'Yeast makes the bubbles' is what nearly everyone thinks, and is half right: yeast fills them. The mixing spoon, the whisk and the kneading hand make them."
+     "why": "As tiny air bubbles that were folded in during mixing. Carbon dioxide from yeast or soda dissolves in the wet dough and then moves into the nearest air bubble and swells it, much as breath swells a balloon that already exists. Starting a brand new bubble inside a thick dough is very hard. Bakery scientists showed this in the 1930s and 1940s by mixing dough with the air pumped out: the bread came out heavy, with few, coarse holes. 'Yeast makes the bubbles' is what nearly everyone thinks, and is half right: yeast fills them. The mixing spoon, the whisk and the kneading hand make them."
     },
     {
      "type": "play",
@@ -1424,7 +1424,7 @@
        "unit": "mm"
       }
      ],
-     "safety": "Your grown-up does all the cooking. Let the pancakes cool before measuring."
+     "safety": "Your grown-up does all the cooking. Let the pancakes cool before measuring. Taste only cooked pancakes, never raw batter, and check that nobody tasting is allergic to anything in them."
     },
     {
      "type": "try",
@@ -1491,7 +1491,7 @@
      "who": "Joël Roessel and Goose Wohlt, and the home cooks who tested with them",
      "when": "2014 and 2015",
      "where": "France and the United States",
-     "text": "The foam you made is new knowledge, only about as old as you are. In December 2014 Joël Roessel in France, who was trying to make egg-free desserts, wrote on his blog that the liquid from tinned beans and chickpeas could be whipped into a foam. In March 2015 Goose Wohlt, an American software engineer, showed that chickpea liquid and sugar alone made a firm meringue, with nothing else added. He gave the liquid a name from two Latin words, aqua for water and faba for bean: aquafaba.\n\nNeither was a food scientist. They shared what they found freely on the internet, and thousands of home cooks tested it, reported failures and improved it within months. Laboratory studies came afterwards. They point to proteins and to soapy substances called saponins that pass from the chickpea into the water and hold the bubbles, and the details are still being worked out.",
+     "text": "The foam you made is very new knowledge, only a little older than you are. In December 2014 Joël Roessel in France, who was trying to make egg-free desserts, wrote on his blog that the liquid from tinned beans and chickpeas could be whipped into a foam. In March 2015 Goose Wohlt, an American software engineer, showed that chickpea liquid and sugar alone made a firm meringue, with nothing else added. He gave the liquid a name from two Latin words, aqua for water and faba for bean: aquafaba.\n\nNeither was a food scientist. They shared what they found freely on the internet, and thousands of home cooks tested it, reported failures and improved it within months. Laboratory studies came afterwards. They point to proteins and to soapy substances called saponins that pass from the chickpea into the water and hold the bubbles, and the details are still being worked out.",
      "credit": "For as long as chickpeas have been boiled, cooks have skimmed the froth off the pot and thrown the water away or added it to gravies. Nobody had thought the froth worth a second look. Asking about a thing everybody throws away is how this discovery began."
     },
     {
@@ -2167,7 +2167,7 @@
        }
       },
       {
-       "t": "Your grown-up roasts it on the tawa. Eat it hot."
+       "t": "Your grown-up roasts it on the tawa. Let it cool a little, then eat it warm."
       }
      ],
      "record": [
@@ -2257,7 +2257,7 @@
       ]
      },
      "do": "Start at 15,000 years ago and slide toward today. Stop at each change and read it aloud.",
-     "see": "Bread is older than farming, older than pottery and older than writing. Most of the breads on your list are far older than the oven, and the newest way of baking in the house, the box oven, is only a small step at the end of a very long line."
+     "see": "Bread is older than farming and older than writing. Most of the breads on your list are far older than the oven, and the newest way of baking in the house, the box oven, is only a small step at the end of a very long line."
     },
     {
      "type": "know",
@@ -2293,7 +2293,7 @@
      "views": [
       {
        "who": "K. T. Achaya",
-       "view": "A Kannada work of about 920 CE names a food called iddalige, and a Sanskrit text of about 1130 CE describes it, but these early descriptions do not mention rice, or souring the batter overnight, or steaming. He suggested that the steamed, fermented idli we know may have taken shape later, perhaps with ideas brought by cooks who travelled between South India and Indonesia."
+       "view": "A Kannada work usually dated to about 920 CE (scholars still debate the date) names a food called iddalige, and a Sanskrit text of about 1130 CE describes it, but these early descriptions do not mention rice, or souring the batter overnight, or steaming. He suggested that the steamed, fermented idli we know may have taken shape later, perhaps with ideas brought by cooks who travelled between South India and Indonesia."
       },
       {
        "who": "Other food writers and many cooks",
@@ -2754,7 +2754,7 @@
      "who": "Willem-Karel Dicke, with J. H. van de Kamer and H. A. Weijers",
      "when": "Dicke lived 1905 to 1962; his thesis was presented in 1950",
      "where": "The Hague and Utrecht, the Netherlands",
-     "text": "For centuries doctors knew of children who wasted away while eating plenty, and did not know why. In 1888 the London doctor Samuel Gee wrote that if such a child could be cured at all, it would have to be by food. He did not know which food.\n\nWillem-Karel Dicke, a children's doctor in The Hague, suspected wheat from the 1930s. Then came the last winter of the Second World War, 1944 to 1945, when the west of the Netherlands was starving and there was almost no bread. Dicke saw that the children in his care with this illness did not get worse in the famine as he feared. Several got better. When bread returned, they fell ill again. After the war he tested this carefully with the chemist J. H. van de Kamer and the children's doctor H. A. Weijers, who measured exactly how much of their food the children were taking in on different diets. Wheat and rye made the children ill; rice and maize did not. The culprit was traced to gluten.",
+     "text": "For centuries doctors knew of children who wasted away while eating plenty, and did not know why. In 1888 the London doctor Samuel Gee wrote that if such a child could be cured at all, it would have to be by food. He did not know which food.\n\nWillem-Karel Dicke, a children's doctor in The Hague, suspected wheat from the 1930s. Then, as the story is usually told, came the last winter of the Second World War, 1944 to 1945, when the west of the Netherlands was starving and there was almost no bread. Dicke is said to have seen that the children in his care with this illness did not get worse in the famine as he feared. Several got better. When bread returned, they fell ill again. After the war he tested this carefully with the chemist J. H. van de Kamer and the children's doctor H. A. Weijers, who measured exactly how much of their food the children were taking in on different diets. Wheat and rye made the children ill; rice and maize did not. The culprit was traced to gluten.",
      "credit": "The first clear description of the illness is nearly two thousand years old, by the Greek doctor Aretaeus of Cappadocia, whose word for it gives us 'coeliac'. In India the disease was long said to be rare or absent. Children's doctors in the North reported it in the 1960s, and it took surveys led by Indian researchers, among them B. S. Ramakrishna and Govind Makharia, to show how common it is."
     },
     {
@@ -2877,7 +2877,7 @@
        "unit": "pieces"
       }
      ],
-     "safety": "Every step with heat, steam or hot oil belongs to your grown-up: lighting, pouring on to a tawa, flipping, opening a steamer, putting trays in and out of an oven. Wash your hands before you start, tie back long hair, and let the bake cool before you cut and serve."
+     "safety": "Every step with heat, steam or hot oil belongs to your grown-up: lighting, pouring on to a tawa, flipping, opening a steamer, putting trays in and out of an oven. Wash your hands before you start, tie back long hair, and let the bake cool before you cut and serve. Never taste raw batter or dough, and ask every guest about allergies (wheat, milk, egg, nuts) before they eat."
     },
     {
      "type": "predict",

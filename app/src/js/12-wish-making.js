@@ -923,7 +923,7 @@ const PAD_COPIES = {
 const PAD_SAYS = {
   m1: "One mirror line down the middle: every stitch has one twin across it.",
   m2: "Two mirror lines: every stitch has three more, one across each line and one across both.",
-  m4: "Four mirror lines, the two straight ones and the two corner to corner: up to eight copies of each stitch.",
+  m4: "Four mirror lines, the two straight ones and the two corner to corner: up to seven more copies of each stitch, eight in all.",
   h: "A half turn is 180 degrees: turn the cloth half way round and it looks the same, so every stitch has one copy.",
   q: "A quarter turn is 90 degrees, and 360 ÷ 90 = 4, so every stitch has three copies.",
 };

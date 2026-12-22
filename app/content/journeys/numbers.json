@@ -829,7 +829,7 @@
     {
      "type": "people",
      "who": "Madhava of Sangamagrama, and the teachers who kept his work alive",
-     "when": "about 1340 to 1425",
+     "when": "about 1340 or 1350 to 1425",
      "where": "Sangamagrama, thought to be near Irinjalakuda in Kerala",
      "text": "Madhava asked what happens when you add fractions without ever stopping. He found that some endless sums settle on an exact value. One of his discoveries: start with 1, take away a third, add a fifth, take away a seventh, and go on for ever through the odd numbers. The sum closes in on one quarter of the number pi, which measures circles. Nothing in the sum looks like a circle, yet a circle is hiding in it. Madhava's own writings on this are lost. We know them because his students' students, such as Nilakantha Somayaji and Jyeshthadeva, wrote them down with reasons. Jyeshthadeva's Yuktibhasha, written in Malayalam around 1530, explains them step by step.",
      "credit": "In Europe the same sum was found about 250 years later by James Gregory and Gottfried Leibniz, and for a long time it carried only their names. Many books now call it the Madhava-Leibniz series."
@@ -1907,8 +1907,8 @@
      "who": "Florence Nightingale David and C. R. Rao",
      "when": "F. N. David 1909 to 1993; C. R. Rao 1920 to 2023",
      "where": "England and California; Karnataka, Kolkata and the wider world",
-     "text": "Florence Nightingale David, a statistician in London and later in California, worked out tables that others relied on for decades, and in 1962 wrote Games, Gods and Gambling, tracing how people moved from throwing knuckle-bones to a real mathematics of chance.\n\nCalyampudi Radhakrishna Rao was born in Hadagali in Karnataka and trained at the Indian Statistical Institute in Kolkata. In 1945, aged 24, he published results that answer the question: however cleverly you use your data, how close to the truth can an estimate possibly get? His answers are used wherever numbers are drawn from data, in medicine, in farming and in physics. In 2023, at 102, he was awarded the International Prize in Statistics for that paper of 75 years before.",
-     "credit": "F. N. David began as an assistant to other statisticians and was made a professor only in 1962, after some thirty years of work. Late in life she spoke plainly about how women in her field had been held back."
+     "text": "Florence Nightingale David, a statistician in London and later in California, worked out tables that others relied on for decades, and in 1962 wrote Games, Gods and Gambling, tracing how people moved from throwing knuckle-bones to a real mathematics of chance.\n\nCalyampudi Radhakrishna Rao was born in Hadagali in Karnataka and trained at the Indian Statistical Institute in Kolkata. In 1945, aged 24, he published results that answer the question: however cleverly you use your data, how close to the truth can an estimate possibly get? His answers are used wherever numbers are drawn from data, in medicine, in farming and in physics. In 2023, at 102, he was awarded the International Prize in Statistics for that paper, more than 75 years old.",
+     "credit": "F. N. David began as an assistant to other statisticians and was made a professor only in 1962, after some thirty years of work. She also worked to open more doors for women in statistics."
     },
     {
      "type": "history",
@@ -2346,7 +2346,7 @@
      "who": "Raman Parimala, Bhama Srinivasan, Sujatha Ramdorai and Neena Gupta",
      "when": "from the 1950s to today",
      "where": "Tamil Nadu, Chennai, Bengaluru and Kolkata, and universities around the world",
-     "text": "Proof is the daily work of mathematicians now living. Bhama Srinivasan, born in Chennai (then Madras) in 1935, studied there and went on to become a leading expert on the mathematics of symmetry, teaching for many years in Chicago. Raman Parimala, born in Tamil Nadu in 1948, went to school and college in Chennai; working in Mumbai, she proved results in algebra that surprised experts, and won India's Bhatnagar Prize in 1987. Sujatha Ramdorai, who works in number theory, was in 2006 the first Indian to win the ICTP Ramanujan Prize. Neena Gupta of the Indian Statistical Institute in Kolkata solved, while in her twenties, a problem that had been open for about 65 years, by finding a counter-example, the same weapon you used on 'every odd number is a prime'. She won the Ramanujan Prize for young mathematicians for 2021.",
+     "text": "Proof is the daily work of mathematicians, in the past and today. Bhama Srinivasan (1935 to 2025) was born in Chennai (then Madras), studied there and went on to become a leading expert on the mathematics of symmetry, teaching for many years in Chicago; she died in November 2025. Raman Parimala, born in Tamil Nadu in 1948, went to school and college in Chennai; working in Mumbai, she proved results in algebra that surprised experts, and won India's Bhatnagar Prize in 1987. Sujatha Ramdorai, who works in number theory, was in 2006 the first Indian to win the ICTP Ramanujan Prize. Neena Gupta of the Indian Statistical Institute in Kolkata solved, while in her twenties, a problem that had been open for about 65 years, by finding a counter-example, the same weapon you used on 'every odd number is a prime'. She won the Ramanujan Prize for young mathematicians for 2021.",
      "credit": "For much of the last century very few Indian women were given the chance to do research in mathematics, and those who did were often passed over. These four are among many; ask at home and at school whether anyone knows of a woman mathematician from your own state."
     },
     {

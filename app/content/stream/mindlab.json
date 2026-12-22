@@ -234,7 +234,7 @@
    {
     "kind": "people",
     "t": "Brenda Milner and Henry Molaison",
-    "text": "In 1953 a surgeon removed a part of Henry Molaison's brain called the hippocampus, on both sides, to stop his seizures. The seizures eased, but after that he could not store new events. For years he was known in papers only by his initials, H.M. Brenda Milner, a psychologist born in 1918, tested him patiently over years in Montreal. She found something surprising: when she asked him to trace a star while looking in a mirror, he got better day by day, though each day he said he had never seen the task before. So there is more than one kind of memory, and they are kept in different ways. Henry Molaison lived until 2008, and what was learned from him changed how scientists think about memory."
+    "text": "In 1953 a surgeon removed parts of Henry Molaison's brain on both sides, including the hippocampus, to stop his seizures. The seizures eased, but after that he could not store new events. For years he was known in papers only by his initials, H.M. Brenda Milner, a psychologist born in 1918, tested him patiently over years in Montreal. She found something surprising: when she asked him to trace a star while looking in a mirror, he got better day by day, though each day he said he had never seen the task before. So there is more than one kind of memory, and they are kept in different ways. Henry Molaison lived until 2008, and what was learned from him changed how scientists think about memory."
    },
    {
     "kind": "people",
@@ -328,7 +328,7 @@
   },
   "steps": [
    {
-    "t": "Make it safe first. Ask each player: any allergies, or smells you dislike? Write the answers on a sheet. The helper checks every item: nothing sharp, nothing hot, nothing that could be swallowed, nothing that anyone has said no to. No food is tasted in this test. If anyone feels unwell or does not want to go on, stop. Their no is final.",
+    "t": "Make it safe first. Ask each player: any allergies, or smells you dislike? Write the answers on a sheet. The helper checks every item: nothing sharp, nothing hot, nothing that anyone has said no to. Nothing goes in the mouth, and small things such as the coin and the clove are kept away from younger children. No food is tasted in this test. If anyone feels unwell or does not want to go on, stop. Their no is final.",
     "pic": {
      "k": "cards",
      "c": [
@@ -578,7 +578,7 @@
   },
   "steps": [
    {
-    "t": "Draw the Müller-Lyer card. On a card, draw two straight lines of exactly the same length, 8 cm, one above the other. Put arrow-heads pointing in on the ends of the top line, and arrow-heads pointing out on the bottom one. The lines should look different lengths. Do not tell anyone. On the back, write the true length of each line, measured with a ruler.",
+    "t": "Draw the Müller-Lyer card. On a card, draw two straight lines of exactly the same length, 8 cm, one above the other. Put arrow-heads pointing out on the ends of the top line, and arrow-heads pointing in on the bottom one. The lines should look different lengths. Do not tell anyone. On the back, write the true length of each line, measured with a ruler.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -605,12 +605,12 @@
       [
        70,
        10,
-       "arrows in"
+       "arrows out"
       ],
       [
        70,
        76,
-       "arrows out"
+       "arrows in"
       ],
       [
        160,
@@ -913,7 +913,7 @@
      "k": "cards",
      "c": [
       "10 cm fall: about 0.14 seconds",
-      "15 cm: about 0.18 seconds",
+      "15 cm: about 0.17 seconds",
       "20 cm: about 0.20 seconds",
       "25 cm: about 0.23 seconds",
       "30 cm: about 0.25 seconds"
@@ -1309,13 +1309,13 @@
    {
     "kind": "history",
     "t": "Four states in an old text",
-    "text": "Long before machines could record a sleeping brain, thinkers in India used sleep as evidence about the mind. The Mandukya Upanishad, dated by scholars to around two thousand years ago, names waking, dreaming and deep dreamless sleep, and speaks of a fourth. They reasoned from experience: you are the same person who dreams and who wakes. Whether they were right is a question for each person, but the careful attention to dreams and sleep is real science of the mind in its early form.",
+    "text": "Long before machines could record a sleeping brain, thinkers in India used sleep as evidence about the mind. The Mandukya Upanishad, which scholars date anywhere from about 500 BCE to about 200 CE, names waking, dreaming and deep dreamless sleep, and speaks of a fourth. They reasoned from experience: you are the same person who dreams and who wakes. Whether they were right is a question for each person, but the careful attention to dreams and sleep is real science of the mind in its early form.",
     "unit": "sci.health.sleep"
    },
    {
     "kind": "people",
     "t": "Eugene Aserinsky, Nathaniel Kleitman and Armond",
-    "text": "The discovery of REM sleep came about because the student Eugene Aserinsky used his own young son, Armond, to test a machine that had been thrown away. They wired the boy up night after night. Together with Nathaniel Kleitman, who ran the sleep laboratory in Chicago, they published the finding in 1953. Many children and families have since helped science by sleeping in laboratories, with their consent."
+    "text": "The discovery of REM sleep came about because the student Eugene Aserinsky used his own young son, Armond, then about eight years old, as one of the first sleepers he recorded, on an old and unreliable machine. Together with Nathaniel Kleitman, who ran the sleep laboratory in Chicago, he published the finding in 1953. Many children and families have since helped science by sleeping in laboratories, with their consent."
    },
    {
     "kind": "maths",
@@ -1513,7 +1513,7 @@
    {
     "kind": "history",
     "t": "Machines or beings?",
-    "text": "In Europe in the 1600s, René Descartes taught that animals other than humans were like machines without feeling, and some of his followers said an animal's cries were like the creaking of a machine. This view shaped European science for three centuries, and was used to excuse great cruelty. In India, Ashoka had his orders cut into rock in the 3rd century BCE, and one records that he arranged medical care for people and for other animals. Today most scientists agree that many animals feel pain, and the question is where the line, if any, lies.",
+    "text": "In Europe in the 1600s, René Descartes is known for the idea that animals other than humans were like machines without feeling, and one story says that a follower of his called an animal's cries the creaking of a machine. Some people used this view to excuse cruelty to animals, and historians still argue about how far Descartes himself held it. In India, Ashoka had his orders cut into rock in the 3rd century BCE, and one records that he arranged medical care for people and for other animals. Today most scientists agree that many animals feel pain, and the question is where the line, if any, lies.",
     "unit": "sci.what-is-real.other-minds"
    },
    {

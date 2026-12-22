@@ -613,7 +613,7 @@
      "who": "E. K. Janaki Ammal",
      "when": "1897 to 1984",
      "where": "Thalassery in Kerala, Coimbatore, England and back in India",
-     "text": "Janaki Ammal studied plants. She worked on sugarcane at the Sugarcane Breeding Station in Coimbatore, and in England she studied the number of chromosomes in many plants, including magnolias, at the John Innes institute. Plant breeding depends on fair comparisons: you grow different crosses side by side in the same soil, the same sun and the same water, and see which does best. After returning to India she also worked with the Botanical Survey of India. She was one of the first Indian women scientists in botany.",
+     "text": "Janaki Ammal studied plants. She worked on sugarcane at the Sugarcane Breeding Station in Coimbatore, and in England she studied the number of chromosomes in many plants at the John Innes institute, and later studied magnolias at the Royal Horticultural Society's garden at Wisley. Plant breeding depends on fair comparisons: you grow different crosses side by side in the same soil, the same sun and the same water, and see which does best. After returning to India she also worked with the Botanical Survey of India. She was one of the first Indian women scientists in botany.",
      "credit": "For many years her work was little known outside plant science."
     },
     {
@@ -921,7 +921,7 @@
    "blocks": [
     {
      "type": "notice",
-     "text": "Imagine twenty numbers in a long line of writing: 41, 38, 30, 22, 14, 9, 8, 9, 14, 21, 30, 38. Can you see the story in them? Now imagine the same numbers drawn as dots joined by a line, going down and then up. At once you see a valley. A table keeps the numbers tidy, a tally keeps count while things happen, and a graph shows the shape. Today you collect a day of real numbers from the sky itself.",
+     "text": "Imagine twelve numbers in a long line of writing: 41, 38, 30, 22, 14, 9, 8, 9, 14, 21, 30, 38. Can you see the story in them? Now imagine the same numbers drawn as dots joined by a line, going down and then up. At once you see a valley. A table keeps the numbers tidy, a tally keeps count while things happen, and a graph shows the shape. Today you collect a day of real numbers from the sky itself.",
      "pic": {
       "k": "draw",
       "w": 120,
@@ -1111,7 +1111,7 @@
      "who": "Florence Nightingale",
      "when": "1820 to 1910",
      "where": "England, Scutari (now in Turkey), and her writing about India",
-     "text": "Nightingale is remembered as a nurse, but she was also a keen counter. After the Crimean War she collected records of how many soldiers died of disease compared with wounds, and she drew them as a bold circular chart so that politicians who would not read tables could see it at a glance. She also wrote about the health of people in India and argued that clean water and drains mattered. She was, as it is told, one of the first women welcomed into the Royal Statistical Society in the 1850s. Her charts show how a picture can persuade where a table does not.",
+     "text": "Nightingale is remembered as a nurse, but she was also a keen counter. After the Crimean War she collected records of how many soldiers died of disease compared with wounds, and she drew them as a bold circular chart so that politicians who would not read tables could see it at a glance. She also wrote about the health of people in India and argued that clean water and drains mattered. In 1858 she became the first woman to join the Statistical Society of London, now the Royal Statistical Society. Her charts show how a picture can persuade where a table does not.",
      "credit": "The records she used were kept by many clerks and army doctors whose names are mostly lost."
     },
     {
@@ -1498,7 +1498,7 @@
      "need": "A blindfold (a scarf), a helper, two foods you eat happily and that are safe to chew, such as a peeled apple and a peeled raw potato, a small plate, paper and pencil, a coin, water to rinse your mouth.",
      "steps": [
       {
-       "t": "The helper grates or cuts both foods into small, soft pieces of about the same size so that texture gives fewer clues. Check that you are not allergic to either and that the pieces are small enough to chew safely."
+       "t": "The helper grates or cuts both foods into small, soft pieces of about the same size so that texture gives fewer clues. Check that you are not allergic to either, that the potato is firm with no green patches or sprouts, and that the pieces are small enough to chew safely."
       },
       {
        "t": "Sit down and put on the blindfold. Pinch your nose shut with your fingers, hard, so no air gets in or out through the nose."
@@ -2766,7 +2766,7 @@
      "who": "Bibha Chowdhuri",
      "when": "1913 to 1991",
      "where": "Kolkata, Manchester, Mumbai and Ahmedabad",
-     "text": "Bibha Chowdhuri studied physics in Kolkata and worked with D. M. Bose at the Bose Institute, studying tracks of cosmic rays, tiny fast particles from space, in photographic plates. They published papers in Nature between 1938 and 1942. She went to Manchester to work in Patrick Blackett's cosmic ray laboratory, and later joined the Tata Institute of Fundamental Research in Mumbai, then other labs in India. Her work was patient: look, count, measure, repeat, over years. Her name is little known in India and elsewhere, until recently.",
+     "text": "Bibha Chowdhuri studied physics in Kolkata and worked with D. M. Bose at the Bose Institute, studying tracks of cosmic rays, tiny fast particles from space, in photographic plates. They published papers in Nature between 1940 and 1942. She went to Manchester to work in Patrick Blackett's cosmic ray laboratory, and later joined the Tata Institute of Fundamental Research in Mumbai, then other labs in India. Her work was patient: look, count, measure, repeat, over years. Her name is little known in India and elsewhere, until recently.",
      "credit": "Blackett won the 1948 Nobel Prize in Physics. How much her work contributed is unclear, and sources do not agree about the dates of her time in Manchester."
     },
     {

@@ -1,0 +1,32 @@
+# Fact review: society
+Checked: 2026-12-22. Claims checked: about 400. Verified: about 385. Fixed: 2. Softened: 1.
+
+## Fixed (what was wrong -> what it says now, source)
+- Women's reservation (session 4, "From the village hall to the 73rd Amendment"): the text said the 2023 amendment applies only after boundaries are redrawn "following the next census". A later package was passed: the Constitution (107th Amendment) Act, 2026, assented to on 12 December 2026, lets the redrawing use the 2011 census; it comes into force on a date the Centre will announce (Onmanorama 12 Dec 2026; PIB backgrounder 16 Dec 2026). Now says so, and still says no seat is reserved yet.
+- RTE teacher count (session 7): the text said "at least one teacher for every 30 children in classes 1 to 5" and asked how many teachers a school of 200 needs (answer 7). The Act's table (Schedule, para 1(a)) is: up to 60 children 2 teachers, up to 90 three, up to 120 four, up to 200 five (plus a head teacher above 150), and above 200 no more than 40 children per teacher. So 200 children need 5, not 7. The table is now stated, the question uses a school of 70 children (answer 3), and the earlier 120 and 100 examples (4 teachers) match the table. Source: indiacode.nic.in RTE Act 2009 Schedule.
+
+## Softened
+- Sushila Devi's "ten rupees to the market, so why not ask the government for accounts" line (session 6): "is remembered for putting it this way" -> "is said to have put it this way". See Founder to check.
+
+## Founder to check
+- Session 6 (law), Sushila Devi remark. Searched MKSS, Beawar dharna and the ten-rupee analogy. Found the analogy in one blog post and loosely attributed to an MKSS speaker; no primary source naming Sushila Devi. Best guess: the line is genuine MKSS lore but the speaker may differ; consider dropping the name if you cannot confirm.
+- Session 2 (making), Ammu Swaminathan "complained the Constitution was too long to carry in a pocket". constitutionofindia.net's profile of her says she disliked its "bulkiness" and would have preferred one that could be carried in a pocket, but gives a paraphrase and no exact words; I could not open the 24 Nov 1949 debate. The journey does not quote her, so left. Session 12 repeats the idea ("wished it would fit in a pocket").
+- Session 2, Dakshayani Velayudhan as "among the first Dalit women in India to take a college degree". Sources agree on 1935 and say "first Dalit woman graduate" (one says BA, one says BSc in chemistry). The text is hedged; left.
+- Session 7, UK votes at 16: "the United Kingdom's Parliament is considering it at the time of writing". The Representation of the People Bill (introduced 12 Feb 2026) was at its later stages in September 2026; I found no Royal Assent. Check bills.parliament.uk before the app ships.
+- Session 4, details of the 107th Amendment (above): one outlet and the PIB backgrounder agree on the headline facts, but I did not find the passage dates or vote counts. The journey gives no vote figures for it. Check PIB or the Gazette.
+- Session 2 (votes), Kazi Syed Karimuddin: confirmed he moved a proportional representation amendment on 4 January 1949 (Ambedkar rejected it, citing literacy). The journey says "in the Assembly" and "1949" for the view only, fine.
+- Session 3 (making), the Uthiramerur "young boy" drew the ticket: kept as "as the inscription is usually translated" (writer's note); I did not find a better source.
+- Session 6 (money), Devaki Jain: sources confirm a Rajasthan and West Bengal time-use study (a 1976 pilot in Rajasthan, report published 1982 with Malini Chand). "In the 1970s" is supported; left.
+- "About five crore pending cases", "about twenty states at 50%", GST "mostly 5 and 18 percent" are marked "at the time of writing". Not re-checked beyond what the writer noted. GST was restructured in 2025; the 5 and 18 percent description still fits.
+
+## Verified headline items (count only)
+Dates of the Constituent Assembly, the fifteen women and their dates, Ostrom, Condorcet and Borda, Arrow, Llull, Chattopadhyay and Duflo, Beaman et al., Sorabji, Chandy, Beevi, Hussainara Khatoon and Hingorani, Kesavananda 7 to 6, Dandi (78 marchers, 385 km, 24 days), Rukmini Lakshmipathi (first woman jailed in the salt satyagraha, Vedaranyam), salt duty abolished April 1947, Vaikom, Mahad, Chipko (26 March 1974, Gaura Devi), Colvin (2 March 1955), Robinson, Browder v. Gayle, 381 days, Chenoweth and Stephan (323 campaigns), Narmada dates, Vosoughi et al. 2018, 5 to the power of 8 (390,625) and of 10 (about 97 lakh), Lok Sabha figures (543, 272, 362, quorum 55, the 298 to 230 vote), the votes-for-women slider dates, all four-way ballot counts (do the sums: Hill, Museum, Lake, Lake; points 10, 10, 13 = 33), Khabar Lahariya, Hicky's Gazette, Vernacular Press Act, Haudenosaunee, sangha meeting rules.
+
+## April 2026 vote used as a maths example (session 6, law)
+Verified. The Constitution (131st Amendment) Bill, 2026 failed in the Lok Sabha on 17 April 2026: 298 ayes, 230 noes, 528 voting; two-thirds of 528 is 352; short by 54 (LiveLaw, The Statesman, Vision IAS, SCC Online, Free Press Journal). The text calls it only "a bill to change the Constitution", names no party, and the sums are right. No replacement with a made-up example was needed. One outlet gives a different tally; most agree with 298 to 230.
+
+## Notes on tone and balance
+- Strictly non-partisan: no party or current leader named; the reasons members gave in April 2026 are left out. The new December 2026 sentence names no party.
+- Contested matters keep named views: who made the Constitution (Ambedkar, Rau, Mukherjee, Austin), voting systems, reservation (Duflo vs the "sarpanch pati" critics, Aizaz Rasul vs others), the village (Gandhi, Ambedkar), jallikattu and river rights, child work, devadasi abolition (both sides), Narmada, civil disobedience, who should stop false news, majority vs consensus, how hard a constitution should be to change, the basic structure ruling.
+- No banned phrases or "it" for living beings found. Women make up most of the named individuals; Dalit, Adivasi and other underdog contributors credited (Naurti Bai, Velayudhan, Kunjappy, Gaura Devi, Colvin, Khabar Lahariya reporters).
+- Safety: pulse and breathing exercise has a "stop if dizzy" line; the 1098 helpline and "tell a trusted grown-up" are present; "knock on doors only with your grown-up" is present. Session 9 asks a child to deliver a real letter with a grown-up: fine.

@@ -1717,7 +1717,7 @@
       "eq": "2 + 2 + 1 + 1 + 0.5 + 0.5 = 7 minutes"
      },
      {
-      "t": "Add 1 minute to switch speakers each time, and 1 minute to start. The total for a round is about",
+      "t": "Add about 1 minute for changing places. The total for a round is about",
       "eq": "7 + 1 = 8 minutes"
      },
      {
@@ -2565,7 +2565,7 @@
     "kind": "science",
     "t": "Say only what you found",
     "unit": "sci.how-we-know.questioning-evidence",
-    "text": "A scientist is careful to say only what the evidence shows. You counted people at three times on three days, and that tells you something about those three moments. It does not tell you what happens at midnight, or in the monsoon. So the letter should say 'On three days in March, between 4 and 5 in the evening, I counted 12, 18 and 9 people', and not 'hundreds of people use it every day'. That is the same care as in a fair test, and it is what makes a reader believe you.\n\nThe Methods lens in DeepKids has more about how scientists plan a count and say how sure they are. A letter that shows its counting is harder to ignore than one that only shows feeling. Feelings are real, and they belong in a letter too, but facts are what a reader can check."
+    "text": "A scientist is careful to say only what the evidence shows. You counted people at three times on three days, and that tells you something about those three moments. It does not tell you what happens at midnight, or in the monsoon. So the letter should say 'On three days in March, at about 4 in the evening, I counted 12, 18 and 9 people in five minutes', and not 'hundreds of people use it every day'. That is the same care as in a fair test, and it is what makes a reader believe you.\n\nThe Methods lens in DeepKids has more about how scientists plan a count and say how sure they are. A letter that shows its counting is harder to ignore than one that only shows feeling. Feelings are real, and they belong in a letter too, but facts are what a reader can check."
    },
    {
     "kind": "maths",
@@ -2603,7 +2603,7 @@
     "kind": "history",
     "t": "Asking in public, with reasons: Mahad, 1927",
     "when": "1927 to 1937",
-    "text": "In 1924, the municipality of Mahad, a town in what is now Maharashtra, decided to open its public tank, the Chavdar Tank, to all people. But people from the so-called upper castes stopped untouchable communities from using it. In March 1927, Dr B. R. Ambedkar led a large meeting at Mahad, and the next day he led thousands of people, including many women, to the tank. He drank from it. It was a request to use something that was public. Soon after, the municipality took back its decision, in August 1927. The case went to court. In December 1937, the Bombay High Court ruled that the people had the right to use the water.\n\nAmbedkar used both walking to the tank and the law. He was a lawyer and a writer, and in 1936 he wrote a speech called Annihilation of Caste. The group that had invited him to give it cancelled the event, and he printed the speech himself. Sources differ on small details of the Mahad events, such as the number of people and the exact days. This is a real, hard subject, and families may hold strong views; read it together and ask what you think of the reasons used.",
+    "text": "In 1924, the municipality of Mahad, a town in what is now Maharashtra, decided to open its public tank, the Chavdar Tank, to all people. But people from the so-called upper castes stopped untouchable communities from using it. In March 1927, Dr B. R. Ambedkar led a large meeting at Mahad, and the next day he led thousands of people, including many women, to the tank. He drank from it. It was a request to use something that was public. Soon after, the municipality took back its decision, in August 1927. The case went to court. In 1937 (sources give March or December), the Bombay High Court ruled against the claim that the tank belonged only to the upper castes, so the people had the right to use the water.\n\nAmbedkar used both walking to the tank and the law. He was a lawyer and a writer, and in 1936 he wrote a speech called Annihilation of Caste. The group that had invited him to give it cancelled the event, and he printed the speech himself. Sources differ on small details of the Mahad events, such as the number of people and the exact days. This is a real, hard subject, and families may hold strong views; read it together and ask what you think of the reasons used.",
     "credit": "Dr B. R. Ambedkar and the women and men of Mahad, 1927. Women took part in the movement in large numbers, and their names are seldom given."
    },
    {
@@ -2611,7 +2611,7 @@
     "who": "Rukmabai",
     "t": "She wrote letters to the newspaper, and then she became a doctor",
     "when": "1884 to 1955",
-    "text": "Rukmabai was born in 1864 in Bombay. She was married as a child to a man named Dadaji Bhikaji, and when she grew up she refused to go and live with him. In 1884 he took her to court to make her. She would not give way, and she explained her reasons in public. Under the pen name 'A Hindu Lady' she wrote letters to the Times of India, in 1885 according to most sources, about child marriage and about a woman's right to say no. The letters were widely read and argued over. Some historians think they helped to bring about the Age of Consent Act of 1891.\n\nThe court case went on for years, and in the end it was settled so that she did not have to live with him. She then trained as a doctor, in London, and came back to India in 1894 to practise, and she worked as a doctor for many years. People did not know at first that she was the writer of the letters. She used her words the way this project does: clearly, in public, with her facts, and to someone who could change something.",
+    "text": "Rukmabai was born in 1864 in Bombay. She was married as a child to a man named Dadaji Bhikaji, and when she grew up she refused to go and live with him. In 1884 he took her to court to make her. She would not give way, and she explained her reasons in public. Under the pen name 'A Hindu Lady' she wrote letters to the Times of India, in 1885 according to most sources, about child marriage and about a woman's right to say no. The letters were widely read and argued over. Some historians think they helped to bring about the Age of Consent Act of 1891.\n\nThe court case went on for years, and in the end it was settled so that she did not have to live with him. She then trained as a doctor, in London, and came back to India in 1895 to practise (sources differ by a year), and she worked as a doctor for many years. People did not know at first that she was the writer of the letters. She used her words the way this project does: clearly, in public, with her facts, and to someone who could change something.",
     "credit": "Dr Rukmabai Raut (also spelled Rakhmabai or Rukhmabai), 1864 to 1955. Sources differ on some dates, including the year of the first letter."
    },
    {
@@ -2620,7 +2620,7 @@
     "t": "A school instead of a quarrel",
     "when": "1848 onwards",
     "text": "In 1848, in Pune, Savitribai and Jotirao Phule opened a school for girls, and Savitribai was its first teacher. Many people did not like it, and sources say that the couple were made to leave the home of Jotirao's family because many people in their community did not like it. Savitribai lived from 1831 to 1897 and went on teaching and writing. In 1873 (one source says 1874), Jotirao started the Satyashodhak Samaj, a society to question unfair customs by reasoning.\n\nThey answered what stood in their way with something that anyone could see: a school, a society, books and pupils. One of those pupils was Muktabai, who wrote an essay at the age of about 14. Because we have not found a source for any particular debate between the Phules and their opponents, we do not tell one here. The record shows a pair of people who answered by building, and who showed what they believed by what they did.",
-    "credit": "Savitribai Phule (1831 to 1897) and Jotirao Phule, Pune. Savitribai is often named as India's first woman teacher at a girls' school; others worked beside them and are less often named."
+    "credit": "Savitribai Phule (1831 to 1897) and Jotirao Phule, Pune. Savitribai is often named as India's first woman teacher at a girls' school. Fatima Sheikh, often named as India's first Muslim woman teacher, worked beside her, and sources differ on the details of their schools; others are less often named."
    }
   ],
   "try_next": "Write a second letter to someone who is a long way off: a letter to a company about a broken toy, or to a paper about a street. Use the same six parts, and check it against the deck of weak arguments.",

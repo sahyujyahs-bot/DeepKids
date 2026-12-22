@@ -485,7 +485,7 @@ Object.assign(MOSIM, {
               ),
             )
             .join(""),
-        say: `${SWMONTHS[v.m - 1]}. ${stage} ${SWDOING[v.m]}${SWSHIP[v.m] > 0 && SWSHIP[v.m] < 1 ? " (In the picture the voyage is stretched over the months so you can watch it. A real crossing took about forty days.)" : ""}`,
+        say: `${SWMONTHS[v.m - 1]}. ${stage} ${SWDOING[v.m]}${SWSHIP[v.m] > 0 && SWSHIP[v.m] < 1 ? " (In the picture the voyage is stretched over the months so you can watch it. A real crossing took weeks, a month or more.)" : ""}`,
       };
     },
   },

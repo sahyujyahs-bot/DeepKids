@@ -488,9 +488,9 @@
     {
      "type": "people",
      "who": "Hypatia of Alexandria",
-     "when": "about 355 to 415 CE",
+     "when": "born about 350 to 370; died 415 CE",
      "where": "Alexandria, Egypt",
-     "text": "Hypatia taught mathematics and astronomy in Alexandria, a city of great libraries and a mixed community of Greek, Egyptian, Jewish and Roman people. She is known as a teacher whose students came from far away. She wrote commentaries on older mathematics, including on the conic sections of Apollonius and on Diophantus. Letters from her student Synesius ask her for help with instruments for studying the sky and water; what exactly she built is not certain. In 415 CE she was killed by a mob during a time of quarrels in the city.",
+     "text": "Hypatia taught mathematics and astronomy in Alexandria, a city of great libraries and a mixed community of Greek, Egyptian, Jewish and Roman people. She is known as a teacher whose students came from far away. She is said to have written commentaries on older mathematics, including on the conic sections of Apollonius and on Diophantus. Letters from her student Synesius ask her for help with instruments for studying the sky and water; what exactly she built is not certain. In 415 CE she was killed by a mob during a time of quarrels in the city.",
      "credit": "Her own writings are lost, and later authors sometimes gave her work to her father Theon. Women who taught mathematics have mostly been left out of the story."
     },
     {
@@ -976,10 +976,10 @@
     {
      "type": "people",
      "who": "Madhava of Sangamagrama and the Kerala school",
-     "when": "about 1340 to about 1425 (Madhava); the school until about the 1600s",
+     "when": "about 1340 or 1350 to about 1425 (Madhava; sources differ); the school until about the 1600s",
      "where": "Kerala",
-     "text": "Madhava lived in Sangamagrama, a place usually identified with Irinjalakuda near Thrissur. He found ways to write pi as a never-ending sum of fractions: pi divided by 4 equals 1 minus 1/3 plus 1/5 minus 1/7 and so on, with the pluses and minuses going on for ever. He also found similar sums for the sine and cosine, and corrections that make the sum reach pi faster. A value for pi correct to eleven places, 3.14159265359, is attributed to him. Most of his own writing is lost, but we know of his work from later members of the school, such as Parameshvara, Nilakantha Somayaji (1444 to 1544) and Jyeshthadeva, who wrote the Yuktibhasa in Malayalam around 1530 with explanations of how the ideas work.",
-     "credit": "About 250 years later, the same sum was found in Europe and named after Gregory and Leibniz. A British officer, Charles Whish, wrote about the Kerala results in 1835, but they stayed little known outside India for a long time. These are the kind of ideas that lead to calculus, and they came from teachers in Kerala."
+     "text": "Madhava lived in Sangamagrama, a place usually identified with Irinjalakuda near Thrissur (sources differ on his dates by a few years). He found ways to write pi as a never-ending sum of fractions: pi divided by 4 equals 1 minus 1/3 plus 1/5 minus 1/7 and so on, with the pluses and minuses going on for ever. He also found similar sums for the sine and cosine, and corrections that make the sum reach pi faster. A value for pi correct to eleven places, 3.14159265359, is attributed to him. Most of his own writing is lost, but we know of his work from later members of the school, such as Parameshvara, Nilakantha Somayaji (born 1444) and Jyeshthadeva, who wrote the Yuktibhasa in Malayalam around 1530 to 1550 with explanations of how the ideas work.",
+     "credit": "About 250 years later, the same sum was found in Europe and named after Gregory and Leibniz. A British officer, Charles Whish, wrote about the Kerala results in the 1830s, but they stayed little known outside India for a long time. These are the kind of ideas that lead to calculus, and they came from teachers in Kerala."
     },
     {
      "type": "history",
@@ -1491,7 +1491,7 @@
     {
      "type": "history",
      "title": "Many people, many proofs",
-     "text": "A Babylonian clay tablet called YBC 7289, made some time between about 1800 and 1600 BCE, shows a square with its diagonals and a number for the square root of 2 that is close to six places. Another tablet, Plimpton 322, lists number triples that fit the rule, though experts still discuss what it was used for. In China, the Zhoubi Suanjing, an old book, shows the 3, 4, 5 triangle. In the 1100s, Bhaskaracharya drew a picture of the rule and added a single word, which is often translated as 'Behold!'. Over the centuries people have found hundreds of different proofs. In 1876 James Garfield, then a member of the US Congress and later president, found a neat one using a trapezoid.",
+     "text": "A Babylonian clay tablet called YBC 7289, made some time between about 1800 and 1600 BCE, shows a square with its diagonals and a number for the square root of 2 that is close to six places. Another tablet, Plimpton 322, lists number triples that fit the rule, though experts still discuss what it was used for. In China, the Zhoubi Suanjing, an old book, shows the 3, 4, 5 triangle. In the 1100s, Bhaskaracharya gave a picture of the rule, and a popular story says he added only the single word 'Behold!', though no early source for that story is known. Over the centuries people have found hundreds of different proofs. In 1876 James Garfield, then a member of the US Congress and later president, found a neat one using a trapezoid.",
      "when": "about 1800 BCE to 1876"
     },
     {
@@ -1975,7 +1975,7 @@
     {
      "type": "history",
      "title": "Alhambra, Isfahan, and Athangudi",
-     "text": "The artist M. C. Escher (1898 to 1972) visited the Alhambra in Spain in 1922 and 1936 and copied its tile patterns, and was deeply inspired by them. In Isfahan, the Darb-i Imam shrine (built in 1453) has a pattern made of five kinds of shapes called girih tiles; in 2007 two scientists, Peter Lu and Paul Steinhardt, argued that its arrangement is close to the Penrose idea, 500 years before Penrose. Back in India, in the village of Athangudi in Chettinad, Tamil Nadu, artisans still make floor tiles by hand, pouring colours onto glass moulds. The patterns are famous, and the tiles have a GI (geographical indication) tag.",
+     "text": "The artist M. C. Escher (1898 to 1972) visited the Alhambra in Spain in 1922 and 1936 and copied its tile patterns, and was deeply inspired by them. In Isfahan, the Darb-i Imam shrine (built in 1453) has a pattern made of five kinds of shapes called girih tiles; in 2007 two scientists, Peter Lu and Paul Steinhardt, argued that its arrangement is close to the Penrose idea, 500 years before Penrose. Back in India, in the village of Athangudi in Chettinad, Tamil Nadu, artisans still make floor tiles by hand, pouring colours onto glass moulds. The patterns are famous, and the makers have applied for a GI (geographical indication) tag, a legal mark of a place's own craft, which at the last check had not yet been granted.",
      "when": "1400s to today"
     },
     {
@@ -2180,7 +2180,7 @@
      "who": "Alicia Boole Stott",
      "when": "1860 to 1940",
      "where": "Ireland and England, then the Netherlands",
-     "text": "Alicia Boole was one of five daughters of George Boole, who founded the logic used in computers, and Mary Everest Boole. She had no formal training in mathematics, but she could see in four dimensions in her mind. She made cardboard models of the 3D slices of four-dimensional shapes, and she is credited with the word polytope for such shapes. She worked with the Dutch mathematician Pieter Schoute, who recognised her, and in 1914 the University of Groningen gave her an honorary doctorate.",
+     "text": "Alicia Boole was one of five daughters of George Boole, who founded the logic used in computers, and Mary Everest Boole. She had no formal training in mathematics, but she could see in four dimensions in her mind. She made cardboard models of the 3D slices of four-dimensional shapes, and she helped bring the word polytope into English for such shapes. She worked with the Dutch mathematician Pieter Schoute, who recognised her, and in 1914 the University of Groningen gave her an honorary doctorate.",
      "credit": "For many years her work was little known, and she received little money. Her models helped later mathematicians to picture what four dimensions look like."
     },
     {
@@ -2704,7 +2704,7 @@
      "who": "Gift Siromoney and Rani Siromoney, and the kolam makers",
      "when": "Gift Siromoney 1932 to 1988; their work was in the 1970s and 1980s",
      "where": "Madras Christian College, Chennai",
-     "text": "Gift Siromoney, a mathematician, statistician and computer scientist, worked at Madras Christian College in Chennai, with his wife Rani Siromoney and colleagues. They studied the kolam as a mathematical object. They showed that many kolam patterns can be written as a short set of rules, a kind of computer language for pictures (called array grammars), so that a computer can build them, which was a new idea in the 1970s. They understood that the women who draw kolam each morning are already using the rules and have memorised hundreds of patterns.",
+     "text": "Gift Siromoney, a mathematician, statistician and computer scientist, worked at Madras Christian College in Chennai, with his wife Rani Siromoney and colleagues. They studied the kolam as a mathematical object. They showed that many kolam patterns can be written as a short set of rules, a kind of computer language for pictures (called array grammars), so that a computer can build them, which was a new idea in the 1970s. They saw that the women who draw kolam each morning already use rules like these, without writing them down, and carry many patterns in memory.",
      "credit": "The kolam rules were developed by countless Tamil women over centuries and passed on from mother to daughter without being written. The Siromoneys' work gave these rules a name in computer science, but the knowledge itself belongs to the kolam makers."
     },
     {

@@ -64,7 +64,7 @@
   },
   "steps": [
    {
-    "t": "Cut the card into 12 pieces, each about the size of your palm. Cut straight lines. Keep two pieces blank. You will write eight what-ifs, and two more are for what-ifs that you make up yourself.",
+    "t": "Cut the card into 12 pieces, each about the size of your palm. Cut straight lines. You will write eight what-ifs. Keep four pieces blank: two are for what-ifs that you make up yourself, and two are spare.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -201,7 +201,7 @@
     }
    },
    {
-    "t": "Sort the cards. Make three piles: stories where you kept the facts, stories where you changed a fact on purpose, and cards that you have not told yet. Take the two blank cards. Write two what-ifs of your own, and ask a grown-up to help you find one fact for the back of each. If nobody knows, write 'we do not know' on the back. That is an honest check.",
+    "t": "Sort the cards. Make three piles: stories where you kept the facts, stories where you changed a fact on purpose, and cards that you have not told yet. Take two blank cards. Write two what-ifs of your own, and ask a grown-up to help you find one fact for the back of each. If nobody knows, write 'we do not know' on the back. That is an honest check.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -638,7 +638,7 @@
   "level": 3,
   "idea": "A story told only in sound has to make a listener see a place. Sound is made by something that shakes, so you can make a spaceship, a storm or a cave with things from the kitchen.",
   "need": "a phone or recorder, paper, pencil, a steel plate and spoon, a tin with rice or lentils, foil, a balloon, a wet glass, a coconut shell or two steel bowls, a few friends or family to play parts",
-  "about": "You will write a three-minute audio play, find a sound for every moment in it, and record it as a family radio play. Three days. The easy way is a play with two voices and three sounds. The harder way is a play with four voices, a story that takes place on a made-up planet, and every sound written in the script as a cue.",
+  "about": "You will write a three-minute audio play, find a sound for every moment in it, and record it as a family radio play. Three days. Ask a grown-up before you use a glass, and keep burst balloon pieces away from little ones, who can choke on them. The easy way is a play with two voices and three sounds. The harder way is a play with four voices, a story that takes place on a made-up planet, and every sound written in the script as a cue.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -907,14 +907,14 @@
     "kind": "history",
     "t": "Radio plays and the night that frightened people",
     "when": "1938",
-    "text": "In October 1938, a radio play based on H. G. Wells's novel The War of the Worlds, directed by Orson Welles in the United States, was broadcast as if it were a news report. Some listeners were upset. Historians now say the panic was smaller than the famous story tells, and that newspapers made much of it. The lesson is the same: sound alone can be believed."
+    "text": "In October 1938, a radio play based on H. G. Wells's novel The War of the Worlds, directed by Orson Welles in the United States, was broadcast as a series of news bulletins, although it was announced as a play. Some listeners were upset. Historians now say the panic was smaller than the famous story tells, and that newspapers made much of it. The lesson is the same: sound alone can be believed."
    },
    {
     "kind": "people",
     "who": "Jagadish Chandra Bose",
     "t": "The man who studied radio waves and wrote a science fiction story",
     "when": "1858 to 1937",
-    "text": "Jagadish Chandra Bose was a physicist and plant scientist in Calcutta. In the 1890s, he carried out experiments with very short radio waves, and in 2012 the engineers' group IEEE named his work a milestone. In 1896 he also wrote a short story in Bengali, called Niruddesher Kahini. In it, a bottle of hair oil poured into the sea is said to calm a cyclone, a story about a small cause with a big effect. He later rewrote it as Palatak Tufan. Some say it is the first Bengali science fiction, others say an earlier story exists, so say 'one of the first'.",
+    "text": "Jagadish Chandra Bose was a physicist and plant scientist in Calcutta. In the 1890s, he carried out experiments with very short radio waves, and in 2012 the engineers' group IEEE named his work a milestone. Around 1896 he also wrote a short story in Bengali, called Niruddesher Kahini. In it, a bottle of hair oil poured into the sea is said to calm a cyclone, a story about a small cause with a big effect. He later rewrote it as Palatak Tufan. Some say it is the first Bengali science fiction, others say an earlier story exists, so say 'one of the first'.",
     "credit": "A scientist whose own work made radio possible, and who also told stories."
    }
   ],
@@ -1180,7 +1180,7 @@
     "kind": "people",
     "who": "Pandit Raghunath Murmu",
     "t": "A script for a language that had none of its own",
-    "text": "Raghunath Murmu was born in 1905 and spoke Santali. At that time Santali had been written in other scripts that did not fit its sounds well, so he designed new letters that did. Ol Chiki is now used in schools and books. Read about him, and find out whether the Santali speakers near you have a name for their own script.",
+    "text": "Raghunath Murmu was born in 1905 and spoke Santali. At that time Santali had been written in other scripts that, in his view, did not fit its sounds well, so he designed new letters that did. Ol Chiki is now used in schools and books, though many Santali writers also use the Roman, Devanagari, Bengali or Odia scripts, and people hold different views on which is best. Read about him, and find out whether the Santali speakers near you have a name for their own script.",
     "credit": "A designer of letters for a community, whose work is used by many people today."
    }
   ],
@@ -1369,7 +1369,7 @@
     }
    },
    {
-    "t": "Put one number on it. Pick one need and measure or estimate it. Compare with something you know. For the cable to space: a satellite that stays above the same place on the equator circles about 35,800 km above the ground. The distance round Earth is about 40,000 km. So the cable is nearly as long as one trip round the world. Write your number and what it is like.",
+    "t": "Put one number on it. Pick one need and measure or estimate it. Compare with something you know. For the cable to space: a satellite that stays above the same place on the equator circles about 35,800 km above the ground. The distance round Earth is about 40,000 km. So even the shortest cable that reached that height would be nearly as long as one trip round the world (real plans are longer still, with a weight beyond that height to hold the cable up). Write your number and what it is like.",
     "pic": {
      "k": "draw",
      "w": 200,
