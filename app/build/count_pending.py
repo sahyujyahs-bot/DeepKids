@@ -49,6 +49,7 @@ def unit_pictures(u):
             out += [(f'{k}.{0 if j == 0 else j + 1}', b) for j, b in enumerate(s['art']) if b]
     for kind in ('experiments', 'activities', 'projects', 'challenges'):
         for x in u.get(kind, []): out.append((f'flow.{x["id"]}', x.get('art', '') if isinstance(x.get('art', ''), str) else ''))
+    for i, x in enumerate(u.get('spotted', [])): out.append((f'spot.{i}', x.get('art', '')))   # "Spot it around you"
     return out
 
 
@@ -66,11 +67,12 @@ def count(only=None):
             T[(L, 'pictures')]['all'] += 1
             if has(art, k): T[(L, 'pictures')]['have'] += 1
             else: T[(L, 'pictures')][bucket(b)] += 1
-        for x in u.get('experiments', []):
-            for j, s in enumerate(x.get('setup', [])):
-                T[(L, 'step pictures')]['all'] += 1
-                if s.get('scene') or has(art, f'setup.{x["id"]}.{j}'): T[(L, 'step pictures')]['have'] += 1
-                else: T[(L, 'step pictures')][bucket(json.dumps(s))] += 1
+        for kind in ('experiments', 'activities', 'projects', 'challenges', 'games'):   # every kind shows its steps
+            for x in u.get(kind, []):
+                for j, s in enumerate(x.get('setup', [])):
+                    T[(L, 'step pictures')]['all'] += 1
+                    if s.get('scene') or has(art, f'setup.{x["id"]}.{j}'): T[(L, 'step pictures')]['have'] += 1
+                    else: T[(L, 'step pictures')][bucket(json.dumps(s))] += 1
         for g in u.get('games', []):
             for p in g.get('printables', []):
                 for it in p.get('items', []):
