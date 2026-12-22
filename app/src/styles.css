@@ -9490,6 +9490,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   from {
     d: var(--from);
   }
+}
 
 /* sims: life */
 .slred0 {

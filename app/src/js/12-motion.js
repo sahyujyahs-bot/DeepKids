@@ -680,10 +680,9 @@ function motionPaint(el) {
   const p = JSON.parse(el.dataset.p),
     d = MOSIM[p.k].draw(p, motionVals(el), el);
   el.querySelector("svg").innerHTML = d.svg;
-  el.querySelector("svg").setCurrentTime(0);
+  el.querySelector("svg").setCurrentTime(0); // animations that run once start from the beginning each time
   el.querySelector(".mosay").textContent = d.say;
   codeFitText(el);
-  el.querySelector("svg").setCurrentTime(0); // animations that run once start from the beginning each time
 }
 const motionKind = (k) => MOSIM[k] || MOBTN[k] || k === "count" || k === "toss";
 function motionSim(p, says) {
@@ -723,7 +722,6 @@ function motionButtonsPaint(el) {
   el.querySelector("svg").setCurrentTime(0);
   el.querySelector(".mosay").textContent = d.say;
   codeFitText(el);
-  el.querySelector("svg").setCurrentTime(0);
 }
 // a chance machine: toss once or many times and watch the share settle. p.sides names the two outcomes, p.odds is their weights
 function motionToss(p) {
