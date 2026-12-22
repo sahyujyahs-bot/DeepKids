@@ -1018,7 +1018,11 @@ function contentGroups(M) {
     ),
     more: [
       ...M.games.map((r) =>
-        matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
+        matchRow(
+          `Game · ${esc(r.u.title)}`,
+          r.g.t,
+          `data-act="${r.g.quick ? "qgame" : "gameopen"}" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`,
+        ),
       ),
       ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
       ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),

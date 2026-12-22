@@ -1617,6 +1617,7 @@ Object.assign(ACT, {
     S.quiz = S.quiz || {};
     const q = (S.quiz[k + "|" + b.dataset.n] = S.quiz[k + "|" + b.dataset.n] || {});
     q[b.dataset.i] = { q: b.dataset.q, a: b.dataset.a, r: +b.dataset.r, d: today };
+    qRecord({ id: qid(k, b.dataset.q), k, q: b.dataset.q, a: b.dataset.a }, +b.dataset.r);
     sfx(+b.dataset.r ? "ok" : "tap");
     commit();
   },
@@ -1652,16 +1653,8 @@ Object.assign(ACT, {
     commit();
   },
   checkfill(b, e, a, k) {
-    const ans = JSON.parse(b.dataset.a),
-      v = answerOf(k, b.dataset.id) || [],
-      n = (s) =>
-        String(s || "")
-          .trim()
-          .toLowerCase();
-    const good = ans.every((x, i) => {
-      const w = n(v[i]);
-      return w && (n(x).includes(w) || w.includes(n(x).split(/[ (]/)[0]));
-    });
+    const v = answerOf(k, b.dataset.id) || [],
+      good = JSON.parse(b.dataset.a).every((x, i) => fillOk(v[i], [x]));
     sfx(good ? "ok" : "no");
     toast(good ? "Looks right" : "Have another look");
   },
@@ -1749,7 +1742,9 @@ Object.assign(ACT, {
     setA(k, b.dataset.id, v);
     ui.sel[k + b.dataset.id] = undefined;
     const [si, ii] = b.dataset.id.split("-").map(Number),
-      it = unitBy(k).c.x.wsd[si][1][ii];
+      [uk, w] = k.split("#"), // a worksheet of a lesson pack is "chapter#sheet"
+      u = unitByK(uk),
+      it = (w ? pkFind(u, w)[1].sections : u.c.x.wsd)[si][1][ii];
     sfx(it.pairs.some((p) => p[0] === l && p[1] === b.dataset.x) ? "ok" : "tick");
     commit();
   },

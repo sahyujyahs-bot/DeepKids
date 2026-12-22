@@ -228,6 +228,22 @@ const BUYTODO = /^(buy|order|get|pick up|collect)\s+(.+)/i;
 // a to-do like "Buy glue" is a thing to buy; ticking it in any list ticks the to-do too
 const todoPrepId = (t) => `p|todo|${t.id}|0`;
 const buyTodos = (date) => todosOn(date).filter((t) => !t.done && BUYTODO.test(t.title));
+// the words that name a thing, without its amount or its brackets: "3 bar magnets (small)" is "bar magnet"
+const thingWords = (t) =>
+  (
+    shopKey(t.replace(/^(Gather|Get):? /, ""))
+      .replace(/([a-z])([A-Z])/g, "$1 $2")
+      .match(/[a-z]{2,}/g) || []
+  )
+    .filter((w) => !["of", "and", "or", "with", "for", "in", "one", "two", "small", "big"].includes(w))
+    .map((w) => w.replace(/(es|s)$/, ""));
+// a thing on the HomeShelf is one they have: every word of what the lesson needs is in its name, so "paper" is never "paper plates"
+const onShelf = (task) => {
+  const need = thingWords(task);
+  return !!need.length && (S.inv || []).some((i) => need.every((w) => thingWords(i.name).includes(w)));
+};
+// is it ready? What the family ticked (or unticked) decides; before that, what is on the HomeShelf counts as ready
+const prepGot = (p) => (p.id in S.prep ? !!S.prep[p.id] : onShelf(p.task));
 function prepTodoSync(ids) {
   (S.todos || []).forEach((t) => {
     if (ids.includes(todoPrepId(t)) && t.done !== !!S.prep[todoPrepId(t)]) {
@@ -338,7 +354,7 @@ function prepBlock(date, when) {
         ok =
           (p.lead === 0 && x.date === date) ||
           (p.lead >= 2 && due === date) ||
-          (date === today && due < date && (!S.prep[p.id] || S.prep[p.id] === today));
+          (date === today && due < date && (!prepGot(p) || S.prep[p.id] === today));
       else ok = p.lead === 1 && due === date;
       if (ok && !LEARNK.has(p.kind) && !seen.has(p.id)) {
         seen.add(p.id);
@@ -387,7 +403,7 @@ function lessonsOn(date) {
     if (!u || rank[statusOf(k)] >= 2 || L.some((z) => z.u.k === k && z.done)) return;
     const i = L.findIndex((z) => z.u.k === k),
       tot = sessionsFor(u),
-      l = i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, u, n: Math.min(done(k), tot - 1) + 1, tot, bonus: true },
+      l = i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, u, n: nextPart(u, tot), tot, bonus: true },
       at = L.findIndex((z) => !z.done);
     L.splice(at < 0 ? L.length : at, 0, l);
   });
@@ -413,7 +429,7 @@ function buildDayPlan(date) {
       title: "Your morning prep",
       sub: `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
       prep: am,
-      done: am.every((p) => S.prep[p.id]),
+      done: am.every(prepGot),
     });
   const lessons = lessonsOn(date);
   const fixed = [
@@ -460,7 +476,7 @@ function buildDayPlan(date) {
         title: "Refresher: " + rf.title,
         sub: rf.sub,
         rf,
-        done: !!S.tl[date + "|refresh"],
+        done: rfDone(date),
       });
     // 45 minutes a day to finish what was started, one thing at a time, until the list is empty
     const fin = date >= today ? finishList() : [];
@@ -505,7 +521,7 @@ function buildDayPlan(date) {
           .map((e) => (e.of ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
           .slice(0, 2)
           .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
-      done: isT && open.every((e) => e.checks.includes(today)),
+      done: open.every((e) => e.checks.includes(date)),
     });
   // the home shelf and the family's notes go with the lessons they match: a book is read a few pages each night, a game is
   // played at the weekend, anything else fits into the day; a game, a kit and a note are ticked once and then are done
@@ -654,7 +670,7 @@ function buildDayPlan(date) {
         title: "Refresher: " + rf.title,
         sub: rf.sub,
         rf,
-        done: !!S.tl[date + "|refresh"],
+        done: rfDone(date),
       });
   }
   if (lessons.length) {
@@ -734,7 +750,7 @@ function buildDayPlan(date) {
       title: "Prep for tomorrow",
       sub: `${pm.length} things for ${fmt(addDays(date, 1))}`,
       prep: pm,
-      done: pm.every((p) => S.prep[p.id]),
+      done: pm.every(prepGot),
     });
   // a day that has gone shows what was done on it, even for things that are no longer planned
   if (date < today) {
@@ -849,12 +865,11 @@ const MONTHS = {
   jul: 6,
   aug: 7,
   sep: 8,
-  sept: 8,
   oct: 9,
   nov: 10,
   dec: 11,
 };
-const DAYW = { sun: 0, mon: 1, tue: 2, tues: 2, wed: 3, thu: 4, thur: 4, thurs: 4, fri: 5, sat: 6 };
+const DAYW = { sun: 0, mon: 1, tue: 2, wed: 3, thu: 4, fri: 5, sat: 6 };
 const CLASSW =
   /\b(tuition|class|classes|coaching|lesson|lessons|swim\w*|dance|dancing|tabla|music|piano|guitar|keyboard|violin|singing|karate|taekwondo|judo|chess|art|drawing|painting|abacus|robotics|coding|cricket|football|tennis|badminton|skating|yoga|gym|sports?|practice|training|kathak|bharatanatyam|carnatic|hindustani|veena|mridangam|sloka|shloka|vedic|phonics|tutor|camp)\b/i;
 // what a parent's own calendar entry or shelf item is about, so Today can show the fitting drawing
@@ -961,49 +976,44 @@ const FILLER = new Set([
   "o'clock",
   "oclock",
 ]);
+// whole words only: "friend" is not Friday and "money" is not Monday; "in the sun" and "she sat" are not days either
+const DAYRE =
+    "(?<!\\b(?:the|in|he|she|we|they|i|who) )\\b(sun|mon|tue|wed|thu|fri|sat)(?:day|s|sday|nesday|r|rs|rsday|urday)?s?\\b",
+  // "market" is not March and "decoration" is not December
+  MONRE =
+    "(january|jan|february|feb|march|mar|april|apr|may|june|jun|july|jul|august|aug|september|sept|sep|october|oct|november|nov|december|dec)",
+  monthOf = (w) => MONTHS[w.slice(0, 3)];
 function dateWords(t) {
   t = t.toLowerCase();
   const now = parse(today);
   if (/\bday after tomorrow\b/.test(t)) return addDays(today, 2);
   if (/\btomorrow\b/.test(t)) return addDays(today, 1);
   if (/\btoday\b|\btonight\b/.test(t)) return today;
-  let m = /\b(\d{1,2})(?:st|nd|rd|th)?\s+(jan|feb|mar|apr|may|jun|jul|aug|sept?|oct|nov|dec)[a-z]*\b/.exec(t) || null,
-    mo,
-    d;
-  if (m) {
-    d = +m[1];
-    mo = MONTHS[m[2]];
-  } else if (
-    (m = /\b(jan|feb|mar|apr|may|jun|jul|aug|sept?|oct|nov|dec)[a-z]*\s+(\d{1,2})(?:st|nd|rd|th)?\b/.exec(t))
-  ) {
-    mo = MONTHS[m[1]];
-    d = +m[2];
-  } else if ((m = /\b(\d{1,2})[\/.-](\d{1,2})(?:[\/.-](\d{2,4}))?\b/.exec(t))) {
-    d = +m[1];
-    mo = +m[2] - 1;
-    if (m[3]) {
-      const y = +m[3] < 100 ? 2000 + +m[3] : +m[3];
-      return iso(new Date(y, mo, d));
-    }
-  }
-  if (mo !== undefined && d >= 1 && d <= 31) {
+  let m, mo, d, y;
+  if ((m = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+${MONRE}\\b`).exec(t))) [d, mo] = [+m[1], monthOf(m[2])];
+  else if ((m = new RegExp(`\\b${MONRE}\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b`).exec(t))) [mo, d] = [monthOf(m[1]), +m[2]];
+  else if ((m = /\b(\d{1,2})([/.-])(\d{1,2})\2(\d{4}|\d{2})\b/.exec(t)))
+    [d, mo, y] = [+m[1], +m[3] - 1, +m[4] % 100 === +m[4] ? 2000 + +m[4] : +m[4]];
+  // without a year, "24/1" is a date, "5-6 pm" and "10.30" are times; "24-1" can only be a date
+  else if (
+    (m = /\b(\d{1,2})([/-])(\d{1,2})\b(?!\s*(?:am|pm|a\.m|p\.m|o.?clock|hours?|hrs?|cups?))/.exec(t)) &&
+    (m[2] === "/" || +m[1] > 12)
+  )
+    [d, mo] = [+m[1], +m[3] - 1];
+  if (mo >= 0 && mo < 12 && d >= 1 && d <= 31) {
+    if (y) return iso(new Date(y, mo, d));
     let dt = new Date(now.getFullYear(), mo, d);
     if (iso(dt) < addDays(today, -30)) dt = new Date(now.getFullYear() + 1, mo, d);
     return iso(dt);
   }
-  m = /\b(?:next|this|coming|on)?\s*(sun|mon|tues?|wed|thu(?:rs?)?|fri|sat)[a-z]*\b/.exec(t);
-  if (m) {
-    const wd = DAYW[m[1]] ?? DAYW[m[1].slice(0, 3)];
-    let k = (wd - now.getDay() + 7) % 7;
-    if (k === 0 || (/\bnext\b/.test(t) && k < 7 && /\bnext week\b/.test(t))) k += 7;
-    return addDays(today, k);
-  }
-  return null;
+  m = new RegExp(DAYRE).exec(t);
+  if (!m) return null;
+  let k = (DAYW[m[1]] - now.getDay() + 7) % 7;
+  if (k === 0 || /\bnext week\b/.test(t)) k += 7;
+  return addDays(today, k);
 }
 const dayNames = (t) =>
-  [...t.toLowerCase().matchAll(/\b(sun|mon|tues?|wed(?:nes)?|thu(?:rs?)?|fri|sat(?:ur)?)(?:days?|s|\.)?\b/g)]
-    .map((m) => DAYW[m[1].slice(0, 3)])
-    .filter((v, i, a) => v !== undefined && a.indexOf(v) === i);
+  [...t.toLowerCase().matchAll(new RegExp(DAYRE, "g"))].map((m) => DAYW[m[1]]).filter((v, i, a) => a.indexOf(v) === i);
 function recurring(t) {
   const l = t.toLowerCase();
   if (/\bevery ?day\b|\bdaily\b|\beach day\b/.test(l)) return [0, 1, 2, 3, 4, 5, 6];
@@ -1033,7 +1043,7 @@ function titleOf(seg) {
       if (FILLER.has(l)) return false;
       if (kid && l === kid) return false;
       if (/^(sun|mon|tue|tues|wed|wednes|thu|thur|thurs|fri|sat|satur)(day|days|s)?$/.test(l)) return false;
-      if (/^(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*$/.test(l)) return false;
+      if (new RegExp(`^${MONRE}$`).test(l)) return false;
       if (/^(one|two|three|half|an)$/.test(l)) return false;
       return true;
     });
@@ -1250,7 +1260,7 @@ function paceFactor() {
   const R = (S.pace || [])
     .filter((p) => p.est > 0 && p.took > 0)
     .slice(-60)
-    .map((p) => (p.took * 60) / p.est)
+    .map((p) => p.took / p.est)
     .filter((r) => r > 0.2 && r < 4)
     .sort((a, b) => a - b);
   if (R.length < 5) return null;
@@ -1930,6 +1940,7 @@ const PREP_KW = [
 ];
 function preppedTasks() {
   return Object.keys(S.prep || {})
+    .filter((id) => S.prep[id])
     .map((id) => {
       const p = id.split("|"),
         i = +p[p.length - 1],
@@ -2031,15 +2042,15 @@ function prepView() {
   its.forEach((p) => {
     const name = prepName(shopName(p.task)),
       key = shopKey(p.task.replace(/^(Gather|Get):? /, "")) || name.toLowerCase(),
-      g = G.get(key) || { name, ids: [], uses: new Set(), url: p.url, buy: false };
+      g = G.get(key) || { name, ids: [], got: true, uses: new Set(), url: p.url, buy: false };
     g.ids.push(p.id);
+    g.got = g.got && prepGot(p);
     g.buy = g.buy || p.kind === "buy";
     g.uses.add(prepFor2(p) + (p.early ? ` (for ${fmt(p.x.date)})` : ""));
     G.set(key, g);
   });
   const list = [...G.values()].map((g) => ({
       ...g,
-      got: g.ids.every((id) => S.prep[id]),
       place: placeOf(g.name, g.buy),
     })),
     dn = list.filter((g) => g.got).length,

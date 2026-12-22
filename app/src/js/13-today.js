@@ -40,7 +40,7 @@ function ioptsView() {
         "Skip this part",
         it.u.board === "unit"
           ? "It comes back on the next lesson day, and shows as skipped in the history"
-          : `We move on to the next ${lessonWord(it.u)}. It shows as skipped in the history`,
+          : `We move on to the next ${lessonWord(it.u)}. The chapter stays unfinished, in To finish, until this one is done`,
         "line warn",
       );
   } else {
@@ -52,7 +52,7 @@ function ioptsView() {
             ? a("refresh", "Play it", "", "green")
             : ""
         : "") +
-      a("iodone", "We already did it", "") +
+      (it.kind === "refresh" ? "" : a("iodone", "We already did it", "")) +
       (date === today ? a("iosnz", "Later today", "Moves it out of the way for an hour") : "") +
       a("ioskipday", `Skip it ${day}`, "It comes back on another day");
   }
@@ -214,7 +214,7 @@ function itemDetail(it, date, upNext) {
       .slice(0, 4)
       .map(
         (p) =>
-          `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${p.early ? `Needed ${fmt(p.x.date)} · ` : ""}${SUBJ[p.x.subj]} · ${esc(p.x.u.title)} · from ${esc(p.where)}</p></div></div>`,
+          `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${p.early ? `Needed ${fmt(p.x.date)} · ` : ""}${SUBJ[p.x.subj]} · ${esc(p.x.u.title)} · from ${esc(p.where)}</p></div></div>`,
       )
       .join(
         "",
@@ -231,9 +231,9 @@ function itemDetail(it, date, upNext) {
     ]
       .map((e) => {
         const day = e.day || Math.round((parse(date) - parse(e.start)) / 864e5) + 1,
-          did = e.checks.includes(today),
+          did = e.checks.includes(date),
           look = e.look || "Look at it, then draw or write down what has changed since yesterday.";
-        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.open ? `<button class="btn line sm" ${e.open}>Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
+        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.open ? `<button class="btn line sm" ${e.open}>Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" data-date="${date}" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
       })
       .join("")}</div>`;
   if (it.kind === "event") {
@@ -366,12 +366,12 @@ const greetPic = () => `media/ui/greet-${dayPart() < 2 ? "day" : "night"}.jpg`;
 function nightView() {
   const tm = tomorrow(),
     its = nightItems(),
-    dn = its.filter((p) => S.prep[p.id]).length,
+    dn = its.filter(prepGot).length,
     tp = dayPlan(tm).filter(isTask),
     d = daySettings(tm),
     al = S.alarm || { on: false, time: "06:30" };
   setSheetTitle("Tomorrow · " + fmt(tm));
-  return `<section class="card r-you tint"><div class="sech"><h3>Things to get ready</h3><span class="pill">${dn} of ${its.length}</span></div>${its.length ? `<div class="col" style="gap:0">${its.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${SUBJ[p.x.subj]} · ${esc(p.x.u.title)} · from ${esc(p.where)}</p></div></div>`).join("")}</div>` : `<p class="note">Nothing to get ready tonight.</p>`}</section>
+  return `<section class="card r-you tint"><div class="sech"><h3>Things to get ready</h3><span class="pill">${dn} of ${its.length}</span></div>${its.length ? `<div class="col" style="gap:0">${its.map((p) => `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${SUBJ[p.x.subj]} · ${esc(p.x.u.title)} · from ${esc(p.where)}</p></div></div>`).join("")}</div>` : `<p class="note">Nothing to get ready tonight.</p>`}</section>
    <section class="card"><h3 class="heading">Tomorrow's plan</h3>${tp.length ? tp.map((i) => `<div class="row sm ${i.kind === "lesson" ? subjClass(i.s) : "r-" + i.who}" style="flex-wrap:nowrap;font-weight:700"><span class="dotc"></span><span class="muted num" style="min-width:64px">${i.anytime ? "Any time" : clock(i.at)}</span><span>${esc(i.kind === "lesson" ? SUBJ[i.s] + ": " + i.u.title : i.title)}</span></div>`).join("") : `<p class="note">Nothing planned yet.</p>`}</section>
    <section class="card"><h3 class="heading">Your morning</h3><div class="fgrid"><div class="field"><label for="nWake">I'll wake up at</label><input class="inp" id="nWake" type="time" value="${d.wake}" data-over="${tm}" data-of="wake"></div><div class="field"><label for="nStart">Start learning with ${esc(S.child || "my child")} at</label><input class="inp" id="nStart" type="time" value="${d.start}" data-over="${tm}"></div></div>
      <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" id="nAlarm" ${al.on ? "checked" : ""} data-alarm="on"><span><b class="subtitle">Wake-up alarm</b><br><span class="xs muted">Rings only while DeepKids is open on this phone. For a sure wake-up, also set your phone's alarm for ${clock(toMins(al.time))}.</span></span></label></section>
@@ -982,7 +982,9 @@ Object.assign(ACT, {
       it = dayPlan(date).find((i) => i.id === b.dataset.id);
     if (!it) return;
     if (it.kind === "event" && evGate(it, date)) return;
-    if (["warm", "refresh"].includes(it.kind)) {
+    // the refresher ticks itself when its questions are answered, so its tick opens it
+    if (it.kind === "refresh") return ACT.refresh(b);
+    if (it.kind === "warm") {
       const key = date + "|" + it.id;
       if (it.done) delete S.tl[key];
       else S.tl[key] = Date.now();
@@ -992,20 +994,16 @@ Object.assign(ACT, {
       return;
     }
     if (it.kind === "prep") {
-      const all = it.prep.every((p) => S.prep[p.id]);
+      const all = it.prep.every(prepGot);
       it.prep.forEach((p) => {
-        if (all) delete S.prep[p.id];
-        else S.prep[p.id] = today;
+        S.prep[p.id] = all ? 0 : today;
       });
       sfx(all ? "flip" : "ok");
     } else if (it.kind === "exps") {
-      S.exps
-        .filter((x) => !x.closed && x.start <= date)
-        .forEach((x) => {
-          if (!x.checks.includes(today)) x.checks.push(today);
-        });
-      ongoingNow(date).forEach((x) => fxTick(x.key));
-      sfx("ok");
+      if (date > today) return toast("That day isn't here yet");
+      S.exps.filter((x) => !x.closed && x.start <= date).forEach((x) => expTick(x, date, !it.done));
+      ongoingNow(date).forEach((x) => fxTick(x.key, !it.done));
+      sfx(it.done ? "flip" : "ok");
     } else if (it.kind === "lesson") {
       if (it.done) {
         unlogSession(it.u, date);
@@ -1018,7 +1016,7 @@ Object.assign(ACT, {
         openSheet({ mode: "chapter", k: it.u.k });
         return;
       }
-      logSession(it.u, "plan");
+      logSession(it.u, "plan", it.n);
       sfx("win");
       toast("Marked as done");
       commit();
@@ -1054,12 +1052,10 @@ Object.assign(ACT, {
     if (it.kind === "warm") return openSheet({ mode: "games" });
   },
   prep(b, e, a, k) {
-    const id = b.dataset.id;
-    if (S.prep[id]) delete S.prep[id];
-    else {
-      S.prep[id] = today;
-      sfx("tick");
-    }
+    const id = b.dataset.id,
+      got = b.getAttribute("aria-pressed") === "true";
+    S.prep[id] = got ? 0 : today;
+    if (!got) sfx("tick");
     prepTodoSync([id]);
     commit();
   },
@@ -1142,18 +1138,16 @@ Object.assign(ACT, {
     scrollTo(0, 0);
   },
   check(b, e, a, k) {
-    const x = S.exps.find((x) => x.id === b.dataset.e);
-    if (b.dataset.key) {
-      fxTick(b.dataset.key);
-      sfx("ok");
-      toast("Checked for today ✓");
-      commit();
-    } else if (x && !x.checks.includes(today)) {
-      x.checks.push(today);
-      sfx("ok");
-      toast("Checked for today ✓");
-      commit();
-    }
+    const x = S.exps.find((x) => x.id === b.dataset.e),
+      key = b.dataset.key,
+      date = b.dataset.date || today,
+      on = !(key ? S.fxck?.[key]?.length : x.checks.includes(date));
+    if (date > today) return toast("That day isn't here yet");
+    if (key) fxTick(key, on);
+    else expTick(x, date, on);
+    sfx(on ? "ok" : "flip");
+    toast(!on ? "Check-in taken back" : date === today ? "Checked for today ✓" : `Checked for ${fmt(date)} ✓`);
+    commit();
   },
   addexp(b, e, a, k) {
     const v = document.getElementById("newExp").value.trim();

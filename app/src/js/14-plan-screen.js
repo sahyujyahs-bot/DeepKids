@@ -256,8 +256,18 @@ function planRevert() {
   PLANKEYS.forEach((k) => (k in keep ? (S[k] = keep[k]) : delete S[k]));
   save();
 }
+// the family as it is kept: while Plan settings is open, its unconfirmed changes are on the screen only
+const keptS = () => {
+  if (!ui.pkeep) return S;
+  const out = { ...S, ...ui.pkeep };
+  PLANKEYS.forEach((k) => k in ui.pkeep || delete out[k]);
+  return out;
+};
 const planSnap = () => ({
   track: trackName(),
+  hours: Object.fromEntries(S.subjects.map((s) => [s, hpdOf(s)])),
+  days: Object.fromEntries(S.subjects.map((s) => [s, [...daysOf(s)]])),
+  rf: RFS(),
   subjects: [...S.subjects],
   levels: { ...S.levels },
   interests: intSt().map((x) => x.t),
@@ -276,6 +286,18 @@ function planChanges() {
     if (a.levels[x] && a.levels[x] !== b.levels[x])
       out.push(`${SUBJ[x]}: ${obLvlWord({ board: S.board })} ${a.levels[x]} → ${b.levels[x]}`);
   });
+  const dayList = (L) =>
+    [1, 2, 3, 4, 5, 6, 0]
+      .filter((d) => L.includes(d))
+      .map((d) => DAYN[d])
+      .join(" ") || "none";
+  b.subjects.forEach((x) => {
+    if (a.hours[x] && a.hours[x] !== b.hours[x]) out.push(`${SUBJ[x]}: ${a.hours[x]} h → ${b.hours[x]} h a day`);
+    if (a.days[x] && dayList(a.days[x]) !== dayList(b.days[x])) out.push(`${SUBJ[x]} days: ${dayList(b.days[x])}`);
+  });
+  if (a.rf.mins !== b.rf.mins) out.push(`Refresher: ${b.rf.mins} min a day`);
+  if (a.rf.mastered.every !== b.rf.mastered.every) out.push(`Mastered topics: every ${b.rf.mastered.every} days`);
+  if (dayList(a.rf.days) !== dayList(b.rf.days)) out.push(`Refresher days: ${dayList(b.rf.days)}`);
   const add = b.interests.filter((x) => !a.interests.includes(x)),
     drop = a.interests.filter((x) => !b.interests.includes(x));
   if (add.length) out.push(`Interests added: ${list(add)}`);
@@ -551,29 +573,30 @@ function workItems(all) {
     when = (x) => (on[x.u.k] ??= fxFinishedOn(x.u.c.unit));
   return [...left.sort((a, b) => when(b).localeCompare(when(a))), ...out];
 }
+// every lesson started and not finished, on any track, board, class or subject: it stays until it is done or turned down
 function lessonsGoing() {
-  return S.subjects.flatMap((s) =>
-    plannedUnits(s)
-      .filter((u) => statusOf(u.k) === "learning")
-      .slice(0, 3)
-      .map((u) => {
-        const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
-          X = id && fxStates(id);
-        return {
-          ref: "les:" + u.k,
-          ty: "les",
-          u,
-          id: "",
-          title: chT(u),
-          state: "going",
-          sub: id
-            ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
-            : `${done(u.k)} of ${sessionsFor(u)} parts done`,
-          open: `data-act="chapter" data-k="${u.k}"`,
-          go: "Open",
-        };
-      }),
-  );
+  const keys = [...Object.keys(S.progress), ...Object.keys(DATA.units || {}).map((id) => "unit|" + id)];
+  return keys
+    .filter((k) => statusOf(k) === "learning" && !uxNo().includes(k.slice(5)))
+    .map(unitByK)
+    .filter(Boolean)
+    .map((u) => {
+      const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
+        X = id && fxStates(id);
+      return {
+        ref: "les:" + u.k,
+        ty: "les",
+        u,
+        id: "",
+        title: chT(u),
+        state: "going",
+        sub: id
+          ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
+          : partsSay(u),
+        open: `data-act="chapter" data-k="${u.k}"`,
+        go: "Open",
+      };
+    });
 }
 function wqList(ty) {
   const its = workItems().filter((x) => x.ty === ty && x.q),
@@ -590,13 +613,7 @@ function wqList(ty) {
 function qItems(t, s) {
   if (t === "les") {
     const ex = (S.extra || {})[s] || [];
-    return pinOrder(
-      s,
-      plannedUnits(s)
-        .filter((u) => rank[statusOf(u.k)] < 2)
-        .map((u) => ({ u })),
-    )
-      .map((x) => x.u)
+    return lessonOrder(s)
       .filter((u, i) => ui.qall || i < 12 || ex.includes(u.k))
       .map((u) => ({
         ref: "les:" + u.k,
@@ -671,6 +688,7 @@ function qLinked(units, lead) {
 // a lesson the family chose is part of their plan: its subject comes into the plan if it was not there, and the lesson is
 // added if it was not already planned
 function planLesson(s, k) {
+  if (uxNo().includes(k.slice(5))) S.ux.no = uxNo().filter((id) => id !== k.slice(5)); // chosen after all
   if (s && !S.subjects.includes(s)) {
     S.subjects = [...S.subjects, s];
     S.levels = { ...(S.levels || {}), [s]: S.levels?.[s] || unitBy(k)?.level || 1 };
@@ -1128,6 +1146,17 @@ function plansPast() {
     ? `${E.map((e) => `${evRow(e)}${e.kind === "outing" ? `<button class="link sm" data-act="lifeadd" data-k="went" data-title="${esc(e.title)}">+ Add the place they went</button>` : ""}`).join("")}${T.length ? `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>` : ""}`
     : `<p class="note">Nothing yet. Plans that have passed come here.</p>`;
 }
+// what the family asked DeepKids to keep in mind, as the Planner and IAm read it when AI is used, without the child's name
+const keepInMind = () =>
+  (S.notes || []).length
+    ? `\nThe family asked us to keep in mind:\n${S.notes
+        .slice(-20)
+        .map((n) => "- " + (S.child ? n.text.replaceAll(S.child, "the child") : n.text).slice(0, 300))
+        .join("\n")}\n`
+    : "";
+// said where a parent agrees to AI, only when there are notes to send
+const keepInMindSay = () =>
+  (S.notes || []).length ? " The notes you asked DeepKids to keep in mind go along with it." : "";
 // Planner → Notes you added through chat: what DeepKids keeps in mind, and what you said
 function plansNotes() {
   const N = S.notes || [],
@@ -1139,7 +1168,11 @@ function plansNotes() {
 const plansFolds = () =>
   planFold("Plans added", "Classes, outings, appointments, reminders and to-dos still to come", plansAdded(), true) +
   planFold("Past plans", "What has been", plansPast()) +
-  planFold("Notes you added through chat", "What DeepKids keeps in mind, and what you said", plansNotes());
+  planFold(
+    "Notes you added through chat",
+    "What DeepKids keeps in mind, and what you said. The Planner and IAm read the notes when you use AI.",
+    plansNotes(),
+  );
 function toldView() {
   setSheetTitle("Your plans");
   return plansFolds();
@@ -1328,16 +1361,13 @@ function plPart(p) {
   }
   return h;
 }
-const qPos = (u) =>
-  plannedUnits(u.subj)
-    .filter((z) => rank[statusOf(z.k)] < 2 || z.k === u.k)
-    .findIndex((z) => z.k === u.k) + 1;
+const qPos = (u) => lessonOrder(u.subj).findIndex((z) => z.k === u.k) + 1;
 function queueCard() {
   if (S.unschool) return uwQueue();
   const s = S.subjects.includes(ui.qs) ? ui.qs : S.subjects[0];
   if (!s) return "";
   const extra = (S.extra || {})[s] || [],
-    L0 = plannedUnits(s).filter((u) => rank[statusOf(u.k)] < 2),
+    L0 = lessonOrder(s),
     L = L0.filter((u, i) => i < 8 || extra.includes(u.k)),
     sh = !!(S.shuffle || {})[s];
   const radio = allUnits()
@@ -1670,14 +1700,15 @@ function shopItems(r) {
       if (LEARNK.has(p.kind) || p.kind === "print") return;
       const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
         key = shopKey(name) || name.toLowerCase(),
-        g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
+        g = G.get(key) || { name, url: p.url, buy: false, ids: [], got: true, first: x.date, lessons: new Set() };
       g.ids.push(p.id);
+      g.got = g.got && prepGot(p);
       g.buy = g.buy || p.kind === "buy";
       g.lessons.add(chT(x.u));
       G.set(key, g);
     });
   });
-  return [...G.values()].map((g) => ({ ...g, got: g.ids.every((id) => S.prep[id]) }));
+  return [...G.values()];
 }
 function shopView() {
   const r = shopRanges().some(([k]) => k === ui.shopr) ? ui.shopr : "week",
@@ -1695,7 +1726,7 @@ function shopView() {
           : buy.length
             ? "buy"
             : "home";
-  return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${shopRanges()
+  return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too. Things on your HomeShelf are ticked already.</p><div class="seg">${shopRanges()
     .map(([k, [n]]) => `<button aria-pressed="${r === k}" data-act="shopr" data-r="${k}">${n}</button>`)
     .join("")}</div></section>
    <section class="sec">${
@@ -1767,7 +1798,7 @@ async function runDump() {
   render();
   const prompt = `You are the planning helper inside DeepKids, a homeschool planner used by a parent in India. Today is ${new Date().toLocaleDateString("en-IN", { weekday: "long" })} ${today}. The child is ${S.child || "the child"}, age ${S.age}. The day's lessons start at ${dayDefaults().start}; lunch is at ${dayDefaults().lunch}.
 Routines and classes already in the plan:
-${routinesText()}
+${routinesText()}${keepInMind()}
 The parent wrote the message below${D_.files?.length ? " and attached photos (they may be WhatsApp screenshots, notes, timetables or receipts)" : ""}${D_.chat?.length ? ". It ends with their answers to your earlier questions" : ""}.
 Pull out every class, tuition, online class, outing, rest or nap, meal, chore, to-do, exam, reminder, and every learning item the family owns (books, games, electronics, equipment, tools). Also pull out anything the child already did, made or experienced (cooked, gardened, built, visited, watched, played): type "did"; and anything the child said or asked: type "said". Give these their date and, if told, "mins".
 Rules:
@@ -2252,6 +2283,8 @@ Object.assign(ACT, {
   planupdate() {
     ui.planNew = planChanges();
     ui.psnap = ui.pkeep = null;
+    S.updatedAt = Date.now();
+    save();
     sfx("win");
     ui.sheet = null;
     if (sheet.open) sheet.close();

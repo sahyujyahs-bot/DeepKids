@@ -22,7 +22,7 @@ const lifeSt = () => (S.moments = S.moments || []);
 const intSt = () => (S.interests = S.interests || []);
 // what the child likes: the interests, and the books and games they have at home
 const likesNow = () => [...intSt(), ...(S.inv || []).map((i) => ({ t: i.name.replace(/([a-z])([A-Z])/g, "$1 $2") }))];
-// what a family searches for becomes an interest, with its units: any track, from Today or the Library
+// what a family searches for becomes an interest, with its units, even one we have nothing on yet: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
   if (
@@ -32,7 +32,6 @@ function searchInterest(q) {
     intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())
   )
     return;
-  if (!lifeGuess(q).links.length && !topicHits(q).length) return;
   addInterest(q);
   save();
   toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
@@ -66,6 +65,15 @@ function intQueue(x, lead = 2) {
     );
   x.queued = [...x.queued, ...L.map((l) => l.k)];
   return L.length ? msg : "";
+}
+// an interest taken away takes its lessons with it: those not begun, and not there for another interest or something they did
+function dropInterest(x) {
+  S.interests = intSt().filter((y) => y !== x);
+  const keep = new Set([...intSt(), ...lifeSt()].flatMap((y) => y.queued || [])),
+    gone = new Set(x.queued.map((k) => lifeTarget(k).u?.k).filter((k) => k && !keep.has(k) && statusOf(k) === "none")),
+    out = (o) => Object.fromEntries(Object.entries(o || {}).map(([s, L]) => [s, L.filter((k) => !gone.has(k))]));
+  S.next = out(S.next);
+  S.extra = out(S.extra);
 }
 // a unit written after an interest was added joins it, and goes into Up next ahead of the usual spread. The first time, only
 // interests the family already queued are filled in
@@ -241,22 +249,24 @@ Reply with only JSON: {"explain":[{"h":"<heading>","p":"<text>"}],"concepts":["<
 // a class or practice builds a skill named after it; tuition in a school subject doesn't
 const lifeSkillOf = (title) =>
   /tuition|coaching|homework|maths|math|science|english|hindi|school/i.test(title) ? null : title.trim().slice(0, 40);
+// shows a moment in place of the form or check-in that saved it, so Back returns to where the parent was
+function lifeShow(id, busy) {
+  if (!sheet.open) return openSheet({ mode: "moment", id, busy });
+  ui.sheet = { mode: "moment", id, busy };
+  sheet.close(); // the moment is a page: the form's window closes under it
+  render();
+  scrollTo(0, 0);
+  updBack();
+}
 // saves a moment and finds its topics; quiet (a class just marked done) skips showing them
 async function lifeRecord(m, quiet) {
   m = { id: newId(), date: today, links: [], queued: [], ...m };
   if (m.kind === "class" && !m.skill) m.skill = lifeSkillOf(m.title);
   // checking in on the same class again replaces that day's moment
-  S.moments = lifeSt().filter((x) => !(m.ev && x.ev === m.ev && x.date === m.date));
+  S.moments = lifeSt().filter((x) => x.id !== m.id && !(m.ev && x.ev === m.ev && x.date === m.date));
   S.moments.push(m);
   commit();
-  // the topics replace the form or check-in that saved it, so Back returns to where the parent was
-  if (!quiet && sheet.open) {
-    ui.sheet = { mode: "moment", id: m.id, busy: true };
-    sheet.close(); // the moment is a page: the form's window closes under it
-    render();
-    scrollTo(0, 0);
-    updBack();
-  } else if (!quiet) openSheet({ mode: "moment", id: m.id, busy: true });
+  if (!quiet) lifeShow(m.id, true);
   await lifeLink(m);
   if (ui.sheet?.id === m.id) ui.sheet.busy = false;
   commit();
@@ -316,7 +326,7 @@ function momentView() {
     left = lifeToAdd(m),
     linked = m.links.some((l) => lifeTarget(l.k).u);
   return `<section class="sec"><span class="eyebrow">${LIFEK[m.kind][0]} ${esc(LIFEK[m.kind][1])} · ${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}</span><h2>${esc(m.title)}</h2>${m.text ? `<p class="sm">${esc(m.text)}</p>` : ""}
-   ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
+   ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}${ui.sheet.busy ? "" : `<div class="row"><button class="link sm" data-act="lifeedit" data-id="${m.id}">Edit</button><button class="link sm err" data-act="lifedel" data-id="${m.id}">Remove</button></div>`}</section>
    ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
    <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l) => lifeLinkRow(m, l)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
    <section class="sec">${matchPanel((m.title + " " + (m.text || "")).trim(), { units: false, ai: !linked })}</section>
@@ -354,8 +364,9 @@ function lifeAddView() {
    <div class="field"><label for="lfTitle">${F.kind === "said" ? "What did they say or ask?" : F.kind === "class" ? "Which class or practice?" : F.kind === "went" ? "Where did you go?" : "What did they do?"}</label><input class="inp" id="lfTitle" maxlength="80" value="${esc(F.title || "")}" placeholder="${{ did: "Made rotis with me", said: "Why does the moon follow our car?", went: "Visited the planetarium", class: "Badminton" }[F.kind]}"></div>
    <div class="field"><label for="lfText">Anything more? (optional)</label><textarea class="inp" id="lfText" rows="3" placeholder="What happened, what they noticed, what they asked">${esc(F.text || "")}</textarea></div>
    <div class="fgrid"><div class="field"><label for="lfDate">When</label><input class="inp" id="lfDate" type="date" max="${today}" value="${F.date || today}"></div><div class="field"><label for="lfMins">How long</label><select class="inp" id="lfMins">${[
-     0, 15, 30, 45, 60, 90, 120, 180,
+     ...new Set([0, 15, 30, 45, 60, 90, 120, 180, F.mins || 0]),
    ]
+     .sort((p, q) => p - q)
      .map(
        (x) =>
          `<option value="${x}" ${(F.mins ?? (F.kind === "said" ? 0 : 30)) === x ? "selected" : ""}>${x ? hmin(x) : "Not timed"}</option>`,
@@ -369,7 +380,15 @@ function lifeSave() {
   if (!title) return toast("Write what happened first");
   const F = ui.lf || { kind: "did" };
   ui.lf = null;
-  lifeRecord({ kind: F.kind, title, text: v("lfText"), date: v("lfDate") || today, mins: +v("lfMins") || 0 });
+  const now = { kind: F.kind, title, text: v("lfText"), date: v("lfDate") || today, mins: +v("lfMins") || 0 },
+    was = lifeBy(F.id);
+  // a new date or length keeps the learning already found; new words are read again
+  if (was && ["kind", "title", "text"].every((k) => (was[k] || "") === now[k])) {
+    Object.assign(was, now);
+    commit();
+    return lifeShow(was.id);
+  }
+  lifeRecord({ ...now, ...(was ? { id: was.id, queued: was.queued, work: was.work, ev: was.ev } : {}) });
 }
 function lifeQueue(id) {
   const m = lifeBy(id);
@@ -517,7 +536,7 @@ Object.assign(ACT, {
   },
   inttoggle(b) {
     const x = intSt().find((y) => y.t === b.dataset.t);
-    if (x) S.interests = intSt().filter((y) => y !== x);
+    if (x) dropInterest(x);
     else addInterest(b.dataset.t);
     sfx(x ? "flip" : "win");
     commit();
@@ -531,12 +550,28 @@ Object.assign(ACT, {
     ui.lf = { kind: b.dataset.k || "did", title: b.dataset.title || "" };
     openSheet({ mode: "lifeadd" });
   },
+  lifeedit(b) {
+    const { id, kind, title, text, date, mins } = lifeBy(b.dataset.id);
+    ui.lf = { id, kind, title, text, date, mins };
+    openSheet({ mode: "lifeadd" });
+  },
+  lifedel(b) {
+    const m = lifeBy(b.dataset.id);
+    if (!m || !confirm(`Remove “${m.title}” from what ${S.child || "your child"} has done?`)) return;
+    S.moments = lifeSt().filter((x) => x !== m);
+    sfx("flip");
+    toast("Removed");
+    commit();
+    goBack();
+  },
   lifekind(b, e, a, k) {
     ui.lf = {
       ...ui.lf,
       kind: b.dataset.k,
       title: document.getElementById("lfTitle")?.value,
       text: document.getElementById("lfText")?.value,
+      date: document.getElementById("lfDate")?.value,
+      mins: +document.getElementById("lfMins")?.value,
     };
     renderSheet();
   },
@@ -567,7 +602,7 @@ Object.assign(ACT, {
     openSheet({ mode: "profile" });
   },
   intx(b, e, a, k) {
-    S.interests = intSt().filter((y) => y.id !== b.dataset.id);
+    dropInterest(intSt().find((y) => y.id === b.dataset.id));
     sfx("flip");
     toast("Removed");
     commit();

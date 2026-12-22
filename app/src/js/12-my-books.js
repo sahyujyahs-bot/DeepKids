@@ -176,6 +176,12 @@ function mbCard(b) {
             )
           : ""
       }
+      ${
+        b.files?.length
+          ? `<div class="row chips">${b.files.map((f) => `<a class="chip" href="/_blob/${esc(f.id)}" target="_blank" rel="noopener">📄 ${esc(f.name)}</a>`).join("")}</div>`
+          : ""
+      }
+      ${!b.text && b.files?.length && !busy ? (SAMPLE ? `<button class="btn soft sm self-start" data-act="mbread" data-id="${esc(b.id)}">Read it with AI</button>` : `<p class="xs muted">Kept here to open any time. With AI credits, DeepKids can also read it and make a summary, a quiz or lessons.</p>`) : ""}
       ${mbProgress(b)}
       ${mbAttachHtml(b)}
       ${thingMatches(id + "-match", [b.title, ...(b.topics || [])].join(" "))}
@@ -186,7 +192,7 @@ function myBooksTab() {
     f = ui.mbFiles || [],
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
-    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
+    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. It is kept here to open any time. With AI credits, DeepKids also reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
     <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept=".pdf,application/pdf,image/*" multiple hidden></label>
     ${
       f.length
@@ -283,16 +289,56 @@ async function myBooksAdd() {
     level = +(document.getElementById("mbLevel")?.value || S.levels?.[subj] || 3),
     title = (document.getElementById("mbTitle")?.value || "").trim() || f[0].name.replace(/\.[a-z]+$/i, ""),
     book = { id: "b" + Date.now().toString(36), title, subj, level, added: today, lessons: [], text: "", topics: [] },
-    todo = ui.mbDo || "keep";
+    todo = ui.mbDo || "keep",
+    named = title !== f[0].name.replace(/\.[a-z]+$/i, "");
   S.mine = { books: [...(S.mine?.books || []), book] };
   ui.mbFiles = [];
   ui.mbDo = "keep";
+  ui.mbBusy = "Saving it…";
+  ui.mbBusyId = book.id;
+  render();
+  book.files = await mbKeep([...pdfs, ...images]);
   if (!SAMPLE) {
-    book.err = "Saved. Reading it uses AI, which is part of DeepKids Plus.";
+    ui.mbBusy = "";
+    if (!book.files.length) {
+      S.mine = { books: S.mine.books.filter((x) => x.id !== book.id) };
+      toast(ASSETS ? "Couldn't save it. Try again." : NOFILES, 6000);
+    }
     return mbSaved();
   }
+  await mbRead(book, images, pdfs, named);
+  if (book.text && todo !== "keep") await myBooksDo(book.id, todo);
+}
+// the files themselves are kept, so they open here with or without AI
+async function mbKeep(files) {
+  const out = [];
+  for (const f of ASSETS ? files : [])
+    try {
+      out.push({ id: (await ASSETS.upload(f)).id, name: f.name, type: f.type });
+    } catch (e) {} // one that couldn't be saved is left out: the card lists the ones that were
+  return out;
+}
+// reading later, from the files kept
+async function mbReadKept(id) {
+  const b = mbBook(id);
+  if (!b || ui.mbBusy) return;
+  const F = [];
+  for (const f of b.files) {
+    const r = await fetch("/_blob/" + encodeURIComponent(f.id)).catch(() => null);
+    if (r?.ok) F.push(new File([await r.blob()], f.name, { type: f.type }));
+  }
+  if (!F.length) return toast("Couldn't open the files just now. Try again.");
+  await mbRead(
+    b,
+    F.filter((f) => !isPdf(f)),
+    F.filter(isPdf),
+    true,
+  );
+}
+async function mbRead(book, images, pdfs, named) {
   ui.mbBusy = "Reading it…";
   ui.mbBusyId = book.id;
+  book.err = "";
   render();
   try {
     const r = await mbAsk(
@@ -302,14 +348,12 @@ async function myBooksAdd() {
     book.text = String(r?.text || "").slice(0, 24000);
     book.topics = (Array.isArray(r?.topics) ? r.topics : []).map(String).slice(0, 8);
     if (!book.text.trim()) throw new Error("nothing read");
-    if (!(document.getElementById("mbTitle")?.value || "").trim() && r?.title)
-      book.title = String(r.title).slice(0, 80);
+    if (!named && r?.title) book.title = String(r.title).slice(0, 80);
   } catch (e) {
     book.err = mbWhy(e);
   }
   ui.mbBusy = "";
   mbSaved();
-  if (book.text && todo !== "keep") await myBooksDo(book.id, todo);
 }
 // summary, quiz, mistakes or lessons from the text kept for a book
 async function myBooksDo(id, kind) {
@@ -540,6 +584,9 @@ Object.assign(ACT, {
   },
   mbdo(b) {
     myBooksDo(b.dataset.id, b.dataset.do);
+  },
+  mbread(b) {
+    mbReadKept(b.dataset.id);
   },
   mbplan(b, e, a, k) {
     myBookPlan(b.dataset.k);

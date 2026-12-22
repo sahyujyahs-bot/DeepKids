@@ -894,7 +894,7 @@ function fxCards(u) {
         if (u.buy.length)
           add(
             "buy",
-            `${fxImg(u, "buy", "")}<div class="fxtxt"><span class="fxeb">🛒 What to buy or find</span>${u.buy.map((b) => `<label class="fxbuy"><input type="checkbox" data-fxbought="${esc(u.id + "|" + b.item)}"${(S.bought || {})[u.id + "|" + b.item] ? " checked" : ""}><span><b><a target="_blank" rel="noopener" href="${esc(b.url)}">${esc(b.item)}</a></b><span class="fxsm">${esc(b.why)}${b.plan ? " " + esc(b.plan) : ""}</span></span></label>`).join("")}</div>`,
+            `${fxImg(u, "buy", "")}<div class="fxtxt"><span class="fxeb">🛒 What to buy or find</span>${u.buy.map((b) => `<label class="fxbuy"><input type="checkbox" data-fxbought="${esc(u.id + "|" + b.item)}" data-url="${esc(b.url)}"${fxBought(u, b) ? " checked" : ""}><span><b><a target="_blank" rel="noopener" href="${esc(b.url)}">${esc(b.item)}</a></b><span class="fxsm">${esc(b.why)}${b.plan ? " " + esc(b.plan) : ""}</span></span></label>`).join("")}</div>`,
             "",
           );
         break;
@@ -1181,7 +1181,8 @@ async function fxOpen(id, straightIn, from, part, sec) {
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
-    if (!d.open || FXSI < 0 || document.visibilityState !== "visible") return;
+    // a unit left open with nobody there (no touch, key or scroll for 20 minutes) is not study time
+    if (!d.open || FXSI < 0 || document.visibilityState !== "visible" || Date.now() - lastTouch > 12e5) return;
     const F = fxSt(),
       T = (F.time[u.id] = F.time[u.id] || {}),
       k = FXALL.sections[FXSI].id;
@@ -1189,6 +1190,11 @@ async function fxOpen(id, straightIn, from, part, sec) {
     const Dy = (F.day[u.id] = F.day[u.id] || {});
     Dy[today] = (Dy[today] || 0) + 5;
     addMins(unitBy("unit|" + u.id)?.subj, 5);
+    if (T[k] >= FXSTAY)
+      d.querySelectorAll(`.fxrow [data-fx="did"][data-id="${CSS.escape(k)}"]:disabled`).forEach((b) => {
+        b.disabled = false;
+        b.nextElementSibling.remove();
+      });
     if (T[k] % 30 === 0) fxLogSession(u.id);
     const c = d.querySelector(".fxclock");
     if (c) c.textContent = fxClock(u);
@@ -1488,8 +1494,9 @@ const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
 const FXANS = ["quiz", "worksheets"];
 // the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
 function fxDoneRow(u, s) {
-  const on = !!fxSt().done[u.id]?.["man:" + s.id];
-  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"`)}</div>`;
+  const on = !!fxSt().done[u.id]?.["man:" + s.id],
+    ready = on || (fxSt().time[u.id]?.[s.id] || 0) >= FXSTAY;
+  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"${ready ? "" : " disabled"}`)}${ready ? "" : `<span class="fxsm">Opens after a minute in this part</span>`}</div>`;
 }
 // a folded part's row has its own Done button beside the arrow; it waits until the family has spent a minute inside that part
 const FXSTAY = 60;
@@ -1630,17 +1637,15 @@ function fxRecordAnswer(u, key, ok, q) {
     return ok;
   }
   const sc = (F.score[u.id] = F.score[u.id] || { r: 0, w: 0 });
-  const D = (F.done[u.id] = F.done[u.id] || {});
-  if (D["q:" + key]) return null;
+  const D = (F.done[u.id] = F.done[u.id] || {}),
+    was = D["q:" + key];
+  if (was === 1 && ok) return null; // right again: nothing new to say
+  // the latest answer is the one that counts, so a second try can put a question right
+  if (was) sc[was === 1 ? "r" : "w"]--;
+  sc[ok ? "r" : "w"]++;
   D["q:" + key] = ok ? 1 : -1;
-  qRecord({ id: qid(k, text), k, q: text, a: ans, fx: key }, ok);
-  if (ok) sc.r++;
-  else {
-    sc.w++;
-    const R = (F.ref[u.id] = (F.ref[u.id] || []).map((r) => (typeof r === "string" ? { k: "", q: r } : r)));
-    if (!R.some((r) => r.k === key))
-      R.push({ k: key, q: text, sec: FXALL.sections?.[FXSI]?.title || "", at: Date.now(), ans, why: it?.why || "" });
-  }
+  const sec = FXALL.sections?.[FXSI]?.title;
+  qRecord({ id: qid(k, text), k, q: text, a: ans, fx: key, sec, why: it?.why }, ok);
   save();
   return ok;
 }
@@ -2017,9 +2022,9 @@ function fxClick(e) {
   }
   if (a === "fill") {
     const q = b.closest(".fxq"),
-      v = q.querySelector("input").value.trim().toLowerCase(),
+      v = q.querySelector("input").value,
       A = JSON.parse(b.dataset.ans),
-      ok = !!v && A.some((x) => v.includes(String(x).toLowerCase()));
+      ok = fillOk(v, A);
     const w = q.querySelector(".fxwhy");
     w.hidden = false;
     w.textContent = (ok ? "✅ Yes! " : `The answer: ${A[0]}. `) + b.dataset.why;
@@ -2286,14 +2291,6 @@ async function fxShare(u) {
     if (e?.name !== "AbortError") toast(url, 8000);
   }
 }
-// the share of all a unit's questions that were answered
-function fxAnsShare(id) {
-  const I = DATA.units?.[id] || {},
-    D = fxSt().done[id] || {},
-    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? p[4] || 0 : 0), 0),
-    got = Object.keys(D).filter((k) => k.startsWith("q:")).length;
-  return tot ? got / tot : 0;
-}
 function fxStates(id) {
   return drawnOnce("fxs|" + id, () => fxStatesOf(id));
 }
@@ -2318,10 +2315,10 @@ function fxUnitStOf(k) {
     X = fxStates(id),
     sp = new Set(fxCoreOf(P).map((p) => p[0]));
   if (X.length && X.every((x) => x === "done")) return "mastered";
-  // done: marked by the family, every main part finished (the extras are optional), or 70% of its questions answered
+  // done: marked by the family, or every main part finished (the extras are optional). Answers never finish a unit: a wrong
+  // one goes to the refresher
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
-  if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done")) || fxAnsShare(id) >= 0.7)
-    return "completed";
+  if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done"))) return "completed";
   return X.some((x) => x !== "none") || Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:"))
     ? "learning"
     : "none";
@@ -2457,9 +2454,13 @@ function fxOngoing(date) {
   });
   return out;
 }
-// ticking today's check on a day of a unit's multi-day part
-const fxTick = (key) => {
-  S.fxck = { ...(S.fxck || {}), [key]: [today] };
+// ticks a day's check-in, or takes it back: a unit's multi-day part or a thing to make (its key ends in the day), and an
+// experiment of the family's own
+const fxTick = (key, on) => {
+  S.fxck = { ...(S.fxck || {}), [key]: on ? [key.slice(-10)] : [] };
+};
+const expTick = (x, date, on) => {
+  x.checks = [...x.checks.filter((d) => d !== date), ...(on ? [date] : [])].sort();
 };
 const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.of).reduce((a, e) => a + e.mins, 0));
 /* linked units: when a part is finished, the units it links to (a maths problem's maths unit, a project's units) join tomorrow's plan */
@@ -2520,6 +2521,23 @@ const fxPartPrep = (u, p) =>
         ]
       : [],
   );
+// "What to buy" in a unit and Shopping are one list: the parts' things bought with the same link
+const fxBuyIds = (id, url) => {
+  const x = unitBy("unit|" + id);
+  return x ? DATA.units[id].parts.flatMap((p) => fxPartPrep(x, p).filter((q) => q.url === url)) : [];
+};
+const fxBought = (u, b) => {
+  const L = fxBuyIds(u.id, b.url);
+  return L.length ? L.every(prepGot) : !!S.bought?.[u.id + "|" + b.item] || onShelf(b.item);
+};
+function fxBuyTick(b) {
+  const [id, item] = b.dataset.fxbought.split("|"),
+    L = fxBuyIds(id, b.dataset.url);
+  S.bought = { ...S.bought, [id + "|" + item]: b.checked ? today : 0 };
+  S.prep = { ...S.prep, ...Object.fromEntries(L.map((p) => [p.id, b.checked ? today : 0])) };
+  commit();
+  toast(b.checked ? "Ticked here and in Shopping" : "Unticked here and in Shopping");
+}
 const fxPrep = (u, n) => {
   const D = fxDayPlan(u);
   return (D[Math.min(n, D.length) - 1] || []).flatMap((p) => fxPartPrep(u, p));

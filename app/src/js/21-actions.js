@@ -127,11 +127,11 @@ Object.assign(ACT, {
     if (!it) return;
     const key = date + "|" + it.id;
     if (act === "iofin") {
-      logSession(it.u, "plan");
+      logSession(it.u, "plan", it.n);
       sfx("win");
       toast("Marked as done");
     } else if (act === "ioskip") {
-      logSession(it.u, "skipped");
+      logSession(it.u, "skipped", it.n);
       sfx("flip");
       toast(`Skipped`);
     } else if (act === "iosnz") {

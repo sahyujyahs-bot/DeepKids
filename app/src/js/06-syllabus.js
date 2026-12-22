@@ -59,9 +59,13 @@ function collateAt(subj, lvl) {
 }
 function addedUnits(subj, lvl) {
   if (lvl !== S.levels[subj]) return [];
-  const ex = (S.extra || {})[subj] || [];
+  // the plan follows one board, so a chapter of another board the family has on is still an extra
+  const ex = (S.extra || {})[subj] || [],
+    main = [...boardsOn(), ...BORROW()].find((b) =>
+      DATA.items.some((i) => i.board === b && i.subj === subj && i.level === bandItem(b, lvl)),
+    );
   return [...DATA.items, ...myBookItems(), ...liveItems()].filter(
-    (i) => i.subj === subj && ex.includes(i.k) && !(boardsOn().includes(i.board) && i.level >= lvl),
+    (i) => i.subj === subj && ex.includes(i.k) && !(i.board === main && i.level >= lvl),
   );
 }
 const collate = (s) => collateAt(s, S.levels[s]);
@@ -143,8 +147,9 @@ function smartShuffle(list, s) {
 function plannedUnits(s) {
   const o = [];
   for (let l = S.levels[s]; l <= 5; l++) o.push(...plannedAt(s, l));
-  // a unit that sits in the plan of more than one level is one unit
-  return [...new Map(o.map((u) => [u.k, u])).values()];
+  // a unit that sits in the plan of more than one level is one unit; one marked "not for me" is in no plan
+  const no = new Set(uxNo().map((id) => "unit|" + id));
+  return [...new Map(o.map((u) => [u.k, u])).values()].filter((u) => !no.has(u.k));
 }
 const everyUnit = () =>
   S.subjects.flatMap((s) =>
@@ -206,14 +211,30 @@ const sessionsFor = (u) =>
     : u.c?.p
       ? u.c.p.days.length
       : Math.max(1, Math.ceil(hoursFor(u) / hpdOf(u.subj) - 1e-9));
-function schedule(subj, limitDays = 420, fromTomorrow = false) {
+// parts of a chapter the family skipped: they stay to do, and the chapter is not finished until they are done
+const skippedParts = (k) => S.progress[k]?.skips || [];
+// the part to open next: the first not reached yet, or, once every part has been reached, the first one skipped
+const nextPart = (u, tot = sessionsFor(u)) =>
+  done(u.k) >= tot && skippedParts(u.k).length ? skippedParts(u.k)[0] : Math.min(done(u.k), tot - 1) + 1;
+const partsDone = (k) => Math.max(0, done(k) - skippedParts(k).length);
+// "2 of 4 parts done · 1 skipped"
+const partsSay = (u) => {
+  const sk = skippedParts(u.k).length;
+  return `${partsDone(u.k)} of ${sessionsFor(u)} parts done${sk ? ` · ${sk} skipped` : ""}`;
+};
+// every session still to come in a subject, in order. A chapter with only skipped parts left waits in To finish instead
+function lessonQueue(subj) {
   const q = [];
   plannedUnits(subj).forEach((u) => {
     if (rank[statusOf(u.k)] >= 2) return;
     const tot = sessionsFor(u);
-    for (let i = Math.min(done(u.k), tot - 1); i < tot; i++) q.push({ u, n: i + 1, tot });
+    if (done(u.k) >= tot && skippedParts(u.k).length) return;
+    for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
   });
-  const queue = pinOrder(subj, q);
+  return pinOrder(subj, q);
+}
+function schedule(subj, limitDays = 420, fromTomorrow = false) {
+  const queue = lessonQueue(subj);
   const out = [];
   const days = daysOf(subj);
   let d = parse(S.start > today ? S.start : today);
@@ -226,76 +247,66 @@ function schedule(subj, limitDays = 420, fromTomorrow = false) {
   }
   return out;
 }
-const nextUp = (s) => {
-  const q = [];
-  plannedUnits(s).forEach((u) => {
-    if (rank[statusOf(u.k)] >= 2) return;
-    const tot = sessionsFor(u);
-    for (let i = Math.min(done(u.k), tot - 1); i < tot; i++) q.push({ u, n: i + 1, tot });
-  });
-  return pinOrder(s, q)[0];
-};
+const nextUp = (s) => lessonQueue(s)[0];
 function pinOrder(s, q) {
   const pin = S.pin && S.pin[s],
     NX = (S.next || {})[s] || [],
     P = q.filter((x) => x.u.k === pin),
     N = NX.flatMap((k) => q.filter((x) => x.u.k === k && x.u.k !== pin)),
-    R = q.filter((x) => x.u.k !== pin && !NX.includes(x.u.k));
-  return [
-    ...P,
-    ...N,
-    ...R.filter((x) => statusOf(x.u.k) === "learning"),
-    ...R.filter((x) => statusOf(x.u.k) !== "learning"),
-  ];
+    R = q.filter((x) => x.u.k !== pin && !NX.includes(x.u.k)),
+    later = S.later?.[s] || [], // "Do later" holds for a started lesson too
+    going = (x) => statusOf(x.u.k) === "learning" && !later.includes(x.u.k);
+  return [...P, ...N, ...R.filter(going), ...R.filter((x) => !going(x))];
 }
-// the opposite of logSession: a lesson ticked off by mistake goes back to not done
+// the lessons still to do in a subject, in the order they come up
+const lessonOrder = (s) =>
+  pinOrder(
+    s,
+    plannedUnits(s)
+      .filter((u) => rank[statusOf(u.k)] < 2)
+      .map((u) => ({ u })),
+  ).map((x) => x.u);
+// the opposite of logSession: the last session ticked off that day goes back to not done; the day's other sessions stay
 function unlogSession(u, date) {
-  const n = S.log.length;
-  S.log = S.log.filter((l) => !(l.date === date && l.key === u.k && l.kind !== "skipped"));
   if (u.board === "unit") S.tl[date + "|unticked|" + u.k] = Date.now(); // the unit's clock must not tick it done again
-  if (S.log.length === n) return;
-  const p = u.board !== "unit" && S.progress[u.k];
+  const at = S.log.findIndex((l) => l.date === date && l.key === u.k && l.kind !== "skipped");
+  if (at < 0) return;
+  const [row] = S.log.splice(at, 1),
+    p = u.board !== "unit" && S.progress[u.k];
   if (!p) return;
-  p.sessions = Math.max(0, (p.sessions || 0) - 1);
+  if (row.n < (p.sessions || 0)) p.skips = [...new Set([...skippedParts(u.k), row.n])];
+  else p.sessions = Math.max(0, (p.sessions || 0) - 1);
   if (!p.sessions) p.status = "none";
-  else if (p.status === "completed" && p.sessions < sessionsFor(u)) p.status = "learning";
+  else if (p.status === "completed" && (p.sessions < sessionsFor(u) || p.skips?.length)) p.status = "learning";
 }
-function logSession(u, kind) {
+// one session of a lesson: done ("plan", "more", "free") or "skipped". `n` is the part, when the family opened a given one
+function logSession(u, kind, n) {
   delete S.tl[today + "|unticked|" + u.k];
-  if (u.board === "unit") {
-    const d = new Date();
-    S.log.unshift({
-      date: today,
-      key: u.k,
-      subj: u.subj,
-      title: u.title,
-      kind,
-      n: done(u.k) + 1,
-      at: d.getHours() * 60 + d.getMinutes(),
-      t: d.getTime(),
-    });
-    S.log = S.log.slice(0, 3000);
-    return;
+  const d = new Date();
+  if (u.board === "unit") n = done(u.k) + 1;
+  else {
+    const p = S.progress[u.k] || { status: "none", sessions: 0 },
+      tot = sessionsFor(u),
+      was = skippedParts(u.k);
+    if (!was.includes(n)) n = done(u.k) >= tot && was.length ? was[0] : (p.sessions || 0) + 1;
+    p.sessions = Math.max(p.sessions || 0, n);
+    p.skips = was.filter((x) => x !== n);
+    if (kind === "skipped") p.skips.push(n);
+    if (p.status === "none") p.status = "learning";
+    if (p.sessions >= tot && !p.skips.length && p.status === "learning") p.status = "completed";
+    p.updated = today;
+    S.progress[u.k] = p;
   }
-  const p = S.progress[u.k] || { status: "none", sessions: 0 };
-  p.sessions = (p.sessions || 0) + 1;
-  if (p.status === "none") p.status = "learning";
-  if (p.sessions >= sessionsFor(u) && p.status === "learning") p.status = "completed";
-  p.updated = today;
-  S.progress[u.k] = p;
-  {
-    const d = new Date();
-    S.log.unshift({
-      date: today,
-      key: u.k,
-      subj: u.subj,
-      title: u.title,
-      kind,
-      n: p.sessions,
-      at: d.getHours() * 60 + d.getMinutes(),
-      t: d.getTime(),
-    });
-  }
+  S.log.unshift({
+    date: today,
+    key: u.k,
+    subj: u.subj,
+    title: u.title,
+    kind,
+    n,
+    at: d.getHours() * 60 + d.getMinutes(),
+    t: d.getTime(),
+  });
   S.log = S.log.slice(0, 3000);
 }
 function addExp(title, topic, look) {

@@ -94,8 +94,19 @@ function unitDoneItems(out) {
     const D = fxSt().done[id] || {},
       P = DATA.units[id].parts || [],
       X = fxStates(id);
+    // a unit marked done whole is one line, on the day it was marked
+    if (typeof D["unit:man"] === "string")
+      out.push({
+        ty: "les",
+        u,
+        title: "The whole unit, marked as done",
+        sub2: u.title,
+        go: "See it",
+        date: D["unit:man"],
+        open: `data-act="chapter" data-k="${esc(u.k)}"`,
+      });
     P.forEach((p, i) => {
-      if (X[i] === "done")
+      if (X[i] === "done" && (typeof D["unit:man"] !== "string" || D["at:" + p[0]]))
         out.push({
           ty: FXWT[p[2]] || "les",
           u,
@@ -1038,23 +1049,28 @@ async function upFiles(files) {
     code = ui.up.err;
   S.work = [...(S.work || []), ...added];
   ui.up = null;
-  // art, crafts, experiments and places are learning from life too: each finds the topics it links to
+  // art, crafts, experiments and places are learning from life too. Photos of one thing done on one day are one entry
+  const by = new Map();
   added
     .filter((x) => !["worksheet", "notebook"].includes(x.kind))
-    .forEach((x) =>
-      lifeRecord(
-        {
-          kind: x.kind === "outing" ? "went" : "did",
-          title: x.title,
-          text: (x.tags || []).join(", "),
-          date: x.date,
-          mins: 0,
-          work: x.id,
-          links: x.k ? [{ k: x.k, why: "" }] : [],
-        },
-        true,
-      ),
-    );
+    .forEach((x) => {
+      const key = [x.date, x.kind, x.k].join("|");
+      by.set(key, [...(by.get(key) || []), x]);
+    });
+  by.forEach((X) =>
+    lifeRecord(
+      {
+        kind: X[0].kind === "outing" ? "went" : "did",
+        title: X[0].title,
+        text: [...new Set(X.flatMap((x) => [x.title, ...(x.tags || [])]))].slice(1, 13).join(", "),
+        date: X[0].date,
+        mins: 0,
+        work: X[0].id,
+        links: X[0].k ? [{ k: X[0].k, why: "" }] : [],
+      },
+      true,
+    ),
+  );
   if (added.length) {
     sfx("win");
     toast(
@@ -1189,6 +1205,8 @@ function trackData() {
     const u = unitBy("unit|" + id),
       P = DATA.units?.[id]?.parts || [];
     Object.entries(D).forEach(([k, d]) => {
+      if (k === "unit:man" && typeof d === "string")
+        day(d).did.push({ t: "part", s: u?.subj, u, title: "Marked as done" });
       if (!k.startsWith("at:")) return;
       const pt = P.find((p) => p[0] === k.slice(3));
       day(d).did.push({ t: "part", s: u?.subj, u, title: pt ? pt[1] : "A part" });
@@ -1228,12 +1246,15 @@ function didLine(x) {
   const f = DID_LINE[x.t];
   return f ? f(x, x.u ? esc(chT(x.u)) : "") : "";
 }
+// each day's minutes by subject, with learning from life as its own colour
 function trackChart(T, days) {
   const subs = SUBJ_KEYS.filter((s) => days.some((d) => T[d] && (T[d].m[s] || 0) + (T[d].e[s] || 0) > 0)),
     mx = Math.max(30, ...days.map((d) => (T[d] ? dTot(T[d]) : 0))),
     top = Math.ceil(mx / 30) * 30;
-  if (!subs.length) return `<p class="note">No study time here yet. Time is measured as you go through lessons.</p>`;
-  return `<div class="tlegend">${subs.map((s) => `<span><i style="background:${CHC[s]}"></i>${esc(SUBJ[s])}</span>`).join("")}<span class="xs muted"><i class="est"></i>Lighter: planned time, not timed</span></div>
+  const life = days.some((d) => T[d]?.l > 0);
+  if (!subs.length && !life)
+    return `<p class="note">No study time here yet. Time is measured as you go through lessons.</p>`;
+  return `<div class="tlegend">${subs.map((s) => `<span><i style="background:${CHC[s]}"></i>${esc(SUBJ[s])}</span>`).join("")}${life ? `<span><i class="life"></i>Learning from life</span>` : ""}${subs.length ? `<span class="xs muted"><i class="est"></i>Lighter: planned time, not timed</span>` : ""}</div>
   <div class="tchart" role="img" aria-label="Minutes studied each day"><div class="tgrid"><span style="bottom:100%">${hmin(top)}</span><span style="bottom:50%">${hmin(top / 2)}</span><span style="bottom:0">0</span></div>
   <div class="tbars">${days
     .map((d) => {
@@ -1250,8 +1271,9 @@ function trackChart(T, days) {
           subs
             .filter((s) => (x.m[s] || 0) + (x.e[s] || 0))
             .map((s) => `\n${SUBJ[s]}: ${hmin((x.m[s] || 0) + (x.e[s] || 0))}${x.e[s] && !x.m[s] ? " (planned)" : ""}`)
-            .join("");
-      return `<div class="tcol" data-tip="${esc(t ? tip : fmt(d) + " · no study")}" tabindex="0"><div class="tstack" style="height:${(t / top) * 100}%">${segs.map(([s, m, e]) => `<i style="flex:${m};background:${CHC[s]};${e ? "opacity:.45" : ""}"></i>`).join("")}</div><span class="tx ${d === today ? "on" : ""}">${parse(d).getDate()}</span></div>`;
+            .join("") +
+          (x.l ? `\nLearning from life: ${hmin(x.l)}` : "");
+      return `<div class="tcol" data-tip="${esc(t ? tip : fmt(d) + " · no study")}" tabindex="0"><div class="tstack" style="height:${(t / top) * 100}%">${segs.map(([s, m, e]) => `<i style="flex:${m};background:${CHC[s]};${e ? "opacity:.45" : ""}"></i>`).join("")}${x.l ? `<i class="life" style="flex:${x.l}"></i>` : ""}</div><span class="tx ${d === today ? "on" : ""}">${parse(d).getDate()}</span></div>`;
     })
     .join("")}</div></div>`;
 }
@@ -1405,7 +1427,7 @@ const lvN = (b, l) =>
 function chScore(u) {
   const k = u.k,
     P = u.c?.p,
-    cov = u.board === "unit" ? fxCover(u) : Math.min(1, done(k) / sessionsFor(u));
+    cov = u.board === "unit" ? fxCover(u) : Math.min(1, partsDone(k) / sessionsFor(u));
   let r = 0,
     n = 0;
   if (u.board === "unit") {
@@ -1437,12 +1459,7 @@ function chScore(u) {
           [].concat(v).forEach((x, bi) => {
             if (!x) return;
             n++;
-            const acc = []
-              .concat(it.a[bi] ?? "")
-              .join("/")
-              .split("/")
-              .map((z) => z.trim().toLowerCase());
-            if (acc.includes(String(x).trim().toLowerCase())) r++;
+            if (fillOk(x, [].concat(it.a[bi] ?? ""))) r++;
           });
       }),
     ),
@@ -1483,7 +1500,7 @@ function chScore(u) {
     prac,
     score,
     grade: score == null ? "" : GRADE(score),
-    fin: statusOf(k) === "completed" || done(k) >= sessionsFor(u),
+    fin: statusOf(k) === "completed" || partsDone(k) >= sessionsFor(u),
     from: last[0],
     to: last[last.length - 1],
   };
@@ -1877,7 +1894,7 @@ function learnView() {
       L.length
         ? `<p class="xs"><b>${title}</b></p>${L.map(
             (p) =>
-              `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:700">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
+              `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:700">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
           ).join("")}`
         : "",
     day = (d, name) => {

@@ -10,6 +10,9 @@ addEventListener("pagehide", () => {
 });
 window.addEventListener("dk-needs-credits", needsCredits);
 document.addEventListener("error", unitPicFallback, true);
+["pointerdown", "keydown", "scroll"].forEach((ev) =>
+  document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),
+);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -768,12 +771,7 @@ document.addEventListener(
   "change",
   (e) => {
     const b = e.target.closest("[data-fxbought]");
-    if (!b) return;
-    const B = (S.bought = S.bought || {});
-    if (b.checked) B[b.dataset.fxbought] = today;
-    else delete B[b.dataset.fxbought];
-    commit();
-    toast(b.checked ? "Ticked. The parts that use it are now in the plan." : "Unticked. Removed from the plan.");
+    if (b) fxBuyTick(b);
   },
   true,
 );

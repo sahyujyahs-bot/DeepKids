@@ -3143,6 +3143,9 @@ table.ftab th {
   border-radius: 3px;
   display: inline-block;
 }
+i.life {
+  background: var(--sun);
+}
 .tlegend i.est {
   background: rgba(43, 35, 64, 0.3);
 }

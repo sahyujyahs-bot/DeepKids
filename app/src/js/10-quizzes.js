@@ -49,14 +49,12 @@ function qBank(u) {
 }
 function learnedUnits() {
   const ks = new Set([
-    // a DeepKids unit counts once any part of it is done, even if the whole unit is not
+    // a DeepKids unit counts once any part of it is done, or when the family marked the whole of it done
     ...Object.keys(DATA.units || {})
-      .filter((id) => fxStates(id).some((x) => x === "done"))
+      .filter((id) => fxStates(id).some((x) => x === "done") || rank[fxUnitSt("unit|" + id)] >= 2)
       .map((id) => "unit|" + id),
-    ...S.log.map((l) => l.key),
-    ...Object.keys(S.progress || {}).filter(
-      (k) => (S.progress[k].sessions || 0) > 0 || rank[S.progress[k].status] >= 2,
-    ),
+    ...S.log.filter((l) => l.kind !== "skipped").map((l) => l.key),
+    ...Object.keys(S.progress || {}).filter((k) => partsDone(k) > 0 || rank[S.progress[k].status] >= 2),
   ]);
   return [...ks].map(unitByK).filter((u) => u && S.subjects.includes(u.subj) && !bookScience(u));
 }
@@ -88,16 +86,44 @@ function lastAnswers() {
   );
   return M;
 }
-// the one place an answer is kept, wherever the question was asked. A unit's question got right leaves its "to go over" list
+// is a typed answer right? The answer must be there as whole words or a whole number: "4 legs" and "leaves" are right for
+// "4" and "leaf / leaves", but "14" is not right for "4"
+function fillOk(typed, answers) {
+  const n = (x) =>
+      String(x ?? "")
+        .toLowerCase()
+        .replace(/\([^)]*\)/g, " ")
+        .replace(/\s+/g, " ")
+        .trim(),
+    v = n(typed);
+  return (
+    !!v &&
+    answers
+      .flatMap((a) => String(a).split("/"))
+      .map(n)
+      .filter(Boolean)
+      .some((a) => {
+        const at = a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return new RegExp(`(?<![\\p{L}\\p{N}]|\\d[.,]|-)${at}(?:e?s)?(?![\\p{L}\\p{N}]|[.,]\\d)`, "u").test(v);
+      })
+  );
+}
+// the one place an answer is kept, wherever the question was asked. A unit's question got right leaves its "Questions to try
+// again" list; got wrong it joins it
 function qRecord(o, r) {
   S.qa = S.qa || {};
   const p = S.qa[o.id];
   S.qa[o.id] = { k: o.k, q: o.q, a: o.a, r: r ? 1 : 0, d: today, n: (p?.n || 0) + 1, w: (p?.w || 0) + (r ? 0 : 1) };
-  if (r && o.fx) {
-    const F = fxSt(),
-      id = o.k.slice(5);
-    F.ref[id] = (F.ref[id] || []).filter((x) => (x.k || x) !== o.fx);
-  }
+  if (!rfIsDk(o.k)) return;
+  const F = fxSt(),
+    id = o.k.slice(5),
+    same = (x) => (o.fx && x.k === o.fx) || qid(o.k, x.q || x) === o.id;
+  if (r) F.ref[id] = (F.ref[id] || []).filter((x) => !same(x));
+  else if (o.fx && !(F.ref[id] || []).some(same))
+    F.ref[id] = [
+      ...(F.ref[id] || []),
+      { k: o.fx, q: o.q, sec: o.sec || "", at: Date.now(), ans: o.a, why: o.why || "" },
+    ];
 }
 /* Not grasped: a question's latest answer is wrong. Mastered: chapter done, all its work done, nothing wrong. Grasped: the rest */
 function masteryOf(u, M) {
@@ -199,7 +225,7 @@ function rfPick(date) {
 }
 // the questions a DeepKids unit can give: the ones the child got wrong first, then its quiz and worksheet questions that can
 // be answered by choosing
-function rfDkQuestions(u, k) {
+function rfDkQuestions(u, k, date) {
   const wrong = (fxSt().ref[u.id] || []).filter((r) => r.k).map((r) => r.k),
     all = [...wrong.map((kk) => [kk, fxFindItem(u, kk)]), ...fxDeepItems(u).map((x) => [x.k, x.it])],
     seen = new Set(),
@@ -213,17 +239,27 @@ function rfDkQuestions(u, k) {
     else if (it.t === "truefalse") o = { opts: ["True", "False"], ans: it.a ? 0 : 1, a: it.a ? "True" : "False" };
     if (o) out.push({ id: qid(k, it.p), k, q: it.p, ...o, why: it.why, kind: "mcq", fx: kk });
   }
-  const M = lastAnswers();
-  return out.sort((x, y) => (M[y.id]?.r === 0) - (M[x.id]?.r === 0));
+  return rfOrder(out, date);
 }
-// the questions a book chapter can give: wrong ones first, then new ones, then the rest
-function rfBookQuestions(u, date) {
+// which questions a refresher asks first: the ones got wrong, then the ones never asked, then those asked longest ago
+function rfOrder(L, date) {
   const M = lastAnswers(),
     pri = (x) => (M[x.id]?.r === 0 ? 0 : M[x.id] ? 2 : 1);
-  return qBank(u)
-    .filter((x) => !x.rote)
-    .sort((a, b) => pri(a) - pri(b) || hsh(date + a.id) - hsh(date + b.id));
+  return L.sort(
+    (a, b) =>
+      pri(a) - pri(b) || (M[a.id]?.d || "").localeCompare(M[b.id]?.d || "") || hsh(date + a.id) - hsh(date + b.id),
+  );
 }
+const rfBookQuestions = (u, date) =>
+  rfOrder(
+    qBank(u).filter((x) => !x.rote),
+    date,
+  );
+// a day's refresher is done when every one of its questions was answered (older days may hold a tick made by hand)
+const rfDone = (date) => {
+  const p = S.rfp?.[date];
+  return !!S.tl[date + "|refresh"] || !!(p?.built && p.slots.every((s) => S.rfa?.[date]?.[s.q.id]));
+};
 // today's refresher, built once: its questions are kept, and each unit in it is marked as started
 async function rfBuild(date) {
   if (S.rfp?.[date]?.built) return S.rfp[date];
@@ -235,7 +271,7 @@ async function rfBuild(date) {
   const take = async (x) => {
     let L = [];
     try {
-      L = rfIsDk(x.k) ? rfDkQuestions(await fxLoad(x.k.slice(5)), x.k) : rfBookQuestions(unitByK(x.k), date);
+      L = rfIsDk(x.k) ? rfDkQuestions(await fxLoad(x.k.slice(5)), x.k, date) : rfBookQuestions(unitByK(x.k), date);
     } catch (e) {}
     L = L.filter((y) => !used.has(y.id)).slice(0, RF_PER);
     L.forEach((y) => {
@@ -341,8 +377,10 @@ function dkqLoad() {
             P = DATA.units?.[id]?.parts || [],
             St = fxStates(id),
             ok = (p) => St[P.indexOf(p)] === "done",
-            doneParts = P.filter(ok);
-          ui.dkq[u.k] = rfDkQuestions(X, u.k).filter((q) => {
+            doneParts = P.filter(ok),
+            over = rank[fxUnitSt(u.k)] >= 2;
+          ui.dkq[u.k] = rfDkQuestions(X, u.k, today).filter((q) => {
+            if (over) return true; // the whole unit is done, so all of it can be asked
             const kk = q.fx || "";
             if (kk.startsWith("quiz.")) return doneParts.some((p) => p[2] === "quiz");
             const w = kk.split(".")[1];

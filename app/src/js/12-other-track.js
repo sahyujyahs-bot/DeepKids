@@ -23,7 +23,7 @@ function mainMates(k) {
    keeps each finished lesson with the one it led to (to), whether that was put in the queue here (put), and the family's
    answer (did). What was finished before the family came to this main track is only noted: nothing is asked about it. */
 function crossTrack() {
-  if (!S.setup || ob) return;
+  if (!S.setup || ob || ui.pkeep) return; // Plan settings is open: a track being looked at is not the family's yet
   const main = S.board + (S.unschool ? "|unschool" : ""),
     old = S.cross?.main !== main;
   if (old) S.cross = { main, seen: {} };

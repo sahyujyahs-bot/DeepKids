@@ -239,13 +239,15 @@ const MTIPS = [
   "Small steps every day add up.",
   "Need a break? That's part of learning too.",
 ];
+// days in a row with a lesson done. A day with no lessons in the plan (a weekend, a day moved off) does not break the run
 function streak() {
-  const ds = new Set(S.log.filter((l) => l.kind !== "skipped").map((l) => l.date));
-  let n = 0,
-    d = ds.has(today) ? today : addDays(today, -1);
-  while (ds.has(d)) {
-    n++;
-    d = addDays(d, -1);
+  const ds = new Set(S.log.filter((l) => l.kind !== "skipped").map((l) => l.date)),
+    first = [...ds].sort()[0],
+    rest = (d) => !S.subjects.some((s) => daysOf(s).includes(parse(d).getDay()) && !S.skips[d + "|" + s]);
+  let n = 0;
+  for (let d = today; first && d >= first; d = addDays(d, -1)) {
+    if (ds.has(d)) n++;
+    else if (d !== today && !rest(d)) break;
   }
   return n;
 }

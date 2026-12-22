@@ -161,7 +161,8 @@ function chT(u) {
             : "";
   return (pre ? pre + " · " : "") + u.title;
 }
-let stepT = null;
+let stepT = null,
+  lastTouch = Date.now(); // when somebody last touched, typed or scrolled
 const stepKeyNow = () => (ui.sheet?.mode === "player" ? ui.sheet.k + "|" + ui.sheet.n + "|" + ui.sheet.i : "");
 function stepSecs() {
   const k = stepKeyNow();
@@ -516,14 +517,15 @@ function packOverview(u) {
 function packTab(u, t) {
   const P = u.c.p;
   if (t === "days") {
-    const cur = Math.min(done(u.k) + 1, P.days.length);
+    const cur = nextPart(u),
+      skips = skippedParts(u.k);
     return (
       `<p class="sm muted">This chapter has ${P.days.length} parts of about ${P.day_mins} minutes. Each lesson is one part; anything left unticked moves to the next day.</p>` +
       P.days
         .map(
           (
             d,
-          ) => `<details class="card pkday" ${d.n === cur ? "open" : ""}><summary><b>Part ${d.n}</b> · ${esc(d.title)} <span class="xs muted">${d.steps.reduce((a, s) => a + s.mins, 0)} min${d.n < cur ? " · done" : d.n === cur ? " · next" : ""}</span></summary>
+          ) => `<details class="card pkday" ${d.n === cur ? "open" : ""}><summary><b>Part ${d.n}</b> · ${esc(d.title)} <span class="xs muted">${d.steps.reduce((a, s) => a + s.mins, 0)} min${d.n === cur ? " · next" : skips.includes(d.n) ? " · skipped" : d.n <= done(u.k) ? " · done" : ""}</span></summary>
       <p class="sm">${esc(d.goal)}</p>${d.need?.length ? `<p class="sm muted">You need: ${d.need.map(esc).join(", ")}</p>` : ""}${(d.prep || []).map((q) => `<p class="sm muted">Prep (${esc(q.when)}): ${esc(q.task)}</p>`).join("")}
       ${d.steps
         .map((s) => {
@@ -1080,7 +1082,8 @@ Object.assign(ACT, {
       key = stepKey(it),
       set = new Set(S.steps[key] || []);
     if (x) {
-      const sec = Math.round(stepSecs());
+      // a step left open (overnight, over lunch) counts for twice its planned time at most
+      const sec = Math.min(Math.round(stepSecs()), Math.max(900, x.mins * 7200));
       if (sec >= 3) {
         S.pace = (S.pace || [])
           .concat([
@@ -1127,7 +1130,7 @@ Object.assign(ACT, {
             forN: P.n + 1,
           }))
         : [];
-    logSession(u, P.bonus ? "more" : "plan");
+    logSession(u, P.bonus ? "more" : "plan", P.n);
     ui.more[P.s] = false;
     sheet.close();
     sfx("win");
@@ -1154,7 +1157,7 @@ Object.assign(ACT, {
   cpdone(b, e, a, k) {
     const p = S.progress[k] || { sessions: 0 },
       was = rank[p.status || "none"] >= 2;
-    p.status = was ? "none" : "completed";
+    p.status = !was ? "completed" : p.sessions ? "learning" : "none"; // taken back: a chapter begun is begun again
     p.updated = today;
     S.progress[k] = p;
     sfx(was ? "flip" : "win");

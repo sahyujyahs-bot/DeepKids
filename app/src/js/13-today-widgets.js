@@ -402,7 +402,7 @@ const uwQueue = () =>
     .slice(0, 12)
     .map((u) => uwRow(u.c.unit))
     .join("")}</div></section>`;
-const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
+const uwPrepLeft = (L) => L.filter((p) => !prepGot(p)).length;
 const uwDayName = (off) => (off === 0 ? "today" : off === 1 ? "tomorrow" : shortDate(addDays(today, off)));
 function uwPrepCard(off = 0) {
   const a = uwPrep(dayNo + off),

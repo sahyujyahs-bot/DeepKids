@@ -53,8 +53,9 @@ const SCREENS = [
   const go = async ([t, sg]) => {
     await p.evaluate(
       ([t, sg, snap]) => {
-        Object.assign(S, JSON.parse(snap));
+        S = JSON.parse(snap);
         if (sheet.open) sheet.close();
+        ui.sheet = ui.pkeep = ui.psnap = null; // a page left open by the last button is not part of this screen
         document.getElementById("fxDlg")?.close?.();
         document.getElementById("fxChat")?.close?.();
         ui.seg = ui.seg || {};
@@ -85,8 +86,7 @@ const SCREENS = [
         JSON.stringify([
           JSON.stringify(S).length,
           JSON.stringify(S),
-          document.getElementById("main").innerHTML.length,
-          document.getElementById("main").innerHTML.slice(0, 3000).length,
+          document.getElementById("main").innerHTML,
           sheet.open,
           sheet.open ? document.getElementById("sheetBody").innerHTML.length : 0,
           d?.open ? d.innerHTML.length : 0,

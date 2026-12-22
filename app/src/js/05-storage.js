@@ -225,7 +225,7 @@ function baseGet() {
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
 function keepHere() {
-  const body = JSON.stringify(S);
+  const body = JSON.stringify(keptS());
   if (lsSet(LSK(), body)) return;
   lsDel(LSK_BASE()); // the family itself comes before the copy it is compared with
   if (lsSet(LSK(), body) || roomTold) return;
@@ -263,7 +263,7 @@ function writeNow(known) {
           r = snap ? (snap.exists ? snap.data() : null) : known;
         if (store !== to) return;
         if (r && !takeIn(r)) return;
-        const body = JSON.stringify(S);
+        const body = JSON.stringify(keptS());
         const at = await to.set(JSON.parse(body));
         if (store !== to) return;
         seenAt = at || "";

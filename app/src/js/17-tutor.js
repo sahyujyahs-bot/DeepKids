@@ -299,7 +299,7 @@ function tutPrompt(said, start, carry, mic) {
 
 ${IAM_VOICE}
 
-Unit: ${u.title}. ${u.summary?.text || ""}
+Unit: ${u.title}. ${u.summary?.text || ""}${keepInMind()}
 ${u.roots?.deep_truth ? `The deep truth of this unit: ${u.roots.deep_truth.truth}\n` : ""}
 THE MAIN FLOW, in the order you teach it, with each part's cards in full:
 
@@ -1175,7 +1175,7 @@ function fxTutor(u, focus = null) {
   save();
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok">${iamFace("hero")}<h2 class="tuttitle">${M?.ts ? `Welcome back! Let's carry on with “${esc(u.title)}”.` : `IAm will teach “${esc(u.title)}”.`}</h2>
-    <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name. The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
+    <p class="tutnote">${full ? "Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name.${keepInMindSay()} The microphone uses your browser's own voice typing. Nothing is kept by Claude for training. A reply takes a credit or so." : "A reply takes a credit or so."}</p>
     <button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;
