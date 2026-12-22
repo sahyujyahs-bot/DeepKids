@@ -105,7 +105,7 @@ html,body{width:1080px;height:1920px;overflow:clip;background:var(--night);font-
 #end .url{position:absolute;top:1575px;left:0;right:0;text-align:center;font-family:"Rozha One",Georgia,serif;font-size:86px;color:var(--sun);opacity:0}
 #end.on .url{animation:rise .6s 2.5s both}
 
-#note{position:absolute;left:250px;top:470px;width:580px;height:760px;background:#fcfcf8;border-radius:10px;box-shadow:0 40px 80px -20px #000c;transform:translate(1300px,-200px) rotate(18deg);opacity:0;z-index:20;transition:transform .7s cubic-bezier(.2,1,.3,1),opacity .4s;overflow:hidden;
+#note{position:absolute;left:250px;top:470px;width:580px;height:760px;background:#fcfcf8;border-radius:10px;box-shadow:0 40px 80px -20px #000c;transform:translate(1300px,-200px) rotate(18deg);opacity:0;transition:transform .7s cubic-bezier(.2,1,.3,1),opacity .4s;overflow:hidden;
  background-image:repeating-linear-gradient(transparent 0 61px,#9db8e0 61px 63px);background-position:0 50px;font-family:"Caveat",cursive;color:#1d2a6b}
 #note::before{content:"";position:absolute;left:78px;top:0;bottom:0;width:3px;background:#d7372b99}
 #note.on{transform:translate(0,0) rotate(-4deg);opacity:1}
@@ -121,14 +121,54 @@ html,body{width:1080px;height:1920px;overflow:clip;background:var(--night);font-
 #note.scan .scan{animation:scan 1.5s ease-in-out 2}
 @keyframes scan{0%{top:-100px;opacity:1}100%{top:760px;opacity:1}}
 #end .chips b.hi{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+
+#cap{z-index:6}
+#spot{position:absolute;z-index:4;border:7px solid var(--sun);border-radius:44px;box-shadow:0 0 0 3000px #140c2899,0 0 50px 6px #e8a317aa;opacity:0;pointer-events:none;transition:left .55s cubic-bezier(.3,1.1,.3,1),top .55s cubic-bezier(.3,1.1,.3,1),width .55s,height .55s,opacity .3s}
+#spot.on{opacity:1;animation:ringp 1s ease-in-out infinite alternate}
+@keyframes ringp{to{border-color:#fff;box-shadow:0 0 0 3000px #140c2899,0 0 80px 14px #e8a317}}
+#spotlbl{position:absolute;z-index:7;padding:16px 38px;border-radius:60px;background:var(--sun);color:var(--ink);font:46px "Rozha One",serif;opacity:0;transform:scale(.4);transition:left .55s cubic-bezier(.3,1.1,.3,1),top .55s cubic-bezier(.3,1.1,.3,1),opacity .25s,transform .4s cubic-bezier(.2,1.6,.4,1);white-space:nowrap;box-shadow:0 14px 30px #0008}
+#spotlbl.on{opacity:1;transform:scale(1)}
+#docs{position:absolute;inset:0;z-index:8;pointer-events:none;overflow:hidden}
+.dc{position:absolute;width:330px;padding:26px 28px;border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 30px 60px #000b;font:700 40px "Mukta",sans-serif;opacity:0;transition:transform .8s cubic-bezier(.2,1.1,.3,1),opacity .4s;transform:translate(var(--fx),var(--fy)) rotate(calc(var(--r)*2))}
+.dc b{display:inline-block;padding:4px 16px;border-radius:12px;background:var(--red);color:#fff;font:30px "Rozha One",serif;margin-bottom:10px}
+.dc small{display:block;font-weight:600;font-size:30px;color:#646985}
+#docs.on .dc{opacity:1;transform:translate(0,0) rotate(var(--r))}
+#docs.in .dc{opacity:0;transform:translate(var(--tx),var(--ty)) scale(.15) rotate(0);transition-duration:.6s}
+#flow{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+#notewrap{position:absolute;inset:0;z-index:20;pointer-events:none;overflow:hidden}
+.fc{position:absolute;left:100px;top:440px;width:880px;border-radius:56px;background:var(--paper);box-shadow:0 50px 110px #000c;overflow:hidden;opacity:0;transform:translate(1200px,60px) rotate(10deg);transition:transform .8s cubic-bezier(.2,1.1,.3,1),opacity .35s;color:var(--ink);font-family:"Mukta",sans-serif}
+.fc.on{opacity:1;transform:none}
+.fc.gone{opacity:0;transform:translate(-1200px,-40px) rotate(-8deg);transition-duration:.5s}
+.fc h3{margin:0;padding:34px 48px;font:62px "Rozha One",serif;color:#fff;font-weight:400}
+.fc .bd{padding:30px 48px 44px}
+.fc .r{padding:24px 28px;border-radius:26px;margin:0 0 18px;font-size:44px;font-weight:700;background:#f1f2f7;opacity:0}
+.fc .r small{display:block;font-weight:600;font-size:34px;color:#646985;margin-top:4px}
+.fc .r.hl{background:#fdf0cf;border-left:14px solid var(--sun)}
+.fc.on .r{animation:rowin .6s cubic-bezier(.2,1.3,.4,1) both;animation-delay:var(--d)}
+@keyframes rowin{from{opacity:0;transform:translateX(160px)}to{opacity:1;transform:none}}
+.fc .bar{height:34px;border-radius:20px;background:#e6e8f0;overflow:hidden;margin:14px 0 26px}
+.fc .bar i{display:block;height:100%;width:0;border-radius:20px;background:linear-gradient(90deg,#0f6e6b,#2fb39e);transition:width 1.8s cubic-bezier(.3,.9,.3,1) .5s}
+.fc.on .bar i{width:var(--w)}
+.fc .tick{display:inline-block;margin-right:12px;color:#0f6e6b}
+.fc .ex{position:absolute;right:30px;bottom:14px;font-size:26px;font-weight:700;color:#9aa0b8;letter-spacing:.1em;text-transform:uppercase}
+.fc .btnr{display:inline-block;margin-top:20px;padding:26px 54px;border-radius:60px;background:var(--red);color:#fff;font:700 48px "Mukta",sans-serif}
+.fc .stamp{position:absolute;right:46px;top:170px;padding:10px 24px;border:7px solid var(--red);color:var(--red);font:42px "Rozha One",serif;border-radius:16px;transform:rotate(9deg) scale(3);opacity:0;transition:transform .5s cubic-bezier(.2,1.5,.4,1) 1.6s,opacity .2s 1.6s}
+.fc.on .stamp{transform:rotate(9deg) scale(1);opacity:1}
 </style>
 <div style="position:absolute;inset:0;overflow:hidden"><div id="o1" class="orb"></div><div id="o2" class="orb"></div><div id="stars"></div></div>
 <div id="cap" class="out"></div>
 <div id="pg" class="pre"><div id="phone"><iframe id="app" src="app.html"></iframe></div></div>
 <div id="stks"></div>
-<div id="note"><i class="tape"></i><span class="scan"></span><p class="t" style="top:30px">Photosynthesis</p><p style="top:106px">Plants make their own food.</p><p style="top:169px;white-space:normal;line-height:63px">They use sunlight, water and <span class="bad">oxygen</span> from the air.</p><p style="top:295px;white-space:normal">Leaves are green because of chlorophyll.</p><p style="top:421px;white-space:normal"><span class="bad">Chlorophyll is the red substance in leaves</span> that catches sunlight.</p><p style="top:547px;white-space:normal">The leaf makes sugar and gives out oxygen. Roots take in water.</p></div>
+<div id="notewrap"><div id="note"><i class="tape"></i><span class="scan"></span><p class="t" style="top:30px">Photosynthesis</p><p style="top:106px">Plants make their own food.</p><p style="top:169px;white-space:normal;line-height:63px">They use sunlight, water and <span class="bad">oxygen</span> from the air.</p><p style="top:295px;white-space:normal">Leaves are green because of chlorophyll.</p><p style="top:421px;white-space:normal"><span class="bad">Chlorophyll is the red substance in leaves</span> that catches sunlight.</p><p style="top:547px;white-space:normal">The leaf makes sugar and gives out oxygen. Roots take in water.</p></div></div>
 <div id="tap"></div>
 <div id="wipe"><i></i><i></i><i></i><div id="iris"></div></div>
+<div id="spot"></div><div id="spotlbl"></div>
+<div id="docs"><div class="dc" style="left:70px;top:1010px;--fx:-700px;--fy:200px;--r:-8deg;--tx:420px;--ty:-300px"><b>PDF</b>Chapter 4<small>from the book</small></div><div class="dc" style="left:380px;top:1180px;--fx:0px;--fy:700px;--r:3deg;--tx:150px;--ty:-480px"><b>PHOTO</b>Handwritten notes<small>from the notebook</small></div><div class="dc" style="left:690px;top:1010px;--fx:700px;--fy:200px;--r:9deg;--tx:-180px;--ty:-300px"><b>HOMEWORK</b>Worksheet<small>done today</small></div></div>
+<div id="flow">
+<div class="fc" id="fc0"><h3 style="background:#0f6e6b">Today's plan</h3><div class="bd"><div class="r" style="--d:.5s">Warm-up<small>Look at leaves on the way home</small></div><div class="r" style="--d:.8s">Read<small>Plants and animals live together</small></div><div class="r hl" style="--d:1.2s">Your notes: Photosynthesis notes<small>A part of this unit, added by you</small></div><div class="r" style="--d:1.6s">Quick quiz<small>Questions from the lesson</small></div></div><span class="ex">Example</span></div>
+<div class="fc" id="fc1"><h3 style="background:#d7372b">Progress</h3><div class="bd"><div style="font-size:48px;font-weight:800">Science · Class 4</div><div class="bar" style="--w:68%"><i></i></div><div class="r" style="--d:.7s"><span class="tick">&#10003;</span>How plants make food<small>Worksheet and quiz finished</small></div><div class="r" style="--d:1.1s">Why leaves are green<small>In progress</small></div><div class="r hl" style="--d:1.5s">From your own notes<small>Counted, like every other lesson</small></div></div><span class="ex">Example</span></div>
+<div class="fc" id="fc2"><h3 style="background:#1f2440">Home education transcript</h3><span class="stamp">For school</span><div class="bd"><div class="r" style="--d:.5s">Liri<small>Boards followed: DeepKids</small></div><div class="r" style="--d:.8s">Science · Class 4<small>How plants make food · Completed</small></div><div class="r" style="--d:1.1s">Study days, hours and scores<small>Attendance by month</small></div><span class="btnr">Download transcript</span></div><span class="ex">Example</span></div>
+</div>
 <canvas id="fx" width="1080" height="1920"></canvas>
 <div id="end">
  <div class="rays"></div>
@@ -149,6 +189,12 @@ function caption(h){const c=document.getElementById("cap");c.classList.add("out"
  (function walk(n){[...n.childNodes].forEach(ch=>{if(ch.nodeType===3){const f=document.createDocumentFragment();ch.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(" ");return}const s=document.createElement("span");s.className="w";s.textContent=t;s.style.animationDelay=(i++*70)+"ms";f.append(s)});ch.replaceWith(f)}
  else if(ch.nodeType===1&&ch.classList.contains("cnt")){ch.classList.add("w");ch.style.animationDelay=(i++*70)+"ms";countUp(ch)}else if(ch.nodeType===1)walk(ch)})})(root);c.append(root)},260)}
 function tapAt(x,y){const t=document.getElementById("tap");t.style.left=x+"px";t.style.top=y+"px";t.classList.remove("go");void t.offsetWidth;t.classList.add("go")}
+
+function spot(x,y,w,h,label,above){const e=document.getElementById("spot"),l=document.getElementById("spotlbl");if(x==null){e.classList.remove("on");l.classList.remove("on");return}
+e.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;e.classList.add("on");l.textContent=label||"";if(!label){l.classList.remove("on");return}
+l.style.left=Math.max(30,Math.min(1080-30-l.offsetWidth,x+w/2-l.offsetWidth/2))+"px";l.style.top=(above?y-120:y+h+34)+"px";l.classList.add("on")}
+function docs(c){const d=document.getElementById("docs");d.className=c||""}
+function flow(n){document.querySelectorAll(".fc").forEach((e,i)=>{e.classList.remove("on","gone");void e.offsetWidth;if(i===n)e.classList.add("on");else if(i<n)e.classList.add("gone")})}
 function wipe(){const w=document.getElementById("wipe");w.classList.remove("go");void w.offsetWidth;w.classList.add("go")}
 function sticker(html,x,y,rot,cls,delay){const d=document.createElement("div");d.className="stk "+(cls||"");d.style.cssText=`left:${x}px;top:${y}px;--r:${rot||0}deg;animation-delay:${delay||0}ms`;d.innerHTML=html;document.getElementById("stks").append(d);d.querySelectorAll(".cnt").forEach(e=>setTimeout(()=>countUp(e),(delay||0)+250));return d}
 function note(c){const n=document.getElementById("note");n.className=c||""}

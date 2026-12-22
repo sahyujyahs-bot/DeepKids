@@ -1,11 +1,14 @@
 {
-  "hook": "Got your child's notes, a chapter from their book, or homework?",
-  "upload": "Upload a PDF, a chapter, or photos of handwritten notes.",
-  "read": "DeepKids reads them, and finds every related unit we have.",
-  "summary": "Get a summary.",
-  "quiz": "Make a quiz.",
-  "fix": "Find the mistakes in the notes, and explain each one.",
-  "lessons": "Or turn it into lessons, matched to your plan.",
-  "unit": "Add it to a matching unit, as one more part, for your family only.",
-  "end": "HomeShelf notes. One of many things DeepKids does. Try it at app dot deepkids dot in."
+  "hook": "Notes. A chapter. Homework. Drop it in, and DeepKids puts it to work.",
+  "find": "Open Library, then HomeShelf, then Notes.",
+  "upload": "Upload a PDF, a chapter from the book, or a photo of handwritten notes.",
+  "read": "DeepKids reads it, and finds everything we have on that topic. Units, streams, games and papers.",
+  "sumquiz": "Get a summary, and a quiz with answers, to check what your child understood.",
+  "fix": "It even spots mistakes in the notes, and explains each one.",
+  "lessons": "Or turn the notes into lessons, with worksheets and questions.",
+  "unit": "Add it to a matching unit, as one more part, just for your family.",
+  "plan": "And it never sits in a folder. What you add joins your child's daily study plan,",
+  "progress": "is tracked in their progress, like every other lesson,",
+  "transcript": "and goes into a transcript you can download, whenever you want to join a school.",
+  "end": "HomeShelf notes. One of the many things DeepKids does. Try it at app dot deepkids dot in."
 }
