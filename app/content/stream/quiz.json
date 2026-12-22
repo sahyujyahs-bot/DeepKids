@@ -1,0 +1,2133 @@
+[
+ {
+  "id": "quizwheel",
+  "name": "A question wheel with a paper-clip spinner",
+  "level": 1,
+  "idea": "A quiz needs a fair way to choose who asks what. A wheel cut into equal slices gives every slice the same chance, and you can test that by spinning it again and again and counting.",
+  "need": "a piece of thin card or a cereal box about 25 cm by 25 cm, a dinner plate to draw round, a pencil, a pen, scissors, one paper clip, ten small pieces of paper or old cards for questions, coloured pencils, a ruler, a notebook",
+  "about": "You will make a wheel with eight slices, each slice a kind of question, and a spinner made from a paper clip and a pencil point. Then you will write questions, play, and test whether your wheel is fair. It takes 40 minutes to make, and the tests spread over three days. The easy way is to make the wheel, write one question for each slice, and play. The harder way is to count 40 spins and ask whether the wheel is really fair. Nothing here is sharp except the scissors, and a grown-up can start the cut if the card is stiff.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M70 36a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+    ],
+    [
+     "fold",
+     "M100 36L127.7 47.4M100 36L111.6 63.7M100 36L88.6 63.7M100 36L72.3 47.6M100 36L72.3 24.6M100 36L88.4 8.3M100 36L111.4 8.3M100 36L127.7 24.4"
+    ],
+    [
+     "thin",
+     "M100 36L128 22"
+    ],
+    [
+     "cut",
+     "M60 70L88 50M84.6 50.4L88 50L86.5 53.1"
+    ],
+    [
+     "fill",
+     "M98 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "a wheel of questions"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the wheel. Put the plate on the card and draw round it with the pencil. Cut the circle out. Now fold it in half, then in half again, then in half once more. Open it up. The folds meet in the middle and cut the circle into eight slices that are exactly the same size. Fold lines are fairer than guessing slices by eye, and this is the first part of a fair game.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 36a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+      ],
+      [
+       "fold",
+       "M70 36L97.7 47.4M70 36L81.6 63.7M70 36L58.6 63.7M70 36L42.3 47.6M70 36L42.3 24.6M70 36L58.4 8.3M70 36L81.4 8.3M70 36L97.7 24.4"
+      ],
+      [
+       "paper",
+       "M130 12h28v48h-28Z"
+      ],
+      [
+       "fold",
+       "M144 12L144 60"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       78,
+       "fold in half three times"
+      ],
+      [
+       144,
+       72,
+       "fold lines"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Give each slice a kind of question. Write one word and draw a tiny picture in each slice: Animals, Plants, People, India, Numbers, Sky, Food, and Your Pick. Use any words your family likes. If you have a favourite, such as cricket, kolam or rivers, give it a slice. Every slice is the same size, so every kind of question comes up as often as every other.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M68 36a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+      ],
+      [
+       "fold",
+       "M100 36L129.6 48.2M100 36L112.3 65.5M100 36L87.8 65.6M100 36L70.5 48.3M100 36L70.4 23.8M100 36L87.7 6.5M100 36L112.2 6.4M100 36L129.5 23.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       34,
+       "wheel"
+      ],
+      [
+       40,
+       18,
+       "animals"
+      ],
+      [
+       40,
+       60,
+       "plants"
+      ],
+      [
+       160,
+       18,
+       "India"
+      ],
+      [
+       160,
+       60,
+       "numbers"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the question cards. For each slice, write one question on a small card. On the back write the answer, and under it write 'I checked it in:' and the name of a book, a person, or a place you looked. If you cannot say where you checked, look it up before the card goes in the pile. Put the cards in eight piles, one pile for each slice.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Animals: how many legs does a spider have?",
+      "back: 8. I checked it in: our library book on spiders",
+      "Numbers: what is 6 and 7 together?",
+      "back: 13. I checked it in: counting on beads"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make the spinner. Put the wheel on a thick book so that the clip can turn freely. Lay the paper clip flat on the middle of the wheel. Stand the pencil point upright inside the loop of the clip, right at the centre, and hold it there with one hand: the pencil is the pin that the clip turns round. Flick the clip with a finger. It spins round the pencil point and stops on one slice. The slice it points to is the kind of question to ask. If the clip touches the edge of two slices, spin again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 38a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+      ],
+      [
+       "fold",
+       "M70 38L97.7 49.4M70 38L81.6 65.7M70 38L58.6 65.7M70 38L42.3 49.6M70 38L42.3 26.6M70 38L58.4 10.3M70 38L81.4 10.3M70 38L97.7 26.4"
+      ],
+      [
+       "thin",
+       "M70 38L98 26"
+      ],
+      [
+       "soft",
+       "M62 36h16v4h-16Z"
+      ],
+      [
+       "cut",
+       "M130 60L106 44M107.6 47.0L106 44L109.4 44.3"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       78,
+       "clip spins round the pencil"
+      ],
+      [
+       150,
+       66,
+       "flick here"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test whether the wheel is fair. Make a tally chart with eight rows, one for each slice. Spin 24 times, and make a mark in the right row each time. If the wheel is fair, each slice should come up about 3 times, but not always exactly 3. Look at your chart. Which slice came up most? Which least? Do not decide yet. Write down what you see, then spin 24 more and add to the tally.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Animals ||| |",
+      "Plants ||",
+      "People |||",
+      "India ||||",
+      "Numbers ||",
+      "Sky |||",
+      "Food ||",
+      "Your Pick |||",
+      "24 spins: about 3 in each row, not always exactly 3"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Play it. One person spins, and the next person asks the question from that pile. One point for a right answer. When the asker turns the card over, read out the line 'I checked it in' so everyone hears where the answer came from. Harder way: spin 40 times, count again, and say in one sentence whether you think the wheel is fair and why. If one slice came up far more often than any other, look for a reason: is the card bent, or does the clip always start in the same place?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 14h50v30h-50Z"
+      ],
+      [
+       "paper",
+       "M130 14h50v30h-50Z"
+      ],
+      [
+       "cut",
+       "M74 29L126 29M123.0 27.4L126 29L123.0 30.6"
+      ],
+      [
+       "thin",
+       "M20 56L70 56"
+      ],
+      [
+       "thin",
+       "M130 56L180 56"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       30,
+       "asks"
+      ],
+      [
+       155,
+       30,
+       "answers"
+      ],
+      [
+       100,
+       22,
+       "question"
+      ],
+      [
+       100,
+       70,
+       "then swap"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why equal slices make a fair wheel, and why 24 spins are never exactly even",
+    "text": "A wheel is fair when every slice has the same chance. Eight equal slices means each slice has a 1 in 8 chance on every spin. That is the same chance every time: the clip does not remember which slice it stopped on last time. After a few spins you will see a mix, and some slices may come up three times while others never do. That is what chance looks like. If you spin many more times, each slice's share usually comes closer to one eighth, though it is still not exact. A few spins cannot tell you the wheel is unfair, and many spins can. This is why people who test things repeat the test and count, and do not trust a single go. If one slice keeps winning over many spins, then something is making the wheel unfair, and you can look for the cause: a bent card, a clip that starts in the same place, a floor that tilts.",
+    "unit": "sci.order-chaos.chance"
+   },
+   {
+    "kind": "maths",
+    "t": "Counting up a fair number of spins",
+    "text": "If a wheel has eight equal slices and you spin it 24 times, you expect each slice about 24 divided by 8 times, which is 3. Expect is the word for 'about', not 'always'. You can work out the number to expect for any wheel: spins divided by slices.",
+    "unit": "math.data.sorting-and-tallies",
+    "worked": [
+     {
+      "t": "Rani spins 24 times on an 8-slice wheel",
+      "eq": "24 spins"
+     },
+     {
+      "t": "Share them out equally between 8 slices",
+      "eq": "24 ÷ 8 = 3"
+     },
+     {
+      "t": "So she expects about",
+      "eq": "3 for each slice"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A wheel has 4 equal slices and you spin it 20 times. About how many times do you expect each slice?",
+      "a": "About 5 times.",
+      "hint": "20 ÷ 4."
+     },
+     {
+      "q": "Arun spins an 8-slice wheel 40 times. About how many for each slice? Is it a surprise if one slice gets 7?",
+      "a": "About 5 each. 7 is not a big surprise, because chance gives a mix. If a slice gets 20, look for a reason.",
+      "hint": "40 ÷ 8."
+     }
+    ]
+   },
+   {
+    "kind": "science",
+    "t": "Why the answer on the back helps you remember",
+    "text": "When you read a question, try to answer it before you turn the card over. Scientists who study memory find that trying to bring something back from your mind helps you keep it better than just reading it again. Coming back to a card a few days later helps more than reading it ten times in a row. This is why the cards go back in the pile and come round again. The 'I checked it in' line is a different job: it tells everyone where to look if they doubt the answer, and it keeps you honest about what you know and what you were told.",
+    "unit": "sci.mind.thinking-and-memory"
+   }
+  ],
+  "try_next": "Make a wheel with six slices, using a ruler and a protractor, or a wheel with unequal slices on purpose, one slice twice as big as the others. Before you spin, guess how often the big slice will win. Spin 40 times and see. Is it a fair wheel for choosing who goes first? Why or why not?",
+  "after": "You have made a wheel, checked whether it is fair, and used counting to say so. Here is a question to think about. In a game, is it fair if the bigger slice wins more often, when everybody knows the slice is bigger? What makes a game fair: the wheel, the rules, or both?",
+  "topics": [
+   "math.probability",
+   "sci.order-chaos",
+   "math.data"
+  ],
+  "words": [
+   "chance",
+   "likely",
+   "coins",
+   "tallies",
+   "sorting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the wheel",
+    "text": "Cut the circle, fold it into eight slices, and write a kind of question on each slice."
+   },
+   {
+    "day": 2,
+    "t": "Write the cards and test",
+    "text": "Write one card for each slice with the answer and 'I checked it in' on the back. Spin 24 times and tally."
+   },
+   {
+    "day": 3,
+    "t": "Play and judge",
+    "text": "Play a round with your family, then spin 24 more times and say whether your wheel is fair.",
+    "wait": "Nothing needs waiting, but the card flattens best if you leave it under a book overnight before you spin."
+   }
+  ]
+ },
+ {
+  "id": "riddletrail",
+  "name": "A riddle trail round the house",
+  "level": 2,
+  "idea": "A clue that is fair has one clear answer, and the person who reads it can find the answer by thinking. Writing clues, in rhyme or in two languages, teaches you to say exactly what you mean.",
+  "need": "six pieces of paper or old cards, a pen, a pencil, a notebook, sticky tape or a clip, a small treat or a good book to be the treasure, a grown-up who will walk the trail first, a second person to test the clues",
+  "about": "You will plan a trail of six hiding places inside your home, write a clue for each that leads to the next, and let your family follow it to the treasure. It takes about an hour to write and the trail takes about 15 minutes to run. The easy way is to write each clue as a short riddle in your home language. The harder way is to write each clue as a rhyme, or to write every clue twice, once in each of two languages you know, so that someone who speaks only one of them can still find the way. Stay on the floors and rooms a grown-up has said you can use, and keep clear of the kitchen stove, medicine, tools and the stairs.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 10h80v50h-80Z"
+    ],
+    [
+     "fold",
+     "M100 10L100 60"
+    ],
+    [
+     "fold",
+     "M60 35L140 35"
+    ],
+    [
+     "fill",
+     "M73 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "fill",
+     "M123 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "fill",
+     "M73 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "fill",
+     "M123 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "cut",
+     "M78 24L120 24M117.0 22.4L120 24L117.0 25.6"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "a trail from clue to clue"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw a plan of the home. Draw the rooms you may use as boxes, like a map seen from above. Mark six places where a clue can be tucked: under a cushion, behind a door, in a shoe, by a plant pot, on a bookshelf, at the water pot. Number them 1 to 6 in the order a person will walk. Keep the walk short and the places safe. Never use a place with sharp things, medicine, the stove or the stairs.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 8h70v48h-70Z"
+      ],
+      [
+       "paper",
+       "M90 8h70v48h-70Z"
+      ],
+      [
+       "fill",
+       "M32 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M68 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M108 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M138 44a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M36 24L68 38M65.9 35.3L68 38L64.6 38.3"
+      ],
+      [
+       "cut",
+       "M72 38L108 24M104.6 23.6L108 24L105.8 26.6"
+      ],
+      [
+       "cut",
+       "M112 24L138 42M136.5 39.0L138 42L134.6 41.6"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       16,
+       "1"
+      ],
+      [
+       70,
+       52,
+       "2"
+      ],
+      [
+       110,
+       16,
+       "3"
+      ],
+      [
+       140,
+       56,
+       "4"
+      ],
+      [
+       100,
+       76,
+       "the order to walk"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the last clue first. Start from the treasure and work backwards. The last clue says where the treasure is. The clue before that leads to the last clue's place, and so on, back to clue 1. When you write backwards you always know where the next hiding place is, so no clue is lost or left pointing nowhere. Write the place on the back of each clue in small letters, for yourself.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 18h34v24h-34Z"
+      ],
+      [
+       "paper",
+       "M56 18h34v24h-34Z"
+      ],
+      [
+       "paper",
+       "M102 18h34v24h-34Z"
+      ],
+      [
+       "paper",
+       "M148 18h34v24h-34Z"
+      ],
+      [
+       "cut",
+       "M146 30L138 30M141.0 31.6L138 30L141.0 28.4"
+      ],
+      [
+       "cut",
+       "M100 30L92 30M95.0 31.6L92 30L95.0 28.4"
+      ],
+      [
+       "cut",
+       "M54 30L46 30M49.0 31.6L46 30L49.0 28.4"
+      ]
+     ],
+     "text": [
+      [
+       27,
+       32,
+       "1"
+      ],
+      [
+       73,
+       32,
+       "2"
+      ],
+      [
+       119,
+       32,
+       "3"
+      ],
+      [
+       165,
+       32,
+       "treasure"
+      ],
+      [
+       100,
+       70,
+       "write from the end, back to the start"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make each clue have one answer. A good clue is a riddle that fits one place and no other place. 'It is in the dark and has a lid' fits many places. 'It keeps my school shoes and has two laces' is better. Read each clue and ask: can the finder think of two places that fit? If yes, add a detail. Say what the thing is for or what it holds, not just where it is.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "too loose: it is in the dark and has a lid",
+      "better: it keeps the rice and has a scoop beside it",
+      "best: add one more fact so only one place fits"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write the clues in rhyme, or in two languages. Easy way: write each clue as a short riddle in the words your family speaks. Harder way: make the two lines of the clue rhyme, or write it twice, line one in one language, line two in the other. A rhyme can be as plain as 'Where we sit to eat our meal / look beneath, there is a seal.' If you know two languages, say so on the clue, and ask a family member who speaks the other one to check your spelling.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h140v52h-140Z"
+      ],
+      [
+       "thin",
+       "M40 26L160 26"
+      ],
+      [
+       "thin",
+       "M40 40L160 40"
+      ],
+      [
+       "fold",
+       "M100 12L100 60"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       24,
+       "language 1"
+      ],
+      [
+       135,
+       24,
+       "language 2"
+      ],
+      [
+       100,
+       76,
+       "the same clue twice"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the clues before the day. Give clue 1 to someone who did not help you write it, and walk behind them without helping. Where do they hesitate? A pause means a clue is hard, or points at two places. Mend that clue. A trail only works if each clue is fair, and the best test is somebody else reading it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M25 26a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M30 31L30 48"
+      ],
+      [
+       "thin",
+       "M30 40L20 48"
+      ],
+      [
+       "thin",
+       "M30 40L40 48"
+      ],
+      [
+       "paper",
+       "M60 10h26v18h-26Z"
+      ],
+      [
+       "cut",
+       "M48 30L58 22M54.7 22.6L58 22L56.7 25.1"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "watch where they stop and think"
+      ],
+      [
+       73,
+       40,
+       "clue"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Run the trail. Hide the clues. Give clue 1 to your family and let them find the treasure. Walk behind but say nothing. Afterwards ask: which clue was your favourite, and which was too hard? Write a note on the back of that clue, so that you can mend it. Share the treasure, for the best trail ends with everyone getting a bit.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 20h30v22h-30Z"
+      ],
+      [
+       "paper",
+       "M70 20h30v22h-30Z"
+      ],
+      [
+       "paper",
+       "M120 20h30v22h-30Z"
+      ],
+      [
+       "fill",
+       "M165 32a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M52 31L68 31M65.0 29.4L68 31L65.0 32.6"
+      ],
+      [
+       "cut",
+       "M102 31L118 31M115.0 29.4L118 31L115.0 32.6"
+      ],
+      [
+       "cut",
+       "M152 31L163 31M160.0 29.4L163 31L160.0 32.6"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       34,
+       "1"
+      ],
+      [
+       85,
+       34,
+       "2"
+      ],
+      [
+       135,
+       34,
+       "3"
+      ],
+      [
+       170,
+       22,
+       "treasure"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a clue tied to a place is easy to remember",
+    "text": "Memory works by joining things. A new fact that you join to something you already know, such as the shelf by your bed, is easier to keep than a fact on its own. People in many places have used well-known places to remember things in order, walking through a house in their mind and putting one thing in each room. Your trail does the same thing out loud and on your feet: clue 3 is joined to the place where clue 2 sent you.",
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "maths",
+    "t": "A fair trail for two teams",
+    "text": "If two teams race on two trails, the trails must be fair. Count the stops on each trail, and count the steps between stops. If one trail has six stops and the other has three, the race is not fair. Make the two trails the same in the things you can count.",
+    "unit": "math.position.position-words",
+    "worked": [
+     {
+      "t": "Trail A has 6 clues and Trail B has 6 clues",
+      "eq": "6 and 6"
+     },
+     {
+      "t": "Trail A walks 40 steps, Trail B walks 55 steps",
+      "eq": "55 − 40 = 15"
+     },
+     {
+      "t": "Trail B is longer by",
+      "eq": "15 steps"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Trail A has 5 clues and Trail B has 8. How many more clues does Trail B have?",
+      "a": "3 more.",
+      "hint": "8 − 5."
+     },
+     {
+      "q": "How could you make Trail B fair, without cutting any clue?",
+      "a": "Add 3 clues to Trail A, or give Team B 3 clues already solved.",
+      "hint": "Make the counts the same."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Tulsi Gowda of Honnalli, Karnataka",
+    "t": "A woman who carried a forest in her mind",
+    "text": "Tulsi Gowda was born, by most accounts, in 1937 or 1938 in Honnalli village in Uttara Kannada, in a Halakki family. She never went to school and did not learn to read. She worked for about 35 years as a daily-wage worker in a Karnataka Forest Department nursery, and then in a permanent post for 15 years. She helped plant and tend young trees, and people say she planted about 100,000 trees. She knew the trees so well that she could pick out the mother tree of nearly any kind. Many people called her the 'Encyclopedia of the Forest', though she wrote nothing down. She was given the Padma Shri in 2020. A trail of clues is a small version of what she did: she held facts about places in her head and could lead a person from one to the next.",
+    "credit": "A woman whose knowledge of trees was kept in her memory, not in books, and who was honoured late."
+   },
+   {
+    "kind": "history",
+    "t": "Riddles that travelled by mouth",
+    "when": "1253 to 1325",
+    "text": "Amir Khusrau lived from 1253 to 1325. He wrote mostly in Persian, and also in Hindavi and Punjabi. Many playful riddles are said to be his, and they are among the best-loved forms of Hindavi poetry still told today. They were passed on by mouth for about seven centuries. Many Hindustani verses are attributed to him, and there is no proof that they were written down before the 1700s, so we cannot say for sure which riddles are his own. In other parts of India people share riddles too, in Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi and many more languages. Ask an elder in your family for a riddle in your home language, and write it down with their name beside it."
+   }
+  ],
+  "try_next": "Make a trail outdoors in a safe garden, school ground or terrace, with clues that use things you can see: a tree, a gate, a water tap. Or write a trail with clues that are maths questions where each answer is a number of steps to the next place. Does a trail with numbers need more checking than a trail with rhymes?",
+  "after": "You have written clues that lead one person to one place. Here is a question to think about. If two people read the same clue and one finds the treasure and the other does not, is the clue unfair or is the finder not looking? How would you decide?",
+  "topics": [
+   "sci.mind",
+   "sci.how-we-know",
+   "math.position"
+  ],
+  "words": [
+   "memory",
+   "position",
+   "questions",
+   "wondering"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Plan and write",
+    "text": "Draw the plan of your home, choose six safe places, and write the clues from the last to the first."
+   },
+   {
+    "day": 2,
+    "t": "Mend the clues",
+    "text": "Give each clue to someone who did not write it. Mend any clue that points to two places. Write rhyme or two-language versions."
+   },
+   {
+    "day": 3,
+    "t": "Run the trail",
+    "text": "Hide the clues and let your family find the treasure. Ask which clue was best and which was hardest.",
+    "wait": "If a clue is stuck on a wall, tape holds best if you press it down and leave it for ten minutes."
+   }
+  ]
+ },
+ {
+  "id": "proofcards",
+  "name": "True or false, then prove it",
+  "level": 3,
+  "idea": "Saying 'true' or 'false' is easy. Proving it is the real work. A deck of claim cards with a 'prove it' line teaches you to check where a fact came from and whether two places agree.",
+  "need": "twelve blank cards or squares of card about 8 cm by 6 cm, a pen, a pencil, a notebook, three or four books or websites a grown-up trusts (a school book, an encyclopaedia, a library book, a museum or government website), a coin, a family member to play with",
+  "about": "You will write twelve claims, some true and some false, on cards. On the back of each you will write the proof: the answer, and two places you checked it. Then you will play: a player says true or false, and must then prove it. It takes about 90 minutes to write and the game takes 20 minutes. The easy way is to write six cards and check each in one book. The harder way is to write twelve, check each in two different places, and mark with a star any card where the two places do not agree. You will find that some famous 'facts' are not true, and that is the best part of the game.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 12h50v34h-50Z"
+    ],
+    [
+     "paper",
+     "M120 12h50v34h-50Z"
+    ],
+    [
+     "fold",
+     "M36 24L74 24"
+    ],
+    [
+     "fold",
+     "M36 34L64 34"
+    ],
+    [
+     "fold",
+     "M126 24L164 24"
+    ],
+    [
+     "fold",
+     "M126 34L154 34"
+    ],
+    [
+     "cut",
+     "M86 29L114 29M111.0 27.4L114 29L111.0 30.6"
+    ]
+   ],
+   "text": [
+    [
+     55,
+     60,
+     "true?"
+    ],
+    [
+     145,
+     60,
+     "prove it"
+    ],
+    [
+     100,
+     76,
+     "claim card and proof card"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose twelve claims to test. Write down things you have heard: 'Lightning never strikes the same place twice.' 'Bananas grow on trees.' 'Goldfish have a three-second memory.' 'The Great Wall of China can be seen from space.' You may keep the ones you are sure about and the ones you are not. Do not pick any that make fun of a group of people, and do not pick anything that could not be checked.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Lightning never strikes the same place twice",
+      "Bananas grow on trees",
+      "Goldfish forget everything in three seconds",
+      "The Great Wall can be seen from space",
+      "A group of crows is a murder"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write the front of each card. Write the claim on the front in one clear line. One claim, one idea. A card that says 'Elephants are big and live in India' hides two claims, and if one is true and one false you cannot say true or false. Split it into two cards. Read each claim aloud to a family member and ask: could it be both true and false? If yes, rewrite.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 10h80v50h-80Z"
+      ],
+      [
+       "thin",
+       "M70 28L130 28"
+      ],
+      [
+       "thin",
+       "M70 40L120 40"
+      ],
+      [
+       "fill",
+       "M98 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "one claim on the front"
+      ],
+      [
+       150,
+       30,
+       "true or false?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check each claim in two places. Now turn into a detective. Look up each claim in one book or trusted website, then in a different one. Write on the back: 'True' or 'False', then the right fact, then the two places you checked, with the page or the address. A claim that was true or false in one place but different in the other gets a star. Do not decide between them alone. Ask a grown-up to help you, or a person who knows the subject, such as a teacher, a gardener or a doctor.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 12h50v40h-50Z"
+      ],
+      [
+       "paper",
+       "M130 12h50v40h-50Z"
+      ],
+      [
+       "paper",
+       "M75 34h50v30h-50Z"
+      ],
+      [
+       "cut",
+       "M72 28L100 38M97.7 35.5L100 38L96.6 38.5"
+      ],
+      [
+       "cut",
+       "M128 28L100 38M103.4 38.5L100 38L102.3 35.5"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       34,
+       "book 1"
+      ],
+      [
+       155,
+       34,
+       "book 2"
+      ],
+      [
+       100,
+       54,
+       "card"
+      ],
+      [
+       100,
+       76,
+       "two places, then write it down"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the proof line. On the back of the card, under the answer, write 'Prove it:' and one sentence in your own words that says why. For 'Bananas grow on trees', the proof is that the banana plant is a big herb with a soft stem made of leaf bases, not a woody trunk, and a grown-up gardener or a book on plants will say the same. Check your own proof in a second place before it goes on the card. If you are not sure of the proof, mark the card with a question mark.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Front: Bananas grow on trees",
+      "Back: false. The banana plant is a giant herb, with no woody trunk.",
+      "Prove it: checked in a plant book and with a gardener",
+      "star * if the two places disagree"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Play. Shuffle the cards. One player reads a front card. The other says 'true' or 'false', and must then say how they would prove it. If they are right and can name a place to check, they get 2 points. If they are right but cannot say where to check, 1 point. If wrong, none, but they read the proof out and keep the card. Taking a point for a lucky guess is not fair: toss a coin to see how often a true or false guess is right, and you will see it is about half the time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 14h50v34h-50Z"
+      ],
+      [
+       "paper",
+       "M130 14h50v34h-50Z"
+      ],
+      [
+       "cut",
+       "M74 31L126 31M123.0 29.4L126 31L123.0 32.6"
+      ],
+      [
+       "fill",
+       "M94 62a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       52,
+       "claim"
+      ],
+      [
+       155,
+       52,
+       "true or false?"
+      ],
+      [
+       100,
+       76,
+       "then: prove it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the hard ones. Sort the cards into three piles: true and easy to prove, false and easy to prove, and the starred ones where the two places disagree. Look at the starred pile. For each, write one line to say what you would need to be sure: a second book, an expert, a measure, an experiment. A starred card is a real finding: it shows that even careful sources can disagree, and that checking is never finished.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 16h50v34h-50Z"
+      ],
+      [
+       "paper",
+       "M76 16h50v34h-50Z"
+      ],
+      [
+       "paper",
+       "M138 16h50v34h-50Z"
+      ],
+      [
+       "fill",
+       "M161 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       64,
+       "true"
+      ],
+      [
+       101,
+       64,
+       "false"
+      ],
+      [
+       163,
+       64,
+       "star: sources disagree"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How scientists tell a fact from a claim",
+    "text": "A claim becomes a fact people can rely on when the way it was found can be repeated and checked by other people, not because someone important said so. When you check two sources, you are doing a small version of this. Ask: who said it, how did they find out, and does someone else who looked get the same answer? Scientists also ask what the evidence cannot show. If two good sources disagree, the honest answer is 'we do not yet agree', and the next step is a better test or more careful measuring, not a vote. This is the habit of checking, and it belongs to everyone, not only to scientists.",
+    "unit": "sci.how-we-know.questioning-evidence"
+   },
+   {
+    "kind": "maths",
+    "t": "Why 'true or false' cards need a proof line",
+    "text": "If you guess on a true-or-false card, there are two answers and one is right, so a blind guess is right about half the time. Toss a coin ten times: it will land heads about five times. That is why a score for 'true or false' alone tells you almost nothing. A player who guesses ten cards will, on average, get about five right. The 'prove it' line is what makes the score mean something, because you cannot get a proof right by luck.",
+    "unit": "math.probability.likely-and-unlikely",
+    "worked": [
+     {
+      "t": "Ten cards, each true or false, guessed with no idea",
+      "eq": "10 cards"
+     },
+     {
+      "t": "Half are right on average",
+      "eq": "10 ÷ 2 = 5"
+     },
+     {
+      "t": "A player who gets 5 right",
+      "eq": "may have only guessed"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Twenty true-or-false cards. How many would you expect a blind guesser to get right?",
+      "a": "About 10.",
+      "hint": "Half of 20."
+     },
+     {
+      "q": "Fatima gets 18 of 20 right. Why is this more likely to be knowing than guessing?",
+      "a": "A guesser gets about 10 and almost never gets 18, so she probably knows a lot. The 'prove it' line would show it.",
+      "hint": "Compare 18 with 10."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Where the word 'quiz' came from: nobody is sure",
+    "text": "The word quiz was in use by about 1780, and nobody knows for certain where it came from. First it meant an odd person or a joke, and only from the middle of the 1800s a test of questions. There is a famous story that a theatre owner in Dublin in 1791, Richard Daly, bet that he could bring a new word into the language in a day by having children chalk 'quiz' on walls. The story is told everywhere and there is no good evidence for it, and the word was already around before 1791. This is a good example for your cards: a story can be told for 200 years and still be unchecked."
+   },
+   {
+    "kind": "people",
+    "who": "Kamala Sohonie (1911 to 1998)",
+    "t": "She asked for a place and did not take no for an answer",
+    "text": "Kamala Sohonie was born in Indore on 18 June 1911 and died in New Delhi on 28 June 1998. She studied at Bombay University and then applied to the Indian Institute of Science in Bangalore. The director, C. V. Raman, turned her down at first, saying women were not considered able to do research. She sat in protest outside his office, and he agreed to take her on, with conditions. She went on to Cambridge, worked on plant tissues, and in 1939 became the first Indian woman to earn a PhD in a scientific subject. Later she studied neera, the sap of palm trees, and found that the sap held vitamins and iron, and she received an award for it. A claim that women could not do research was tested by her work, and shown false.",
+    "credit": "A woman whose place in science had to be won against a refusal."
+   }
+  ],
+  "try_next": "Make a deck about your own home: ten claims about your family, such as 'Our house has 40 steps from the gate to the kitchen.' Check each by counting or asking, and write the proof. Which was hardest to check, and why?",
+  "after": "You can now say true or false, and prove it with two places. Here is a question to think about. If two good books disagree, who decides which is right? What would you do if no book could settle it?",
+  "topics": [
+   "sci.how-we-know",
+   "math.probability",
+   "sci.order-chaos"
+  ],
+  "words": [
+   "evidence",
+   "questions",
+   "chance",
+   "likely"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Choose and write",
+    "text": "Choose twelve claims, write each on a card, and read each aloud to see whether it holds two ideas."
+   },
+   {
+    "day": 2,
+    "t": "Check and prove",
+    "text": "Look up each claim in two places and write the proof line. Mark with a star any where the two places disagree."
+   },
+   {
+    "day": 3,
+    "t": "Play and sort",
+    "text": "Play with your family. Then sort the cards into true, false and starred, and say what each starred card needs.",
+    "wait": "If you can, ask a grown-up to help you find one person who knows the subject, and ask them a starred card."
+   }
+  ]
+ },
+ {
+  "id": "quiznight",
+  "name": "A family quiz night that you write and host",
+  "level": 3,
+  "idea": "A good quiz is made of fair questions: each has one clear answer, and the quizmaster can say where the answer was checked. Writing the quiz teaches you more than answering one.",
+  "need": "twenty cards or squares of paper, a pen, a pencil, a ruler, a notebook, four or five books or trusted websites to check in, a bell or a spoon and cup, a family to play (two teams of two is plenty), a table, sweets or fruit to share at the end",
+  "about": "You will write a quiz of twenty questions in four rounds, check every answer in two places, make a score sheet that treats every team fairly, and host the quiz night for your family. It takes two evenings to write and one hour to run. The easy way is to write ten questions in two rounds, one place checked for each. The harder way is to write twenty in four rounds, two places for each answer, a fair score table, a tie-break, and a short note for each answer saying where you checked it. A grown-up helps with any website, and helps you stay with sources you can trust.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 10h60v44h-60Z"
+    ],
+    [
+     "paper",
+     "M110 10h60v44h-60Z"
+    ],
+    [
+     "fold",
+     "M38 24L82 24"
+    ],
+    [
+     "fold",
+     "M38 34L72 34"
+    ],
+    [
+     "fold",
+     "M118 24L162 24"
+    ],
+    [
+     "fold",
+     "M118 34L152 34"
+    ],
+    [
+     "fill",
+     "M95 60a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "cut",
+     "M92 32L108 32M105.0 30.4L108 32L105.0 33.6"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     66,
+     "team 1"
+    ],
+    [
+     140,
+     66,
+     "team 2"
+    ],
+    [
+     100,
+     78,
+     "a family quiz night"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose four rounds. A round is a set of five questions on one topic. Pick topics your family knows a little about and might learn from: 'Our city', 'Plants and animals', 'Numbers', 'Songs and stories'. Make one round about something you cared about this week. Write the four names at the top of a page, and the date of the quiz night. Tell your family the topics beforehand, so that nobody gets a surprise and all can look things up if they like.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Round 1: Our city",
+      "Round 2: Plants and animals",
+      "Round 3: Numbers",
+      "Round 4: Songs and stories"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write each question to the same rules. Rule one: one clear answer, not two. Rule two: say what you mean in plain words. Rule three: no tricks. A question like 'How many months have 28 days?' with the answer 'all of them' is a trick, and tricks teach nothing: the player who is caught feels silly and the one who laughs has learned nothing. Write 'Which is the shortest month?' instead. Rule four: ask about the thing, not about whether the player is clever. Write each question on one card, and the answer on the back in small letters.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "good: Which month has the fewest days?",
+      "back: February. I checked it in: a calendar and the school book",
+      "not good: How many months have 28 days?",
+      "a trick is not a fair question"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check every answer in two places. Look up the answer in one book or website, then in a second, different one. Write both places on the back of the card, with the page. If the two disagree, do not use the question, or change the question so that it has one answer: for example, 'How tall is the tallest tree?' has no one answer, but 'Which tree is called the tallest in the book we looked in?' does. Keep a list of the questions you threw out and why. That list shows you what makes a bad question.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 14h50v36h-50Z"
+      ],
+      [
+       "paper",
+       "M136 14h50v36h-50Z"
+      ],
+      [
+       "paper",
+       "M75 32h50v34h-50Z"
+      ],
+      [
+       "cut",
+       "M66 30L100 42M97.7 39.5L100 42L96.6 42.5"
+      ],
+      [
+       "cut",
+       "M134 30L100 42M103.4 42.5L100 42L102.3 39.5"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       34,
+       "place 1"
+      ],
+      [
+       161,
+       34,
+       "place 2"
+      ],
+      [
+       100,
+       52,
+       "answer"
+      ],
+      [
+       100,
+       76,
+       "two places agree: keep it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a fair score sheet. Give each question 1 point. Make every round five questions, so that every team has the same chance. Do not give two points for a harder question unless every team has the same number of hard questions. Leave a column for 'where did I check this?' so the quizmaster can read it out when a team argues. Write a tie-break question that has a number for an answer, such as 'How many steps from our door to the gate?', and the team that is closest wins. Count the steps before the night.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Team A: 4  3  5  4 = 16",
+      "Team B: 5  4  3  3 = 15",
+      "tie-break: closest number wins",
+      "every round has the same number of questions"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Host the quiz. Sit teams on one side of the table, and you at the other side. Read each question twice, slowly. Give a short time to answer, ring the bell, then read the answer and say where you checked it. If a team thinks the answer is wrong, listen kindly. If they are right, say so, change the card, and give the point. The best quizmasters say 'I was wrong' straight away. Give every team a round of applause, whatever the score.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M94 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M100 28L100 52"
+      ],
+      [
+       "paper",
+       "M40 52h50v20h-50Z"
+      ],
+      [
+       "paper",
+       "M110 52h50v20h-50Z"
+      ],
+      [
+       "cut",
+       "M92 34L70 52M73.3 51.4L70 52L71.3 48.8"
+      ],
+      [
+       "cut",
+       "M108 34L130 52M128.7 48.8L130 52L126.7 51.4"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       66,
+       "team 1"
+      ],
+      [
+       135,
+       66,
+       "team 2"
+      ],
+      [
+       100,
+       12,
+       "you: the quizmaster"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look back. After the quiz, ask: which question was the best, which was the worst, and which did nobody get? Write a line on each. What would you change? Did anyone find a mistake in your answer? Keep the cards for next time. Write one new round for next month, using what you learned.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "best question:  ___",
+      "worst question:  ___",
+      "nobody got:  ___",
+      "next time I will:  ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why testing yourself works better than reading again",
+    "text": "When you answer a question from memory, you are doing something different from reading the answer again: you are pulling a memory back out, and that makes it stronger. Researchers call it retrieval practice. Another finding, first described by the German scientist Hermann Ebbinghaus in the 1880s, is that we forget quickly at first, then more slowly, and that coming back to something after a day, a week, then a month helps it stay. This is why a quiz is a good way to learn, and why a quiz that comes round again is better than a quiz you take once. Nobody knows exactly how a memory is kept in the brain, and scientists still argue about the details. What we can say is that trying to answer, and coming back later, helps.",
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "maths",
+    "t": "A fair score table, and why a guess scores so little",
+    "text": "If a question has four choices and you know nothing, one choice in four is right, so you get it right 1 time in 4 by guessing. In a quiz of 12 four-choice questions, a team that guesses every answer will get about 12 ÷ 4 = 3 right. So a score of 3 out of 12 shows no knowledge at all. A score of 9 out of 12 does. When you design a scoring table, think about what a lucky guess can score. If guessing scores a lot, change the questions so that guessing does not pay, for example by asking for the answer and not giving choices.",
+    "unit": "math.probability.likely-and-unlikely",
+    "worked": [
+     {
+      "t": "12 questions, 4 choices each, a team guesses all",
+      "eq": "12 questions"
+     },
+     {
+      "t": "Each guess is right 1 time in 4",
+      "eq": "12 ÷ 4 = 3"
+     },
+     {
+      "t": "So a pure guesser scores about",
+      "eq": "3 out of 12"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A quiz has 20 questions with 4 choices each. About how many right would a guesser get?",
+      "a": "About 5 right.",
+      "hint": "20 ÷ 4."
+     },
+     {
+      "q": "Why is a 'trick question' not a fair way to give a score?",
+      "a": "The score then measures who got caught by the trick, not who knew the subject, so teams that know the same amount get different scores.",
+      "hint": "Ask what the point is meant to show."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Quizzing on Indian television",
+    "when": "1985 to today",
+    "text": "Siddhartha Basu was born in Kolkata in 1954. He hosted and produced Quiz Time on Doordarshan, whose first season was in 1985. He later hosted Mastermind India and a version of University Challenge for India on BBC World, and produced Kaun Banega Crorepati, the Indian version of Who Wants to Be a Millionaire, which began in 2000. The Cadbury Bournvita Quiz Contest began in 1972 as a contest held in cities, and later came on radio and then, from 1992, on Zee TV, with teams of school students. Quizzes in India have been held in cities and schools, on radio and on television. The point of quizzing is that anyone who reads, listens and checks can win, and not only the ones people call smart."
+   }
+  ],
+  "try_next": "Write a quiz for another family, such as your grandparents' friends or a neighbour's family, with questions they will enjoy, and check their answers with them. Or write a quiz where every question is about something you measured yourself. How is a question from measuring different from a question from a book?",
+  "after": "You have written, checked and run a quiz. Here is a question to think about. Is a quiz that nobody can win the 'smart' people's game, or a game that anyone can win by learning? What would make your quiz easier for a younger cousin to join in without making it unfair?",
+  "topics": [
+   "sci.mind",
+   "math.probability",
+   "sci.how-we-know",
+   "math.data"
+  ],
+  "words": [
+   "memory",
+   "chance",
+   "likely",
+   "evidence",
+   "questions",
+   "tallies"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Write the questions",
+    "text": "Choose four rounds and write five questions in each. Keep each to one clear answer, with no tricks."
+   },
+   {
+    "day": 2,
+    "t": "Check and score",
+    "text": "Check each answer in two places, write them on the back, and make the score sheet and a tie-break."
+   },
+   {
+    "day": 3,
+    "t": "Host the night",
+    "text": "Run the quiz for your family, read each answer with where you checked it, and write what you would change.",
+    "wait": "Tell your family the topics a few days before the quiz night, so that they can read up if they like."
+   }
+  ]
+ },
+ {
+  "id": "whoamideck",
+  "name": "Who am I? A deck of real people to guess",
+  "level": 4,
+  "idea": "A good guessing game gives clues from hard to easy, and every clue is true. Writing a 'Who am I?' card means finding facts about a real person, checking each one, and choosing the order that is fair.",
+  "need": "ten cards or squares of card about 10 cm by 7 cm, a pen, a pencil, a ruler, a notebook, a library book or trusted website about each person you choose, a grown-up to help with checking, a clock or phone with seconds, a family to play",
+  "about": "You will make a deck of 'Who am I?' cards about real people. Each card has five clues from hardest to easiest and a score that goes down as the clues are read. You check every clue in two places before it goes on a card. It takes two evenings to make and the game takes 20 minutes. The easy way is to make five cards using the starting list of people in this project. The harder way is to make ten cards, choose some of the people yourself from your own town, school or family, and check each clue in two places. Start with women, and with people whose work was overlooked.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 10h80v50h-80Z"
+    ],
+    [
+     "fold",
+     "M70 24L130 24"
+    ],
+    [
+     "fold",
+     "M70 34L130 34"
+    ],
+    [
+     "fold",
+     "M70 44L130 44"
+    ],
+    [
+     "fill",
+     "M97 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "who am I?"
+    ],
+    [
+     100,
+     52,
+     "5 clues"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the people. Here is a starting list, all checked, and you may add more. Anna Mani, who made weather instruments exact. E. K. Janaki Ammal, who studied plants and sugarcane. Asima Chatterjee, a chemist. Kamala Sohonie, a biochemist. Amrita Sher-Gil, a painter. Kadambini Ganguly, a doctor. Tulsi Gowda, who tended trees. Jadav Payeng, who grew a forest. Choose five for the easy way, ten for the harder way. Let women be most of the deck.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Anna Mani",
+      "E. K. Janaki Ammal",
+      "Asima Chatterjee",
+      "Kamala Sohonie",
+      "Amrita Sher-Gil",
+      "Kadambini Ganguly",
+      "Tulsi Gowda",
+      "Jadav Payeng"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find five true facts for each person. Read about each one in two places. Write the facts down in your notebook, each with its place. Use the checked facts in this project's 'behind' pages (Kamala Sohonie's are in 'True or false, then prove it'), then add some of your own. Choose facts about what the person did, not about how they looked. Write only what both places say. If the two places disagree on a date or a place, leave that fact out or say 'about'.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 12h50v40h-50Z"
+      ],
+      [
+       "paper",
+       "M136 12h50v40h-50Z"
+      ],
+      [
+       "paper",
+       "M75 30h50v36h-50Z"
+      ],
+      [
+       "cut",
+       "M66 28L100 38M97.6 35.6L100 38L96.7 38.7"
+      ],
+      [
+       "cut",
+       "M134 28L100 38M103.3 38.7L100 38L102.4 35.6"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       34,
+       "place 1"
+      ],
+      [
+       161,
+       34,
+       "place 2"
+      ],
+      [
+       100,
+       52,
+       "fact"
+      ],
+      [
+       100,
+       76,
+       "both places agree: use it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put the clues in order. Number them 5 to 1. Clue 5 is the hardest: a true fact that gives away little. Clue 1 is the easiest, such as the name of a place or of a famous thing she did. Never put the person's name in a clue. A clue that fits thousands of people, like 'I was a scientist in India', is a poor clue in any place in the order, so make every clue true of this person and few others. Test with someone: read clue 5 alone. Could they guess? If yes, it is too easy to be clue 5.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "clue 5 (5 points): hard",
+      "clue 4 (4 points)",
+      "clue 3 (3 points)",
+      "clue 2 (2 points)",
+      "clue 1 (1 point): easiest"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write the card. On the front, write 'Who am I?' and the five clues, hidden by a flap or turned face down: you read them one at a time. On the back, write the name, the two places you checked, and one line about why this person matters. Hold the card so that nobody sees the name.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 8h50v56h-50Z"
+      ],
+      [
+       "paper",
+       "M110 8h50v56h-50Z"
+      ],
+      [
+       "fold",
+       "M46 22L84 22"
+      ],
+      [
+       "fold",
+       "M46 32L84 32"
+      ],
+      [
+       "fold",
+       "M46 42L84 42"
+      ],
+      [
+       "fill",
+       "M132 20a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M116 34L154 34"
+      ],
+      [
+       "thin",
+       "M116 44L154 44"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       74,
+       "front: clues"
+      ],
+      [
+       135,
+       74,
+       "back: name and sources"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play. One player is the reader. Read clue 5. If anyone guesses right, they score 5 points. If wrong, they are out for this card, and the reader goes to clue 4. A right guess on clue 4 scores 4, and so on down to 1 point on clue 1. If nobody guesses, the reader gives the name and tells the best fact. After each card, read out the back: where it was checked, and why the person matters. Each player takes a turn as reader.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M94 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M100 28L100 48"
+      ],
+      [
+       "paper",
+       "M30 50h30v18h-30Z"
+      ],
+      [
+       "paper",
+       "M80 50h30v18h-30Z"
+      ],
+      [
+       "paper",
+       "M130 50h30v18h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       12,
+       "reader"
+      ],
+      [
+       45,
+       64,
+       "5 points"
+      ],
+      [
+       95,
+       64,
+       "3 points"
+      ],
+      [
+       145,
+       64,
+       "1 point"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the deck fair. Look at your cards. How many are women, how many are men? Is anyone from only one part of India? Add a person from your own street, school or grandparents' village, with the checked facts. Write what you would say to a person who says, 'I do not know any of these people.' You might say: 'That is why we play, and why these people are worth knowing.'",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "women: ___",
+      "men: ___",
+      "from the South: ___",
+      "from other parts of India: ___",
+      "a person I know: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why every clue is checked in two places",
+    "text": "A fact in one book may be a mistake, a guess or a story that was copied. When two different places agree, and neither copied the other, the fact is more likely to be right. When they disagree, you have learned something: that the fact is not settled, and you can say 'about' or leave it out. Real researchers do the same thing, which is why a scientist's paper says where each fact came from. A card in your deck that says 'checked in two places' is doing what they do.",
+    "unit": "sci.how-we-know.questioning-evidence"
+   },
+   {
+    "kind": "maths",
+    "t": "Scoring that is fair: more points for guessing early",
+    "text": "If clue 5 gives 5 points and clue 1 gives 1 point, a player who guesses early earns more, and a player who waits for the easy clues earns less. This makes sense, because the early guess needs more knowledge. It also shows a danger: a player who guesses at random on clue 5 has a small chance of being right and nothing to lose, if wrong guesses cost nothing. To be fair, say that a wrong guess puts the player out for that card, as in the rules here.",
+    "unit": "math.probability.likely-and-unlikely",
+    "worked": [
+     {
+      "t": "Aisha guesses right on clue 3",
+      "eq": "3 points"
+     },
+     {
+      "t": "Joseph guesses right on clue 1",
+      "eq": "1 point"
+     },
+     {
+      "t": "Aisha has more by",
+      "eq": "3 − 1 = 2 points"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A card has 5 clues scoring 5, 4, 3, 2, 1. Someone guesses right on clue 2. How many points?",
+      "a": "2 points.",
+      "hint": "The score is the clue number."
+     },
+     {
+      "q": "Why does a wrong guess put the player out for that card?",
+      "a": "Otherwise a player could guess again and again until right, and the score for early clues would be unfair.",
+      "hint": "Think about guessing every clue."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Anna Mani (1918 to 2001)",
+    "t": "Weather instruments made exact",
+    "text": "Anna Mani was born on 23 August 1918 in Peermade in Travancore, now Kerala, and died on 16 August 2001. She studied physics at Presidency College, Chennai. She wrote a doctoral thesis at the University of Madras but was not awarded the degree, because she did not have a master's degree. She joined the Indian Meteorological Department in 1948 and led its instruments division, where her team set down the drawings for nearly 100 kinds of weather instrument. She set up stations across India for measuring sunlight, and is credited with the ozonesonde, an instrument for measuring the ozone layer. She retired as a deputy director general in 1976.",
+    "credit": "A woman whose doctorate was withheld, and whose instruments the country used."
+   },
+   {
+    "kind": "people",
+    "who": "E. K. Janaki Ammal (1897 to 1984)",
+    "t": "A botanist who studied chromosomes and sugarcane",
+    "text": "Janaki Ammal was born on 4 November 1897 in Thalassery, Kerala, and died on 7 February 1984 in Chennai. She earned a master's degree in botany at the University of Michigan in 1926 and a doctorate there in 1931. At the Sugarcane Breeding Station in Coimbatore she worked on a stronger sugarcane suited to Indian conditions. At the Royal Horticultural Society's garden at Wisley in England she studied how a chemical called colchicine changes the chromosomes of plants, including magnolias. She and C. D. Darlington wrote the Chromosome Atlas of Cultivated Plants, published in 1945. A magnolia is named after her. She was given the Padma Shri in 1977.",
+    "credit": "A woman botanist from Kerala whose work on plants is named in a magnolia, but is seldom told."
+   },
+   {
+    "kind": "people",
+    "who": "Asima Chatterjee (1917 to 2006)",
+    "t": "A chemist of plant medicines",
+    "text": "Asima Chatterjee was born in Kolkata on 23 September 1917 and died there on 22 November 2006. She worked in organic chemistry on medicines from plants, including the vinca plants, and on medicines for epilepsy and for malaria. In 1944 she became the first woman to receive a Doctorate of Science from an Indian university, at the University of Calcutta. She was Khaira Professor of Chemistry at Calcutta from 1962 to 1982, and was given the Padma Bhushan in 1975.",
+    "credit": "The first woman to be given a Doctorate of Science by an Indian university."
+   },
+   {
+    "kind": "people",
+    "who": "Amrita Sher-Gil (1913 to 1941)",
+    "t": "A painter who looked for India",
+    "text": "Amrita Sher-Gil was born on 30 January 1913 in Budapest and died in Lahore on 5 December 1941, aged 28. Her father was Umrao Singh Sher-Gil Majithia, a Punjabi Sikh scholar of Sanskrit and Persian, and her mother was Marie Antoinette Gottesman, a Hungarian opera singer. At sixteen she went to Paris, where she studied painting until 1934. She returned to India at the end of 1934. In 1937 she toured South India and was moved by the cave paintings at Ajanta; her South Indian trilogy of paintings includes Bride's Toilet and South Indian Villagers Going to Market.",
+    "credit": "A young woman whose short life changed how Indian painters saw their own country."
+   },
+   {
+    "kind": "people",
+    "who": "Kadambini Ganguly (1861 to 1923)",
+    "t": "A doctor who went first",
+    "text": "Kadambini Ganguly was born on 18 July 1861 and died on 3 October 1923. In 1882 she and Chandramukhi Basu passed the Bachelor of Arts examination at the University of Calcutta, and are named as the first women graduates there. In 1886 she received a degree in Western medicine, and she is called the first Indian woman to practise it as a doctor.",
+    "credit": "One of the first Indian women graduates, and a doctor at a time when few women were allowed to study."
+   },
+   {
+    "kind": "people",
+    "who": "Jadav Payeng",
+    "t": "A man who grew a forest on a sandbar",
+    "text": "Jadav Payeng belongs to the Mising community of Assam. In 1979 he began planting about 20 bamboo seedlings on a sandbar in the Brahmaputra River near Kokilamukh in Jorhat district. Over the years the planting grew into the Molai forest, about 550 hectares in size. He was given the Padma Shri in 2015. The sources do not agree on the year of his birth or on where he was born, so a card should not use either.",
+    "credit": "A man of the Mising community who grew a forest by planting, year after year."
+   },
+   {
+    "kind": "people",
+    "who": "Tulsi Gowda",
+    "t": "The tree woman of Honnalli",
+    "text": "Tulsi Gowda was born in 1937 or 1938 in Honnalli village in Uttara Kannada, in the Halakki community. She never went to school and did not learn to read. She worked about 35 years as a daily-wage worker in a Karnataka Forest Department nursery, and then 15 years in a permanent post. She planted and tended young trees, and could pick out the mother tree of nearly any kind. She was given the Padma Shri in 2020.",
+    "credit": "A woman who held a forest's knowledge in her memory and was honoured late."
+   }
+  ],
+  "try_next": "Make a deck about people near you: a teacher, a shopkeeper, a grandparent, a nurse in your town, each with five true clues that you got by asking them yourself. For each, ask permission first. What is different about clues you got from a person, and clues you got from a book?",
+  "after": "You have made a deck of real people and checked every clue. Here is a question to think about. Who is not in your deck? Which people might be missing because nobody wrote about them, and how could you find out about them?",
+  "topics": [
+   "sci.how-we-know",
+   "math.probability",
+   "sci.india"
+  ],
+  "words": [
+   "curious",
+   "evidence",
+   "discovery",
+   "questioning",
+   "heritage",
+   "chance"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Choose and read",
+    "text": "Choose five or ten people and read about each in two places. Write down the facts you find."
+   },
+   {
+    "day": 2,
+    "t": "Write the cards",
+    "text": "Choose five checked facts for each person and put them in order from hard to easy. Write the card."
+   },
+   {
+    "day": 3,
+    "t": "Play and balance the deck",
+    "text": "Play with your family, then count how many women and men, and which parts of India. Add one person to make the deck fairer.",
+    "wait": "If a fact will not agree in two places, leave it for tomorrow and ask a librarian or a teacher."
+   }
+  ]
+ },
+ {
+  "id": "streetquiz",
+  "name": "A quiz about our street, made from asking elders",
+  "level": 5,
+  "idea": "The history of your own street is in the memories of the people who live there, and most of it is written nowhere. If you interview them carefully, and check what they say, you can make a quiz that tells true stories nobody else has.",
+  "need": "a notebook, a pen, a phone or recorder if the person agrees, twelve cards or squares of paper, a ruler, a map or a hand-drawn plan of your street, a grown-up to go with you and to help you check, a library, a local office or a notice board where you can look things up, a clock",
+  "about": "You will interview at least three older people who know your street or town, write down what they remember, check what you can in a second place, and turn the best true stories into a quiz of ten questions for your neighbours. This is oral history: the history that is told by the people who lived it. It takes three days: ask, check, write. The easy way is to interview one elder in your own family and write five questions from what they say. The harder way is to interview three people from different homes, find where they agree and where they differ, and write questions only about what two people or one document confirm. You must always ask permission, and a grown-up comes with you.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 28h40v24h-40Z"
+    ],
+    [
+     "paper",
+     "M80 28h40v24h-40Z"
+    ],
+    [
+     "paper",
+     "M140 28h40v24h-40Z"
+    ],
+    [
+     "fill",
+     "M35 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "fill",
+     "M95 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "fill",
+     "M155 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "cut",
+     "M62 40L78 40M75.0 38.4L78 40L75.0 41.6"
+    ],
+    [
+     "cut",
+     "M122 40L138 40M135.0 38.4L138 40L135.0 41.6"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     70,
+     "a street, and who remembers it"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the plan and choose people. Draw your street as a line with the houses, shops, the temple, mosque, church or gurdwara, the school, the tree, the well or the tap marked on it. Then make a list of the oldest people you know on it, or who worked there: a shopkeeper, a teacher, a grandmother, the person who sells vegetables. Write three names. Ask each in person, with a grown-up, if they will talk for twenty minutes, and when.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40L190 40"
+      ],
+      [
+       "paper",
+       "M20 24h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M60 24h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M100 24h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M140 44h22v16h-22Z"
+      ],
+      [
+       "fill",
+       "M49 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M109 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "our street"
+      ],
+      [
+       52,
+       12,
+       "Elder 1"
+      ],
+      [
+       112,
+       12,
+       "Elder 2"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the questions you will ask. Start with questions that need more than a yes or no: 'What was this street like when you first came?' 'Which shops were here, and which are gone?' 'What did you do for fun?' Do not put the answer in the question. Do not ask, 'It was much better then, wasn't it?' because that pushes the person to agree. Write ten questions, and put the most important ones first.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "good: What was on this corner when you came?",
+      "good: Who lived in the house with the blue door?",
+      "not good: Wasn't it much better then?",
+      "ask open questions; do not lead"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Do the interview. Sit with your elder in a place they like. Say who you are and why you are asking. Ask if you may write notes, and if they say yes, whether you may record. Say the person can stop at any time or skip a question. Listen more than you speak. If they say something you want to know more about, ask 'Can you tell me more?' Write the day, the place and the person's name, and the exact words of the best parts. Thank them at the end.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M44 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M50 28L50 50"
+      ],
+      [
+       "fill",
+       "M144 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M150 28L150 50"
+      ],
+      [
+       "paper",
+       "M80 44h40v16h-40Z"
+      ],
+      [
+       "cut",
+       "M60 34L78 40M75.7 37.5L78 40L74.7 40.6"
+      ],
+      [
+       "cut",
+       "M140 34L122 40M125.3 40.6L122 40L124.3 37.5"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       66,
+       "you"
+      ],
+      [
+       150,
+       66,
+       "your elder"
+      ],
+      [
+       100,
+       76,
+       "notebook between you"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark what is a story and what is a fact you can check. Look at your notes. 'The big banyan was here 50 years ago' is a story, and can be checked by asking another person or looking at a photograph. 'The post office was in the red house' can be checked by another elder, an old letter, a bill or a map. Use two colours: underline in green what a second place agrees with, and in orange what only one person said. Then ask for a second elder or a document for each orange one.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "green: two places agree",
+      "orange: only one person said",
+      "grey: a story, a feeling or an opinion",
+      "check the orange ones before they go in a question"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look for a record. Take your list of facts to a library, a school office, the panchayat or ward office, a temple or mosque or church committee, or a family album, and ask whether a record or an old photograph could show the same thing. Offices keep records in different ways, and some will not share them. If they say no, accept it, and thank them. Write on the card where you looked, even if you found nothing.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 12h60v40h-60Z"
+      ],
+      [
+       "paper",
+       "M110 12h60v40h-60Z"
+      ],
+      [
+       "thin",
+       "M36 24L84 24"
+      ],
+      [
+       "thin",
+       "M36 34L76 34"
+      ],
+      [
+       "cut",
+       "M94 32L106 32M103.0 30.4L106 32L103.0 33.6"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       66,
+       "an old photo or paper"
+      ],
+      [
+       140,
+       66,
+       "what our elder said"
+      ],
+      [
+       100,
+       76,
+       "do they match?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write and run the quiz. Choose ten facts that two places agree on, and write each as a question with one clear answer. Write on the back who told you and where you checked it. Then add one 'What do you remember?' round with no wrong answers: it lets neighbours tell their own stories. Hold the quiz on your street or in your home, and invite your elders. Read out their names and thank them when you ask their question. Offer to leave a copy of the quiz and your notes with each person.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Q: Which shop used to stand where the tailor is?",
+      "back: told by Mrs ___ and seen in a photo from ___",
+      "Q: What was the street called before?",
+      "back: said by two elders; a name board in ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why two people remember the same day differently",
+    "text": "Remembering is not like playing back a recording. Each time you remember something, your brain puts it together again, and the picture can change a little. That is why two honest people who were at the same event can tell it differently, and why a person can be sure of something that did not happen as they say. Researchers who study oral history note that people are often reliable about what they saw but less reliable about exact dates, names and numbers, and that mistakes in numbers and dates can grow over the years. This does not mean elders are not to be trusted. It means that you ask several people and look for what they agree on, and that you treat a disagreement as a finding, not a mistake. What an elder tells you about how a time felt is also worth writing down, marked as a feeling.",
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "maths",
+    "t": "Counting the agreement",
+    "text": "When you have asked three people the same question, you can count how many say the same thing. If three people say the same, you can be more sure. If two say one thing and one says another, write both and ask a fourth. A fair quiz uses only what at least two agree on, or what a record shows. It is not a vote: the answer of two does not make the third person wrong, and you write it as 'two said, one said'.",
+    "unit": "math.data.sorting-and-tallies",
+    "worked": [
+     {
+      "t": "Three elders are asked what the lane was called before",
+      "eq": "3 answers"
+     },
+     {
+      "t": "Two say 'Mill Road', one says 'Weaver Lane'",
+      "eq": "2 and 1"
+     },
+     {
+      "t": "A quiz question needs at least",
+      "eq": "2 that agree, or a record"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Four elders are asked the year the well was dug. Two say the same year, one says another, and one does not know. How many agree?",
+      "a": "Two agree. That is enough to ask, with 'two elders say', but a record would be better.",
+      "hint": "Count only the ones who gave a year."
+     },
+     {
+      "q": "Why might three honest people give three different numbers for how many shops there were?",
+      "a": "Each remembers different shops, and numbers are the hardest thing for memory. You could draw the street and let them mark each shop.",
+      "hint": "Think about how memory rebuilds."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Oral history: the history that is told",
+    "text": "Oral history is the collecting of history from people, families, events and everyday life, by interviewing them and recording what they say. People who do it treat the consent of the person they interview as the first rule. They ask open questions and avoid questions that push for a particular answer, and they interview many people about the same event, because one person's story is one view. One example from India is the 1947 Partition Archive, started in 2010 by Guneeta Singh Bhalla, which records people's memories of Partition. Some memories are painful, so ask gently, and let a person stop whenever they like. Most of the history of ordinary streets, shops, markets and homes is not in any book, and the people who remember it are getting older, so a child's careful interview is a real piece of history-keeping."
+   },
+   {
+    "kind": "people",
+    "who": "The elders of your street",
+    "t": "People who are the record",
+    "text": "Many of the people who built a town, such as women who ran a household and a business, workers in shops and on farms, and people who were never asked, are not in any book. Their memories are the record. When you write a quiz question from an elder's memory, ask whether to put their name on the back, and put it there if they say yes, because the quiz is theirs as much as yours. That is how history credits the people who held it. Never share anyone's address or photo, or post a private story online, without their clear permission.",
+    "credit": "The people whose memories are the only record of how a street was."
+   }
+  ],
+  "try_next": "Make a one-page 'street museum': a plan of the street with five numbered places, a photo or drawing for each, and one story from an elder for each. Or interview an elder about one thing, such as how food was cooked, how a festival was kept, or what school was like, and compare with how your own day is. What has changed and what has not?",
+  "after": "You have collected stories from people, checked them in a second place, and turned them into a quiz. Here is a question to think about. When two elders remember a day differently, who is right? Is there a way both could be telling the truth?",
+  "topics": [
+   "sci.community",
+   "sci.india",
+   "sci.family",
+   "sci.mind"
+  ],
+  "words": [
+   "neighbourhood",
+   "heritage",
+   "places",
+   "family",
+   "festival",
+   "memory",
+   "helpers"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Plan and ask",
+    "text": "Draw your street, choose three elders, write ten open questions, and ask each person for a time."
+   },
+   {
+    "day": 2,
+    "t": "Interview and check",
+    "text": "Do the interviews with a grown-up. Mark in green what two places agree on and in orange what one person said. Look for a record.",
+    "wait": "People need a day or two to find a photo or paper if you ask them. Ask on day 1."
+   },
+   {
+    "day": 3,
+    "t": "Write and run the quiz",
+    "text": "Write ten questions with one answer each and where you checked each. Run the quiz and thank your elders."
+   }
+  ]
+ }
+]

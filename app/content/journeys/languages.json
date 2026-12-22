@@ -1,0 +1,2764 @@
+{
+ "id": "languages",
+ "name": "Languages",
+ "for": [
+  "Languages"
+ ],
+ "match": [
+  "language",
+  "languages",
+  "words",
+  "alphabet",
+  "script",
+  "grammar",
+  "translate",
+  "translation",
+  "speak",
+  "speaking",
+  "writing",
+  "tamil",
+  "hindi",
+  "telugu",
+  "kannada",
+  "malayalam",
+  "bengali",
+  "sanskrit",
+  "english"
+ ],
+ "about": "Twelve sittings for a child who loves words and languages: how the mouth makes sounds, how children learn two or three languages at once, where words come from, how the scripts of India grew from Brahmi and how to invent one, grammar as pattern across Tamil, Hindi, Malayalam and English, language families, Indian Sign Language, the maths inside poetry, translation and India's 22 listed languages, languages in danger and how some were revived, and how phones handle Indian scripts. Every sitting has something real to do with the family's own languages, no language is ranked above another and no side is taken in language disputes (their history is told with each side's reasons), and the journey ends with the child's own family dictionary and a story in two languages.",
+ "sessions": [
+  {
+   "id": "mouth",
+   "n": 1,
+   "title": "How your mouth makes words",
+   "question": "I only have one mouth. How does it make so many different sounds?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Say 'amma' slowly. Your lips close twice. Now say 'akka'. Your lips never touch: the back of your tongue does the work instead. You have been making these moves since before you could walk, and nobody taught you where to put your tongue. Today you go on a hunt inside your own mouth, to find where each sound of your languages is born. You need nothing but your mouth, your hand and a small strip of paper.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 14C52 6 84 10 92 30C96 44 90 58 78 64L78 76H44L44 62C30 56 22 40 26 24Z"
+       ],
+       [
+        "thin",
+        "M26 44L18 46L26 50"
+       ],
+       [
+        "soft",
+        "M30 52C44 44 62 44 72 52C62 58 44 58 30 52Z"
+       ],
+       [
+        "dark",
+        "M28 50L33 50M28 55L33 55"
+       ],
+       [
+        "red",
+        "M60 70L60 76M56 73L64 73"
+       ],
+       [
+        "fold",
+        "M72 54L76 74"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        40,
+        "lips"
+       ],
+       [
+        50,
+        50,
+        "tongue"
+       ],
+       [
+        92,
+        72,
+        "voice box"
+       ],
+       [
+        60,
+        6,
+        "one mouth, many sounds"
+       ]
+      ],
+      "caption": "The side of a head, cut away to show the lips at the front, the tongue lying in the mouth and the voice box lower down in the throat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The sound hunt: buzz, place and puff",
+     "need": "Your own mouth, a small mirror if there is one, a strip of thin paper or tissue about as long as your finger, and someone at home to compare with.",
+     "steps": [
+      {
+       "t": "BUZZ. Rest your fingers gently on the front of your throat. Say a long 'sssss', then a long 'zzzzz'. Your mouth is the same for both, yet only 'zzzzz' makes your throat buzz. Try 'fff' and 'vvv', then 'pa' and 'ba'. Sounds with the buzz are called voiced."
+      },
+      {
+       "t": "PLACE. Say these slowly and feel what touches what: 'pa' (lip to lip), 'tha' as in Tamil 'thatha' or Hindi 'tum' (tongue tip on the back of the top teeth), 'ta' as in English 'ten' (tongue tip on the bumpy ridge behind the teeth), 'ka' (back of the tongue on the roof, far back). Look in the mirror for the ones you can see."
+      },
+      {
+       "t": "CURL. Now curl the tip of your tongue backwards and touch the roof of your mouth with the underside. Say 'ta' from there. That is the 'ṭa' of 'tamatar', 'ghanta', 'vandi' and 'pattam': ट in Hindi, ட in Tamil, ట in Telugu, ಟ in Kannada, ട in Malayalam. Sounds made with the tongue curled back are called retroflex. Say 'thatha' and then 'tattu' and feel the tongue jump between the two places."
+      },
+      {
+       "t": "PUFF. Hold the paper strip by one end so it hangs just in front of your lips. Say 'pal' (a moment, in Hindi) and then 'phal' (fruit). Watch the strip. Then 'kal' and 'khal', 'tal' and 'thal'. The sounds that kick the paper carry a puff of air and are called aspirated."
+      },
+      {
+       "t": "Now say the English words 'pin' and 'spin' at the strip. Most people are surprised: the p of 'pin' kicks the paper and the p of 'spin' hardly moves it. English speakers make both without noticing, because in English the puff never changes a word's meaning. In Hindi, Bengali, Marathi, Gujarati and many other languages it does."
+      },
+      {
+       "t": "ZHA. If someone at home speaks Tamil or Malayalam, ask them to say 'pazham' (fruit), 'mazhai' or 'mazha' (rain) and 'Tamizh'. For the sound written ழ in Tamil and ഴ in Malayalam, the tongue curls back as for the retroflex sounds but stops just short of touching, and the air slides over. If nobody at home has this sound, try it yourself: curl back, do not touch, and hum."
+      },
+      {
+       "t": "Say your own full name very slowly. Count how many different sounds are in it, and for each one decide: buzz or no buzz? Which place? Puff or no puff?"
+      }
+     ],
+     "record": [
+      {
+       "k": "nameSounds",
+       "label": "Different sounds in my name",
+       "unit": "sounds"
+      },
+      {
+       "k": "puffWord",
+       "label": "The word that kicked the paper hardest"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Whisper your name. You can still be understood, but something is missing. What did you switch off?",
+     "options": [
+      "Your tongue",
+      "The buzz in your throat",
+      "The air from your lungs"
+     ],
+     "answer": 1,
+     "why": "When you whisper, air still flows and your tongue and lips still shape every sound, but the two small folds in your voice box stay apart and do not buzz. Put your fingers on your throat and whisper 'zzzzz': no buzz, and the sound comes out almost as 'sssss'. If you guessed the air, that was a fair thought. Try to speak while holding your breath and you will find the air is the one thing you cannot do without."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Hum a low note with your fingers on your throat, then slide up to a high one, like a siren. As you do, move the first slider up. Then hum softly and loudly and move the second slider.",
+     "see": "The first slider is how many times the wave shakes each second. More shakes a second is a higher note: when you hum high, the folds in your throat are stretched tighter and shake faster. The second slider is how big each shake is, which is loudness. The picture is slowed down a great deal. When you speak, your folds open and close more than a hundred times every second, and a child's folds, being shorter, move faster than a grown-up's.",
+     "wish": "The side of a head cut away, with a tongue the child can move to five places (lips, teeth, ridge, curled back to the roof, far back). At each place the picture names two or three sounds made there, in the child's chosen script and in Roman letters, and two switches add the throat buzz (voiced) and the puff of air (aspirated) so that pa, pha, ba and bha can be seen as four settings of one place."
+    },
+    {
+     "type": "know",
+     "title": "Air, buzz, shape",
+     "text": "Every spoken sound needs three things.\n\nAIR. Your lungs push air up your windpipe. Speech is breathing out, carefully controlled. That is why you cannot talk for long without stopping to breathe in.\n\nBUZZ. At the top of the windpipe sits the voice box, or larynx. You can feel the bump of it on the front of your throat. Inside are two small folds of muscle. When you bring them together and push air through, they flutter open and shut very quickly, and that chops the air into a buzz. Sounds like 'z', 'b', 'm' and all the vowels use the buzz. Sounds like 's', 'p' and 'k' are made with the folds held apart.\n\nSHAPE. The buzz on its own sounds like a hum. Your tongue, lips, teeth, the roof of your mouth and your nose shape it. Open your mouth wide for 'aa', spread your lips for 'ee', round them for 'oo': the same buzz comes out as three vowels because the room it rings in has changed shape. For 'm' and 'n' you close the mouth and let the sound out through the nose. Pinch your nose and try to say 'mmm'.\n\nA language uses only some of the sounds a mouth can make. Hindi uses the puff to tell words apart; Tamil, in its own old words, does not. Tamil and Malayalam use the zha; Hindi does not. Zulu and Xhosa, in southern Africa, use clicks made by sucking the tongue off the roof of the mouth. The South African singer Miriam Makeba (1932 to 2008) made one Xhosa song with clicks famous around the world. No set of sounds is harder or better than another. Each is easy for those who grew up with it.",
+     "unit": "sci.sound.vibration"
+    },
+    {
+     "type": "know",
+     "title": "Other voices",
+     "text": "Humans are animals, and other animals make their voices in ways that are close cousins of ours. A dog, a cow, an elephant and a bat all have a larynx with folds. An elephant can rumble so low that humans cannot hear her, and the rumble carries a long way to other elephants.\n\nBirds do it differently. A koel or a magpie-robin sings with a voice organ called the syrinx, deep in the chest where the windpipe splits in two. Many songbirds can work the two sides separately and sing two notes at once.\n\nCrickets have no voice box at all. A cricket sings by rubbing one wing against the other. Honeybees tell their sisters where flowers are with a dance inside the dark hive. Whether any of this should be called language is a question people still argue about, and you will come back to it in session 6.",
+     "unit": "sci.animal-behaviour.animal-communication"
+    },
+    {
+     "type": "math",
+     "title": "The letter chart is a map of the mouth",
+     "text": "If you know a script of India, you may have recited the consonants in rows: ka, cha, ṭa, ta, pa. The order is not random. Say the five slowly and feel where each is made. Ka is at the back of the mouth. Cha is on the roof. Ṭa is the curled-back one. Ta is at the teeth. Pa is at the lips. The rows walk from the back of your mouth to the front.\n\nIn Devanagari, Bengali, Telugu, Kannada, Malayalam, Gujarati, Odia and Gurmukhi each of these five rows has five letters: plain, puffed, buzzing, buzzing with a puff, and through the nose. For the lips row that is pa, pha, ba, bha, ma. So the chart is a grid: five places across five ways of making the sound.\n\nTamil keeps the same back-to-front order, but writes one letter for each place (க, ச, ட, த, ப) and its nose sound (ங, ஞ, ண, ந, ம), because the puff and the buzz do not change meaning in old Tamil words.",
+     "worked": [
+      {
+       "t": "Places in the mouth",
+       "eq": "5"
+      },
+      {
+       "t": "Ways of making the sound at each place",
+       "eq": "5"
+      },
+      {
+       "t": "Letters in the grid",
+       "eq": "5 × 5 = 25"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The lips row is pa, pha, ba, bha, ma. Use your throat and the paper strip to say which two buzz and have no puff.",
+       "a": "ba and ma. (Bha buzzes and puffs. Pa and pha do not buzz.)",
+       "hint": "Fingers on the throat for the buzz, paper at the lips for the puff."
+      },
+      {
+       "q": "The English alphabet goes A, B, C, D. Are B, C and D made in neighbouring places in the mouth?",
+       "a": "No. B is at the lips, C is sometimes 's' and sometimes 'k', D is behind the teeth. The English order was inherited from much older alphabets and does not follow the mouth.",
+       "hint": "Say them and feel."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The sound-teachers of early India, whose names are mostly lost, and Tolkappiyar",
+     "when": "More than 2,000 years ago; the exact dates are not known",
+     "where": "Across the subcontinent, from the north-west to the Tamil country",
+     "text": "Long before anyone could look down a throat with a camera, teachers in India worked out how speech is made by doing what you did today: saying each sound slowly and paying attention. Their job was to pass on long texts by voice alone, with no mistakes, so they had to describe each sound exactly. Old Sanskrit handbooks on pronunciation sort the sounds by where the tongue touches and by breath and voice, and the letter chart in the order ka, cha, ṭa, ta, pa comes from that work.\n\nThe oldest Tamil grammar we still have, the Tolkappiyam, has a chapter on how sounds are born. It says the air rises from low in the body and is shaped by the head, throat, chest, tongue, teeth, lips, nose and palate.\n\nMore than two thousand years later, in 1888, a group of language teachers in Europe published a chart for writing the sounds of every language, now called the International Phonetic Alphabet. Its table is laid out in much the same way: places of the mouth along one side, ways of making the sound along the other.",
+     "credit": "We know the names of only a few of these early teachers. Most of the work was done by people who taught aloud and wrote nothing down, and the handbooks that survive were themselves spoken for centuries before they were written."
+    },
+    {
+     "type": "open",
+     "q": "How many different speech sounds are there?",
+     "views": [
+      {
+       "who": "People who count the sounds of single languages",
+       "view": "It depends on the language. Rotokas, spoken on an island of Papua New Guinea, is usually described with about eleven sounds that tell words apart. Some languages of southern Africa that use clicks have been described with more than a hundred."
+      },
+      {
+       "who": "Peter Ladefoged and Ian Maddieson, who spent years recording the sounds of the world's languages (book published 1996)",
+       "view": "Several hundred different consonants and vowels have been found in use somewhere. New ones are still being described as more small languages are recorded."
+      },
+      {
+       "who": "Many linguists",
+       "view": "There is no final number, because where you draw the line is a choice. Is the p of 'pin' the same sound as the p of 'spin'? An English speaker says yes. A Hindi speaker hears two. Both are right about their own language."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the side of your head and mark five places: lips, teeth, the ridge behind the teeth, the roof (curled tongue), and the back. At each place write one sound from a language you speak. Then write your name with one sound on each line. You counted {nameSounds} sounds in it. Beside each write: buzz or no buzz, and which place. Last, write the word that kicked your paper hardest ({puffWord}).",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "n": 2,
+   "title": "How you learned to talk, and why two languages are not too many",
+   "question": "Nobody gave me lessons. How did I learn my languages, and is it a problem that we mix them at home?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 1 you found sounds your mouth makes without thinking. Here is a stranger thing: you learned whole languages the same way. By the time you were four or five you could make sentences nobody had ever said to you. In many Indian homes a child does this in two or three languages at once: one with Paatti, another with the neighbours, a third at school. Today you find out which languages live in your home and who speaks which to whom, and you look honestly at what researchers have found about children who grow up with more than one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M24 30L60 8L96 30V72H24Z"
+       ],
+       [
+        "thin",
+        "M52 72V52H68V72"
+       ],
+       [
+        "soft",
+        "M30 38H50V50H30Z"
+       ],
+       [
+        "soft",
+        "M70 38H90V50H70Z"
+       ],
+       [
+        "red",
+        "M34 44L46 44M74 44L86 44"
+       ],
+       [
+        "dark",
+        "M56 26A4 4 0 1 0 64 26A4 4 0 1 0 56 26Z"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        36,
+        "Tamil"
+       ],
+       [
+        80,
+        36,
+        "Telugu"
+       ],
+       [
+        60,
+        62,
+        "English"
+       ],
+       [
+        60,
+        78,
+        "one home, three languages"
+       ]
+      ],
+      "caption": "A small house with three labels in different rooms: Tamil, Telugu and English. One home, three languages."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Map the languages of your home",
+     "need": "Paper, a pencil, and one ordinary evening at home. A phone to record two minutes of talk, if a grown-up agrees.",
+     "steps": [
+      {
+       "t": "Write the name of everyone who lives in your home, and two or three people you talk to often (a grandparent on the phone, a neighbour, a friend). Put yourself in the middle."
+      },
+      {
+       "t": "Draw a line from each person to every other person they talk with. On each line write the language they mostly use with each other. You may find that you speak one language up to your grandmother, another across to your sister, and a third to the vegetable seller."
+      },
+      {
+       "t": "Count the languages on your map. Count dialects and home ways of speaking too: if your family's Tamil is not the Tamil of the textbook, or your Hindi is really Bhojpuri or Marwari, write the name your family uses for it."
+      },
+      {
+       "t": "Now listen for mixing. During one meal, or in a two-minute recording, make a tally mark every time someone uses two languages inside one sentence, as in 'Homework mudichiya?' or 'Kal main market ja rahi hoon'. This is called code-switching."
+      },
+      {
+       "t": "Pick two of the mixed sentences and look closely. Which words came from which language? Did the endings on the verbs come from one language only? Try to mix the same sentence in a way that sounds wrong to everybody at home. You will find there are ways nobody would ever say it."
+      },
+      {
+       "t": "Ask a grown-up: what was my first word, in which language, and about how old was I? Ask what their own first language was, and whether they still dream or count in it."
+      }
+     ],
+     "record": [
+      {
+       "k": "homeLangs",
+       "label": "Languages and home ways of speaking on my map",
+       "unit": "languages"
+      },
+      {
+       "k": "switches",
+       "label": "Mixed sentences I heard in one meal",
+       "unit": "sentences"
+      },
+      {
+       "k": "firstWord",
+       "label": "My first word"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A baby in Chennai hears Tamil from Amma, Telugu from Nanna and English from the television. What do studies of such babies find?",
+     "options": [
+      "They get confused and speak late in all three",
+      "They sort the languages apart and learn each one, though each may have fewer words for a while",
+      "They learn only the strongest language"
+     ],
+     "answer": 1,
+     "why": "Studies of children growing up with two languages, in many countries, find that they reach the big steps (first words, first two-word sentences) at about the same ages as children with one. In any one of their languages they may know fewer words for a time, because their hours of listening are shared out. Add their languages together and the total is about the same or more. If you guessed 'confused', you are in good company: doctors and teachers used to tell parents this, and some still do. The evidence does not support it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Age of a child",
+      "min": 0,
+      "max": 60,
+      "start": 0,
+      "unit": "months",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Newborn. This baby has been listening for months already: in the last part of pregnancy a baby can hear the rise and fall of the mother's voice through her body. Newborns turn more to their mother's voice than to a stranger's. For now the baby's own sounds are crying and small noises."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Cooing. Long vowel sounds, 'aaa' and 'ooo', and games of taking turns: you make a sound, the baby waits, then answers."
+       },
+       {
+        "at": [
+         6,
+         11
+        ],
+        "say": "Babbling: 'ba-ba-ba', 'da-da-da'. At first a baby can hear the difference between sounds from any language on Earth. Towards the first birthday the baby's ear tunes itself to the sounds of the languages heard at home. A baby who hears two languages tunes to both."
+       },
+       {
+        "at": [
+         12,
+         17
+        ],
+        "say": "First words, often around the first birthday, though a few months earlier or later is common. The child understands far more words than they can say."
+       },
+       {
+        "at": [
+         18,
+         29
+        ],
+        "say": "Two words joined: 'Amma vaa', 'more paal', 'doodh do'. The order of the two words already follows the grammar of the language being spoken. New words arrive fast."
+       },
+       {
+        "at": [
+         30,
+         47
+        ],
+        "say": "Full sentences, questions and 'why?'. Lovely mistakes appear, like 'I goed' or 'two foots'. They show that the child has worked out a rule and is using it, because no grown-up ever said 'goed'."
+       },
+       {
+        "at": [
+         48,
+         60
+        ],
+        "say": "By four or five a child can tell a story, argue, joke and switch language depending on who is listening. Ages here are rough. Children differ a lot, and a child who is late to speak is very often simply late."
+       }
+      ]
+     },
+     "do": "Slide from birth to five years. Find the age you are now told you spoke your first word ({firstWord}).",
+     "see": "Nobody is taught these steps. A child works language out from the talk around them, in every home and every language on Earth. Deaf children who see sign language from birth go through the same steps with their hands, as you will see in session 7."
+    },
+    {
+     "type": "know",
+     "title": "Listening comes first",
+     "text": "A baby learns to hear a language before saying any of it. In the 1980s Janet Werker in Canada tested babies from English-speaking homes with two Hindi sounds: the 'ta' made at the teeth and the 'ṭa' made with the tongue curled back, the pair you felt in session 1. English does not use this difference, and English-speaking grown-ups mostly could not hear it. Babies of six to eight months could. By ten to twelve months most of them could not. Babies in Hindi-speaking homes kept the skill, because they needed it.\n\nSo a baby starts out ready for any language and becomes a specialist in the ones at home. This is learning, and it happens through thousands of hours of being talked to, sung to and played with. Screens do much less: in studies, babies learned new speech sounds from a live person and hardly at all from the same person on video.\n\nHuman babies are not the only young animals who learn their voice by listening. A young zebra finch, a small songbird, must hear an adult's song while still a chick. The chick then babbles a soft, wobbly practice song for weeks and slowly matches the song remembered. A songbird raised without hearing any adult sings a poor, odd song. In both cases the young one listens first, practises badly and gets closer with time.",
+     "unit": "sci.animal-behaviour.animal-learning"
+    },
+    {
+     "type": "know",
+     "title": "Mixing is a skill",
+     "text": "You counted {switches} mixed sentences in one meal. Some people call this 'khichdi language' and think it shows a person knows neither language properly. Researchers who have recorded and studied mixed speech say the opposite.\n\nIn 1980 Shana Poplack studied Spanish and English speakers in New York. She found that people switched at points where the grammars of both languages fit together, and that the speakers who switched most smoothly inside a sentence were the ones who knew both languages best. Studies of Hindi and English, Tamil and English, Kannada and English and many other pairs have found the same kind of order. In 'Homework mudichiya?' the question ending is Tamil and sits where Tamil puts it. Nobody says 'Finish-iya homework-ai did you?'.\n\nYou found this yourself when you tried to mix a sentence wrongly and everyone at home agreed it sounded wrong. That shared feeling of 'wrong' is a rule, and your family knows it without ever having been taught.\n\nPeople also switch for reasons: to include someone, to keep a secret, to be funny, to sound firm, or because one language has the exact word. Speaking the right language to the right person is part of knowing a language."
+    },
+    {
+     "type": "math",
+     "title": "Count your home, then count India",
+     "text": "Turn your map into numbers. For each language, count how many lines on your map use it. Make a tally chart, one row for each language. The language with the most tally marks is the one doing the most work in your home, which may not be the one you think of as 'your' language.\n\nIndia's census asks every person for their mother tongue and for other languages they know. In the 2011 census, about one person in four said they knew two languages, and about seven in every hundred said they knew three. Many people think the real numbers are higher, because people often do not count a language they speak in the market but cannot read.",
+     "worked": [
+      {
+       "t": "A home with 5 people has this many pairs of people who talk",
+       "eq": "4 + 3 + 2 + 1 = 10"
+      },
+      {
+       "t": "Tamil on 6 lines, Telugu on 3, English on 4 (some lines use two)",
+       "eq": "6 + 3 + 4 = 13 uses"
+      },
+      {
+       "t": "Share of the talk in Tamil",
+       "eq": "6 of 13, nearly half"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your map has {homeLangs} languages. If a new baby came to your home, which language would the baby hear most? Use your tally to answer.",
+       "a": "The language with the most tally marks on your map.",
+       "hint": "Count the lines, not the people."
+      },
+      {
+       "q": "In a class of 40 children, if one in four knows two languages, how many is that?",
+       "a": "10 children.",
+       "hint": "40 shared into 4 equal groups."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Janet Werker, Shana Poplack and Ajit Mohanty",
+     "when": "Werker's baby studies from the early 1980s; Poplack's study 1980; Mohanty's work from the late 1970s onward",
+     "where": "Vancouver, Canada; New York, USA; Odisha, India",
+     "text": "Janet Werker began testing what babies can hear when she was a student, using Hindi sounds recorded by Hindi speakers. Her finding that the ear tunes itself in the first year changed how people think about babies.\n\nShana Poplack sat with families in a Puerto Rican neighbourhood of New York and recorded how they really talked, at a time when mixed speech was treated as broken speech. She showed that it had rules.\n\nAjit Mohanty worked in the Kandhamal area of Odisha with Kond children. Some of them spoke both Kui, their community's language, and Odia; others in nearby villages spoke only Odia. He reported that the children with two languages did as well as or better than the others on several tests of thinking and school skills. He went on to argue for many years that Adivasi children should begin school in their own language and add others on top, and helped design such schooling in Odisha.",
+     "credit": "The Hindi-speaking families whose voices were used in the baby studies, the New York families, and the Kond children and parents are not named in the research papers. Without them nothing would have been found."
+    },
+    {
+     "type": "open",
+     "q": "Does growing up with two languages make your mind sharper?",
+     "views": [
+      {
+       "who": "Ellen Bialystok and colleagues, Toronto, from the 1980s",
+       "view": "In their studies, children and adults with two languages did better on tasks where you must ignore something distracting and switch attention. Their idea: choosing the right language all day long is practice for the mind."
+      },
+      {
+       "who": "Kenneth Paap, Angela de Bruin and other researchers, from about 2013",
+       "view": "When they repeated such tests with larger groups, the advantage was often missing. They also showed that studies finding an advantage were more likely to be published than studies finding none, which makes the effect look bigger than it is."
+      },
+      {
+       "who": "Minna Lehtonen and colleagues, who pooled about 150 studies of adults in 2018",
+       "view": "After correcting for that publishing problem they found no clear advantage. Other teams pooling studies have disagreed with parts of this."
+      },
+      {
+       "who": "What almost all of them agree on",
+       "view": "Two languages do not confuse a child or slow their thinking. And the plain benefits are not in doubt: you can talk with your grandmother, read in two scripts, and belong in more than one place. Whether you also get faster at attention tests is the part still being argued."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or redraw your home language map with its {homeLangs} languages. Under it write your first word ({firstWord}), which language it was in, and who told you. Then copy one mixed sentence you heard, and colour the words by language: one colour for each. Write one sentence about what you think the speaker gained by mixing.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "n": 3,
+   "title": "Words are travellers",
+   "question": "Who made up the words I use, and how did they get to my house?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 2 you mapped the languages of your home. Now look inside one of them. Go to the kitchen and name ten things. Some of those words are thousands of years old and have always lived in your language. Others came by ship a few hundred years ago, from people your ancestors traded with, worked for or cooked beside. A word can cross an ocean, change its sound a little at each port, and settle in so well that nobody remembers it was ever a stranger. Today you follow six of these travellers and then hunt for more at home.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M8 24C20 14 36 18 44 28C40 40 24 44 10 38Z"
+       ],
+       [
+        "soft",
+        "M58 30C66 22 78 26 80 36C76 52 68 58 64 48Z"
+       ],
+       [
+        "soft",
+        "M92 20C102 14 114 22 112 34C104 42 94 36 92 28Z"
+       ],
+       [
+        "fold",
+        "M40 40C50 60 60 64 68 54"
+       ],
+       [
+        "fold",
+        "M76 50C88 62 100 52 102 38"
+       ],
+       [
+        "red",
+        "M100 30A2 2 0 1 0 104 30A2 2 0 1 0 100 30Z"
+       ],
+       [
+        "red",
+        "M66 44A2 2 0 1 0 70 44A2 2 0 1 0 66 44Z"
+       ],
+       [
+        "red",
+        "M24 30A2 2 0 1 0 28 30A2 2 0 1 0 24 30Z"
+       ]
+      ],
+      "text": [
+       [
+        102,
+        14,
+        "China: te / cha"
+       ],
+       [
+        70,
+        20,
+        "India: chai"
+       ],
+       [
+        26,
+        14,
+        "Europe: tea"
+       ],
+       [
+        60,
+        76,
+        "one drink, two names, two roads"
+       ]
+      ],
+      "caption": "A rough map with three lands marked China, India and Europe, and dotted sea routes joining them. One drink, two names, two roads."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The word-travel map",
+     "need": "A large sheet of paper (or four sheets taped together), a pencil, coloured pencils, and a world map or globe to copy from if you have one. A grown-up or an older relative to ask.",
+     "steps": [
+      {
+       "t": "Draw a rough world map: India in the middle, Arabia and Persia (Iran) to the west, Europe beyond, China to the east, the Americas far off at the left edge. It does not need to be neat."
+      },
+      {
+       "t": "CHAI and TEA. In China the leaf had two names in different regions: 'cha' in most of the country and 'te' along one stretch of coast, in Fujian. Traders who carried the leaf overland and through the north took the word 'cha': it became 'chay' in Persian, 'chai' in Hindi, Russian and Swahili, 'chaya' in Malayalam. Dutch ships that loaded at the Fujian coast in the 1600s took 'te': it became 'tea', 'thé' in French, 'Tee' in German, and 'thē' in Tamil 'thēneer'. Draw both roads in two colours."
+      },
+      {
+       "t": "PYJAMA. From Persian 'pay' (leg) and 'jama' (garment): leg-clothing. The word lived in Urdu and Hindi, and went to Britain with people returning from India around 1800. Draw the arrow from Persia to India to Britain."
+      },
+      {
+       "t": "BUNGALOW. From 'bangla', meaning 'of Bengal': a low house with a verandah, built in the Bengal style. English picked it up in the 1600s. CATAMARAN. From Tamil 'kattu' (to tie) and 'maram' (wood): logs tied together to make a boat. English sailors wrote it down in the late 1600s. Draw both arrows starting in India."
+      },
+      {
+       "t": "ORANGE. The fruit and its name began in or near India. Sanskrit has 'naranga', and many scholars think that word came from a Dravidian language of the south. It travelled west: 'narang' in Persian, 'naranj' in Arabic, 'naranja' in Spanish. In French the n at the front was lost and it became 'orange'. English took the fruit's name first and only later used it for the colour. Hindi still says 'narangi'."
+      },
+      {
+       "t": "ALGEBRA. From the Arabic 'al-jabr', a word in the title of a book written in Baghdad around the year 820 by Muhammad ibn Musa al-Khwarizmi. Draw the arrow from Baghdad to Spain to the rest of Europe, and from Baghdad east to India, where it came later with English schooling."
+      },
+      {
+       "t": "Now hunt at home. Here are words that came INTO many Indian languages from Portuguese sailors after 1498: the words for key (chaabi, saavi), cupboard (almari, alamaari), table (mez, mesai, mesha), window in Bengali, Tamil and Malayalam (janala, jannal), bread roll (pav). From the Americas, by way of Portuguese and Spanish ships: batata (potato, in Marathi and Gujarati), ananas (pineapple), and the plants themselves: chilli, tomato, potato, guava, cashew. And words that went OUT from Indian languages into English: mango (from Malayalam and Tamil), curry (Tamil 'kari'), jungle, shampoo, loot, bangle, cot, cheetah (Hindi and Urdu), mongoose (Marathi), bandicoot (Telugu 'pandi-kokku', pig-rat), teak and coir (Malayalam). Tick every word your family uses, and draw an arrow on the map for five of them."
+      },
+      {
+       "t": "Ask the oldest person you can: is there a word you used as a child that has been replaced by an English word? Write both."
+      }
+     ],
+     "record": [
+      {
+       "k": "arrows",
+       "label": "Arrows on my word map",
+       "unit": "arrows"
+      },
+      {
+       "k": "oldWord",
+       "label": "A word my elder used that is now replaced"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Five hundred years ago, before ships from Europe reached India from the Americas, which of these was NOT in any Indian kitchen?",
+     "options": [
+      "Black pepper",
+      "Chilli",
+      "Tamarind"
+     ],
+     "answer": 1,
+     "why": "Chilli plants come from the Americas and reached India only after the Portuguese arrived at the end of the 1400s. Before that, heat in Indian food came from black pepper, long pepper and ginger. The word 'chilli' is from Nahuatl, a language of Mexico. Many Indian languages named the newcomer after the pepper they already knew: 'milagai' in Tamil is built on 'milagu', pepper. If you guessed tamarind, you had a reason: its name came into English from Arabic 'tamr hindi', the date of India, though the tree first grew wild in Africa and reached India very long ago."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 22C18 12 34 16 42 26C38 38 22 42 8 36Z"
+       ],
+       [
+        "soft",
+        "M56 28C64 20 76 24 78 34C74 50 66 56 62 46Z"
+       ],
+       [
+        "soft",
+        "M90 18C100 12 112 20 110 32C102 40 92 34 90 26Z"
+       ],
+       [
+        "red",
+        "M98 26A2.5 2.5 0 1 0 103 26A2.5 2.5 0 1 0 98 26Z"
+       ],
+       [
+        "dark",
+        "M98 30A2.5 2.5 0 1 0 103 30A2.5 2.5 0 1 0 98 30Z"
+       ],
+       [
+        "thin",
+        "M100 30C96 66 60 76 44 60C30 50 28 40 26 30"
+       ],
+       [
+        "thin",
+        "M100 26C90 14 78 18 68 32"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        10,
+        "China"
+       ],
+       [
+        68,
+        62,
+        "India"
+       ],
+       [
+        22,
+        10,
+        "Europe"
+       ],
+       [
+        60,
+        8,
+        "cha, by land"
+       ],
+       [
+        70,
+        78,
+        "te, by sea"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M100 26C90 14 78 18 68 32",
+        "dur": 4,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M100 30C96 66 60 76 44 60C30 50 28 40 26 30",
+        "dur": 7,
+        "loop": true
+       }
+      ],
+      "caption": "Two dots leave China. The red one goes west overland to India carrying the word 'cha'. The dark one sails south and round to Europe carrying the word 'te'."
+     },
+     "do": "Watch the two dots leave China. Say 'cha' when the red dot arrives in India and 'te' when the dark dot reaches Europe. Then name any language you know and guess which dot brought that language its word.",
+     "see": "A word for tea almost always tells you which road the leaf came by. Portuguese is the famous exception: Portuguese ships loaded at Macau, in the south, where the word was 'cha', so Portugal says 'chá' even though the leaf came by sea. The picture is a simple one: there were many roads and many ports, over hundreds of years."
+    },
+    {
+     "type": "know",
+     "title": "Why languages borrow, and what they do with the loan",
+     "text": "A language borrows a word when its speakers meet a new thing, a new idea or new neighbours. Borrowing is the wrong word, really, since nothing is given back and the lender loses nothing.\n\nThe new word is reshaped to fit the borrower's mouth. Tamil had no word beginning with two consonants, so 'school' became 'iskool' in many mouths. English has no retroflex sounds, so the Tamil 'kattumaram' was flattened into 'catamaran'. Japanese turned 'bus' into 'basu'. This is every language doing what all languages do.\n\nSometimes speakers build a new word from their own roots instead. Tamil has 'kanini' for computer, built on a root for calculating, and 'tholaipesi' for telephone: far-speaker. Hindi has 'doorbhash' with the same far-speaking idea. Many families use both the built word and the borrowed one, in different places.\n\nBorrowing has gone on between the languages of India for as long as they have lived side by side, in every direction. Tamil, Telugu, Kannada and Malayalam have taken many words from Sanskrit and Prakrit. Sanskrit took words from the Dravidian languages and from the Munda languages too: scholars point to 'nira' (water) and 'mina' (fish) as likely examples, close to Tamil 'neer' and 'meen'. Hindi and Urdu are full of Persian and Arabic words such as 'kitab', 'dukan' and 'duniya'. No language in India, or anywhere, is made only of its own words, and a language with many borrowed words is exactly as much itself as one with few."
+    },
+    {
+     "type": "math",
+     "title": "Zero's long journey",
+     "text": "One of the most travelled words of all is a number. Indian mathematicians used a sign and a word for nothing-as-a-number: 'shunya', empty. When Indian number-writing reached Baghdad, 'shunya' was translated into Arabic as 'sifr', also meaning empty. Al-Khwarizmi, the same man whose book gave us 'algebra', wrote a book explaining the Indian way of writing numbers. In Europe 'sifr' turned into two English words: 'cipher' and, through Italian 'zefiro', 'zero'. The word 'algorithm' is a worn-down form of al-Khwarizmi's own name.\n\nSo when you write 0, you use an Indian idea, and when you say 'zero', you say an Arabic translation of a Sanskrit word, passed through Italian.\n\nNow do some counting with your own word hunt.",
+     "worked": [
+      {
+       "t": "Suppose you ticked 12 kitchen words on the list",
+       "eq": "12 words"
+      },
+      {
+       "t": "3 of them came with Portuguese ships",
+       "eq": "3 of 12"
+      },
+      {
+       "t": "Share that came by that road",
+       "eq": "3/12 = 1/4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Count the words you ticked and sort them into three piles: came in from far away, went out from India, do not know. What fraction of your ticks is in the first pile?",
+       "a": "Your own count: the number in the first pile over the number of all your ticks.",
+       "hint": "Write it as 'so many out of so many' first."
+      },
+      {
+       "q": "Vasco da Gama's ships reached Kozhikode in 1498. About how many years has 'mez' or 'mesai' had to settle into Indian languages?",
+       "a": "A little over 500 years.",
+       "hint": "Take 1498 away from this year."
+      }
+     ],
+     "unit": "math.number-sense.zero"
+    },
+    {
+     "type": "people",
+     "who": "The people who carried the words",
+     "when": "Over more than two thousand years",
+     "where": "The ports of Muziris, Kozhikode, Surat, Machilipatnam, Chennai and Kolkata; the roads through Persia and Central Asia",
+     "text": "No one person carried 'catamaran' into English or 'mez' into Hindi. Words move in the mouths of ordinary people doing ordinary work together. Tamil and Malayali fishers showed sailors their boats and said the name. Cooks in Goa and Kochi learned to bake a Portuguese roll and kept its name, 'pão', as 'pav'. Ayahs, the Indian women who looked after British children, sang to them and scolded them in Hindi, Bengali and Tamil, and those children grew up using 'pyjama', 'bungalow' and 'chutney' as their own words. Persian-speaking clerks, soldiers and poets at Indian courts, over six hundred years, left thousands of words behind.\n\nIn 1886 Henry Yule and Arthur Burnell printed a fat dictionary of such words in the English of India and gave it a joke title, Hobson-Jobson. It is still used, with care: they wrote as officers of an empire, and they got some word histories wrong.",
+     "credit": "The fishers, cooks, ayahs, dock workers and market women who did most of this carrying were never asked their names. Dictionaries credit the first writer who spelled a word, who was usually a visiting man with a notebook."
+    },
+    {
+     "type": "history",
+     "title": "One name, many guesses",
+     "when": "Old puzzles, still argued",
+     "text": "Word histories are worked out like detective cases: from old books, from dated letters and ships' lists, and from the regular ways sounds change. Some cases are closed. 'Catamaran' from 'kattumaram' is certain. Some are open. 'Ginger' reached English from Latin and Greek, and the Greek word came from an Indian one; many scholars trace it further to an old Dravidian word for the root, but the details are argued. 'Rice' is sometimes said to come from Tamil 'arisi'; other scholars think the Greek word came from an Iranian language instead. 'Verandah' may be from Portuguese or from an Indian language, and nobody has settled it.\n\nA good word detective says 'probably' when the evidence is thin, and is wary of any story that is too neat or that flatters the teller's own language."
+    },
+    {
+     "type": "open",
+     "q": "Should a language keep foreign words out?",
+     "views": [
+      {
+       "who": "The Tanittamil Iyakkam (Pure Tamil Movement), begun in 1916 by Maraimalai Adigal, urged on, by the family's own account, by his daughter Neelambikai Ammaiyar",
+       "view": "Tamil should use Tamil-root words in place of Sanskrit ones. They wanted Tamil to stand on its own feet after centuries in which Sanskrit words had carried higher status. Neelambikai later compiled a dictionary of Tamil replacements."
+      },
+      {
+       "who": "Writers who built a Sanskrit-based formal Hindi in the 1800s and 1900s, and others who built a Persian-based formal Urdu",
+       "view": "Each group wanted the formal language to draw on the classical language they honoured. One result is that Hindi and Urdu, almost the same in everyday speech, grew apart in their formal words."
+      },
+      {
+       "who": "The French Academy, and Iceland's language committees",
+       "view": "A language should coin its own words for new things. Iceland says 'tölva' for computer, built from old Icelandic words."
+      },
+      {
+       "who": "Many linguists",
+       "view": "Speakers decide. Committees can offer words, and some catch on, like Tamil 'kanini'. Others are ignored. No living language has ever been free of borrowed words, and none has been harmed by them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Fold your word-travel map into your book, or redraw it small. It has {arrows} arrows. Choose your favourite traveller and write its story in four lines: where it was born, who carried it, how its sound changed, and where it lives now. Then write the word your elder remembers ({oldWord}) and the word that replaced it, so that it is kept somewhere.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "scripts",
+   "n": 4,
+   "title": "From Brahmi to your notebook: build a script and a font",
+   "question": "Why do Tamil, Hindi and Telugu letters look so different, and could I invent letters of my own?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Speech vanishes the moment it is said. Writing is the trick of making it stay. Look at any ten-rupee note, a biscuit packet or a railway station board, and you may see three or four completely different sets of shapes saying the same thing. Here is the surprise: Tamil, Devanagari, Telugu, Kannada, Malayalam, Bengali, Gujarati, Odia and Gurmukhi letters, and the letters of Sri Lanka, Tibet, Thailand and Cambodia too, are all descended from one script that was written on rocks across India more than 2,200 years ago. Today you meet that ancestor, learn how these scripts work inside, and then build one of your own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M44 6H76V22H44Z"
+       ],
+       [
+        "thin",
+        "M60 22V32M60 32L16 46M60 32L38 46M60 32L60 46M60 32L82 46M60 32L104 46"
+       ],
+       [
+        "paper",
+        "M6 46H26V60H6Z"
+       ],
+       [
+        "paper",
+        "M28 46H48V60H28Z"
+       ],
+       [
+        "paper",
+        "M50 46H70V60H50Z"
+       ],
+       [
+        "paper",
+        "M72 46H92V60H72Z"
+       ],
+       [
+        "paper",
+        "M94 46H114V60H94Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        16,
+        "Brahmi"
+       ],
+       [
+        16,
+        55,
+        "த"
+       ],
+       [
+        38,
+        55,
+        "त"
+       ],
+       [
+        60,
+        55,
+        "త"
+       ],
+       [
+        82,
+        55,
+        "ത"
+       ],
+       [
+        104,
+        55,
+        "ত"
+       ],
+       [
+        60,
+        72,
+        "one sound, 'ta', in five scripts"
+       ]
+      ],
+      "caption": "A box marked Brahmi at the top, with lines running down to five boxes that hold the letter for 'ta' in Tamil, Devanagari, Telugu, Malayalam and Bengali."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Take a letter apart, then invent your own script",
+     "need": "Paper, a pencil, a ruler, and something printed in an Indian script (a newspaper, a calendar, a packet). A currency note to look at. Squared paper if you have it.",
+     "steps": [
+      {
+       "t": "Write the sound 'ka' in a script of India that you or someone at home knows: க, क, క, ಕ, ക, ক, ક or ਕ. Now write 'ki', 'ku', 'ke' and 'ko' beside it. Circle the part that stayed the same. Put a box round the part that was added. The added marks are vowel signs: some go after the letter, some before, some above or below, and some wrap around both sides."
+      },
+      {
+       "t": "Notice what you did NOT need to write: the 'a' in 'ka'. In these scripts every consonant letter comes with a built-in 'a'. To write a bare 'k' with no vowel you must add a mark that cancels it: the dot on top in Tamil (க்), the slanted stroke below in Devanagari (क्). Find three such marks in your printed page."
+      },
+      {
+       "t": "Now write 'ka ki ku' in English letters. Here the consonant and the vowel are separate, equal letters written one after another. This is the difference between an alphabet and the kind of script most of India uses, which scholars call an abugida or alphasyllabary."
+      },
+      {
+       "t": "Write your name in two different scripts. If you know only one, ask a neighbour, a relative on the phone or a shopkeeper to show you another. Count the shapes you needed in each."
+      },
+      {
+       "t": "INVENT. Make your own secret script the Indian way. First draw a simple shape for each consonant sound in your name and in three more words you want to write. Each shape carries a built-in 'a'. Then design small marks for 'i', 'u', 'e' and 'o' and decide where each attaches: above, below, before or after. Last, choose a cancel mark. Write the rule on a key card."
+      },
+      {
+       "t": "Write a short message in your script and give it, with the key card, to someone at home to read back. If they get stuck, your script has a rule that is not clear yet. Fix it and try again. The Codes stream in this app has more ways to hide a message once your script works."
+      },
+      {
+       "t": "FONT. A phone draws every letter as tiny squares. Rule a grid 5 squares wide and 7 tall and shade squares to make the first letter of your name in your new script. Then do the same letter in a script you already know. You will use the grid on the screen for this in a moment."
+      }
+     ],
+     "record": [
+      {
+       "k": "myLetters",
+       "label": "Consonant shapes in my invented script",
+       "unit": "shapes"
+      },
+      {
+       "k": "nameShapes",
+       "label": "Shapes needed to write my name in my script",
+       "unit": "shapes"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Tamil has 12 vowels and 18 consonants. A child learning to read Tamil meets a chart of how many letter-shapes in all?",
+     "options": [
+      "30",
+      "About 100",
+      "247"
+     ],
+     "answer": 2,
+     "why": "247. Each of the 18 consonants can join each of the 12 vowels, and each joining has its own written form. Then come the 12 vowels on their own, the 18 bare consonants with a dot, and one special letter. If you said 30, you counted exactly what must be memorised: 30 basic letters and a dozen ways of attaching a vowel. The other shapes follow a pattern, which is why children do learn them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       5,
+       7
+      ],
+      "brushes": [
+       [
+        "Ink",
+        "cdf"
+       ]
+      ],
+      "mirror": false,
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "Tap squares to draw the first letter of your name in your invented script, as you did on paper. Clear it and draw the same sound in Tamil, Devanagari or another script you know. Then try a letter with a round shape, such as ம, ಠ or ഠ.",
+     "see": "With only 35 squares, straight letters are easy and round ones turn into staircases. This was a real problem for the first computers and dot printers in India: their grids were designed for English capitals, and scripts with loops, joined letters and marks above and below needed many more squares. Count the squares you inked. A phone screen today uses thousands of tiny squares for one letter, which is why curves look smooth."
+    },
+    {
+     "type": "know",
+     "title": "Four ways to catch speech on a page",
+     "text": "People have invented writing only a few times in all of history, and the inventions work in different ways.\n\nA sign for each consonant and each vowel, written in a row: an ALPHABET. English, Greek and Russian letters work like this.\n\nA sign for each consonant, with most vowels left for the reader to supply. Arabic and Hebrew writing work like this. Urdu, Kashmiri and Sindhi are written in forms of the Arabic script, from right to left, mostly in a flowing style called Nastaliq, with extra letters added for Indian sounds such as the retroflex ones.\n\nA sign for each consonant that carries a built-in vowel, with marks to change or cancel it: the kind you took apart today. Nearly every script of India is of this kind, and so is the Ethiopian script, where the word 'abugida' comes from.\n\nA sign for each whole word or word-part. Chinese characters work mostly like this, which is why a reader needs thousands of them.\n\nA language and a script are different things. One language can wear several scripts. Konkani is written in Devanagari, Roman, Kannada, Malayalam and Arabic letters. Punjabi is written in Gurmukhi in India and in an Arabic-based script called Shahmukhi in Pakistan. Santali is written in Ol Chiki, Devanagari, Bengali, Odia and Roman letters. Everyday spoken Hindi and Urdu are close enough that speakers chat freely, yet one is written in Devanagari and the other in Nastaliq. And one script can serve many languages: Devanagari is used for Hindi, Marathi, Nepali, Konkani, Sanskrit and more.",
+     "unit": "sci.community.sending-messages"
+    },
+    {
+     "type": "math",
+     "title": "Counting a script",
+     "text": "Tamil children recite a grid: consonants down the side, vowels along the top, and a combined letter in every box. A grid is a multiplication. The same sum tells you how powerful your invented script is.",
+     "worked": [
+      {
+       "t": "Tamil consonants joined with vowels",
+       "eq": "18 × 12 = 216"
+      },
+      {
+       "t": "Add vowels alone, dotted consonants and one special letter",
+       "eq": "216 + 12 + 18 + 1 = 247"
+      },
+      {
+       "t": "Things to memorise: basic letters, and one vowel mark for each vowel after 'a'",
+       "eq": "30 + 11 = 41"
+      },
+      {
+       "t": "A 5 by 7 grid has this many squares",
+       "eq": "5 × 7 = 35"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your script has {myLetters} consonant shapes and 4 vowel marks, plus the built-in 'a'. How many different consonant-and-vowel sounds can it write?",
+       "a": "Your number of consonant shapes times 5.",
+       "hint": "Each shape can be read with a, i, u, e or o."
+      },
+      {
+       "q": "Each of the 35 squares in the grid is either inked or blank. With 1 square you can make 2 pictures; with 2 squares, 4; with 3 squares, 8. What happens to the count each time you add a square?",
+       "a": "It doubles. With 35 squares there are more than 34 thousand million possible pictures, and only a tiny number of them look like letters.",
+       "hint": "2, 4, 8, 16..."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Brahmi and its children",
+     "when": "From about 250 BCE to today",
+     "text": "Around 250 BCE the emperor Ashoka had messages cut into rocks and stone pillars across his empire, from Afghanistan to Karnataka. Most are in a script we call Brahmi. These are the oldest Indian writings whose dates everyone accepts. In the south, short Brahmi writings in the Tamil language were cut on the rock beds of caves near Madurai and scratched on pots; this southern form is called Tamil-Brahmi or Tamili.\n\nOver the centuries people forgot how to read Brahmi. In the 1830s scholars working in Kolkata, among them James Prinsep at the mint, with Indian pandits beside them and earlier partial readings to build on, worked the letters out again by comparing many inscriptions and coins. The Tamil cave writings puzzled readers for decades longer, until K. V. Subrahmanya Aiyer showed in 1924 that their language was Tamil.\n\nBrahmi changed slowly, as handwriting does, differently in each region. Northern forms became angular and led to Devanagari, with its line along the top, to Bengali and Assamese, Gujarati, Odia and Gurmukhi (given its settled form in the 1500s, by tradition by Guru Angad). Southern forms became rounder. One southern script was the shared parent of Telugu and Kannada, which is why the two still look like sisters. Malayalam script grew from a southern script called Grantha, and Tamil script from the same southern stock. A common explanation for the round shapes is that people wrote on palm leaves with a pointed pen, and long straight lines along the grain would split the leaf. This is likely but hard to prove.\n\nMonks and traders took southern Indian scripts across the sea, and the scripts of Sri Lanka, Myanmar, Thailand, Laos, Cambodia and old Java grew from them. Tibetan script came from a northern form.\n\nNew scripts are still being made. In 1925 Raghunath Murmu, a Santal teacher in Odisha, created Ol Chiki so that Santali could be written with letters fitted to its own sounds. In Hunan in China, women who were kept out of schools passed down a script of their own, Nüshu, from mother to daughter and friend to friend, and wrote letters and songs in it that the men around them could not read."
+    },
+    {
+     "type": "people",
+     "who": "Iravatham Mahadevan, and the women of Jiangyong who kept Nüshu",
+     "when": "Mahadevan 1930 to 2018; Nüshu was in use by the 1800s and probably earlier",
+     "where": "Tamil Nadu; Jiangyong county, Hunan, China",
+     "text": "Iravatham Mahadevan was a government officer who taught himself to read old inscriptions in his spare time. Over about forty years he visited the caves of Tamil Nadu, checked every Tamil-Brahmi inscription against the rock itself, and in 2003 published them all in one book with readings. Much of what is said about early Tamil writing rests on that work. He also made the standard list of the signs of the Indus cities, whose writing nobody has yet read.\n\nNüshu means 'women's writing'. Its signs are slanted and thin and mostly stand for syllables of the local language. Women wrote it on paper and fans and stitched it into cloth. Yang Huanyi, said to be the last woman who had learned it in the old way from other women, died in 2004. A Jain tradition in India also links writing to a woman: it says the first teacher, Rishabha, taught writing to his daughter Brahmi, and the script carries her name. That is a story, not a historical record, but it is a very old one.",
+     "credit": "Many of the Nüshu writers had their writings burned or buried with them when they died, as was the custom, so most of what they wrote is lost. The pandits who worked with Prinsep in the 1830s are rarely named in books about the decipherment."
+    },
+    {
+     "type": "open",
+     "q": "How old is writing in the south, and where did Brahmi come from?",
+     "views": [
+      {
+       "who": "The Tamil Nadu State Department of Archaeology, on Keeladi near Madurai (report of 2019)",
+       "view": "Diggers found pieces of pots scratched with Tamil-Brahmi letters, including names. A piece of charcoal from deep in one trench was dated in a laboratory to about 580 BCE. The department's report concluded that Tamil-Brahmi was in use by the 500s BCE, some three hundred years before Ashoka."
+      },
+      {
+       "who": "Archaeologists who urge caution, among them Bisnupriya Basak",
+       "view": "The date comes from charcoal, not from the inscribed pieces themselves. One date cannot settle it; they ask whether the written pieces came from the same layer, and want more dates and full publication. The other samples from the site range over several later centuries."
+      },
+      {
+       "who": "K. Rajan (digs at Porunthal and Kodumanal in Tamil Nadu) and Robin Coningham's team (Anuradhapura in Sri Lanka)",
+       "view": "They too have reported Brahmi letters on pots from layers dated before Ashoka, to around the 400s BCE. If these hold, Brahmi was used by traders in the south before the emperor's edicts."
+      },
+      {
+       "who": "On where Brahmi came from",
+       "view": "Some scholars think its makers knew the Aramaic script of West Asia and redesigned it for Indian sounds. Others think it was invented within India. A few have tried to link it to the unread signs of the Indus cities, more than a thousand years older; no link has been shown. More digging and more dates will decide this, and an honest answer today is 'not yet known'."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in your key card: the {myLetters} consonant shapes of your invented script, the vowel marks and the cancel mark. Write your name in it ({nameShapes} shapes) and in two real scripts. Then draw your 5 by 7 grid letter. Under it write which kind of script yours is, and one thing about it that a new reader found hard.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "n": 5,
+   "title": "Grammar is a pattern you already know",
+   "question": "Is grammar a set of rules someone made up for school, or something I already have in my head?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 2 you tried to mix two languages wrongly, and everyone at home agreed it sounded wrong. That feeling is grammar. Try another: say 'Mango a ate Meena'. Something in you objects at once, though nobody ever told you a rule against it. Every language has patterns like this: for the order of words, for showing when something happened, for who is being spoken to and how much respect they are owed. The patterns differ from language to language, and each is complete. Today you test your family's hidden rules with a made-up word, and compare how Tamil, Hindi, Malayalam and English build the same sentence.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 14H38V30H8Z"
+       ],
+       [
+        "paper",
+        "M45 14H75V30H45Z"
+       ],
+       [
+        "fill",
+        "M82 14H112V30H82Z"
+       ],
+       [
+        "paper",
+        "M8 46H38V62H8Z"
+       ],
+       [
+        "fill",
+        "M45 46H75V62H45Z"
+       ],
+       [
+        "paper",
+        "M82 46H112V62H82Z"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        24,
+        "Meena"
+       ],
+       [
+        60,
+        24,
+        "mango"
+       ],
+       [
+        97,
+        24,
+        "ate"
+       ],
+       [
+        23,
+        56,
+        "Meena"
+       ],
+       [
+        60,
+        56,
+        "ate"
+       ],
+       [
+        97,
+        56,
+        "mango"
+       ],
+       [
+        60,
+        8,
+        "Tamil, Hindi, Malayalam"
+       ],
+       [
+        60,
+        72,
+        "English"
+       ]
+      ],
+      "caption": "Two rows of three word cards. The top row, for Tamil, Hindi and Malayalam, reads Meena, mango, ate. The bottom row, for English, reads Meena, ate, mango. The action card is shaded in both."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The wug test, and three word cards",
+     "need": "Paper, a pencil, scissors (a grown-up cuts if needed), and as many family members as you can find, speaking as many languages as you can find.",
+     "steps": [
+      {
+       "t": "Draw a small round creature with two legs. Show the drawing to someone and say: 'This is a wug.' Draw a second one. Say: 'Now there is another one. There are two of them. There are two ...?' Let them finish the sentence. Do this in English first."
+      },
+      {
+       "t": "Now do it in each language of your home. In Tamil, 'Idhu oru wug. Ippo rendu ...?' In Hindi, Telugu, Kannada, Malayalam, Bengali or Marathi, ask the same way. Write down exactly what each person says for 'two of them'."
+      },
+      {
+       "t": "Invent an action. 'This girl knows how to pim. She is pimming now. Yesterday she did the same thing. Yesterday she ...?' Try it in each home language too, using the made-up word as a verb. Write down each answer."
+      },
+      {
+       "t": "Nobody has ever heard 'wug' or 'pim' before. Look at your answers and find the piece each person added. Did everyone speaking the same language add the same piece?"
+      },
+      {
+       "t": "Cut three cards and write on them: MEENA, MANGO, ATE. Lay them in every order you can find. Count the orders. For each one, say it aloud in English and decide: normal, strange but understandable, or wrong?"
+      },
+      {
+       "t": "Turn the cards over and write the same three words in another home language, for example MEENA, MAAMBAZHAM, SAAPITTAAL in Tamil, or MEENA, AAM, KHAYA in Hindi. Lay out every order again and judge each. Which order feels most normal now?"
+      },
+      {
+       "t": "Ask a grown-up how they would say 'you ate' to a small child, to a friend, and to a respected elder, in each home language. Write the three forms side by side."
+      }
+     ],
+     "record": [
+      {
+       "k": "wugAnswer",
+       "label": "What my family said for two of them, in one home language"
+      },
+      {
+       "k": "orders",
+       "label": "Different orders of three cards",
+       "unit": "orders"
+      },
+      {
+       "k": "youWords",
+       "label": "Different words for 'you' in my home languages",
+       "unit": "words"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Linguists have checked the normal order of the doer, the thing and the action in more than a thousand languages. Which order is the most common in the world?",
+     "options": [
+      "Meena ate mango (English order)",
+      "Meena mango ate (Tamil and Hindi order)",
+      "Ate Meena mango"
+     ],
+     "answer": 1,
+     "why": "In one large survey of 1,376 languages, the order doer, thing, action was the commonest, a little ahead of the English order. Tamil, Hindi, Telugu, Kannada, Malayalam, Bengali, Marathi, Japanese, Korean and Turkish all use it. If you chose the English order, you chose the second most common. Schoolbooks written in English sometimes call it the 'normal' order, but more of the world's languages do it the other way."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The six orders of three cards",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "MEENA MANGO ATE (doer, thing, action). 564 of the 1,376 languages surveyed. Tamil, Hindi, Malayalam, Telugu, Kannada, Bengali, Odia, Punjabi, Santali, Manipuri, Japanese, Turkish."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "MEENA ATE MANGO (doer, action, thing). 488 languages. English, Mandarin Chinese, Swahili, Indonesian, and in India Khasi of Meghalaya."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "ATE MEENA MANGO (action, doer, thing). 95 languages. Welsh, Irish, classical Arabic, Tagalog."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "ATE MANGO MEENA (action, thing, doer). 25 languages. Malagasy, the language of Madagascar, is the best-known one."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "MANGO ATE MEENA (thing, action, doer). 11 languages. Hixkaryana, spoken beside a river in Brazil, is one."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "MANGO MEENA ATE (thing, doer, action). Only 4 languages in the survey. Another 189 languages have no single normal order: their word endings show who did what, so the words can move freely."
+       }
+      ]
+     },
+     "do": "Slide through the six orders. For each, lay your three cards the same way and say it aloud.",
+     "see": "All six orders are used by some people on Earth as the ordinary way to talk, and children learn each of them with equal ease. The numbers come from one survey led by the linguist Matthew Dryer; other counts differ a little. Notice also that in Tamil, Hindi and Malayalam you can move the words around for emphasis far more freely than in English, because endings such as Tamil '-ai' and Hindi 'ko' or 'ne' mark who did what."
+    },
+    {
+     "type": "know",
+     "title": "The same sentence in four languages",
+     "text": "Take 'Meena ate a mango' and 'I came', and look at what each language makes you say.\n\nGENDER. Hindi sorts every noun into one of two groups, called masculine and feminine, and verbs change to match: a boy says 'main aaya' (I came) and a girl says 'main aayi'. A chair is in one group and a door in the other, for no reason to do with chairs or doors. Tamil sorts differently: one group for humans and gods, another for everything else, and only in the first group does the verb show he, she or respected they: 'vandhaan', 'vandhaal', 'vandhaar'. Malayalam verbs do not change at all for who is doing: 'vannu' means came whether I, you, she or they came. English marks gender only in 'he' and 'she'. Bengali does not even do that: 'se' means he or she.\n\nTIME. English mostly changes the verb or adds a helper: eat, ate, will eat. Tamil, Malayalam and Hindi add or change pieces at the end of the verb. Your 'pim' test showed your family doing this to a word they had never heard.\n\nRESPECT. English has one 'you' for everybody. It once had two, 'thou' for one close person and 'you' for respect, and lost the first. Hindi has three: 'tu', 'tum', 'aap'. Tamil has 'nee' and 'neengal'. Malayalam has 'nee', 'ningal' and more. You counted {youWords} in your home. Choosing among them is grammar, and it is also a statement about who stands where. People have argued, and still argue, about whether such choices are courtesy or a way of keeping some people low, and many families have changed which 'you' they use with children, elders and workers.\n\nWE. Tamil, Telugu, Malayalam, Marathi and Gujarati make a difference English cannot: 'we including you' and 'we but not you'. In Tamil, 'naam' includes the listener and 'naangal' leaves the listener out. In English 'we are going for ice cream' leaves a child wondering.\n\nEach language makes some things compulsory and leaves others to be guessed. None of them is more logical than another.",
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "math",
+     "title": "How many orders?",
+     "text": "You found {orders} orders for three cards. Here is how to be sure you found them all. The first place can take any of the 3 cards. Whatever you put there, 2 cards are left for the second place. Then only 1 card is left for the last place.\n\nAdd one more card, such as YESTERDAY, and the count jumps. This is why a child cannot learn a language by memorising whole sentences. There are too many. A child must be working out patterns.",
+     "worked": [
+      {
+       "t": "Three cards",
+       "eq": "3 × 2 × 1 = 6"
+      },
+      {
+       "t": "Four cards",
+       "eq": "4 × 3 × 2 × 1 = 24"
+      },
+      {
+       "t": "Five cards",
+       "eq": "5 × 24 = 120"
+      },
+      {
+       "t": "Share of surveyed languages using the Tamil and Hindi order",
+       "eq": "564 of 1,376, about 4 in every 10"
+      }
+     ],
+     "ask": [
+      {
+       "q": "With four cards there are 24 orders. How many of them did your family judge 'normal' in English? Try it and count.",
+       "a": "Usually only one or two, such as 'Yesterday Meena ate mango' and 'Meena ate mango yesterday'.",
+       "hint": "Lay them out; do not guess."
+      },
+      {
+       "q": "How many orders are there for six cards?",
+       "a": "720.",
+       "hint": "6 times the answer for five cards."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jean Berko Gleason",
+     "when": "Born 1931; the wug test was published in 1958",
+     "where": "Boston, USA",
+     "text": "Jean Berko was a student when she wanted to find out whether small children know grammar rules or only repeat what they have heard. Asking them about real words could not settle it, since a child might simply remember 'dogs'. So she drew a little creature, named the creature a wug, and invented other words such as 'to rick' and 'to bing'. Children of four to seven said 'wugs' and 'ricked' with no trouble. They had never heard these words, so they could not be copying. They were using rules they had built for themselves.\n\nHer drawing has since been tried in many languages, and you ran her experiment today on your own family. In your home the answer for two of them was: {wugAnswer}."
+    },
+    {
+     "type": "people",
+     "who": "Panini, the grammarians before and after him, and Tolkappiyar",
+     "when": "Panini: perhaps around the 400s BCE, though scholars differ by a century or more. The Tolkappiyam: dated by different scholars anywhere from a few centuries BCE to a few centuries CE",
+     "where": "Panini is linked to Shalatura, in the north-west, in today's Pakistan. The Tolkappiyam comes from the Tamil country",
+     "text": "Panini composed a description of the Sanskrit of his time in just under 4,000 very short rules, arranged in eight chapters, which is what its name, Ashtadhyayi, means. It was made to be memorised and spoken; it was written down later. He invented short code-names for groups of sounds and for word-pieces, and rules that feed into other rules, so that a huge number of correct words can be built from a small list of roots and endings. Linguists in the 1800s and 1900s learned a great deal from it, and people who design computer languages have pointed out how much its method resembles theirs. Panini names about ten earlier grammarians, whose own works are lost, and later scholars such as Katyayana and Patanjali tested, corrected and explained his rules. Almost nothing is known for certain about his life.\n\nThe Tolkappiyam is the oldest Tamil grammar that survives. It has three books: one on sounds and letters, one on words, and one on the subject matter of poetry, where it sorts poems of love and of public life by landscape: hills, forest, fields, seashore and dry land. A grammar that includes poetry is unusual, and it tells you what its makers thought language was for. Tradition names its author Tolkappiyar; some scholars think the text grew in layers over time.\n\nBoth works describe one language closely. Neither says its language is better than others, and it would be a misuse of them to say so. Around the 700s CE, Sibawayh, a Persian scholar working in Basra, did the same for Arabic.",
+     "credit": "Panini's rules describe speech that ordinary people were already using. The speakers whose language he recorded, and the earlier grammarians whose works are lost, made his work possible."
+    },
+    {
+     "type": "open",
+     "q": "Are children born with grammar ready in their minds, or do they work it all out from what they hear?",
+     "views": [
+      {
+       "who": "Noam Chomsky and those who follow his approach, from the late 1950s",
+       "view": "Children hear broken, unfinished speech and still build a full grammar quickly. So humans must be born with a framework for grammar, the same for every language, and a child only has to find which settings their own language uses."
+      },
+      {
+       "who": "Michael Tomasello and other researchers who record children hour by hour",
+       "view": "Children start with pieces they have heard many times and slowly notice patterns across them. General skills, such as following another person's attention and spotting patterns, are enough. No special grammar framework is needed."
+      },
+      {
+       "who": "Researchers studying new sign languages, such as Ann Senghas",
+       "view": "Deaf children in Nicaragua who were brought together with no shared language built one, with grammar, within a few years (session 7). Both sides claim this as support."
+      },
+      {
+       "who": "On Panini: Rishi Rajpopat, in a Cambridge thesis of 2022, and his critics",
+       "view": "He proposed a new way to read one rule that decides which of two clashing rules wins, and said it makes the grammar work almost like a machine. Several Sanskrit scholars have replied that the proposal fails for some words and that the traditional reading stands. That argument is still going on."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your wug and write what each person said for two of them, in each language. Then make a table with four columns (Tamil, Hindi, Malayalam, English, or the languages of your own home) and three rows: 'Meena ate a mango', 'I came', and 'you' to a child, a friend and an elder. Fill in what you can and leave gaps to ask about later. Circle the word that does the action in every box, and see where it sits.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "families",
+   "n": 6,
+   "title": "Language families: who is related to whom",
+   "question": "Why does 'two' sound almost the same in Hindi and Bengali, and in Tamil and Malayalam, but not across the two pairs?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 3 you saw words travel from one language into another. Today's likenesses are of a different kind. Say 'two' in Hindi (do), Bengali (dui), Marathi (don) and Punjabi (do). Now in Tamil (irandu), Malayalam (randu), Kannada (eradu) and Telugu (rendu). Inside each group the words are plainly cousins. Nobody borrowed them: people do not usually need to borrow a word for two. They are alike because each group was once a single language, long ago, whose speakers spread out and slowly began to speak differently. Languages have families. India is home to at least five of them, which is more than almost any other country.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M30 12V24M30 24L14 40M30 24L30 40M30 24L46 40"
+       ],
+       [
+        "thin",
+        "M90 12V24M90 24L74 40M90 24L90 40M90 24L106 40"
+       ],
+       [
+        "soft",
+        "M22 4H38V12H22Z"
+       ],
+       [
+        "soft",
+        "M82 4H98V12H82Z"
+       ],
+       [
+        "red",
+        "M52 56L68 56"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        46,
+        "do"
+       ],
+       [
+        30,
+        46,
+        "dui"
+       ],
+       [
+        46,
+        46,
+        "don"
+       ],
+       [
+        74,
+        46,
+        "irandu"
+       ],
+       [
+        90,
+        52,
+        "randu"
+       ],
+       [
+        106,
+        46,
+        "rendu"
+       ],
+       [
+        60,
+        64,
+        "not related by birth"
+       ],
+       [
+        60,
+        76,
+        "two families, one word: 'two'"
+       ]
+      ],
+      "caption": "Two small family trees side by side. The left one ends in do, dui and don. The right one ends in irandu, randu and rendu. Between them a red line says the two families are not related by birth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The cousin-word hunt",
+     "need": "Paper and a pencil, and every speaker of every language you can reach: at home, next door, on the phone.",
+     "steps": [
+      {
+       "t": "Rule a table with five rows: TWO, THREE, EYE, NAME, MILK. These are everyday words that languages rarely borrow. Make a column for each language you can find a speaker for. Aim for at least four."
+      },
+      {
+       "t": "Fill in what people tell you. Here are some to start you off and to check against. TWO and THREE: Hindi do, teen; Bengali dui, tin; Marathi don, teen; Gujarati be, tran; Tamil irandu, moondru; Malayalam randu, moonnu; Kannada eradu, mooru; Telugu rendu, moodu; Santali bar, pe; Khasi ar, lai; Manipuri (Meitei) ani, ahum; Bodo nwi, tham; Tibetan nyi, sum."
+      },
+      {
+       "t": "NAME: Hindi naam, Bengali naam, Marathi naav, Persian naam, English name; Tamil peyar or per, Malayalam peru, Telugu peru, Kannada hesaru. MILK: Hindi doodh, Bengali dudh, Marathi doodh; Tamil paal, Malayalam paal, Telugu paalu, Kannada haalu. EYE: Hindi aankh, Bengali chokh; Tamil kan, Malayalam kannu, Kannada kannu, Telugu kannu."
+      },
+      {
+       "t": "Colour the boxes. Give the same colour to words in a row that look like cousins. Do not expect them to be identical: look for the same skeleton of sounds."
+      },
+      {
+       "t": "Look down the Kannada column. Where Tamil has 'p' at the start (paal, peyar), Kannada has 'h' (haalu, hesaru). Ask a Kannada speaker for 'flower' and 'tooth' and compare with Tamil 'poo' and 'pal'. A change that happens the same way in word after word is the strongest sign that two languages are sisters, and that the likeness is not chance."
+      },
+      {
+       "t": "Now a trap. Add a row for MOTHER and one for FATHER. You will find 'ma', 'amma', 'mama', 'aayi' and 'appa', 'baba', 'papa', 'abba' all over the world, in languages with no connection. These are among the first sounds any baby can make, and parents everywhere have taken them as names for themselves. So these two words prove nothing about families."
+      },
+      {
+       "t": "Score pairs of languages. Linguists do not trust one look-alike pair of words, since any two languages have a few by accident. They count. Give one point for each of the five rows where two languages have cousin words. Tamil and Malayalam should score 5 out of 5. Hindi and Bengali score 4 (the eye words differ). Hindi and Persian score 2. Tamil and Hindi score 0. Score every pair in your table: with 4 languages there are 6 pairs, and with 5 there are 10."
+      },
+      {
+       "t": "Count how many colour groups your table needs. Each group is a guess at a family."
+      }
+     ],
+     "record": [
+      {
+       "k": "tableLangs",
+       "label": "Languages in my table",
+       "unit": "languages"
+      },
+      {
+       "k": "groups",
+       "label": "Colour groups (families) I found",
+       "unit": "groups"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Persian is spoken in Iran and Tamil in the south of India. Which is the closer relative of Hindi?",
+     "options": [
+      "Tamil, because it is spoken in the same country",
+      "Persian, though it is spoken far away",
+      "Neither is related to Hindi"
+     ],
+     "answer": 1,
+     "why": "Hindi and Persian are distant cousins in one huge family, called Indo-European, which also holds Bengali, Marathi, Sanskrit, English, Russian and Greek. Compare Hindi 'naam' and 'do' with Persian 'naam' and 'do', and English 'name' and 'two'. Tamil belongs to a different family, Dravidian. If you chose Tamil, your reasoning was sensible, and it points to something true: after living side by side for thousands of years, Hindi and Tamil share a great deal that Hindi and English do not, as you will read below. Being related by birth and growing alike as neighbours are two different things."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       6,
+       3
+      ],
+      "what": "Times a language has split"
+     },
+     "do": "Start with one language at the top. Each step down, every group of speakers divides in two: some stay, some move across a river or a mountain. Slide from 1 to 6 and count the languages in the bottom row.",
+     "see": "After six splits one language has become 64. This is a simple picture. Real languages do not split neatly in two at regular times: some divide into many, some die out, and neighbours keep borrowing from each other long after they part. The idea it shows is real, though: small changes that pile up separately, over many grandmothers and granddaughters, turn one language into many. Nobody decides to do this, and no generation notices it happening.",
+     "wish": "A language family tree the child can open branch by branch. Five trunks side by side for the families of India (Indo-Aryan within Indo-European, Dravidian, Austroasiatic, Tibeto-Burman, the Andaman families), plus a few languages standing alone. Tapping a trunk opens its main branches and then the languages, each showing the word for 'two' and 'three', so cousins can be compared. A time slider fades in the branches from old to recent, and dotted sideways lines show borrowing between neighbours in different families."
+    },
+    {
+     "type": "know",
+     "title": "The families of India",
+     "text": "INDO-ARYAN (a branch of Indo-European). Hindi, Urdu, Bengali, Marathi, Gujarati, Punjabi, Odia, Assamese, Nepali, Konkani, Sindhi, Kashmiri, Sinhala in Sri Lanka, and older Sanskrit, Pali and the Prakrits. About three in four people in India speak a language of this branch.\n\nDRAVIDIAN. Tamil, Telugu, Kannada, Malayalam and Tulu in the south; Gondi, Kurukh and Kui in central and eastern India; and Brahui, spoken far away in Balochistan in Pakistan. About one in five people in India.\n\nAUSTROASIATIC. Santali, Mundari, Ho and Sora in Jharkhand, Odisha and Bengal, and Khasi in Meghalaya. Their relatives are Khmer in Cambodia and Vietnamese.\n\nTIBETO-BURMAN (part of the Sino-Tibetan family). Manipuri, Bodo, Mizo, Garo, the many Naga languages, Ladakhi, Sikkimese and dozens more along the Himalaya and in the north-east. Their distant relatives include Tibetan, Burmese and the Chinese languages.\n\nTHE ANDAMAN FAMILIES. The languages of the Great Andamanese people form one family, and those of the Jarawa and Onge another. They have no known relatives anywhere. The Sentinelese language has never been recorded.\n\nThere are also Tai languages in Assam and Arunachal, such as Khamti, related to Thai. And there are languages with no known family at all. Nihali, spoken by a small community on the border of Maharashtra and Madhya Pradesh, is one.\n\nThe size of a family says nothing about worth. A language with two thousand speakers has a grammar as full as one with fifty crore.\n\nLiving things have family trees too, worked out in a similar way, by comparing likenesses and asking which were inherited from a shared ancestor. Charles Darwin noticed the parallel himself.",
+     "unit": "sci.evolution.family-tree-of-life"
+    },
+    {
+     "type": "know",
+     "title": "Born alike, or grown alike?",
+     "text": "Your table showed that Tamil and Hindi have different core words. Yet in sessions 1 and 5 you found things they share that English lacks: curled-back retroflex sounds, and the order doer, thing, action. Add a third: echo words. Hindi says 'chai-vai', Tamil says 'puli-gili', Telugu and Bengali do the same, meaning 'tea and such', 'tigers and the like'.\n\nIn 1956 the linguist Murray Emeneau described India as a 'linguistic area': a region where languages from unrelated families have lived together so long, with so many people speaking two or three of them, that they have grown alike. Features passed between neighbours in every direction. Indo-Aryan languages very likely gained their retroflex sounds through contact with languages already in the subcontinent; Dravidian and Munda languages took thousands of words and some grammar from Indo-Aryan.\n\nSo each language of India has two kinds of kin: its family by birth, and its neighbours of thousands of years. A Tamil speaker and a Hindi speaker share less by birth than a Hindi speaker and an English speaker, and far more by neighbourhood.\n\nHow old is language itself? Nobody knows. Speech leaves no fossils. Comparing words can take us back perhaps six to ten thousand years before time has rubbed out the evidence. Our species is far older than that, and most researchers think people have been talking for at least many tens of thousands of years.",
+     "unit": "sci.evolution.human-origins"
+    },
+    {
+     "type": "people",
+     "who": "Anvita Abbi and Boa Sr",
+     "when": "Abbi's work in the Andamans from about 2001; Boa Sr died on 26 January 2010",
+     "where": "The Andaman Islands",
+     "text": "Anvita Abbi is a linguist from Delhi who has spent her working life recording small languages of India. In the Andaman Islands she sat for years with the last speakers of the Great Andamanese languages, wrote a grammar and a dictionary with them, and showed that Great Andamanese is a separate family from the languages of the Jarawa and Onge. She found that its grammar is built around the body: small pieces attached to words say whether a thing relates to the mouth, the hand, the back or the inside.\n\nOne of her teachers was Boa Sr, an elder of about 85 and the last person who spoke the Bo language fluently. For years after her parents died Boa had no one to talk to in Bo, and she sang to herself and spoke to the birds, whom her people regard as ancestors. She survived the tsunami of 2004. Abbi recorded her songs. When Boa Sr died in 2010 the Bo language fell silent.",
+     "credit": "Boa Sr, Nao Jr, Boro, Licho and the other elders were the experts; the grammar exists because they chose to teach. The Great Andamanese were several thousand people when the British set up a prison colony on their islands in 1858. Disease and violence brought by outsiders left only a few dozen."
+    },
+    {
+     "type": "history",
+     "title": "How the families were noticed",
+     "when": "1500s to 1900s",
+     "text": "People had long noticed likenesses between languages. In the 1580s an Italian merchant in Goa, Filippo Sassetti, wrote home that Sanskrit number words resembled Italian ones. In 1786 William Jones, a British judge in Kolkata who had learned Sanskrit from pandits there, said in a lecture that Sanskrit, Greek and Latin were too alike to be so by accident and must have 'sprung from some common source'. That sentence became famous, and the study of language families grew from it in Europe.\n\nJones also assumed that all the languages of India came from Sanskrit. In 1816 Francis Whyte Ellis, an official in Chennai, working closely with Indian scholars at the college there, among them Pattabhirama Shastri, showed that Tamil, Telugu and Kannada are related to each other and are not descended from Sanskrit. In 1856 Robert Caldwell published a full comparison and gave the family the name Dravidian. The Munda and Tibeto-Burman families were recognised later in the 1800s.",
+     "credit": "The pandits and munshis who taught Jones and Ellis their languages, and often pointed out the patterns, appear in the old books mostly without names."
+    },
+    {
+     "type": "open",
+     "q": "Where did these families come from, and how did they reach where they are?",
+     "views": [
+      {
+       "who": "Most historical linguists, and geneticists such as the large team that published in the journal Science in 2019",
+       "view": "The Indo-European family began outside India, probably on the grasslands north of the Black Sea and Caspian Sea, and its Indo-Aryan branch arrived in the north-west of the subcontinent after about 2000 BCE with people who mixed with those already living here."
+      },
+      {
+       "who": "Scholars who argue for an origin within India, such as Shrikant Talageri",
+       "view": "The Indo-European languages began in India and spread outward from here. They point to the great age of the Vedic texts and to the lack of any memory of arrival in them. Most linguists are not persuaded, but the view is seriously held."
+      },
+      {
+       "who": "On Dravidian",
+       "view": "Some researchers think Dravidian languages were once spoken over much more of the subcontinent, and point to Brahui in Balochistan and to Dravidian words in early Sanskrit. Asko Parpola and Iravatham Mahadevan argued that the people of the Indus cities may have spoken an early Dravidian language. As their writing cannot be read, this cannot be tested yet."
+      },
+      {
+       "who": "What everyone can agree on",
+       "view": "Every language spoken in India today has been here for thousands of years and has been shaped here. Where a family's oldest ancestor was spoken says nothing about who belongs. The evidence comes from words, old texts, digging and DNA, and these do not yet fit into one story."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in your cousin-word table with its {tableLangs} languages and {groups} colour groups. Under it draw a tree for one group, with the languages you tested at the tips of the branches. Then write two lists for one language of your home: 'family by birth' and 'neighbours it has grown like'. Write one question about language families that you would like someone to answer one day.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "n": 7,
+   "title": "Languages of the hands",
+   "question": "Can a language have no sound at all?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 1 you learned that speech needs air, a buzz and a shape. Now think of two friends talking across a noisy railway platform, or through a closed bus window, with their hands and faces. If they are deaf and using Indian Sign Language, they are not acting things out or spelling words in the air. They are using a full language, with its own words, its own grammar and its own jokes, which is not Hindi or English or Tamil put onto the hands. Everything you have found so far about languages (they have building blocks, patterns, families, and children learn them without lessons) is true of sign languages. Today you learn how a sign is built, and a few real signs.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M52 12A8 8 0 1 0 68 12A8 8 0 1 0 52 12Z"
+       ],
+       [
+        "paper",
+        "M48 24H72L76 58H44Z"
+       ],
+       [
+        "thin",
+        "M48 28L36 40L50 20"
+       ],
+       [
+        "thin",
+        "M72 28L86 36L98 28"
+       ],
+       [
+        "red",
+        "M50 20L58 16"
+       ],
+       [
+        "fold",
+        "M56 18C66 24 78 26 90 24"
+       ],
+       [
+        "dark",
+        "M96 24L102 30L100 22Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        44,
+        "hand at the chin"
+       ],
+       [
+        100,
+        40,
+        "moves forward"
+       ],
+       [
+        60,
+        70,
+        "THANK YOU"
+       ],
+       [
+        60,
+        78,
+        "shape + place + movement + face"
+       ]
+      ],
+      "caption": "A person signing. One flat hand starts at the chin and a dotted arrow shows it moving forward, away from the face. The label says thank you: shape, place, movement and face together."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build signs from their parts",
+     "need": "Your hands and face, a mirror, and a partner. If a grown-up can help you go online, the free video dictionary of the Indian Sign Language Research and Training Centre (ISLRTC), where deaf signers show each sign.",
+     "steps": [
+      {
+       "t": "First, a silent minute. With a partner, agree to use no voice and no mouthing of words for one minute, and try to ask for a glass of water and say where you want to go tomorrow. Notice how much your face and eyes start to do."
+      },
+      {
+       "t": "THANK YOU in Indian Sign Language. Hold one hand flat, fingers together. Touch the fingertips to your chin or lower lip. Move the hand forward and a little down, away from your face, towards the person you are thanking. Look at them and let your face be warm."
+      },
+      {
+       "t": "NAMASTE. Bring your two palms together in front of your chest and dip your head and shoulders a little. In sign, the dip is part of the word: without it the sign is not complete."
+      },
+      {
+       "t": "I and YOU. Point to your own chest with one finger for I. Point towards the person in front of you for YOU. Pointing is real grammar in sign languages. A signer can also point to an empty spot, name a person there, and afterwards point back to that spot to mean 'she' or 'he'."
+      },
+      {
+       "t": "A QUESTION. Sign YOU, then raise your eyebrows and lean your head forward a little. The eyebrows turn it into a question, as the rising tune of your voice does in speech. In Indian Sign Language the question word usually comes last: a signer asks YOUR NAME WHAT? and the usual order of a sentence puts the action at the end, the way Tamil and Hindi do."
+      },
+      {
+       "t": "Now change one part only. Make the THANK YOU hand but start at your forehead. Make it at the chin but with a fist. You have made something that is not THANK YOU, and might be another sign or no sign at all. Signs are built from a small set of parts, just as spoken words are built from a small set of sounds."
+      },
+      {
+       "t": "If you can watch the ISLRTC videos, learn three more signs from a deaf signer there: a colour, a food and a family member. If there is a deaf person in your family or neighbourhood who is happy to teach you, they are the best teacher. Ask for your name sign: deaf people give each person a sign of their own."
+      }
+     ],
+     "record": [
+      {
+       "k": "signs",
+       "label": "Signs I can make and my partner can read",
+       "unit": "signs"
+      },
+      {
+       "k": "silentMin",
+       "label": "What I managed to say in the silent minute"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A deaf person from Chennai meets a deaf person from Delhi, and then a deaf person from the United States. What is most likely?",
+     "options": [
+      "Sign language is the same everywhere, so all three chat easily",
+      "The two Indians sign Indian Sign Language with some local differences; the American uses a different language",
+      "Each state of India has a sign language matching its spoken language"
+     ],
+     "answer": 1,
+     "why": "Sign languages grew up in deaf communities, so there are many, each with its own history. Indian Sign Language is used across India, with differences between cities rather like accents and local words. American Sign Language is unrelated to it and closer to French Sign Language, for reasons of history. If you chose the first answer, it is a very common belief. And if you chose the third: sign languages do not follow spoken ones. A deaf Tamilian and a deaf Punjabi share a language their hearing families do not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The five parts of a sign",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "HANDSHAPE. Flat hand, fist, one finger, curved hand and so on. Each sign language uses its own limited set of handshapes, as each spoken language uses its own set of sounds. For THANK YOU: a flat hand."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "PLACE. Where the sign is made: forehead, chin, chest, the other hand, the space in front. For THANK YOU: the chin."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "MOVEMENT. Straight, circling, tapping, twisting; once or repeated. For THANK YOU: forward, away from the face."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "PALM DIRECTION. Which way the palm faces. For THANK YOU: towards yourself. Turn it and the sign changes."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "FACE AND BODY. Eyebrows, mouth, head tilt, shoulders. They mark questions, 'not', how big, how much. A signer with a still face is like a speaker with a flat robot voice."
+       }
+      ]
+     },
+     "do": "Slide through the five parts. At each one, make THANK YOU and change only that part to see the sign break.",
+     "see": "Change any one part and you get a different sign, in the way that 'pal' and 'phal' differ by one puff. That is how a few dozen handshapes, places and movements can make many thousands of signs.",
+     "wish": "Two drawn hands and a face that perform a sign slowly and can be replayed: THANK YOU, NAMASTE, I, YOU and a question with raised eyebrows, based on reference video from deaf signers. Five small switches let the child change one part at a time (handshape, place, movement, palm direction, face) and see the sign become a different one. The signs must be checked by deaf Indian Sign Language users before being shown."
+    },
+    {
+     "type": "know",
+     "title": "A full language, and the brain treats it as one",
+     "text": "For a long time most hearing people, including teachers of deaf children, believed signing was only gesture. In 1960 William Stokoe, working at a college for deaf students in Washington, showed that signs are built from parts in a regular way. In 1965 he and two deaf colleagues, Dorothy Casterline and Carl Croneberg, published the first dictionary of a sign language made on those principles.\n\nLater evidence came from the brain. In most people the left side of the brain does much of the work of language. Ursula Bellugi and her colleagues studied deaf signers who had suffered a stroke. Those with damage on the left side lost their signing, in the same ways hearing people lose speech, even when they could still move their hands for other things. So the brain's language regions handle language itself, whether it arrives through the ears or the eyes.\n\nBabies show the same thing. Laura Ann Petitto found that deaf babies who see sign from birth babble with their hands at about the age hearing babies babble with their mouths, and go on to first signs and two-sign sentences on the timetable you saw in session 2.\n\nThe most striking case is a language being born. In Nicaragua, before the late 1970s, deaf children mostly lived apart from each other. When schools brought hundreds of them together, they pooled their home gestures, and the younger children who arrived each year turned that mixture into a full language with grammar, now called Nicaraguan Sign Language. No hearing teacher designed it.\n\nA deaf child who sees no sign and cannot hear speech may reach school age with no language at all. This has nothing to do with the child's mind. It happens when no language has been offered in a form the child can take in.",
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "know",
+     "title": "Hearing, and not hearing",
+     "text": "Sound reaches the brain by a chain: the eardrum, three tiny bones, and a coiled, fluid-filled tube lined with hair cells that turn movement into nerve signals. A person may be born deaf or become deaf if any part of that chain works differently, through inheritance, illness, loud noise or age.\n\nDeaf people describe themselves in different ways. Many say that being deaf is a difference more than a loss: they belong to a community with a language, a history and an art of storytelling and poetry made for the eye. Others, especially people who lost their hearing later, experience it as a loss. Hearing aids and cochlear implants help some people hear some sound; they do not make a person hearing, and how much they help varies a great deal.\n\nIndia has several sign languages besides the main one. In Alipur, a village in Karnataka where many families have deaf members across generations, deaf and hearing villagers share a village sign language. Nepal has Nepali Sign Language, which grew in its own deaf schools and community.",
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "people",
+     "who": "Dorothy Casterline, Sibaji Panda and Madan Vasishta",
+     "when": "Casterline 1928 to 2023; Vasishta's surveys in the 1970s; Panda's teaching from the early 2000s",
+     "where": "Hawaii and Washington, USA; Odisha, Mumbai and Delhi, India",
+     "text": "Dorothy Casterline was a deaf woman from Hawaii. As a young researcher she did much of the close work of the 1965 dictionary: watching film of signers, writing each sign down in the new notation and typing the whole book.\n\nMadan Vasishta grew up in a village in Himachal Pradesh and became deaf as a boy. He later studied and taught at Gallaudet, the university for deaf students in Washington. In the 1970s he and his colleagues travelled to Delhi, Mumbai, Kolkata and Bengaluru and recorded how deaf people signed. They showed that the signing across these cities was one language with local varieties. People had said until then that India had no sign language.\n\nSibaji Panda, a deaf linguist from Odisha, was the first deaf person to teach the Indian Sign Language courses that began at a national institute in Mumbai in 2001, courses designed with the linguists Ulrike Zeshan and Madan Vasishta. He has trained many of India's sign language teachers and interpreters and studied the village signing of Alipur. In 2015 the government set up the Indian Sign Language Research and Training Centre in Delhi, after years of campaigning by deaf organisations. Its video dictionary began with 3,000 words in 2018 and has grown to about 10,000.",
+     "credit": "For years Dorothy Casterline and Carl Croneberg were left out when people told the story of the first dictionary. The deaf people in four Indian cities who signed for the 1970s survey are not named in it."
+    },
+    {
+     "type": "history",
+     "title": "A hundred years of 'hands down'",
+     "when": "1880 to today",
+     "text": "In 1880 a meeting of teachers of deaf children in Milan, Italy, voted that deaf children should be taught only through speech and lip-reading, and that signing should be kept out of schools. Almost all who voted were hearing. For about a hundred years after, in many countries, deaf children were punished for signing in class, sometimes by having their hands tied. Deaf teachers lost their jobs. Children signed anyway, in dormitories and playgrounds, and that is how sign languages were kept alive and passed on.\n\nSchools for deaf children opened in India from the 1880s, in Mumbai, Kolkata and Tamil Nadu, and most of them also taught by speech alone. Deaf Indians passed their language on to one another in hostels, clubs and sports meets.\n\nIn 2010 the same international congress of educators formally said the Milan decision had been wrong and expressed regret. India's Rights of Persons with Disabilities Act of 2016 names sign language as a language and a means of education. Deaf organisations in India are campaigning for Indian Sign Language to be recognised as an official language alongside the others. At the time of writing that has not happened."
+    },
+    {
+     "type": "open",
+     "q": "What should a deaf baby be given first: sign, speech with hearing devices, or both?",
+     "views": [
+      {
+       "who": "The World Federation of the Deaf and India's national deaf associations",
+       "view": "Every deaf child has a right to sign language from birth. Sign is fully open to a deaf child's eyes, so the child is sure of having a first language. Speech and writing can be added."
+      },
+      {
+       "who": "Educators who teach listening and speech, and many surgeons who fit cochlear implants",
+       "view": "With an implant fitted early and steady practice, many deaf children learn to hear and speak well enough for ordinary schools. Some of them have advised families to avoid sign so the child practises listening."
+      },
+      {
+       "who": "Researchers on language deprivation, among them the deaf scientist Wyatte Hall",
+       "view": "Implants help some children greatly and others little, and nobody can tell in advance. A child who is given only speech and does not catch it loses the early years when language is learned most easily. They advise sign from the start, with speech as well if the family wishes. Studies so far do not show that signing harms speech."
+      },
+      {
+       "who": "Many families",
+       "view": "Nine out of ten deaf children are born to hearing parents who know no sign and must decide quickly, often far from any sign class. What they can choose depends on what is on offer near them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the sign THANK YOU as three small pictures: start, middle, end, with an arrow for the movement. Label its five parts. Write how many signs you and your partner can now read ({signs}), and what you managed to say in your silent minute ({silentMin}). Then write two things that are the same about a signed language and a spoken one, and one thing a signed language can do that a spoken one cannot.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "poetry",
+   "n": 8,
+   "title": "Poems, proverbs and riddles: the maths inside a verse",
+   "question": "Why do poems and proverbs stick in my head when ordinary sentences do not?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask anyone at home to say a proverb, a lullaby or a line of a song from their childhood. They can, word for word, decades later, though they cannot repeat what they said at breakfast. Before writing was common, this was how a community kept what it knew: in rhythm. In session 5 you saw that grammar is pattern. Poetry adds a second pattern on top, a pattern of long and short sounds, and that pattern can be counted. Mathematicians in India discovered some famous number patterns while counting the rhythms of verse. Today you count them too, and you collect a proverb and a riddle from an elder.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M10 30H30V40H10Z"
+       ],
+       [
+        "paper",
+        "M34 30H44V40H34Z"
+       ],
+       [
+        "fill",
+        "M48 30H68V40H48Z"
+       ],
+       [
+        "paper",
+        "M72 30H82V40H72Z"
+       ],
+       [
+        "paper",
+        "M86 30H96V40H86Z"
+       ],
+       [
+        "thin",
+        "M10 52H96"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        24,
+        "long"
+       ],
+       [
+        39,
+        24,
+        "short"
+       ],
+       [
+        58,
+        24,
+        "long"
+       ],
+       [
+        77,
+        24,
+        "short"
+       ],
+       [
+        91,
+        24,
+        "short"
+       ],
+       [
+        53,
+        62,
+        "2 + 1 + 2 + 1 + 1 = 7 beats"
+       ],
+       [
+        60,
+        10,
+        "a line of verse is a row of blocks"
+       ]
+      ],
+      "caption": "A row of five blocks, wide ones marked long and narrow ones marked short. Under them the sum two plus one plus two plus one plus one makes seven beats."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Clap the longs and shorts, and collect from an elder",
+     "need": "Your hands, paper and a pencil, a few bottle caps or coins and a few matchboxes or erasers (any two kinds of small things, one wider than the other), and the oldest person you can talk to.",
+     "steps": [
+      {
+       "t": "Say 'ka' and then 'kaa'. The second takes about twice as long. Indian verse is built on this difference. A SHORT syllable has a short vowel and nothing after it holding it up: ka, ki, ku. A LONG syllable has a long vowel (kaa, kee, koo, ke, ko) or a short vowel followed by two consonants (the 'kan' in 'kanna'). Clap once for short, and clap-and-hold for long."
+      },
+      {
+       "t": "Clap your own name. 'Mee-naa' is long, long. 'Ka-vi-ta' is short, short, long. 'Fa-ti-ma' is long, short, long in most mouths. Write your name's pattern with S and L."
+      },
+      {
+       "t": "Now count patterns with blocks. Let a bottle cap be a short (1 beat) and a matchbox be a long (2 beats). How many different rows fill exactly 1 beat? (One: a cap.) Exactly 2 beats? (Two: cap-cap, or one matchbox.) Lay out every row that fills exactly 3 beats, then 4 beats, then 5. Write each count down."
+      },
+      {
+       "t": "Look at your counts in order. Can you see how each number is made from the two before it? Guess the count for 6 beats before you lay it out."
+      },
+      {
+       "t": "Read this aloud, slowly. It is a kural, a two-line Tamil verse by Thiruvalluvar: 'Karka kasadara karpavai katrapin / nirka atharku thaga.' It means: learn thoroughly whatever is worth learning, and then live by it. Count the word-units: four in the first line and three in the second. Every one of the 1,330 kurals is built to this shape of seven."
+      },
+      {
+       "t": "Go to an elder and collect three things in their own language, written down exactly as said: a proverb, a riddle, and two lines of a song or poem they learned as a child. Ask who taught each one. A riddle is called vidukathai in Tamil, podupu katha in Telugu, ogatu in Kannada, kadamkatha in Malayalam, paheli in Hindi and dhadha in Bengali."
+      },
+      {
+       "t": "Clap the proverb. Does it fall into two balanced halves? Does it rhyme, or repeat a sound at the start of words?"
+      }
+     ],
+     "record": [
+      {
+       "k": "namePattern",
+       "label": "My name in S and L"
+      },
+      {
+       "k": "fiveBeats",
+       "label": "Different rows that fill exactly 5 beats",
+       "unit": "rows"
+      },
+      {
+       "k": "proverb",
+       "label": "The proverb my elder gave me"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A verse line has three syllables, and each can be short or long. How many different rhythm patterns can it have?",
+     "options": [
+      "3",
+      "6",
+      "8"
+     ],
+     "answer": 2,
+     "why": "Eight. The first syllable has 2 choices, and for each of those the second has 2, and for each of those the third has 2: 2 × 2 × 2. Indian students of verse gave each of the eight a name and learned them through one made-up word that contains them all. If you said 6, you may have added 2 + 2 + 2. Choices that follow one another multiply."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 3
+     },
+     "do": "Let each lamp be one syllable: off is short, on is long. Make every pattern you can with three lamps and tick each off on paper: short-short-short, short-short-long, and so on. Clap each one as you make it.",
+     "see": "Three lamps make 8 patterns, which the lamps' sum numbers from 0 to 7. Around two thousand years ago (his dates are uncertain) a scholar named Pingala, writing in Sanskrit about verse rhythm, set out rules for listing every pattern of longs and shorts in order and for finding the position of any pattern in the list. His method works the same way as the on-and-off numbers inside a computer, which you will meet again in session 11. He was counting poetry."
+    },
+    {
+     "type": "know",
+     "title": "Many voices, many languages",
+     "text": "Here is a small shelf from a very large library. Ask at home which of these your family knows, and what belongs on the shelf from your own language.\n\nTAMIL. The Sangam poems, more than two thousand of them by several hundred poets, were composed around two thousand years ago. Dozens of the poets were women, among them Avvaiyar and Velli Veethiyar. The poems of love are set in five landscapes, and the plants, birds and animals of each landscape carry the feeling. In one famous short poem a lover says that their two hearts have mixed like rain falling on red earth; the poet's own name is lost and he is known by that image. Thiruvalluvar's Thirukkural has 133 chapters of ten couplets on how to live. In the 700s or 800s Andal of Srivilliputhur composed the Tiruppavai, thirty songs still sung before dawn every year in the month of Margazhi.\n\nKANNADA. In the 1100s, in the city of Kalyana, Basavanna and a circle of women and men from every caste and trade composed vachanas: short, plain sayings in everyday Kannada. In one, Basavanna says the rich build temples, and asks what a poor man can do: his legs are the pillars, his body the shrine and his head the golden tower. Akka Mahadevi walked away from a king's household and composed vachanas of fierce freedom.\n\nHINDI AND ITS SISTERS. Kabir, a weaver of Varanasi in the 1400s, made two-line dohas that are still everyday sayings. One says: I went looking for a bad person and found none; when I searched my own heart, nobody was worse than me. Mirabai of Rajasthan, in the 1500s, left a royal house and sang to Krishna; her songs are sung across north and west India.\n\nAND MORE. Lal Ded in Kashmir in the 1300s. Janabai and Bahinabai in Marathi. Atukuri Molla, who retold the Ramayana in Telugu around the 1500s. Chandrabati, who did so in Bengali, telling it from Sita's side. The songs of the Bauls of Bengal, the oral epics of the Gonds and the Santals, the Khasi tellers of the hills, and the lullabies in your own home, which may never have been written down by anyone until you do it.\n\nMany of these poets chose the language of the street and the kitchen over the language of the court and the temple of their day, so that everyone could understand. None of these languages or poets is ranked above another here."
+    },
+    {
+     "type": "know",
+     "title": "Proverbs and riddles are small machines",
+     "text": "A proverb packs advice into a shape that is easy to remember and hard to change. The same thought often turns up in language after language, each time in local dress. Tamil says 'siru thuli peru vellam': small drops, a great flood. Malayalam says 'pala thulli peruvellam': many drops, a great flood. Kannada says 'hani hani goodidare halla': drop joining drop makes a stream. Hindi says 'boond boond se sagar bharta hai': drop by drop the ocean fills. Compare the proverb your elder gave you: {proverb}.\n\nA riddle is a description that is true and misleading at once. A famous old one in Hindi, linked by tradition to the poet Amir Khusrau of Delhi, who died in 1325, goes: 'Ek thaal moti se bhara, sab ke sir par aundha dhara.' A plate full of pearls, set upside down over everyone's head. The answer is the night sky. The riddle works by making you picture a plate, so that you look in the wrong place.\n\nRiddles teach a real skill: holding two meanings of a sentence in mind at once. Jokes, poetry and translation all use the same skill, and you will need it in the next session."
+    },
+    {
+     "type": "math",
+     "title": "The numbers hiding in verse",
+     "text": "Look at the counts you wrote for rows of caps (1 beat) and matchboxes (2 beats).\n\nEvery row of 5 beats ends either in a cap or in a matchbox. Take away a final cap and you have a row of 4 beats. Take away a final matchbox and you have a row of 3 beats. So the count for 5 is the count for 4 plus the count for 3. The same reasoning works for every length.\n\nIndian scholars of verse wrote this rule down: Virahanka around the 600s or 700s, then Gopala, then the Jain scholar Hemachandra around 1150. In Europe the same numbers are named after Fibonacci, who described them in 1202. You will find them again in the spirals of a sunflower and a pine cone.",
+     "worked": [
+      {
+       "t": "Rows that fill 1, 2, 3 and 4 beats",
+       "eq": "1, 2, 3, 5"
+      },
+      {
+       "t": "Rows that fill 5 beats",
+       "eq": "5 + 3 = 8"
+      },
+      {
+       "t": "Rows that fill 6 beats",
+       "eq": "8 + 5 = 13"
+      },
+      {
+       "t": "Couplets in the Thirukkural",
+       "eq": "133 × 10 = 1,330"
+      },
+      {
+       "t": "Word-units in the Thirukkural, at 7 to a couplet",
+       "eq": "1,330 × 7 = 9,310"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {fiveBeats} rows for 5 beats. Is that 8? If not, lay them out again in a careful order: all the rows starting with a cap first, then all those starting with a matchbox.",
+       "a": "8 rows: five that start with a cap and three that start with a matchbox.",
+       "hint": "After a first cap there are 4 beats left to fill; after a first matchbox, 3."
+      },
+      {
+       "q": "How many rows fill 8 beats, the length of one cycle of adi tala?",
+       "a": "34.",
+       "hint": "Carry the pattern on: 13, then 21, then one more."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Avvaiyar, Akka Mahadevi and Andal",
+     "when": "Around 2,000 years ago; the 1100s; the 700s or 800s",
+     "where": "The Tamil country; Udutadi and Kalyana in Karnataka; Srivilliputhur in Tamil Nadu",
+     "text": "Avvaiyar of the Sangam age was a travelling poet who sang at the courts of small kings, was a close friend of the chieftain Adhiyaman, and is remembered for going to a rival king as a messenger to prevent a war. Fifty-nine Sangam poems carry her name. 'Avvai' means a respected elder woman, and at least two later poets were called the same, including the author of the first verses Tamil children learn, the Aathichoodi, which teaches a piece of advice for each letter in turn.\n\nAkka Mahadevi was born in Udutadi, in today's Shivamogga district. She refused to live as a king's wife, walked to Kalyana and joined the gathering of vachana poets, who questioned her hard before accepting her. Several hundred of her vachanas survive. Each ends with her name for Shiva, Chennamallikarjuna.\n\nAndal is the only woman among the twelve Alvar poets of the Tamil Vaishnava tradition. She is said to have been found as a baby in a tulsi garden and raised by the poet Periyalvar. Besides the thirty songs of the Tiruppavai she composed the Nachiyar Tirumoli, 143 verses of longing.",
+     "credit": "For every woman poet whose name survives, many are lost. Collections were made by men, centuries later, and they kept what they valued. Scholars such as Susie Tharu and K. Lalita, in their two-volume Women Writing in India (1991), went back to search for those who had been left out."
+    },
+    {
+     "type": "open",
+     "q": "Did Kabir and Mirabai really compose all the songs sung in their names?",
+     "views": [
+      {
+       "who": "Singers and communities who carry the songs",
+       "view": "The songs are Kabir's and Mira's. They have been handed down faithfully from teacher to student for five hundred years."
+      },
+      {
+       "who": "Scholars who compare old manuscripts, such as Linda Hess on Kabir and John Stratton Hawley on Mirabai",
+       "view": "Only a small number of poems can be traced to manuscripts close to the poets' lifetimes. Many more were composed later by others in the same style and signed with the famous name. Kabir's songs differ a good deal between the eastern, Rajasthani and Punjabi collections."
+      },
+      {
+       "who": "A third way of looking at it",
+       "view": "'Kabir' and 'Mira' became names for a whole way of singing, kept alive and added to by weavers, farmers, women at grinding stones and wandering singers. The many unnamed composers are part of the authorship. The same can be asked about Avvaiyar, who was certainly more than one person."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your name's rhythm ({namePattern}) in blocks: wide for long, narrow for short. Draw all 8 rows that fill 5 beats. Then copy, in the elder's own language and script if you can, the proverb, the riddle with its answer, and the two lines of song they gave you. Under each write who taught it to them. Last, make a riddle of your own about something in your kitchen.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "translate",
+   "n": 9,
+   "title": "Translation: carrying meaning across",
+   "question": "If I say the same thing in another language, is it really the same thing?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take out a currency note of any value and turn it to the back. On one side is a tall panel of small print. It is the value of the note written in fifteen languages, one under another, in alphabetical order by their English names; with Hindi and English on the note as well, that makes seventeen. Someone had to translate two words seventeen ways so that a person almost anywhere in India could read their own money. In the last session you held two meanings in your head to solve a riddle. A translator does that all day: holds a meaning in one language and searches for where it lives in another. Today you play translator, find out what gets lost, and learn why a country with this many languages cannot work without translation.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 16H110V64H10Z"
+       ],
+       [
+        "soft",
+        "M16 22H38V58H16Z"
+       ],
+       [
+        "thin",
+        "M19 26H35M19 30H35M19 34H35M19 38H35M19 42H35M19 46H35M19 50H35M19 54H35"
+       ],
+       [
+        "thin",
+        "M70 40A12 12 0 1 0 94 40A12 12 0 1 0 70 40Z"
+       ],
+       [
+        "red",
+        "M14 20H40V60H14Z"
+       ]
+      ],
+      "text": [
+       [
+        27,
+        12,
+        "language panel"
+       ],
+       [
+        82,
+        42,
+        "₹"
+       ],
+       [
+        60,
+        74,
+        "15 languages here, 17 on the note"
+       ]
+      ],
+      "caption": "The back of a currency note. A red box marks the tall panel on the left where the value is printed in fifteen languages, one under another."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The note, the telephone game and the uncle problem",
+     "need": "A currency note, paper and a pencil, and two or three people who between them speak at least two languages. A relative on the phone can be one of them.",
+     "steps": [
+      {
+       "t": "THE NOTE. Look at the language panel with a grown-up. How many of the fifteen lines can your household read between you? Which scripts do you recognise from session 4, even if you cannot read them? Find two lines in the same script (there are languages on the note that share one) and two lines that look like sisters."
+      },
+      {
+       "t": "THE TELEPHONE GAME. Write this sentence at the top of a page: 'My grandmother's younger brother came home yesterday evening with jackfruit, and we all sat on the floor and ate with our hands.' Fold the paper so only the sentence shows. The next person translates it into another home language, in writing or aloud, while you write it down, then folds the paper to hide the first one."
+      },
+      {
+       "t": "The next person sees only that translation and puts it back into English, or into a third language. Keep going for four or five turns, back and forth, each person seeing only the line before. Then unfold and read the whole chain aloud."
+      },
+      {
+       "t": "Mark what changed. Did 'grandmother's younger brother' survive, or did he become 'uncle' or 'grandfather'? Which grandmother was she: mother's mother or father's mother? Did 'ate with our hands' gain or lose a feeling on the way?"
+      },
+      {
+       "t": "THE UNCLE PROBLEM. English has one word, 'uncle'. Ask the grown-ups for every word your home languages have for the men English calls uncle, and the women English calls aunt: mother's brother, father's elder brother, father's younger brother, mother's sister's husband and so on. Write them in a list with who exactly each one means."
+      },
+      {
+       "t": "Now go the other way. Find one English word that is hard to say in one word in your home language, and one home word that English has no single word for. Food, family and feelings are good places to look."
+      },
+      {
+       "t": "Translate one proverb from session 8 into English twice: once word for word, and once so that it sounds like a proverb. Read both to someone and ask which one they would remember."
+      }
+     ],
+     "record": [
+      {
+       "k": "noteLangs",
+       "label": "Lines on the note's panel my household can read",
+       "unit": "lines"
+      },
+      {
+       "k": "uncleWords",
+       "label": "Different words at home for uncle and aunt",
+       "unit": "words"
+      },
+      {
+       "k": "noWord",
+       "label": "A home word with no single English word"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A machine translates 'The spirit is willing but the flesh is weak' word by word into another language and back. What is the likeliest kind of result?",
+     "options": [
+      "Exactly the same sentence",
+      "Each word roughly right, and the meaning gone: something about drink being good and meat being bad",
+      "Random letters"
+     ],
+     "answer": 1,
+     "why": "That example is an old joke among people who build translation machines, and nobody is sure it ever really happened, but it shows a true problem. 'Spirit' can mean courage or alcohol, 'flesh' can mean the body or meat, and a word-by-word method cannot tell which is meant. Your telephone game probably did something similar to 'ate with our hands'. Meaning lives in whole sentences and in what the speakers both know. Single words do not carry it alone."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🗣",
+      "total": 22,
+      "pick": "the languages listed in the Constitution's Eighth Schedule that you can say one word of"
+     },
+     "do": "The 22 are, in alphabetical order: Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu. Tap one for every language in which you, or someone at home, can say at least 'two' or 'water'. Use your table from session 6.",
+     "see": "Count how many you tapped and how many are left. Each one left is a language of crores or lakhs of people whose stories, songs, science and jokes you can reach only through a translator, or by learning it. And these 22 are only the listed ones. The 2011 census counted 121 languages with ten thousand speakers or more, and other surveys count several hundred."
+    },
+    {
+     "type": "know",
+     "title": "What a translator really does",
+     "text": "A translator does not swap words. A translator rebuilds a meaning out of different materials. In session 5 you saw that each language makes some things compulsory. Those are the places where a translator must add or lose something.\n\nFrom Hindi into English, the speaker's gender disappears: 'main aayi' becomes 'I came'. From English into Tamil you must decide whether 'we' includes the listener, and whether 'you' is 'nee' or 'neengal', though the English never said. From Tamil or Hindi into English, your {uncleWords} words for uncles and aunts are squeezed into two, and a reader no longer knows whose side of the family anyone is on.\n\nThen there are things that belong to a way of living. English has no everyday word for the food left over on a plate that has been touched and should not be shared, which is 'jootha' in Hindi and 'echil' in Tamil. Your own example was: {noWord}. A translator can borrow the word, explain it in a few words, or find the nearest thing and accept the loss.\n\nPoetry is hardest, because the sound is part of the meaning. The kural you read in session 8 has seven word-units and a chime of 'ka' sounds. In English you can keep the sense or try for a chime, and rarely both. This is why there are dozens of English translations of the Thirukkural, and why a new one is still worth making.\n\nSomething is always lost, and something is gained: a reader on the other side who could not have come in at all."
+    },
+    {
+     "type": "know",
+     "title": "Twenty-two languages, and no single 'national language'",
+     "text": "India's Constitution does not name any language as the national language. It says that Hindi in the Devanagari script is the official language of the Union government, and that English continues to be used for official work alongside it. Each state chooses its own official language or languages. A list in the Constitution, the Eighth Schedule, names languages that the Union must help to develop. The list began with 14 in 1950. Sindhi was added in 1967; Konkani, Manipuri and Nepali in 1992; Bodo, Dogri, Maithili and Santali in 2003. That makes 22. Speakers of several other languages, such as Tulu, Bhojpuri, Rajasthani and Kodava, are asking for theirs to be added.\n\nThe Constitution also says that a child from a language minority should, where possible, get primary schooling in their mother tongue.\n\nSo translation is part of how the country runs. Laws passed in one language must be read in others. Members of Parliament speak in many languages while interpreters, sitting in glass booths, translate as they listen, a few seconds behind. A court in Kerala may hear a witness in Malayalam, record in English and send papers to Delhi. A medicine label, a railway announcement, a voting machine and your currency note all pass through a translator's hands."
+    },
+    {
+     "type": "people",
+     "who": "Lakshmi Holmström, Deepa Bhasthi and Banu Mushtaq, Daisy Rockwell and Geetanjali Shree",
+     "when": "Holmström 1935 to 2016; the prizes of 2022 and 2025",
+     "where": "Tamil Nadu and Britain; Karnataka; Uttar Pradesh, Delhi and the USA",
+     "text": "Lakshmi Holmström, born in Tamil Nadu, spent forty years bringing Tamil writing into English: the Sangam poets, the stories of Ambai and Ashokamitran, and Bama's Karukku, the life story of a Dalit Christian woman, written in the spoken Tamil of her village. Holmström kept words such as 'akka' and 'paati' in the English and did not smooth away the village voice.\n\nIn 2022 the International Booker Prize, which is shared equally between a writer and a translator, went to Geetanjali Shree's Hindi novel Ret Samadhi and its English translation, Tomb of Sand, by Daisy Rockwell. It was the first book from any Indian language to win. In 2025 it went to Heart Lamp, short stories about the lives of Muslim women in Karnataka, written in Kannada over thirty years by Banu Mushtaq, a lawyer and activist from Hassan, and translated by Deepa Bhasthi of Kodagu. Bhasthi chose to leave Kannada, Urdu and Arabic words in the English without italics, so that an English reader hears the mixing you studied in session 2.",
+     "credit": "For most of the history of printed books, a translator's name was left off the cover, and women translators' names most of all. Readers were encouraged to forget that a second writer had made every sentence they read."
+    },
+    {
+     "type": "history",
+     "title": "States drawn by language, and the argument about it",
+     "when": "1920 to 1966",
+     "text": "Under British rule the provinces of India had been put together for the convenience of the rulers. The Madras Presidency held Tamil, Telugu, Malayalam and Kannada speakers; Bombay held Marathi, Gujarati and Kannada speakers. As early as 1920 the Congress organised its own branches by language and promised language-based provinces after freedom.\n\nAfter 1947 many leaders hesitated. The country had just been partitioned along religious lines, with terrible violence. A committee of Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya advised in 1949 that redrawing the map by language should wait, fearing that it might pull the new country apart. Those who wanted language states answered that people can take part in government, courts and schools only in a language they understand, and that a democracy must speak to people in their own tongue.\n\nIn 1952 Potti Sriramulu, who wanted a state for Telugu speakers, fasted for nearly two months in Chennai and died on 15 December. Protests spread, and Andhra State was created in 1953. A commission of Fazl Ali, K. M. Panikkar and H. N. Kunzru then studied the whole map, and on 1 November 1956 the states were redrawn largely by language: Kerala, Karnataka (then called Mysore), an enlarged Andhra Pradesh, Tamil-speaking Madras and others. Bombay was divided into Maharashtra and Gujarat in 1960 after large movements on both sides, and Punjab and Haryana were separated in 1966.\n\nDr B. R. Ambedkar supported language states with a warning: one state should use one language, but one language need not mean only one state, and small groups inside each state must be protected. Every language state has people inside its borders who speak something else, such as Tulu and Konkani speakers in Karnataka, Telugu speakers in Tamil Nadu, and Adivasi language speakers almost everywhere. Whether the 1956 map has served them well is still discussed. On the main fear of 1949, most historians say the language states did not break the country and may have helped hold it together."
+    },
+    {
+     "type": "open",
+     "q": "Which languages should children learn in school?",
+     "views": [
+      {
+       "who": "The Education Commission chaired by D. S. Kothari (1964 to 1966) and the national policy of 1968",
+       "view": "Three languages for every child. In Hindi-speaking states: Hindi, English and another modern Indian language, preferably from the south. Elsewhere: the state's language, Hindi and English. The aim was that Indians from different regions could talk to one another, with the effort shared by all."
+      },
+      {
+       "who": "Governments of Tamil Nadu since 1968, beginning with C. N. Annadurai",
+       "view": "Two languages, Tamil and English. They say a compulsory third language would in practice be Hindi, that Hindi-speaking states mostly did not teach a southern language as promised, and that no language should be made compulsory by the Union. Families may still choose other languages."
+      },
+      {
+       "who": "The National Education Policy of 2020 and its supporters",
+       "view": "Keep three languages, with at least two of them native to India, chosen by states and families, and none imposed. Teach in the home language in the early years where possible. Knowing more Indian languages helps people move, work and understand each other."
+      },
+      {
+       "who": "Critics of the 2020 policy, in Tamil Nadu and several other states",
+       "view": "Choice on paper becomes Hindi in practice, because teachers of other languages are not provided. They also point out that it adds a load on children whose home language is already a fourth one."
+      },
+      {
+       "who": "Researchers on Adivasi and minority-language education, and UNESCO",
+       "view": "Children learn to read best in the language they already speak. For a Gondi-, Santali- or Kui-speaking child, none of the three school languages may be her own. They ask that the home language come first, whatever else is added."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in your telephone-game chain and circle every place where the meaning shifted. Beside each circle write why: a word with two meanings, something one language must say and the other does not, or a way of living. Copy your list of {uncleWords} uncle and aunt words with who each one means. Write the home word that English cannot say in one word ({noWord}) and your best explanation of it for an English reader. Note that your household could read {noteLangs} of the fifteen lines on the note.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "danger",
+   "n": 10,
+   "title": "Languages in danger, and people who stood up for theirs",
+   "question": "Can a language die? And can one come back?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 6 you met Boa Sr, who was the last person to speak Bo. In session 3 an elder gave you a word that has been pushed out of use. Those are two ends of one process. A language is in danger when children stop learning it at home. Nobody forbids it on a certain day. Parents begin speaking to their children in a language that seems more useful for school and work, the children answer in that language, and in two or three generations only the grandparents are left who can tell the old stories in the old words. Today you measure how fast that can happen, hear how India's languages were counted by the people who speak them, and meet communities who turned the process around.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M12 20H36V66H12Z"
+       ],
+       [
+        "fill",
+        "M48 43H72V66H48Z"
+       ],
+       [
+        "fill",
+        "M84 60H108V66H84Z"
+       ],
+       [
+        "thin",
+        "M6 66H114"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        74,
+        "grandmothers"
+       ],
+       [
+        60,
+        74,
+        "mothers"
+       ],
+       [
+        96,
+        74,
+        "children"
+       ],
+       [
+        60,
+        10,
+        "who speaks the language at home?"
+       ]
+      ],
+      "caption": "Three bars for three generations. The grandmothers' bar is tall, the mothers' bar is half as tall and the children's bar is very short. The question above asks who speaks the language at home."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three generations, and a language nest at home",
+     "need": "Paper and a pencil, a phone to record with (a grown-up helps), and the oldest relative or neighbour you can sit with or call.",
+     "steps": [
+      {
+       "t": "Draw three rows: grandparents (or great-grandparents), parents, children. For your own family, write under each person the languages they can speak well, and tick the ones they can also read and write. Look down the rows. Is any language present at the top and missing at the bottom? Has any language been added?"
+      },
+      {
+       "t": "Ask your elder these four questions and record the answers, in whatever language they answer: What did you call the months, or the seasons, when you were a child? Name five plants or birds near your childhood home. What did your mother or grandmother sing or say to put you to sleep? Is there a word you miss hearing?"
+      },
+      {
+       "t": "Ask them to count to twenty in the language of their childhood home, and record it. Counting words are among the first to be replaced. Many families who speak an Indian language at home now count and tell the time in English."
+      },
+      {
+       "t": "Write down ten of the words you collected. Beside each, write whether you knew it before today. Count how many were new to you."
+      },
+      {
+       "t": "Make a language nest. Choose one hour this week when everyone at home speaks only the oldest language of the family, with the elder as teacher: cook something, play a game, tell a story. No switching. Afterwards write down three things you could not say and had to be taught."
+      },
+      {
+       "t": "If your family has only ever spoken one language, do the same with a regional or older way of speaking it: your grandparents' village speech, its proverbs and its names for things."
+      }
+     ],
+     "record": [
+      {
+       "k": "elderWords",
+       "label": "Words from my elder that were new to me, out of ten",
+       "unit": "words"
+      },
+      {
+       "k": "nestGaps",
+       "label": "Things I could not say in the language-nest hour",
+       "unit": "things"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In a village of 4,000 people everyone speaks the community's language. Then, in each new generation, only half the children learn it at home. After how many generations will fewer than 100 speakers be left?",
+     "options": [
+      "About 6 generations",
+      "About 20 generations",
+      "About 40 generations"
+     ],
+     "answer": 0,
+     "why": "Halving is fast. 4,000 becomes 2,000, then 1,000, 500, 250, 125 and, at the sixth step, about 62. Six generations is roughly 150 years. If you guessed 20 or 40, you were thinking of a slow, steady loss of a few speakers at a time. A language that is no longer passed on fades much faster, and once the youngest speakers are grandparents, very little time is left to record or relearn it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Speakers of a language",
+      "steps": [
+       0,
+       10,
+       0
+      ],
+      "start": 4000,
+      "factor": 0.5,
+      "step": "generations",
+      "unit": "speakers"
+     },
+     "do": "Slide one generation at a time. At each step, half the children learn the language at home and half do not. Stop when fewer than 100 speakers are left and read the number of generations.",
+     "see": "After six generations about 62 speakers remain, and after ten there are about 4. This is a simple picture: real communities also grow, move away and marry into other language groups. It also shows the hopeful side. The bars do not have to keep halving. If the children of one generation learn the language, the bar stops falling and holds. That is the reasoning behind a language nest. Try a harder case in your head: if only one child in four learns the language each time, 4,000 becomes 1,000, then 250, then about 62 in just three generations."
+    },
+    {
+     "type": "know",
+     "title": "What is lost, and who decides",
+     "text": "Roughly 7,000 languages are spoken in the world today. Linguists expect a large share of them, perhaps half by some estimates, to fall silent within the next hundred years if nothing changes. India has more languages in danger than almost any other country. In 2010 UNESCO listed 197 Indian languages as in some degree of danger.\n\nWhen a language goes, its speakers do not vanish; they go on living and speak something else. What goes is everything that was stored only in that language: names for plants and what each is good for, ways of reading weather and soil, songs, jokes, prayers, a history told from that community's side. The Great Andamanese names for birds and fishes hold knowledge of those islands that no other language holds.\n\nMany of India's languages in danger are Adivasi languages. Some are large. Gondi has around thirty lakh speakers spread over six states, and in none of them is it the language of school or government. Kurukh, Ho, Mundari, Sora, Toda, Kui and many more have their own grammars and literature, mostly spoken, some now written in scripts their own people designed: Ol Chiki for Santali, Warang Citi for Ho, Sorang Sompeng for Sora.\n\nWhy do parents stop? Almost never from carelessness. Schools teach in another language. Jobs ask for another. Children are teased, and sometimes punished, for speaking their home language in class. A parent who switches is trying to protect their child. So the remedy cannot be to blame families. Communities that have kept their languages have done it by changing what the language is good for: by making it a language of school, of books, of radio and phone screens, of earning a living.\n\nA lost language is sometimes compared to a living species going extinct. The comparison helps in one way, since in both cases something built up over thousands of years ends. It misleads in another. A language lives only in people, and they have the right to choose.\n\nA note on counting. In 1961 India's census listed 1,652 mother tongues by name. Since 1971 the census has published only languages with at least 10,000 speakers, and has gathered many separately named mother tongues under larger headings. The 2011 census published 121 languages. Most of the gap between 1,652 and 121 comes from that change in how the counting is done, and does not mean 1,500 languages died. But a language with 9,000 speakers now appears nowhere in the official tables, and what is not counted is easily forgotten.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "people",
+     "who": "G. N. Devy and about 3,000 volunteers of the People's Linguistic Survey of India",
+     "when": "The survey began in 2010; its first results were announced in 2013",
+     "where": "Begun from Vadodara, Gujarat, and carried out in every state",
+     "text": "Ganesh Devy was a professor of English in Vadodara who left his university post to work with Adivasi communities in Gujarat, where he helped set up the Bhasha Research and Publication Centre and the Adivasi Academy at Tejgadh. The last full language survey of India had been done under British rule by George Grierson, about a hundred years earlier, and it had left out much of the south. The government's plan for a new one had stalled.\n\nSo in 2010 Devy and his colleagues began one without waiting. They did not send experts out to study people. They asked speakers of each language (teachers, farmers, bus conductors, students, nomadic performers) to describe their own language: its name, where it is spoken, a few songs and stories, its words for family, colours and time. About 3,000 people took part. The survey recorded 780 living languages and is being published in a planned fifty volumes, state by state. Devy thinks the true number is higher.\n\nHe has also said that India may have lost more than two hundred languages in the fifty years before the survey. That is his estimate, built from comparing old lists with what the volunteers found, and reports of it give different figures.",
+     "credit": "The survey's method was a way of giving credit: speakers are the authors of the entries on their own languages. Many of them belong to nomadic and formerly 'criminal tribes' communities, labelled as criminals by a British law of 1871, whose languages had never been written about by anyone."
+    },
+    {
+     "type": "history",
+     "title": "People who stood up for their language",
+     "when": "1937 to 1965",
+     "text": "People do not only lose languages quietly. Many times in the last hundred years, people in South Asia have gone into the streets for the right to use their own, and some have died. Here are four such times, with what each side said.\n\nMADRAS, 1937 to 1940. The elected government of Madras Presidency, led by C. Rajagopalachari, made Hindi a compulsory subject in a number of secondary schools. He argued that knowing Hindi would help southerners take part in national life and find work across India. Opponents, led by Periyar E. V. Ramasamy, the Tamil scholars Maraimalai Adigal and Somasundara Bharathiar, and many others, said that a compulsory northern language would set Tamil lower in its own land and give those born to Hindi an unfair advantage. More than a thousand people were jailed, among them several dozen women, including Moovalur Ramamirtham and Dr S. Dharmambal. Two young men, Natarajan and Thalamuthu, died in custody. The order was withdrawn in 1940.\n\nDHAKA, 1952. In East Pakistan, where most people spoke Bengali, the government declared Urdu the only state language. On 21 February 1952 police fired on protesting students in Dhaka, and several were killed. Bengali was later recognised, and East Pakistan became Bangladesh in 1971. Since 2000 UNESCO, the United Nations body for education and culture, has marked 21 February as International Mother Language Day.\n\nSILCHAR, 1961. In Assam, a law made Assamese the only official language of the state. Assamese speakers had their own long fear of being outnumbered in their homeland. In the Barak Valley, where most people spoke Bengali, protesters sat on the railway tracks at Silchar station on 19 May 1961. Police fired, and eleven people died, among them Kamala Bhattacharya, a schoolgirl of sixteen. Bengali was afterwards made the official language of the Barak Valley districts.\n\nMADRAS AND DELHI, 1965. The Constitution had said that after fifteen years, on 26 January 1965, Hindi would replace English for the Union's official work. Many Hindi speakers had waited for this, feeling that a free country should not be run in the old rulers' language. As the date approached, protests led mostly by students swept Tamil Nadu; dozens of people died, some by police firing and some by setting themselves on fire. Prime Minister Lal Bahadur Shastri assured the country that English would continue as long as the non-Hindi-speaking states wanted, and this was written into law in 1967.\n\nIn each case both sides were arguing about the same things: fairness, belonging, and who has to do the extra learning."
+    },
+    {
+     "type": "people",
+     "who": "The grandmothers of Te Kōhanga Reo; Devora and Hemda Ben-Yehuda and the first Hebrew schoolteachers; the Cornish revivers",
+     "when": "Māori language nests from 1982; Hebrew from the 1880s; Cornish from 1904",
+     "where": "Aotearoa New Zealand; Jerusalem and the farming villages around it; Cornwall, in the south-west of Britain",
+     "text": "MĀORI. By the 1970s few Māori children in New Zealand could speak Māori; schools had punished their grandparents for using it. Māori elders and organisers, among them Iritana Tāwhiwhirangi, began Te Kōhanga Reo, 'the language nest', in 1982: preschools where grandmothers and other fluent elders spent the whole day with babies and small children speaking only Māori. Hundreds of nests opened within a few years, and Māori-language schools followed. In 1987 Māori became an official language of the country. The work is not finished, but children are again growing up in the language.\n\nHEBREW. For well over a thousand years Hebrew was read, prayed and written by Jewish people everywhere, but was nobody's everyday home language. In 1881 Eliezer Ben-Yehuda moved to Jerusalem determined to speak only Hebrew. He and his wife Devora raised their son, born in 1882, in Hebrew alone, and he coined hundreds of words for modern things. After Devora died, her sister Hemda married him and worked on his great dictionary for decades, finishing it after his death. Historians add that one family could not have done it: the teachers in the new farming villages, many of them young women, who taught every subject in Hebrew to small children, made it a living language within about forty years.\n\nCORNISH. The last people who grew up speaking Cornish died around 1800; Dolly Pentreath, a fish seller who died in 1777, is traditionally named as the last, though others probably outlived her. In 1904 Henry Jenner published a handbook built from old plays and notes, and learners began to speak it again. Today some hundreds of people speak Cornish well, a few children are raised in it, and the British government recognised it in 2002.",
+     "credit": "The kōhanga reo grandmothers worked unpaid for years. Devora and Hemda Ben-Yehuda are usually left out of the story of 'the man who revived Hebrew'. The ideas of the language nest have since been borrowed by Hawaiian, Sámi and many other communities."
+    },
+    {
+     "type": "open",
+     "q": "Should every language be saved?",
+     "views": [
+      {
+       "who": "G. N. Devy, K. David Harrison and many linguists",
+       "view": "Each language is a store of knowledge and a way of seeing that took thousands of years to build. Losing one is like losing a library, and it usually happens to communities that have already lost land and power."
+      },
+      {
+       "who": "The phonetician Peter Ladefoged, writing in 1992",
+       "view": "It is not for outsiders to decide. He described a speaker of a small Kenyan language who was proud that his sons now spoke the national language and had opportunities he never had. Linguists should record and help when asked, and should not tell people what to speak."
+      },
+      {
+       "who": "Nancy Dorian, replying to him",
+       "view": "People rarely choose freely. They give up a language because of pressure, shame and poverty, and their grandchildren often grieve for what was dropped. Offering support is not the same as telling people what to do."
+      },
+      {
+       "who": "Many parents in India today",
+       "view": "They want their children to have English and a major regional language for the sake of work, and worry there is no time for a third. Others answer that the choice is false: session 2 showed that a child can hold several languages, and the home language costs nothing to keep."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your family's three rows with each person's languages. Mark any language that is at the top and not at the bottom. Write out the ten words from your elder, with meanings; {elderWords} of them were new to you. Write the count to twenty as you recorded it. Then write a short report on your language-nest hour: what you did, the {nestGaps} things you could not say, and how each is said. Keep the recording safe and write here where it is saved.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "machines",
+   "n": 11,
+   "title": "Computers and language: switches, guesses and gaps",
+   "question": "How does a phone know my letters, guess my next word, and why is it worse at my grandmother's language than at English?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A phone has no idea what a letter is. Inside there are only switches, each one on or off. Yet you can type in Tamil, Hindi, Telugu, Bengali or Urdu, the phone finishes your words for you, and some programs will answer a question in full sentences. In session 4 you drew a letter on a grid of 35 squares, and in session 8 you counted patterns of long and short with three lamps. Today you put those together: you see how a letter becomes a number, build a paper machine that guesses the next word, and look honestly at why these machines handle some languages well and others badly.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 24H32V48H8Z"
+       ],
+       [
+        "thin",
+        "M36 36H50M46 32L50 36L46 40"
+       ],
+       [
+        "soft",
+        "M54 24H82V48H54Z"
+       ],
+       [
+        "thin",
+        "M86 36H98M94 32L98 36L94 40"
+       ],
+       [
+        "fill",
+        "M100 30H104V42H100Z"
+       ],
+       [
+        "paper",
+        "M106 30H110V42H106Z"
+       ],
+       [
+        "fill",
+        "M112 30H116V42H112Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        40,
+        "அ"
+       ],
+       [
+        68,
+        40,
+        "2949"
+       ],
+       [
+        108,
+        52,
+        "on off on..."
+       ],
+       [
+        20,
+        58,
+        "letter"
+       ],
+       [
+        68,
+        58,
+        "number"
+       ],
+       [
+        60,
+        10,
+        "what the phone really stores"
+       ]
+      ],
+      "caption": "Three steps joined by arrows: the Tamil letter a, then the number 2949, then a row of switches marked on and off. This is what the phone really stores."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A dot code, and a paper word-guesser",
+     "need": "Paper, a pencil, a storybook or newspaper in any language you read well, and a partner. A phone with a keyboard for one home language (a grown-up helps).",
+     "steps": [
+      {
+       "t": "DOTS. Draw a box with six small circles in it, in two columns of three. This is a Braille cell. Each circle can be raised or flat. Make three cells and fill in circles as you like, then count: how many different cells can you find? Keep going until you are sure you have a method for finding them all."
+      },
+      {
+       "t": "Make your own six-dot code for the letters of your name: choose a different pattern for each letter and write a key. Prick the dots from the back of the paper with a blunt pencil so they stand up a little, and ask your partner to read your name with a fingertip and the key."
+      },
+      {
+       "t": "THE WORD-GUESSER. Open your book anywhere. Pick a very common word: 'the' in English, 'oru' in Tamil, 'ek' or 'ka' in Hindi, 'oka' in Telugu. Find it twenty times, and each time write down the word that comes straight after it. Tally the results."
+      },
+      {
+       "t": "Your tally is a prediction machine. Ask your partner to say the common word; you answer with the word at the top of your tally. Then do the same for that word: find it ten times and tally what follows. Chain three or four guesses together and read out the 'sentence' your paper machine has written."
+      },
+      {
+       "t": "Now test a real one. On the phone's keyboard, type one word in a home language and then keep tapping the middle suggestion ten times. Read the result aloud. Does it make sense word by word? Does it make sense as a whole? Do the same in English and compare."
+      },
+      {
+       "t": "Type this, or something like it, the way your family really messages: a sentence that mixes two languages, in Roman letters, such as 'Naalaikku school leave, so we can go to Paatti veedu'. Count how many words the phone underlines or tries to change."
+      },
+      {
+       "t": "If a grown-up uses a voice typing or translation tool, test it together with one sentence in English, the same sentence in the state's main language, and, if your family has one, in a smaller or home language. Note which it handles and which it does not offer at all."
+      }
+     ],
+     "record": [
+      {
+       "k": "cells",
+       "label": "Different six-dot cells I found",
+       "unit": "cells"
+      },
+      {
+       "k": "topNext",
+       "label": "The word that most often followed my common word"
+      },
+      {
+       "k": "flagged",
+       "label": "Words the phone tried to change in my mixed sentence",
+       "unit": "words"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A Braille cell has six dots, each raised or flat. How many different cells are possible, counting the one with no dots raised?",
+     "options": [
+      "12",
+      "36",
+      "64"
+     ],
+     "answer": 2,
+     "why": "64. Each dot has two states, and six dots give 2 × 2 × 2 × 2 × 2 × 2. This is the counting you did with three lamps in session 8, carried on for three more. If you said 12, you added six twos; if 36, you multiplied six by six. Leaving out the blank cell, there are 63 patterns to use, enough for an alphabet, numbers and punctuation."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 6
+     },
+     "do": "Six lamps, like the six dots of a Braille cell. Switch them to make the number 1, then 2, then 3. Make your age. Make the largest number six lamps can show. Then make the number of the first letter of your name, counting A as 1, B as 2 and so on.",
+     "see": "Six switches count from 0 to 63, which makes 64 different settings. English capital letters need only 26 of them. The first widely shared computer code, made in the United States in the 1960s, used seven switches for each character: 128 settings, enough for English letters, digits and signs and nothing else. Tamil alone has 247 letter-forms. So for decades every other script had to squeeze in somehow, and files written on one machine came out as nonsense on another."
+    },
+    {
+     "type": "know",
+     "title": "One number for every letter on Earth",
+     "text": "The answer was to give every letter of every script its own number, with as many switches as needed. This shared list is called Unicode. Its first version came out in 1991, and its Indian-script sections were based on a code designed in India in the 1980s, called ISCII, which laid out all the Brahmi-descended scripts on one plan because, as you learned in session 4, they share an ancestor and a design. Today Unicode holds more than one and a half lakh characters. In it the Roman letter A is number 65, the Devanagari अ is 2309 and the Tamil அ is 2949.\n\nNumbers alone are not enough for Indian scripts. Remember taking 'ki' apart: in Devanagari the vowel sign for 'i' is typed after the consonant and drawn before it (कि). When two consonants meet they may fuse into a new shape: क, the cancel mark, and ष are stored as three numbers and drawn as one letter, क्ष. A part of the phone's software called a shaping engine applies these rules for each script every time a word appears on screen. When it fails you see dotted circles and broken letters.\n\nTyping is another puzzle: there are more letters than keys. Some keyboards put a consonant on each key and add vowels with a second tap. Many people type Indian languages in Roman letters and let the phone convert, 'vanakkam' into வணக்கம், which works by the same kind of tally you built on paper.\n\nYour word-guesser was a tiny model of how a phone suggests words: counts of what usually follows what. A chatbot is built on the same idea, taken enormously further: a program that has processed a huge amount of text and, given some words, produces likely next words, one after another. That is why chatbots write fluently, and why they can also write something fluent and false.",
+     "unit": "sci.mind.brains-and-computers"
+    },
+    {
+     "type": "know",
+     "title": "Why the machine is worse at some languages",
+     "text": "A prediction machine knows only what it has been fed. Most of the text on the internet is in English and a handful of other languages. Hindi, Bengali, Tamil and Telugu have hundreds of millions of speakers and a much smaller share of that text than their numbers would suggest. For Santali, Gondi, Tulu, Mizo or Kui there is far less again, and for many languages almost none, because they are mainly spoken and seldom written online.\n\nSo the tools are uneven. Speech typing may work well in English, fairly well in standard Hindi or Tamil, poorly for a village way of speaking them, and not exist for your grandmother's language. A chatbot's Tamil or Marathi may be stiff, or follow English word order, or get a proverb wrong, and it will sound just as sure of itself when wrong. The mixed-language messages that most Indian families actually send confuse many tools: your phone tried to change {flagged} words in yours.\n\nThere is a danger for accuracy and fairness here. If the machines know a language only from a little text, they may flatten it, or people may stop using it on phones at all, which is one more push of the kind you studied in session 10.\n\nPeople are working on the gap. Volunteers write Wikipedia in Indian languages. Projects in India are recording thousands of hours of ordinary people speaking, district by district, and paying them for it: AI4Bharat at IIT Madras, the government's Bhashini mission begun in 2022, and Project Vaani at the Indian Institute of Science are three. The speech and words belong first to the people who gave them, and communities have begun to ask who owns such recordings and who profits.\n\nYou can try all of this without a screen: the Coding stream in this app has paper games for how a computer follows rules.",
+     "unit": "sci.community.phones-and-internet"
+    },
+    {
+     "type": "math",
+     "title": "Likely and unlikely words",
+     "text": "Your tally turned reading into chance. Out of twenty times, the word '{topNext}' followed most often. A guesser that always says the top word will be right some of the time and wrong the rest.\n\nIn 1951 the American engineer Claude Shannon measured how predictable English is by a guessing game: a person was shown the start of a sentence and guessed the next letter, again and again, while he counted the guesses needed. His wife, the mathematician Betty Shannon, is reported to have been the guesser in many of the trials and to have worked through the results with him. They found that people guess the next letter correctly far more often than chance, because language is full of pattern. Every prediction machine since relies on the same fact.",
+     "worked": [
+      {
+       "t": "Suppose 'cat' followed 'the' 3 times out of 20",
+       "eq": "3 out of 20"
+      },
+      {
+       "t": "Chance that a 'top word' guesser is right",
+       "eq": "3/20, less than 1 in 6"
+      },
+      {
+       "t": "Settings of 6 switches",
+       "eq": "2 × 2 × 2 × 2 × 2 × 2 = 64"
+      },
+      {
+       "t": "Settings of 7 switches, then 8",
+       "eq": "128, then 256"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {cells} six-dot cells by hand. How many were you short of 64, and what orderly method would find the rest?",
+       "a": "64 minus your count. One method: list all cells with no dots, then one dot (6 of them), then two dots (15), three (20), four (15), five (6), six (1).",
+       "hint": "1 + 6 + 15 + 20 + 15 + 6 + 1 = 64."
+      },
+      {
+       "q": "A guesser trained on a thousand pages will usually beat one trained on a single page. Why?",
+       "a": "With more text the tallies are closer to how the language is really used, and rarer words get counted at all.",
+       "hint": "How many times did your rarest follower appear?"
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Kalika Bali, Panchanan Karmakar, and the makers of Bharati Braille",
+     "when": "Bali's research from the 2000s onward; Karmakar's types in the 1770s; Bharati Braille agreed in 1951",
+     "where": "Bengaluru; Bengal; across India",
+     "text": "Kalika Bali is a researcher at Microsoft Research in Bengaluru. She trained as a linguist and has spent about twenty years on getting computers to work in Indian languages. Her group was among the first to study the mixed Hindi-English and other mixed speech that most tools treated as mistakes, and to build systems meant to handle it. She has also worked on tools for languages with very little online text, such as Gondi, together with community groups, and has argued that people whose languages are left out of technology are being left out of the services that technology delivers.\n\nLouis Braille, a blind French schoolboy, worked out his six-dot code in the 1820s, when he was about fifteen. For India the question was how to fit many scripts onto 63 patterns. The answer, agreed in 1951 and called Bharati Braille, uses the plan you met in session 1: the same dot pattern stands for 'ka' in every Indian script, the same for 'kha', and so on along the letter chart. A blind reader who knows Braille in Tamil can sound out a page of Bengali Braille. The idea of one shared plan for all the scripts was used again thirty years later for computers.\n\nThe same struggle is older than computers. Each new writing machine was first built for someone else's script. The first book printed in an Indian language and script was a small Tamil book of Christian teaching, printed at Kollam in 1578. Cutting a separate piece of metal for every joined letter took enormous labour: the craftsman Panchanan Karmakar cut the first Bengali printing types in the 1770s, and his family went on to make types for many Indian scripts at Serampore. Typewriters, with only a few dozen keys, pushed some scripts to change: Tamil simplified a group of its letter-forms in 1978 and Malayalam reduced its joined letters in the early 1970s. Many writers objected that scripts were being bent to fit machines, and newer computer fonts have brought some old Malayalam shapes back.",
+     "credit": "The blind teachers and students in schools across India who tested and argued over the competing Braille codes before 1951 are mostly unrecorded. So are the many thousands of people in villages and towns whose recorded voices are now teaching machines their languages."
+    },
+    {
+     "type": "open",
+     "q": "Does a language machine understand what it says?",
+     "views": [
+      {
+       "who": "Emily Bender, Timnit Gebru and colleagues, in a paper of 2021",
+       "view": "These systems stitch together likely sequences of words from the text they were fed, with no connection to the world the words are about. They called such a system a 'stochastic parrot'. (Real parrots, it should be said, understand a good deal.)"
+      },
+      {
+       "who": "Geoffrey Hinton and some other researchers who build such systems",
+       "view": "To predict the next word well across every subject, a system has to build some inner model of how things relate, and that deserves to be called a kind of understanding."
+      },
+      {
+       "who": "Many linguists and child-language researchers",
+       "view": "A child learns language from a tiny fraction of the words a machine is fed, and learns through a body, through wanting things and through other people. Whatever the machine is doing, it is a different process from what you did between birth and five."
+      },
+      {
+       "who": "What can honestly be said",
+       "view": "Nobody has an agreed test for understanding, in machines or, strictly, in one another. It is safest to treat a chatbot's sentence as a likely sentence and to check anything that matters, most of all in a language the machine has seen little of."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in your six-dot code key and your name in raised dots. Write how many cells you found by hand ({cells}) and the full count. Copy your word tally and the 'sentence' your paper machine wrote, starting from the word that most often came next ({topNext}). Then write a short fair report on one real tool you tested: what it did well, what it got wrong, which of your family's languages it does not know, and the {flagged} words it tried to change in your mixed sentence.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "n": 12,
+   "title": "Your family dictionary and a story in two languages",
+   "question": "Can I make a real dictionary of my own family's words, and write a story that lives in two languages at once?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look back through your book. You have a map of the sounds of your mouth, a map of who speaks what at home, a word-travel map, a script you invented, a wug, a table of cousin words, signs, a proverb and a riddle from an elder, a translation chain, a recording of counting to twenty, and a six-dot code. Every one of them holds words from your family that are written down nowhere else in the world in quite that form. No printed dictionary has your grandmother's word for the smell of first rain, your family's baby-talk, or the mixed sentences only your home says. Today you make the dictionary that does, and you write a small story in two languages. Give it two sittings if you need to.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 14H58V66H20Z"
+       ],
+       [
+        "paper",
+        "M62 14H100V66H62Z"
+       ],
+       [
+        "dark",
+        "M58 14H62V66H58Z"
+       ],
+       [
+        "thin",
+        "M26 24H52M26 32H52M26 40H52M26 48H46"
+       ],
+       [
+        "thin",
+        "M68 24H94M68 32H94M68 40H94M68 48H88"
+       ],
+       [
+        "red",
+        "M26 56H40M68 56H82"
+       ]
+      ],
+      "text": [
+       [
+        39,
+        20,
+        "word"
+       ],
+       [
+        81,
+        20,
+        "meaning"
+       ],
+       [
+        60,
+        76,
+        "our family's dictionary"
+       ]
+      ],
+      "caption": "An open book. The left page is headed word and the right page is headed meaning, with lines of writing under each. Below it are the words: our family's dictionary."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make the dictionary, then the story",
+     "need": "Your journey book and everything in it, twenty or more small slips of paper (or one sheet cut up by a grown-up), a pencil, a few sheets of paper folded and stapled or stitched down the middle by a grown-up to make a booklet, and your family.",
+     "steps": [
+      {
+       "t": "COLLECT. Go through your book and copy onto slips, one word to a slip, every family word you have gathered: the replaced word from session 3, the uncle and aunt words from session 9, the elder's ten words from session 10, the home word English cannot say. Then gather more. Ask each person at home for three words they love in each of their languages, and for any word that only your family uses. Aim for at least twenty slips, from every language of your home."
+      },
+      {
+       "t": "FILL IN each slip the way dictionary makers do. Write: the word in its own script; how to say it, in Roman letters; which language; what it means, in a full sentence; who gave it to you; and one sentence that uses it, exactly as that person would say it. If you know where the word came from (session 3), add that."
+      },
+      {
+       "t": "DECIDE THE ORDER. You must choose. Alphabetical order of which script? By language? By topic, such as food, family, weather, feelings and scoldings? By the person who gave the word? Lay the slips out on the floor and try two different orders before you choose. Ask the family which order would help them find a word fastest."
+      },
+      {
+       "t": "WRITE IT UP in your booklet in the order you chose. Leave space after each section: a dictionary is never finished. Number the pages and make a contents page. On the first page write who the dictionary's makers are: you, and everyone who gave a word."
+      },
+      {
+       "t": "THE STORY. Write a story of five or six sentences about something that really happened in your family this month. Write it first in one language. Then write it again in a second language underneath, line by line. Do not translate word for word: make each version sound like someone telling it in that language. If you are still learning the second language, tell it aloud to a grown-up who writes it down with you."
+      },
+      {
+       "t": "Add one line of real family talk in the middle, mixed if that is how your family speaks, and leave it the same in both versions. Circle one place where the two versions had to differ, and note in the margin why."
+      },
+      {
+       "t": "PUBLISH. Read the story aloud to your family in both languages. Then hand the dictionary round and let each person check their own words and correct you. Sign and date it."
+      }
+     ],
+     "record": [
+      {
+       "k": "dictWords",
+       "label": "Words in my family dictionary",
+       "unit": "words"
+      },
+      {
+       "k": "dictLangs",
+       "label": "Languages in my family dictionary",
+       "unit": "languages"
+      },
+      {
+       "k": "storyLangs",
+       "label": "The two languages of my story"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The oldest well-known Sanskrit word-book, the Amarakosha, and the old Tamil word-books called nigandus were not in alphabetical order. How were they arranged?",
+     "options": [
+      "By the length of the word",
+      "By topic, in verse, to be learned by heart",
+      "In no order at all"
+     ],
+     "answer": 1,
+     "why": "They grouped words by subject (sky, earth, towns, plants, animals, people) and set them in verse, because they were meant to be memorised and carried in the head; they were not made to be looked up on a shelf. Alphabetical order suits a printed book that you flick through. If you put your own slips in topic order, you chose the older way, and if you chose alphabetical, the newer. Neither is wrong; each suits a different use."
+    },
+    {
+     "type": "know",
+     "title": "What a dictionary is, and who makes one",
+     "text": "A dictionary does not decide which words are real. It records what people say. The makers of the big dictionaries collect millions of examples of words in use and write down what they find. A word is real because people use it. That makes your family the only authority on your family's words.\n\nIndia has a long history of word-books. Amarasimha's Amarakosha, perhaps 1,500 years old, lists Sanskrit words that mean the same thing, by topic, in verse. Tamil has its nigandus from about the 700s or 800s onward. The first Tamil dictionary in alphabetical order, the Chaturakarathi, was finished in 1732 by Constanzo Beschi, an Italian priest who wrote in Tamil under the name Veeramamunivar. In the 1800s came large two-language dictionaries: Charles Philip Brown's for Telugu, Hermann Gundert's for Malayalam in 1872 and Ferdinand Kittel's for Kannada in 1894. Each of these men worked for years with local scholars, pandits and ordinary speakers who supplied and explained the words.\n\nThe largest English dictionary was built by post. From the 1850s its editors asked the public to read books and send in slips of paper, each with a word and a sentence showing it in use, just like your slips. Thousands of volunteers did, many of them women working at home, and the recent research of Sarah Ogilvie has brought hundreds of them back from the editors' old address books.\n\nA dictionary also takes a side on what a language is. Every one of those makers had to decide whether a village word, a women's word, a slang word or a borrowed word deserved a place. For a long time such words were left out. You have put yours in."
+    },
+    {
+     "type": "math",
+     "title": "Sorting and counting your words",
+     "text": "Putting slips in order is a puzzle computers solve millions of times a second, and you can feel how it works with your hands. One way: pick up the slips one at a time and slide each into its right place among those already in your hand, as card players do. Another: deal the slips into piles by first letter, sort each small pile, and stack the piles.\n\nThen count your dictionary as you counted your home in session 2. Make a tally of words by language and another by who gave them.",
+     "worked": [
+      {
+       "t": "Suppose 24 words: 10 Tamil, 8 Telugu, 6 English",
+       "eq": "10 + 8 + 6 = 24"
+      },
+      {
+       "t": "Share from Telugu",
+       "eq": "8 of 24 = 1/3"
+      },
+      {
+       "t": "Looking for one word among 24 unsorted slips, at worst",
+       "eq": "24 looks"
+      },
+      {
+       "t": "Among 24 sorted slips, halving each time, at worst",
+       "eq": "24 → 12 → 6 → 3 → 2 → 1: 5 looks"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your dictionary has {dictWords} words in {dictLangs} languages. Which language gave the most, and is it the language with the most lines on your home map from session 2?",
+       "a": "Your own tallies. They often differ: the language a family speaks most may not be the one whose words they treasure most.",
+       "hint": "Put the two tallies side by side."
+      },
+      {
+       "q": "Ask someone to think of a word in your sorted dictionary. Open in the middle each time and ask 'before or after?'. How many questions do you need?",
+       "a": "For up to 32 words, never more than 5; for up to 64 words, never more than 6.",
+       "hint": "Each question throws away half of what is left."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "You, and everyone who gave you a word",
+     "when": "This year",
+     "where": "Your home",
+     "text": "In twelve sessions you have done, on a small scale, what people who study language do. You listened closely to sounds, as the early sound-teachers of India did. You recorded how people really speak, mixing included, as Shana Poplack did. You ran Jean Berko Gleason's experiment. You compared cousin words as Ellis and his colleagues did in Chennai. You learned signs from deaf signers. You collected from an elder as the volunteers of the People's Linguistic Survey did, and, like them, you let the speakers be the authors. Your dictionary has {dictWords} words that are now safer than they were.\n\nA dictionary like yours matters outside the family as well. Much of what is known about small languages began with one person writing down what their grandmother said.",
+     "credit": "Write the names of everyone who gave you a word on the first page of the dictionary. In most printed dictionaries those names are missing."
+    },
+    {
+     "type": "history",
+     "title": "Stories that live in two languages",
+     "when": "From about 2,000 years ago to today",
+     "text": "Writing in two languages at once is an old Indian art. In the classical Sanskrit plays, kings and priests speak Sanskrit while women, children and most other characters speak Prakrits, the everyday languages of the time, all in one scene. In medieval Kerala and Tamil Nadu poets wrote in Manipravalam, 'gems and coral', a deliberate weave of Sanskrit with Malayalam or Tamil. Poets in the north wrote verses with one half-line in Persian and the next in an early form of Hindi; some are linked by tradition to Amir Khusrau. Film songs, advertisements and your family's messages do the same today.\n\nIn every period some people have called such mixing impure, and others have called it the most natural thing a many-languaged people can do. You studied the evidence in session 2, and your story with its one line of real family talk belongs to that long tradition."
+    },
+    {
+     "type": "open",
+     "q": "What is a language, and what is 'only a dialect'?",
+     "views": [
+      {
+       "who": "Linguists who test understanding",
+       "view": "If two groups of speakers can understand each other without study, they speak varieties of one language. The trouble is that understanding comes in degrees and can run one way: village A may follow village B better than B follows A. Across north India, speech changes a little from each district to the next, with no sharp line anywhere."
+      },
+      {
+       "who": "A saying made famous by the scholar Max Weinreich in 1945, who said he heard it from a member of his audience",
+       "view": "'A language is a dialect with an army and a navy.' That is, which ways of speaking get called languages has more to do with governments, schools and printing than with the speech itself."
+      },
+      {
+       "who": "India's census",
+       "view": "It groups many separately named mother tongues under larger languages. In 2011 more than fifty, among them Bhojpuri, Rajasthani, Chhattisgarhi and Haryanvi, were counted under Hindi. The census treats this as a practical grouping of related speech."
+      },
+      {
+       "who": "Movements of speakers of Bhojpuri, Rajasthani, Tulu, Kodava and others",
+       "view": "They say their speech has its own grammar, literature and history, and ask to be listed and supported as languages in their own right. Others reply that a shared larger language gives people reach and that the smaller names can live inside it."
+      },
+      {
+       "who": "Most linguists",
+       "view": "Every way of speaking, whatever it is called, has a full grammar. 'Dialect' is not a lower rank. The speech of a palace and the speech of a fishing village are equally complete, and each is the right tool in its own place."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Fasten your family dictionary ({dictWords} words, {dictLangs} languages) and your two-language story ({storyLangs}) into your book. On the last page write three things: the most surprising thing you learned about your own languages in these twelve sessions; one question about language that nobody could answer for you; and one promise, such as a person you will collect more words from, or a language you want to begin learning next.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Languages",
+  "closing": "By the end your child has a book in their own hand: a map of the mouth with the sounds of their own name; a map of who speaks which language to whom at home, with a mixed sentence coloured by language; a word-travel map with arrows for chai, pyjama, bungalow, catamaran, orange and algebra and for words from their own kitchen; a script they invented, with its key card and a letter drawn on a grid; a wug, and a table of one sentence in four languages; a table of cousin words sorted into families; the sign for thank you drawn in three steps; the eight rhythm patterns of five beats, with a proverb, a riddle and two lines of song from an elder; a translation chain with every shift of meaning circled; a family's three generations of languages and a recording of an elder counting to twenty; a six-dot code and a paper word-guesser; and, fastened in at the back, a family dictionary with every giver named and a story told in two languages. They have met people from Udutadi to Aotearoa who studied, sang, translated and defended languages, they have heard each side of India's arguments about language without being told which is right, and they know which questions are still open."
+ }
+}

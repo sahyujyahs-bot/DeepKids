@@ -1,0 +1,2696 @@
+[
+ {
+  "id": "handshapes",
+  "name": "A hand-shape alphabet",
+  "level": 1,
+  "idea": "Hands can make many shapes, and Bharatanatyam dancers have given names to a great many of them. You will learn some of those names, then use the shapes to make a small alphabet and a secret message of your own.",
+  "need": "a few sheets of plain paper, a pencil, coloured pencils, scissors, a ruler, a notebook, a helper (a family member or a friend), a mirror if you have one",
+  "about": "You will learn five hand shapes by the names that dancers use, and then invent a hand code. The cards take about 30 minutes to make, and the games spread over three days. The easy way is to learn three shapes, draw them on cards and play a naming game. The harder way is to learn five, invent five of your own, and send a message of three shapes that a helper reads. Everything is paper and your own hands. One thing to know first: in Bharatanatyam, a hand shape means different things depending on how it is held, where it is held and what the face and body are doing, and teachers teach this over years. Your game is made from the shapes. It is not the dance.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 48h14v12h-14Z"
+    ],
+    [
+     "paper",
+     "M30.0 48v-16h3v16Z"
+    ],
+    [
+     "paper",
+     "M33.6 48v-16h3v16Z"
+    ],
+    [
+     "paper",
+     "M37.2 48v-16h3v16Z"
+    ],
+    [
+     "paper",
+     "M40.8 48v-16h3v16Z"
+    ],
+    [
+     "paper",
+     "M26.5 56h3.5v4h-3.5Z"
+    ],
+    [
+     "paper",
+     "M90 48h14v12h-14Z"
+    ],
+    [
+     "paper",
+     "M90.0 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M93.6 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M97.2 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M100.8 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M86.5 56h3.5v4h-3.5Z"
+    ],
+    [
+     "paper",
+     "M150 48h14v12h-14Z"
+    ],
+    [
+     "paper",
+     "M150.0 48v-16h3v16Z"
+    ],
+    [
+     "paper",
+     "M153.6 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M157.2 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M160.8 48v-4h3v4Z"
+    ],
+    [
+     "paper",
+     "M146.5 56h3.5v4h-3.5Z"
+    ]
+   ],
+   "text": [
+    [
+     37,
+     74,
+     "pataka"
+    ],
+    [
+     97,
+     74,
+     "mushti"
+    ],
+    [
+     157,
+     74,
+     "suchi"
+    ],
+    [
+     100,
+     8,
+     "names dancers use"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Look at your own hand first. Spread the fingers, close them, point just one. Each finger can be up or down, and each can move on its own. Now make the cards: cut about 10 pieces of paper, each the size of a playing card. You will draw one hand shape on each card, with its name written under it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "each finger: up or down",
+      "10 blank cards, one shape each",
+      "a name under every shape"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Learn three shapes and their names. Pataka: the four fingers straight and together. Mushti: a fist. Suchi: a fist with the first finger pointing up. Make each shape with your hand, say its name aloud, and then draw it on a card. Dancers in India have used these names for a very long time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 44h14v12h-14Z"
+      ],
+      [
+       "paper",
+       "M30.0 44v-16h3v16Z"
+      ],
+      [
+       "paper",
+       "M33.6 44v-16h3v16Z"
+      ],
+      [
+       "paper",
+       "M37.2 44v-16h3v16Z"
+      ],
+      [
+       "paper",
+       "M40.8 44v-16h3v16Z"
+      ],
+      [
+       "paper",
+       "M26.5 52h3.5v4h-3.5Z"
+      ],
+      [
+       "paper",
+       "M90 44h14v12h-14Z"
+      ],
+      [
+       "paper",
+       "M90.0 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M93.6 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M97.2 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M100.8 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M86.5 52h3.5v4h-3.5Z"
+      ],
+      [
+       "paper",
+       "M150 44h14v12h-14Z"
+      ],
+      [
+       "paper",
+       "M150.0 44v-16h3v16Z"
+      ],
+      [
+       "paper",
+       "M153.6 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M157.2 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M160.8 44v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M146.5 52h3.5v4h-3.5Z"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       66,
+       "pataka"
+      ],
+      [
+       97,
+       66,
+       "mushti"
+      ],
+      [
+       157,
+       66,
+       "suchi"
+      ],
+      [
+       100,
+       10,
+       "three shapes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Harder way: learn two more. Shikhara: a fist with the thumb standing up. Alapadma: all the fingers spread apart and curved, like the petals of an open lotus. Draw them on cards. Easy way: skip this step and play with your first three.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 46h14v12h-14Z"
+      ],
+      [
+       "paper",
+       "M40.0 46v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M43.6 46v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M47.2 46v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M50.8 46v-4h3v4Z"
+      ],
+      [
+       "paper",
+       "M36 56v-14h3.5v14Z"
+      ],
+      [
+       "paper",
+       "M130 46h14v12h-14Z"
+      ],
+      [
+       "thin",
+       "M133.0 46L125.0 32.1"
+      ],
+      [
+       "thin",
+       "M135.7 46L132.9 30.2"
+      ],
+      [
+       "thin",
+       "M138.3 46L141.1 30.2"
+      ],
+      [
+       "thin",
+       "M141.0 46L149.0 32.1"
+      ]
+     ],
+     "text": [
+      [
+       47,
+       68,
+       "shikhara"
+      ],
+      [
+       137,
+       68,
+       "alapadma"
+      ],
+      [
+       100,
+       10,
+       "two more"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play the naming game. Shuffle your cards face down. A helper says a name, and you show that shape with your hand as fast as you can. Then swap: your helper shows a shape and you say the name. Play 10 turns each and write down how many you got right.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "helper says: Suchi. You show it.",
+      "you say: Pataka. Helper shows it.",
+      "10 turns each. Write the score."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: invent five shapes of your own. Use different fingers up and down, and put the thumb in or out. Draw each on a card. Give each a name in your own language, in Tamil, Hindi, Bengali, Malayalam, English or any other. Make sure no two of your shapes look the same.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "5 new shapes, 5 new cards",
+      "a name from your own language",
+      "no two shapes alike"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Send a message. Lay three cards in a row. This is a word. Your helper reads the cards, makes the three shapes with one hand in order, and says their names. You and your helper decide together what each word means: 'come here', 'I am hungry', 'let us play'. Easy way: use two cards in a word. Harder way: use three, and count how many different words you can make.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a word: three cards in a row",
+      "helper makes the shapes in order",
+      "you decide what the word means"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Inside your hand",
+    "text": "Each of your fingers has three small bones, and your thumb has two. The bones meet at joints that bend one way, like hinges. But most of the muscles that move your fingers are not in the fingers at all. They are in your forearm, and long cords called tendons run from them, under the skin of your wrist and hand, to the finger bones. Rest the fingers of one hand on your other forearm, just below the elbow, and open and close the fist of that other hand. You can feel the muscles bulge and move under your fingers.\n\nThis is why dancers train the whole arm and not only the fingers. Each finger can be moved on its own because each has its own tendon, though some pairs of fingers like to move together, and that is why it is harder to bend your ring finger alone.",
+    "unit": "sci.body.bones-and-joints",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 40h24v8h-24Z"
+      ],
+      [
+       "paper",
+       "M56 40h18v8h-18Z"
+      ],
+      [
+       "paper",
+       "M76 40h14v8h-14Z"
+      ],
+      [
+       "paper",
+       "M120 40h24v8h-24Z"
+      ],
+      [
+       "paper",
+       "M146 40h18v8h-18Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       34,
+       "finger: 3 bones"
+      ],
+      [
+       142,
+       34,
+       "thumb: 2 bones"
+      ],
+      [
+       100,
+       70,
+       "the pulling muscles are in your forearm"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "maths",
+    "t": "How many hand shapes are there?",
+    "text": "Take one finger. It can be up or down: two choices. Take two fingers: each has two choices, so there are 2 × 2 = 4 shapes. Every finger you add doubles the number. With five fingers there are 32 shapes, if you only count up and down. That count leaves out the thumb folded across, the fingers spread, the wrist turned, and many shapes in between, so there are many more than 32. A dancer who knows several dozen named shapes is using only a few of the ones that are possible.",
+    "unit": "math.patterns.number-patterns",
+    "worked": [
+     {
+      "t": "One finger: up or down",
+      "eq": "2 shapes"
+     },
+     {
+      "t": "Two fingers",
+      "eq": "2 × 2 = 4"
+     },
+     {
+      "t": "Three fingers",
+      "eq": "2 × 2 × 2 = 8"
+     },
+     {
+      "t": "Five fingers",
+      "eq": "2 × 2 × 2 × 2 × 2 = 32"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many up-or-down shapes can four fingers make?",
+      "a": "16 shapes.",
+      "hint": "Double 8."
+     },
+     {
+      "q": "You have 5 cards. A word is 3 different cards in a row. How many words can you make?",
+      "a": "60 words.",
+      "hint": "5 choices for the first card, then 4, then 3."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Nandikeshvara, Duggirala Gopalakrishnayya and Ananda Coomaraswamy",
+    "t": "The book that was carried in memory",
+    "when": "the book: date unknown; the English translation: 1917",
+    "text": "The Abhinaya Darpana, the 'Mirror of Gesture', is a book about hand shapes and acting. It is said to be by Nandikeshvara, but almost nothing is known about the writer, and scholars' guesses for its date are many centuries apart. For most of its life the book was not read from a shelf. It was carried in the memories of dance teachers and dancers, who taught the verses aloud to each student. In 1917 it was printed in English as The Mirror of Gesture. The translation was made by Duggirala Gopalakrishnayya, a Telugu scholar from Andhra who later became a well-known freedom fighter, working with the art historian Ananda Coomaraswamy.",
+    "credit": "Coomaraswamy's name is the one usually remembered. Gopalakrishnayya, who knew the Telugu copy of the text and the living tradition around it, is often left out. And the dancers and teachers who kept the verses alive by memory were never named at all."
+   }
+  ],
+  "try_next": "Make a hand code for a whole short sentence. Which shapes would you give to the words you use most? Teach your code to someone in your family and ask them to make a code of their own. Then try to read each other's.",
+  "after": "You can now name five hand shapes and use them to make a code. Here is a question to think about. In your game a shape means 'I am hungry'. In a dancer's hands the same shape might mean a flag, a river or a king. Where does a meaning live: in the hand, or in the people who agree on it?",
+  "topics": [
+   "sci.body",
+   "math.patterns",
+   "sci.senses"
+  ],
+  "words": [
+   "body",
+   "bone",
+   "pattern",
+   "hand"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the cards",
+    "text": "Cut the cards. Learn Pataka, Mushti and Suchi, and draw them with their names."
+   },
+   {
+    "day": 2,
+    "t": "Learn and play",
+    "text": "Harder way: learn Shikhara and Alapadma and draw them. Play the naming game, then play it again tomorrow to see if your score grows."
+   },
+   {
+    "day": 3,
+    "t": "Your own code",
+    "text": "Make your own shapes if you chose the harder way. Write a three-shape word and ask your helper to read it."
+   }
+  ]
+ },
+ {
+  "id": "facestory",
+  "name": "A story told with only a face and hands",
+  "level": 2,
+  "idea": "Dancers in India show feelings with the face. The old books name nine of them, the nava rasa. You will make each of the nine in a mirror, then tell a short story in four moments, with no words at all.",
+  "need": "a mirror (or a helper to watch you), paper, a pencil, coloured pencils, a notebook, a helper who will guess",
+  "about": "You will practise nine feelings with your face and then tell a four-moment story that your helper must read without a single word. It takes 30 minutes to learn the feelings. The story and the guessing game take another 30 minutes, spread across three days. The easy way is to use five of the nine feelings and a story of three moments. The harder way is to use all nine, tell a story of four moments, and count how many your helper reads right. It is a game made from the dance's idea, and a dance teacher will teach you much more.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M47 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+    ],
+    [
+     "fill",
+     "M53.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+    ],
+    [
+     "fill",
+     "M63.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+    ],
+    [
+     "thin",
+     "M54 38Q60 44 66 38"
+    ],
+    [
+     "thin",
+     "M52 26L57 25M63 25L68 26"
+    ],
+    [
+     "paper",
+     "M87 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+    ],
+    [
+     "fill",
+     "M93.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+    ],
+    [
+     "fill",
+     "M103.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+    ],
+    [
+     "thin",
+     "M97.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+    ],
+    [
+     "thin",
+     "M92 26L97 25M103 25L108 26"
+    ],
+    [
+     "paper",
+     "M127 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+    ],
+    [
+     "fill",
+     "M133.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+    ],
+    [
+     "fill",
+     "M143.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+    ],
+    [
+     "thin",
+     "M134 42Q140 36 146 42"
+    ],
+    [
+     "thin",
+     "M132 27L137 25M143 25L148 27"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     60,
+     "hasya"
+    ],
+    [
+     100,
+     60,
+     "adbhuta"
+    ],
+    [
+     140,
+     60,
+     "karuna"
+    ],
+    [
+     100,
+     76,
+     "three of the nine"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Learn the nine names. Dance teachers call these feelings the nava rasa. 'Rasa' means a taste or a flavour, and 'nava' means nine. Shringara: love. Hasya: laughter. Karuna: sorrow and care for someone who is hurt. Raudra: anger. Veera: courage. Bhayanaka: fear. Bibhatsa: disgust. Adbhuta: wonder. Shanta: peace. Easy way: practise only five of them: Hasya, Adbhuta, Bhayanaka, Raudra and Shanta.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Shringara: love",
+      "Hasya: laughter",
+      "Karuna: sorrow and care",
+      "Raudra: anger",
+      "Veera: courage",
+      "Bhayanaka: fear",
+      "Bibhatsa: disgust",
+      "Adbhuta: wonder",
+      "Shanta: peace"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Play the mirror game. Stand in front of a mirror, or ask a helper to watch you. Make one feeling and hold it while you count slowly to eight. Use the eyebrows, the eyes, the cheeks, the mouth and the chin. Which part of your face changes most for each feeling? Write it down. If you are not sure how a feeling looks, think about a time you felt it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M9 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M15.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M25.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M16 38Q22 44 28 38"
+      ],
+      [
+       "thin",
+       "M14 26L19 25M25 25L30 26"
+      ],
+      [
+       "paper",
+       "M49 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M55.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M65.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M59.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+      ],
+      [
+       "thin",
+       "M54 26L59 25M65 25L70 26"
+      ],
+      [
+       "paper",
+       "M89 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M95.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M105.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M99.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+      ],
+      [
+       "thin",
+       "M94 27L99 25M105 25L110 27"
+      ],
+      [
+       "paper",
+       "M129 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M135.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M145.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M137 40H147"
+      ],
+      [
+       "thin",
+       "M134 24L139 27M145 27L150 24"
+      ],
+      [
+       "paper",
+       "M169 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M175.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M185.7 31a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M176 42Q182 36 188 42"
+      ],
+      [
+       "thin",
+       "M174 27L179 25M185 25L190 27"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       60,
+       "laughter"
+      ],
+      [
+       62,
+       60,
+       "wonder"
+      ],
+      [
+       102,
+       60,
+       "fear"
+      ],
+      [
+       142,
+       60,
+       "anger"
+      ],
+      [
+       182,
+       60,
+       "sorrow"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play the guessing game. Make a feeling without a sound. Your helper guesses its name or says what happened to make you feel it. Do all your feelings, then swap places. Make a tally: one stroke for each right guess. Note which feelings were hard to guess. Was the answer different for each helper?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "you show a feeling, helper guesses",
+      "tally: one stroke for every right guess",
+      "swap, and do it again"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Plan a story of four moments. Draw four boxes in a row, and in each draw the face the person in your story has at that moment. Here is one to try. A girl sees a squirrel on a high wall: wonder. The squirrel is stuck and cries out: sorrow and care. She reaches for her, and she is scared of falling: fear. The squirrel runs free: peace. Make up your own, with any animal, person or place you know. Easy way: three moments.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M13 30a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M19.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M29.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M23.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+      ],
+      [
+       "thin",
+       "M18 22L23 21M29 21L34 22"
+      ],
+      [
+       "paper",
+       "M65 30a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M71.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M81.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M72 38Q78 32 84 38"
+      ],
+      [
+       "thin",
+       "M70 23L75 21M81 21L86 23"
+      ],
+      [
+       "paper",
+       "M117 30a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M123.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M133.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M127.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+      ],
+      [
+       "thin",
+       "M122 22L127 21M133 21L138 22"
+      ],
+      [
+       "paper",
+       "M169 30a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+      ],
+      [
+       "fill",
+       "M175.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "fill",
+       "M185.7 27a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0Z"
+      ],
+      [
+       "thin",
+       "M176 34Q182 40 188 34"
+      ],
+      [
+       "thin",
+       "M174 22H179M185 22H190"
+      ],
+      [
+       "thin",
+       "M42 30H62M60 28.5L62 30L60 31.5"
+      ],
+      [
+       "thin",
+       "M94 30H114M112 28.5L114 30L112 31.5"
+      ],
+      [
+       "thin",
+       "M146 30H166M164 28.5L166 30L164 31.5"
+      ]
+     ],
+     "text": [
+      [
+       26,
+       54,
+       "wonder"
+      ],
+      [
+       78,
+       54,
+       "sorrow, care"
+      ],
+      [
+       130,
+       54,
+       "fear"
+      ],
+      [
+       182,
+       54,
+       "peace"
+      ],
+      [
+       100,
+       72,
+       "one face for each moment"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add your hands. Hands can say 'give', 'come', 'big', 'small', 'run' or 'sleep'. Make your own gestures for the things in your story, and keep the same gesture for the same thing each time. The dance has its own named hand shapes, which a teacher gives, and you can use the ones from the hand-shape game if you made it. Then tell your story with face and hands only. No sound, and no words said under your breath.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "same gesture for the same thing",
+      "face first, then hands",
+      "no sound, no words"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Let your helper read your story. They watch it once and then tell it back in their own words. How much did they read right? Easy way: just listen to their version and laugh together at any parts that were different. Harder way: count how many of your four feelings they named right, write the count as a fraction of 4, and try a different story on someone else.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "helper tells the story back",
+      "count: how many of 4 feelings were read right?",
+      "try it on someone else"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Reading a face",
+    "text": "Your face has many small muscles, and a dancer trains them to move one by one, the way a pianist trains fingers. People read faces very fast, and we do it with the whole brain and eyes together. Does the same feeling make the same face everywhere in the world? Scientists do not agree. Paul Ekman, a psychologist, and others found that people in many cultures name a few expressions the same way. Other researchers, such as Lisa Feldman Barrett, found that faces vary a great deal from one person to the next and one place to the next, and that what is going on around the face helps us decide what it means. This is why your helper may name a feeling differently from you. Neither of you is wrong, and the answer is still being worked on.\n\nThis also means that when someone in a dance shows a rasa, the dancer, the song and the story all help the audience to read it.",
+    "unit": "sci.health.feelings-and-wellbeing"
+   },
+   {
+    "kind": "maths",
+    "t": "Fractions of a guessing game",
+    "text": "If your helper reads 6 of your 9 feelings right, that is 6 out of 9. Both numbers can be divided by 3, so 6 out of 9 is the same amount as 2 out of 3. Writing a score as a fraction lets you compare two games that had different numbers of turns. A game with 4 right out of 6 and a game with 6 right out of 9 are the same score.",
+    "unit": "math.fractions.fractions-of-a-whole",
+    "worked": [
+     {
+      "t": "6 right out of 9",
+      "eq": "6/9"
+     },
+     {
+      "t": "Divide the top and bottom by 3",
+      "eq": "6 ÷ 3 = 2 and 9 ÷ 3 = 3"
+     },
+     {
+      "t": "So the score is",
+      "eq": "2/3"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Your helper reads 3 of your 9 feelings right. What fraction is that, in its simplest form?",
+      "a": "1/3.",
+      "hint": "Divide 3 and 9 by 3."
+     },
+     {
+      "q": "Meera got 4 right out of 6. Sanjay got 6 right out of 9. Is it the same score?",
+      "a": "Yes. Both are 2/3.",
+      "hint": "Simplify each."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Kalanidhi Narayanan and Mylapore Gowri Ammal",
+    "t": "The teacher who came back",
+    "when": "Kalanidhi Narayanan 1928 to 2016; Gowri Ammal 1892 to 1971",
+    "text": "Kalanidhi began learning dance at seven, at a time when girls from families like hers were not expected to dance in public, and gave her first full performance at twelve. Among her teachers were women of the old dancing families, including Mylapore Gowri Ammal. At sixteen, after her mother died and she married, she stopped dancing. She did not dance in public for about thirty years. In 1973 she was asked to teach abhinaya, the art of acting a song with the face and hands, to a young dancer. She was forty-six. She went back to the songs she had learned as a child, and it turned out she remembered them. She became the most sought-after teacher of abhinaya in the country, known for showing how one line of a song could be acted in many different ways.",
+    "credit": "What she passed on had been taught to her by Kamakshi Ammal, Chinnayya Naidu and Mylapore Gowri Ammal, teachers from the hereditary dance community whose names are far less known than hers."
+   },
+   {
+    "kind": "people",
+    "who": "Mrinalini Sarabhai",
+    "t": "Two dances, one stage",
+    "when": "1918 to 2016",
+    "text": "Mrinalini Sarabhai trained in Bharatanatyam with Meenakshisundaram Pillai and in Kathakali with Thakazhi Kunchu Kurup. Kathakali, from Kerala, is famous for acting with the face and eyes in painted make-up. She founded the Darpana Academy in Ahmedabad in the late 1940s. Her daughter, Mallika Sarabhai, runs it today and uses dance and theatre to speak about violence against women and other injustice.",
+    "credit": "Pillai and Kunchu Kurup taught her, and the make-up artists, drummers and singers of every Kathakali performance are rarely named on the poster."
+   },
+   {
+    "kind": "history",
+    "t": "Where the nine feelings come from",
+    "when": "the book is very old; its date is argued",
+    "text": "The nine feelings are described in the Natya Shastra, a very old book about theatre, dance and music. It is traditionally said to be by a sage called Bharata Muni. Nobody knows for sure who wrote it or when: scholars give dates that run from before the Common Era to around 200 CE, and some think it was put together from many hands. Many lists in the old books have eight rasas. Shanta, peace, was added later, and thinkers have argued ever since about whether peace is a feeling in the same way as the others. Dancers today use the nine."
+   }
+  ],
+  "try_next": "Make a story with five feelings in a row, and then tell it again with the order changed. Does the story mean something different? Next, watch someone you know tell a story without words. Which of the nine do you see?",
+  "after": "You can now show nine feelings with your face and read them in another person. Here is a question to think about. You made a face that your helper called 'fear', but you were laughing inside. Which one was true, and who gets to say?",
+  "topics": [
+   "sci.health",
+   "sci.mind",
+   "sci.senses",
+   "math.fractions"
+  ],
+  "words": [
+   "feelings",
+   "feel",
+   "face",
+   "brain",
+   "see",
+   "fraction"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Learn the feelings",
+    "text": "Learn the nine names (or five). Do the mirror game and write down which part of your face changes most for each."
+   },
+   {
+    "day": 2,
+    "t": "Plan your story",
+    "text": "Draw your four boxes with the face for each moment. Practise telling the story with face and hands, with no sound."
+   },
+   {
+    "day": 3,
+    "t": "Tell it",
+    "text": "Tell the story to your helper. Count how many feelings they read right and write it as a fraction.",
+    "wait": "If you like, tell the story to a second person and compare."
+   }
+  ]
+ },
+ {
+  "id": "propdance",
+  "name": "A dance with a fan, a scarf and sticks",
+  "level": 2,
+  "idea": "A prop makes the air and the beat visible. You will make a paper fan, a scarf dance and a pair of soft sticks, and use them to make a small dance, the way kolattam dancers do with their sticks.",
+  "need": "2 sheets of A4 or gift paper for the fan, tape, a cotton scarf or dupatta (or any thin cloth about 1 metre long), 4 sheets of old newspaper, scissors, a helper, a clear floor",
+  "about": "You will make three props and dance with each. It takes about 40 minutes to make them. The dancing is spread across three days. The easy way is to make the fan and the sticks and keep your own beat. The harder way is to add the scarf and tap with a partner in a pattern of eight counts. Everything is made of paper and cloth, and the sticks are soft. Clear the floor first, take the furniture away, and dance on a floor that is not slippery. Dance in bare feet or in shoes that grip. Keep the sticks below your shoulders, and tap sticks on sticks, never on a person.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M70 62L100 62L130 62L152 30Q100 4 48 30Z"
+    ],
+    [
+     "fold",
+     "M100 62L61.0 30.0"
+    ],
+    [
+     "fold",
+     "M100 62L74.0 30.0"
+    ],
+    [
+     "fold",
+     "M100 62L87.0 30.0"
+    ],
+    [
+     "fold",
+     "M100 62L100.0 30.0"
+    ],
+    [
+     "fold",
+     "M100 62L113.0 30.0"
+    ],
+    [
+     "fold",
+     "M100 62L126.0 30.0"
+    ],
+    [
+     "fold",
+     "M100 62L139.0 30.0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "a paper fan"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Clear a space about two big steps wide each way. Move any chairs, tables and sharp or breakable things away from it. Check that the floor is dry and that you will not slip. If you dance in socks, take them off. You will only need to use the middle of the space for the dances.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "clear a space 2 big steps wide",
+      "no furniture, nothing breakable",
+      "dry floor, bare feet or grippy shoes"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make the fan. Lay a sheet of paper flat. Fold a pleat about 1.5 cm wide along the short edge, then turn the paper over and fold the next pleat back, like an accordion. Go all the way along. Squeeze one end together and tape the bottom 3 cm. Open the other end into a half circle. Press each pleat flat again if it opens wrongly.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 62L100 62L130 62L152 30Q100 4 48 30Z"
+      ],
+      [
+       "fold",
+       "M100 62L61.0 30.0"
+      ],
+      [
+       "fold",
+       "M100 62L74.0 30.0"
+      ],
+      [
+       "fold",
+       "M100 62L87.0 30.0"
+      ],
+      [
+       "fold",
+       "M100 62L100.0 30.0"
+      ],
+      [
+       "fold",
+       "M100 62L113.0 30.0"
+      ],
+      [
+       "fold",
+       "M100 62L126.0 30.0"
+      ],
+      [
+       "fold",
+       "M100 62L139.0 30.0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "pleat, turn, pleat, turn"
+      ],
+      [
+       100,
+       14,
+       "tape the pinched end"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dance with the fan. Count eight. Open the fan slowly on counts 1 to 4, and close it on counts 5 to 8. Then wave it on one side of your face, then the other. Hold your free hand near the fan and feel the air. When you wave faster, do you feel more air? Make the fan tell a short story: a hot day, then a cool wind, then a rain cloud.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "open on 1 2 3 4",
+      "close on 5 6 7 8",
+      "feel the air with your other hand"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make the sticks. Take two sheets of newspaper, one on top of the other. Roll them tightly from one long edge into a tube about 2 cm across. Tape it in three places, and put tape over both ends, so no edge is left to scratch. Make two sticks, each about as long as your forearm and hand together. They are for tapping on each other, and they are very light. Real kolattam sticks are lacquered wood, and these are your stand-ins.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 30h120v6h-120Z"
+      ],
+      [
+       "paper",
+       "M20 46h120v6h-120Z"
+      ],
+      [
+       "thin",
+       "M50 30v6M80 30v6M110 30v6M50 46v6M80 46v6M110 46v6"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       22,
+       "newspaper, rolled tight, taped"
+      ],
+      [
+       80,
+       68,
+       "two sticks, one for each hand"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tap a pattern of eight counts. Hold a stick in each hand. On counts 1 and 2, tap your own sticks together. On 3 and 4, step to the side and tap your sticks in the air. On 5 and 6, tap them together again. On 7 and 8, step back. Say the counts aloud and do four rounds. Sing a song you know while you tap, as kolattam dancers do. Easy way: this is all you need. Harder way: add a partner in the next step.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M10 24h20v14h-20Z"
+      ],
+      [
+       "dark",
+       "M31 24h20v14h-20Z"
+      ],
+      [
+       "paper",
+       "M52 24h20v14h-20Z"
+      ],
+      [
+       "paper",
+       "M73 24h20v14h-20Z"
+      ],
+      [
+       "dark",
+       "M94 24h20v14h-20Z"
+      ],
+      [
+       "dark",
+       "M115 24h20v14h-20Z"
+      ],
+      [
+       "paper",
+       "M136 24h20v14h-20Z"
+      ],
+      [
+       "paper",
+       "M157 24h20v14h-20Z"
+      ],
+      [
+       "thin",
+       "M8 22H182"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       50,
+       "1"
+      ],
+      [
+       41,
+       50,
+       "2"
+      ],
+      [
+       62,
+       50,
+       "3"
+      ],
+      [
+       83,
+       50,
+       "4"
+      ],
+      [
+       104,
+       50,
+       "5"
+      ],
+      [
+       125,
+       50,
+       "6"
+      ],
+      [
+       146,
+       50,
+       "7"
+      ],
+      [
+       167,
+       50,
+       "8"
+      ],
+      [
+       60,
+       12,
+       "tap own sticks"
+      ],
+      [
+       150,
+       12,
+       "tap own sticks"
+      ],
+      [
+       100,
+       72,
+       "1 2 and 5 6: dark boxes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add a partner and the scarf. Stand facing each other, close enough to tap each other's sticks. On 1 and 2, tap your own sticks. On 3 and 4, tap your partner's right stick with your right. On 5 and 6, tap your own. On 7 and 8, tap your partner's left stick with your left. Go round four times, then swap what you do. After that, put the sticks down and pick up the scarf. Hold two corners and let the scarf draw a circle, a line and a figure of eight in the air, one shape for each count of eight.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 2: own sticks. 3 4: partner's right",
+      "5 6: own sticks. 7 8: partner's left",
+      "scarf: circle, line, figure of eight"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Air you cannot see",
+    "text": "A fan pushes air. When you swing the fan, the air in front of it is pushed away, and you feel it as a breeze on your face. A scarf shows you what air does. It is light and spread out, so the air it pushes through slows it, and it floats down slowly instead of dropping. This is why the scarf draws clear shapes in the air: it follows the path of your hand, and its edges flutter where the air moves around it.\n\nThe sticks work differently. When two sticks hit, they shake for a moment, and the shaking is a sound. A lacquered wooden stick gives a sharp click and rolled paper gives a soft tap, because they shake in different ways.",
+    "unit": "sci.weather.wind-and-air"
+   },
+   {
+    "kind": "maths",
+    "t": "A pattern that goes round",
+    "text": "Your eight counts are a pattern that repeats. Each round has 8 counts, and 4 rounds have 4 × 8 = 32 counts. If you tap a partner's stick on 4 of the 8 counts, then in 4 rounds you tap their sticks 4 × 4 = 16 times. Patterns that repeat in this way are everywhere in dance, in drum cycles and in the steps themselves. You can predict what comes next because the pattern does not change.",
+    "unit": "math.patterns.repeating-patterns",
+    "worked": [
+     {
+      "t": "One round",
+      "eq": "8 counts"
+     },
+     {
+      "t": "Four rounds",
+      "eq": "4 × 8 = 32 counts"
+     },
+     {
+      "t": "Partner taps in 4 rounds",
+      "eq": "4 × 4 = 16 taps"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many counts are there in 6 rounds of eight?",
+      "a": "48 counts.",
+      "hint": "6 × 8."
+     },
+     {
+      "q": "You tap your partner's stick on 4 of the 8 counts. How many partner taps in 5 rounds?",
+      "a": "20 taps.",
+      "hint": "5 × 4."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Stick dances across the south",
+    "when": "old village traditions; dates not recorded",
+    "text": "Kolattam is a stick dance of Tamil Nadu and Kerala. The word joins the Tamil words for stick and dance. It is mostly danced by women, in groups, at harvest time, village festivals and fairs, often at Pongal, and the dancers sing as they tap. They usually stand in a circle, cross their sticks to make rhythms, and sometimes change partners and join the circles together. The same idea has other names in other places: Kolata in Karnataka, and Kolannalu in Andhra Pradesh and Telangana, danced by pairs in two circles. A rope version is called pinnal kolattam, and a clapping version, with no sticks, is called kummiattam. In Gujarat the stick dance is dandiya raas, which often follows garba.\n\nVillage dancers learn by dancing. Their names, and the names of the people who lacquer and cut the sticks, are rarely written down. The dances are as hard as any other: a group of 8 to 40 dancers who change places in time need good ears and clear counting."
+   }
+  ],
+  "try_next": "Make a stick pattern of 16 counts, with a part for your own sticks, a part for your partner's, and a part where you spin on the spot. Write it as boxes, like the eight-count one. Teach it to someone in your family and see whether they can follow it from the boxes alone.",
+  "after": "You can now make and dance with a fan, a scarf and a pair of sticks, and keep a pattern of eight in time with a partner. Here is a question to think about. In a kolattam circle everyone has to hit at exactly the same moment as the person next to them, and no one gives the beat. How does a whole group keep time together?",
+  "topics": [
+   "sci.motion",
+   "sci.forces",
+   "sci.air",
+   "sci.sound",
+   "math.patterns"
+  ],
+  "words": [
+   "air",
+   "wind",
+   "swing",
+   "vibration",
+   "move",
+   "pattern",
+   "sound"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the props",
+    "text": "Clear the space. Make the fan and the sticks. Open and close the fan on counts of eight."
+   },
+   {
+    "day": 2,
+    "t": "Tap your pattern",
+    "text": "Learn the eight-count stick pattern by yourself and say the counts aloud. Harder way: add a partner."
+   },
+   {
+    "day": 3,
+    "t": "Dance with all three",
+    "text": "Make a short dance of 32 counts with the fan, the sticks and the scarf, and show it to your family."
+   }
+  ]
+ },
+ {
+  "id": "talagrid",
+  "name": "Clap the cycle: a beat grid",
+  "level": 3,
+  "idea": "Under Indian music and dance runs a count that goes round and round. In the south it is called a tala, and in the north a taal. You will clap two of them and draw each as a grid of beats.",
+  "need": "paper, a pencil, a ruler, coloured pencils, a clock or phone with seconds, a helper if you can, a notebook",
+  "about": "You will learn to keep a steady beat, clap Adi tala, which has 8 beats, and then draw it as a grid. The easy way is to do Adi tala and stamp a pattern with your feet. The harder way is to add teental, which has 16 beats, speak the tabla's words over it, and cut each beat into two and four. It takes about 40 minutes the first day, and the practice spreads over three days. Clap softly. Your hands will tell you if you are clapping too hard.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "dark",
+     "M12 28h20v16h-20Z"
+    ],
+    [
+     "paper",
+     "M33 28h20v16h-20Z"
+    ],
+    [
+     "paper",
+     "M54 28h20v16h-20Z"
+    ],
+    [
+     "paper",
+     "M75 28h20v16h-20Z"
+    ],
+    [
+     "dark",
+     "M96 28h20v16h-20Z"
+    ],
+    [
+     "paper",
+     "M117 28h20v16h-20Z"
+    ],
+    [
+     "dark",
+     "M138 28h20v16h-20Z"
+    ],
+    [
+     "paper",
+     "M159 28h20v16h-20Z"
+    ]
+   ],
+   "text": [
+    [
+     22,
+     24,
+     "1"
+    ],
+    [
+     43,
+     24,
+     "2"
+    ],
+    [
+     64,
+     24,
+     "3"
+    ],
+    [
+     85,
+     24,
+     "4"
+    ],
+    [
+     106,
+     24,
+     "5"
+    ],
+    [
+     127,
+     24,
+     "6"
+    ],
+    [
+     148,
+     24,
+     "7"
+    ],
+    [
+     169,
+     24,
+     "8"
+    ],
+    [
+     100,
+     60,
+     "clap, clap, clap: Adi tala"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find a steady beat first. Walk on the spot, or tap your knee, once for each second on the clock, about as fast as a walk. Count 1 2 3 4 5 6 7 8, then start again at 1. Do it for a full minute and keep it even. A beat is a steady step of time, like a tick. It is the same size each time. It is not the same as a fast or a slow tune.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "one tap about every second",
+      "count to 8, then start again at 1",
+      "keep it even for a whole minute"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Clap Adi tala. Adi tala has 8 beats in three parts: 4, 2 and 2. On beat 1 you clap. On beats 2, 3 and 4 you touch the little finger, the ring finger and the middle finger of the same hand with your thumb, one for each count. Beat 5 is a clap and beat 6 is a wave with the palm turned over. Beat 7 is a clap and beat 8 is another wave. Then go back to 1, with no stop. Do it ten times.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M12 28h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M33 28h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M54 28h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M75 28h20v16h-20Z"
+      ],
+      [
+       "dark",
+       "M96 28h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M117 28h20v16h-20Z"
+      ],
+      [
+       "dark",
+       "M138 28h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M159 28h20v16h-20Z"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       24,
+       "1"
+      ],
+      [
+       43,
+       24,
+       "2"
+      ],
+      [
+       64,
+       24,
+       "3"
+      ],
+      [
+       85,
+       24,
+       "4"
+      ],
+      [
+       106,
+       24,
+       "5"
+      ],
+      [
+       127,
+       24,
+       "6"
+      ],
+      [
+       148,
+       24,
+       "7"
+      ],
+      [
+       169,
+       24,
+       "8"
+      ],
+      [
+       43,
+       64,
+       "fingers"
+      ],
+      [
+       106,
+       64,
+       "clap, turn"
+      ],
+      [
+       148,
+       64,
+       "clap, turn"
+      ],
+      [
+       100,
+       10,
+       "dark box = clap"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the grid. On paper, draw 8 boxes in a row, each about 2 cm wide. Colour the clap beats dark, number the beats, and draw a bracket over the beats to show 4 + 2 + 2. Mark the finger counts with a dot and the waves with a curl. Now you can see the whole cycle at once, and read it like a map.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "8 boxes, numbered 1 to 8",
+      "dark: claps on 1, 5 and 7",
+      "bracket: 4 + 2 + 2"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Add your feet. Stamp your foot on the clap beats, and tap just your toe on the others. This is our own pattern, made for the game, and not a step from the dance. Stamp with the clap on 1, tap through 2, 3 and 4, stamp on 5, tap on 6, stamp on 7, tap on 8. Do it four rounds. Easy way: stop here and show someone. Harder way: carry on to teental.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "stamp on 1, 5 and 7",
+      "tap on 2 3 4, 6 and 8",
+      "clap and stamp together"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: clap teental. Teental has 16 beats in four groups of four, and is the most used taal in northern India. Beat 1 is called the sam, the meeting point, and everything in the music is aimed at arriving there together. Clap on 1, 5 and 13. On beat 9 you do not clap: you wave your hand with the palm turned up, and this is called khali, which means empty. Draw it as 16 boxes in a row, with the wave in a lighter colour.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M12 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M23 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M34 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M45 26h10v14h-10Z"
+      ],
+      [
+       "dark",
+       "M56 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M67 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M78 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M89 26h10v14h-10Z"
+      ],
+      [
+       "soft",
+       "M100 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M111 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M122 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M133 26h10v14h-10Z"
+      ],
+      [
+       "dark",
+       "M144 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M155 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M166 26h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M177 26h10v14h-10Z"
+      ]
+     ],
+     "text": [
+      [
+       17,
+       22,
+       "1"
+      ],
+      [
+       28,
+       22,
+       "2"
+      ],
+      [
+       39,
+       22,
+       "3"
+      ],
+      [
+       50,
+       22,
+       "4"
+      ],
+      [
+       61,
+       22,
+       "5"
+      ],
+      [
+       72,
+       22,
+       "6"
+      ],
+      [
+       83,
+       22,
+       "7"
+      ],
+      [
+       94,
+       22,
+       "8"
+      ],
+      [
+       105,
+       22,
+       "9"
+      ],
+      [
+       116,
+       22,
+       "10"
+      ],
+      [
+       127,
+       22,
+       "11"
+      ],
+      [
+       138,
+       22,
+       "12"
+      ],
+      [
+       149,
+       22,
+       "13"
+      ],
+      [
+       160,
+       22,
+       "14"
+      ],
+      [
+       171,
+       22,
+       "15"
+      ],
+      [
+       182,
+       22,
+       "16"
+      ],
+      [
+       17,
+       56,
+       "sam"
+      ],
+      [
+       61,
+       56,
+       "clap"
+      ],
+      [
+       105,
+       56,
+       "wave"
+      ],
+      [
+       149,
+       56,
+       "clap"
+      ],
+      [
+       100,
+       74,
+       "4 + 4 + 4 + 4"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Harder way: say the tabla's words and cut a beat. The tabla player speaks and plays teental as Dha Dhin Dhin Dha, Dha Dhin Dhin Dha, Dha Tin Tin Ta, Ta Dhin Dhin Dha, one word for each beat. Say it while you clap. Players vary a little, so you may hear it slightly differently. Then take one beat and say it as ta, then as ta-ka (two parts in one beat), then as ta-ka-di-mi (four parts). Keep your clap steady while your voice goes faster.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Dha Dhin Dhin Dha | Dha Dhin Dhin Dha",
+      "Dha Tin Tin Ta | Ta Dhin Dhin Dha",
+      "one beat: ta | ta-ka | ta-ka-di-mi"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Your own beat",
+    "text": "You have a beat inside you. Sit still for a minute. Put two fingers on the inside of your wrist, below the thumb, and press lightly. Count the pulses you feel for 15 seconds and multiply by 4 to find your heartbeats in one minute. Most children at rest are somewhere between about 70 and 110 beats a minute, and healthy people differ. Now hop for 30 seconds and count again. Your heart beats faster because the muscles need more air and food, which the blood carries.\n\nYour heart does not keep a tala. It speeds up and slows down to match what your body is doing. Keeping a count for a dance is different: it takes the brain's own sense of time, which grows with practice. People who practise rhythm get better at it, and scientists are still learning how the brain does this. Few animals have been shown to keep a beat to music. A sulphur-crested cockatoo named Snowball is one of them. Researchers who tested him found that he changed his own speed to match a song played slower and faster.",
+    "unit": "sci.health.exercise-and-rest"
+   },
+   {
+    "kind": "maths",
+    "t": "Parts of a cycle, parts of a beat",
+    "text": "Adi tala is 4 + 2 + 2, which makes 8. Teental is 4 groups of 4, which makes 16. The same total can be cut in different ways: 4 + 4, or 3 + 3 + 2. The cut changes how the cycle feels, even though the total is the same.\n\nA beat can be cut too. Cut one beat in two and you have half beats. Cut it in four and you have quarter beats. When a dancer or drummer says ta-ka-di-mi in each beat, they say 4 sounds in each beat. In one cycle of Adi tala, which has 8 beats, that makes 8 × 4 = 32 sounds, and they all fit into the same time.",
+    "unit": "math.fractions.fractions-of-a-whole",
+    "worked": [
+     {
+      "t": "Adi tala",
+      "eq": "4 + 2 + 2 = 8 beats"
+     },
+     {
+      "t": "Teental",
+      "eq": "4 × 4 = 16 beats"
+     },
+     {
+      "t": "Adi tala with four sounds in each beat",
+      "eq": "8 × 4 = 32 sounds"
+     }
+    ],
+    "ask": [
+     {
+      "q": "In teental, each beat is cut into 2 half beats. How many half beats are in one cycle?",
+      "a": "32 half beats.",
+      "hint": "16 × 2."
+     },
+     {
+      "q": "How many beats are between the clap on beat 1 and the next clap on beat 5 in teental?",
+      "a": "4 beats, so the claps are 4 beats apart.",
+      "hint": "5 − 1."
+     },
+     {
+      "q": "Four quarters make a whole beat. How many quarter beats are in 3 beats?",
+      "a": "12 quarter beats.",
+      "hint": "3 × 4."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Sitara Devi",
+    "t": "A dancer who answered the drum",
+    "when": "1920 to 2014",
+    "text": "Sitara Devi's father, a Sanskrit scholar from Varanasi, taught his daughters Kathak at a time when his community threw the family out for it. She danced in public from childhood, and became famous for her power and her stamina: she could dance for hours. Kathak dancers have a part of the show called the conversation: the drummer plays a tricky phrase on the tabla, the dancer answers by sounding the same phrase with the feet and ankle bells, and the two try to surprise each other and still land together on beat one.",
+    "credit": "Kathak was kept alive in the 1800s by family lines of men, and also by professional women performers called tawaifs, who were among the best musicians and dancers of their time. Under British rule these women were shamed and pushed aside, and most of their names were left out of the story."
+   },
+   {
+    "kind": "people",
+    "who": "Sukanya Ramgopal",
+    "t": "The woman who played the clay pot",
+    "when": "born 1957",
+    "text": "The drum syllables you spoke today belong to every South Indian rhythm player. Sukanya Ramgopal speaks them and plays them on the ghatam, a clay pot. As a girl she asked the great player Vikku Vinayakram to teach her. He said no at first: a woman, he thought, would not be able to play it. His father, Harihara Sharma, taught her anyway, she practised until the doubt went away, and Vinayakram became her teacher too. She is known as the first woman to play the ghatam on the Carnatic concert stage. In 1992 she began Ghata Tharang, a group in which several ghatams tuned to different notes play tunes together.",
+    "credit": "She has spoken of teachers who were unwilling to teach a girl the ghatam, and of main artists who would not share the stage with a woman playing rhythm."
+   }
+  ],
+  "try_next": "Make a cycle of 6 beats (called dadra in the north) or 7 beats (rupak). Count it as 3 + 3, or 3 + 2 + 2. Clap it, draw it, and teach it to a friend. Which one is harder to keep steady, and why?",
+  "after": "You can now clap Adi tala and teental, draw them as grids, and cut a beat into smaller parts. Here is a question to think about. Dancers in the north and the south both count a cycle that returns to a start. They call it by different names and mark it differently. What do both ways of counting share, and what would you lose if you only learned one?",
+  "topics": [
+   "sci.sound",
+   "sci.health",
+   "sci.body",
+   "math.fractions",
+   "math.patterns"
+  ],
+  "words": [
+   "music",
+   "beat",
+   "pulse",
+   "heart",
+   "fraction",
+   "pattern",
+   "sound"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Keep the beat",
+    "text": "Find a steady beat. Clap Adi tala ten times, then draw its grid with the dark clap boxes and the bracket 4 + 2 + 2."
+   },
+   {
+    "day": 2,
+    "t": "Add the feet",
+    "text": "Add the stamp pattern. Count your pulse at rest and after hopping. Harder way: learn teental and draw its 16 boxes."
+   },
+   {
+    "day": 3,
+    "t": "Speak it",
+    "text": "Harder way: speak the tabla's words over teental, then cut one beat into two and four. Teach your pattern to someone."
+   }
+  ]
+ },
+ {
+  "id": "floorpattern",
+  "name": "A floor map of a group dance",
+  "level": 4,
+  "idea": "When many dancers move together, the pattern on the floor is as important as the steps. You will draw floor maps of lines, circles and a spiral, and then walk them with your family.",
+  "need": "2 or 3 sheets of A4 paper, a pencil, a ruler, coloured pencils, a round plate or lid to trace, 8 small markers (buttons, coins, bottle caps or paper dots), scraps of paper or masking tape, family or friends to be the dancers",
+  "about": "You will draw a stage as a rectangle seen from above, and show dancers as dots and their paths as arrows. Then you will turn the map into a real dance in your room. Drawing takes about 40 minutes. Walking takes another 30 minutes across the next two days. The easy way is to use four dancers and two patterns. The harder way is to use eight dancers, three patterns that flow into each other, and a mirror map. Everyone walks, and nobody runs. Clear the floor first.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "fill",
+     "M97.8 14.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M114.8 21.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M121.8 38.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M114.8 55.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M97.8 62.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M80.8 55.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M73.8 38.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "fill",
+     "M80.8 21.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+    ],
+    [
+     "thin",
+     "M76 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "dancers seen from above"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the stage. Lay the paper long side across. Draw a rectangle that fills most of the page. This is the floor, seen from above, as if you were on the ceiling. Write 'audience' along one long side, so you know which way is the front. Dancers will be dots on this floor, and a path will be an arrow.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h140v50h-140Z"
+      ],
+      [
+       "thin",
+       "M30 66H170"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       36,
+       "the floor, seen from above"
+      ],
+      [
+       100,
+       76,
+       "front: audience"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw two lines. Put four dancers in a row on one side of the stage and four in a row on the other, facing each other. Use dots and give each a number. Mark the way each dancer faces with a short tick. This is a pattern called two lines. Easy way: use two dancers on each side.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M12 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M22 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M32 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M42 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M52 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M62 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M12 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M22 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M32 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M42 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M52 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M62 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "thin",
+       "M10 50H190"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       28,
+       "line A"
+      ],
+      [
+       100,
+       74,
+       "line B"
+      ],
+      [
+       100,
+       8,
+       "two lines, facing"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw a circle. Trace a plate on a spare sheet and cut it out. Fold it in half, open it, and fold it in half the other way. The four ends of the folds are four dancers, spaced evenly. For eight dancers, fold the folded paper in half once more, so that each quarter is cut in two. Mark the points, and number them. Draw the circle on your stage and put the dots on it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M97.8 14.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M114.8 21.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M121.8 38.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M114.8 55.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M97.8 62.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M80.8 55.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M73.8 38.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "fill",
+       "M80.8 21.0a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+      ],
+      [
+       "thin",
+       "M76 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z"
+      ],
+      [
+       "fold",
+       "M76 38H124M100 14V62"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "fold twice for 4, again for 8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw how the dancers move from one pattern to the next. Take the two lines and send each dancer along an arrow to a spot in the circle. Then draw a third frame, a spiral: the first dancer stays, and each dancer after stands a little further out and round. Make three small maps in a row and draw the arrows between them. No two arrows should cross at the same moment, or two dancers will bump.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M12 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M22 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M32 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M42 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M52 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "thin",
+       "M10 54H70"
+      ],
+      [
+       "fill",
+       "M98.0 22.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M113.2 33.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M107.4 50.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M88.6 50.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M82.8 33.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "thin",
+       "M84 38a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z"
+      ],
+      [
+       "thin",
+       "M169.0 40.0 L169.2 44.1 L164.3 47.2 L157.3 44.1 L155.4 34.8 L163.0 26.3 L176.3 27.5 L184.4 40.3 L178.5 56.3 L160.4 62.1"
+      ],
+      [
+       "fill",
+       "M167.0 40.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M162.3 47.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M153.4 34.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M174.3 27.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M176.5 56.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       70,
+       "1: line"
+      ],
+      [
+       100,
+       70,
+       "2: circle"
+      ],
+      [
+       166,
+       70,
+       "3: spiral"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Walk it. Put scraps of paper or tape on the floor for the dots. Each person stands on a dot. Count aloud: eight counts to go from the line to the circle, then eight counts to go from the circle to the spiral. Walk, don't run. Look after each other: if two people reach the same place, discuss whose turn it is. Does the map match what happened? Correct the map, not the dancers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "one person is the caller: counts aloud",
+      "8 counts to move, then hold",
+      "if the map is wrong, fix the map"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: make it mirror. Draw a line down the middle of the stage. For every dancer on the left, put a dancer on the right at the same distance from the line, and give them paths that are reflections of each other. Walk it again, with the left side starting with the left foot and the right side with the right foot. Then ask: which dancer travelled the farthest? Which stayed still?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h140v52h-140Z"
+      ],
+      [
+       "fold",
+       "M100 10V62"
+      ],
+      [
+       "fill",
+       "M53 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M68 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M53 52a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M143 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M128 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M143 52a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "mirror line down the middle"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What pulls you round a circle",
+    "text": "To go round a circle, something has to keep turning you towards the middle. When you walk a ring, your feet push the floor a little outwards and the floor pushes you inwards. That inward push is what bends your path. If the floor is very slippery, your feet cannot push and you slide in a straight line. The faster you go, the harder the floor has to push, and the more dancers lean inwards. On a spinning ride, the seat or the wall does the same job. In a group, every dancer needs the same inward push, which is why a ring of dancers needs a floor with good grip.",
+    "unit": "sci.motion.spinning"
+   },
+   {
+    "kind": "maths",
+    "t": "Dividing a circle, and mirror lines",
+    "text": "A full turn round a circle is 360 degrees. If dancers stand evenly, the angle between neighbours is 360 divided by the number of dancers. With 4 dancers it is 360 ÷ 4 = 90 degrees, and with 8 it is 360 ÷ 8 = 45 degrees. Folding a paper circle in half over and over gives 2, 4, 8 and 16 points, doubling each time. You can get other numbers, such as 3, 5 or 6, by measuring with a ruler and a protractor.\n\nA mirror map has symmetry: one half is a reflection of the other. If a mirror map has 3 dancers on the left, it has 3 on the right, and 6 in all. With a middle dancer on the mirror line, there is an odd number.",
+    "unit": "math.position.position-words",
+    "worked": [
+     {
+      "t": "A whole turn",
+      "eq": "360 degrees"
+     },
+     {
+      "t": "8 dancers, spaced evenly",
+      "eq": "360 ÷ 8 = 45 degrees"
+     },
+     {
+      "t": "6 dancers",
+      "eq": "360 ÷ 6 = 60 degrees"
+     }
+    ],
+    "ask": [
+     {
+      "q": "12 dancers stand evenly round a circle. What is the angle between neighbours?",
+      "a": "30 degrees.",
+      "hint": "360 ÷ 12."
+     },
+     {
+      "q": "A mirror map has 4 dancers on the left and 1 on the mirror line. How many dancers in all?",
+      "a": "9 dancers.",
+      "hint": "4 on the left, 4 on the right, 1 on the line."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Kelucharan Mohapatra, Madhavi Mudgal and Chandralekha",
+    "t": "Teachers who thought about the floor",
+    "when": "Mohapatra 1926 to 2004; Madhavi Mudgal born 1951; Chandralekha 1928 to 2006",
+    "text": "Kelucharan Mohapatra was born in Raghurajpur, a village of painters in Odisha. As a boy he danced as a gotipua, one of the boys who performed dressed as girls, and he was also a fine drummer. He shaped much of the Odissi that is taught today, including how tribhanga, the three-bend stance, is held and moved through. His student Madhavi Mudgal is known for group works in Odissi in which the dancers' paths weave patterns on the floor. Chandralekha, in Chennai, asked a plain question: what can a body actually do? She put Bharatanatyam beside yoga and the martial art Kalaripayattu, and made slow, strong group works about the spine, balance and the lines of the body.",
+    "credit": "Kelucharan Mohapatra is often called the maker of modern Odissi. He was one of several teachers who rebuilt it together in the 1950s, among them Pankaj Charan Das, Deba Prasad Das and Mayadhar Raut, and all of them learned from the temple women called maharis and from the gotipua boys, whose names were mostly not written down. Chandralekha's dancers and Kalaripayattu fighters worked out much of the movement with her, and their names are seldom given."
+   },
+   {
+    "kind": "history",
+    "t": "Circles before there was a stage",
+    "when": "old community traditions; dates not recorded",
+    "text": "Many of India's oldest dances are circles. In Gujarat, garba is danced in rings round a clay pot with a lit lamp inside it, called a garbo, during the nine nights of Navaratri. Dancers move round it, anticlockwise. In central and eastern India, many Adivasi communities, among them Baiga, Gond, Oraon and Munda people, dance the Karma round a branch of the karam tree during the Karam festival, with men and women linking arms and moving in step to drums. In Kerala, women dance Thiruvathirakali in a ring round a lit lamp, clapping and singing. In Tamil Nadu and Kerala the kolattam is danced in circles too. In each, the centre is something shared, such as a lamp or a branch, and the circle makes everyone equal, because no dancer is in front. These are full traditions with their own songs, drums and teachers, passed down in families and villages, and the dancers in them are not 'beginners' of the classical dances."
+   }
+  ],
+  "try_next": "Draw a floor map for a dance with 8 dancers that starts in a circle and ends as a star, with every dancer ending on a point. How would you divide the 360 degrees, and how many dancers stand on each arm?",
+  "after": "You can now draw dancers' paths as arrows and walk a map in the room. Here is a question to think about. In a circle, no one is in front, and in two lines facing each other, everyone faces someone. What does each pattern say about how the dancers are meant to be with each other?",
+  "topics": [
+   "math.shapes-2d",
+   "math.position",
+   "sci.patterns-symmetry",
+   "sci.motion"
+  ],
+  "words": [
+   "shape",
+   "symmetry",
+   "spiral",
+   "circle",
+   "where",
+   "round",
+   "spin"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Draw the stage",
+    "text": "Draw the floor, the two lines and the circle. Fold a paper circle to find the points."
+   },
+   {
+    "day": 2,
+    "t": "Draw the moves",
+    "text": "Draw the three small maps, line, circle, spiral, with arrows between them. Check that no two arrows cross at the same time."
+   },
+   {
+    "day": 3,
+    "t": "Walk it",
+    "text": "Mark the floor with scraps of paper, walk the map in eight counts, and correct the map. Harder way: draw and walk the mirror map."
+   }
+  ]
+ },
+ {
+  "id": "elderdance",
+  "name": "Field notes: a dance from someone in your family",
+  "level": 5,
+  "idea": "Most dances in India have been passed on by one person showing another. You will learn one short piece of a dance from an elder, write it down as counts and a floor map, and credit the person who taught you.",
+  "need": "a notebook, a pencil, a ruler, paper, an elder who is willing (a grandparent, a great-aunt or uncle, a neighbour, or someone at a community hall), a phone only if the elder says you may record, a clear floor",
+  "about": "You will ask an elder about a dance they know, learn one phrase of eight counts, and write it as field notes. It takes about an hour of talking and learning, and about an hour of writing, spread over three days. The easy way is to learn four counts, draw the steps as pictures and write the elder's name on the page. The harder way is to write the full eight counts as a table with a floor map, and then ask a second elder for the same dance and compare. If no elder lives near you, ask a relative to teach you on a video call. The elder decides what to teach and how. Ask before you record or share anything.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 8h74v64h-74Z"
+    ],
+    [
+     "thin",
+     "M28 20H86M28 30H86M28 40H70"
+    ],
+    [
+     "fill",
+     "M127.0 24a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z"
+    ],
+    [
+     "fill",
+     "M147.0 24a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z"
+    ],
+    [
+     "fill",
+     "M167.0 24a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z"
+    ],
+    [
+     "fill",
+     "M127.0 44a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z"
+    ],
+    [
+     "fill",
+     "M147.0 44a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z"
+    ],
+    [
+     "fill",
+     "M167.0 44a3.0 3.0 0 1 0 6.0 0a3.0 3.0 0 1 0 -6.0 0Z"
+    ]
+   ],
+   "text": [
+    [
+     57,
+     76,
+     "your notes"
+    ],
+    [
+     150,
+     64,
+     "the dance"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the dance and ask the person. Think of someone older whom you know who has danced at weddings, festivals or fairs. Dances you may find: garba in Gujarat, round a lit clay pot during Navaratri. Kolattam, with paired sticks, and kummi, with clapping, in Tamil Nadu. Thiruvathirakali in Kerala, danced by women round a lamp with clapping and songs. Bihu in Assam, danced at the spring new year in April. Bhangra in Punjab, danced with the dhol drum at Baisakhi. Lavani in Maharashtra, danced to the dholki drum. Karma, danced by many Adivasi communities in a circle with linked arms. Ask: 'Would you teach me one part of a dance you know?' If the answer is no, thank them and ask someone else.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "garba: Gujarat",
+      "kolattam and kummi: Tamil Nadu",
+      "thiruvathirakali: Kerala",
+      "bihu: Assam",
+      "bhangra: Punjab",
+      "lavani: Maharashtra",
+      "karma: many Adivasi communities"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Interview first, before you dance. Write down the answers in their words, in their language, as they say it. Ask: What is the dance called? When and where did you dance it? Who taught you? Is there a song, and who sang it? What did you wear, and who was in the circle? Is there anything about it that you want me to understand? Do not correct them. If you write in a different language, write their word and then your word.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "its name, in their words",
+      "when, where and with whom",
+      "who taught them, and what song"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Learn one short phrase by doing. First watch the whole piece once, then learn it in small parts, slowly, with the elder showing and you copying. Do not write while you are learning. Learn four counts if you chose the easy way, or eight counts if you chose the harder way. When you can do it, do it ten times. If your steps look different from theirs, ask them to show you again. They are right, even if the book or the video says something else.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "watch it all once",
+      "learn a part, then add another part",
+      "do it ten times, the elder corrects"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write the steps as counts. Draw a table with one box for each count. In each box write what the feet do, what the hands do, and which way you face. Here is an example of the shape of the notes, made up for this page and not a real dance: count 1, step right, clap, face the middle. Count 2, step left, clap, face the middle. Write your own for each count of your dance, using words that you and the elder understand. Add the elder's own words for any step that has a name.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M12 24h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M33 24h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M54 24h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M75 24h20v16h-20Z"
+      ],
+      [
+       "dark",
+       "M96 24h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M117 24h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M138 24h20v16h-20Z"
+      ],
+      [
+       "paper",
+       "M159 24h20v16h-20Z"
+      ],
+      [
+       "thin",
+       "M8 22H184"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       20,
+       "1"
+      ],
+      [
+       43,
+       20,
+       "2"
+      ],
+      [
+       64,
+       20,
+       "3"
+      ],
+      [
+       85,
+       20,
+       "4"
+      ],
+      [
+       106,
+       20,
+       "5"
+      ],
+      [
+       127,
+       20,
+       "6"
+      ],
+      [
+       148,
+       20,
+       "7"
+      ],
+      [
+       169,
+       20,
+       "8"
+      ],
+      [
+       100,
+       56,
+       "under each box: feet, hands, facing"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the floor map. Draw the room from above, as in the floor-map project. Mark where each dancer stands at the start, which way they face, and where they go. Use arrows for paths. If the dance is a circle, mark the centre and write what is there: a lamp, a branch, a drum, or nothing. Easy way: draw only the circle or the lines, and write one sentence about what the dancers do.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M97.6 14.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+      ],
+      [
+       "fill",
+       "M116.69999999999999 25.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+      ],
+      [
+       "fill",
+       "M116.69999999999999 47.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+      ],
+      [
+       "fill",
+       "M97.6 58.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+      ],
+      [
+       "fill",
+       "M78.5 47.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+      ],
+      [
+       "fill",
+       "M78.5 25.0a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+      ],
+      [
+       "thin",
+       "M78 36a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"
+      ],
+      [
+       "fill",
+       "M97 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       30,
+       "lamp"
+      ],
+      [
+       100,
+       72,
+       "the floor, seen from above"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read it back and give credit. Show your notes to the elder, and ask them to fix anything that is wrong. Dance your phrase for them. Then write a credit page: their name (if they agree), the place, the date, who taught them, and one sentence in their own words. Harder way: ask a second elder for the same dance and compare the two. Dances change from village to village and from family to family, so differences are not mistakes. Write down every difference you find, and who showed you each.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the elder reads and corrects your notes",
+      "credit page: name, place, date, teacher",
+      "second elder: write down every difference"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How a body keeps a dance",
+    "text": "A dance is stored in your body as well as your mind. When you practise a short phrase again and again, the brain strengthens the connections it uses, and the movement starts to feel easy. Sleep after practice seems to help: many studies find that people do better at a new movement after a night's sleep than at the end of the same day's practice. Scientists are still working on how this happens.\n\nElders sometimes remember a dance they have not done for many years. The dancer Kalanidhi Narayanan stopped dancing in public for about thirty years, and when she was asked to teach again at forty-six, she found that she remembered the songs she had learned as a child.",
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "maths",
+    "t": "Counting a whole dance",
+    "text": "A phrase of 8 counts is a unit you can multiply. If a dance has the same phrase 6 times, it has 6 × 8 = 48 counts. If the elder keeps one count every second, that is 48 seconds. A circle that turns by half a circle on each phrase needs 2 phrases to go once all the way round, and a quarter turn needs 4. Dances like this have a pattern of turns that you can work out before you dance.",
+    "unit": "math.number-sense.counting",
+    "worked": [
+     {
+      "t": "One phrase",
+      "eq": "8 counts"
+     },
+     {
+      "t": "6 phrases",
+      "eq": "6 × 8 = 48 counts"
+     },
+     {
+      "t": "At one count each second",
+      "eq": "48 seconds"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A circle dance turns a quarter of the way round on each phrase. How many phrases to go all the way round?",
+      "a": "4 phrases.",
+      "hint": "Four quarters make a whole."
+     },
+     {
+      "q": "A dance has 9 phrases of 8 counts. How many counts?",
+      "a": "72 counts.",
+      "hint": "9 × 8."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Who carried the dances",
+    "when": "many centuries, until the 1900s",
+    "text": "For most of history the dances belonged to particular communities, and a child learned by being born into one or being given to one. In the Tamil and Telugu country, women known as devadasis were dedicated to temples and danced there and at courts, taught by the men of their own community, the nattuvanars. In Odisha, women called maharis danced and sang in the Jagannath temple in Puri. In Kerala, a few temple families kept the Koodiyattam. In the north, families of Kathak storytellers and professional women called tawaifs danced in temples, courts and salons.\n\nThe women of these communities were among the best-educated women of their time in music, dance, poetry and languages. Some owned land and passed it to their daughters, which few other women could do. It is also true that girls were dedicated as children without being asked, and that when the temples and courts lost their money under British rule, many families were left poor and were shamed. A law passed in Madras in 1947 ended dedication. People disagreed about it then and they still do. Dr Muthulakshmi Reddy, whose own mother came from a devadasi family, fought to end the dedication of girls. Devadasi women such as the singer and scholar Bangalore Nagarathnamma answered that they were artists with a right to their work and their dignity."
+   },
+   {
+    "kind": "people",
+    "who": "T. Balasaraswati and Rukmini Devi Arundale",
+    "t": "Two women, two ways",
+    "when": "Balasaraswati 1918 to 1984; Rukmini Devi 1904 to 1986",
+    "text": "Balasaraswati was the seventh generation of a family of women musicians and dancers from the Thanjavur court. Her grandmother was the great veena player Veenai Dhanammal. She began learning at four and became one of the most admired dancers of the century, in India and abroad. She held that the dance needed no cleaning up: its love songs, in which a woman speaks to her beloved, were to her both human and holy. Rukmini Devi came from a Brahmin family, a community whose daughters did not then dance. She learned from Mylapore Gowri Ammal and from Pandanallur Meenakshisundaram Pillai, danced before a large audience in Chennai in 1935, and founded the school Kalakshetra in 1936. She designed new costumes and stage lights, made group dance-dramas, and played down the love songs in favour of devotion. The dance became respected and spread across the world. What it lost, as many now say plainly, is that the women and teachers of the old community were moved to the edges, and the public story became one of an ancient art 'rescued' and 'purified'. Rukmini Devi was also a campaigner for other animals, and she brought the bill that became India's Prevention of Cruelty to Animals Act of 1960.",
+    "credit": "Balasaraswati's daughter Lakshmi Knight danced her style, and her grandson Aniruddha Knight dances and teaches it now. Rukmini Devi's teachers, Gowri Ammal and Meenakshisundaram Pillai, gave her the dance and were mentioned far less than she was."
+   },
+   {
+    "kind": "people",
+    "who": "The Adivasi communities who dance Karma",
+    "t": "A circle round a branch",
+    "when": "old community tradition; dates not recorded",
+    "text": "The Karma is a dance of many Adivasi communities of central and eastern India, among them Baiga, Gond, Oraon and Munda people. It is danced during the Karam festival, which falls in the late summer. A branch of the karam tree is planted in the middle, and men and women make a circle round it, link arms and move in step to the beat of drums. The branch is seen as the temporary home of Karam Devta, the spirit of the festival, and the circle is described as the community's embrace of the deity. The dance has songs, drummers and teachers, and is a full tradition. Sources differ on which community the festival belongs to most, and each community tells its own story of how it began.",
+    "credit": "The names of the women and men who lead each village's Karma, and who sing its songs, are rarely written outside their own communities."
+   }
+  ],
+  "try_next": "Teach the phrase you learned to a younger child or a friend, using your notes and nothing else. Which parts of your notes did they follow easily, and which did you have to change? Rewrite the notes so someone far away could dance it.",
+  "after": "You can now learn a dance from a person and write it down as counts and a floor map. Here is a question to think about. The notes can say where the feet go, but not how the elder smiles, or how they sing between steps. Which part of a dance can be written down, and which part can only be passed from person to person?",
+  "topics": [
+   "sci.community",
+   "sci.family",
+   "sci.mind",
+   "math.number-sense"
+  ],
+  "words": [
+   "festival",
+   "family",
+   "memory",
+   "remember",
+   "community",
+   "count"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Ask and listen",
+    "text": "Choose the dance and the person. Do the interview and write the answers in their words."
+   },
+   {
+    "day": 2,
+    "t": "Learn the phrase",
+    "text": "Learn your phrase from the elder and do it ten times. Write the counts and draw the floor map that evening.",
+    "wait": "If the elder is away, plan a time to meet or call before you start."
+   },
+   {
+    "day": 3,
+    "t": "Read it back",
+    "text": "Read your notes to the elder and fix them. Write the credit page. Harder way: ask a second elder for the same dance."
+   }
+  ]
+ }
+]

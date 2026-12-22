@@ -1,0 +1,2006 @@
+[
+ {
+  "id": "mobiusloop",
+  "name": "The paper loop with one side",
+  "level": 1,
+  "idea": "A paper loop with one half twist has one side and one edge, and cutting it down the middle does not give the two loops that everyone expects.",
+  "need": "paper strips about 3 cm wide and 30 cm long (cut from the long side of A4 sheets, or from old newspaper), sticky tape, a pencil, scissors, two coloured pens, a notebook",
+  "about": "You will make paper loops, one plain and one with a twist, and then cut them while your audience guesses what will happen. It takes 30 minutes to make and three days to practise and show. The easy way is the middle cut: a ring with a twist, cut down the middle, which gives one big loop. The harder way is to cut a third of the way in from the edge and see what comes out. The only sharp thing is the scissors: cut slowly, and cut away from your fingers. Plain paper and tape are all it needs.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M70 40C70 10 100 10 100 40C100 70 130 70 130 40C130 10 100 10 100 40C100 70 70 70 70 40Z"
+    ],
+    [
+     "fill",
+     "M98.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    ],
+    [
+     "cut",
+     "M24 66L62 52M58.8 51.5L62 52L59.9 54.4"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     76,
+     "one half twist"
+    ],
+    [
+     100,
+     6,
+     "one side, one edge"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut four strips of the same width. Use the long side of a sheet of paper so that each strip is about 30 cm long and 3 cm wide, and make each strip the same as the others. You need one for each loop you will try, and a spare because the first cut often goes wrong.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h140v8h-140Z"
+      ],
+      [
+       "paper",
+       "M30 22h140v8h-140Z"
+      ],
+      [
+       "paper",
+       "M30 36h140v8h-140Z"
+      ],
+      [
+       "paper",
+       "M30 50h140v8h-140Z"
+      ],
+      [
+       "thin",
+       "M30 66H170M30 63V69M170 63V69"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "30 cm"
+      ],
+      [
+       184,
+       32,
+       "3 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a plain loop. Bend one strip round so that its ends meet, with no twist, and tape them together. Put the point of a pencil on the middle of the strip and draw a line all the way round. When you get back to where you began, the line is finished. Now turn the loop over and look at the other side: there is no line there. This loop has two sides, an inside and an outside, and the pencil only touched one.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M54 40a46 16 0 1 0 92 0a46 16 0 1 0 -92 0"
+      ],
+      [
+       "thin",
+       "M54 40a46 16 0 0 0 92 0"
+      ],
+      [
+       "cut",
+       "M30 12L56 28M54.4 25.2L56 28L52.8 27.8"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       8,
+       "no twist"
+      ],
+      [
+       100,
+       70,
+       "the line stays on one side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the loop with a twist. Take the second strip and hold its two ends. Turn one end over once, half a turn, so that the strip twists, and tape the ends together. Now do the same pencil test: put the pencil in the middle and draw all the way round without lifting it. Keep going until you reach the start. Turn the loop over and look: the line is on the other side as well. Both sides were one side all along. Now trace the edge with a coloured pen: it also goes round twice before it meets itself, and it never jumps to another edge.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M70 40C70 10 100 10 100 40C100 70 130 70 130 40C130 10 100 10 100 40C100 70 70 70 70 40Z"
+      ],
+      [
+       "cut",
+       "M100 40C100 30 112 28 120 32"
+      ],
+      [
+       "fill",
+       "M98.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "cut",
+       "M30 20L62 26M59.5 24.0L62 26L59.0 27.0"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       12,
+       "turn one end over once"
+      ],
+      [
+       100,
+       78,
+       "one line, round and round"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now be the magician and ask: 'I will cut this ring in half along the line. What will I get?' Let your friend guess, and say each guess out loud. Most people say two rings. Take the plain loop and cut it down the pencil line. Put your scissors in the paper, cut slowly round, and you do get two loops. Show them. Now they believe they know what happens.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M26 40a34 13 0 1 0 68 0a34 13 0 1 0 -68 0"
+      ],
+      [
+       "cut",
+       "M20 40H100M96.8 38.3L100 40L96.8 41.7"
+      ],
+      [
+       "paper",
+       "M126 26a24 9 0 1 0 48 0a24 9 0 1 0 -48 0"
+      ],
+      [
+       "paper",
+       "M126 54a24 9 0 1 0 48 0a24 9 0 1 0 -48 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       66,
+       "plain loop"
+      ],
+      [
+       150,
+       74,
+       "two loops, as everyone guesses"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Easy way: cut the loop with the twist down its middle. Say: 'This one is the same, so it will give two loops.' Cut along the pencil line. You will not get two loops: you get one loop, longer than before and with more twists in it. Pass it round. Do not say it is magic. Say it is a trick of the paper and ask your friend: 'Why one and not two?' Let them guess, and then you can tell what you know: the loop has one side, so a cut down the middle can only come back to where it began.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 40C70 10 100 10 100 40C100 70 130 70 130 40C130 10 100 10 100 40C100 70 70 70 70 40Z"
+      ],
+      [
+       "cut",
+       "M100 40C100 30 112 28 120 32"
+      ],
+      [
+       "cut",
+       "M150 40L176 40M173.2 38.5L176 40L173.2 41.5"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "cut along the line"
+      ],
+      [
+       176,
+       32,
+       "one long loop"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Harder way: cut a third of the way in. Take a new strip with a twist, and draw a line a third of the way across the width from one edge, about 1 cm in. Cut along it. Keep cutting and the scissors go round the loop twice before they come back to the start. What do you get? Two loops, linked together like two links of a chain, one long and one short. Test it on a spare strip before you show anyone, because it takes a steady hand. Write what you find in your notebook.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 24h140v30h-140Z"
+      ],
+      [
+       "thin",
+       "M30 34H170M30 44H170"
+      ],
+      [
+       "cut",
+       "M40 34H100M96.8 32.3L100 34L96.8 35.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       66,
+       "cut here, a third in from the edge"
+      ],
+      [
+       100,
+       14,
+       "3 cm wide"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Two sides, one side, and what a cut does",
+    "text": "A plain loop has two sides and two edges: an inside and an outside, a top edge and a bottom edge. A line drawn in the middle stays on one side, and a cut along it makes two separate loops. A loop with one half twist is different. It has only one side and only one edge, so the pencil comes back on the other side without ever leaving the paper. Mathematicians call this shape a Möbius strip. When you cut a twisted loop down the middle, the cut goes round twice before it closes, so the paper stays in one piece: one loop, about twice as long. A cut a third of the way in gives two loops that are linked, one of them a narrower Möbius strip. We have not drawn why in a picture, because a good way to see it is to do it again and watch where each cut line goes.",
+    "unit": "math.shapes-3d.solid-shapes",
+    "worked": [
+     {
+      "t": "A plain loop made from a 30 cm strip",
+      "eq": "30 cm round"
+     },
+     {
+      "t": "Cut down the middle, you get two loops, each as long as the first",
+      "eq": "2 loops of 30 cm"
+     },
+     {
+      "t": "The twisted loop, cut down the middle, gives one loop about twice as long",
+      "eq": "2 × 30 = 60 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A friend says that every piece of paper has two sides, so a ring must have two sides. What would you show them?",
+      "a": "Draw a line down the middle of a loop with a half twist. It returns on the other side without lifting the pencil, so that loop has one side.",
+      "hint": "Try it and see where the line goes."
+     },
+     {
+      "q": "You cut a plain loop in half. How many loops do you get?",
+      "a": "Two loops.",
+      "hint": "Try it with the first strip."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Listing and Möbius",
+    "when": "1858",
+    "text": "In 1858 two mathematicians, Johann Benedict Listing and August Ferdinand Möbius, each found this one-sided shape on their own, so that the strip carries the name of only one of them. People had made it before: it appears in Roman mosaics and in other art, so the shape is older than the mathematics about it. Mathematicians went on to study it,."
+   },
+   {
+    "kind": "people",
+    "who": "Every honest performer",
+    "t": "Why a performer tells you it is a trick",
+    "text": "A good performer never says the trick is real magic. When you show the paper loop, you can say: 'This is a trick of the paper, and I will show you the reason afterwards.' The audience then enjoys being surprised and does not feel fooled. A performer who says it is real magic is lying to people who trust them. A performer who says it is a trick, and then explains the reason, gives them something to keep: the surprise becomes a piece of understanding.",
+    "credit": "Performers of every age and every place, and the children who learn from them how a surprise works."
+   }
+  ],
+  "try_next": "Make a loop with a full twist (two half twists) and cut it down the middle. What do you get? Predict first, write your guess, and then cut. Then try a loop with three half twists.",
+  "after": "You made a shape with one side and one edge, and cut it without making two. A surprise that a child can explain is better than one that must stay secret. What other surprises in your house have a reason you could find?",
+  "topics": [
+   "math.shapes-2d",
+   "math.shapes-3d",
+   "math.patterns"
+  ],
+  "words": [
+   "shape",
+   "pattern"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make and test",
+    "text": "Cut the strips and make the plain loop and the twisted loop. Draw the pencil line on each and cut the plain one."
+   },
+   {
+    "day": 2,
+    "t": "Find your patter",
+    "text": "Say aloud what you will ask and what you will tell. Practise cutting the twisted loop so that the cut is smooth, and try the harder cut on a spare strip.",
+    "wait": "Keep your spare strips and finished loops in a book so they stay flat."
+   },
+   {
+    "day": 3,
+    "t": "Show your family",
+    "text": "Ask them to guess before you cut. When the loop does not come apart, tell them it is a trick of the paper and show them the one-sided line."
+   }
+  ]
+ },
+ {
+  "id": "floatingcard",
+  "name": "A card that floats",
+  "level": 2,
+  "idea": "Rub a comb and scraps of paper jump up to it, and a card can rise on a thread nobody can see: two tricks, one from static charge and one from a pull on a hidden line.",
+  "need": "a plastic comb or a balloon, tissue paper, a plate, a small card (the size of a playing card), a long dark sewing thread (about 2 m), a pencil, sticky tape, a dark door or a dark cloth to stand in front of, a notebook",
+  "about": "You will make small scraps of paper jump to a charged comb, and then make a card rise from a table on a thread that cannot be seen. It takes 30 minutes to make and three days to practise and show. The easy way is the comb and tissue paper. The harder way is the card on the thread. A grown-up fixes the pencil high on the door with tape, and you never climb. Use only thread and tape, never a needle or flame.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M84 16h22v30h-22Z"
+    ],
+    [
+     "thin",
+     "M95 16V4"
+    ],
+    [
+     "fill",
+     "M93.2 4a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+    ],
+    [
+     "thin",
+     "M95 46V70"
+    ],
+    [
+     "paper",
+     "M20 52h30v6h-30Z"
+    ]
+   ],
+   "text": [
+    [
+     150,
+     34,
+     "a rising card"
+    ],
+    [
+     34,
+     70,
+     "a comb"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut the paper scraps. Tear tissue paper into squares about 1 cm wide and put them in a heap on a plate. Tear a few thin strips too. Dry weather works best. On a damp monsoon day it may work less well, and that is part of the science, not a failure: wet air lets the charge leak away.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 38h6v6h-6Z"
+      ],
+      [
+       "paper",
+       "M72 40h5v5h-5Z"
+      ],
+      [
+       "paper",
+       "M82 36h7v7h-7Z"
+      ],
+      [
+       "paper",
+       "M94 40h6v6h-6Z"
+      ],
+      [
+       "thin",
+       "M48 48H112"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       64,
+       "tissue scraps on a plate"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Charge the comb. Rub a plastic comb or a balloon on dry hair or on a woollen cloth, about twenty strokes in one direction. Rubbing moves tiny bits of charge from one thing to the other, so that the comb is left with a charge. Hold the comb a finger's width above the scraps. Some of them jump up and stick to it. Watch what happens to a scrap once it has touched the comb.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 12h40v6h-40Z"
+      ],
+      [
+       "cut",
+       "M44 18v10M52 18v10M60 18v10M68 18v10M76 18v10"
+      ],
+      [
+       "paper",
+       "M58 56h5v5h-5Z"
+      ],
+      [
+       "paper",
+       "M70 58h5v5h-5Z"
+      ],
+      [
+       "cut",
+       "M62 52L62 34M60.5 36.8L62 34L63.5 36.8"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       22,
+       "comb, rubbed"
+      ],
+      [
+       120,
+       62,
+       "scraps jump up"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it like a scientist. Change one thing at a time. Rub the comb more, then less. Try a metal spoon, then a plastic spoon. Try a wet comb and a dry one. Write in your notebook which ones lift the scraps and which do not. Easy way: this is your trick. Show it with a short patter: 'I will call the paper without touching it.' Then say what you used: static charge.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "comb rubbed 20 times: ___ scraps",
+      "comb rubbed 5 times: ___ scraps",
+      "plastic spoon: ___ scraps",
+      "metal spoon: ___ scraps",
+      "wet comb: ___ scraps"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: the rising card. A grown-up tapes a pencil, pointing out, high on the top of a doorframe, so that the pencil can act as a smooth pulley. Tie one end of a long dark thread to the top edge of a small card with a tiny loop of tape. Lay the card flat on a low table near the door. Pass the other end of the thread up and over the pencil, and let it hang down on the other side. Do not let the thread tangle on the door.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M120 6V74"
+      ],
+      [
+       "paper",
+       "M110 10h14v4h-14Z"
+      ],
+      [
+       "thin",
+       "M118 12H60"
+      ],
+      [
+       "paper",
+       "M20 62h26v6h-26Z"
+      ],
+      [
+       "thin",
+       "M118 12L40 62"
+      ],
+      [
+       "cut",
+       "M70 40L60 60M62.6 58.2L60 60L59.9 56.8"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       14,
+       "pencil, taped on the door"
+      ],
+      [
+       100,
+       76,
+       "card on the table"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Stand with the audience in front and the dark door behind you. Hold the loose end of the thread behind your back, or in your pocket, with your hand out of sight. Light the card from the front and keep the background dark. Pull the thread slowly down with your hidden hand. The card lifts from the table and rises. Practise the pull until it is smooth. A jerk looks like a pull, and a smooth rise looks like a float.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M110 6h14v4h-14Z"
+      ],
+      [
+       "thin",
+       "M118 8H80L80 20"
+      ],
+      [
+       "paper",
+       "M72 20h16v22h-16Z"
+      ],
+      [
+       "thin",
+       "M118 8L118 60"
+      ],
+      [
+       "fill",
+       "M116 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       34,
+       "hidden hand pulls"
+      ],
+      [
+       50,
+       52,
+       "card rises"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Perform and tell the truth. Say: 'I will make a card float. It is a trick, and afterwards I will show you how.' Do it once. Then show them the thread, the pencil and the comb. Your audience will remember the trick, and they will also know how it works. Easy way: perform the comb. Harder way: perform both and say what each one uses: a charge, and a pull.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 30h18v24h-18Z"
+      ],
+      [
+       "thin",
+       "M69 30V10"
+      ],
+      [
+       "fill",
+       "M67 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M120 36h40v6h-40Z"
+      ],
+      [
+       "cut",
+       "M126 42v8M134 42v8M142 42v8M150 42v8"
+      ]
+     ],
+     "text": [
+      [
+       69,
+       68,
+       "a pull, hidden"
+      ],
+      [
+       140,
+       66,
+       "a charge, hidden"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a rubbed comb picks up paper",
+    "text": "Everything is made of tiny parts, and some of these parts carry a kind of charge. When you rub a comb on dry hair, tiny charged parts called electrons move from one to the other. The comb ends up with extra charge of one kind. When you hold it near a scrap of paper, the charge in the paper shifts a little, so that the side near the comb has the opposite charge. The pull of unlike charges is a little stronger than the push of like charges, because the near side is closer. The scrap is light, so this small pull is enough to lift it. When the scrap touches the comb, it can pick up some of the same charge and then be pushed away. The details of how rubbing moves charge are still being worked on by scientists, and the order of materials in books is a guide rather than a law.",
+    "unit": "sci.electricity.static-and-charge"
+   },
+   {
+    "kind": "science",
+    "t": "What a thread does, and why you do not see it",
+    "text": "A thread pulls along its length. When you pull the loose end down, the pull goes over the pencil and lifts the card, because the pencil only turns the pull from down to up. A thin dark thread against a dark background gives almost no light to your eye, and the eye does not notice what gives little contrast. In the dark door, with light on the card only, your audience's eyes go to the bright card. This is a fact about eyes: we notice what is bright, and we can miss what is thin and dark. It is why performers choose where to put the light.",
+    "unit": "sci.light.how-we-see"
+   },
+   {
+    "kind": "history",
+    "t": "The Indian rope trick: a legend, and what the evidence is",
+    "when": "before 1890 to today",
+    "text": "The Indian rope trick is said to be a street trick in which a magician throws a rope in the air, a boy climbs it and vanishes. Some writers say it appears in very old stories, such as a juggler who climbs a thread in a text linked to Adi Shankara in the ninth century, and in accounts by Ibn Battuta in the fourteenth century and by Emperor Jahangir in the seventeenth. A researcher, Peter Lamont, argues that the version people know began in 1890, when a Chicago newspaper printed a story that the paper itself said, some months later, was a hoax. His view is disputed by others. Prizes were offered for a real performance in the open air in 1911, 1927, 1934, 1936 and 1950, and none was claimed. A study by Richard Wiseman and Peter Lamont in 1996 found about 50 eyewitness accounts from the late 1800s and early 1900s, and none described the boy vanishing and being cut up. The most dramatic accounts were written down many years after the event. Some explanations have been suggested, such as a stiff pole, glare, and the skill of misdirection, but nobody has shown a full performance in the open air. Honest answer: we do not know if anyone ever did it, and the best evidence points to a legend that grew."
+   },
+   {
+    "kind": "people",
+    "who": "Adelaide Herrmann",
+    "t": "The Queen of Magic",
+    "text": "Adelaide Herrmann was born in London in 1853 and was called Adelaide Scarcez. She began as the assistant of Alexander Herrmann, a magician, and they married in 1875. They performed together, and she was in many of the illusions. After he died in 1896, she did not stop. She took his place and, in January 1897, caught bullets in a bullet-catch trick at the Metropolitan Opera House in New York, which was a dangerous trick and one that few magicians performed. For more than twenty-five years she led her own show, which was billed as the work of the 'Queen of Magic'. In 1926 a warehouse fire destroyed her props, and she kept performing in a smaller show until 1928. She died in New York in 1932.",
+    "credit": "Adelaide Herrmann, an assistant who became the star, and the many women whose work in magic was first called 'assisting'."
+   }
+  ],
+  "try_next": "Make the card rise only half way and stop. What changes in how the audience feels? Now hide the pencil so nobody can see where the thread goes. What would a performer need to hide it?",
+  "after": "You made two tricks with two reasons, a charge and a pull. A trick that tells you its reason is a gift. Which of the two would you rather show a friend, and why?",
+  "topics": [
+   "sci.electricity",
+   "sci.light"
+  ],
+  "words": [
+   "static",
+   "charge",
+   "how we see"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Charge and test",
+    "text": "Rub the comb, test it on the scraps and write down the results in your table. Test the easy trick on someone at home."
+   },
+   {
+    "day": 2,
+    "t": "Set the thread",
+    "text": "With a grown-up, fix the pencil on the door and tie the thread to the card. Practise the slow pull in front of a mirror.",
+    "wait": "Leave the pencil taped overnight if the tape is new, so it holds."
+   },
+   {
+    "day": 3,
+    "t": "Perform",
+    "text": "Show the comb, then the rising card. Tell the audience it is a trick, then show them what they could not see."
+   }
+  ]
+ },
+ {
+  "id": "risingsnake",
+  "name": "The paper snake that rises",
+  "level": 3,
+  "idea": "A paper spiral hung above warm air turns round and round, because warm air rises and pushes on the slant of the paper.",
+  "need": "a sheet of thin paper (not newspaper), a bowl to draw round, a pencil, coloured pens, scissors, thread (about 40 cm), a pencil to hang it from, tape, a mug and hot water poured by a grown-up, a tray, a clock or phone with seconds, a notebook",
+  "about": "You will cut a spiral from a round piece of paper, hang it from a thread above a mug of hot water, and watch it turn as the air rises. It takes 30 minutes to make and tests over three days. The easy way is one snake over one mug. The harder way is a fair test of two snakes. The warm air is the safe part to use. A grown-up pours the hot water and carries the mug, and puts it on the tray. Keep your face and hands back from the mug, and keep the spiral at least 20 cm above it. A lamp is only for a grown-up to choose: a bulb that has been on for a while is hot enough to scorch paper and burn skin, so the paper must never touch it.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "fill",
+     "M98.2 10a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+    ],
+    [
+     "thin",
+     "M100 10V24"
+    ],
+    [
+     "paper",
+     "M100 24c-18 0-18 8 0 8s18 8 0 8s-18 8 0 8s18 8 0 8"
+    ],
+    [
+     "paper",
+     "M80 60h40v16h-40Z"
+    ],
+    [
+     "cut",
+     "M100 56L100 48M98.5 50.8L100 48L101.5 50.8"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     12,
+     "rising warm air"
+    ],
+    [
+     150,
+     70,
+     "a mug"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw a circle round a bowl on thin paper, about 12 cm across. Draw a spiral inside it, starting at the edge and going round and round in about three turns to a small circle in the middle. Keep the band between the lines about as wide as your finger. Colour it as a snake and draw a face at the outer end, where the head will be.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M68 40a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+      ],
+      [
+       "thin",
+       "M100 40m-6 0a6 6 0 1 1 12 0a12 12 0 1 1 -24 0a18 18 0 1 1 36 0a24 24 0 1 1 -48 0a30 30 0 1 1 60 0"
+      ],
+      [
+       "fill",
+       "M130.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "a spiral, about three turns"
+      ],
+      [
+       160,
+       40,
+       "head"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut along the spiral line. Start at the outside and cut round and round to the middle, keeping the scissors on the line. Go slowly. Stop at the small circle in the middle: do not cut it off. Tape one end of the thread to the middle circle. Hold the thread and lift: the spiral hangs down in a corkscrew like a snake.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M100 40m-6 0a6 6 0 1 1 12 0a12 12 0 1 1 -24 0a18 18 0 1 1 36 0a24 24 0 1 1 -48 0"
+      ],
+      [
+       "cut",
+       "M40 20L62 34M60.5 31.2L62 34L58.8 33.8"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       12,
+       "cut round to the middle"
+      ],
+      [
+       150,
+       40,
+       "leave the middle uncut"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the snake in the air first. Hold it by the thread and blow gently up from underneath. It turns, because the air pushes on its slanted band, and a pinwheel turns for the same reason. If it does not turn, make the spiral wider apart, or lighter. Find which way it turns and note it down. This is the same turn you will see over the mug, so now you know what to look for.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 8V22"
+      ],
+      [
+       "paper",
+       "M100 22c-14 0-14 8 0 8s14 8 0 8s-14 8 0 8"
+      ],
+      [
+       "cut",
+       "M100 70L100 56M98.5 58.8L100 56L101.5 58.8"
+      ],
+      [
+       "cut",
+       "M88 70L90 58M88.0 60.5L90 58L91.1 61.0"
+      ],
+      [
+       "cut",
+       "M112 70L110 58M108.9 61.0L110 58L112.0 60.5"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "blow up from below"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Set up with a grown-up. The grown-up pours hot water into a mug and places the mug on the tray on a table, away from the edge. Tie the thread to a pencil, and rest the pencil across a stack of books so that the snake hangs about 20 cm above the mug, clear of its sides. Do not touch the mug. Stand back and wait for a minute.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 16h120v4h-120Z"
+      ],
+      [
+       "thin",
+       "M100 20V30"
+      ],
+      [
+       "paper",
+       "M100 30c-12 0-12 6 0 6s12 6 0 6"
+      ],
+      [
+       "paper",
+       "M80 56h40v18h-40Z"
+      ],
+      [
+       "thin",
+       "M80 52H120"
+      ]
+     ],
+     "text": [
+      [
+       170,
+       18,
+       "pencil on books"
+      ],
+      [
+       100,
+       48,
+       "20 cm"
+      ],
+      [
+       100,
+       78,
+       "mug on a tray"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Watch and count. The snake starts to turn, slowly, and may turn for as long as the water is hot. Count the turns in ten seconds, and write it down. Tell your audience that you will make the snake rise to your call. Then tell them how: the mug is warm, the air above it is warm, and warm air goes up. The snake is not magic. The air is doing the work.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "count 1: ___ turns in 10 s",
+      "count 2: ___ turns in 10 s",
+      "count 3: ___ turns in 10 s",
+      "three counts: add, then divide by 3"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Easy way: you are done, and the snake is your trick. Harder way: a fair test. Make a second snake of the same size but with a tighter spiral, with the band half as wide. Test both over the same mug at the same time of day. Then test one snake over a mug of cold water, and one over no mug at all. Change one thing at a time. The cold mug is your 'nothing happens' test: if the snake turns there too, the warm air is not the reason.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "wide band, hot mug: ___ turns",
+      "narrow band, hot mug: ___ turns",
+      "wide band, cold mug: ___ turns",
+      "wide band, no mug: ___ turns",
+      "change one thing at a time"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why warm air rises",
+    "text": "Air is made of tiny parts that move about. When air is warmed, the parts move faster and spread out, so the same room of air has fewer parts in it, and a given amount of warm air weighs a little less than the same amount of cool air. Cool air from the sides flows in under the warm and pushes it up. This is called convection. A mug of hot water warms the air above it, and that warm air rises in a stream, a bit like the way smoke rises above a lamp. The stream is too gentle to see with your eyes, but a light paper snake notices it.",
+    "unit": "sci.energy.heat-moves"
+   },
+   {
+    "kind": "science",
+    "t": "Why a slanted band turns",
+    "text": "Each turn of the spiral is a slanted band. When air flows up past a slant, the air is turned a little to the side, and the band is pushed the opposite way. All the bands are slanted the same way, so the push adds up, and the whole snake turns. A pinwheel in a breeze does the same thing in a different shape. The snake can turn the same way for many seconds, until the air above the mug cools.",
+    "unit": "sci.air.air-around-us"
+   },
+   {
+    "kind": "maths",
+    "t": "Counting turns, and a fair test",
+    "text": "One count can mislead you: the air may puff just then, or you may blink. So count three times and find the middle of the counts. To do that, add the three counts and divide by 3. If the counts for two snakes are close, say so and do not pretend one is better. If they are far apart, you have learned something, and you can try again to see if it holds.",
+    "unit": "math.data.sorting-and-tallies",
+    "worked": [
+     {
+      "t": "Three counts in 10 seconds",
+      "eq": "8, 10, 9"
+     },
+     {
+      "t": "Add them",
+      "eq": "8 + 10 + 9 = 27"
+     },
+     {
+      "t": "Divide by 3",
+      "eq": "27 ÷ 3 = 9 turns"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A narrow snake turns 6, 7 and 8 times in 10 seconds. What is the middle number of turns?",
+      "a": "7 turns: 6 + 7 + 8 = 21, and 21 ÷ 3 = 7.",
+      "hint": "Add, then divide by 3."
+     },
+     {
+      "q": "The cold mug gives 0 turns in all three counts. What does this tell you?",
+      "a": "Without warm air the snake does not turn, which is evidence that warm air is the reason.",
+      "hint": "Compare it with the hot mug."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "The jadoowallahs of India",
+    "t": "Street magicians and their craft",
+    "text": "For many centuries, street magicians called jadoowallahs, a name from the word jadu, magic, performed in the streets and markets of India. They worked in the open, with a cloth on the ground, a few simple things and their own skill, and they were paid by the crowd, who gave what they thought it was worth. Their craft was learned slowly, often within a family, and one report of a market in Delhi's Kathputli Colony says that it can take many years. The Mughal emperor Jahangir wrote in his memoir about conjurers he had seen at court, so the skill was valued by emperors too. A trick that looks easy often took years to learn, and the people who made a living with it deserve the credit that is usually given to stage magicians.",
+    "credit": "The street magicians of India, who are rarely named in books about magic, and whose work was the first show many children ever saw."
+   }
+  ],
+  "try_next": "Make a snake with only one turn and another with five turns. Does the number of turns change how fast it turns? Count three times for each. Then try a snake over a bowl of warm water, not hot, and see if you can still see a turn.",
+  "after": "The air above a mug does a quiet job you cannot see. What else around you is moving on streams of warm and cool air? Look at smoke from an incense stick, or a curl of steam from a dosa pan, and see if you can tell which way the air goes.",
+  "topics": [
+   "sci.energy",
+   "sci.air",
+   "sci.weather"
+  ],
+  "words": [
+   "heat moves",
+   "heat on the move",
+   "smoke",
+   "air around"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Cut the snake",
+    "text": "Draw, colour and cut your spiral. Hang it and blow up from below to see it turn."
+   },
+   {
+    "day": 2,
+    "t": "Fair tests",
+    "text": "With a grown-up pouring the hot water, test your snake over a hot mug and over a cold mug. Count the turns three times.",
+    "wait": "The grown-up pours the hot water and puts the mug away when you are done."
+   },
+   {
+    "day": 3,
+    "t": "Show the show",
+    "text": "Perform for your family: say that you will call the snake to rise, and then show them the warm mug and the cold one, and why the snake turns."
+   }
+  ]
+ },
+ {
+  "id": "vanishingcoin",
+  "name": "The coin that comes and goes",
+  "level": 3,
+  "idea": "Light bends when it passes from water into air, and at a shallow angle it bounces back instead, so a coin can appear, or seem to vanish, with only water and a glass.",
+  "need": "a coin, a steel bowl or a mug that is not see-through, a clear glass with a hollow in the base (many tumblers have one), a jug of water, a tray or towel, a plain table, a ruler, a notebook",
+  "about": "You will make a coin appear from nowhere, and then make it disappear. It takes 20 minutes to make and three days to practise. The easy way is the coin that appears: nothing is hidden and nothing moves, and the water does it. The harder way is the vanishing coin, which needs the right angle, so you will need patience. Keep your table dry and wipe up spills at once.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 34h60v36h-60Z"
+    ],
+    [
+     "thin",
+     "M60 50H120"
+    ],
+    [
+     "fill",
+     "M87 66a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "cut",
+     "M20 16L66 36M64.0 33.5L66 36L62.8 36.3"
+    ]
+   ],
+   "text": [
+    [
+     30,
+     10,
+     "eye"
+    ],
+    [
+     150,
+     52,
+     "coin comes into view"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Put a coin in the bottom of an opaque bowl or mug. Sit with your eyes level with the table and move slowly back until the rim of the bowl hides the coin. Stay exactly there and do not move your head. The coin is still there, but the rim is in the way.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 30L82 62H118L130 30"
+      ],
+      [
+       "fill",
+       "M97 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M14 10L70 30M67.9 27.6L70 30L66.8 30.5"
+      ],
+      [
+       "thin",
+       "M14 10L100 60"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       6,
+       "eye"
+      ],
+      [
+       160,
+       46,
+       "rim hides the coin"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "A friend pours water slowly into the bowl, down the side, not on the coin. Keep your head still and your eyes on the bowl. As the water rises, the coin comes up into view. You did not move. The coin did not move. Say: 'I will make the coin come to me.' Then tell them the water does it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 30L82 62H118L130 30"
+      ],
+      [
+       "soft",
+       "M76 44H124V62H82Z"
+      ],
+      [
+       "fill",
+       "M97 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M14 10L86 40M84.0 37.5L86 40L82.8 40.3"
+      ],
+      [
+       "cut",
+       "M86 40L100 56M99.3 52.9L100 56L97.0 54.9"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       6,
+       "eye"
+      ],
+      [
+       100,
+       78,
+       "light bends at the top of the water"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Easy way: you are done with the trick. Do it three times and write down how much water was needed before you could see the coin. Do it with a deep bowl and a shallow bowl. Does it need more water in the deep one? Draw what you see.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "deep bowl: coin seen at ___ cm of water",
+      "shallow bowl: coin seen at ___ cm of water",
+      "same head height each time?",
+      "draw the bend of the light"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: the vanishing coin. Stand a clear glass with a hollow in its base on a plain table, over a coin that lies under the hollow, so that a thin film of air lies between the coin and the glass. Fill the glass with water. Look down through the top, and you see the coin. Slowly lower your head until your eyes are only a little above the table, and look through the side of the glass at the base. At some height the base turns silver like a mirror and the coin disappears. Come up, and it returns.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 12L78 54H122L130 12"
+      ],
+      [
+       "soft",
+       "M72 20H128V54H78Z"
+      ],
+      [
+       "thin",
+       "M78 54H122"
+      ],
+      [
+       "fill",
+       "M97 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M12 52L76 48M73.1 46.6L76 48L73.3 49.7"
+      ]
+     ],
+     "text": [
+      [
+       16,
+       44,
+       "eye, low"
+      ],
+      [
+       160,
+       40,
+       "glass of water"
+      ],
+      [
+       100,
+       76,
+       "coin under the base"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the height. Try it three times and write down how high your eyes are above the table when the coin goes. If it does not vanish, tilt the glass a little so there is a thin gap of air under it, wipe the base dry, and try again. Not every glass works. If one does not, try another. The point of the trick is the angle, so keep the glass still and move only your head.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "try 1: eyes ___ cm above table",
+      "try 2: eyes ___ cm above table",
+      "try 3: eyes ___ cm above table",
+      "wipe the base dry between tries"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Perform. Show the coin in the bowl and have the audience sit low to see it appear. Then show the glass: the coin under it, seen from above. Ask them to lower their heads. Say: 'The coin is still there, I have not touched it.' Tell them it is light, not magic, and let them lift their heads and see it come back.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 30L82 62H118L130 30"
+      ],
+      [
+       "fill",
+       "M97 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M37 66a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M30 40L36 62H54L60 40"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "it comes"
+      ],
+      [
+       45,
+       76,
+       "it goes"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Light bends at the edge of water",
+    "text": "Light travels in straight lines in air, and in straight lines in water, but it changes direction where it passes from one to the other, because it travels more slowly in water. A ray from the coin bends as it comes out of the water into the air. Your eye follows the ray back in a straight line and puts the coin where the straight line points, which is higher than where the coin is. This is why a bowl seems shallower than it is, and why a straw looks bent in a glass of water. Your eyes and brain are doing their honest best, and the picture is wrong only about where the coin is.",
+    "unit": "sci.light.refraction"
+   },
+   {
+    "kind": "science",
+    "t": "Light that cannot get out",
+    "text": "When light in water or glass meets air at a steep enough slant, all of it is bounced back, and none of it passes through. This is called total internal reflection, and it begins at an angle of about 49 degrees from the straight-up direction for water and air, and about 42 degrees for glass and air. That is why, from a low angle, the thin film of air under a glass acts like a mirror: your eye sees a reflection of the water, not the coin. The same thing keeps light inside glass fibres, which carry telephone calls and the internet as light. We have worked out these angles from the numbers, but your glass, your coin and your table will decide whether the coin vanishes, so test it before you show anyone.",
+    "unit": "sci.light.light-carries-messages"
+   },
+   {
+    "kind": "people",
+    "who": "P. C. Sorcar",
+    "t": "The magician who toured the world",
+    "text": "Protul Chandra Sorcar was born on 23 February 1913 in Tangail, in what was then Bengal and is now Bangladesh, and became known as 'Jadusamrat', the emperor of magic. He performed in Kolkata and around the world, and said that he was the world's greatest magician. In 1956 he performed on British television the trick of sawing a woman in half, and reports say that the broadcast alarmed some viewers. He was given the Padma Shri in 1964. He died on 6 January 1971 in Japan, and his sons, including Manick Sorcar, continued the work. A street in Kolkata is named after him, and India Post printed a stamp for him in 2010. A trick shown to a big audience can be taken for real by some of them, which is one more reason for a performer to say plainly that it is a trick.",
+    "credit": "P. C. Sorcar, born in Tangail, and the Bengali magicians who made magic a stage art in India."
+   },
+   {
+    "kind": "maths",
+    "t": "Reading a ruler for the angle",
+    "text": "Your eye height and how far you stand from the glass give you an angle. A short way of saying it: if you are close and low, the angle is shallow. Measure your eye height each time and write it as a number. When three tries give numbers within a few centimetres of each other, you can trust the answer. If they are far apart, you moved your head or the glass, and it is worth doing again.",
+    "unit": "math.length.comparing-length",
+    "worked": [
+     {
+      "t": "Three tries, eye height above the table",
+      "eq": "6 cm, 7 cm, 8 cm"
+     },
+     {
+      "t": "The biggest minus the smallest",
+      "eq": "8 − 6 = 2 cm apart"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Your three heights are 5, 6 and 11 cm. Which try would you do again?",
+      "a": "The 11 cm one, because it is far from the others.",
+      "hint": "Look for the number that is far from the other two."
+     }
+    ]
+   }
+  ],
+  "try_next": "Try glasses of different shapes, one with a hollow base and one with a flat base. Which vanishes the coin more easily? Then try a coin under a glass with salty water, and see if the height changes.",
+  "after": "Your eyes saw the coin where the light seemed to come from, not where it was. What else do you see that is not quite where it is? Look at a spoon in a glass of water, or a fish in a pond, and ask what the real place is.",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "refraction",
+   "bending light",
+   "reflection",
+   "see-through",
+   "transparent"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the coin appear",
+    "text": "Do the bowl trick three times and fill in the table. Say the patter out loud."
+   },
+   {
+    "day": 2,
+    "t": "Find the angle",
+    "text": "Try the vanishing coin with two glasses. Write the heights down.",
+    "wait": "Dry the table and the glasses after each try."
+   },
+   {
+    "day": 3,
+    "t": "Perform",
+    "text": "Show your family both coins. Then tell them how: light bends, and sometimes it bounces back."
+   }
+  ]
+ },
+ {
+  "id": "twentyone",
+  "name": "The 21-card trick",
+  "level": 4,
+  "idea": "Three deals, three questions, and a card that the performer never saw always ends up in the middle: it is counting, and you can work out why.",
+  "need": "21 small cards (cut paper to the size of a playing card and write the numbers 1 to 21, or use any 21 playing cards), a table, a pencil, a notebook",
+  "about": "You will learn a trick that finds a card chosen by a friend after three questions, and then find out why it works. It takes 30 minutes to make and learn, and three days to practise and perform. The easy way is the trick with 21 cards. The harder way is to work out the trick with 27 cards, where the card ends in a different place. Cards and pencil are all you need.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 10h20v34h-20Z"
+    ],
+    [
+     "paper",
+     "M60 10h20v34h-20Z"
+    ],
+    [
+     "paper",
+     "M90 10h20v34h-20Z"
+    ],
+    [
+     "paper",
+     "M120 10h20v34h-20Z"
+    ],
+    [
+     "paper",
+     "M150 10h20v34h-20Z"
+    ],
+    [
+     "fill",
+     "M97 62a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "which pile is it in?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make 21 cards. Cut paper into 21 cards the same size and write a number from 1 to 21 on each, large. Mix them. Hold the pack and show a friend the faces, one at a time, and tell them to choose one card in their head and remember it. They do not tell you. Square the pack so that all the cards are the same way up.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 10h22v34h-22Z"
+      ],
+      [
+       "paper",
+       "M72 10h22v34h-22Z"
+      ],
+      [
+       "paper",
+       "M104 10h22v34h-22Z"
+      ],
+      [
+       "paper",
+       "M136 10h22v34h-22Z"
+      ]
+     ],
+     "text": [
+      [
+       51,
+       32,
+       "7"
+      ],
+      [
+       83,
+       32,
+       "13"
+      ],
+      [
+       115,
+       32,
+       "2"
+      ],
+      [
+       147,
+       32,
+       "19"
+      ],
+      [
+       100,
+       64,
+       "21 cards, one chosen in the head"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Deal three piles. Take the top card off the pack and put it face up on the left. Put the next one beside it in the middle, and the next one on the right. Keep going, left, middle, right, until all 21 cards are down, in three piles of seven, laid out so that you can see every card. Ask: 'Which pile is your card in?' They point to a pile.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M40 18h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M40 30h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M89 6h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M89 18h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M89 30h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M138 6h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M138 18h22v16h-22Z"
+      ],
+      [
+       "paper",
+       "M138 30h22v16h-22Z"
+      ]
+     ],
+     "text": [
+      [
+       51,
+       64,
+       "left"
+      ],
+      [
+       100,
+       64,
+       "middle"
+      ],
+      [
+       149,
+       64,
+       "right"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Gather the piles with their pile in the middle. Pick up the pile they pointed to and put it between the other two, so that their pile is in the middle of the three. Do not turn the cards over or shuffle them. The pack is now in a new order, with their pile in the middle. Make sure you pick up each pile in the same way each time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 16h22v32h-22Z"
+      ],
+      [
+       "paper",
+       "M92 16h22v32h-22Z"
+      ],
+      [
+       "paper",
+       "M154 16h22v32h-22Z"
+      ],
+      [
+       "cut",
+       "M41 12L100 12M97.2 10.5L100 12L97.2 13.5"
+      ]
+     ],
+     "text": [
+      [
+       41,
+       64,
+       "pile 1"
+      ],
+      [
+       103,
+       64,
+       "their pile"
+      ],
+      [
+       165,
+       64,
+       "pile 3"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do it a second time and a third time. Deal again into three piles, left, middle, right, the same way. Ask the same question. Gather with their pile in the middle again. Deal a third time, ask a third time, and gather a third time. Each time your friend only tells you a pile and nothing else. You are not trying to remember any card. After the third gathering, the cards are in their last order.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "round 1: deal 3 piles, ask, gather",
+      "round 2: deal 3 piles, ask, gather",
+      "round 3: deal 3 piles, ask, gather",
+      "their pile always goes in the middle"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Count down to the eleventh card. Hold the pack and count the cards off the top one at a time into a pile on the table: 1, 2, 3, up to 11. The eleventh card is theirs. Turn it over and ask: 'Is this your card?' Do not say you know it. Say you have a trick, tell them it is only counting, and ask them to guess why. Easy way: you can stop here. Show it three times with three different friends.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 18h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M44 18h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M64 18h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M84 18h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M104 18h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M124 18h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M144 18h14v22h-14Z"
+      ],
+      [
+       "thin",
+       "M24 46H158"
+      ],
+      [
+       "fill",
+       "M162 29a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       91,
+       62,
+       "10 cards go down, the 11th is theirs"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Harder way: why eleven? Write down where the card can be after each deal. After the first gathering, their pile is in the middle: the card is somewhere in places 8 to 14. Then deal: of these seven places, the card can only be the 3rd, 4th or 5th in its pile. After the second gathering it is in places 10, 11 or 12. After the third deal it is the 4th in its pile, and after the third gathering it is the 11th. Try it with 27 cards in three piles of nine. Where does the card end up?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "start: any place 1 to 21",
+      "after round 1: place 8 to 14",
+      "after round 2: place 10 to 12",
+      "after round 3: place 11",
+      "27 cards: it ends in place ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Why the card goes to the middle",
+    "text": "There are three piles of seven. Put their pile in the middle, and their card is now between place 8 and place 14, whichever place it had in the pile. Deal again: the cards in places 8 to 14 land in the 3rd, 4th or 5th place of their pile, because every third card falls on the same pile. The pile goes in the middle again, which moves the card to somewhere between 10 and 12. Deal a third time: places 10, 11 and 12 all land in the 4th place of the pile, and with the pile in the middle the card must be the 11th. The trick works because every time the pile goes in the middle, the 'room' for the card is cut to about a third of what it was. Seven places, then three, then one. We have checked all 21 starting places by counting them in a short program and the card ended in place 11 each time.",
+    "unit": "math.number-sense.counting",
+    "worked": [
+     {
+      "t": "Places the card could be in at the start",
+      "eq": "21"
+     },
+     {
+      "t": "After the first gathering, it is in 7 places",
+      "eq": "8 to 14"
+     },
+     {
+      "t": "After the second, in 3 places",
+      "eq": "10 to 12"
+     },
+     {
+      "t": "After the third, in 1 place",
+      "eq": "11"
+     }
+    ],
+    "ask": [
+     {
+      "q": "With 27 cards in three piles of nine, where does the card end up after three rounds?",
+      "a": "In place 14, the middle card. 27 = 13 + 1 + 13.",
+      "hint": "Each round shrinks the places from 9 to 3 to 1."
+     },
+     {
+      "q": "Why does the pile go in the middle and not on top?",
+      "a": "In the middle, the places the card can hold are in the middle of the pack. On top or bottom, the card would stay near an end and the trick would not close in on the middle.",
+      "hint": "Try it with the pile on top."
+     }
+    ]
+   },
+   {
+    "kind": "maths",
+    "t": "Counting in threes",
+    "text": "Each deal sorts the cards into three piles, one by one, round and round. It is a way of working out a number by asking one question that has three answers. Three questions with three answers each give 3 × 3 × 3 = 27 different outcomes, so three rounds can find any one card among 27. That is why the trick works for 21 cards, and for 27, but three rounds cannot find one card among more than 27. Mathematicians say each round gives one 'digit' in a way of writing numbers that uses threes instead of tens. This is the idea, and the full proof is left open here.",
+    "unit": "math.patterns.number-patterns",
+    "worked": [
+     {
+      "t": "Three rounds, three answers each",
+      "eq": "3 × 3 × 3 = 27"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Could three rounds find one card in 40 cards?",
+      "a": "No. Three rounds can tell apart only 27 cards.",
+      "hint": "Compare 40 with 27."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Norman Gilbreath",
+    "t": "The card shuffle that is not random",
+    "text": "Norman Gilbreath is a magician and writer, and a conjecture about prime numbers, which nobody has yet proved, also carries his name. In 1958 he described a surprising fact about cards in a magic magazine; sources give two different magazines for it, so we do not say which. If a deck has its colours in strict order, red, black, red, black, then cut it, take some cards off the top into a reversed pile and riffle the two piles together, then each pair of cards from the top has one red and one black. The fact is called Gilbreath's principle. It became famous after Martin Gardner wrote about it in Scientific American in 1972. It is a good example of a trick in which the mathematics is the performer.",
+    "credit": "Norman Gilbreath, and the magicians and mathematicians who share tricks in magazines and letters."
+   },
+   {
+    "kind": "people",
+    "who": "Every honest performer",
+    "t": "Say it is a trick",
+    "text": "When your friend sees the card come up at the eleventh place, they may think you read their mind. Do not let them. Say: 'I cannot see your card. I count, and the counting does the work.' A friend who knows why the trick works can do it too, and that is better than a friend who thinks you have a power. When someone tells you a trick is real magic, ask how they know. If they cannot say, they are performing, and you can ask for the reason.",
+    "credit": "Anyone who has had a trick explained to them, and then taught it to someone else."
+   }
+  ],
+  "try_next": "Try the Gilbreath idea. Arrange 10 cards in red, black, red, black order, deal about half of them off in a reversed pile, and riffle the two piles together. Look at each pair from the top. Do you see one red and one black in every pair? Try it again with a different cut.",
+  "after": "You found a card you never saw, and you can say exactly why you can. A trick with a reason is one you can improve. How would you change the trick so that it works for 15 cards? Write what you would need.",
+  "topics": [
+   "math.number-sense",
+   "math.patterns",
+   "math.logic",
+   "math.algebra"
+  ],
+  "words": [
+   "counting",
+   "number patterns",
+   "puzzles",
+   "equals"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make and learn",
+    "text": "Make the 21 cards. Practise the deal and the gathering until you can do all three rounds without a mistake."
+   },
+   {
+    "day": 2,
+    "t": "Find the patter",
+    "text": "Decide what you will say between rounds. Work out why eleven with the pencil. Try 27 cards if you chose the harder way.",
+    "wait": "Keep the cards in order of numbers in an envelope so you can start again."
+   },
+   {
+    "day": 3,
+    "t": "Perform and explain",
+    "text": "Show your family the trick and then show them why it works. Ask them to try it on someone else."
+   }
+  ]
+ },
+ {
+  "id": "numbertrick",
+  "name": "The number you did not tell me",
+  "level": 5,
+  "idea": "A short list of sums gives the same answer whatever number your friend begins with, and a letter that stands for any number shows you why.",
+  "need": "paper, a pencil, a calculator (a phone will do) for the harder way, a small envelope, a notebook",
+  "about": "You will do a trick that names a number without knowing the number your friend started with, and then show why it works using a box that stands for any number. It takes 20 minutes to learn and three days to work through and perform. The easy way is the first trick with a list of steps. The harder way is the 1089 trick and its proof. Paper and pencil are all it needs.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 18h36v36h-36Z"
+    ],
+    [
+     "paper",
+     "M84 18h36v36h-36Z"
+    ],
+    [
+     "paper",
+     "M138 18h36v36h-36Z"
+    ]
+   ],
+   "text": [
+    [
+     48,
+     42,
+     "n"
+    ],
+    [
+     102,
+     42,
+     "+ 5"
+    ],
+    [
+     156,
+     42,
+     "= 3?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Try the trick yourself. Pick a secret number from 1 to 10. Do each step in order: add 5; double the answer; take away 4; halve it; take away the number you began with. Do it on paper with 3 different starting numbers. Write down the answer each time. What do you notice?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "start __; add 5 = __",
+      "double = __",
+      "take away 4 = __",
+      "halve = __",
+      "take away start = __"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now you know the secret: the answer is always 3. So you can ask a friend to do the steps on paper, and announce the answer without asking their number. Do not say you read their mind. Say: 'I do not know your number, and I can still tell you the answer.' That is a true thing to say, and it is more surprising than a lie.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 22h30v30h-30Z"
+      ],
+      [
+       "paper",
+       "M76 22h30v30h-30Z"
+      ],
+      [
+       "paper",
+       "M122 22h30v30h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       42,
+       "start"
+      ],
+      [
+       91,
+       42,
+       "steps"
+      ],
+      [
+       137,
+       42,
+       "3"
+      ],
+      [
+       100,
+       70,
+       "any start, same end"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "See why with a box. Let a box stand for the secret number, whatever it is. Then the steps are: box + 5; two boxes + 10; two boxes + 6; one box + 3; and when you take away the box you began with, 3 is left. The box stood for any number, so the answer cannot depend on it. Draw it with boxes and dots as in the picture.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 10h14v14h-14Z"
+      ],
+      [
+       "fill",
+       "M44 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M52 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M60 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M20 32h14v14h-14Z"
+      ],
+      [
+       "paper",
+       "M40 32h14v14h-14Z"
+      ],
+      [
+       "fill",
+       "M68 39a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M76 39a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M84 39a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       20,
+       "box + 5"
+      ],
+      [
+       120,
+       44,
+       "2 boxes + 6"
+      ],
+      [
+       130,
+       68,
+       "after halving and taking one box: 3"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make your own version. Choose a different number to add, say 8, and see what changes. Add 8, double, take away 6, halve, take away the start. The answer is now 5. Work out why using the box: box + 8, two boxes + 16, two boxes + 10, one box + 5, then 5. Make up a trick of your own, write the steps on a card and check it with three different starting numbers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "add __, double, take away __, halve, take away start",
+      "check 1: start __, answer __",
+      "check 2: start __, answer __",
+      "check 3: start __, answer __"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: the 1089 trick. Ask your friend to write a three-digit number whose first and last digits differ by at least 2, such as 742. Then they write it backwards: 247. They take the smaller from the bigger: 742 − 247 = 495. They write that backwards, 594, and add: 495 + 594. The answer is 1089. Before you start, write 1089 on a card, put it in the envelope, and give it to someone to hold. At the end, open it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "742 backwards = 247",
+      "742 − 247 = 495",
+      "495 backwards = 594",
+      "495 + 594 = 1089",
+      "envelope: 1089"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now find why. Call the digits a, b and c, so the number is 100a + 10b + c. Backwards it is 100c + 10b + a. Take one from the other: 99a − 99c, which is 99 times (a − c). Because a and c differ by at least 2, this is 99 times a number from 2 to 9. These are only 198, 297, 396, 495, 594, 693, 792 and 891. Each one has 9 in the middle and the other two digits add to 9. Backwards plus forwards: the hundreds give 900, the tens give 180, the ones give 9, and 900 + 180 + 9 = 1089. Perform it with the envelope.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "100a + 10b + c",
+      "− (100c + 10b + a)",
+      "= 99 × (a − c)",
+      "= 198 … 891, middle digit 9",
+      "forwards + backwards = 1089"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "A letter for any number",
+    "text": "When we do not know a number, we can write a letter or draw a box for it and do sums with the box as if it were a number. This is the heart of algebra. In the first trick the steps turn into 'box + 5', 'two boxes + 10', 'two boxes + 6', 'one box + 3', and '3' after the box is taken away. The box disappears, so nothing your friend chose can change the answer. The sum is true for every number, not just the three you tried, and that is the difference between a test and a proof: three tests show that it worked three times, and the box shows that it always will.",
+    "unit": "math.algebra.balance-and-missing-numbers",
+    "worked": [
+     {
+      "t": "Start with a number n and add 5",
+      "eq": "n + 5"
+     },
+     {
+      "t": "Double it",
+      "eq": "2n + 10"
+     },
+     {
+      "t": "Take away 4",
+      "eq": "2n + 6"
+     },
+     {
+      "t": "Halve it",
+      "eq": "n + 3"
+     },
+     {
+      "t": "Take away n",
+      "eq": "3"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A trick says: add 8, double, take away 6, halve, take away the start. What is the answer, and why?",
+      "a": "5. n + 8, then 2n + 16, then 2n + 10, then n + 5, then 5.",
+      "hint": "Use n for the start."
+     },
+     {
+      "q": "Why does the number your friend chose not matter?",
+      "a": "It turns up as n at the start and is taken away at the end, so it cancels.",
+      "hint": "Look at the last step."
+     }
+    ]
+   },
+   {
+    "kind": "maths",
+    "t": "Why 1089 every time",
+    "text": "A three-digit number is hundreds, tens and ones, so it is 100a + 10b + c. Written backwards it is 100c + 10b + a. Their difference is 99 times (a minus c), because the tens cancel. If a and c differ by at least 2, the difference is one of 198, 297, 396, 495, 594, 693, 792 or 891. When you write any of these backwards and add, the hundreds make 900, the two middle 9s make 180 and the ones make 9. That adds up to 1089. We have tested all 640 three-digit numbers whose first and last digits differ by at least 2, and the trick gave 1089 for every one. What happens if the digits differ by 1 or 0? That is a good question to try.",
+    "unit": "math.number-sense.place-value",
+    "worked": [
+     {
+      "t": "Start with 742, backwards 247",
+      "eq": "742 − 247 = 495"
+     },
+     {
+      "t": "495 backwards is 594",
+      "eq": "495 + 594 = 1089"
+     },
+     {
+      "t": "Another start, 931 and 139",
+      "eq": "931 − 139 = 792"
+     },
+     {
+      "t": "792 and 297",
+      "eq": "792 + 297 = 1089"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Try 853. What do you get?",
+      "a": "853 − 358 = 495, and 495 + 594 = 1089.",
+      "hint": "Reverse, subtract, reverse, add."
+     },
+     {
+      "q": "What goes wrong with 545, where the first and last digits are the same?",
+      "a": "The difference is 0, and 0 backwards plus 0 is 0, not 1089.",
+      "hint": "Subtract 545 − 545."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Zero, negative numbers and algebra in India",
+    "when": "628 CE and after",
+    "text": "Algebra gets its letters and boxes from a long line of people in many places. In India, the mathematician Brahmagupta wrote in 628 CE a book, the Brahmasphutasiddhanta, with rules for working with zero and with negative numbers, which algebra needs. Later in India Bhaskara II wrote the Lilavati in the twelfth century, a book of problems in verse. The name 'algebra' itself comes from a book by al-Khwarizmi in Baghdad. So the 'box that stands for any number' is the work of many people over many years, in India, in the Arab world and elsewhere."
+   },
+   {
+    "kind": "people",
+    "who": "Performers of 'mind reading'",
+    "t": "What a performer may honestly say",
+    "text": "A number trick can look like mind reading, and some performers say it is. We should be careful here. No careful test has shown that a person can read another person's mind from a distance, so a performer who says they can is only performing. An honest performer says: 'I am not reading your mind. I am using a trick.' You can still make people gasp, and you can also teach them how it is done. The people who test such claims are scientists and magicians, and magicians are often the best at spotting how a trick is done, because they know the ways in which people are fooled.",
+    "credit": "Magicians who check the claims of others, and the children who ask 'how do you know?'"
+   }
+  ],
+  "try_next": "Make a trick of your own with a list of steps. Choose any numbers you like. Use a box to find what answer your steps always give. Test it on three people, and then try one in which the answer depends on the start. How can you tell the difference?",
+  "after": "A box stood for any number, and it showed you something true for every number at once. Where else do we use a word or a letter to say 'any'? Think of a rule you know that is true for any person, and try to write it down as a sentence with a blank.",
+  "topics": [
+   "math.algebra",
+   "math.number-sense",
+   "math.patterns"
+  ],
+  "words": [
+   "equals",
+   "place value",
+   "tens and ones",
+   "number patterns",
+   "missing"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Try and see",
+    "text": "Do the first trick on paper with three starting numbers. Then work out the box steps."
+   },
+   {
+    "day": 2,
+    "t": "Find the 1089",
+    "text": "Work through the 1089 trick on five numbers with a calculator, then write the proof with a, b and c.",
+    "wait": "Seal 1089 in the envelope before you perform, and do not open it early."
+   },
+   {
+    "day": 3,
+    "t": "Perform and explain",
+    "text": "Show the family the trick and the envelope. Then tell them it is a trick of numbers, and show them the box."
+   }
+  ]
+ }
+]

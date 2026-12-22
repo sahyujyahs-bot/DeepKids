@@ -1,0 +1,2720 @@
+{
+ "id": "numbers",
+ "name": "Numbers",
+ "for": [
+  "Math"
+ ],
+ "match": [
+  "math",
+  "maths",
+  "mathematics",
+  "number",
+  "numbers",
+  "counting",
+  "arithmetic",
+  "multiplication",
+  "fractions",
+  "prime",
+  "pattern",
+  "patterns",
+  "infinity",
+  "zero",
+  "proof"
+ ],
+ "about": "Twelve sittings that take a child from counting on fingers through place value and zero, the four operations, fractions, numbers below zero, primes, patterns, infinity, chance and estimating, to making real proofs and opening a home maths museum. Each sitting has something to do with seeds, paper, coins or dice, a piece of real mathematics with its reason, and the people behind it, from Brahmagupta, Madhava and the Jain thinkers to Sophie Germain, Shakuntala Devi, Ramanujan and Neena Gupta.",
+ "sessions": [
+  {
+   "id": "count",
+   "n": 1,
+   "title": "What is a number? Fingers, tallies and bees",
+   "question": "What am I really doing when I count, and can anyone else count too?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at three spoons, three crows and three claps. They are very different things, yet they share something: the 'three'. You cannot pick up a three or hear one by itself. A number is an idea that many groups share. Today you find out how your eyes, your fingers and a few pencil marks catch that idea.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M14 20V44M20 20V44M26 20V44M32 20V44M10 40L36 24M50 20V44M56 20V44M62 20V44M68 20V44M46 40L72 24M86 20V44M92 20V44M98 20V44"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        56,
+        "5"
+       ],
+       [
+        46,
+        56,
+        "5"
+       ],
+       [
+        86,
+        56,
+        "3"
+       ]
+      ],
+      "caption": "Tally marks. Two bundles of five (four strokes with a fifth across them) and three single strokes: thirteen in all."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Glance, then tally",
+     "need": "A handful of seeds, buttons or small stones, a cloth or a plate to cover them, paper, a pencil and one helper.",
+     "steps": [
+      {
+       "t": "Close your eyes. Your helper puts between 1 and 8 seeds on the table and covers them. Open your eyes. The helper lifts the cloth for about as long as one clap, then covers the seeds again."
+      },
+      {
+       "t": "Say how many you saw, without counting. Play 12 rounds with different numbers, in a mixed-up order. The helper writes down each number and whether you were right."
+      },
+      {
+       "t": "Look at the list. Up to which number were you right every single time? Most people are sure up to about 3 or 4 and start to slip after that. Write your own number down."
+      },
+      {
+       "t": "Now count something too big for a glance. Sit at a window or a doorway for five minutes. Each time someone passes (a person, a dog, a crow, a cyclist), make one stroke. Every fifth stroke goes across the four before it, to make a bundle."
+      },
+      {
+       "t": "Count your tally in fives: 5, 10, 15 and so on, then add the loose strokes."
+      },
+      {
+       "t": "Last, count on one hand the way many people in India do: touch your thumb to each of the three parts of your first finger, then the next finger, and so on. How far does one hand take you?"
+      }
+     ],
+     "record": [
+      {
+       "k": "glance",
+       "label": "The biggest number I got right every time at a glance",
+       "unit": ""
+      },
+      {
+       "k": "tally",
+       "label": "How many passed in five minutes (my tally)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Scientists taught honeybees to fly to the card with FEWER dots on it. Then they showed the bees a card with some dots and a card with no dots at all. What did the bees do?",
+     "options": [
+      "They chose either card equally often",
+      "They chose the blank card more often",
+      "They would not choose"
+     ],
+     "answer": 1,
+     "why": "They chose the blank card more often than chance would give. To these bees, 'none' came before 'one' in the order of numbers. Scarlett Howard and her team in Melbourne reported this in 2018. The bees found none against six easier than none against one, just as you find far-apart numbers easier to tell apart than close ones."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🐦",
+      "total": 23,
+      "pick": "Count the birds. Tap each bird as you say its number, so nobody is counted twice and nobody is missed."
+     },
+     "do": "Count all the birds, tapping each one. Then start again and count them in a different order: from the end, or jumping about.",
+     "see": "One tap for one bird and one number word for one tap: that matching is what counting is. The last word you say is the size of the whole group. The order you count in does not change the answer, and that is a deep fact, not a small one: it is why a number belongs to the group and not to the way you counted."
+    },
+    {
+     "type": "know",
+     "title": "What counting really is",
+     "text": "Counting is matching, one to one. Each thing gets one number word, the words always come in the same order, and the last word you say tells how many there are. A shepherd who drops one pebble into a bag for each sheep going out, and takes one pebble out for each sheep coming home, is counting without a single number word.\n\nYour brain has two ways to know 'how many'. Up to about three or four, you see the number at once, as you found with your glance of {glance}. Beyond that, a glance gives only a rough feeling of more or less, and you need words, fingers or marks to be exact. In tests, chicks, fish, crows, monkeys and honeybees have also shown this rough sense of more and less. Humans are animals who added words and marks to a sense that many beings share.\n\nNumber words differ from language to language, but the matching is the same. In Tamil: onru, irandu, moonru, naangu, ainthu. In Hindi: ek, do, teen, chaar, paanch. In Mizo: pakhat, pahnih, pathum. Most languages bundle in tens, very likely because we have ten fingers. The Maya of Central America bundled in twenties, and the people of old Babylon in sixties, which is why an hour still has 60 minutes.",
+     "unit": "math.number-sense.counting"
+    },
+    {
+     "type": "math",
+     "title": "Bundles make big counts easy",
+     "text": "A tally is a first step toward writing numbers. Bundling is the trick: once strokes are tied in fives, you count bundles, not strokes. Every way of writing numbers that people have made uses some bundle. Your finger parts make a bundle too: three parts on each of four fingers.",
+     "worked": [
+      {
+       "t": "A tally of 23 is four bundles and three loose strokes:",
+       "eq": "4 × 5 + 3 = 23"
+      },
+      {
+       "t": "Finger parts on one hand, using the thumb to point:",
+       "eq": "4 fingers × 3 parts = 12"
+      },
+      {
+       "t": "Use the five fingers of the other hand to keep track of each full twelve:",
+       "eq": "5 × 12 = 60"
+      },
+      {
+       "t": "So two hands can count to 60. Some historians think this is one reason people in old Babylon bundled in sixties. It is an idea, not a settled fact."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A tally shows 7 bundles and 2 loose strokes. How many is that?",
+       "a": "7 × 5 + 2 = 37.",
+       "hint": "Count the bundles in fives first."
+      },
+      {
+       "q": "Your own tally was {tally}. How many full bundles of five is that, and how many loose strokes?",
+       "a": "Divide {tally} by 5. The whole part is the bundles; what is left over is the loose strokes.",
+       "hint": "Count up in fives until one more five would be too many."
+      },
+      {
+       "q": "A dozen bananas is 12. Why might 12 be a handy bundle for a fruit seller?",
+       "a": "12 can be shared equally among 2, 3, 4 or 6 people. 10 can only be shared equally among 2 or 5.",
+       "hint": "Try sharing 12 and then 10 among 3 children."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Scarlett Howard, with Adrian Dyer and their team, and the honeybees they worked with",
+     "when": "published in 2018",
+     "where": "Melbourne, Australia",
+     "text": "Scarlett Howard was a young researcher when she set out to ask whether a honeybee, whose brain is about the size of a sesame seed, can put 'nothing' in its right place among the numbers. She trained free-flying bees with drops of sugar water to pick the card with fewer shapes. When a blank card appeared for the first time, the bees chose the blank card as the smallest. Before this, an understanding of zero had been shown only in a few animals, such as some monkeys and apes and a parrot. Her work is a reminder that the roots of number are far older than humans.",
+     "credit": "Each bee in these tests was marked with a tiny dot of colour so that she could be told apart from her sisters. The findings rest on the choices these bees made, one flight at a time."
+    },
+    {
+     "type": "history",
+     "title": "From scratches on a bone to signs on a rock",
+     "when": "about 20,000 years ago to about 250 BCE",
+     "text": "The oldest counting marks we may have are scratches. A small bone found in 1950 at Ishango, in what is now the Democratic Republic of the Congo, has rows of notches in groups and is thought to be about 20,000 years old. Some researchers read the notches as a tally or a calendar; others say we cannot be sure what the carver meant.\n\nIn India, the emperor Ashoka's rock inscriptions (about 250 BCE) carry numbers in the Brahmi script. Brahmi had separate signs for 1 to 9, other signs for 10, 20 and so on up to 90, and more for 100 and 1,000. Old Tamil writing worked in a like way, with its own signs for ten, a hundred and a thousand. There was no zero in these systems and no need for one, but big sums were slow. In the next session you meet the idea from India that changed this for the whole world."
+    },
+    {
+     "type": "open",
+     "q": "Are numbers found, like mountains, or made up, like games?",
+     "views": [
+      {
+       "who": "G. H. Hardy (Cambridge, writing in 1940)",
+       "view": "Numbers and their truths exist outside us. A mathematician discovers them, the way an explorer finds a mountain that was already there."
+      },
+      {
+       "who": "George Lakoff and Rafael Núñez (in a book of 2000)",
+       "view": "Mathematics grows out of human bodies and minds: out of grouping, moving and matching things. It is real, but it is ours."
+      },
+      {
+       "who": "Researchers who study number in other animals, such as Scarlett Howard",
+       "view": "A sense of quantity is found in bees, birds, fish and apes. Whatever numbers are, humans are not the only beings who meet them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your tally of {tally} in bundles of five. Beside it, write the numbers 1 to 10 in two languages your family knows, and draw a hand showing how you count on finger parts.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "n": 2,
+   "title": "The empty bowl: place value and the invention of zero",
+   "question": "How can ten little signs write every number there is, and who thought of a sign for nothing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Write 35, 305 and 350. They use the same 3 and the same 5, yet they are three different numbers. The 3 is worth thirty in one, three hundred in the others. What changes its worth is only where it stands. And the sign that holds the places apart is a sign for nothing at all. In the last session you met Brahmi numbers, which had no such sign. Today you build the idea that replaced them.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 30Q22 58 36 30ZM46 30Q60 58 74 30ZM84 30Q98 58 112 30Z"
+       ],
+       [
+        "fill",
+        "M13.8 36A2.2 2.2 0 1 0 18.2 36A2.2 2.2 0 1 0 13.8 36ZM19.8 40A2.2 2.2 0 1 0 24.2 40A2.2 2.2 0 1 0 19.8 40ZM25.8 36A2.2 2.2 0 1 0 30.2 36A2.2 2.2 0 1 0 25.8 36Z"
+       ],
+       [
+        "fill",
+        "M89.8 36A2.2 2.2 0 1 0 94.2 36A2.2 2.2 0 1 0 89.8 36ZM95.8 40A2.2 2.2 0 1 0 100.2 40A2.2 2.2 0 1 0 95.8 40ZM101.8 36A2.2 2.2 0 1 0 106.2 36A2.2 2.2 0 1 0 101.8 36ZM92.8 44A2.2 2.2 0 1 0 97.2 44A2.2 2.2 0 1 0 92.8 44ZM98.8 44A2.2 2.2 0 1 0 103.2 44A2.2 2.2 0 1 0 98.8 44Z"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        66,
+        "hundreds"
+       ],
+       [
+        52,
+        66,
+        "tens"
+       ],
+       [
+        92,
+        66,
+        "ones"
+       ],
+       [
+        56,
+        24,
+        "empty"
+       ]
+      ],
+      "caption": "Three bowls in a row. The hundreds bowl holds 3 seeds, the tens bowl is empty and the ones bowl holds 5 seeds. Together they show 305."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A counting board with an empty bowl",
+     "need": "Three small bowls or katoris (or three boxes drawn on paper), about 30 seeds or small stones, paper and a pencil.",
+     "steps": [
+      {
+       "t": "Put the bowls in a row. The right-hand bowl is for ones, the middle for tens, the left for hundreds. Write the names on slips of paper in front of them."
+      },
+      {
+       "t": "One rule: a bowl may never hold more than 9 seeds. The moment a bowl has ten, take all ten out and put ONE seed in the bowl to its left. That is a swap."
+      },
+      {
+       "t": "Show 7 in the ones bowl. Add 5 more, one at a time, swapping when you must. Read the bowls: 1 ten and 2 ones. Write 12."
+      },
+      {
+       "t": "Now show 305. Which bowl stays empty? Write the number with digits. Then cover the 0 with your finger. What number does a stranger read now?"
+      },
+      {
+       "t": "Set the bowls to 95. Add one seed at a time until you reach 105, and write the number after every seed. Count how many swaps you made on the way."
+      },
+      {
+       "t": "Write 305 the old way, with a stroke for each one and a circle for each hundred. Count the signs you needed. Then think how many signs 999 would need."
+      }
+     ],
+     "record": [
+      {
+       "k": "empty",
+       "label": "The bowl that was empty when I showed 305",
+       "unit": ""
+      },
+      {
+       "k": "swaps",
+       "label": "Swaps I made going from 95 to 105",
+       "unit": "swaps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Long ago, some scribes showed an empty place by simply leaving a gap: '3  5'. What went wrong?",
+     "options": [
+      "Nothing went wrong",
+      "A reader could not tell 35 from 305 or 3005",
+      "It only looked untidy"
+     ],
+     "answer": 1,
+     "why": "A gap can be narrow or wide, or lost when someone copies the page, so '3 5' could mean many numbers. Scribes in old Babylon did leave gaps at first, and later began to put a special mark in the empty place. A mark for 'nothing here' turned out to be one of the most useful marks ever made."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Places moved to the left",
+      "steps": [
+       0,
+       9,
+       0
+      ],
+      "start": 1,
+      "factor": 10,
+      "step": "places to the left",
+      "unit": ""
+     },
+     "do": "Slide one place at a time. A single 1 is moving to the left, and zeros fill the places behind it.",
+     "see": "Each place is worth ten times the place on its right. After 5 places the 1 is worth a lakh, after 7 a crore. The bars grow so fast that the early ones almost vanish. This is the whole secret of our numbers: ten signs, and a rule that a step to the left multiplies by ten."
+    },
+    {
+     "type": "know",
+     "title": "Place value, and zero as a number",
+     "text": "In our way of writing numbers, a digit's worth depends on its place, and each place is worth ten times the one to its right. Aryabhata, who finished his book the Aryabhatiya in 499 CE, named the places one after another and said that each is ten times the one before. With this rule, ten signs are enough for every number, however large.\n\nThe rule needs a sign for an empty place, or 305 and 35 look alike. That sign is zero. In Sanskrit it was called shunya, 'empty'.\n\nIndia's mathematicians then took a second, bolder step: they treated zero as a number by itself, one you can add, take away and multiply like any other. Brahmagupta wrote down the rules in 628 CE. A number plus zero is the same number. A number minus zero is the same number. A number times zero is zero. A number minus itself is zero.\n\nDividing by zero puzzled even him. Brahmagupta wrote that zero divided by zero is zero. Bhaskara II, in 1150, said that a number divided by zero is khahara, a quantity without end. Today mathematicians say that dividing by zero has no answer at all, and here is the reason. '6 ÷ 0 = ?' asks 'what number times 0 gives 6?', and no number does. '0 ÷ 0 = ?' asks 'what number times 0 gives 0?', and every number does, so there is no single answer to pick.",
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "math",
+     "title": "Taking a number apart by its places",
+     "text": "Any number can be opened up to show what each digit is worth. In India we also group the places in our own way: after the first three digits, commas come every two digits, giving thousands, lakhs and crores.",
+     "worked": [
+      {
+       "t": "Open up 4,072:",
+       "eq": "4 × 1000 + 0 × 100 + 7 × 10 + 2 × 1"
+      },
+      {
+       "t": "The 0 says: no hundreds here. Without it you would have 472.",
+       "eq": "4,072 is not 472"
+      },
+      {
+       "t": "One lakh is a 1 moved five places to the left:",
+       "eq": "1,00,000 = 100 × 1000"
+      },
+      {
+       "t": "One crore is a hundred lakhs:",
+       "eq": "1,00,00,000 = 100 × 1,00,000"
+      },
+      {
+       "t": "Adding 1 to 9,999 makes four swaps in a row, like your bowls:",
+       "eq": "9,999 + 1 = 10,000"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the 6 worth in 46,205?",
+       "a": "Six thousand: it stands in the thousands place.",
+       "hint": "Count places from the right: ones, tens, hundreds, thousands."
+      },
+      {
+       "q": "You made {swaps} swaps going from 95 to 105. At which number did they happen, and why were there two?",
+       "a": "Both happened on reaching 100. The tenth seed in the ones bowl became one seed in the tens bowl; that made ten there too, which became one seed in the hundreds bowl.",
+       "hint": "Watch what happens after 99."
+      },
+      {
+       "q": "Why is there no answer to 5 ÷ 0?",
+       "a": "Because 5 ÷ 0 asks which number times 0 makes 5, and every number times 0 makes 0, never 5.",
+       "hint": "Turn the division into a multiplication question."
+      }
+     ],
+     "unit": "math.number-sense.zero"
+    },
+    {
+     "type": "people",
+     "who": "Brahmagupta",
+     "when": "born 598 CE; wrote his great book in 628 CE",
+     "where": "Bhillamala (now Bhinmal, Rajasthan)",
+     "text": "Brahmagupta was an astronomer and mathematician. At about thirty he finished the Brahmasphutasiddhanta, a long work in Sanskrit verse. In it he gave the first rules that we still have, anywhere in the world, for doing sums with zero as a number, and in the same pages he gave rules for numbers below zero, which you will use in session 5. His book travelled: it was taken to Baghdad and put into Arabic within about 150 years, and through Arabic his ideas later reached Europe.",
+     "credit": "Brahmagupta did not start from nothing. Place value and the empty-place sign were already in use among Indian reckoners and astronomers whose names are lost. He is the first whose written rules have come down to us."
+    },
+    {
+     "type": "history",
+     "title": "A dot on birch bark, a number on a temple wall, and the journey west",
+     "when": "from the first centuries CE to 1202",
+     "text": "In 1881 a farmer digging at Bakhshali, a village near Peshawar (now in Pakistan), found a bundle of birch-bark leaves covered in sums. This Bakhshali manuscript uses a dot for zero. It is now kept at the Bodleian Library in Oxford.\n\nA zero that everyone agrees on is cut into the wall of a small temple at Gwalior in Madhya Pradesh. The inscription is dated to 876 CE and records a gift of a garden 270 hastas long, and of 50 garlands a day, with the zeros of 270 and 50 written as small circles like ours. An even older dated zero, a dot in the year '605' of the Shaka era (683 CE), is on a stone from Cambodia, where Indian numbers had travelled. Far away and quite separately, the Maya of Central America made their own zero, drawn as a shell.\n\nAround 825 CE in Baghdad, the scholar al-Khwarizmi wrote a book explaining the Indian way of reckoning. Shunya became sifr in Arabic, which gave English both 'zero' and 'cipher'. From al-Khwarizmi's own name came the word 'algorithm'. In 1202 Leonardo of Pisa, called Fibonacci, who had learnt the method as a boy from teachers in North Africa, explained it to Europe. That is why the digits are often called Hindu-Arabic numerals: Indian in birth, carried and taught onward by Arabic-speaking scholars."
+    },
+    {
+     "type": "open",
+     "q": "How old is the dot zero in the Bakhshali manuscript?",
+     "views": [
+      {
+       "who": "The Bodleian Library's team (2017)",
+       "view": "They tested three leaves by carbon dating and found three different ages. The oldest leaf dated to between 224 and 383 CE, which they announced as the oldest known written zero from India."
+      },
+      {
+       "who": "Kim Plofker, Agathe Keller, Takao Hayashi, Clemency Montelle and Dominik Wujastyk (historians, 2017)",
+       "view": "The handwriting and the mathematics look like one work written out at one time, so the manuscript can be no older than its youngest leaf, which dated to between 885 and 993 CE. They also pointed out that its zero is used in sums, not only as a place-holder."
+      },
+      {
+       "who": "What both sides accept",
+       "view": "The dates of the bark and the date of the writing may not be the same, and more testing is needed. The question is still open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three bowls showing 305, and write the number beside them. Then write Brahmagupta's four rules for zero in your own words, with one example of each. Add one sentence on why 5 ÷ 0 has no answer.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "n": 3,
+   "title": "Four stories and a star: the patterns inside the times tables",
+   "question": "What do adding, taking away, multiplying and dividing really mean, and why do the times tables hide stars?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Say the 3 times table up to 30 and listen only to the last digit of each answer: 3, 6, 9, 2, 5, 8, 1, 4, 7, 0. Every digit comes exactly once before the table starts again. Now try the 2 times table: 2, 4, 6, 8, 0, and round again. Only five digits ever come. Tables are not just lists to learn. Each has a shape, and today you draw the shapes.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 84,
+      "items": [
+       [
+        "thin",
+        "M30 42A30 30 0 1 0 90 42A30 30 0 1 0 30 42Z"
+       ],
+       [
+        "fold",
+        "M60.0 12.0L88.5 51.3L42.4 66.3L42.4 17.7L88.5 32.7L60.0 72.0L31.5 32.7L77.6 17.7L77.6 66.3L31.5 51.3L60.0 12.0"
+       ],
+       [
+        "fill",
+        "M58.2 12A1.8 1.8 0 1 0 61.8 12A1.8 1.8 0 1 0 58.2 12ZM75.8336 17.7295A1.8 1.8 0 1 0 79.4336 17.7295A1.8 1.8 0 1 0 75.8336 17.7295ZM86.7317 32.7295A1.8 1.8 0 1 0 90.3317 32.7295A1.8 1.8 0 1 0 86.7317 32.7295ZM86.7317 51.2705A1.8 1.8 0 1 0 90.3317 51.2705A1.8 1.8 0 1 0 86.7317 51.2705ZM75.8336 66.2705A1.8 1.8 0 1 0 79.4336 66.2705A1.8 1.8 0 1 0 75.8336 66.2705ZM58.2 72A1.8 1.8 0 1 0 61.8 72A1.8 1.8 0 1 0 58.2 72ZM40.5664 66.2705A1.8 1.8 0 1 0 44.1664 66.2705A1.8 1.8 0 1 0 40.5664 66.2705ZM29.6683 51.2705A1.8 1.8 0 1 0 33.2683 51.2705A1.8 1.8 0 1 0 29.6683 51.2705ZM29.6683 32.7295A1.8 1.8 0 1 0 33.2683 32.7295A1.8 1.8 0 1 0 29.6683 32.7295ZM40.5664 17.7295A1.8 1.8 0 1 0 44.1664 17.7295A1.8 1.8 0 1 0 40.5664 17.7295Z"
+       ]
+      ],
+      "text": [
+       [
+        58,
+        7,
+        "0"
+       ],
+       [
+        80,
+        14,
+        "1"
+       ],
+       [
+        93,
+        33,
+        "2"
+       ],
+       [
+        93,
+        55,
+        "3"
+       ],
+       [
+        80,
+        74,
+        "4"
+       ],
+       [
+        58,
+        81,
+        "5"
+       ],
+       [
+        36,
+        74,
+        "6"
+       ],
+       [
+        23,
+        55,
+        "7"
+       ],
+       [
+        23,
+        33,
+        "8"
+       ],
+       [
+        36,
+        14,
+        "9"
+       ]
+      ],
+      "caption": "A circle with ten points numbered 0 to 9. A line joins 0 to 3 to 6 to 9 to 2 to 5 to 8 to 1 to 4 to 7 and back to 0, making a ten-pointed star."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The multiplication circle",
+     "need": "Paper, a pencil, a ruler, and a plate or lid to draw round. A clock face to copy from helps.",
+     "steps": [
+      {
+       "t": "Draw round the plate. Mark ten points evenly round the circle and number them 0 to 9, with 0 at the top. A trick for even spacing: on a clock, the points sit at 0, 6, 12, 18, 24, 30, 36, 42, 48 and 54 minutes."
+      },
+      {
+       "t": "Write the 3 times table up to 3 × 10. Underline the last digit of each answer."
+      },
+      {
+       "t": "Start at 0. Draw a straight line to 3, then to 6, then 9, then 2, following the last digits, until you are back at 0. Count the points of your star."
+      },
+      {
+       "t": "Draw four more circles. Do the same for the 7 times table, the 2 times table, the 8 times table and the 4 times table."
+      },
+      {
+       "t": "Lay the pictures side by side. Which tables drew the same picture? Which way round did the line travel in each?"
+      },
+      {
+       "t": "If you have time, do 5, 6, 9 and 1 as well. Guess each picture before you draw it."
+      }
+     ],
+     "record": [
+      {
+       "k": "twin",
+       "label": "The table that drew the same star as the 3 times table",
+       "unit": ""
+      },
+      {
+       "k": "shape2",
+       "label": "Number of points the 2 times table touched",
+       "unit": "points"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The 4 times table draws a five-pointed star. Which other table will draw exactly the same star?",
+     "options": [
+      "The 5 times table",
+      "The 6 times table",
+      "The 9 times table"
+     ],
+     "answer": 1,
+     "why": "The 6 times table. 4 and 6 add up to 10, and tables that add up to 10 always draw the same picture, going round in opposite directions. So 3 pairs with 7, 2 with 8, and 1 with 9. The 5 times table pairs with itself and only hops between 0 and 5. The maths block below shows why."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "3 rows of 4",
+        "cdf"
+       ],
+       [
+        "4 rows of 3",
+        "cdgoal"
+       ]
+      ]
+     },
+     "do": "With the first brush, paint 3 rows with 4 squares in each. Somewhere else, with the second brush, paint 4 rows with 3 squares in each. Read the counts. Then clear them and paint 12 squares as 2 rows of 6, and as 6 rows of 2.",
+     "see": "3 rows of 4 and 4 rows of 3 are the same rectangle turned on its side, so they must hold the same number of squares. That is a reason, not just a check: it shows that for ANY two numbers, the order of multiplying does not matter. One picture has explained half the times tables.",
+     "wish": "A multiplication circle. A circle with numbered points and two sliders: one for the times table (1 to 12) and one for how many points are on the circle (10, 12, 24, 60). A line draws itself from 0, hopping by the table number each time, until it closes. The words say how many points it touched and which other table draws the same picture."
+    },
+    {
+     "type": "know",
+     "title": "Four operations, each with more than one story",
+     "text": "Adding is joining. Six idlis on your plate and two more from the vessel: 6 + 2. Adding is also moving on: you are on step 6 and climb 2 more.\n\nTaking away has three stories with one sum. Eight guavas and you eat three: how many are left? Yazhini has 8 marbles and Ammu has 3: how many more has Yazhini? You have 3 rupees and need 8: how many more do you need? All three are 8 − 3.\n\nMultiplying is equal groups: 4 plates with 3 vadas each. It is also rows and columns, like tiles on a floor or the squares you just painted. And it is stretching: a rope 3 times as long as another.\n\nDividing has two stories. Sharing: 12 laddus among 3 children, how many each? Grouping: 12 laddus packed 3 to a box, how many boxes? Both are 12 ÷ 3, and both give 4, but the 4 means different things.\n\nThe operations undo each other. Taking away undoes adding, and dividing undoes multiplying. So if you know 4 × 3 = 12, you already know 12 ÷ 3 = 4 and 12 ÷ 4 = 3.",
+     "unit": "math.addition-subtraction.meaning"
+    },
+    {
+     "type": "math",
+     "title": "Why 3 and 7 draw the same star",
+     "text": "On your circle, going forward 10 brings you right back to where you were. A hop of 7 is a hop of 10 with 3 taken off, so hopping 7 forward lands on the same point as hopping 3 backward. The 7 times table is the 3 times table walked the other way round. That is why {twin} matched the 3s in your drawings.",
+     "worked": [
+      {
+       "t": "Look at the last digits of matching answers. They always add up to 10:",
+       "eq": "3 × 4 = 12 and 7 × 4 = 28;  2 + 8 = 10"
+      },
+      {
+       "t": "The 2 times table touches only 5 points, because 2 fits into 10 exactly five times:",
+       "eq": "10 ÷ 2 = 5"
+      },
+      {
+       "t": "The 3 times table touches all 10 points, because 3 and 10 share no number that divides both (except 1)."
+      },
+      {
+       "t": "A second pattern: add the digits of each answer in the 9 times table.",
+       "eq": "18 → 1 + 8 = 9;  27 → 2 + 7 = 9;  63 → 6 + 3 = 9"
+      },
+      {
+       "t": "Why? Adding 9 is adding 10 and taking away 1. The tens digit goes up by one and the ones digit comes down by one, so their sum stays the same."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Which tables from 1 to 9 touch all ten points of the circle?",
+       "a": "1, 3, 7 and 9: the numbers that share no divider with 10 except 1.",
+       "hint": "Cross out every number that 2 or 5 divides."
+      },
+      {
+       "q": "Write each answer of the 6 times table up to 60, and add its digits until one digit is left. What pattern do you get?",
+       "a": "6, 3, 9, 6, 3, 9, 6, 3, 9, 6. A table of these digit sums for all the tables is often called a Vedic square.",
+       "hint": "12 → 1 + 2 = 3. 48 → 4 + 8 = 12 → 1 + 2 = 3."
+      },
+      {
+       "q": "On a circle with 12 points, like a clock, which tables would touch every point?",
+       "a": "1, 5, 7 and 11: the numbers that share no divider with 12 except 1.",
+       "hint": "Try hopping by 5 on a clock face."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Shakuntala Devi",
+     "when": "1929 to 2013",
+     "where": "Bengaluru, Karnataka",
+     "text": "Shakuntala Devi did sums in her head faster than the machines of her time. Her father worked in a circus, the family had little money, and she had almost no schooling; she began showing her skill with numbers in public as a small child. On 18 June 1980, at Imperial College London, she was given two thirteen-digit numbers chosen by a computer and multiplied them in her head, giving the right 26-digit answer in 28 seconds. She wrote books of number puzzles, and often said that she wanted people to stop being afraid of numbers.",
+     "credit": "She was often called 'the human computer'. She is reported to have disliked the name, saying that the human mind made the computer and so comes first."
+    },
+    {
+     "type": "history",
+     "title": "Lilavati: sums told as stories",
+     "when": "about 1150 CE",
+     "text": "Around 1150 CE, the mathematician Bhaskara II wrote an arithmetic book in Sanskrit verse called Lilavati. Its problems are stories: bees that fly off to different flowers, a necklace that breaks and scatters its pearls, a peacock that swoops on a snake. Many are spoken to someone called Lilavati, 'the playful one'. A much later tale says she was Bhaskara's daughter; there is no proof of that, and nobody knows who she was. The book was used across India for hundreds of years and translated into many languages.\n\nA word about a name: the 'Vedic square' and the popular book called Vedic Mathematics (printed in 1965) carry the word Vedic, but historians such as S. G. Dani have pointed out that these methods are not found in the Vedas. The shortcuts work, and you can enjoy them; the name is modern."
+    },
+    {
+     "type": "open",
+     "q": "What is the fastest possible way to multiply two enormous numbers?",
+     "views": [
+      {
+       "who": "Andrey Kolmogorov (Moscow, around 1960)",
+       "view": "He guessed that the school method, where every digit of one number meets every digit of the other, could not be beaten by much."
+      },
+      {
+       "who": "Anatoly Karatsuba (a 23-year-old student in Kolmogorov's seminar)",
+       "view": "Within about a week he found a cleverer method that needs far fewer steps for long numbers. The guess was wrong."
+      },
+      {
+       "who": "David Harvey and Joris van der Hoeven (2019)",
+       "view": "They found a method that is faster still for unimaginably long numbers, and many mathematicians suspect that it is the best possible. Nobody has proved that nothing faster exists."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your multiplication circles for the 3, 7, 2 and 8 times tables. Under them, write in your own words why tables that add up to 10 draw the same picture. Then write one sum as a story in the style of Lilavati, about someone or something you know.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "n": 4,
+   "title": "Three rotis, four people: fractions and fair shares",
+   "question": "How do you share things fairly when they do not go round, and is a fraction really a number?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "There are three rotis left and four people at the table. Nobody wants to go without, and nobody should get more than anyone else. Whole numbers cannot solve this: 3 ÷ 4 has no whole-number answer. People everywhere met this problem with food, land, grain and gold, and it pushed them to invent new numbers that live between the whole ones.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 34A22 22 0 1 0 52 34A22 22 0 1 0 8 34Z"
+       ],
+       [
+        "fill",
+        "M30 34V12A22 22 0 0 1 52 34Z"
+       ],
+       [
+        "dark",
+        "M30 12V56M8 34H52"
+       ],
+       [
+        "thin",
+        "M66 34A22 22 0 1 0 110 34A22 22 0 1 0 66 34Z"
+       ],
+       [
+        "fill",
+        "M88 34V12A22 22 0 0 1 88 56Z"
+       ],
+       [
+        "dark",
+        "M88 12V56"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        66,
+        "one quarter"
+       ],
+       [
+        76,
+        66,
+        "one half"
+       ]
+      ],
+      "caption": "Two rotis. The first is cut into four equal parts with one part shaded: one quarter. The second is cut into two equal parts with one shaded: one half."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Share three paper rotis among four",
+     "need": "Six paper circles (draw round a katori), four paper strips of the same length, a pencil. Tear along folds, or use child-safe scissors with a grown-up nearby.",
+     "steps": [
+      {
+       "t": "Fold one circle exactly in half, and in half again. Open it: four equal parts. Each is one quarter. Fold once more to get eight equal parts: eighths."
+      },
+      {
+       "t": "Way A: take three circles as rotis. Cut every roti into quarters. Deal the pieces out to four people (four cups will do). How many pieces does each person get?"
+      },
+      {
+       "t": "Way B: take three fresh rotis. Cut two of them into halves and one into quarters. Deal out. What does each person get now?"
+      },
+      {
+       "t": "Lay one person's share from Way A on top of one person's share from Way B. Are they the same amount of roti?"
+      },
+      {
+       "t": "Take the four strips. Leave one whole. Fold one into 2 equal parts, one into 4 and one into 8, and mark the folds with a pencil. Lay them under each other."
+      },
+      {
+       "t": "Use the strips to find out: how many eighths are as long as one half? How many quarters are as long as one half?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pieces",
+       "label": "Quarter pieces each person got in Way A",
+       "unit": "pieces"
+      },
+      {
+       "k": "eighths",
+       "label": "Eighths that are as long as one half",
+       "unit": "eighths"
+      }
+     ],
+     "safety": "Scissors are used with a grown-up nearby. Tearing along a sharp fold works just as well."
+    },
+    {
+     "type": "predict",
+     "q": "Which is the bigger piece of the same roti: one third or one quarter?",
+     "options": [
+      "One quarter, because 4 is more than 3",
+      "One third",
+      "They are the same"
+     ],
+     "answer": 1,
+     "why": "One third. The bottom number tells how many people share the roti. The more people who share, the smaller each piece. Sharing among 3 gives bigger pieces than sharing among 4. Many people guess the quarter at first, because 4 is the bigger number; with fractions, a bigger bottom number means smaller parts."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Times you cut the piece in half",
+      "steps": [
+       0,
+       12,
+       0
+      ],
+      "start": 1,
+      "factor": 0.5,
+      "step": "halvings",
+      "unit": "of a roti is left in your hand"
+     },
+     "do": "You hold one roti. Each step, you give away half of what you hold. Slide step by step and read what is left.",
+     "see": "After 1 step you hold a half, then a quarter, then an eighth. The piece gets tiny very fast, but it never becomes nothing: half of something is always something. And the pieces you gave away, a half and a quarter and an eighth and so on, add up to closer and closer to one whole roti without ever going past it. You will meet this never-ending kind of sum again in session 8."
+    },
+    {
+     "type": "know",
+     "title": "A fraction is a number",
+     "text": "A fraction has two parts. The bottom number says how many EQUAL parts the whole is cut into. The top number says how many of those parts you have. Three quarters, written 3/4, is three parts when four equal parts make the whole. The parts must be equal: a roti torn into one big and three small bits is not in quarters.\n\nA fraction is also the answer to a division. Three rotis shared among four people is 3 ÷ 4, and each person gets 3/4 of a roti, as you found: {pieces} quarter pieces each.\n\nA fraction is a number with its own place on the number line. One half sits exactly midway between 0 and 1. Between any two fractions there is always another one, so the line between 0 and 1 is packed with numbers.\n\nOne amount has many names. One half, two quarters and four eighths are the same amount of roti, as your strips showed. And a fraction always belongs to a whole: half of a large dosa is more food than half of a small poori, though both are 'one half'.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Same amount, different names",
+     "text": "To compare or add fractions, give them the same bottom number. You do this by cutting every part into smaller equal parts: the amount does not change, only its name.",
+     "worked": [
+      {
+       "t": "Cut each half into two. One half becomes two quarters:",
+       "eq": "1/2 = 2/4"
+      },
+      {
+       "t": "Way B gave each person a half and a quarter. Rename the half, then count quarters:",
+       "eq": "1/2 + 1/4 = 2/4 + 1/4 = 3/4"
+      },
+      {
+       "t": "So Way A and Way B give the same share:",
+       "eq": "3 ÷ 4 = 3/4"
+      },
+      {
+       "t": "Which is more, 2/3 or 3/4? Cut both into twelfths:",
+       "eq": "2/3 = 8/12 and 3/4 = 9/12, so 3/4 is more"
+      },
+      {
+       "t": "The rule: multiply the top and the bottom by the same number and the amount stays the same.",
+       "eq": "1/2 = 2/4 = 4/8 = 8/16"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Five rotis are shared equally among eight people. How much does each get? Can you give it as a half and something more?",
+       "a": "5/8 each. That is 1/2 + 1/8, because 1/2 = 4/8.",
+       "hint": "Cut four rotis into halves first. What happens to the fifth?"
+      },
+      {
+       "q": "You found that {eighths} eighths make one half. How many eighths make three quarters?",
+       "a": "6 eighths: each quarter is 2 eighths, and 3 × 2 = 6.",
+       "hint": "How many eighths in one quarter?"
+      },
+      {
+       "q": "Find a fraction between 1/2 and 3/4.",
+       "a": "5/8 is one. Rename them as 4/8 and 6/8, and 5/8 lies between. There are endlessly many others.",
+       "hint": "Give both the same bottom number, and make it big enough to leave a gap."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Madhava of Sangamagrama, and the teachers who kept his work alive",
+     "when": "about 1340 to 1425",
+     "where": "Sangamagrama, thought to be near Irinjalakuda in Kerala",
+     "text": "Madhava asked what happens when you add fractions without ever stopping. He found that some endless sums settle on an exact value. One of his discoveries: start with 1, take away a third, add a fifth, take away a seventh, and go on for ever through the odd numbers. The sum closes in on one quarter of the number pi, which measures circles. Nothing in the sum looks like a circle, yet a circle is hiding in it. Madhava's own writings on this are lost. We know them because his students' students, such as Nilakantha Somayaji and Jyeshthadeva, wrote them down with reasons. Jyeshthadeva's Yuktibhasha, written in Malayalam around 1530, explains them step by step.",
+     "credit": "In Europe the same sum was found about 250 years later by James Gregory and Gottfried Leibniz, and for a long time it carried only their names. Many books now call it the Madhava-Leibniz series."
+    },
+    {
+     "type": "history",
+     "title": "Arai, kaal, mukkaal: fractions with their own names",
+     "when": "from about 1550 BCE (Egypt) to the 1800s (Tamil schools)",
+     "text": "Tamil has single words for many fractions: arai is a half, kaal a quarter, mukkaal three quarters, araikkaal an eighth. The names go on to tiny parts: kaani is one eightieth, and muntiri is one part in 320. Farmers, grain sellers and goldsmiths needed them for land and weights. In the old veranda schools of the Tamil country, children chanted whole tables of these fractions by heart, much as you say times tables.\n\nIn Egypt, a papyrus copied by a scribe named Ahmes around 1550 BCE shows another way. The scribes wrote almost every share as a sum of different 'one-over' fractions. Three quarters was written as a half and a quarter: exactly your Way B.\n\nIndian mathematicians such as Brahmagupta wrote a fraction as one number above another, without a line. The line between them was added later by mathematicians writing in Arabic, and that is the form the world uses today."
+    },
+    {
+     "type": "open",
+     "q": "Is there a simple way to share a cake among many people so that nobody envies anyone else's piece?",
+     "views": [
+      {
+       "who": "The old rule for two people",
+       "view": "'I cut, you choose.' The cutter makes the pieces as equal as she can, because she gets the one left. It works even if the cake has nuts on one side and each person likes different parts."
+      },
+      {
+       "who": "Steven Brams and Alan Taylor (1995)",
+       "view": "They found the first envy-free method for any number of people, but it had no upper limit on how many cuts it might need."
+      },
+      {
+       "who": "Haris Aziz and Simon Mackenzie (2016)",
+       "view": "They found a method with a fixed limit, but the limit is a number so huge that nobody could ever carry it out. Whether a quick, practical method exists for many people is still not known."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in one person's share from Way A and from Way B, and write the sum that shows they are equal. Draw your four strips under each other and circle the places where folds line up. Write the fraction words used in your home language for a half, a quarter and three quarters.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "below",
+   "n": 5,
+   "title": "Debts and fortunes: numbers below zero",
+   "question": "Can a number be less than nothing, and what happens when you take away a debt?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a tall building, the lift buttons below the ground floor say −1 and −2. On a winter night in Dras or Leh, the thermometer falls below zero. In Kuttanad in Kerala, farmers grow rice on land that lies below the level of the sea. And if you borrow five rupees when your purse is empty, you have less than no money. In session 2, zero was the smallest number you had. Today the number line grows on its other side.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M6 40H114M10 36V44M20 36V44M30 36V44M40 36V44M50 36V44M60 36V44M70 36V44M80 36V44M90 36V44M100 36V44M110 36V44"
+       ],
+       [
+        "red",
+        "M56 26H22M27 22L22 26L27 30"
+       ],
+       [
+        "fold",
+        "M64 26H98M93 22L98 26L93 30"
+       ],
+       [
+        "fill",
+        "M57.5 40A2.5 2.5 0 1 0 62.5 40A2.5 2.5 0 1 0 57.5 40Z"
+       ]
+      ],
+      "text": [
+       [
+        57,
+        54,
+        "0"
+       ],
+       [
+        7,
+        54,
+        "−5"
+       ],
+       [
+        108,
+        54,
+        "5"
+       ],
+       [
+        22,
+        18,
+        "debts"
+       ],
+       [
+        70,
+        18,
+        "fortunes"
+       ]
+      ],
+      "caption": "A number line with zero in the middle. An arrow to the right is marked fortunes and an arrow to the left is marked debts. The line runs from minus 5 to 5."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The debts and fortunes walk",
+     "need": "Chalk on the floor or a row of paper slips, a coin, one dice (or six numbered chits in a cup), about 10 light seeds and 10 dark seeds (or two colours of buttons).",
+     "steps": [
+      {
+       "t": "Make a number line you can stand on: 21 marks in a row, numbered −10 to 10, with 0 in the middle."
+      },
+      {
+       "t": "Stand on 0, facing the bigger numbers. Roll the dice for how many steps, and toss the coin for the kind: heads is a fortune (walk forward), tails is a debt (walk backward). Take 10 turns. A helper writes where you stand after each turn."
+      },
+      {
+       "t": "Write where you ended, and the lowest number you stood on."
+      },
+      {
+       "t": "Now the seeds. A light seed is a fortune of 1, a dark seed is a debt of 1. One light and one dark together are worth nothing: a zero pair. Show 3 fortunes and 5 debts together. Take away every zero pair. What is left?"
+      },
+      {
+       "t": "A harder one: you hold 2 light seeds, and someone cancels 3 of your debts. But you have no dark seeds to take away! Put in 3 zero pairs (they add nothing). Now take away the 3 dark seeds. Count what you hold."
+      },
+      {
+       "t": "Say what you found in words: taking away a debt is the same as..."
+      }
+     ],
+     "record": [
+      {
+       "k": "walk",
+       "label": "Where I stood after 10 turns",
+       "unit": ""
+      },
+      {
+       "k": "low",
+       "label": "The lowest number I stood on",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You have nothing: zero. Then a debt of 4 that you owed is cancelled. What are you worth now, compared with before?",
+     "options": [
+      "4 less",
+      "The same",
+      "4 more"
+     ],
+     "answer": 2,
+     "why": "4 more. Losing a debt makes you richer, just as your seeds showed. Brahmagupta wrote this rule in 628 CE: a debt taken away from zero becomes a fortune. In signs: 0 − (−4) = 4."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Your place on the number line",
+      "min": -10,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         -10,
+         -6
+        ],
+        "say": "Far below zero. A debt of 8 is a smaller number than a debt of 6, though the debt itself is larger: −8 is to the left of −6. A night at −8 degrees is colder than one at −6."
+       },
+       {
+        "at": [
+         -5,
+         -1
+        ],
+        "say": "Just below zero. Think of a basement floor, or owing a few rupees. Each step to the left is 1 less."
+       },
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Zero: neither a debt nor a fortune. It sits exactly between −1 and 1, and every number has a partner the same distance away on the other side."
+       },
+       {
+        "at": [
+         1,
+         5
+        ],
+        "say": "Just above zero. The partner of this number is the same number of steps to the left of zero. Add the two partners and you are back at zero."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "Well above zero. From here, a debt of 15 would carry you past zero and out the other side."
+       }
+      ]
+     },
+     "do": "Slide from 10 down to −10 and back. Stop at 3 and at −3. Stop at {low}, the lowest number from your walk.",
+     "see": "The line has no wall at zero. Every step left is 1 less, however far you go, and every number on the right has an opposite on the left. A number and its opposite always add to zero, like a zero pair of seeds."
+    },
+    {
+     "type": "know",
+     "title": "Numbers on both sides of zero",
+     "text": "Numbers below zero are called negative numbers and are written with a small minus sign in front: −3 is 'negative three'. Numbers above zero are positive. Zero itself is neither.\n\nNegative numbers answer questions that the counting numbers cannot. What is 3 − 5? With rotis there is no answer, since you cannot eat five when there are three. With money there is: you spend 5 when you have 3, and you owe 2. With floors, temperatures, heights above and below the sea, and scores in some games, there is an answer too.\n\nOrder on the line works the same everywhere: a number further left is smaller. So −7 is less than −2, as −7 degrees is colder than −2 degrees. This can feel upside down, because 7 is more than 2.\n\nEvery number has an opposite, the same distance from zero on the other side. A number and its opposite add to zero. That one fact explains your seeds: adding a debt is the same as taking away a fortune, and taking away a debt is the same as adding a fortune.",
+     "unit": "math.number-sense.comparing-ordering"
+    },
+    {
+     "type": "math",
+     "title": "Brahmagupta's rules, and why two debts multiply to a fortune",
+     "text": "Brahmagupta called positive numbers fortunes and negative numbers debts. His rules, put in today's words: fortune plus fortune is a fortune. Debt plus debt is a debt. A fortune plus a debt is the difference between them, and it takes the kind of the larger one. A fortune times a debt is a debt. A debt times a debt is a fortune. The last rule surprises everyone. A pattern shows why it has to be so.",
+     "worked": [
+      {
+       "t": "A fortune of 3 and a debt of 5:",
+       "eq": "3 + (−5) = −2"
+      },
+      {
+       "t": "Taking away a debt of 3 from a fortune of 2:",
+       "eq": "2 − (−3) = 2 + 3 = 5"
+      },
+      {
+       "t": "Three debts of 2 make a debt of 6:",
+       "eq": "3 × (−2) = −6"
+      },
+      {
+       "t": "Now walk down the table of −2. Each answer goes UP by 2:",
+       "eq": "3 × (−2) = −6;  2 × (−2) = −4;  1 × (−2) = −2;  0 × (−2) = 0"
+      },
+      {
+       "t": "For the pattern to carry on past zero, the next answer must be 2 more again:",
+       "eq": "(−1) × (−2) = 2;  (−2) × (−2) = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "At dawn in Dras it is −4 degrees. By noon it is 10 degrees warmer. What is the temperature?",
+       "a": "6 degrees. −4 + 10 = 6.",
+       "hint": "Walk 10 steps to the right from −4."
+      },
+      {
+       "q": "Thangam has 4 rupees and owes her sister 9. What is she worth?",
+       "a": "−5 rupees: she still owes 5 after paying all she has. 4 + (−9) = −5.",
+       "hint": "Make zero pairs with 4 light seeds and 9 dark seeds."
+      },
+      {
+       "q": "What is (−3) × (−3)?",
+       "a": "9. A debt times a debt is a fortune.",
+       "hint": "Walk down the table of −3: 2 × (−3) = −6, 1 × (−3) = −3, 0 × (−3) = 0, and then?"
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "people",
+     "who": "Liu Hui, and the unnamed reckoners of early China",
+     "when": "Liu Hui wrote in 263 CE; the book he explained is older",
+     "where": "China",
+     "text": "The oldest known sums with negative numbers are in a Chinese book called The Nine Chapters on the Mathematical Art, put together by about the first century CE. Reckoners laid out small rods on a counting board. In his explanation of the book, Liu Hui describes red rods for amounts gained and black rods for amounts owed, and gives rules for adding and taking away the two kinds. It is very like your light and dark seeds. (In today's account books the colours have swapped: being 'in the red' means owing.)",
+     "credit": "The Nine Chapters has no single author. It gathers the work of generations of officials and reckoners whose names were never recorded."
+    },
+    {
+     "type": "history",
+     "title": "A number many scholars refused to believe in",
+     "when": "628 CE to the 1500s and after",
+     "text": "You met Brahmagupta in session 2. In the same book of 628 CE he gave the first full set of rules we know for adding, taking away, multiplying and dividing with debts and fortunes, and he let a debt be the answer to a sum.\n\nWhen these ideas reached Europe through Arabic books, many scholars there would not accept them for a long time. In 1544 the German mathematician Michael Stifel called negative numbers 'absurd numbers'. In 1545 Girolamo Cardano of Italy used them but called them 'fictitious'. Traders and bankers, who dealt with debts daily, had less trouble.\n\nIt is worth remembering when a new idea in maths feels strange to you: some of the best mathematicians in the world once felt the same about −1."
+    },
+    {
+     "type": "open",
+     "q": "If nobody can hold −3 mangoes, in what sense do negative numbers exist?",
+     "views": [
+      {
+       "who": "Leopold Kronecker (Berlin, 1880s)",
+       "view": "He is reported to have said that the whole numbers were made by God and all the rest is the work of people. For him only what can be built from counting numbers in a finite number of steps was solid."
+      },
+      {
+       "who": "Richard Dedekind (1888)",
+       "view": "He wrote that numbers are free creations of the human mind. New kinds of number are welcome as long as their rules never contradict each other."
+      },
+      {
+       "who": "Many mathematicians today",
+       "view": "A number 'exists' if it follows clear rules and does useful, consistent work. By that test −3 is as real as 3, and so are stranger numbers that came later. Philosophers still argue about what that kind of existing means."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your number line from −10 to 10 and mark the path of your walk, ending at {walk}. Write Brahmagupta's rules for debts and fortunes in your own words, with a seed drawing for 'taking away a debt'.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "primes",
+   "n": 6,
+   "title": "Primes: the numbers that will not split",
+   "question": "Which numbers cannot be broken into equal groups, and do they ever run out?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take 12 seeds. You can lay them in equal rows in several ways: 2 rows of 6, 3 rows of 4, 4 rows of 3. Now take 7 seeds. Try as you like, the only tidy arrangement is one single row. Numbers like 7 are called primes. In session 3 you painted rectangles to see multiplying. Primes are the numbers that refuse to make a rectangle.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 50,
+      "items": [
+       [
+        "fill",
+        "M9.4 16A2.6 2.6 0 1 0 14.6 16A2.6 2.6 0 1 0 9.4 16ZM18.4 16A2.6 2.6 0 1 0 23.6 16A2.6 2.6 0 1 0 18.4 16ZM27.4 16A2.6 2.6 0 1 0 32.6 16A2.6 2.6 0 1 0 27.4 16ZM36.4 16A2.6 2.6 0 1 0 41.6 16A2.6 2.6 0 1 0 36.4 16ZM9.4 25A2.6 2.6 0 1 0 14.6 25A2.6 2.6 0 1 0 9.4 25ZM18.4 25A2.6 2.6 0 1 0 23.6 25A2.6 2.6 0 1 0 18.4 25ZM27.4 25A2.6 2.6 0 1 0 32.6 25A2.6 2.6 0 1 0 27.4 25ZM36.4 25A2.6 2.6 0 1 0 41.6 25A2.6 2.6 0 1 0 36.4 25ZM9.4 34A2.6 2.6 0 1 0 14.6 34A2.6 2.6 0 1 0 9.4 34ZM18.4 34A2.6 2.6 0 1 0 23.6 34A2.6 2.6 0 1 0 18.4 34ZM27.4 34A2.6 2.6 0 1 0 32.6 34A2.6 2.6 0 1 0 27.4 34ZM36.4 34A2.6 2.6 0 1 0 41.6 34A2.6 2.6 0 1 0 36.4 34Z"
+       ],
+       [
+        "fold",
+        "M55.4 25A2.6 2.6 0 1 0 60.6 25A2.6 2.6 0 1 0 55.4 25ZM63.4 25A2.6 2.6 0 1 0 68.6 25A2.6 2.6 0 1 0 63.4 25ZM71.4 25A2.6 2.6 0 1 0 76.6 25A2.6 2.6 0 1 0 71.4 25ZM79.4 25A2.6 2.6 0 1 0 84.6 25A2.6 2.6 0 1 0 79.4 25ZM87.4 25A2.6 2.6 0 1 0 92.6 25A2.6 2.6 0 1 0 87.4 25ZM95.4 25A2.6 2.6 0 1 0 100.6 25A2.6 2.6 0 1 0 95.4 25ZM103.4 25A2.6 2.6 0 1 0 108.6 25A2.6 2.6 0 1 0 103.4 25Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        46,
+        "12 = 3 × 4"
+       ],
+       [
+        62,
+        40,
+        "7: one row only"
+       ]
+      ],
+      "caption": "Twelve dots arranged as three rows of four, and seven dots that can only make a single row."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The sieve: catch every prime up to 100",
+     "need": "Paper, a ruler, a pencil and three or four colour pencils.",
+     "steps": [
+      {
+       "t": "Draw a grid of 10 rows and 10 columns. Write the numbers 1 to 100 in order, ten to a row."
+      },
+      {
+       "t": "Cross out 1. It is a special case (the Know block says why)."
+      },
+      {
+       "t": "Circle 2. Then, with one colour, cross out every second number after it: 4, 6, 8, to the end. Look at the pattern the crosses make."
+      },
+      {
+       "t": "Circle the next number that is not crossed: 3. With a new colour, cross out every third number after it. Some are crossed already; cross them again in the new colour."
+      },
+      {
+       "t": "Circle 5 and cross out its multiples. Circle 7 and cross out its multiples."
+      },
+      {
+       "t": "Now stop and circle every number still not crossed. You need not go on with 11, because 11 × 11 is 121, which is past 100: any number under 100 that splits has already been caught by 2, 3, 5 or 7."
+      },
+      {
+       "t": "Count your circled numbers. Then hunt for twins: pairs of primes that are just 2 apart, like 11 and 13."
+      }
+     ],
+     "record": [
+      {
+       "k": "primes",
+       "label": "Primes I found up to 100",
+       "unit": "primes"
+      },
+      {
+       "k": "twins",
+       "label": "Pairs of twin primes I found up to 100",
+       "unit": "pairs"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Primes get rarer as numbers get bigger. Do they stop altogether somewhere?",
+     "options": [
+      "Yes, there is a last prime",
+      "No, they go on for ever",
+      "Nobody knows"
+     ],
+     "answer": 1,
+     "why": "They go on for ever, and we do not just believe it: it was proved more than 2,000 years ago, in a few lines that you will follow in the maths block. This is rare and wonderful. Nobody can check every number, yet we know for certain."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       12,
+       7
+      ],
+      "brushes": [
+       [
+        "Makes a rectangle",
+        "cdf"
+       ],
+       [
+        "One row only",
+        "cdgoal"
+       ]
+      ]
+     },
+     "do": "Pick a number, say 12. With the first brush, try to paint exactly that many squares as a full rectangle with more than one row. Do the same for 15, 16 and 18. Then try 7, 11 and 13. When only a single row works, paint that row with the second brush.",
+     "see": "12 makes rectangles of 2 by 6 and 3 by 4. 16 even makes a square. But 7, 11 and 13 can only be one long row: they are primes. A prime is a number with exactly two dividers, 1 and itself.",
+     "wish": "The sieve in motion. A grid of the numbers 1 to 100 with a button for each of 2, 3, 5 and 7. Pressing a button colours every multiple of that number in turn, hop by hop, so the child sees the stripes and diagonals form. At the end the untouched numbers glow as the primes, with a count, and twin primes are joined by a small arc."
+    },
+    {
+     "type": "know",
+     "title": "The building blocks of every number",
+     "text": "A prime is a whole number bigger than 1 that only 1 and itself divide. The first few are 2, 3, 5, 7, 11, 13. You found {primes} of them up to 100; there are 25. Two is the only even prime, since every other even number can be split into twos.\n\nEvery whole number bigger than 1 is either a prime or can be made by multiplying primes together. 60 is 2 × 2 × 3 × 5. And here is the deep part: there is only ONE such recipe for each number. However you start splitting 60, you end with two 2s, a 3 and a 5. Primes are to numbers what letters are to words, except that each number can be spelt only one way.\n\nThat is why 1 is not counted as a prime. If it were, 60 could be spelt 2 × 2 × 3 × 5, or 1 × 2 × 2 × 3 × 5, or with as many 1s as you please, and the 'only one recipe' rule would break. Mathematicians agreed to leave 1 out so that the rule stays clean.\n\nPrimes guard secrets. Multiplying two huge primes is quick for a computer. Finding the two primes again when you are given only the answer is so slow that it could take longer than a lifetime. When a phone sends a payment or a private message, locks built on this difference keep it safe."
+    },
+    {
+     "type": "math",
+     "title": "A proof: the primes never end",
+     "text": "This argument is in Euclid's book the Elements, written in Alexandria around 300 BCE. It does not hunt for primes. It shows that any list of primes you could ever write must be missing at least one.",
+     "worked": [
+      {
+       "t": "Suppose someone says: 'the only primes are 2, 3 and 5.' Multiply them all and add 1:",
+       "eq": "2 × 3 × 5 + 1 = 31"
+      },
+      {
+       "t": "Divide 31 by 2, by 3 or by 5. Each time 1 is left over, because 30 divides exactly and 31 is one more."
+      },
+      {
+       "t": "So none of the listed primes divides 31. But every number is a prime or is built from primes. So there is a prime that was not on the list. (Here it is 31 itself.)"
+      },
+      {
+       "t": "Give them 31 as well and play again. The same trick works on ANY list, however long:",
+       "eq": "2 × 3 × 5 × 7 + 1 = 211"
+      },
+      {
+       "t": "Careful: the new number is not always a prime itself. It only has to be built from primes missing from the list:",
+       "eq": "2 × 3 × 5 × 7 × 11 × 13 + 1 = 30,031 = 59 × 509"
+      },
+      {
+       "t": "No list of primes can ever be complete. So the primes never end."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Is 91 a prime?",
+       "a": "No. 91 = 7 × 13. It looks like a prime and fools many people.",
+       "hint": "Try dividing by 2, 3, 5 and 7 in turn."
+      },
+      {
+       "q": "Break 84 down into primes.",
+       "a": "84 = 2 × 2 × 3 × 7.",
+       "hint": "Halve it, halve it again, then see what is left."
+      },
+      {
+       "q": "To check whether 97 is a prime, which numbers do you need to try dividing by, and why no more?",
+       "a": "Only 2, 3, 5 and 7. The next prime is 11, and 11 × 11 = 121 is past 97, so if 97 split into two numbers, one of them would have to be smaller than 11.",
+       "hint": "Remember why you stopped the sieve after 7."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sophie Germain",
+     "when": "1776 to 1831",
+     "where": "Paris, France",
+     "text": "Sophie Germain taught herself mathematics from the books in her father's library while a revolution went on in the streets outside. The new college of science in Paris did not admit women, so she got hold of the lecture notes and sent in her work under a man's name, Monsieur LeBlanc. The teacher, Joseph-Louis Lagrange, was so struck by the work that he asked to meet the student, and found out who she was. She later wrote, again as LeBlanc, to Carl Friedrich Gauss, the leading mathematician of the age. She made real progress on a famous hard problem about whole numbers by using a special kind of prime. A prime is now called a Sophie Germain prime if doubling it and adding 1 gives another prime: 2, 3, 5, 11, 23, 29. Nobody knows whether these go on for ever.",
+     "credit": "She was never given a post or a degree. Gauss urged his university to award her an honorary degree; she died before it could be given."
+    },
+    {
+     "type": "history",
+     "title": "From a librarian's sieve to three people in Kanpur",
+     "when": "about 240 BCE to 2002 CE",
+     "text": "The sieve you made is named after Eratosthenes, who was born in Cyrene (in today's Libya) around 276 BCE and became head of the great library at Alexandria in Egypt. His own writing on it is lost; we know of it from Nicomachus, who described it about three hundred years later.\n\nIndia's part in the story of primes is mostly modern, as far as surviving texts show. In 1919 Srinivasa Ramanujan, whom you will meet in session 11, gave a short new proof that between any number bigger than 1 and its double there is always at least one prime.\n\nIn 2002, at the Indian Institute of Technology in Kanpur, Manindra Agrawal and two young researchers who had just finished their first degrees, Neeraj Kayal and Nitin Saxena, solved a problem that had been open for a very long time. They found a method that can decide whether any number is prime, with certainty, in a reasonable number of steps, however large the number. Their paper was titled 'PRIMES is in P', and it is known everywhere as the AKS test after their names."
+    },
+    {
+     "type": "open",
+     "q": "Do twin primes go on for ever?",
+     "views": [
+      {
+       "who": "What is known",
+       "view": "You found {twins} twin pairs up to 100 (there are 8). Twin pairs keep turning up as far as computers have searched, but no one has proved that they never stop. This is the twin prime conjecture."
+      },
+      {
+       "who": "Yitang Zhang (2013)",
+       "view": "Zhang was a little-known lecturer who had once struggled to find any work in mathematics. He proved that there are endlessly many pairs of primes that differ by no more than 70 million. It was the first proof that prime gaps stay under some fixed size for ever."
+      },
+      {
+       "who": "James Maynard, Terence Tao and the Polymath project (2013 to 2014)",
+       "view": "Working partly alone and partly as a large open group on the internet, they brought 70 million down to 246. To prove the twin prime conjecture, 246 must come down to 2, and most experts think that needs a new idea."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your sieve grid into your book. List the {primes} primes you found and circle the twin pairs. Then write Euclid's proof in your own words, using the list 2, 3, 5 as your example.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "patterns",
+   "n": 7,
+   "title": "Short and long: the pattern poets found before Fibonacci",
+   "question": "How many rhythms can you make from short and long beats, and why does the answer keep turning up in flowers?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Say 'ta' for a short beat and 'taa' for a long beat that lasts twice as long. Three beats of time can be filled as ta-ta-ta, or ta-taa, or taa-ta: three ways. Poets in India, working out the rhythms of Sanskrit and Prakrit verse, asked how many ways there are for 4 beats, 5 beats, 6 beats. The numbers they found are now famous all over the world under another person's name.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 56,
+      "items": [
+       [
+        "fill",
+        "M30 10h7v7h-7ZM39 10h7v7h-7ZM48 10h7v7h-7ZM30 24h7v7h-7ZM48 38h7v7h-7Z"
+       ],
+       [
+        "fold",
+        "M39 24h16v7h-16ZM30 38h16v7h-16Z"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        16,
+        "1."
+       ],
+       [
+        6,
+        30,
+        "2."
+       ],
+       [
+        6,
+        44,
+        "3."
+       ],
+       [
+        70,
+        16,
+        "ta ta ta"
+       ],
+       [
+        70,
+        30,
+        "ta taa"
+       ],
+       [
+        70,
+        44,
+        "taa ta"
+       ]
+      ],
+      "caption": "Three rows of bricks, each row three beats long. Row one is three short bricks. Row two is a short brick then a long brick. Row three is a long brick then a short brick."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Clap every rhythm",
+     "need": "A paper strip to cut or tear into bricks (about 12 short bricks, and 8 long bricks exactly twice as long), paper and a pencil. Your hands for clapping.",
+     "steps": [
+      {
+       "t": "A short brick is 1 beat: one quick clap. A long brick is 2 beats: clap and then open your hands wide for the second beat."
+      },
+      {
+       "t": "Find every way to fill 1 beat (easy), then 2 beats, then 3 beats. Lay each way as a row of bricks and clap it. Order matters: short-long and long-short are different rhythms."
+      },
+      {
+       "t": "Now 4 beats. Work in an orderly way so you miss none: first the rhythms that END in a short brick, then the ones that END in a long brick. Write each as S and L."
+      },
+      {
+       "t": "Do the same for 5 beats. Count them."
+      },
+      {
+       "t": "Write your counts in a row: the number of ways for 1 beat, 2, 3, 4 and 5 beats. Look at the row. Can you see how each number is made from the ones before it?"
+      },
+      {
+       "t": "Use your rule to guess the count for 6 beats before you check with bricks."
+      }
+     ],
+     "record": [
+      {
+       "k": "ways4",
+       "label": "Rhythms that fill 4 beats",
+       "unit": "ways"
+      },
+      {
+       "k": "ways5",
+       "label": "Rhythms that fill 5 beats",
+       "unit": "ways"
+      },
+      {
+       "k": "guess6",
+       "label": "My guess for 6 beats",
+       "unit": "ways"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The counts for 1, 2, 3, 4 and 5 beats are 1, 2, 3, 5, 8. How many rhythms fill 6 beats?",
+     "options": [
+      "10",
+      "12",
+      "13"
+     ],
+     "answer": 2,
+     "why": "13. Each count is the sum of the two before it: 5 + 8 = 13. Many people guess 12 because the numbers seem to be growing by a bit more each time; the real rule is neater. The Know block shows why it must be the two before."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       6,
+       3
+      ],
+      "what": "Syllables in the line"
+     },
+     "do": "This tree answers a different question from your bricks. Here a line of verse has a fixed number of SYLLABLES, and each syllable can be short or long. Slide from 1 syllable up to 6 and read the number of endings.",
+     "see": "The count doubles each time: 2, 4, 8, 16, 32, 64. Pingala, the earliest writer on Sanskrit verse rhythm whose work we have, listed patterns like these in order. Fix the number of syllables and you get doubling. Fix the number of BEATS, as you did with bricks, and you get 1, 2, 3, 5, 8, 13. Two questions that sound alike give two quite different patterns."
+    },
+    {
+     "type": "know",
+     "title": "Why you add the two before",
+     "text": "Look at your rhythms for 5 beats. Every one of them ends either in a short brick or in a long brick.\n\nTake the ones that end in a short brick and remove that last brick. What is left fills 4 beats, and every 4-beat rhythm shows up exactly once. So there are as many of these as there are 4-beat rhythms: {ways4}.\n\nTake the ones that end in a long brick and remove it. What is left fills 3 beats. So there are as many of these as 3-beat rhythms: 3.\n\nTogether: 5 + 3 = 8 rhythms for 5 beats. The same reasoning works for any number of beats, so each count is always the sum of the two before it: 1, 2, 3, 5, 8, 13, 21, 34 and on for ever. Notice what just happened. You did not only spot a pattern; you found the reason for it, so you know it can never fail.\n\nThese numbers turn up in living things. Count the spirals on a pine cone, a pineapple or the seed head of a sunflower, going one way and then the other: you will very often find two neighbours from this list, such as 8 and 13. Often, not always. Botanists think it comes from the way each new seed or scale forms in the biggest gap left by the ones before.",
+     "unit": "sci.patterns-symmetry.fractals-and-spirals"
+    },
+    {
+     "type": "math",
+     "title": "Sequences: numbers that follow a rule",
+     "text": "A sequence is a row of numbers made by a rule. To find the rule, look at how you get from each number to the next: is something added, multiplied, or built from earlier numbers?",
+     "worked": [
+      {
+       "t": "Add the same amount each time (the 3 times table):",
+       "eq": "3, 6, 9, 12, 15"
+      },
+      {
+       "t": "Multiply by the same amount each time (your syllable tree):",
+       "eq": "2, 4, 8, 16, 32"
+      },
+      {
+       "t": "Add one more each time. These are the triangle numbers, the dots in a growing triangle:",
+       "eq": "1, 3, 6, 10, 15"
+      },
+      {
+       "t": "Add the next odd number each time, and you get the square numbers:",
+       "eq": "1, 4, 9, 16, 25"
+      },
+      {
+       "t": "Add the two before. These are the rhythm counts:",
+       "eq": "1, 2, 3, 5, 8, 13, 21"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {ways4} rhythms for 4 beats and {ways5} for 5 beats. How many for 7 beats?",
+       "a": "21. For 6 beats it is 5 + 8 = 13, and for 7 beats it is 8 + 13 = 21.",
+       "hint": "Find 6 beats first."
+      },
+      {
+       "q": "What is the tenth triangle number?",
+       "a": "55. It is 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10.",
+       "hint": "Pair the numbers from the two ends: 1 + 10, 2 + 9, and so on. Each pair makes 11."
+      },
+      {
+       "q": "What comes next: 1, 4, 9, 16, 25, ...? And what is being added each time?",
+       "a": "36. The amounts added are 3, 5, 7, 9, 11: the odd numbers. You will see why in session 11.",
+       "hint": "Write down the gaps between neighbours."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Pingala, Virahanka, Gopala and Acharya Hemachandra",
+     "when": "Pingala perhaps around 200 BCE (the date is uncertain); Virahanka between about 600 and 800 CE; Gopala before 1135; Hemachandra about 1150",
+     "where": "India; Hemachandra lived in Gujarat",
+     "text": "Pingala wrote the earliest work we have on the rhythms of Sanskrit verse, and listed patterns of short and long syllables in an orderly way. Centuries later Virahanka gave the rule you found today: the number of rhythms for a given number of beats is the sum of the two counts before it. Gopala wrote it out clearly with examples, and the Jain scholar Hemachandra stated it again around 1150. Their question came from poetry and music, not from counting things for trade.",
+     "credit": "In 1202 Leonardo of Pisa, known as Fibonacci, used the same numbers in a puzzle about rabbits, in the book in which he taught Indian numerals to Europe. In the 1800s the sequence was named 'Fibonacci numbers' after him. The Indian work was brought to wide notice by the historian Parmanand Singh in 1985. Some mathematicians now say Virahanka numbers or Hemachandra numbers."
+    },
+    {
+     "type": "history",
+     "title": "Rules that grow patterns: kolam and drum",
+     "when": "old traditions that are alive today",
+     "text": "At daybreak across Tamil Nadu, and under other names in Andhra Pradesh, Karnataka and Kerala, many women draw a kolam at the doorstep with rice flour: a grid of dots and a line that loops round them. A kolam artist carries rules in her head for growing a small design into a larger one of the same family, and these rules have been studied as a kind of pattern language. In Chennai in the 1970s, Rani Siromoney, Kamala Krithivasan and Gift Siromoney used kolams to build new ideas in computer science about how pictures can be described by rules. Other researchers have built whole families of kolams on the rhythm numbers 1, 2, 3, 5, 8.\n\nDrummers use the same thinking as the verse scholars. A mridangam or tabla player who must fill a cycle of beats with short and long strokes is choosing among exactly the rhythms you laid out with bricks. If you play or learn music, ask your teacher to show you different ways to fill eight beats."
+    },
+    {
+     "type": "open",
+     "q": "A simple rule that nobody can tame: does this sequence always fall to 1?",
+     "views": [
+      {
+       "who": "The puzzle (Lothar Collatz, 1937)",
+       "view": "Pick any counting number. If it is even, halve it. If it is odd, multiply by 3 and add 1. Repeat. Starting from 6 you get 6, 3, 10, 5, 16, 8, 4, 2, 1. Collatz guessed that every starting number reaches 1 in the end. Try 7 and see how long it takes."
+      },
+      {
+       "who": "Computer searches",
+       "view": "Every starting number tested so far, far past a billion billion, does reach 1. That is strong evidence, but it is not a proof: the next number might behave differently."
+      },
+      {
+       "who": "Terence Tao (2019)",
+       "view": "He proved that almost all starting numbers come down to very small values. 'Almost all' still leaves room for rare exceptions, so the puzzle stays open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw all {ways5} rhythms for 5 beats as rows of short and long bricks, sorted into 'ends short' and 'ends long'. Write the row 1, 2, 3, 5, 8, 13 and explain in your own words why each number is the sum of the two before it. Then invent a sequence with your own rule and write its first eight numbers.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "infinity",
+   "n": 8,
+   "title": "The biggest number, and the hotel with endless rooms",
+   "question": "What is the biggest number, and can one endless thing be bigger than another?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Name the biggest number you know. Now add one. Whatever anyone says, a lakh, a crore, a crore crores, the next person can add one. So there is no biggest number: counting has no end. In session 4 you halved a roti again and again and never ran out of roti. In session 6 the primes never ran out. Today you look straight at 'never ends' and ask a question that sounds silly and is not: can one endless collection be bigger than another?",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 56,
+      "items": [
+       [
+        "thin",
+        "M14 26h16v18h-16ZM32 26h16v18h-16ZM50 26h16v18h-16ZM68 26h16v18h-16ZM86 26h16v18h-16ZM104 26h16v18h-16Z"
+       ],
+       [
+        "fill",
+        "M18 35A4 4 0 1 0 26 35A4 4 0 1 0 18 35ZM36 35A4 4 0 1 0 44 35A4 4 0 1 0 36 35ZM54 35A4 4 0 1 0 62 35A4 4 0 1 0 54 35ZM72 35A4 4 0 1 0 80 35A4 4 0 1 0 72 35ZM90 35A4 4 0 1 0 98 35A4 4 0 1 0 90 35ZM108 35A4 4 0 1 0 116 35A4 4 0 1 0 108 35Z"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        22,
+        "1"
+       ],
+       [
+        37,
+        22,
+        "2"
+       ],
+       [
+        55,
+        22,
+        "3"
+       ],
+       [
+        73,
+        22,
+        "4"
+       ],
+       [
+        91,
+        22,
+        "5"
+       ],
+       [
+        109,
+        22,
+        "6"
+       ],
+       [
+        100,
+        54,
+        "and on..."
+       ]
+      ],
+      "caption": "A row of hotel rooms numbered 1 to 6, each with one guest, and the words 'and on' to show that the row never ends."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The endless hotel on your floor",
+     "need": "Ten cups, katoris or chalk squares in a row, ten seeds or small toys as guests, a few more for new guests, slips of paper numbered 1 to 10, paper and a pencil.",
+     "steps": [
+      {
+       "t": "Line up the cups and number them 1 to 10. They are the first ten rooms of a hotel whose rooms go on for ever: 11, 12, 13, without end. Put one guest in every room. The hotel is full."
+      },
+      {
+       "t": "A tired traveller arrives. In a full hotel with a last room, she would be turned away. Here, ask every guest to move one room up: room 1 to room 2, room 2 to room 3, and so on. Do it with your cups (the guest from room 10 goes off to room 11, which you have to imagine). Which room is now free?"
+      },
+      {
+       "t": "Put everyone back. Now a bus arrives with endlessly many new guests, with tickets numbered 1, 2, 3 and on for ever. Ask every guest to move to the room with DOUBLE her number: room 1 to room 2, room 2 to room 4, room 3 to room 6."
+      },
+      {
+       "t": "Move the guests in rooms 1 to 5 to their new rooms (the others go off beyond your cups). Count the empty rooms among your ten. Which rooms are they?"
+      },
+      {
+       "t": "On paper, write 1 to 10 in a row. Under each number write its double. Is any number in the top row left without a partner? Is any even number, however big, left without a partner in the top row?"
+      },
+      {
+       "t": "Write the biggest number name you know, and the number that comes after it."
+      }
+     ],
+     "record": [
+      {
+       "k": "freed",
+       "label": "Empty rooms among my first ten after the doubling move",
+       "unit": "rooms"
+      },
+      {
+       "k": "big",
+       "label": "The biggest number name I know",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which are there more of: all the counting numbers (1, 2, 3, 4...) or just the even numbers (2, 4, 6, 8...)?",
+     "options": [
+      "Counting numbers: twice as many",
+      "Exactly as many of each",
+      "Endless things cannot be compared"
+     ],
+     "answer": 1,
+     "why": "Exactly as many. Remember from session 1 that counting is matching one to one. You matched every counting number with its double, and nobody on either side was left over. When two collections can be matched like that, they have the same size, even if one of them seems to be only half of the other. For endless collections, a part can be as big as the whole. Galileo noticed this in 1638 and found it so strange that he decided 'bigger' and 'smaller' make no sense for the endless. Later mathematicians chose to trust the matching."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 124,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M14 26h16v18h-16ZM32 26h16v18h-16ZM50 26h16v18h-16ZM68 26h16v18h-16ZM86 26h16v18h-16ZM104 26h16v18h-16Z"
+       ],
+       [
+        "fill",
+        "M18 35A4 4 0 1 0 26 35A4 4 0 1 0 18 35Z"
+       ],
+       [
+        "fill",
+        "M36 35A4 4 0 1 0 44 35A4 4 0 1 0 36 35Z"
+       ],
+       [
+        "fill",
+        "M54 35A4 4 0 1 0 62 35A4 4 0 1 0 54 35Z"
+       ],
+       [
+        "fill",
+        "M72 35A4 4 0 1 0 80 35A4 4 0 1 0 72 35Z"
+       ],
+       [
+        "fill",
+        "M90 35A4 4 0 1 0 98 35A4 4 0 1 0 90 35Z"
+       ],
+       [
+        "red",
+        "M2 35A4 4 0 1 0 10 35A4 4 0 1 0 2 35Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M22 35H40",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M40 35H58",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M58 35H76",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M76 35H94",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M94 35H112",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 6,
+        "path": "M6 35H22",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        19,
+        22,
+        "1"
+       ],
+       [
+        37,
+        22,
+        "2"
+       ],
+       [
+        55,
+        22,
+        "3"
+       ],
+       [
+        73,
+        22,
+        "4"
+       ],
+       [
+        91,
+        22,
+        "5"
+       ],
+       [
+        109,
+        22,
+        "6"
+       ],
+       [
+        40,
+        56,
+        "everyone moves up one room"
+       ]
+      ],
+      "caption": "A full hotel with rooms numbered 1 to 6 and beyond. Every guest moves one room to the right at the same moment, and a new guest, in red, walks into room 1."
+     },
+     "do": "Watch every guest step one room to the right at the same time while the new guest takes room 1. Then picture the doubling move: where does the guest in room 50 go? Who ends up in room 50?",
+     "see": "In an endless hotel, 'full' does not mean 'no room'. There is always a next room for each guest to move to, because the row has no last room. Endless plus one is still endless, and endless plus endless is still endless. David Hilbert told this story in a lecture in 1924 to show how differently the endless behaves.",
+     "wish": "Hilbert's hotel with buttons. A long row of numbered rooms scrolling off to the right, each with a guest. Button one: 'One new guest' (everyone shifts up one, room 1 is free). Button two: 'An endless bus' (everyone moves to double her room number, all odd rooms empty and fill with bus passengers). The words say where the guest from a chosen room went."
+    },
+    {
+     "type": "know",
+     "title": "Very big is not the same as endless",
+     "text": "India has long had names for huge numbers. A lakh is 1 followed by 5 zeros and a crore has 7. Old Indian texts went much further, naming one power of ten after another: an old Buddhist story has the young Siddhartha reciting number names up to one with 53 zeros. Thinking about enormous numbers was a pleasure in itself.\n\nA famous modern name came from a child. Around 1920, the American mathematician Edward Kasner asked his nine-year-old nephew Milton Sirotta what to call 1 followed by a hundred zeros. Milton said 'googol'. A googol is far more than the number of atoms scientists estimate are in all the stars and galaxies we can see.\n\nYet a googol is no nearer to the end of the numbers than 1 is, because there is no end. Infinity is not a very big number sitting at the far end of the number line. It is not on the line at all. It is a way of saying that something goes on without stopping.\n\nTo compare endless collections, mathematicians use the oldest idea of all, the one from session 1: matching one to one. If every member of one collection can be paired with exactly one member of the other, with nobody left out, the two are the same size.",
+     "unit": "sci.nothing-and-forever.infinity"
+    },
+    {
+     "type": "math",
+     "title": "Cantor's proof: some infinities are bigger",
+     "text": "The counting numbers, the even numbers and even all the fractions can be matched with each other, so they are the same size of endless. Georg Cantor asked whether everything endless is that size. His answer, in 1891, is one of the most surprising proofs ever found. It is about endless decimals, like 0.3333... or 0.1415926..., where the digits never stop.",
+     "worked": [
+      {
+       "t": "Suppose someone claims to have a complete numbered list of ALL endless decimals between 0 and 1: a first, a second, a third, and so on for ever.",
+       "eq": "1st: 0.5000...   2nd: 0.3333...   3rd: 0.1415..."
+      },
+      {
+       "t": "Build a new decimal. Make its 1st digit different from the 1st digit of the 1st number. Make its 2nd digit different from the 2nd digit of the 2nd number. Go on like this for ever.",
+       "eq": "new number: 0.642..."
+      },
+      {
+       "t": "Is the new number on the list? It is not the 1st number: they differ at the 1st digit. It is not the 2nd: they differ at the 2nd digit. It is not the 1000th: they differ at the 1000th digit."
+      },
+      {
+       "t": "So the new number is nowhere on the list. The list was not complete after all, and the same trick defeats every list anyone could offer."
+      },
+      {
+       "t": "So the endless decimals cannot be matched one to one with the counting numbers. There are MORE of them: a bigger infinity."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Match the counting numbers with the multiples of 10 (10, 20, 30...). Which multiple of 10 is the partner of 7? Which counting number is the partner of 250?",
+       "a": "7 pairs with 70, and 25 pairs with 250. Each number pairs with ten times itself, and nobody is left over, so the two collections are the same size.",
+       "hint": "Multiply by 10 one way, divide by 10 the other way."
+      },
+      {
+       "q": "After the doubling move you had {freed} empty rooms among the first ten. Among the first hundred rooms, how many would be empty?",
+       "a": "50: all the odd-numbered rooms from 1 to 99.",
+       "hint": "Only even rooms are filled by the doubling."
+      },
+      {
+       "q": "In Cantor's proof, why does the new number differ from the 5th number on the list?",
+       "a": "Because its 5th digit was chosen to be different from the 5th digit of the 5th number.",
+       "hint": "Each number on the list gets one digit set against it."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Georg Cantor",
+     "when": "1845 to 1918",
+     "where": "born in St Petersburg, Russia; worked in Halle, Germany",
+     "text": "Cantor was the first to show, in 1874, that the endless comes in more than one size, and in 1891 he gave the short proof you have just followed. He went on to build a whole arithmetic of infinite sizes. Some leading mathematicians of his time rejected this work; Leopold Kronecker, whom you met in session 5, opposed it strongly. Cantor suffered long spells of illness of the mind and spent periods in hospital. Others came to see what he had done. In 1926 David Hilbert wrote that nobody shall drive us out of the paradise that Cantor created.",
+     "credit": "Cantor tested his ideas in years of letters with Richard Dedekind, whose replies sharpened them. And Galileo, in 1638, and Bernard Bolzano, in a book printed in 1851, had each written about the puzzle that a part of an endless collection can be matched with the whole."
+    },
+    {
+     "type": "history",
+     "title": "Jain thinkers and the kinds of the endless",
+     "when": "texts from roughly the first centuries BCE and CE (the dates are uncertain)",
+     "text": "Many centuries before Cantor, Jain thinkers in India were sorting numbers into three great classes: those that can be counted, those too vast to count, and the endless. Their picture of the universe involved enormous spans of time and space, and they took care to say which were merely huge and which had no end.\n\nThey also said the endless is not all of one kind. Jain texts list several: endless in one direction, endless in two directions, endless in area, endless everywhere, and endless for ever.\n\nHistorians disagree on how close this is to Cantor's idea. Some see a real early step toward different sizes of infinity. Others say the Jain kinds are about different shapes of endlessness (a line, a plane, all of time) and not about matching one collection against another. Either way, these thinkers did what most of the world's scholars would not do for many centuries: they treated the endless as something to be reasoned about with care.\n\nBhaskara II, in 1150, wrote something in the same spirit about his 'quantity without end': add to it or take from it, and it does not change. That is exactly what your hotel showed."
+    },
+    {
+     "type": "open",
+     "q": "Is there a size of infinity in between the counting numbers and the endless decimals?",
+     "views": [
+      {
+       "who": "Georg Cantor",
+       "view": "He believed there is no size in between, and tried for years to prove it. This guess is called the continuum hypothesis."
+      },
+      {
+       "who": "Kurt Gödel (1940) and Paul Cohen (1963)",
+       "view": "Gödel showed that the usual starting rules of mathematics can never prove the guess false. Cohen showed that they can never prove it true either. With those rules alone, the question cannot be settled."
+      },
+      {
+       "who": "Hugh Woodin",
+       "view": "He holds that the question still has a right answer, and has worked for decades on finding new starting rules that would settle it."
+      },
+      {
+       "who": "Joel David Hamkins",
+       "view": "He argues that there are many equally good worlds of mathematics. In some the guess is true and in others it is false, and that is the full answer."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your hotel before and after the doubling move. Write the biggest number name you know ({big}) and the number after it. Then explain to someone at home, and write down, why there are exactly as many even numbers as counting numbers.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "n": 9,
+   "title": "Coins, dice and the maths of maybe",
+   "question": "If nobody can tell how a coin will land, how can maths say anything about it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Before a cricket match or a game of carrom, a coin is tossed to decide who goes first. Nobody can say how it will land, and that is exactly why everyone accepts it as fair. Yet toss a coin a thousand times and something very steady appears. Chance is wild in the small and tame in the large. Today you collect enough tosses and rolls to watch that happen, and you use the counting of session 1 and the fractions of session 4 to explain it.",
+     "pic": {
+      "k": "draw",
+      "w": 114,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M20 16h30v30h-30ZM64 16h30v30h-30Z"
+       ],
+       [
+        "fill",
+        "M24.6 23A2.4 2.4 0 1 0 29.4 23A2.4 2.4 0 1 0 24.6 23ZM40.6 39A2.4 2.4 0 1 0 45.4 39A2.4 2.4 0 1 0 40.6 39ZM32.6 31A2.4 2.4 0 1 0 37.4 31A2.4 2.4 0 1 0 32.6 31ZM68.6 23A2.4 2.4 0 1 0 73.4 23A2.4 2.4 0 1 0 68.6 23ZM84.6 23A2.4 2.4 0 1 0 89.4 23A2.4 2.4 0 1 0 84.6 23ZM68.6 39A2.4 2.4 0 1 0 73.4 39A2.4 2.4 0 1 0 68.6 39ZM84.6 39A2.4 2.4 0 1 0 89.4 39A2.4 2.4 0 1 0 84.6 39Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        56,
+        "3"
+       ],
+       [
+        74,
+        56,
+        "4"
+       ],
+       [
+        98,
+        34,
+        "= 7"
+       ]
+      ],
+      "caption": "Two dice. One shows three dots and the other shows four dots. Together they make seven."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fifty tosses and thirty-six rolls",
+     "need": "A coin, two dice (or two cups, each with six slips numbered 1 to 6: draw one slip from each cup and put it back every time), paper and a pencil.",
+     "steps": [
+      {
+       "t": "Before you toss: write your guess for how many heads you will get in 50 tosses, and for the longest run of the same side in a row."
+      },
+      {
+       "t": "Toss the coin 50 times. Catch it or let it land flat on the floor. Write H or T each time in one long row."
+      },
+      {
+       "t": "Count the heads with a tally, as in session 1. Find the longest run of the same side in a row."
+      },
+      {
+       "t": "Now the dice. Write the numbers 2 to 12 along the bottom of a page. Roll both dice, add them, and put a cross above that total. Each new cross for the same total goes above the last, so the crosses grow into towers."
+      },
+      {
+       "t": "Roll 36 times. Which tower is tallest? Which totals hardly came at all? Look at the shape of the whole picture."
+      },
+      {
+       "t": "Ask someone at home to do 50 tosses too, and add the two counts of heads. Is the combined share of heads nearer to a half than each count alone?"
+      }
+     ],
+     "record": [
+      {
+       "k": "heads",
+       "label": "Heads in my 50 tosses",
+       "unit": "heads"
+      },
+      {
+       "k": "run",
+       "label": "My longest run of the same side",
+       "unit": "in a row"
+      },
+      {
+       "k": "topsum",
+       "label": "The dice total that came most often",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Fathima has tossed a fair coin and got heads five times in a row. What is the chance of heads on her next toss?",
+     "options": [
+      "Less than half: tails is due",
+      "More than half: heads is on a streak",
+      "Still one half"
+     ],
+     "answer": 2,
+     "why": "Still one half. The coin has no memory of what went before. The feeling that tails is 'due' is so common that it has a name, the gambler's mistake. Runs of five are normal: in your own 50 tosses your longest run was {run}. Most people who make up a 'random' row of H and T from their heads put in far too few long runs."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "toss",
+      "sides": [
+       "Heads",
+       "Tails"
+      ],
+      "odds": [
+       1,
+       1
+      ],
+      "pick": "A fair coin. Toss once a few times, then toss 100 at a time and watch the two shares."
+     },
+     "do": "Toss once, five or six times, and read the shares. Then press 'Toss 100' again and again, perhaps ten times, reading the shares and the longest run after each press.",
+     "see": "After a handful of tosses the shares can be very lopsided. After a thousand they sit close to 50 and 50. Notice two things. The share settles, but the COUNT of heads need not come close to the count of tails: the gap between them often grows. And the longest run gets longer the more you toss. A run of 8 or 9 somewhere in a thousand tosses is ordinary."
+    },
+    {
+     "type": "know",
+     "title": "Chance as a number between 0 and 1",
+     "text": "Chance can be measured. A thing that cannot happen has a chance of 0. A thing that is certain has a chance of 1. Everything else is a fraction in between. A fair coin landing heads has a chance of one half.\n\nWhen all the outcomes are equally likely, the chance of something is a fraction: the number of outcomes you are hoping for, over the number of outcomes there are. One dice has six faces. Three of them are even numbers, so the chance of an even number is 3/6, one half.\n\nThe chance does not tell you what will happen next. It tells you what share to expect in a long run. In 50 tosses you got {heads} heads; 25 would be exactly half, and anything from about 18 to 32 is quite usual. In 5,000 tosses the share of heads would almost surely be within a whisker of one half. This steadying is called the law of large numbers.\n\nIt is why a doctor can say that a medicine helps most people without knowing whom it will help, why weather forecasts speak of a '70 per cent chance of rain', and why a single lucky or unlucky day proves nothing.",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "math",
+     "title": "Why 7 wins: counting all the ways",
+     "text": "To find a chance, count every way things can come out. Two dice can land in 6 × 6 = 36 ways, all equally likely, as long as you treat the dice as different (imagine one red, one blue). A total of 7 can be made in more ways than any other total, so its tower grows tallest.",
+     "worked": [
+      {
+       "t": "All the ways for two dice:",
+       "eq": "6 × 6 = 36"
+      },
+      {
+       "t": "Ways to make 7:",
+       "eq": "1+6, 2+5, 3+4, 4+3, 5+2, 6+1: six ways"
+      },
+      {
+       "t": "Chance of a total of 7:",
+       "eq": "6/36 = 1/6"
+      },
+      {
+       "t": "Ways to make 2: only 1+1. Chance of a total of 2:",
+       "eq": "1/36"
+      },
+      {
+       "t": "The number of ways for totals 2 to 12 rises and falls like a hill:",
+       "eq": "1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1"
+      },
+      {
+       "t": "Three coins can land in 2 × 2 × 2 = 8 ways. Exactly two heads: HHT, HTH, THH.",
+       "eq": "3/8"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tallest tower was {topsum}. Is that the total the counting predicts? If not, is something wrong?",
+       "a": "The counting predicts 7, but in only 36 rolls a neighbour such as 6 or 8 often wins. Nothing is wrong: 36 rolls is a small sample. Roll 360 times and 7 will almost surely lead.",
+       "hint": "Compare the ways to make 6, 7 and 8: five, six and five."
+      },
+      {
+       "q": "What is the chance of rolling a double six with two dice? And a total of 13?",
+       "a": "A double six: 1/36. A total of 13: 0, because the biggest possible total is 12.",
+       "hint": "How many of the 36 ways give 6 and 6?"
+      },
+      {
+       "q": "You toss two coins. Meenakshi says there are three outcomes (two heads, two tails, one of each), so each has a chance of 1/3. Is she right?",
+       "a": "No. There are four equally likely ways: HH, HT, TH, TT. 'One of each' can happen in two ways, so its chance is 2/4, a half. The other two are 1/4 each.",
+       "hint": "Give the coins names: a one-rupee coin and a two-rupee coin."
+      }
+     ],
+     "unit": "sci.order-chaos.chance"
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale David and C. R. Rao",
+     "when": "F. N. David 1909 to 1993; C. R. Rao 1920 to 2023",
+     "where": "England and California; Karnataka, Kolkata and the wider world",
+     "text": "Florence Nightingale David, a statistician in London and later in California, worked out tables that others relied on for decades, and in 1962 wrote Games, Gods and Gambling, tracing how people moved from throwing knuckle-bones to a real mathematics of chance.\n\nCalyampudi Radhakrishna Rao was born in Hadagali in Karnataka and trained at the Indian Statistical Institute in Kolkata. In 1945, aged 24, he published results that answer the question: however cleverly you use your data, how close to the truth can an estimate possibly get? His answers are used wherever numbers are drawn from data, in medicine, in farming and in physics. In 2023, at 102, he was awarded the International Prize in Statistics for that paper of 75 years before.",
+     "credit": "F. N. David began as an assistant to other statisticians and was made a professor only in 1962, after some thirty years of work. Late in life she spoke plainly about how women in her field had been held back."
+    },
+    {
+     "type": "history",
+     "title": "From dice in the Indus cities to a letter in 1654",
+     "when": "about 2500 BCE to 2023",
+     "text": "People have played with chance for a very long time. Cube-shaped dice have been dug up at cities of the Indus civilization such as Mohenjo-daro and Harappa. A hymn in the Rigveda gives the lament of a gambler who cannot stop playing, and the whole story of the Mahabharata turns on a game of dice.\n\nFor most of history people played these games without measuring chance in numbers. In Italy in the 1500s, Girolamo Cardano, a doctor and gambler (the same Cardano as in session 5), wrote a small book counting the ways dice can fall. In 1654 two French mathematicians, Blaise Pascal and Pierre de Fermat, exchanged letters on a gambler's puzzle: if a game is stopped early, how should the stake be shared fairly? Their answer, counting all the ways the game could have gone on, is usually taken as the start of the mathematics of chance.\n\nThe subject is still alive. In 2007 Persi Diaconis, Susan Holmes and Richard Montgomery worked out from the physics of a spinning coin that a tossed coin should land the same way up as it started slightly more than half the time. In 2023 František Bartoš and a large group of volunteers tested this with 350,757 real tosses. The coins landed same-side-up about 50.8 per cent of the time: a tiny lean, and one you can cancel by not letting anyone see which side starts on top."
+    },
+    {
+     "type": "open",
+     "q": "What is chance, really?",
+     "views": [
+      {
+       "who": "Richard von Mises (1919 and after)",
+       "view": "Chance is a share in a long run. To say a coin has a one-half chance of heads means only that in an endless row of tosses, half would be heads. A single event has no chance at all."
+      },
+      {
+       "who": "Bruno de Finetti (1930s)",
+       "view": "Chance is a measure of how strongly someone believes something, given what she knows. It is in the mind, not in the coin, and different people can fairly hold different chances for the same event."
+      },
+      {
+       "who": "Persi Diaconis",
+       "view": "A coin toss is ordinary physics. If you knew the push and the spin exactly, you could say how it lands. For coins, chance is a name for what we do not know."
+      },
+      {
+       "who": "Many physicists",
+       "view": "At the scale of atoms, experiments suggest that some events have no hidden cause that settles them in advance: chance may be built into the world. Albert Einstein did not accept this; Niels Bohr did. The argument about what the experiments mean goes on."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your row of 50 tosses and circle the longest run. Draw your towers of crosses for the dice totals, and beside it draw the hill the counting predicts (1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1). Write one sentence on how they are alike and one on how they differ.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "estimate",
+   "n": 10,
+   "title": "How many rotis in a lifetime? The art of the good guess",
+   "question": "How can I work out a number that nobody could ever count?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "How many rotis, idlis or plates of rice will you eat in your whole life? How many times will your heart beat? How many grains are in a sack of rice? Nobody can count these, and yet you can find each one well enough to be useful, with nothing but a little measuring and the multiplying of session 3. A careful rough answer is called an estimate. Scientists, shopkeepers, cooks and engineers make them all day.",
+     "pic": {
+      "k": "draw",
+      "w": 112,
+      "h": 76,
+      "items": [
+       [
+        "dark",
+        "M38 12H74M42 12V20Q28 28 28 44V62Q28 68 34 68H78Q84 68 84 62V44Q84 28 70 20V12"
+       ],
+       [
+        "fill",
+        "M33.6 62A2.4 2.4 0 1 0 38.4 62A2.4 2.4 0 1 0 33.6 62ZM41.6 62A2.4 2.4 0 1 0 46.4 62A2.4 2.4 0 1 0 41.6 62ZM49.6 62A2.4 2.4 0 1 0 54.4 62A2.4 2.4 0 1 0 49.6 62ZM57.6 62A2.4 2.4 0 1 0 62.4 62A2.4 2.4 0 1 0 57.6 62ZM65.6 62A2.4 2.4 0 1 0 70.4 62A2.4 2.4 0 1 0 65.6 62ZM37.6 55A2.4 2.4 0 1 0 42.4 55A2.4 2.4 0 1 0 37.6 55ZM45.6 55A2.4 2.4 0 1 0 50.4 55A2.4 2.4 0 1 0 45.6 55ZM53.6 55A2.4 2.4 0 1 0 58.4 55A2.4 2.4 0 1 0 53.6 55ZM61.6 55A2.4 2.4 0 1 0 66.4 55A2.4 2.4 0 1 0 61.6 55ZM69.6 55A2.4 2.4 0 1 0 74.4 55A2.4 2.4 0 1 0 69.6 55ZM33.6 48A2.4 2.4 0 1 0 38.4 48A2.4 2.4 0 1 0 33.6 48ZM41.6 48A2.4 2.4 0 1 0 46.4 48A2.4 2.4 0 1 0 41.6 48ZM49.6 48A2.4 2.4 0 1 0 54.4 48A2.4 2.4 0 1 0 49.6 48ZM57.6 48A2.4 2.4 0 1 0 62.4 48A2.4 2.4 0 1 0 57.6 48ZM65.6 48A2.4 2.4 0 1 0 70.4 48A2.4 2.4 0 1 0 65.6 48ZM37.6 41A2.4 2.4 0 1 0 42.4 41A2.4 2.4 0 1 0 37.6 41ZM45.6 41A2.4 2.4 0 1 0 50.4 41A2.4 2.4 0 1 0 45.6 41ZM53.6 41A2.4 2.4 0 1 0 58.4 41A2.4 2.4 0 1 0 53.6 41ZM61.6 41A2.4 2.4 0 1 0 66.4 41A2.4 2.4 0 1 0 61.6 41ZM69.6 41A2.4 2.4 0 1 0 74.4 41A2.4 2.4 0 1 0 69.6 41Z"
+       ]
+      ],
+      "text": [
+       [
+        88,
+        30,
+        "count a few,"
+       ],
+       [
+        88,
+        40,
+        "work out"
+       ],
+       [
+        88,
+        50,
+        "the rest"
+       ]
+      ],
+      "caption": "A jar partly filled with grains. The words say: count a few, work out the rest."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three numbers nobody can count",
+     "need": "A teaspoon, a little uncooked rice, a dark plate, a small cup or katori, a clock or phone that shows seconds, paper and a pencil.",
+     "steps": [
+      {
+       "t": "First, guess with no working at all: how many rotis (or idlis, dosas or plates of rice, whichever your family eats most) will a person eat in 80 years? Write your guess down and do not change it."
+      },
+      {
+       "t": "Now think it through. How many do you eat on an ordinary day? Write that down."
+      },
+      {
+       "t": "Rice: fill the teaspoon level with rice and tip it onto the dark plate. Push the grains into groups of ten and count them all. Write the number."
+      },
+      {
+       "t": "Count how many level teaspoons of rice fill your small cup. Now you can work out the grains in a cup without counting them."
+      },
+      {
+       "t": "Your heart: sit still for a minute. Press two fingers gently on the inside of your wrist, below the thumb, until you feel the beat. Count the beats for 15 seconds while a helper watches the clock."
+      },
+      {
+       "t": "Do the heart count twice more and see how much the three counts differ. Use the middle one."
+      }
+     ],
+     "record": [
+      {
+       "k": "rotis",
+       "label": "Rotis (or idlis, or plates of rice) I eat in a day",
+       "unit": "a day"
+      },
+      {
+       "k": "grains",
+       "label": "Rice grains in one level teaspoon",
+       "unit": "grains"
+      },
+      {
+       "k": "spoons",
+       "label": "Teaspoons that fill my cup",
+       "unit": "spoons"
+      },
+      {
+       "k": "pulse",
+       "label": "My heartbeats in 15 seconds",
+       "unit": "beats"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "About how many times does a child's heart beat in one whole day and night?",
+     "options": [
+      "About ten thousand",
+      "About one lakh",
+      "About one crore"
+     ],
+     "answer": 1,
+     "why": "About one lakh. At 70 to 90 beats a minute, an hour has more than 4,000 beats, and 24 hours comes to roughly 1,00,000 to 1,30,000. If you guessed ten thousand or a crore, you were out by ten times or a hundred times. That is normal before you work it out: our feeling for big numbers is weak, which is exactly why estimating step by step is worth learning."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "scoop",
+      "share": 0.3,
+      "sizes": [
+       5,
+       20,
+       50
+      ]
+     },
+     "do": "The bowl holds 100 grains and some of them are coloured. Take several scoops of 5, then several of 20, then several of 50. Each scoop lands on the line at the share of coloured grains it caught.",
+     "see": "Scoops of 5 land all over the line: a small sample can mislead you badly. Scoops of 50 cluster close to the true share. This is the law of large numbers from session 9 at work, and it is how a small, fairly chosen sample can tell you about a sack, a forest or a whole country. It also shows that every estimate comes with a spread, and a good estimator says how wide the spread is."
+    },
+    {
+     "type": "know",
+     "title": "How to make a good estimate",
+     "text": "First, break the big question into small ones you can answer. 'Rotis in a lifetime' becomes: how many in a day, how many days in a year, how many years.\n\nSecond, measure what you can and round what you cannot. Round numbers are easier to multiply, and for an estimate they lose almost nothing. Call a year 400 days or 350 days and you will still land in the right neighbourhood.\n\nThird, multiply the pieces, and then look hard at the answer. Does it make sense? Compare it with something you know.\n\nFourth, say how sure you are. 'Between 80,000 and 1,50,000' is a more honest answer than '1,16,800', because the neat number pretends to a certainty you do not have. A good estimate is one that is within about two or three times the truth; a great many useful questions need no more.\n\nEvery measurement is an estimate too. Your three heart counts were probably not the same, because your heart does not beat like a clock and nobody starts and stops counting perfectly. Scientists repeat measurements and report the spread for this reason. For some things, such as how many trees or ants live on Earth, sampling and estimating are the only way anyone will ever know.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "Multiply your way to a lifetime",
+     "text": "Here is the working with example numbers. Then you do it with your own: {rotis} a day, {grains} grains in a teaspoon, {spoons} teaspoons in a cup, and {pulse} beats in 15 seconds.",
+     "worked": [
+      {
+       "t": "Kavya eats 4 rotis a day. In a year:",
+       "eq": "4 × 365 = 1,460"
+      },
+      {
+       "t": "In 80 years:",
+       "eq": "1,460 × 80 = 1,16,800, a little over a lakh"
+      },
+      {
+       "t": "The quick way, with round numbers, gives nearly the same:",
+       "eq": "4 × 400 × 80 = 1,28,000"
+      },
+      {
+       "t": "Her heart beats 18 times in 15 seconds. In a minute:",
+       "eq": "18 × 4 = 72"
+      },
+      {
+       "t": "In a day (60 minutes in an hour, 24 hours in a day):",
+       "eq": "72 × 60 × 24 = 1,03,680"
+      },
+      {
+       "t": "In 80 years:",
+       "eq": "1,03,680 × 365 × 80 = about 300 crore"
+      },
+      {
+       "t": "Her teaspoon held 220 grains of rice and 30 teaspoons filled her cup:",
+       "eq": "220 × 30 = 6,600 grains in a cup"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Using your own count of {rotis} a day, about how many will you eat in 80 years? How far was the guess you wrote down at the start?",
+       "a": "Multiply {rotis} by 365 and then by 80 (or by 400 and by 80 for a quick answer). Then see whether your first guess was within ten times.",
+       "hint": "Do one year first."
+      },
+      {
+       "q": "Using your {pulse} beats in 15 seconds, how many times does your heart beat in a day?",
+       "a": "Multiply {pulse} by 4 for a minute, then by 60, then by 24. For 20 beats it comes to 1,15,200.",
+       "hint": "Four lots of 15 seconds make a minute."
+      },
+      {
+       "q": "With {grains} grains in a teaspoon and {spoons} teaspoons in a cup, how many grains fill your cup? If a kilo of your rice is about 6 cups, how many grains in a kilo?",
+       "a": "{grains} × {spoons} for a cup, and 6 times that for a kilo. Depending on the rice, a kilo usually comes to some tens of thousands of grains.",
+       "hint": "Round both numbers first to make the multiplying easy."
+      }
+     ],
+     "unit": "math.weight-capacity.weight"
+    },
+    {
+     "type": "people",
+     "who": "Prasanta Chandra Mahalanobis, and the survey workers of India",
+     "when": "1893 to 1972",
+     "where": "Kolkata, West Bengal",
+     "text": "How much rice or jute will a whole province grow this year? You cannot measure every field. Mahalanobis, who founded the Indian Statistical Institute in Kolkata in 1931, showed that you do not need to. His teams measured small plots chosen by chance, scattered across the land, and from them worked out the harvest of the whole, along with how far off the answer might be. He also made a habit of running a small trial survey first, to find the mistakes before the large one. After Independence, the National Sample Survey that grew from this work, begun in 1950, became a model that many other countries studied.",
+     "credit": "The estimates depended on thousands of field workers who walked from village to village to measure and ask, and on rooms full of people, many of them not named in any report, who did the sums by hand."
+    },
+    {
+     "type": "history",
+     "title": "The king who counted a tree by looking",
+     "when": "an old story, and 1975",
+     "text": "In the Mahabharata there is a story within the story, about King Nala. Nala, in disguise, is driving the chariot of King Rituparna when they pass a great vibhitaka tree. Rituparna glances at it and states how many leaves and fruits are on its branches. Nala does not believe him, stops the chariot, and counts them. The king was right. Rituparna explains that his skill belongs to the science of numbers and of dice, and he teaches it to Nala.\n\nIt is a story, not a record. But the historian of science Ian Hacking pointed out in 1975 that it links two things, estimating a whole from a part and understanding dice, which we now know truly belong together, as you saw with the scoops.\n\nIn Greece, around 250 BCE, Archimedes wrote a whole book to estimate how many grains of sand would fill the universe as he pictured it, inventing new number names to do it. And in the 1900s the physicist Enrico Fermi became so well known for quick estimates from almost no data that such puzzles are now called Fermi questions."
+    },
+    {
+     "type": "open",
+     "q": "How many kinds of living beings share the Earth with us?",
+     "views": [
+      {
+       "who": "What has been counted",
+       "view": "Scientists have named and described roughly two million species so far. Everyone agrees that this is only a part."
+      },
+      {
+       "who": "Camilo Mora and colleagues (2011)",
+       "view": "From the way the known groups of animals, plants and fungi are filling up, they estimated about 8.7 million species, not counting bacteria and their relatives."
+      },
+      {
+       "who": "Kenneth Locey and Jay Lennon (2016)",
+       "view": "They used patterns seen in samples of microbes from all over the world and estimated that, microbes included, there could be as many as a trillion species: one lakh crore."
+      },
+      {
+       "who": "Why they differ",
+       "view": "The two answers are more than a lakh times apart. They rest on different samples and different rules for scaling up, and researchers do not yet agree on which rules are right."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your three estimates as full working: rotis in 80 years, heartbeats in a day, grains of rice in a cup. Beside each, write a low and a high number that you would be surprised to find the truth outside. Then make up one Fermi question of your own about your street or village, and answer it.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "proof",
+   "n": 11,
+   "title": "How do we know for sure? A first real proof, and Ramanujan",
+   "question": "It worked every time I tried. Is that enough to be sure it will always work?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Add two odd numbers: 3 + 5, 7 + 9, 11 + 21. The answer is even every time. Try as many as you like. But there are endlessly many odd numbers, as session 8 showed, and you can never try them all. So how could anyone be SURE it always works? In science, more evidence makes an idea stronger. Mathematics asks for something else: a reason that covers every case at once. That reason is called a proof. You have already followed three: Euclid's on primes, the rhythm rule and Cantor's. Today you make your own.",
+     "pic": {
+      "k": "draw",
+      "w": 112,
+      "h": 60,
+      "items": [
+       [
+        "red",
+        "M34 10h12v12h-12Z"
+       ],
+       [
+        "fill",
+        "M48 10h12v12h-12ZM48 24h12v12h-12ZM34 24h12v12h-12Z"
+       ],
+       [
+        "fold",
+        "M62 10h12v12h-12ZM62 24h12v12h-12ZM62 38h12v12h-12ZM48 38h12v12h-12ZM34 38h12v12h-12Z"
+       ]
+      ],
+      "text": [
+       [
+        82,
+        22,
+        "1 + 3 + 5"
+       ],
+       [
+        82,
+        34,
+        "= 9"
+       ],
+       [
+        82,
+        46,
+        "= 3 × 3"
+       ]
+      ],
+      "caption": "A square of nine small squares built in layers: one square in the corner, then an L-shaped layer of three, then an L-shaped layer of five."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two leftovers make a pair",
+     "need": "About 40 seeds, buttons or small stones, paper and a pencil.",
+     "steps": [
+      {
+       "t": "Lay out 7 seeds in pairs, two by two. One seed is left without a partner. Do the same with 5 seeds. An odd number is one that leaves a single seed over when you pair it up; an even number pairs up fully."
+      },
+      {
+       "t": "Push the 7 and the 5 together. Look at the two leftover seeds. What can they do now? Is the total even?"
+      },
+      {
+       "t": "Try four more pairs of odd numbers of your own choosing. Write each sum. Count how many sums you have tried."
+      },
+      {
+       "t": "Now stop trying and THINK: would the same thing happen with two odd numbers too big to lay out, like 1,001 and 3,333? Say out loud exactly why. If your reason does not depend on which odd numbers you picked, you have a proof."
+      },
+      {
+       "t": "A second discovery. Put down 1 seed. Add 3 seeds round it in an L shape to make a 2 by 2 square. Add 5 seeds in a bigger L to make a 3 by 3 square. Go on with 7, then 9."
+      },
+      {
+       "t": "Write the totals after each layer. What kind of numbers are they? Why does each new L need exactly 2 more seeds than the last?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tries",
+       "label": "Pairs of odd numbers I tried",
+       "unit": "pairs"
+      },
+      {
+       "k": "sum5",
+       "label": "1 + 3 + 5 + 7 + 9, the first five odd numbers",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Take a number, multiply it by itself, add the number, then add 41. Starting from 0, this gives 41, 43, 47, 53, 61... and every answer is a prime for 0, 1, 2, 3, all the way up to 39. That is forty in a row. Will it always give a prime?",
+     "options": [
+      "Yes: forty in a row settles it",
+      "No",
+      "Nobody knows"
+     ],
+     "answer": 1,
+     "why": "No. Put in 40: 40 × 40 + 40 + 41 = 1,681, and 1,681 is 41 × 41. The pattern that held forty times breaks on the very next try. Leonhard Euler found this remarkable recipe in the 1700s. It is the best warning there is that 'it worked every time I tried' is evidence and not proof."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       6,
+       6
+      ],
+      "brushes": [
+       [
+        "Layers 1, 3, 5",
+        "cdf"
+       ],
+       [
+        "Layers 2, 4, 6",
+        "cdgoal"
+       ]
+      ]
+     },
+     "do": "Paint the top-left square with the first brush. Change brush and paint the L of 3 squares that wraps round it. Change back and paint the next L, of 5. Keep changing brushes for each new L until the grid is full. After each layer, add the two counts.",
+     "see": "After each layer the total is a square number: 1, 4, 9, 16, 25, 36. Each L is 2 longer than the one before because it must wrap round a square that has grown by one in each direction. So the odd numbers 1, 3, 5, 7... added in order ALWAYS build squares. The picture is the proof: it would look the same for a grid of any size."
+    },
+    {
+     "type": "know",
+     "title": "What a proof is",
+     "text": "A proof is a chain of steps, each one certain, that leads from things already known to a new truth, and that covers every possible case. Not most cases, and not every case tried so far: all of them.\n\nYour seeds gave you one. Any odd number is some pairs and one left over. Put two odd numbers together and you have pairs, more pairs and two leftovers, and the two leftovers make one more pair. Everything is paired, so the total is even. Nothing in that reasoning depends on WHICH odd numbers you chose, so it holds for all of them, including ones too large for anyone to write.\n\nThis is how mathematics differs from other ways of knowing. A science collects evidence, and a good scientist stays ready to change her mind when new evidence arrives. A proved result in mathematics, starting from agreed rules, stays proved. Euclid's proof about primes is as true today as it was 2,300 years ago.\n\nIndia's mathematicians valued reasons deeply. The Kerala scholar Jyeshthadeva, whom you met in session 4, called his book Yuktibhasha: 'an explanation of the reasons'. And a pattern without a proof still has a place: it is a guess worth working on, called a conjecture. The twin primes of session 6 are a conjecture. Every proof begins as one.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "math",
+     "title": "Two proofs written out",
+     "text": "A proof can be told with seeds, with a picture or in words and signs. Here are your two, written the way a mathematician might. Reading them slowly is the skill; speed does not matter.",
+     "worked": [
+      {
+       "t": "Claim 1: odd + odd is always even. An odd number is a lot of pairs and one over.",
+       "eq": "first number = pairs + 1;  second number = more pairs + 1"
+      },
+      {
+       "t": "Add them. The two 1s join into a new pair:",
+       "eq": "pairs + more pairs + 1 + 1 = pairs + more pairs + one more pair"
+      },
+      {
+       "t": "Everything is in pairs, so the total is even. Proved for every pair of odd numbers."
+      },
+      {
+       "t": "Claim 2: the first so-many odd numbers add up to that number times itself.",
+       "eq": "1 + 3 + 5 + 7 + 9 = 25 = 5 × 5"
+      },
+      {
+       "t": "Reason: to grow a square by one in each direction you add a row, a column and one corner seed. That is 2 more than the L before.",
+       "eq": "from 3 × 3 to 4 × 4: add 3 + 3 + 1 = 7"
+      },
+      {
+       "t": "So each new L is the next odd number, and after each L the seeds form a full square. Proved for every size."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Is even + odd always odd? Prove it with pairs.",
+       "a": "Yes. The even number is all pairs. The odd number is pairs and one over. Together: pairs, more pairs and one over, with nothing for the leftover to pair with. So the total is odd.",
+       "hint": "How many leftover seeds are there this time?"
+      },
+      {
+       "q": "Your sum of the first five odd numbers was {sum5}. Without adding, what is the sum of the first ten odd numbers? And the first hundred?",
+       "a": "10 × 10 = 100, and 100 × 100 = 10,000.",
+       "hint": "Each layer completes a square."
+      },
+      {
+       "q": "Lalremruati says: 'Every odd number bigger than 1 is a prime: 3, 5, 7.' How do you show she is wrong?",
+       "a": "Give one example that breaks the claim: 9 is odd and is 3 × 3. One counter-example is enough to sink a claim about 'every'. A million examples are not enough to prove one.",
+       "hint": "Carry on along her list."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Srinivasa Ramanujan, and the people who recognised him",
+     "when": "born 22 December 1887; died 26 April 1920",
+     "where": "Erode and Kumbakonam, Tamil Nadu; Chennai; Cambridge, England",
+     "text": "Ramanujan was born in Erode, at the home of his mother's family, and grew up in Kumbakonam, where his father was a clerk in a cloth shop and his mother, Komalatammal, sang at the temple. As a teenager he got hold of a book that listed thousands of results with almost no proofs, and he began finding results of his own, filling notebooks with them. He cared so little for other subjects that he failed his college examinations and lost his scholarship.\n\nIn 1912 he became a clerk in the accounts office of the Madras Port Trust. The office manager, S. Narayana Iyer, was a mathematician himself; he helped Ramanujan get the post, worked through mathematics with him in the evenings, and with the Trust's chairman, Sir Francis Spring, pressed others to take him seriously. V. Ramaswamy Aiyer, P. V. Seshu Aiyar and R. Ramachandra Rao had also helped him with introductions, encouragement and money.\n\nOn 16 January 1913 Ramanujan wrote to G. H. Hardy at Cambridge, enclosing pages of formulas. Two other Cambridge mathematicians he had written to did not take the matter up. Hardy and his colleague J. E. Littlewood studied the pages and saw that the writer was a mathematician of the highest rank. Hardy later said of some of the formulas that they must be true, because nobody would have the imagination to invent them.\n\nRamanujan sailed to England in 1914 and worked with Hardy for five years. Ramanujan had astonishing insight; Hardy insisted that insight be turned into proof; together they did work neither could have done alone. In 1918 Ramanujan was elected a Fellow of the Royal Society. But he fell badly ill in England, came home in 1919, and died the next year aged 32, still writing mathematics in his last months.",
+     "credit": "An honest telling includes this: a few of the claims in his first letters were wrong, which is why proof mattered. And the story is not of one man alone. Narayana Iyer and the others in Chennai recognised him before Cambridge did. His wife, Janaki Ammal, looked after him through his last year. Mathematicians, led by Bruce Berndt, spent decades proving the thousands of results in his notebooks, nearly all of which turned out to be right. His birthday, 22 December, is India's National Mathematics Day."
+    },
+    {
+     "type": "people",
+     "who": "Raman Parimala, Bhama Srinivasan, Sujatha Ramdorai and Neena Gupta",
+     "when": "from the 1950s to today",
+     "where": "Tamil Nadu, Chennai, Bengaluru and Kolkata, and universities around the world",
+     "text": "Proof is the daily work of mathematicians now living. Bhama Srinivasan, born in Chennai (then Madras) in 1935, studied there and went on to become a leading expert on the mathematics of symmetry, teaching for many years in Chicago. Raman Parimala, born in Tamil Nadu in 1948, went to school and college in Chennai; working in Mumbai, she proved results in algebra that surprised experts, and won India's Bhatnagar Prize in 1987. Sujatha Ramdorai, who works in number theory, was in 2006 the first Indian to win the ICTP Ramanujan Prize. Neena Gupta of the Indian Statistical Institute in Kolkata solved, while in her twenties, a problem that had been open for about 65 years, by finding a counter-example, the same weapon you used on 'every odd number is a prime'. She won the Ramanujan Prize for young mathematicians for 2021.",
+     "credit": "For much of the last century very few Indian women were given the chance to do research in mathematics, and those who did were often passed over. These four are among many; ask at home and at school whether anyone knows of a woman mathematician from your own state."
+    },
+    {
+     "type": "open",
+     "q": "If a proof is so long that only a computer can check it, is it a proof?",
+     "views": [
+      {
+       "who": "Kenneth Appel and Wolfgang Haken (1976)",
+       "view": "They proved that four colours are enough to colour any map so that no two neighbours match, but a computer had to check well over a thousand cases, far too many for a person. They held that a correct check is a correct check, whoever does it."
+      },
+      {
+       "who": "Critics at the time, such as the philosopher Thomas Tymoczko",
+       "view": "A proof should be something a human can follow and be convinced by. If no one can read it, we are trusting a machine, which is closer to an experiment than a proof."
+      },
+      {
+       "who": "Thomas Hales and, more recently, Kevin Buzzard",
+       "view": "Human proofs contain mistakes too, sometimes for years. Hales had a computer verify every step of his own huge proof about stacking spheres, finished in 2014. Buzzard argues that checking by computer should become normal, so that proofs can be trusted more, not less."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your seed proof that odd + odd is even, and write the reason underneath in your own words. Draw the square built from L-shaped layers and label each layer with its odd number. Then write down one pattern you have noticed in numbers but cannot yet prove: your own conjecture.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "museum",
+   "n": 12,
+   "title": "Open your own maths museum",
+   "question": "How can I show other people the best things I have found in numbers?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look back through your book. You have a tally and a counting board, stars drawn from times tables, paper rotis, a walk below zero, a sieve of primes, rhythms in bricks, an endless hotel, towers of dice rolls, a lifetime of heartbeats and two proofs. A museum is a place where people can touch ideas like these and be surprised by them. Today you build one on a table or along a wall, with you as the guide. You will also make two new exhibits: a set of cards that seem to read minds, and a number machine found by a schoolteacher.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M8 18h18v26h-18ZM30 18h18v26h-18ZM52 18h18v26h-18ZM74 18h18v26h-18ZM96 18h18v26h-18Z"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        34,
+        "16"
+       ],
+       [
+        37,
+        34,
+        "8"
+       ],
+       [
+        59,
+        34,
+        "4"
+       ],
+       [
+        81,
+        34,
+        "2"
+       ],
+       [
+        103,
+        34,
+        "1"
+       ],
+       [
+        30,
+        56,
+        "five magic cards"
+       ]
+      ],
+      "caption": "Five cards in a row, marked 16, 8, 4, 2 and 1."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build the museum and open the doors",
+     "need": "Your maths book and the things you made in earlier sessions, five pieces of card or stiff paper, pens, small slips of paper for labels, a table or a stretch of wall or floor, and some visitors: family, friends, neighbours.",
+     "steps": [
+      {
+       "t": "Make the magic cards. Card '1' lists every number from 1 to 31 that is odd. Card '2' lists 2, 3, 6, 7, 10, 11, 14, 15, 18, 19, 22, 23, 26, 27, 30, 31. Card '4' lists 4 to 7, 12 to 15, 20 to 23 and 28 to 31. Card '8' lists 8 to 15 and 24 to 31. Card '16' lists 16 to 31. Put each card's own number first."
+      },
+      {
+       "t": "Test the trick. A helper thinks of a number from 1 to 31 and points to every card that shows it. Add the first numbers of those cards: that is the number."
+      },
+      {
+       "t": "Make the 6174 machine: a sheet with the rule written large. 'Write any four-digit number whose digits are not all the same. Arrange the digits to make the biggest number you can and the smallest. Take the smaller from the bigger. Do the same to the answer, again and again.' Leave space for visitors to try."
+      },
+      {
+       "t": "Choose at least four more exhibits from earlier sessions. Good ones give the visitor something to DO: the multiplication circle, the sieve, the clapping bricks, the endless hotel in cups, the seed proof, the debts and fortunes walk."
+      },
+      {
+       "t": "For every exhibit write three slips: its name, a question for the visitor ('Which tables draw the same star?'), and, face down, the reason why."
+      },
+      {
+       "t": "Add an 'Unsolved' wall: questions from your book that nobody on Earth has answered yet, such as the twin primes."
+      },
+      {
+       "t": "Open the museum. Guide each visitor round. Let them try before you explain. Count your visitors and ask each one which exhibit surprised them most."
+      }
+     ],
+     "record": [
+      {
+       "k": "exhibits",
+       "label": "Exhibits in my museum",
+       "unit": "exhibits"
+      },
+      {
+       "k": "visitors",
+       "label": "Visitors who came",
+       "unit": "visitors"
+      },
+      {
+       "k": "fav",
+       "label": "The exhibit that surprised visitors most",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the 6174 machine, different visitors start with different four-digit numbers. What happens?",
+     "options": [
+      "Each ends somewhere different",
+      "All end at the same number and stay there",
+      "The numbers shrink to zero"
+     ],
+     "answer": 1,
+     "why": "Every starting number (so long as its digits are not all the same) reaches 6174 within seven steps, and then stays, because 7641 − 1467 = 6174 again. The schoolteacher D. R. Kaprekar found this. It has been proved by checking every case, which is possible because there are fewer than ten thousand four-digit numbers."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 5
+     },
+     "do": "The five lamps are worth 16, 8, 4, 2 and 1, like your five cards. Switch lamps on to make 21. Make 13. Make 31. Try to make some number from 1 to 31 in two different ways.",
+     "see": "Every number from 1 to 31 can be made by exactly one set of lamps. That is why the cards work: a visitor who points to cards 16, 4 and 1 has told you her number is 16 + 4 + 1 = 21, and no other number has that set. It is the place value of session 2 again, but with each place worth twice, not ten times, the one before. Computers store every number this way."
+    },
+    {
+     "type": "know",
+     "title": "What a good exhibit does, and what you now know",
+     "text": "The best exhibits in science and maths museums share three things. The visitor does something with their hands. Something unexpected happens. And there is a clear reason for it, which the visitor is given the chance to find before being told. Notice that every session of this journey was built that way.\n\nAs a guide, you will be asked 'but why?'. That is the real question of mathematics, and you have met it in many forms. Why does a digit's place change its worth? Why do tables that add to ten draw the same star? Why is a third bigger than a quarter? Why is a debt times a debt a fortune? Why do the primes never end? Why add the two before? Why are there as many even numbers as numbers? Why does 7 beat 2 on two dice? Why is forty in a row not a proof?\n\nYou have also met questions that have no answer yet. Keep them on your Unsolved wall with pride. People who work on mathematics spend most of their time not knowing, trying things, being wrong and trying again. Being stuck on a good question is not a sign that you are bad at maths. It is what doing maths feels like.\n\nThere is far more to explore from here: shapes and space, unknown numbers and equations, and the ways of working that mathematicians use. Other journeys in this app take up each of those.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Inside the two new exhibits",
+     "text": "Here is the working behind the magic cards and the 6174 machine, so that you can answer your visitors' questions.",
+     "worked": [
+      {
+       "t": "Every number from 1 to 31 is a sum of some of 16, 8, 4, 2, 1 in exactly one way:",
+       "eq": "21 = 16 + 4 + 1;  13 = 8 + 4 + 1;  31 = 16 + 8 + 4 + 2 + 1"
+      },
+      {
+       "t": "A number is written on a card only if that card's number is in its sum. So 21 is on cards 16, 4 and 1 and on no others."
+      },
+      {
+       "t": "The 6174 machine, starting from 3524. Biggest arrangement minus smallest:",
+       "eq": "5432 − 2345 = 3087"
+      },
+      {
+       "t": "Again, with the digits of 3087:",
+       "eq": "8730 − 0378 = 8352"
+      },
+      {
+       "t": "Again:",
+       "eq": "8532 − 2358 = 6174"
+      },
+      {
+       "t": "And 6174 leads back to itself:",
+       "eq": "7641 − 1467 = 6174"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A visitor points to cards 8, 2 and 1. What is her number? Which cards would show 28?",
+       "a": "8 + 2 + 1 = 11. And 28 = 16 + 8 + 4, so it is on cards 16, 8 and 4.",
+       "hint": "Take away the biggest card number that fits, then do the same with what is left."
+      },
+      {
+       "q": "Run the 6174 machine from 2111. How many steps does it take?",
+       "a": "Five steps: 2111 − 1112 = 0999; 9990 − 0999 = 8991; 9981 − 1899 = 8082; 8820 − 0288 = 8532; 8532 − 2358 = 6174.",
+       "hint": "Keep four digits always: write 999 as 0999."
+      },
+      {
+       "q": "If you made a sixth card, what would its number be, and up to what number could the trick then go?",
+       "a": "32, and the trick would work up to 63, because 32 + 16 + 8 + 4 + 2 + 1 = 63.",
+       "hint": "Each card is double the one before."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Dattatreya Ramchandra Kaprekar",
+     "when": "1905 to 1986",
+     "where": "born in Dahanu; taught in Devlali, Maharashtra",
+     "text": "D. R. Kaprekar was a schoolteacher in the small town of Devlali for the whole of his working life. He had no higher degree in research and no university post. He simply loved playing with numbers, by himself, for hours, and he found things nobody had noticed: the number 6174 that your machine falls into, and several families of numbers with curious properties that now carry his name or the name of his town. He printed many of his findings himself as small booklets, and spoke about them at schools and colleges.",
+     "credit": "For years many professional mathematicians in India did not take his work seriously, and it was hard for him to get it published. He became known around the world only in 1975, when the American writer Martin Gardner described his discoveries in a popular magazine column. Kaprekar's life shows that a person does not need a title to find something new in mathematics."
+    },
+    {
+     "type": "history",
+     "title": "A thousand years of puzzle books",
+     "when": "about 850 CE to today",
+     "text": "You are joining a long line of people who collected number puzzles for others to enjoy. Around 850 CE, Mahavira, a Jain mathematician at the court of the Rashtrakuta king Amoghavarsha in what is now Karnataka, wrote the Ganita Sara Sangraha. It is the earliest Indian book we have that is about mathematics alone, and it is full of problems set as little scenes: fruit to be shared, travellers meeting on a road, mixtures of gold. In the 1000s Pavuluri Mallana put it into Telugu verse, one of the first mathematics books in that language.\n\nBhaskara's Lilavati, which you met in session 3, came three hundred years after Mahavira. In our own time Shakuntala Devi wrote books of puzzles that are still in print. The best puzzles in all of them work the way your exhibits do: a small surprise, and then the pleasure of finding out why."
+    },
+    {
+     "type": "open",
+     "q": "Is there an odd perfect number?",
+     "views": [
+      {
+       "who": "The puzzle",
+       "view": "A number is called perfect if its smaller dividers add up to itself. 6 is perfect, because 1 + 2 + 3 = 6. So is 28, because 1 + 2 + 4 + 7 + 14 = 28. Every perfect number ever found is even. Whether an odd one exists is one of the oldest unsolved questions in mathematics, more than 2,000 years old."
+      },
+      {
+       "who": "James Joseph Sylvester (1888)",
+       "view": "After studying how many conditions an odd perfect number would have to meet, he wrote that its existence would be little short of a miracle."
+      },
+      {
+       "who": "Pascal Ochem and Michaël Rao (2012)",
+       "view": "Using computers and long reasoning, they showed that any odd perfect number must have more than 1,500 digits. That rules out every number anyone could stumble on, but there are endlessly many larger numbers, and no proof yet that none of them is perfect."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the guide to your museum: a page with each of your {exhibits} exhibits, its question and its reason. Note that {visitors} visitors came and that '{fav}' surprised them most. On the last page, write your Unsolved wall, and add one question of your very own about numbers that you would like to answer one day.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Numbers",
+  "closing": "By the end your child has a book in their own hand: a tally in bundles and number words in two languages, a three-bowl counting board with Brahmagupta's rules for zero, multiplication circles with the reason tables pair up, paper rotis shared two ways, a walk along a number line below zero, a sieve of the primes to 100 with Euclid's proof that they never end, every rhythm of five beats and the rule the verse scholars found, an endless hotel and the reason there are as many even numbers as numbers, fifty coin tosses and towers of dice totals, three estimates of numbers nobody can count, two proofs made with seeds, and the guide to a maths museum they opened at home. They also keep a list of questions that no mathematician has yet answered, with a conjecture and a question of their own."
+ }
+}

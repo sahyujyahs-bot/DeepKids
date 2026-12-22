@@ -1,0 +1,2431 @@
+[
+ {
+  "id": "cellmodel",
+  "name": "A cell made of jelly and kitchen things",
+  "level": 1,
+  "idea": "A living cell is a tiny room with a skin, a jelly inside, and many small parts that each do a job. A model can show where the parts are and what they do. A model is never the real thing, and good makers say what theirs gets wrong.",
+  "need": "a clear zip bag or a clear plastic box, jelly (agar-agar jelly is vegetarian; a grown-up makes it), a ball of atta dough, 4 or 5 beans such as rajma, a spoon of mustard seeds, a strip of ribbon or a cooked noodle, a card and a pen, tape, a notebook. For the harder way: a small box of thin card, 5 or 6 green peas, a small clear bag of water",
+  "about": "You will build a cell you can hold, from jelly and things in the kitchen. Making takes about 40 minutes, and the jelly needs a few hours to set, so the plan spreads over three days. The easy way is an animal cell with a skin, jelly, a dough nucleus and bean power stations. The harder way is a plant cell, with a stiff wall, green peas and a big water store, and a card that says what your model gets wrong. A grown-up cooks the jelly and keeps small things like beans and seeds away from little brothers and sisters. Nothing in this model is for eating.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 14h90a10 10 0 0 1 10 10v36a10 10 0 0 1 -10 10h-90a10 10 0 0 1 -10 -10v-36a10 10 0 0 1 10 -10Z"
+    ],
+    [
+     "soft",
+     "M48 40a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+    ],
+    [
+     "dark",
+     "M93 30a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+    ],
+    [
+     "dark",
+     "M95 52a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+    ],
+    [
+     "dark",
+     "M35 58a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+    ],
+    [
+     "fill",
+     "M83 42a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "fill",
+     "M77 20a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "fill",
+     "M109 40a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "fill",
+     "M33 28a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "cut",
+     "M165 28L134 36M136.6 33.5L134 36L137.5 36.9"
+    ]
+   ],
+   "text": [
+    [
+     170,
+     24,
+     "the skin"
+    ],
+    [
+     62,
+     43,
+     "nucleus"
+    ],
+    [
+     100,
+     78,
+     "a cell you can hold"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "A grown-up makes the jelly. Use agar-agar (china grass) jelly, or any jelly set with agar, with a little less water than the packet says so that the jelly sets firm. Let the liquid cool until it is only warm to the back of your hand. Hot jelly can spoil the bag and burn. Pour about two cups into the clear bag, set the bag standing in a bowl, and leave in a cool place or the fridge for 2 to 3 hours. The bag is the cell's skin, called the membrane, and the jelly is the cell's inside.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 20h70v44h-70Z"
+      ],
+      [
+       "soft",
+       "M61 34h68v29h-68Z"
+      ],
+      [
+       "thin",
+       "M60 34H130"
+      ],
+      [
+       "cut",
+       "M40 20L40 32M38.3 28.8L40 32L41.7 28.8"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       76,
+       "bag in a bowl, jelly setting"
+      ],
+      [
+       18,
+       14,
+       "pour"
+      ],
+      [
+       150,
+       40,
+       "the skin"
+      ],
+      [
+       150,
+       52,
+       "holds the jelly in"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the nucleus. Mix a handful of atta with a little water and a pinch of salt into a firm dough. Roll a ball as big as a lime. This is the nucleus, the part of the cell where the long DNA is kept. If you made the bead DNA, curl it up and press it into the middle of the ball, then close the dough over it. If not, wind a coloured thread or wool instead. Real DNA is kept coiled up tightly in the same way.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M48 38a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+      ],
+      [
+       "thin",
+       "M58 36C62 28 78 28 82 38C84 46 68 50 62 44"
+      ],
+      [
+       "thin",
+       "M56 40C60 52 80 54 84 44"
+      ],
+      [
+       "cut",
+       "M130 38L98 38M101.2 36.3L98 38L101.2 39.7"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       74,
+       "dough ball"
+      ],
+      [
+       158,
+       34,
+       "thread or beads"
+      ],
+      [
+       158,
+       46,
+       "curled up inside"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Press the nucleus into the middle of the jelly. When the jelly is thick and soft, like set curd, and no longer runny, open the bag and push the dough ball in with a spoon, so that the jelly closes round it. Jelly that is part-set holds things in place. If it is fully set, make a hole with the spoon first.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h100a10 10 0 0 1 10 10v44a10 10 0 0 1 -10 10h-100a10 10 0 0 1 -10 -10v-44a10 10 0 0 1 10 -10Z"
+      ],
+      [
+       "soft",
+       "M66 40a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "thin",
+       "M30 24H130"
+      ],
+      [
+       "cut",
+       "M166 40L98 40M101.2 38.3L98 40L101.2 41.7"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       30,
+       "press it in"
+      ],
+      [
+       80,
+       43,
+       "nucleus"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the power stations. Push four or five beans into the jelly, spread out, not touching the nucleus. These stand for mitochondria, the parts that turn food and air into a kind of small energy coin that every part of the cell can spend. A busy cell, such as a muscle cell, holds thousands of them. Some cells hold only a few.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h110v60h-110Z"
+      ],
+      [
+       "soft",
+       "M71 40a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M47 24a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M113 28a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M103 56a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M51 56a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M125 44a5 3 0 1 0 10 0a5 3 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       43,
+       "nucleus"
+      ],
+      [
+       166,
+       28,
+       "beans stand"
+      ],
+      [
+       166,
+       38,
+       "for the power"
+      ],
+      [
+       166,
+       48,
+       "stations"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the workshops. Scatter a spoon of mustard seeds through the jelly. They stand for ribosomes, the very small parts that read a message and build the proteins. Fold the ribbon into a zigzag and lay it beside the nucleus. It stands for the folded sheets that run through the cell, where many ribosomes sit. In a real cell the ribosomes number in millions. Mustard seeds are far too big, so do not count them.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h110v60h-110Z"
+      ],
+      [
+       "soft",
+       "M66 38a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "thin",
+       "M104 22l8 8l-8 8l8 8l-8 8l8 8l-8 8"
+      ],
+      [
+       "fill",
+       "M49 22a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M61 56a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M123 20a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M93 62a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M45 44a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M69 64a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M129 58a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       41,
+       "nucleus"
+      ],
+      [
+       112,
+       78,
+       "ribbon"
+      ],
+      [
+       166,
+       30,
+       "mustard seeds"
+      ],
+      [
+       166,
+       40,
+       "scatter"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a key and say what is wrong. Close the bag. Write numbers on tape stuck to the outside, and on a card write what each number is. Then on the back of the card write three things your model gets wrong. Start with these questions. Is a real nucleus a hard ball of dough? Do the parts of a real cell sit still in a jelly? Is a real cell alive in the way the jelly is not? The harder way: put the bag inside a box of thin card for a plant cell's stiff wall, add green peas for chloroplasts that catch sunlight, and tuck in a small clear bag of water, the big water store that fills most of a plant cell.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1  skin (membrane): the bag",
+      "2  nucleus: dough ball with the DNA inside",
+      "3  mitochondria: the beans",
+      "4  ribosomes: the mustard seeds",
+      "Three things my model gets wrong:",
+      "1 ________",
+      "2 ________",
+      "3 ________"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "A cell is a living being, and the parts are busy",
+    "text": "Every cell is alive. A bacterium is one cell and lives on her own. Your body is made of trillions of cells, and each one takes in food, makes things, and gets rid of waste. The parts you made do real jobs. The skin lets some things in and keeps others out. The nucleus keeps the DNA, and the DNA holds the recipes. RNA carries a copy of one recipe out to the ribosomes, who build the protein. The mitochondria turn food into energy coins.\n\nA real cell is crowded and never still. Water, proteins and many other molecules are pushed about all the time, and every second a very great number of chemical changes happen in one cell. Your jelly cannot show that. Biologists build models all the time, and they always ask what the model leaves out.",
+    "unit": "sci.what-is-life.inside-a-cell"
+   },
+   {
+    "kind": "science",
+    "t": "What every model leaves out",
+    "text": "A map leaves out the smell of the street. A model of a cell leaves out the motion, the crowd and most of the size. Scientists are not embarrassed by this. A model is a tool for thinking. It is good for the question it was made to answer, such as 'where do things sit?', and poor for others, such as 'how fast do things move?'. When you can say what your model gets wrong, you know more than if you only say what it gets right.",
+    "unit": "sci.how-we-know.models-and-diagrams"
+   },
+   {
+    "kind": "maths",
+    "t": "How much bigger is your cell?",
+    "text": "A typical cell from a human body is about 0.02 mm across (cells vary a lot: some are much smaller, and an egg cell is about 0.1 mm). Your bag is about 100 mm across. To find how many times bigger your model is, divide. The answer tells you how big the other parts should be in the model, too. A mitochondrion is about 0.002 mm long. Multiply by the same number to see what size she should be in your model.",
+    "unit": "math.length.comparing-length",
+    "worked": [
+     {
+      "t": "Bag across, in mm",
+      "eq": "100 mm"
+     },
+     {
+      "t": "Real cell across, in mm",
+      "eq": "0.02 mm"
+     },
+     {
+      "t": "How many times bigger the model is",
+      "eq": "100 ÷ 0.02 = 5,000"
+     },
+     {
+      "t": "A real mitochondrion, 0.002 mm, in your model",
+      "eq": "0.002 × 5,000 = 10 mm"
+     },
+     {
+      "t": "So a bean (about 15 mm) is a little too big. A lentil is nearer",
+      "eq": "10 mm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A ribosome is about 0.00002 mm across. In the model, scaled up 5,000 times, how big should she be?",
+      "a": "0.00002 × 5,000 = 0.1 mm, about the size of a speck of dust. A mustard seed, about 1 to 2 mm, is ten to twenty times too big.",
+      "hint": "Multiply by 5,000."
+     },
+     {
+      "q": "If your nucleus is 30 mm across, what size is the real one?",
+      "a": "30 ÷ 5,000 = 0.006 mm.",
+      "hint": "Divide by 5,000."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "How people found out that they are made of cells",
+    "when": "1665 to 1839",
+    "text": "In 1665 Robert Hooke in England looked at a thin slice of cork under a microscope and saw rows of tiny box-like rooms. He called them 'cells', the word for the small rooms of a monastery. What he saw were the walls of dead plant cells. In the 1670s Antonie van Leeuwenhoek in the Netherlands used his own tiny lenses to see living cells swimming in pond water, and in blood, and in water in which pepper had been left. He called them 'animalcules'. In 1838 and 1839 the botanist Matthias Schleiden and the zoologist Theodor Schwann in Germany said that plants and animals are all made of cells. Many other people helped them with the idea, and later Rudolf Virchow added that every cell comes from another cell."
+   },
+   {
+    "kind": "people",
+    "who": "Lynn Margulis (1938 to 2011)",
+    "t": "The idea that the power stations were once free",
+    "text": "Lynn Margulis was an American biologist. In 1967, writing as Lynn Sagan, she sent a long paper to scientific journals saying that mitochondria, and the chloroplasts in plant cells, began as free-living bacteria that moved into larger cells, and that the two kinds of living being have lived together ever since. Many journals turned the paper down, and many scientists did not believe her. Over the next years, DNA studies showed that mitochondria and chloroplasts have their own small circles of DNA, and that these look like the DNA of bacteria. Most biologists now accept her idea, called endosymbiosis.",
+    "credit": "Others had suggested parts of the idea long before. Konstantin Mereschkowski in Russia wrote about it in 1905, and Ivan Wallin in the USA in the 1920s. Margulis built the case with evidence and kept arguing for it for decades."
+   }
+  ],
+  "try_next": "If you can borrow a microscope, peel the thin skin from the inside of an onion layer, lay it flat in a drop of water on a glass slide, and look. You will see the walls of cells like Hooke's, and in many a small dot, the nucleus. Draw what you see and put it next to your model.",
+  "after": "You can now point to the skin, the nucleus, the power stations and the workshops, and you can say what your model leaves out. Here is a question to think about. A virus is not a cell. She has no skin like yours and no power stations. Does she count as alive? Scientists argue about it.",
+  "topics": [
+   "sci.what-is-life"
+  ],
+  "words": [
+   "cell"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the jelly",
+    "text": "A grown-up cooks the agar jelly. Cool it until just warm, pour it into the bag, and leave it to set.",
+    "wait": "Leave the jelly for 2 to 3 hours in a cool place. If it is the evening, leave it overnight."
+   },
+   {
+    "day": 2,
+    "t": "Build the cell",
+    "text": "Make the dough nucleus. Press in the nucleus, the beans and the seeds. Close the bag and tape on the numbers."
+   },
+   {
+    "day": 3,
+    "t": "The key and what is wrong",
+    "text": "Write the key card and the three things your model gets wrong. Do the size sum. If you can, look at a real cell under a microscope."
+   }
+  ]
+ },
+ {
+  "id": "beaddna",
+  "name": "A necklace of DNA in four colours",
+  "level": 2,
+  "idea": "DNA is a very long molecule made of four kinds of bead, in a long order. The beads pair up in a fixed way, A with T and C with G, so each strand carries a copy of the other. That pairing is how a cell copies her DNA.",
+  "need": "about 60 beads or small pasta pieces in four colours (say red, yellow, blue and green), plus about 10 in a fifth colour for the harder way, two pieces of thin string or wool about 70 cm long, a ruler, a pen and a notebook, a card to write the key on",
+  "about": "You will make two bead strands that match, twist them into the shape of DNA, and then copy them the way a cell does. It takes about 45 minutes. The easy way is a strand of 8 beads, its partner, and one copy. The harder way is to write a short word in a code of three beads for each letter, copy it, make a mistake on purpose, and make an RNA copy. Beads are small, so a grown-up keeps them away from little children. The code in this project is ours. It is not the real genetic code, and real genes do not spell words.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 18C50 6 60 30 90 18C120 6 130 30 160 18"
+    ],
+    [
+     "thin",
+     "M20 30C50 42 60 18 90 30C120 42 130 18 160 30"
+    ],
+    [
+     "red",
+     "M24.5 19a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+    ],
+    [
+     "paper",
+     "M24.5 28a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+    ],
+    [
+     "dark",
+     "M56.5 22a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+    ],
+    [
+     "soft",
+     "M56.5 26a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+    ],
+    [
+     "thin",
+     "M30 20V27M60 22V26M90 24V24"
+    ],
+    [
+     "cut",
+     "M100 56L100 46M101.7 49.2L100 46L98.3 49.2"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     70,
+     "DNA as a necklace"
+    ],
+    [
+     168,
+     24,
+     "two strands"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose your four colours and write the rule on a card. A pairs with T, and C pairs with G. Colour them: red is A, yellow is T, blue is C, green is G. Real DNA has four kinds of base, called A, T, C and G, and they pair in just this way. The card is your key. Keep it near you for every step.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "red",
+       "M24 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M54 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "dark",
+       "M104 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M134 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M36 26H54M116 26H134"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       44,
+       "A red"
+      ],
+      [
+       60,
+       44,
+       "T yellow"
+      ],
+      [
+       110,
+       44,
+       "C blue"
+      ],
+      [
+       140,
+       44,
+       "G green"
+      ],
+      [
+       100,
+       70,
+       "A with T, C with G"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Thread the first strand. On the first string, tie a knot at one end. Thread 8 beads in any order you like, for example A, C, C, G, T, A, G, T. Tie a knot at the other end. Write the order on your card. This order is what matters in DNA. Four kinds of beads in 8 places can be arranged in 65,536 different ways, and a real gene can be thousands of beads long.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M12 36H188"
+      ],
+      [
+       "red",
+       "M19.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "dark",
+       "M39.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "dark",
+       "M59.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "soft",
+       "M79.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "paper",
+       "M99.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "red",
+       "M119.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "soft",
+       "M139.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "paper",
+       "M159.5 36a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "strand 1: A C C G T A G T"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the partner strand by the rule. Look at each bead in strand 1 and put its partner on the second string: A gets T, C gets G, G gets C, T gets A. Do not copy the same colour. Lay the two strings side by side. Every bead should sit across from its partner. You have just written what the other half of the DNA must be. Nobody needs to tell the cell what to build: the rule decides.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M12 26H188M12 52H188"
+      ],
+      [
+       "red",
+       "M19.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "dark",
+       "M39.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "dark",
+       "M59.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "soft",
+       "M79.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "paper",
+       "M99.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "red",
+       "M119.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "soft",
+       "M139.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "paper",
+       "M159.5 26a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "paper",
+       "M19.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "soft",
+       "M39.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "soft",
+       "M59.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "dark",
+       "M79.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "red",
+       "M99.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "paper",
+       "M119.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "dark",
+       "M139.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "red",
+       "M159.5 52a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0"
+      ],
+      [
+       "thin",
+       "M24 31V47"
+      ],
+      [
+       "thin",
+       "M44 31V47"
+      ],
+      [
+       "thin",
+       "M64 31V47"
+      ],
+      [
+       "thin",
+       "M84 31V47"
+      ],
+      [
+       "thin",
+       "M104 31V47"
+      ],
+      [
+       "thin",
+       "M124 31V47"
+      ],
+      [
+       "thin",
+       "M144 31V47"
+      ],
+      [
+       "thin",
+       "M164 31V47"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "T G G C A T C A"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Twist them into DNA. Fix the two ends together with tape, hold one end, and slowly twist the other end so that the two strings wind round each other like a rope. Real DNA turns once about every 10 beads, so your 8 will make less than one full turn. Real DNA is a double helix: two strands twisted round each other, with the pairs of bases in the middle like the steps of a stair.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 14C60 14 70 66 100 66C130 66 140 14 170 14"
+      ],
+      [
+       "thin",
+       "M30 66C60 66 70 14 100 14C130 14 140 66 170 66"
+      ],
+      [
+       "thin",
+       "M48 22V58M72 30V50M128 30V50M152 22V58"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       40,
+       "twist"
+      ],
+      [
+       34,
+       76,
+       "two strands, rungs between"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Copy the DNA the way a cell does. Pull the two strands apart, like a zip. Each strand is now alone. Build a new partner for each one, using the rule and loose beads. Now you have two double strands. Compare them with the one you started with. They should be the same. Each new DNA has one old strand and one new strand. This was shown for real in 1958 and is how every cell makes her copy before she divides.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 20H90M20 34H90M110 46H180M110 60H180"
+      ],
+      [
+       "red",
+       "M26.5 20a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "dark",
+       "M46.5 20a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "paper",
+       "M66.5 20a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "paper",
+       "M26.5 34a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "soft",
+       "M46.5 34a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "red",
+       "M66.5 34a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "cut",
+       "M100 40L100 30M101.7 33.2L100 30L98.3 33.2"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       10,
+       "old strand + new"
+      ],
+      [
+       145,
+       40,
+       "old strand + new"
+      ],
+      [
+       100,
+       76,
+       "one DNA becomes two"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: spell a word and make a mistake. Our code is three beads for a letter, so a 4-letter name needs 12 beads. Write the code on your card first (for example, K is red-blue-green, A is red-red-yellow) and thread the beads. Then copy the strand as before. Now make a mistake on purpose. Swap one bead for another colour in the copy, and read the word back. Did the word change a little, a lot, or not at all? Many changes in real DNA, called mutations, do nothing at all, and a few matter a great deal. Finally, make an RNA copy: use a fifth colour in place of every yellow T, because RNA uses U where DNA uses T.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My code:  K = red blue green   A = red red yellow",
+      "My word, in beads:  ________",
+      "The copy, by the rule:  ________",
+      "After one swapped bead, I read:  ________",
+      "The RNA copy (U in place of T):  ________"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What a gene is, and why DNA and RNA are someone",
+    "text": "A gene is a stretch of DNA that holds the recipe for one protein or one RNA, the molecules that do most of the work in a cell. Scientists do not agree on exactly where one gene stops and the next starts, and the answer depends on what you want to ask. Most of the DNA in a human cell is not part of a gene in the old sense, and much of the rest helps to switch genes on and off.\n\nDNA and RNA are not machines. They are living molecules who do the work of life, and they are made and copied by the cell. They fold, bend, find each other and let go. The DNA's four beads, called bases, are written A, T, C and G. A pairs with T and C with G, because of the shape of each: the pair fits like two halves of a clasp. RNA uses a base called U where DNA uses T, and RNA is usually a single strand.",
+    "unit": "sci.genetics.dna-and-rna"
+   },
+   {
+    "kind": "science",
+    "t": "When the copy goes wrong",
+    "text": "A human cell copies about six billion beads of DNA each time she divides, and now and then one is wrong. Cells check their copies, and repair most of the mistakes. A few get through. A change in the order of the beads is called a mutation. Most do nothing, because they land where the order does not matter. A few cause illness. A few help the living being in her surroundings, and over a very long time such changes are one of the things that make the variety of life. Each baby is born with around 50 to 100 new changes that none of their parents had. Mutations are a normal part of life.",
+    "unit": "sci.genetics.mutations"
+   },
+   {
+    "kind": "maths",
+    "t": "Counting the orders",
+    "text": "With four colours, every place on the strand has 4 choices. For 2 places, you can choose 4 for the first and 4 for the second, so 4 × 4 = 16 pairs. For 3 places it is 4 × 4 × 4 = 64. That is more than the 26 letters of the alphabet, which is why a code with three beads for a letter is enough. Real cells use groups of three bases, too, and 64 groups are enough to name 20 kinds of building block and to say 'stop'.",
+    "unit": "sci.order-chaos.counting-ways",
+    "worked": [
+     {
+      "t": "Choices for one bead",
+      "eq": "4"
+     },
+     {
+      "t": "Two beads",
+      "eq": "4 × 4 = 16"
+     },
+     {
+      "t": "Three beads",
+      "eq": "4 × 4 × 4 = 64"
+     },
+     {
+      "t": "Eight beads, as in your strand",
+      "eq": "4 × 4 × 4 × 4 × 4 × 4 × 4 × 4 = 65,536"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many different strands can you make with 4 beads?",
+      "a": "4 × 4 × 4 × 4 = 256.",
+      "hint": "Four choices, four times."
+     },
+     {
+      "q": "Would 2 beads for a letter be enough to write the 26 letters of the alphabet?",
+      "a": "No. Two beads give only 16.",
+      "hint": "Count 4 × 4."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Rosalind Franklin (1920 to 1958) and Raymond Gosling (1926 to 2015)",
+    "t": "The photograph that showed the spiral",
+    "text": "Rosalind Franklin was a chemist who knew how to read the patterns that X-rays make when they pass through crystals and fibres. At King's College London in 1951 she was given the DNA problem, and Raymond Gosling was her student. In May 1952 they took the picture called Photo 51 from a fibre of DNA, with an exposure of about 62 hours. The pattern was a clear X, which tells of a spiral. In January 1953, Maurice Wilkins showed the photograph to James Watson without asking Franklin, and a report with her measurements reached Francis Crick. Those numbers were essential for the model that Watson and Crick built. Franklin died of cancer in 1958, aged 37.",
+    "credit": "The 1962 Nobel Prize for the structure went to Watson, Crick and Wilkins. Franklin had died, and the prize is not given after death. Gosling, who took the photograph with her, is seldom named. Erwin Chargaff showed in 1950 that in DNA the amount of A equals T and C equals G, a clue to the pairing rule that you used."
+   },
+   {
+    "kind": "history",
+    "t": "Showing how the copying works",
+    "when": "1953 to 1958",
+    "text": "When the double helix was published in 1953, its builders pointed out that the pairing rule suggested how DNA could be copied. In 1958 Matthew Meselson and Franklin Stahl in the USA showed it by experiment. They grew bacteria in food with a heavier kind of nitrogen, then moved them to ordinary food and measured the weight of the new DNA after each division. After one copying, all the new DNA was half heavy and half light, which showed that each new DNA kept one old strand. That is what you did when you pulled your strands apart."
+   },
+   {
+    "kind": "people",
+    "who": "Har Gobind Khorana (1922 to 2011)",
+    "t": "Reading the code of three",
+    "text": "Our bead code uses three beads for a letter, and real cells do the same: a group of three bases tells the cell which building block to add next. Har Gobind Khorana was born in a village in Punjab, in what was then British India, and later worked in Canada and the USA. In the 1960s, he made short RNA chains with chosen patterns of bases and found which building block each group of three called for. He shared the 1968 Nobel Prize in Physiology or Medicine with Marshall Nirenberg and Robert Holley for working out the genetic code.",
+    "credit": "Heinrich Matthaei, who did the first key experiment in Nirenberg's laboratory in 1961, did not share the prize. Marianne Grunberg-Manago found the enzyme that made it possible to make RNA chains in a test tube, and is often left out of the story."
+   }
+  ],
+  "try_next": "Use your necklace to answer a question: if DNA is copied by pairing, and one bead is wrongly paired, which copy carries the mistake: the old strand's partner or the new? Draw what you think, then check with a fresh copy on the table.",
+  "after": "You can now write a DNA strand, make its partner by the rule, and copy it the way a cell does. Here is a question to think about. Every cell in your body began from one cell, with one DNA, and was copied again and again. Why do your skin cells and your muscle cells do such different jobs?",
+  "topics": [
+   "sci.genetics"
+  ],
+  "words": [
+   "dna",
+   "mutation",
+   "genome",
+   "gene"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "The strand and its partner",
+    "text": "Write the key card. Thread strand 1 and make its partner by the rule. Tape the ends and twist."
+   },
+   {
+    "day": 2,
+    "t": "Copy, then a mistake",
+    "text": "Pull the strands apart and build two new partners. Then spell a word in three-bead letters, copy it, and swap one bead."
+   },
+   {
+    "day": 3,
+    "t": "RNA, and the question",
+    "text": "Make an RNA copy with a fifth colour in place of T. Do the counting sums. Write your answer to 'try next'."
+   }
+  ]
+ },
+ {
+  "id": "familychart",
+  "name": "A family chart of things we share",
+  "level": 3,
+  "idea": "Children are like their families in some ways and unlike them in others. Some of the likeness is from genes and some is from living together. A kind chart can show both, and it can teach you that likeness is never a test of who belongs.",
+  "need": "a large sheet of paper, coloured pencils, a ruler, sticky notes, a notebook, and the people of your family who are happy to be asked. A grown-up to help you ask. If you do not want to chart your own family, you can chart a pretend family, a family of pet animals, or a plant and her cuttings",
+  "about": "You will draw your family as a tree and mark things that people share, such as the way hair curls, a dimple, a laugh or a favourite dish. It takes about an hour, and the asking can spread over three days. The easy way is to chart two or three traits for the people you live with. The harder way is to chart a whole family of three generations, to sort what is shared by genes from what is shared by living together, and to count how often each trait appears. Before you start, read the rules on the first step. They matter more than the chart.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M63 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "paper",
+     "M103 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "thin",
+     "M70 21V30H110V21M90 30V40"
+    ],
+    [
+     "paper",
+     "M43 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "paper",
+     "M83 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "paper",
+     "M123 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "thin",
+     "M90 40H50V45M90 40H130V45M90 40V45"
+    ],
+    [
+     "fill",
+     "M67 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "fill",
+     "M71 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "fill",
+     "M87 50a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "fill",
+     "M91 50a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ]
+   ],
+   "text": [
+    [
+     155,
+     16,
+     "a family tree"
+    ],
+    [
+     155,
+     58,
+     "everyone you call family"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Read the rules first. Stick them on the top of your sheet. One: ask each person before you put them on the chart, and leave out anything they do not want to share. Two: family means whoever you call family. It can be grandparents, aunts, uncles, step-parents, foster and adoptive parents, big brothers and sisters, or the neighbour who raised you. Three, and this one is firm: never use traits or blood groups to wonder who a child's parents are. Many traits come from many genes together and from surroundings, rare things happen, and a family is not made of a test. Please do not say or ask such a thing.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1  Ask first. Leave out anything anyone wants kept private.",
+      "2  Family means whoever you call family.",
+      "3  Never use a trait or a blood group to question who a child's parents are.",
+      "4  Alike and different are both normal."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose your traits. Pick three or four things that are easy to see and fun to talk about: hair (straight, wavy, curly or coily), freckles (yes or no), dimples (yes or no), left-handed or right-handed. Then pick two or three that come from living together, not from genes: a dish that everyone cooks, a song someone hums, a word the family says in its own way. Draw a small sign for each trait and keep them in a key at the side of your chart.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 14H180"
+      ],
+      [
+       "thin",
+       "M100 14V68"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       10,
+       "can run in families"
+      ],
+      [
+       160,
+       10,
+       "shared by living together"
+      ],
+      [
+       60,
+       30,
+       "hair, freckles,"
+      ],
+      [
+       60,
+       40,
+       "dimples, left or right hand"
+      ],
+      [
+       150,
+       30,
+       "a dish, a song,"
+      ],
+      [
+       150,
+       40,
+       "the way we say a word"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the tree. Use circles for people and short lines to join them. Put the oldest generation at the top. If you do not know someone, or someone is far away, leave a blank circle and do not guess. Add pets or plants if you wish. Many families are not shaped like a book's tree: a child may have two mothers, one father, grandparents, or many aunts and uncles. Draw your family as it is.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M53 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "paper",
+       "M93 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "paper",
+       "M143 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "thin",
+       "M60 21V30H100V21M80 30V40M150 21V40"
+      ],
+      [
+       "paper",
+       "M53 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "paper",
+       "M93 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "paper",
+       "M143 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "thin",
+       "M80 40H60V45M80 40H100V45"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "any family shape is a family"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Ask and fill in. Go to each person and ask kindly: 'May I put you on my chart? Which of these do you have?' Mark each person's circle with the signs. Write what they say, even if it is a surprise. Write one story from each person about something that you could not see, such as a family joke, or where the dish came from. The stories are part of the chart.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M56 36a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "fill",
+       "M63.5 33a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+      ],
+      [
+       "fill",
+       "M73.5 33a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+      ],
+      [
+       "thin",
+       "M62 42Q70 48 78 42"
+      ],
+      [
+       "soft",
+       "M110 20h60v32h-60Z"
+      ],
+      [
+       "thin",
+       "M116 30H164M116 38H156M116 46H150"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       62,
+       "ask first"
+      ],
+      [
+       140,
+       66,
+       "write what they say"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look for patterns. Count each trait: how many people have it? Make a tally and a bar for each. Then look for these. A trait that many people share. A child who has a trait that neither parent shows. Two brothers or sisters who differ on a trait. Write what you find. These are not mistakes. Each child gets about half of the DNA of each parent, and which half is chosen by chance, so brothers and sisters differ. The harder way: for each shared trait, decide whether it is from genes, from living together, or both, and write why you think so.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 62H170"
+      ],
+      [
+       "paper",
+       "M40 38h16v24h-16Z"
+      ],
+      [
+       "paper",
+       "M70 24h16v38h-16Z"
+      ],
+      [
+       "paper",
+       "M100 46h16v16h-16Z"
+      ],
+      [
+       "paper",
+       "M130 30h16v32h-16Z"
+      ]
+     ],
+     "text": [
+      [
+       48,
+       72,
+       "hair"
+      ],
+      [
+       78,
+       72,
+       "dimple"
+      ],
+      [
+       108,
+       72,
+       "freckle"
+      ],
+      [
+       138,
+       72,
+       "left hand"
+      ],
+      [
+       100,
+       14,
+       "how many people have each"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Blood groups: only if your family already knows and wants to share. A blood group is written on a donor card or a hospital paper. Add it to the chart as a fact about a person, like their favourite colour. Do not work out anything about anyone's parents from it, and do not ask people to find out. Some people have a rare group called the Bombay group that looks like O in a usual test, and so even a usual test can read their group as O. Blood groups are for matching blood for someone who needs it, and nothing else.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "A person: ________   blood group: ________",
+      "I only add this if the family wants to share.",
+      "A blood group is not a test of who belongs.",
+      "Blood groups are for matching blood in a hospital."
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why you are like your family, and not a copy",
+    "text": "A child gets about half of her DNA from each parent. The sex cells, the egg and the sperm, each carry one of each pair of the parent's DNA, mixed and shuffled by chance. Two children of the same parents are different mixes, so brothers and sisters differ, apart from identical twins, who began as one fertilised egg and have almost the same DNA.\n\nMost traits are shaped by many genes together, and by food, health and surroundings. Height is shaped by thousands of places in the DNA, each with a tiny effect, and by what you eat and how well you grow. Hair, skin and eye colour are also shaped by many genes. Some old school books taught that tongue rolling or free ear lobes follow one simple rule. Later studies, including studies of twins, found they do not. There is no trait on your chart that follows one simple rule.",
+    "unit": "sci.evolution.inheritance"
+   },
+   {
+    "kind": "science",
+    "t": "Race is not a genetic category",
+    "text": "Any two people, anywhere, share about 999 of every 1,000 of their DNA letters. The small differences do not sort people into groups with clear edges. Most of the difference between people is between individuals in the same part of the world, and not between parts of the world. The most genetic variety of all is found in Africa, because humans began there and everyone else descends from a part of that variety who left. Skin colour is shaped by many genes. People with the same skin colour can be much more different in DNA than people with different skin colours. The idea of 'races' was built in history, often to justify power and unfairness, and it does not match the DNA.",
+    "unit": "sci.me-and-others.human-nature"
+   },
+   {
+    "kind": "science",
+    "t": "Blood groups and the Bombay group",
+    "text": "Red blood cells carry small sugar chains on their skin, like flags. Group A has one kind of flag, group B another, group AB both, and group O only the plain base, called H. The H base is made first, by a gene. The A and B flags are built on top of the H base. In 1952 Dr Y. M. Bhende and his colleagues in Bombay (now Mumbai) found people who cannot make the H base at all. They can carry the genes for A or B and still have no A or B flags, so a usual test says 'O'. They are called the Bombay group, and they can receive blood only from another person of the Bombay group. The group is found most often in India and nearby countries, and in Mumbai about 1 person in 10,000 has it. People and hospitals keep lists of volunteer donors who may travel far when a patient needs them.\n\nThis is why blood groups cannot be used to question a parent: there are exceptions, and tests can also be wrong. It is also why a donor card is worth keeping."
+   },
+   {
+    "kind": "maths",
+    "t": "Halves, quarters and eighths of the DNA",
+    "text": "A child gets one half of her DNA from each parent. Each parent got half from each of their parents, so on average a child has a quarter from each grandparent. A first cousin shares on average one eighth. These are averages. The shuffling is by chance, so one sister may share a little more with a grandmother than her brother does. Fractions here are not exact shares of a person. They are what you can expect, on average.",
+    "unit": "math.fractions.halves-and-quarters",
+    "worked": [
+     {
+      "t": "From each parent",
+      "eq": "1/2"
+     },
+     {
+      "t": "From each grandparent, on average",
+      "eq": "1/2 × 1/2 = 1/4"
+     },
+     {
+      "t": "Four grandparents together",
+      "eq": "4 × 1/4 = 1"
+     },
+     {
+      "t": "First cousins, on average",
+      "eq": "1/8"
+     }
+    ],
+    "ask": [
+     {
+      "q": "On average, how much of your DNA is the same as your grandmother's?",
+      "a": "A quarter, 1/4.",
+      "hint": "Half of a half."
+     },
+     {
+      "q": "Your chart has 12 people, and 3 have dimples. What fraction has dimples? What fraction does not?",
+      "a": "3/12 = 1/4 have dimples, and 9/12 = 3/4 do not.",
+      "hint": "Divide the top and bottom by 3."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "The groups of blood, and why they matter",
+    "when": "1901 to 1952",
+    "text": "Before 1901 blood transfusions sometimes saved a life and sometimes killed. In 1901 Karl Landsteiner in Vienna mixed blood from himself and his colleagues and saw that some pairs clumped and others did not. From this he worked out the groups A, B and O, and transfusion became far safer. He received a Nobel Prize in 1930. In 1952 the doctors in Bombay met patients whose blood matched no usual donor, and found a group that nobody had named."
+   },
+   {
+    "kind": "people",
+    "who": "Dr Y. M. Bhende, with colleagues C. K. Deshpande and H. M. Bhatia",
+    "t": "The doctors who found the Bombay group",
+    "text": "Dr Yeshwant Madhav Bhende and his colleagues in Bombay studied blood from patients that matched no donor in the usual groups. They reported the new group in 1952, and scientists in London, among them the biochemist Winifred Watkins, helped to explain it. Watkins and Walter Morgan showed that the A and B flags are sugars and worked out the order in which enzymes build them, which showed that the Bombay group is a missing early step.",
+    "credit": "Some accounts give the main credit to one doctor and some to another. The patients whose blood showed the new group are not named. The volunteer donors who keep lists across India today are rarely written about."
+   }
+  ],
+  "try_next": "Make a second chart of a plant family instead. Choose a plant with cuttings, like a money plant, or a tulsi with seeds that grew nearby. Mark which leaves are like the old plant and which are different. A plant from a cutting is almost a copy. A plant from seed is a new mix. Can you see the difference?",
+  "after": "You can now chart a family kindly, and say which likenesses come from DNA and which from living together. Here is a question to think about. If most of your traits come from many genes together, and from the way you live, what does it mean to say that someone 'takes after' her mother?",
+  "topics": [
+   "sci.evolution",
+   "sci.family"
+  ],
+  "words": [
+   "alike",
+   "inherit",
+   "family"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Rules and traits",
+    "text": "Write the four rules on the sheet. Choose your traits and draw their signs. Draw the empty tree."
+   },
+   {
+    "day": 2,
+    "t": "Ask and fill in",
+    "text": "Ask each person kindly and mark the circles. Write one story from each person.",
+    "wait": "Some people are far away. Ask by phone or letter, and give them a day or two to answer."
+   },
+   {
+    "day": 3,
+    "t": "Patterns and a note",
+    "text": "Count each trait. Look for the three patterns. Write which likenesses you think are from genes and which from living together. Add blood groups only if your family wishes."
+   }
+  ]
+ },
+ {
+  "id": "dnaextract",
+  "name": "DNA you can see, from a strawberry",
+  "level": 3,
+  "idea": "DNA is so thin that nobody can see one molecule. But when a very great number of them are pulled out of a fruit and clump together, you can see the clump with your eyes. You will break open the cells, free the DNA, and make her appear.",
+  "need": "3 ripe strawberries, or half a ripe banana; about 100 ml (half a cup) of water; 1 teaspoon of dish-washing liquid; a pinch of salt; a zip bag or a bowl and a fork; a coffee filter, a clean thin cotton cloth or a tea strainer; two narrow clear glasses; a wooden stick or toothpick; a small amount (about 50 ml) of rubbing alcohol (isopropyl) or surgical spirit from a chemist, kept in the freezer for at least an hour; a ruler and a notebook",
+  "about": "You will pull the DNA out of a strawberry, with a grown-up. It takes about 30 minutes. The easy way is to do it once and watch what appears. The harder way is a fair test: do it three times, changing only one thing each time (a cold or a warm spirit, a strawberry or a banana), and measure the white layer with a ruler. The spirit catches fire very easily and is harmful to swallow or breathe for long, so a grown-up pours it, far from any flame, stove, candle or incense. Nobody tastes anything in this project.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 14h30v52h-30Z"
+    ],
+    [
+     "soft",
+     "M60 40h30v26h-30Z"
+    ],
+    [
+     "thin",
+     "M60 40H90"
+    ],
+    [
+     "fill",
+     "M68.8 36a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+    ],
+    [
+     "fill",
+     "M74.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+    ],
+    [
+     "fill",
+     "M80.8 37a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+    ],
+    [
+     "red",
+     "M124 44C124 36 144 36 144 44C144 54 134 60 134 60C134 60 124 54 124 44Z"
+    ],
+    [
+     "cut",
+     "M120 30L94 38M96.5 35.4L94 38L97.5 38.7"
+    ]
+   ],
+   "text": [
+    [
+     134,
+     72,
+     "a strawberry"
+    ],
+    [
+     75,
+     76,
+     "DNA, white, in the spirit"
+    ],
+    [
+     150,
+     22,
+     "strands rise"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Predict and chill. Put the spirit in the freezer at least an hour before you start. In your notebook write: 'I think that we will see...' and write what you expect. Draw it. A real DNA molecule is about 2 nanometres wide. That is 25,000 times thinner than a hair, so you cannot see one with your eyes. What do you think you will see when a lot of them are together?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I think we will see: ________",
+      "My drawing:",
+      "Spirit in the freezer at: ____ o'clock"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Mix the soapy water. In a glass stir 100 ml of water, 1 teaspoon of dish-washing liquid and a pinch of salt. Stir slowly. Try not to make foam, because foam makes the watching harder. The soap breaks open the skins of cells, which are made of fat. The salt will help the DNA clump together later.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 16h40v48h-40Z"
+      ],
+      [
+       "soft",
+       "M70 32h40v32h-40Z"
+      ],
+      [
+       "thin",
+       "M70 32H110"
+      ],
+      [
+       "cut",
+       "M140 24L114 38M116 35L114 38L117.6 38"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       76,
+       "water + soap + salt"
+      ],
+      [
+       158,
+       20,
+       "stir slowly"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mash the strawberries. Take the green tops off. Put the berries in the bag, close it, and press with your fingers for two minutes until there are no lumps. Mashing breaks the fruit into small groups of cells. Add 4 tablespoons of the soapy water, press again for two minutes, and leave for ten minutes. The soap now has time to open the cells and free the DNA.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 12h60v50h-60Z"
+      ],
+      [
+       "red",
+       "M52 40C52 34 66 34 66 40C66 46 59 50 59 50C59 50 52 46 52 40Z"
+      ],
+      [
+       "red",
+       "M72 32C72 26 86 26 86 32C86 38 79 42 79 42C79 42 72 38 72 32Z"
+      ],
+      [
+       "cut",
+       "M130 30L104 36M106.7 33.6L104 36L107.5 37"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       76,
+       "press for 2 minutes"
+      ],
+      [
+       150,
+       24,
+       "then leave"
+      ],
+      [
+       150,
+       36,
+       "10 minutes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Strain it. Put the filter or cloth over the clean glass and pour in the mixture. Let it drip through for a few minutes. Do not squeeze hard. What drips into the glass is a pink liquid with a very great number of DNA molecules from the broken cells, as well as other things from the fruit. Throw away what is left in the filter. The glass should hold about two fingers' depth.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 14h60l-12 18h-36Z"
+      ],
+      [
+       "soft",
+       "M78 40h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M78 40h24v24h-24Z"
+      ],
+      [
+       "thin",
+       "M90 32V40"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       76,
+       "pink liquid drips in"
+      ],
+      [
+       150,
+       22,
+       "filter or cloth"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "A grown-up adds the cold spirit. Tilt the glass and pour the spirit slowly down the inside wall, so that it floats on top of the pink liquid as a clear layer. Pour about as much spirit as there is pink liquid. Do not stir or shake. Keep the spirit away from any flame. DNA does not dissolve in spirit, so where the two meet, the molecules come out of the liquid and clump.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 10h34v56h-34Z"
+      ],
+      [
+       "soft",
+       "M70 40h34v26h-34Z"
+      ],
+      [
+       "thin",
+       "M70 40H104"
+      ],
+      [
+       "cut",
+       "M130 14L96 24M98.5 21.5L96 24L99.5 24.8"
+      ]
+     ],
+     "text": [
+      [
+       87,
+       76,
+       "spirit floats on top"
+      ],
+      [
+       150,
+       14,
+       "pour down the wall"
+      ],
+      [
+       20,
+       40,
+       "pink liquid below"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Watch for five minutes. White cloudy threads rise from the line where the two layers meet. They are many DNA molecules together, with some other stuff from the fruit. Turn a wooden stick slowly in the white layer and the strands will wind round the stick. When you finish, the grown-up pours all the leftovers down the sink with plenty of water, and everyone washes their hands. Measure the white layer with a ruler, in millimetres, and draw it. The harder way: repeat in a second glass with spirit left at room temperature, and in a third with half a banana in place of strawberries. Change only one thing at a time, and write down which glass gave the thickest layer.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Glass 1: strawberry, cold spirit.   White layer: ____ mm",
+      "Glass 2: strawberry, room-temperature spirit.   White layer: ____ mm",
+      "Glass 3: banana, cold spirit.   White layer: ____ mm",
+      "Only one thing changed each time.  Which gave the most?  ________"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What you pulled out, and what each part did",
+    "text": "Every cell in the fruit holds her DNA inside the nucleus. To reach her you had to open two skins, the skin of the cell and the skin of the nucleus. Soap does this, because both skins are made of fat, and soap breaks up fat. Salt helps the DNA molecules, who carry an electric charge, to come together instead of pushing each other apart. Cold spirit does the last step: DNA does not dissolve in spirit, so the molecules gather into strands, and the strands float where the water and the spirit meet.\n\nHonest note: what you see is not pure DNA. It is a clump of a very great number of DNA molecules, with some RNA and some other stuff stuck on. It is the same kind of molecule in the strawberry, in the banana, and in you. All the cells we know of use DNA. Some viruses use RNA instead.",
+    "unit": "sci.genetics.dna-and-rna"
+   },
+   {
+    "kind": "science",
+    "t": "Why strawberries give a lot",
+    "text": "Most human cells carry two sets of chromosomes. The garden strawberry carries eight sets, which is why she gives a lot of DNA. The common banana you buy, the Cavendish, carries three sets. Cavendish banana plants do not make seeds that grow. Farmers grow new plants from cuttings and suckers, so almost every Cavendish banana plant in the world is a clone of the same one. This is why one plant illness can spread so far among them. It happened to an earlier banana, the Gros Michel, in the middle of the last century.",
+    "unit": "sci.plants.new-plants-without-seeds"
+   },
+   {
+    "kind": "maths",
+    "t": "Two metres in a space too small to see",
+    "text": "If all the DNA from one human cell were unwound and stretched in a line, the line would be about 2 metres long. The cell is only about 0.02 mm across. Divide to see how many times longer the DNA is. To see what that means, scale everything up so that the cell is a button, 2 cm across.",
+    "unit": "sci.how-we-know.measuring-things",
+    "worked": [
+     {
+      "t": "DNA in one cell, in mm",
+      "eq": "2 m = 2,000 mm"
+     },
+     {
+      "t": "Cell across, in mm",
+      "eq": "0.02 mm"
+     },
+     {
+      "t": "How many times longer",
+      "eq": "2,000 ÷ 0.02 = 100,000"
+     },
+     {
+      "t": "A 2 cm button, scaled up 1,000 times from the cell, has DNA of",
+      "eq": "2 m × 1,000 = 2 km"
+     }
+    ],
+    "ask": [
+     {
+      "q": "You pour 30 ml of spirit onto 30 ml of pink liquid. What is the ratio of spirit to liquid?",
+      "a": "30 to 30, which is 1 to 1.",
+      "hint": "Divide both by 30."
+     },
+     {
+      "q": "Your white layer is 6 mm thick in glass 1 and 3 mm in glass 2. How many times thicker is glass 1?",
+      "a": "Twice as thick: 6 ÷ 3 = 2.",
+      "hint": "Divide the bigger by the smaller."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "A scientist, some bandages and a substance in the nucleus",
+    "when": "1869 to 1952",
+    "text": "In 1869 a young Swiss doctor named Friedrich Miescher, working in Tübingen in Germany, washed pus from used surgical bandages to get white blood cells. From their nuclei he extracted a substance that was not a protein and was rich in phosphorus. He called the substance nuclein. This is DNA, found by a method like your own. For about seventy years most scientists thought proteins must be the molecules that carry heredity, because DNA seemed too plain. In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty in New York showed that DNA carried a trait from one bacterium to another. In 1952 Martha Chase and Alfred Hershey showed it again, using viruses that attack bacteria."
+   },
+   {
+    "kind": "people",
+    "who": "Martha Chase (1927 to 2003) and Alfred Hershey",
+    "t": "The kitchen blender and the virus",
+    "text": "Martha Chase worked in Alfred Hershey's laboratory on Long Island. In 1952 the two of them labelled the DNA of a virus with one kind of radioactive atom and her protein with another, let the virus infect bacteria, and then shook the bacteria in a kitchen blender to knock the empty virus coats off. The bacteria contained the radioactive DNA, not the protein. So DNA is what a virus puts into a cell to be copied.",
+    "credit": "Chase did much of the bench work. Hershey received a Nobel Prize in 1969 and Chase was not named in it."
+   }
+  ],
+  "try_next": "Try another fruit or vegetable: a kiwi, an onion, a peeled green pea, a tomato, or a piece of liver bought by a grown-up. Which gives the most? Try the pea and the banana side by side. Why might one give more than another? Write your guess before you test.",
+  "after": "You can now see DNA with your own eyes, and say what the soap, the salt and the cold spirit each did. Here is a question to think about. You pulled the DNA from a strawberry and you could do the same for a person. What does it mean that all of us are made of the same kind of molecule?",
+  "topics": [
+   "sci.genetics",
+   "sci.what-is-life"
+  ],
+  "words": [
+   "dna",
+   "cell",
+   "gene"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Predict and chill",
+    "text": "Write what you think you will see and draw it. Put the spirit in the freezer. Read the safety line with a grown-up."
+   },
+   {
+    "day": 2,
+    "t": "Pull out the DNA",
+    "text": "Mix the soapy water, mash, strain, and let the grown-up pour the spirit. Watch, measure, and draw.",
+    "wait": "Leave the mashed fruit 10 minutes before straining."
+   },
+   {
+    "day": 3,
+    "t": "A fair test",
+    "text": "Repeat with room-temperature spirit and with a banana. Compare the layers. Answer the two sums."
+   }
+  ]
+ },
+ {
+  "id": "coinbabies",
+  "name": "Coin-flip babies: how parents' versions mix",
+  "level": 4,
+  "idea": "A parent has two versions of each gene, and passes only one to a child, picked by chance. A coin flip can stand in for that pick. Tallying many pretend babies shows what chance does, and what it cannot decide.",
+  "need": "four coins (two coins for each of two pretend parents), small paper stickers or tape to mark them, a pencil, a sheet of paper ruled into a chart, a ruler, a notebook, and one or two other people to play and to add their tallies",
+  "about": "You will play a game that makes pretend babies for two pretend parents, called Moli birds. The parents each hold two coins, one for the colour of the feathers and one for the crest. It takes about 40 minutes for 20 babies. The easy way is one coin for each parent, for the feather colour only, and 10 babies. The harder way is both traits, 20 babies, and then adding your tallies to those of friends to reach 100 babies. The Moli bird is made up, and her rules are simple on purpose. Real genes and real families are much more mixed, and the last step says how.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M31 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "paper",
+     "M31 56a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "paper",
+     "M74 24a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "paper",
+     "M74 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "paper",
+     "M129 40a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+    ],
+    [
+     "cut",
+     "M88 26L126 38M122.5 38.7L126 38L123.5 35.4"
+    ],
+    [
+     "cut",
+     "M88 54L126 44M123.4 46.5L126 44L122.5 43.1"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     40,
+     "parent"
+    ],
+    [
+     140,
+     62,
+     "baby"
+    ],
+    [
+     165,
+     24,
+     "a flip each"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Meet the Moli birds and set the rules. Each Moli has two copies of a feather-colour gene. There are two versions: B (blue) and b (yellow). A blue Moli can be BB or Bb. A yellow Moli is bb. B is called the dominant version, because when B is there the feathers are blue. A dominant version is not stronger, and she is not always the most common. Dominant only means that the trait shows whenever this version is there. The crest gene is the same: C gives a crest, c gives none. Both parents are Bb and Cc. They are blue with crests, and each carries a hidden yellow and a hidden no-crest.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Feathers:  B = blue (dominant)   b = yellow",
+      "Crest:  C = crest (dominant)   c = no crest",
+      "Each parent:  B b  and  C c",
+      "Heads = the big letter.  Tails = the small letter."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Mark the coins. Stick a paper sticker on each coin to say what it is: 'mother feather', 'father feather', 'mother crest', 'father crest' (or use two kinds of coin, a one-rupee and a two-rupee, and say which is which). The coin stands for the choice that a parent makes, when she gives one of her two versions to a baby. Each version has an equal chance, so a coin is fair for it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M31 30a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "paper",
+       "M71 30a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "paper",
+       "M111 30a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "paper",
+       "M151 30a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       54,
+       "mother"
+      ],
+      [
+       40,
+       64,
+       "feather"
+      ],
+      [
+       80,
+       54,
+       "father"
+      ],
+      [
+       80,
+       64,
+       "feather"
+      ],
+      [
+       120,
+       54,
+       "mother"
+      ],
+      [
+       120,
+       64,
+       "crest"
+      ],
+      [
+       160,
+       54,
+       "father"
+      ],
+      [
+       160,
+       64,
+       "crest"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make baby 1. Flip the mother's feather coin and the father's feather coin. Heads is B and tails is b. Write the two letters in the chart. If at least one is B, the baby is blue. If both are b, the baby is yellow. Then flip the two crest coins. If at least one is C the baby has a crest. Write what the baby looks like: for example, 'blue with crest', or 'yellow, no crest'. The easy way: flip only the two feather coins.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Baby 1:  feather  __ __  →  ______    crest  __ __  →  ______",
+      "Baby 2:  feather  __ __  →  ______    crest  __ __  →  ______",
+      "Baby 3:  feather  __ __  →  ______    crest  __ __  →  ______",
+      "(and so on, down to baby 20)"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make 20 babies. Go on until the chart has 20 lines. Take turns if you play with someone. Do not choose the flips. Do not re-flip because the result was a surprise: chance does not follow your wishes. Count the babies in each of four groups: blue with crest, blue without, yellow with crest, yellow without.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 66H170"
+      ],
+      [
+       "paper",
+       "M44 22h18v44h-18Z"
+      ],
+      [
+       "paper",
+       "M80 52h18v14h-18Z"
+      ],
+      [
+       "paper",
+       "M116 50h18v16h-18Z"
+      ],
+      [
+       "paper",
+       "M152 60h14v6h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       53,
+       76,
+       "blue crest"
+      ],
+      [
+       89,
+       76,
+       "blue none"
+      ],
+      [
+       125,
+       76,
+       "yellow crest"
+      ],
+      [
+       160,
+       76,
+       "yellow none"
+      ],
+      [
+       100,
+       14,
+       "your tally goes here"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Compare with what chance predicts. For one gene, with parents that are both Bb, about 3 in 4 babies are blue and 1 in 4 yellow, so in 20 babies about 15 blue and 5 yellow. For both genes together the four groups are in the ratio 9 : 3 : 3 : 1, which in 20 babies is about 11, 4, 4 and 1. Did your 20 babies match? Probably not exactly. Write by how much they differed. Then add the tallies from the other players, and from friends and family if you can, until you reach 100 babies. Do the numbers come closer to the predictions?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Blue : yellow in my 20 babies  =  ____ : ____",
+      "Predicted for 20 babies  =  15 : 5",
+      "All players together, ____ babies  =  ____ : ____",
+      "Did more babies bring the ratio closer to 3 : 1?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Change one rule and predict first. What if the father is BB? (He always gives a B: do not flip his feather coin.) Write a prediction for how many yellow babies in 20, then play. Next, make the mother Bb and the father bb (his coin is always tails). Predict, and play. Then write what the game cannot show. The coins stand for the pick of a version only. Real traits are shaped by many genes together and by food, health and surroundings. A baby's genes are not a destiny. Chance picks which versions go on, and the life she lives does the rest.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M41 26a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "paper",
+       "M41 56a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "paper",
+       "M86 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "dark",
+       "M86 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M139 40a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "cut",
+       "M100 28L136 38M132.5 38.8L136 38L133.4 35.5"
+      ],
+      [
+       "cut",
+       "M100 54L136 44M133.4 46.5L136 44L132.5 43.2"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       40,
+       "Bb"
+      ],
+      [
+       50,
+       70,
+       "BB"
+      ],
+      [
+       150,
+       62,
+       "predict, then play"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What a gene is, and what 'a version' means",
+    "text": "A gene is a stretch of DNA that holds the recipe for one protein or one RNA. Each of your cells holds two copies of most genes, one from each parent. The two copies are not always the same. Different forms of the same gene are called versions of the gene, or alleles. The sex cells, the egg and the sperm, each carry just one copy of each pair, picked by chance, and a baby has two again when they meet. The DNA and RNA that do this work are living molecules, and the cell moves and checks them with great care.\n\nIn the Moli, a bird with B and b is blue because the B recipe makes a working blue pigment, and one working copy is enough. A yellow bird has two b copies, and so none of the blue pigment. The same pattern is found in some real traits. The wrinkled pea of Mendel's garden is wrinkled because a piece of extra DNA has landed inside the gene for an enzyme that makes starch. Madan Bhattacharyya and his colleagues in England found this in 1990. Very few traits in people are so simple.",
+    "unit": "sci.evolution.inheritance"
+   },
+   {
+    "kind": "maths",
+    "t": "Chance, ratios, and a sample that is too small",
+    "text": "Each flip has two outcomes, each with a chance of 1 in 2. A baby gets two flips, so there are four equal outcomes. Three of them give a blue baby. That is the 3 : 1. But a ratio is a promise about very many babies, not about 20. In 20 babies, about 15 will be blue, and you will often see 13 or 17. Counting 20 is like tasting one spoon of a big pot of dal: it tells you something, and not everything. The more babies you count, the closer you get. Gregor Mendel counted 7,324 round and wrinkled peas from one cross and got 5,474 round and 1,850 wrinkled, a ratio of about 2.96 to 1. In 1936 the statistician R. A. Fisher said that Mendel's counts are closer to the 3 : 1 than chance usually gives, and people still argue about why.",
+    "unit": "math.probability.likely-and-unlikely",
+    "worked": [
+     {
+      "t": "Flip 1, flip 2",
+      "eq": "B B, B b, b B, b b"
+     },
+     {
+      "t": "Each has a chance of",
+      "eq": "1/2 × 1/2 = 1/4"
+     },
+     {
+      "t": "Blue means at least one B",
+      "eq": "3 of the 4, or 3/4"
+     },
+     {
+      "t": "Blue babies in 20, on average",
+      "eq": "20 × 3/4 = 15"
+     },
+     {
+      "t": "Yellow babies in 20, on average",
+      "eq": "20 × 1/4 = 5"
+     }
+    ],
+    "ask": [
+     {
+      "q": "In 20 babies, you got 8 yellow. Is that very strange?",
+      "a": "No. It will happen in about 1 group of 20 in 10. Most groups of 20 have between 2 and 8 yellow babies. With 100 babies, 8 yellow would be strange.",
+      "hint": "The average is 5, and chance spreads the answer a few either side."
+     },
+     {
+      "q": "The father is BB and the mother is Bb. What fraction of the babies can be yellow?",
+      "a": "None. The father always gives B, so every baby has at least one B.",
+      "hint": "A yellow baby needs two b."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Mendel, and the many people behind the peas",
+    "when": "1799 to 1905",
+    "text": "Farmers had bred plants and animals for thousands of years and knew that traits run in families and can skip a generation. In 1799 Thomas Andrew Knight in England crossed pea varieties and reported that some traits seem to vanish in the first generation and come back in the next. He did not count. Gregor Mendel, a monk in the Augustinian abbey at Brünn (now Brno, in the Czech Republic), did. Between 1856 and 1863 he grew some 28,000 plants, mostly peas, crossing them by hand with a brush and counting each seed. He read his results to the natural science society of Brünn in 1865 and published them in 1866. For thirty-four years few paid attention. In 1900 Hugo de Vries, Carl Correns and Erich von Tschermak found the same ratios and then found Mendel's paper. William Bateson gave the new science its name, genetics, in 1905."
+   },
+   {
+    "kind": "people",
+    "who": "Edith Rebecca Saunders (1865 to 1945), with William Bateson and Reginald Punnett",
+    "t": "The woman who tested Mendel's rule on many plants",
+    "text": "Edith Rebecca Saunders worked at Newnham College, Cambridge. With William Bateson she tested Mendel's rule on plants such as stocks and sweet peas. It held on many of them. In sweet peas, with Reginald Punnett, they found pairs of traits that did not mix freely but tended to stay together, an early clue to what is now called linkage: genes that sit close together on one chromosome travel together.",
+    "credit": "Mendel's own helpers, such as the garden workers of the abbey, are not named. His sister Theresia, according to his biographers, gave up her share of the family property so that he could study."
+   }
+  ],
+  "try_next": "Make a second game with a trait that has three possible outcomes, such as a die for 'red, green or yellow'. Does your 20-baby tally match what you predict? How many babies would you need to feel sure?",
+  "after": "You can now say what a gene is, make pretend babies from two parents' versions, and say why a ratio such as 3 : 1 needs many babies. Here is a question to think about. If chance picks which versions pass on, and surroundings matter too, what part of a person is 'in the genes'?",
+  "topics": [
+   "sci.order-chaos",
+   "math.probability",
+   "sci.evolution"
+  ],
+  "words": [
+   "chance",
+   "likely",
+   "inherit",
+   "alike"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Rules and coins",
+    "text": "Read the rules of the Moli. Mark the coins. Make and tally the first ten babies."
+   },
+   {
+    "day": 2,
+    "t": "Twenty babies, a hundred babies",
+    "text": "Finish 20. Compare with 15 : 5 and 9 : 3 : 3 : 1. Add the tallies of others to reach 100."
+   },
+   {
+    "day": 3,
+    "t": "Change a rule",
+    "text": "Make the father BB, predict, and play. Make the father bb, predict, and play. Write what the game cannot show."
+   }
+  ]
+ },
+ {
+  "id": "seedsaving",
+  "name": "Save seeds, grow two lines, compare",
+  "level": 5,
+  "idea": "A seed carries DNA from a parent plant, and the plant that grows from her may be like or unlike the parent. Seed-keepers have saved and compared seeds for thousands of years, and so did Mendel. You will do the same with two lines of a bean, a pea or a tomato, and judge by counting.",
+  "need": "seeds of two kinds of the same plant (two kinds of whole dried peas, rajma or lobia from a grain shop or a farmer, or two kinds of tomato from a seed-keeper or a ripe tomato), a plate and a damp cloth, two pots or tubs with holes and the same soil, labels, a ruler, a notebook, paper envelopes or small jars. For the harder way: a small jar of ash or dried neem leaves for storing seeds",
+  "about": "You will save seeds, test that they are alive, plant two lines side by side in the same way, measure them for weeks, and then compare the seeds that the new plants make with the ones you began with. Starting takes about an hour, but the results come in two to four months, and the project is mostly waiting and noticing. The easy way is one line: plant her, and compare the new seeds with the old. The harder way is two lines, five plants in each, measured every week, with the average and a fair-test chart. You can plant any time of year that suits the plant. Ask a farmer or a plant nursery in your place when. Peas like cool weather and beans and tomatoes like warm.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 50C34 36 56 34 60 48C62 56 54 62 44 62C36 62 30 58 30 50Z"
+    ],
+    [
+     "paper",
+     "M70 50C74 36 96 34 100 48C102 56 94 62 84 62C76 62 70 58 70 50Z"
+    ],
+    [
+     "thin",
+     "M130 62V40"
+    ],
+    [
+     "paper",
+     "M130 44C122 36 120 28 128 24C132 30 132 38 130 44Z"
+    ],
+    [
+     "paper",
+     "M130 44C138 36 140 28 132 24"
+    ],
+    [
+     "cut",
+     "M106 46L118 46M114.8 47.7L118 46L114.8 44.3"
+    ]
+   ],
+   "text": [
+    [
+     65,
+     76,
+     "two lines of seeds"
+    ],
+    [
+     150,
+     62,
+     "two lines of plants"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose two lines and describe them. A line is seeds of one kind. Use whole dried peas, rajma or lobia, or tomato seeds, of two kinds that look different: for example a red and a speckled rajma, or two kinds of tomato. Get them from a farmer, a seed-keeper, a neighbour or a grain shop. Look at the label: seeds called 'hybrid' or 'F1' are a mix of two parent lines, and their children will not come true. They are good fun to grow, but not for this project. For each line, write the colour, the shape, the length of 10 seeds in millimetres, and who grew them.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M36 38a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "paper",
+       "M116 38a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "red",
+       "M44 38a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "dark",
+       "M124 38a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       66,
+       "line A"
+      ],
+      [
+       130,
+       66,
+       "line B"
+      ],
+      [
+       90,
+       14,
+       "colour, size, who grew them"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test that the seeds are alive. Put 10 seeds of each line on a damp cloth on a plate, label them, and cover with another damp cloth. Keep the cloth damp and out of direct sun. After 3 days and again after 5, count how many have sprouted a root. Write the number as a number out of 10, and as a percentage. Seeds that are old, or were heated, may not sprout. Plant only seeds that did.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 30h80v8h-80Z"
+      ],
+      [
+       "soft",
+       "M64 24h72v6h-72Z"
+      ],
+      [
+       "dark",
+       "M73 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M91 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M109 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M125 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M76 25C78 30 74 32 76 34"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       56,
+       "10 seeds on damp cloth"
+      ],
+      [
+       100,
+       68,
+       "count the sprouts"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Plant two pots in exactly the same way. Fill two pots with the same soil from the same sack. Plant 5 sprouted seeds of line A in one and 5 of line B in the other, each about 2 cm deep and 5 cm apart. Label each pot. Put them side by side in the same light and give them the same water, the same amount, at the same time. If you give one pot more, you will not know if the seeds or the care made the difference. This is a fair test.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 40h40l-6 24h-28Z"
+      ],
+      [
+       "paper",
+       "M120 40h40l-6 24h-28Z"
+      ],
+      [
+       "red",
+       "M47 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "red",
+       "M59 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M127 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M139 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       76,
+       "line A"
+      ],
+      [
+       140,
+       76,
+       "line B"
+      ],
+      [
+       100,
+       20,
+       "same soil, light and water"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure and write once a week. For each plant measure the height from the soil to the top in centimetres, and count the leaves. Note the day of the first flower, and the first pod or fruit. Take a photo from the same place each week. At the end of the first month, find the average height for each line: add the five heights, and divide by 5. Are the lines different? By how much? Are the five plants in each line all alike? A few plants can differ by chance, so look at all five.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Week __   A: __ cm __ cm __ cm __ cm __ cm   average __",
+      "Week __   B: __ cm __ cm __ cm __ cm __ cm   average __",
+      "First flower:  A ____ days    B ____ days",
+      "Are the lines different? By how much?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Wait, then save. Let the pods or fruits stay on the plant until they are fully ripe: bean and pea pods go brown and dry, and rattle; tomatoes go soft and fully coloured. Collect the seeds from each line separately. For tomatoes, scoop the seeds with their jelly into a little water, leave for 2 to 3 days until a thin skin of mould forms, then rinse and dry on a plate. Dry all seeds in the shade for a week. Then compare: do the new seeds look like the seeds you planted? Same colour? Same size? Count how many of each kind.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 44C40 34 70 34 80 44C70 54 40 54 30 44Z"
+      ],
+      [
+       "dark",
+       "M41 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M52 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M63 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M106 44a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "red",
+       "M115 44a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M88 44L104 44M100.8 45.7L104 44L100.8 42.3"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       66,
+       "new pod, new seeds"
+      ],
+      [
+       120,
+       70,
+       "compare with the first"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Store and share. Keep each line's seeds in a labelled envelope or small jar in a cool, dry, dark place, with the name, the year and who grew them. In many Indian villages seeds have been kept dry in earthen pots with ash or dried neem leaves. You can try one jar with ash or neem and one without, and check them after some months to see which keeps more seeds good. Then give some seeds to someone else. A seed is saved best by being grown and passed on.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Line:  ________   Year:  ______   Grown by:  ________",
+      "Jar 1:  with ash or neem   Jar 2:  without",
+      "After ___ months, sprouted out of 10:  Jar 1 ___   Jar 2 ___",
+      "Given to:  ________"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why seeds of the same plant can be like her, or not",
+    "text": "Pea and bean plants, and most tomatoes, usually pollinate their own flowers, so the seeds carry only the genes of the one plant, and the new plants are usually just like the mother plant. A line like that is called a true line. Plants that are cross-pollinated, by bees or the wind, get a different mix of genes in every seed. Packet seeds called F1 hybrids are made on purpose by crossing two true lines. Plants grown from F1 seeds are alike each other, but their own seeds split into many kinds, just like the Moli babies.\n\nMendel chose seven traits in peas that come in two clear forms: round or wrinkled seeds, yellow or green seeds, purple or white flowers, smooth or pinched pods, green or yellow pods, flowers along the stem or at the tip, and tall or short plants. Most traits are not like this. Your plants will also differ because of soil, sun and water, which is why the two pots must be treated the same.",
+    "unit": "sci.seeds-and-life-cycles.seed-dispersal"
+   },
+   {
+    "kind": "maths",
+    "t": "Percentages, averages and how many plants is enough",
+    "text": "A percentage is a number out of 100. If 8 of 10 seeds sprout, that is 80 out of 100, or 80 per cent. An average is found by adding and dividing. It gives one number for a line of five plants. But five plants is a small sample. If two plants in line A are taller by chance, the average may mislead you. Scientists plant as many as they can, and repeat the experiment. If you can, ask a friend to grow the same two lines, and compare.",
+    "unit": "math.data.sorting-and-tallies",
+    "worked": [
+     {
+      "t": "Seeds sprouted, out of 10",
+      "eq": "8 of 10 = 80 per cent"
+     },
+     {
+      "t": "Heights of line A in cm",
+      "eq": "30, 34, 28, 36, 32"
+     },
+     {
+      "t": "Add them up",
+      "eq": "30 + 34 + 28 + 36 + 32 = 160"
+     },
+     {
+      "t": "Divide by the number of plants",
+      "eq": "160 ÷ 5 = 32 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Line B has heights 25, 27, 31, 24 and 28 cm. What is the average, and which line is taller on average?",
+      "a": "135 ÷ 5 = 27 cm. Line A, at 32 cm, is taller on average by 5 cm.",
+      "hint": "Add, then divide by 5."
+     },
+     {
+      "q": "6 of 10 seeds in line B sprouted. What per cent is that?",
+      "a": "60 per cent.",
+      "hint": "6 out of 10 is the same as 60 out of 100."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Ten thousand years of saving seeds",
+    "when": "about 10,000 years ago to today",
+    "text": "Farmers began to save the seeds of the plants they liked more than 10,000 years ago, and over time turned wild grasses into rice, wheat, millets and maize. In many farming communities, women have been the main keepers of seed: they choose which seeds to keep, store them, and share them. Mendel's experiments came from that old practice: he crossed and counted what farmers and gardeners had long seen. After 1900, when his paper was found, breeders began to use his rules on purpose. Farmers' own breeding never stopped. Dadaji Khobragade, a farmer with a very small plot in Nanded village in Chandrapur district, Maharashtra, noticed some unusual plants in his rice field in the 1980s, saved their seed and over several seasons bred the fine-grained rice called HMT."
+   },
+   {
+    "kind": "people",
+    "who": "Barbara McClintock (1902 to 1992) and Harriet Creighton",
+    "t": "The spotted maize kernels",
+    "text": "Barbara McClintock grew maize at Cold Spring Harbor in New York and studied the coloured spots on her kernels. In 1931 she and her student Harriet Creighton showed that when traits are reshuffled, the chromosomes have really swapped pieces. In the 1940s she saw that a piece of DNA could move from place to place, and when the moving piece landed in a gene for colour, the kernel showed a spot. She called them controlling elements, and they are now called jumping genes, or transposons. She reported her work in 1950 and 1951. Many other scientists did not understand it, and she later said that the response was puzzlement and sometimes hostility. In the 1960s and 70s jumping genes were found in bacteria, yeast and other living beings, and in 1983 she won the Nobel Prize alone.",
+    "credit": "The wrinkled peas of Mendel's garden turned out to be an example, too: in 1990 scientists found that a piece of extra DNA of the jumping kind had landed in a gene of the wrinkled peas."
+   },
+   {
+    "kind": "people",
+    "who": "E. K. Janaki Ammal (1897 to 1984)",
+    "t": "Counting chromosomes in sugarcane",
+    "text": "Janaki Ammal was born in Tellicherry (Thalassery), Kerala, studied botany in Madras and earned a doctorate in the USA. In 1934 she joined the Sugarcane Breeding Institute at Coimbatore. Her skill was in chromosomes: she counted them in cane after cane and in the cane's wild relatives, and her counts showed which plants could be crossed and what their children would be like. She made crosses between sugarcane and other grasses that few thought possible. In England she wrote the 'Chromosome Atlas of Cultivated Plants' (1945) with C. D. Darlington. In her eighties she spoke out to save the Silent Valley forest in Kerala, which became a national park in 1984, the year she died.",
+    "credit": "By most accounts she faced hostility at Coimbatore as an unmarried woman from a community thought low in caste, and it is one reason she left. The first successful Coimbatore canes were bred before her time by T. S. Venkataraman and C. A. Barber. Her part was the chromosome science that guided later crosses. She received the Padma Shri in 1977."
+   },
+   {
+    "kind": "people",
+    "who": "Rahibai Popere, Cheruvayal Raman and the women of the Deccan Development Society",
+    "t": "Seed-keepers of India",
+    "text": "Rahibai Soma Popere was born in 1964 in Kombhalne village, Akole, in Ahmednagar district, Maharashtra, in the Mahadev Koli community. She has had no formal schooling. She grows many crops on her farm, keeps and shares seeds of local varieties with women's self-help groups, and teaches farmers and students how to choose seed. The scientist Raghunath Mashelkar called her the Seed Mother. She was named among the BBC's 100 Women in 2018 and received the Padma Shri in 2020. Cheruvayal Raman, a tribal farmer of Wayanad in Kerala, kept more than 55 kinds of rice on his small farm at Kammana and was called Nellachan, the father of paddy seeds. He received the Padma Shri in 2023. In Telangana the women's groups, the sanghams, of the Deccan Development Society have kept and grown local millets, and received the UNDP Equator Prize in 2019.",
+    "credit": "Reports differ on how many varieties each keeper holds, from a few dozen to over a hundred, so we give no number. Most seed-keepers are never given a prize, and their names are not written down."
+   }
+  ],
+  "try_next": "Ask an older person in your family or street what seeds they saved, and how they kept them. Write down the names of the varieties, and plant one that nobody sells. You may be a keeper of a kind that is becoming rare.",
+  "after": "You can now test seeds, plant two lines in a fair way, compare the next generation with the first, and keep the seeds for others. Here is a question to think about. If a farmer saves seed from only the plants she likes best, year after year, what happens to the kind? What might be lost?",
+  "topics": [
+   "sci.seeds-and-life-cycles",
+   "sci.plants",
+   "sci.genetics"
+  ],
+  "words": [
+   "seed",
+   "plant",
+   "pollination",
+   "gene"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Choose and describe",
+    "text": "Pick two lines. Record colour, size and who grew them. Start the sprouting test on a damp cloth."
+   },
+   {
+    "day": 2,
+    "t": "Count and plant",
+    "text": "Count the sprouts. Plant five sprouted seeds of each line in matching pots, and label them. Water both the same.",
+    "wait": "Seeds sprout in 3 to 10 days."
+   },
+   {
+    "day": 3,
+    "t": "Set up the weekly chart",
+    "text": "Draw the chart and make the first measurements. Prepare two envelopes or jars for the new seeds.",
+    "wait": "Flowers come in 4 to 8 weeks. Ripe pods and fruits come in 2 to 4 months. Measure every week. Compare the new seeds with the old ones when they are ready."
+   }
+  ]
+ }
+]

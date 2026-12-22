@@ -369,7 +369,7 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
-data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay', 'cloth', 'boardgames', 'maps', 'kinetic')}
+data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay', 'cloth', 'boardgames', 'maps', 'kinetic', 'dance', 'magic', 'quiz', 'debate', 'fossils', 'heredity')}
 
 # IAm's teaching rules (app/content/IAM_TUTOR.md): each "## name" section is one piece of his prompt
 _iam = open(os.path.join(APP, 'content', 'IAM_TUTOR.md')).read().split('\n## ')[1:]
