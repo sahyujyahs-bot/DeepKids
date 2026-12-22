@@ -1,0 +1,100 @@
+{
+  "sci.planet-earth.rocks": [
+    {
+      "id": "cooling-crystals",
+      "title": "Slow cooling, big crystals",
+      "why": "Cool melted rock fast or slowly and see why granite has big grains and basalt has tiny ones."
+    }
+  ],
+  "sci.habitats.lands-and-lives": [
+    {
+      "id": "wet-side-dry-side",
+      "title": "Wet side, dry side of a hill",
+      "why": "Raise the Western Ghats in the path of a wet wind and see the rain fall on one side only."
+    }
+  ],
+  "sci.habitats.city-nature": [
+    {
+      "id": "shade-road",
+      "title": "Sun road, shade road",
+      "why": "Move the Sun through the day and plant trees to see how much of a road they shade."
+    }
+  ],
+  "sci.environment.conservation": [
+    {
+      "id": "borewell-bank",
+      "title": "Groundwater is a bank account",
+      "why": "Pump water out, let rain soak in, and watch the water table rise or fall over the years."
+    }
+  ],
+  "sci.sky.life-beyond-earth": [
+    {
+      "id": "just-right-water",
+      "title": "Just right for water",
+      "why": "Change the star, the distance and the air of a planet to find where water can stay liquid."
+    }
+  ],
+  "sci.senses.five-senses": [
+    {
+      "id": "where-is-the-sound",
+      "title": "Where is the sound?",
+      "why": "Move a sound round a head and see which ear hears first, and by how little."
+    }
+  ],
+  "sci.senses.perception": [
+    {
+      "id": "bumps-or-dents",
+      "title": "Bumps or dents?",
+      "why": "Move the light over a plate of bumps and dents and catch the brain guessing that light comes from above."
+    }
+  ],
+  "sci.mind.thinking-without-brains": [
+    {
+      "id": "run-and-tumble",
+      "title": "Run and tumble",
+      "why": "Watch bacteria find sugar with one simple rule, then switch their sensing off."
+    }
+  ],
+  "sci.nothing-and-forever.infinity": [
+    {
+      "id": "halving-strip",
+      "title": "The halving strip",
+      "why": "Keep cutting a strip in half and see endless pieces add up to one whole strip."
+    }
+  ],
+  "sci.order-chaos.cause-and-effect": [
+    {
+      "id": "domino-line",
+      "title": "The domino line",
+      "why": "Set the gap, take a domino out, push the first, and see where the chain of causes stops."
+    }
+  ],
+  "sci.making-things.houses-and-shelter": [
+    {
+      "id": "push-the-frame",
+      "title": "Push the frame",
+      "why": "Push a square frame and a triangle frame, then add a brace to see why triangles hold buildings up."
+    }
+  ],
+  "sci.making-things.cloth": [
+    {
+      "id": "weave-a-cloth",
+      "title": "Weave a cloth",
+      "why": "Follow one weft thread over and under the warp, change the pattern, and pull the cloth on the slant."
+    }
+  ],
+  "sci.light.light-carries-messages": [
+    {
+      "id": "over-the-curve",
+      "title": "A signal over the curve of the Earth",
+      "why": "Raise a lamp and a watcher until the straight line of light clears the curve of the Earth."
+    }
+  ],
+  "sci.how-we-know.models-and-diagrams": [
+    {
+      "id": "bee-dance",
+      "title": "The bee's dance is a map",
+      "why": "Move the flowers and see how the bee's dance changes to show the way and the distance."
+    }
+  ]
+}
