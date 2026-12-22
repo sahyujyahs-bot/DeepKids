@@ -1330,7 +1330,7 @@
     "kind": "history",
     "t": "Sorting life before anyone drew a family tree",
     "when": "from about 2,500 years ago to 1837",
-    "text": "People have always sorted living beings, and Indian thinkers did so with care. The Chandogya Upanishad groups them by how they begin: born from an egg, born alive, or sprouting from a seed. Later texts, including the medical works linked with the names of Charaka and Sushruta, add a fourth group for the small creatures who seem to arise from warmth and damp. Jain teachers sorted living beings by how many senses each has, from one sense to five, and taught that every one of them, down to the smallest, is someone who feels.\n\nIn 1735 Carl Linnaeus in Sweden set out the system of nested groups that biologists still use, and he put humans in the same group as apes and monkeys. But for Linnaeus the groups were just a tidy arrangement. In July 1837 a young Charles Darwin drew a small branching sketch in a notebook and wrote two words above it: 'I think'. The idea in the sketch was that the nested groups are a family tree. Groups sit inside groups because branches grew from branches."
+    "text": "People have always sorted living beings, and Indian thinkers did so with care. The Chandogya Upanishad groups them by how they begin: born from an egg, born alive, or sprouting from a seed. Later texts, including the medical works linked with the names of Charaka and Sushruta, add a fourth group for the small creatures who seem to arise from warmth and damp. Jain teachers sorted living beings by how many ways of sensing the world each has, from those that sense only by touch to those that also taste, smell, see and hear, and taught that every one of them, down to the smallest, is someone who feels.\n\nIn 1735 Carl Linnaeus in Sweden set out the system of nested groups that biologists still use, and he put humans in the same group as apes and monkeys. But for Linnaeus the groups were just a tidy arrangement. In July 1837 a young Charles Darwin drew a small branching sketch in a notebook and wrote two words above it: 'I think'. The idea in the sketch was that the nested groups are a family tree. Groups sit inside groups because branches grew from branches."
    },
    {
     "kind": "people",
@@ -2424,7 +2424,7 @@
   "level": 5,
   "idea": "Living beings differ, some differences are passed on, and those who are harder to find leave more young. Do that for many generations and the whole group changes. Nobody plans it and nobody chooses: it is what is left.",
   "need": "a printed or patterned cloth (an old bedsheet, sari or dupatta with a busy pattern is best), coloured paper or old magazine pages in three colours, a hole punch (or scissors and a ruler to cut squares of 5 mm), a cup, a kitchen timer or phone, a helper, a die, a notebook, squared or graph paper, a pencil and three coloured pens",
-  "about": "You will make 60 paper dots in three colours, scatter them on a cloth, and be a hungry bird for 15 seconds at a time. The ones you leave behind each leave young of their own colour. After four rounds you count what the group has become, draw a graph, and ask whether it would happen the same way next time. It takes about 90 minutes in three sittings. The easy way is to play four rounds and write the counts. The harder way is to work out the share of each colour with ratios, repeat the first round three times to test for luck, and play again on a different cloth. The dots stand for small beetles or grasshoppers: they are paper, and nobody is hurt.",
+  "about": "You will make 60 paper dots in three colours, scatter them on a cloth, and be a hungry bird who takes 30 dots at a time. The ones you leave behind each leave young of their own colour. After four rounds you count what the group has become, draw a graph, and ask whether it would happen the same way next time. It takes about 90 minutes in three sittings. The easy way is to play four rounds and write the counts. The harder way is to work out the share of each colour with ratios, repeat the first round three times to test for luck, and play again on a different cloth. The dots stand for small beetles or grasshoppers: they are paper, and nobody is hurt.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -2766,7 +2766,7 @@
     }
    },
    {
-    "t": "Be the hungry bird. When your helper says go, pick up dots one at a time, with finger and thumb, and drop each into the cup. Take whichever you see first. Go on for 15 seconds, and stop when your helper says stop. Do not look for a colour: pick what you find. A real bird is hungry too, and has to hunt in the time she has. Count the dots left on the cloth, by colour. Write them in the table.",
+    "t": "Be the hungry bird. When your helper says go, pick up dots one at a time, with finger and thumb, and drop each into the cup. Take whichever you see first. Go on until you have picked up 30 dots, then stop. Your helper can count them for you. Do not look for a colour: pick what you find. A real bird is hungry too, and has to hunt in the time she has. Count the dots left on the cloth, by colour. Write them in the table.",
     "pic": {
      "k": "cards",
      "c": [
@@ -2780,7 +2780,7 @@
     }
    },
    {
-    "t": "The survivors have young. Each dot left on the cloth has one young, of the same colour. Make new dots of each colour to match the number left. Now there are twice as many dots as survivors. The cloth only has room for 60, so look away and thin them: take dots out of the pile at random, with your eyes shut, until 60 are left. Count them by colour. That is the next generation. Write the three numbers in the table, and hunt again.",
+    "t": "The survivors have young. Each dot left on the cloth has one young, of the same colour. Make new dots of each colour to match the number left. Now there are 60 dots again: 30 survivors and 30 young. Count them by colour. That is the next generation. Write the three numbers in the table, and hunt again.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -2929,7 +2929,7 @@
     }
    },
    {
-    "t": "Test for luck. Start again with 20 of each and hunt one round, three times, with the same cloth and 15 seconds each. Count what is left each time. Are the three counts exactly the same? A single round could mislead you: by chance the bird might pick the same colour twice. Write down the three counts, and say what you can trust, and what you cannot, from one hunt alone.",
+    "t": "Test for luck. Start again with 20 of each and hunt one round, three times, with the same cloth, picking 30 dots each time. Count what is left each time. Are the three counts exactly the same? A single round could mislead you: by chance the bird might pick the same colour twice. Write down the three counts, and say what you can trust, and what you cannot, from one hunt alone.",
     "pic": {
      "k": "cards",
      "c": [
@@ -3040,7 +3040,7 @@
     }
    },
    {
-    "t": "The harder way: work out each colour's share. After each hunt, divide each colour's survivors by the total survivors and multiply by 60, and use that number for the next round instead of thinning. Round to the nearest whole dot, and check that the three add to 60. If one rounds the wrong way, change the largest by 1. Then add a twist: when each young is made, roll the die. On a six, make that young a fourth colour that you have not used before. Real new changes are much rarer than that: your die only shows that new colours must come from somewhere.",
+    "t": "The harder way: work out each colour's share. After each hunt, divide each colour's survivors by the total survivors and multiply by 60, and use that number for the next round instead of making young one by one. Round to the nearest whole dot, and check that the three add to 60. If one rounds the wrong way, change the largest by 1. Then add a twist: when each young is made, roll the die. On a six, make that young a fourth colour that you have not used before. Real new changes are much rarer than that: your die only shows that new colours must come from somewhere.",
     "pic": {
      "k": "cards",
      "c": [
