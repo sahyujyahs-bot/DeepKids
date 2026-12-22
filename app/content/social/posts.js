@@ -8,20 +8,23 @@ module.exports = [
     from: S + "how-we-know.models-and-diagrams.L3",
     slides: [
       {
-        kind: "spot",
+        kind: "dot",
         t: "This dot will vanish.",
-        p: "Hold the phone at arm’s length. <b>Close your left eye.</b> Look only at the cross. Bring the phone slowly closer, to about a hand’s length from your face.",
+        p: "No trick. Your own eye will do it. Swipe, and turn your phone sideways.",
+      },
+      {
+        kind: "spot",
+        p: "<b>1.</b> Close your left eye. <b>2.</b> Stare at the cross. Do not look at the dot. <b>3.</b> Start at arm’s length. Bring the phone closer, very slowly. It goes at about 25 cm.",
       },
       {
         look: "red",
         t: "Did it go?",
-        p: "You just found your blind spot. All the wires of your eye leave through one small patch at the back. That patch has nothing to catch light with.",
+        p: "You just found your blind spot. All the wires of your eye leave through one small patch at the back. That patch has nothing to catch light with.<br><br>Still there? Check that your left eye is the closed one, and go slower.",
       },
       {
         kind: "spot",
         line: 1,
-        t: "Now try this one.",
-        p: "Do the same again. When the dot vanishes, what do you see in its place?",
+        p: "Turn the phone sideways and do the same again. When the dot vanishes, what do you see in its place?",
       },
       {
         t: "Most people see a line with no gap.",
@@ -31,7 +34,9 @@ module.exports = [
     ],
     caption: `This dot will vanish while you are looking at the screen. 👁️
 
-Close your left eye. Look only at the cross with your right eye. Bring the phone slowly closer. Somewhere on the way, the dot goes.
+Turn your phone sideways. (If the screen turns too, lock its rotation.) Close your left eye and stare at the cross with your right eye. Start at arm's length and bring the phone closer, very slowly. At about 25 cm, a little less than a school ruler, the dot goes.
+
+Still there? Your eye probably jumped to the dot. Keep it on the cross.
 
 Everyone has a blind spot in each eye. We almost never notice, because the brain fills the gap with a guess.
 

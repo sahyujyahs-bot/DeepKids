@@ -47,12 +47,14 @@ p{text-wrap:pretty}
 .tara{width:210px;height:210px;margin-left:-14px}
 .sky{position:absolute;inset:0}.sky~*{position:relative}
 .box{position:relative;height:700px;margin:40px 40px 0;background:#fff;border-radius:20px;flex:none}
-.x,.o,.l{position:absolute;top:50%;transform:translateY(-50%)}
-.x{left:90px;width:80px;height:80px}
-.o{left:792px;width:74px;height:74px;border-radius:50%;background:#1f2440}
-.l{left:600px;right:0;height:14px;background:#d7372b}
-.spot .text{gap:22px;padding:30px 72px 0;justify-content:flex-start}
-.spot h1{font-size:84px}.spot .text p{font-size:47px}
+.o{position:absolute;border-radius:50%;background:#1f2440}
+.box .o{width:300px;height:300px;left:350px;top:200px}
+.dot .text{gap:22px;padding:30px 72px 0;justify-content:flex-start}
+.side{position:absolute;left:1080px;top:0;width:1350px;height:1080px;transform-origin:0 0;transform:rotate(90deg);background:#fff}
+.side .x{position:absolute;left:50px;top:360px;width:90px;height:90px}
+.side .o{left:1195px;top:360px;width:90px;height:90px}.side .o.in{left:1045px}
+.side .l{position:absolute;left:640px;right:0;top:397px;height:16px;background:#d7372b}
+.side p{position:absolute;left:50px;right:50px;bottom:50px;font-size:46px}
 .facts{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:center;padding:70px 72px 0;flex:1;align-content:center}
 .facts b{font:400 118px/1 "Rozha One";text-align:right;color:#d7372b}
 .facts span{font-size:46px;line-height:1.2}
@@ -83,10 +85,14 @@ function slideHtml(s) {
   let top = "",
     kind = pic ? "pic" : "";
   if (pic) top = `<div class="photo" data-pic='${JSON.stringify(pic)}'></div>`;
-  if (s.kind === "spot") {
-    kind = "spot red";
-    top = `<div class="box"><svg class="x" viewBox="0 0 80 80"><path stroke="#1f2440" stroke-width="13" d="M8 8 72 72M72 8 8 72"/></svg>${s.line ? '<div class="l"></div>' : ""}<div class="o"></div></div>`;
+  if (s.kind === "dot") {
+    kind = "dot red";
+    top = '<div class="box"><div class="o"></div></div>';
   }
+  // the blind spot is about 15 degrees to the side of where the eye looks. Drawn sideways, the cross and the dot are far
+  // enough apart (7 cm on a phone) for the dot to go at about 25 cm; upright it would be 16 cm, too near to see well
+  if (s.kind === "spot")
+    return `<div class="side"><svg class="x" viewBox="0 0 80 80"><path stroke="#1f2440" stroke-width="13" d="M8 8 72 72M72 8 8 72"/></svg>${s.line ? '<div class="l"></div>' : ""}<div class="o${s.line ? " in" : ""}"></div><p>${s.p}</p></div>`;
   if (s.kind === "count") {
     kind = "pic";
     top = `<div class="taps"><div class="tap">1<span>she waits</span></div><div class="tap go">2<span>she shuts</span></div></div>`;
@@ -133,7 +139,7 @@ async function drawSlides(b, post, dir) {
         await i2.decode();
       }
       await document.fonts.ready;
-      const f = document.querySelector(".foot").getBoundingClientRect(),
+      const f = document.querySelector(".foot,.side").getBoundingClientRect(),
         ph = document.querySelector(".photo");
       return (
         f.bottom > 1351 ||
