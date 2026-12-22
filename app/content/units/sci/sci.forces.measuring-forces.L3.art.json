@@ -698,6 +698,28 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.1": {
+  "src": "media/img/sci.forces.measuring-forces.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 2.235,
+  "crop": [
+   0.0,
+   0.4033,
+   1.0,
+   0.5967
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.forces.measuring-forces.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 0.928,
+  "crop": [
+   0.2688,
+   0.0,
+   0.6788,
+   0.975
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.forces.measuring-forces.L3/spot.3.webp",
   "drawn": true,

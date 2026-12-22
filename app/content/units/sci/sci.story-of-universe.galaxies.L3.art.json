@@ -323,6 +323,11 @@
    0.9429
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.story-of-universe.galaxies.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.story-of-universe.galaxies.L3/spot.2.webp",
   "drawn": true,

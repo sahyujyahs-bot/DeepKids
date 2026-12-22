@@ -319,6 +319,17 @@
    0.8617
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.motion.spinning.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.113,
+  "crop": [
+   0.1438,
+   0.0183,
+   0.7262,
+   0.87
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.motion.spinning.L5/spot.3.webp",
   "drawn": true,

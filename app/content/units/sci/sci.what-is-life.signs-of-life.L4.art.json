@@ -460,6 +460,22 @@
    0.8975
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.3.webp",
+  "credit": "Barbara Terhal, CC0, via iNaturalist",
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.556,
+  "crop": [
+   0.0,
+   0.1433,
+   1.0,
+   0.8567
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

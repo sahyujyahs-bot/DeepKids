@@ -1004,7 +1004,14 @@
         "ar": 0.749
        }
       },
-      "Tomato",
+      {
+       "f": "Tomato",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L3-g2-0-05.jpg",
+        "credit": "Ralphs_Fotos, via Pixabay",
+        "ar": 1.501
+       }
+      },
       {
        "f": "Chilli flower (small and white)",
        "img": {
@@ -1038,9 +1045,23 @@
         "ar": 1.5
        }
       },
-      "Pumpkin",
+      {
+       "f": "Pumpkin",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L3-g2-0-11.jpg",
+        "credit": "suju-foto, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Mango flowers (a bunch of tiny cream flowers)",
-      "Mango",
+      {
+       "f": "Mango",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L3-g2-0-13.jpg",
+        "credit": "JillWellington, via Pixabay",
+        "ar": 0.69
+       }
+      },
       {
        "f": "Pomegranate flower (bright red)",
        "img": {

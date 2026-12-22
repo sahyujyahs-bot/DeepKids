@@ -666,6 +666,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.5": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.6": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/spot.6.webp",
   "drawn": true,

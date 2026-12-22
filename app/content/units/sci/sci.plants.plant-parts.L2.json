@@ -1197,12 +1197,54 @@
      "kind": "cards",
      "title": "6 part cards to cut out: root, stem, leaf, flower, fruit, seed",
      "items": [
-      "Root",
-      "Stem",
-      "Leaf",
-      "Flower",
-      "Fruit",
-      "Seed"
+      {
+       "f": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-1-00.jpg",
+        "credit": "klimkin, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Stem",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-1-01.jpg",
+        "credit": "Engin_Akyurt, via Pixabay",
+        "ar": 0.75
+       }
+      },
+      {
+       "f": "Leaf",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-1-02.jpg",
+        "credit": "Alexas_Fotos, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Flower",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-1-03.jpg",
+        "credit": "Rattakarn_, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Fruit",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-1-04.jpg",
+        "credit": "balouriarajesh, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-1-05.jpg",
+        "credit": "Tho-Ge, via Pixabay",
+        "ar": 1.498
+       }
+      }
      ]
     }
    ],

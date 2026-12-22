@@ -580,6 +580,16 @@
    0.9151
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.ecology.food-chains.L3/spot.2.webp",
+  "credit": "Meghaa, CC BY, via iNaturalist",
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.ecology.food-chains.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.7": {
   "src": "media/img/sci.ecology.food-chains.L3/spot.7.webp",
   "drawn": true,

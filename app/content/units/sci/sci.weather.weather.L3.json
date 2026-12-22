@@ -511,7 +511,14 @@
       },
       "Rain gauge",
       "Wind vane",
-      "Anemometer"
+      {
+       "f": "Anemometer",
+       "img": {
+        "src": "media/cards/weather-L3-g1-0-03.jpg",
+        "credit": "RitaE, via Pixabay",
+        "ar": 1.498
+       }
+      }
      ]
     },
     {

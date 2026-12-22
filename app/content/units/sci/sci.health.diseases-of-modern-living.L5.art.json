@@ -296,6 +296,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 0.897,
+  "crop": [
+   0.2062,
+   0.0183,
+   0.5875,
+   0.8733
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e1.0.webp",
   "drawn": true,

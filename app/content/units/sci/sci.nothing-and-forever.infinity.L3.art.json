@@ -379,6 +379,17 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.2": {
+  "src": "media/img/sci.nothing-and-forever.infinity.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.1312,
+   0.0133,
+   0.7375,
+   0.975
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.nothing-and-forever.infinity.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

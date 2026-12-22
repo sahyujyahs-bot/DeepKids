@@ -460,6 +460,17 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.4": {
+  "src": "media/img/sci.chemistry.reaction-speed.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.354,
+  "crop": [
+   0.0988,
+   0.1917,
+   0.8075,
+   0.795
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.chemistry.reaction-speed.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

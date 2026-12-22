@@ -456,6 +456,17 @@
   "credit": "Ashwin A, CC BY, via iNaturalist",
   "ar": 0.751
  },
+ "spot.5": {
+  "src": "media/img/sci.animals.animal-bodies.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.581,
+  "crop": [
+   0.0,
+   0.1567,
+   1.0,
+   0.8433
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.animals.animal-bodies.L4/spot.7.webp",
   "drawn": true,

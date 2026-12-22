@@ -651,6 +651,16 @@
    0.8817
   ]
  },
+ "spot.6": {
+  "src": "media/img/sci.what-is-life.cells.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.7": {
+  "src": "media/img/sci.what-is-life.cells.L3/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.what-is-life.cells.L3/story.0.webp",
   "drawn": true,

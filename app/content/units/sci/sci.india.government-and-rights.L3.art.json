@@ -418,6 +418,28 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.india.government-and-rights.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 0.894,
+  "crop": [
+   0.1825,
+   0.0433,
+   0.635,
+   0.9467
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.india.government-and-rights.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   0.8917
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.india.government-and-rights.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

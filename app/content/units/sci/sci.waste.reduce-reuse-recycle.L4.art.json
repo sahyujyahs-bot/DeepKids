@@ -263,6 +263,22 @@
    0.8951
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.762,
+  "crop": [
+   0.0,
+   0.2433,
+   1.0,
+   0.7567
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/setup.e1.0.webp",
   "drawn": true,

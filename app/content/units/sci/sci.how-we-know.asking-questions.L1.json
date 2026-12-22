@@ -412,7 +412,14 @@
         "ar": 1.22
        }
       },
-      "Rain",
+      {
+       "f": "Rain",
+       "img": {
+        "src": "media/cards/asking-questions-L1-g2-1-01.jpg",
+        "credit": "Mylene2401, via Pixabay",
+        "ar": 1.778
+       }
+      },
       "A pressure cooker",
       {
        "f": "The Moon",

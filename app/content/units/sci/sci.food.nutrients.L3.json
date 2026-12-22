@@ -425,8 +425,22 @@
      "kind": "cards",
      "title": "20 food cards to cut out",
      "items": [
-      "Idli",
-      "Rice",
+      {
+       "f": "Idli",
+       "img": {
+        "src": "media/cards/nutrients-L3-g1-1-00.jpg",
+        "credit": "mcthrissur, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Rice",
+       "img": {
+        "src": "media/cards/nutrients-L3-g1-1-01.jpg",
+        "credit": "mikuratv, via Pixabay",
+        "ar": 1.333
+       }
+      },
       "Ragi mudde",
       {
        "f": "Banana",
@@ -445,7 +459,14 @@
        }
       },
       "Keerai poriyal",
-      "Poha",
+      {
+       "f": "Poha",
+       "img": {
+        "src": "media/cards/nutrients-L3-g1-1-06.jpg",
+        "credit": "dsStudio4u, via Pixabay",
+        "ar": 0.8
+       }
+      },
       "Toor dal",
       "Chana sundal",
       {
@@ -463,8 +484,22 @@
        }
       },
       "Machher jhol (fish curry)",
-      "Milk",
-      "Curd",
+      {
+       "f": "Milk",
+       "img": {
+        "src": "media/cards/nutrients-L3-g1-1-11.jpg",
+        "credit": "Couleur, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Curd",
+       "img": {
+        "src": "media/cards/nutrients-L3-g1-1-12.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 0.562
+       }
+      },
       {
        "f": "Paneer",
        "img": {
@@ -490,7 +525,14 @@
         "ar": 0.75
        }
       },
-      "Peanuts",
+      {
+       "f": "Peanuts",
+       "img": {
+        "src": "media/cards/nutrients-L3-g1-1-17.jpg",
+        "credit": "Couleur, via Pixabay",
+        "ar": 1.536
+       }
+      },
       {
        "f": "Jaggery",
        "img": {

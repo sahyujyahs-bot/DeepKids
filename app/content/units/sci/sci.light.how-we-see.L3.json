@@ -563,7 +563,14 @@
       "A torch",
       "A phone screen",
       "A candle",
-      "Lightning",
+      {
+       "f": "Lightning",
+       "img": {
+        "src": "media/cards/how-we-see-L3-g1-0-06.jpg",
+        "credit": "ronomore, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "A Magh Bihu bonfire in Assam",
       "A street lamp",
       "A firefly",

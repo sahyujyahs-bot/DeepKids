@@ -412,16 +412,51 @@
      "kind": "cards",
      "title": "16 liquid cards to cut out, each with the liquid's name",
      "items": [
-      "Water",
+      {
+       "f": "Water",
+       "img": {
+        "src": "media/cards/liquids-up-close-L3-g1-0-00.jpg",
+        "credit": "cocoparisienne, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Coconut oil",
-      "Shampoo",
-      "Honey",
-      "Milk",
+      {
+       "f": "Shampoo",
+       "img": {
+        "src": "media/cards/liquids-up-close-L3-g1-0-02.jpg",
+        "credit": "Servetphotograph, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Honey",
+       "img": {
+        "src": "media/cards/liquids-up-close-L3-g1-0-03.jpg",
+        "credit": "Daria-Yakovleva, via Pixabay",
+        "ar": 0.75
+       }
+      },
+      {
+       "f": "Milk",
+       "img": {
+        "src": "media/cards/liquids-up-close-L3-g1-0-04.jpg",
+        "credit": "Bru-nO, via Pixabay",
+        "ar": 0.667
+       }
+      },
       "Buttermilk",
       "Coconut milk",
       "Rasam",
       "Dosa batter",
-      "Curd",
+      {
+       "f": "Curd",
+       "img": {
+        "src": "media/cards/liquids-up-close-L3-g1-0-09.jpg",
+        "credit": "Kanenori, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Ketchup",
       "Melted ghee",
       "Dish soap liquid",
