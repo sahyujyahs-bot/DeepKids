@@ -263,6 +263,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.gravity.orbits.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.295,
+  "crop": [
+   0.0888,
+   0.015,
+   0.8225,
+   0.8467
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.gravity.orbits.L4/setup.a3.1.webp",
   "drawn": true,

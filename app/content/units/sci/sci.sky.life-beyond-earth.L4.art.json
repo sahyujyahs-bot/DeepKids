@@ -284,6 +284,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.sky.life-beyond-earth.L4/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.316,
+  "crop": [
+   0.0388,
+   0.0217,
+   0.9212,
+   0.9333
+  ]
+ },
  "setup.a5.0": {
   "src": "media/img/sci.sky.life-beyond-earth.L4/setup.a5.0.webp",
   "drawn": true,
@@ -486,6 +497,11 @@
    1.0,
    0.7488
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.sky.life-beyond-earth.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.6": {
   "src": "media/img/sci.sky.life-beyond-earth.L4/spot.6.webp",

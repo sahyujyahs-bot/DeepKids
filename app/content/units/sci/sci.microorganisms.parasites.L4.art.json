@@ -508,6 +508,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.microorganisms.parasites.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.5": {
   "src": "media/img/sci.microorganisms.parasites.L4/spot.5.webp",
   "drawn": true,
@@ -523,6 +528,11 @@
    0.8625,
    0.925
   ]
+ },
+ "spot.7": {
+  "src": "media/img/sci.microorganisms.parasites.L4/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.microorganisms.parasites.L4/story.0.webp",

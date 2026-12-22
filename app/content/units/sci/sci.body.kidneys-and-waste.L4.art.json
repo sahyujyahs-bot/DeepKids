@@ -327,6 +327,17 @@
    0.9062
   ]
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.366,
+  "crop": [
+   0.0312,
+   0.0133,
+   0.9375,
+   0.915
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.c1.0.webp",
   "drawn": true,

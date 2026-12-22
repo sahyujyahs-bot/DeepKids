@@ -279,6 +279,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.0": {
   "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.a2.0.webp",
   "drawn": true,
@@ -290,6 +295,17 @@
    0.8267
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 0.998,
+  "crop": [
+   0.2138,
+   0.0133,
+   0.6788,
+   0.9067
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.a3.0.webp",
   "drawn": true,
@@ -299,6 +315,33 @@
    0.0283,
    0.8725,
    0.9717
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.c1.0": {
+  "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.c1.0.webp",
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.1075,
+   0.0583,
+   0.785,
+   0.9
+  ]
+ },
+ "setup.c1.1": {
+  "src": "media/img/sci.chemistry.metals-and-colours.L5/setup.c1.1.webp",
+  "drawn": true,
+  "ar": 0.93,
+  "crop": [
+   0.17,
+   0.0433,
+   0.66,
+   0.9467
   ]
  },
  "setup.e1.0": {

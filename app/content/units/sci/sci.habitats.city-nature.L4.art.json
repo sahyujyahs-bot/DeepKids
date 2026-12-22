@@ -228,6 +228,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.habitats.city-nature.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.habitats.city-nature.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 0.951,
+  "crop": [
+   0.2812,
+   0.0133,
+   0.6262,
+   0.8783
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.city-nature.L4/setup.e1.0.webp",
   "drawn": true,

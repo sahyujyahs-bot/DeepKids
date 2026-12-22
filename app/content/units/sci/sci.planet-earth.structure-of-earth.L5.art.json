@@ -281,6 +281,22 @@
    0.8467
   ]
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.7,
+  "crop": [
+   0.0575,
+   0.1667,
+   0.935,
+   0.7333
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L5/setup.e1.0.webp",
   "drawn": true,
@@ -323,6 +339,17 @@
    0.0075,
    0.8675,
    0.8743
+  ]
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 0.692,
+  "crop": [
+   0.2662,
+   0.0133,
+   0.4662,
+   0.8983
   ]
  },
  "setup.p1.0": {

@@ -423,6 +423,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a8.1": {
+  "src": "media/img/sci.plants.plant-variety.L3/setup.a8.1.webp",
+  "drawn": true,
+  "ar": 1.023,
+  "crop": [
+   0.1325,
+   0.015,
+   0.735,
+   0.9583
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.plants.plant-variety.L3/setup.c1.0.webp",
   "drawn": true,

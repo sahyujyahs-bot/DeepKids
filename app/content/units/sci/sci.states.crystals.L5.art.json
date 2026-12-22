@@ -289,6 +289,28 @@
    0.821
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.states.crystals.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.17,
+   0.02,
+   0.66,
+   0.8867
+  ]
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.states.crystals.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 0.992,
+  "crop": [
+   0.17,
+   0.02,
+   0.66,
+   0.8867
+  ]
+ },
  "setup.a2.1": {
   "src": "media/img/sci.states.crystals.L5/setup.a2.1.webp",
   "drawn": true,
@@ -298,6 +320,17 @@
    0.0183,
    0.4125,
    0.9233
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.states.crystals.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.07,
+   0.0133,
+   0.86,
+   0.965
   ]
  },
  "setup.e1.0": {
@@ -345,6 +378,17 @@
    0.0833,
    0.9862,
    0.73
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.states.crystals.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.382,
+  "crop": [
+   0.07,
+   0.0933,
+   0.86,
+   0.83
   ]
  },
  "spot.0": {

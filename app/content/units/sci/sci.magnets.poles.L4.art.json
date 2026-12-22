@@ -457,6 +457,17 @@
    0.5814
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.magnets.poles.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.12,
+   0.0183,
+   0.76,
+   0.9767
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.magnets.poles.L4/spot.1.webp",
   "drawn": true,

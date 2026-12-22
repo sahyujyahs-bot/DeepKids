@@ -590,6 +590,17 @@
    0.777
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.chemistry.electrochemistry.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.216,
+  "crop": [
+   0.0562,
+   0.0183,
+   0.8938,
+   0.98
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L4/spot.3.webp",
   "drawn": true,

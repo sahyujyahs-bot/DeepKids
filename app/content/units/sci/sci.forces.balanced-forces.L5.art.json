@@ -229,6 +229,38 @@
    0.9616
   ]
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.forces.balanced-forces.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.095,
+   0.0133,
+   0.8712,
+   0.9867
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.forces.balanced-forces.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.forces.balanced-forces.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.218,
+  "crop": [
+   0.0,
+   0.0133,
+   0.9012,
+   0.9867
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.forces.balanced-forces.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.forces.balanced-forces.L5/setup.e1.0.webp",
   "drawn": true,
@@ -330,6 +362,11 @@
  },
  "spot.0": {
   "src": "media/img/sci.forces.balanced-forces.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.forces.balanced-forces.L5/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },

@@ -362,6 +362,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0688,
+   0.015,
+   0.8625,
+   0.91
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L4/spot.1.webp",
   "drawn": true,

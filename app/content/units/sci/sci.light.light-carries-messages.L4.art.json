@@ -309,6 +309,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.234,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.8762,
+   0.9467
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.123,
+  "crop": [
+   0.1162,
+   0.02,
+   0.765,
+   0.9083
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.light.light-carries-messages.L4/setup.a3.1.webp",
   "drawn": true,
@@ -318,6 +340,17 @@
    0.015,
    0.7312,
    0.985
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.light.light-carries-messages.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.413,
+  "crop": [
+   0.0575,
+   0.02,
+   0.885,
+   0.835
   ]
  },
  "setup.e1.0": {

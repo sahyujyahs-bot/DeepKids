@@ -304,6 +304,17 @@
    0.7183
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.what-is-real.other-minds.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.104,
+  "crop": [
+   0.095,
+   0.0217,
+   0.81,
+   0.9783
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.what-is-real.other-minds.L4/spot.0.webp",
   "credit": "Navaneeth Sini George, CC BY, via iNaturalist",

@@ -326,6 +326,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a5.0": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 1.732,
+  "crop": [
+   0.0025,
+   0.0183,
+   0.9875,
+   0.76
+  ]
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.body.inside-a-tooth.L4/setup.ch1.0.webp",
   "drawn": true,
@@ -393,6 +404,17 @@
    0.0333,
    0.71,
    0.79
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.207,
+  "crop": [
+   0.0512,
+   0.0183,
+   0.8538,
+   0.9433
   ]
  },
  "spot.4": {

@@ -315,8 +315,24 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.1": {
+  "src": "media/img/sci.states.gas-laws.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 0.899,
+  "crop": [
+   0.17,
+   0.015,
+   0.66,
+   0.9783
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.states.gas-laws.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.states.gas-laws.L5/spot.3.webp",
   "drawn": true,
   "ar": 1.333
  },

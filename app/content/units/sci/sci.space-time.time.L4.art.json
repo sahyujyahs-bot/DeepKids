@@ -339,6 +339,17 @@
    0.9017
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.space-time.time.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 0.761,
+  "crop": [
+   0.2388,
+   0.0267,
+   0.5337,
+   0.935
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.space-time.time.L4/spot.3.webp",
   "drawn": true,

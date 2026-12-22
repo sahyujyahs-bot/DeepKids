@@ -247,6 +247,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.order-chaos.chance.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.265,
+  "crop": [
+   0.0425,
+   0.015,
+   0.8838,
+   0.9317
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.order-chaos.chance.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 0.824,
+  "crop": [
+   0.2013,
+   0.02,
+   0.5975,
+   0.9667
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.order-chaos.chance.L4/setup.e1.0.webp",
   "drawn": true,
@@ -300,6 +322,22 @@
    0.9583
   ]
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.order-chaos.chance.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8612,
+   0.9633
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.order-chaos.chance.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.order-chaos.chance.L4/spot.3.webp",
   "drawn": true,
@@ -309,6 +347,17 @@
    0.015,
    0.9125,
    0.975
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.order-chaos.chance.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.43,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.825
   ]
  },
  "story.0": {

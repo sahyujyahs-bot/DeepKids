@@ -279,6 +279,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.making-things.design-and-build.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.making-things.design-and-build.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.112,
+  "crop": [
+   0.1188,
+   0.015,
+   0.7962,
+   0.955
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.making-things.design-and-build.L5/setup.e1.0.webp",
   "drawn": true,
@@ -340,6 +356,11 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.making-things.design-and-build.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.1": {
+  "src": "media/img/sci.making-things.design-and-build.L5/spot.1.webp",
   "drawn": true,
   "ar": 1.333
  },

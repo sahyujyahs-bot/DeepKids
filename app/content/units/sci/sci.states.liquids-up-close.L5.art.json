@@ -293,6 +293,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.33,
+  "crop": [
+   0.0312,
+   0.0133,
+   0.9125,
+   0.915
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.1062,
+   0.0133,
+   0.8125,
+   0.9117
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.states.liquids-up-close.L5/setup.a3.0.webp",
   "drawn": true,
@@ -303,6 +325,11 @@
    0.885,
    0.87
   ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a3.2": {
   "src": "media/img/sci.states.liquids-up-close.L5/setup.a3.2.webp",
@@ -396,6 +423,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.p1.2": {
   "src": "media/img/sci.states.liquids-up-close.L5/setup.p1.2.webp",
   "drawn": true,
@@ -449,6 +481,17 @@
    0.02,
    0.855,
    0.98
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.states.liquids-up-close.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.9075,
+   0.885
   ]
  },
  "spot.5": {

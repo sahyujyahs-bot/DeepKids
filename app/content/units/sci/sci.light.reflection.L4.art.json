@@ -553,6 +553,11 @@
    0.79
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.light.reflection.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.light.reflection.L4/spot.3.webp",
   "drawn": true,
@@ -562,6 +567,17 @@
   "src": "media/img/sci.light.reflection.L4/spot.5.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.light.reflection.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 0.936,
+  "crop": [
+   0.17,
+   0.0217,
+   0.66,
+   0.94
+  ]
  },
  "spot.7": {
   "src": "media/img/sci.light.reflection.L4/spot.7.webp",

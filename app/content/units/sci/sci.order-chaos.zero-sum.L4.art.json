@@ -221,6 +221,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.535,
+  "crop": [
+   0.0562,
+   0.0183,
+   0.8862,
+   0.77
+  ]
+ },
  "setup.a1.2": {
   "src": "media/img/sci.order-chaos.zero-sum.L4/setup.a1.2.webp",
   "drawn": true,
@@ -273,6 +284,17 @@
    0.0933,
    0.885,
    0.8133
+  ]
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.489,
+  "crop": [
+   0.0562,
+   0.1433,
+   0.8862,
+   0.7933
   ]
  },
  "setup.p1.0": {

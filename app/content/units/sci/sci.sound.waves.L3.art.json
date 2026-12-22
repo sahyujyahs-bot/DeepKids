@@ -497,6 +497,17 @@
    0.6589
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.sound.waves.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 0.913,
+  "crop": [
+   0.1,
+   0.0133,
+   0.6562,
+   0.9583
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.sound.waves.L3/spot.5.webp",
   "drawn": true,

@@ -464,6 +464,33 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.1138,
+   0.075,
+   0.8312,
+   0.925
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 0.831,
+  "crop": [
+   0.2112,
+   0.0717,
+   0.5788,
+   0.9283
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.chemistry-detectives.finding-out-whats-inside.L3/story.0.webp",
   "drawn": true,

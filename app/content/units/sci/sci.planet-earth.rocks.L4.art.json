@@ -318,6 +318,72 @@
    0.9284
   ]
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.388,
+  "crop": [
+   0.0438,
+   0.0183,
+   0.9125,
+   0.8767
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.027,
+  "crop": [
+   0.145,
+   0.0767,
+   0.7113,
+   0.9233
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.0812,
+   0.0633,
+   0.8525,
+   0.8317
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.0788,
+   0.0767,
+   0.84,
+   0.8833
+  ]
+ },
+ "setup.a5.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a5.0.webp",
+  "drawn": true,
+  "ar": 1.208,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.9767
+  ]
+ },
+ "setup.a6.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a6.0.webp",
+  "drawn": true,
+  "ar": 1.35,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8875,
+   0.8767
+  ]
+ },
  "setup.a8.1": {
   "src": "media/img/sci.planet-earth.rocks.L4/setup.a8.1.webp",
   "drawn": true,
@@ -328,6 +394,11 @@
    0.8875,
    0.8067
   ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/setup.e1.0.webp",
@@ -354,6 +425,17 @@
    0.2533,
    1.0,
    0.7467
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.575,
+  "crop": [
+   0.0,
+   0.0133,
+   1.0,
+   0.8467
   ]
  },
  "spot.0": {

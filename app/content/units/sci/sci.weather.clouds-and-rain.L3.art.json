@@ -256,6 +256,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a4.1": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/setup.a4.1.webp",
   "drawn": true,
@@ -315,6 +320,17 @@
    0.9156
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.1275,
+   0.0183,
+   0.795,
+   0.9383
+  ]
+ },
  "setup.p1.1": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/setup.p1.1.webp",
   "drawn": true,
@@ -337,6 +353,11 @@
    0.8783
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/spot.1.webp",
   "drawn": true,
@@ -347,6 +368,11 @@
    0.885,
    0.985
   ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/spot.5.webp",

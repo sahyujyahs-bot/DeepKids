@@ -365,6 +365,17 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.0": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 0.765,
+  "crop": [
+   0.2312,
+   0.02,
+   0.5375,
+   0.9367
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L3/spot.1.webp",
   "drawn": true,
@@ -374,6 +385,17 @@
    0.0133,
    0.96,
    0.9267
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.064,
+  "crop": [
+   0.1325,
+   0.0133,
+   0.7312,
+   0.9167
   ]
  },
  "story.0": {

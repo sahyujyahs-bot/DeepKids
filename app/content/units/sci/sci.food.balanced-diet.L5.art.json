@@ -478,6 +478,17 @@
    0.7505
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.food.balanced-diet.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.191,
+  "crop": [
+   0.0562,
+   0.0067,
+   0.8875,
+   0.9933
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.food.balanced-diet.L5/spot.1.webp",
   "drawn": true,

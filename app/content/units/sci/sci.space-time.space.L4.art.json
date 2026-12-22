@@ -299,6 +299,44 @@
    0.845
   ]
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.space-time.space.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.186,
+  "crop": [
+   0.0838,
+   0.0183,
+   0.8612,
+   0.9683
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.space-time.space.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.space-time.space.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 0.967,
+  "crop": [
+   0.2688,
+   0.015,
+   0.6862,
+   0.9467
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.space-time.space.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.017,
+  "crop": [
+   0.085,
+   0.015,
+   0.735,
+   0.9633
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.space-time.space.L4/setup.e1.0.webp",
   "drawn": true,

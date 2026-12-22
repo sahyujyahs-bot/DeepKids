@@ -257,6 +257,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.1688,
+   0.02,
+   0.7212,
+   0.9083
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.ecology.how-ecosystems-change.L4/setup.a2.2.webp",
   "drawn": true,
@@ -319,6 +330,17 @@
    0.2433,
    1.0,
    0.7567
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.448,
+  "crop": [
+   0.02,
+   0.0133,
+   0.9662,
+   0.89
   ]
  },
  "spot.3": {

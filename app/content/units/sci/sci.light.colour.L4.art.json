@@ -387,6 +387,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.light.colour.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.042,
+  "crop": [
+   0.1325,
+   0.0183,
+   0.72,
+   0.9217
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.light.colour.L4/spot.2.webp",
   "drawn": true,

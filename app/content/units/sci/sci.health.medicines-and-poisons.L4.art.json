@@ -285,6 +285,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.health.medicines-and-poisons.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.0362,
+   0.0183,
+   0.915,
+   0.8267
+  ]
+ },
  "setup.a2.1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.a2.1.webp",
   "drawn": true,
@@ -347,6 +358,17 @@
    0.1417,
    1.0,
    0.8583
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.health.medicines-and-poisons.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.417,
+  "crop": [
+   0.0325,
+   0.0767,
+   0.935,
+   0.88
   ]
  },
  "spot.3": {

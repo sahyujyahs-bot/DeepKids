@@ -648,8 +648,24 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.3": {
+  "src": "media/img/sci.plants.what-plants-need.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.627,
+  "crop": [
+   0.02,
+   0.1267,
+   0.96,
+   0.7867
+  ]
+ },
  "spot.4": {
   "src": "media/img/sci.plants.what-plants-need.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.7": {
+  "src": "media/img/sci.plants.what-plants-need.L3/spot.7.webp",
   "drawn": true,
   "ar": 1.333
  },

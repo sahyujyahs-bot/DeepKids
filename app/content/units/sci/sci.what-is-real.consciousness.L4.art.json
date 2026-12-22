@@ -256,6 +256,17 @@
    0.9483
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.486,
+  "crop": [
+   0.045,
+   0.02,
+   0.9138,
+   0.82
+  ]
+ },
  "setup.a3.1": {
   "src": "media/img/sci.what-is-real.consciousness.L4/setup.a3.1.webp",
   "drawn": true,
@@ -266,6 +277,11 @@
    0.91,
    0.88
   ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L4/setup.e1.0.webp",

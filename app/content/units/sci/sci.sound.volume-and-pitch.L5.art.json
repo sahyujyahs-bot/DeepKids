@@ -479,6 +479,16 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.3": {
+  "src": "media/img/sci.sound.volume-and-pitch.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.sound.volume-and-pitch.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.7": {
   "src": "media/img/sci.sound.volume-and-pitch.L5/spot.7.webp",
   "drawn": true,
