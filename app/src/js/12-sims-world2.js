@@ -1111,7 +1111,7 @@ SIMS["over-the-curve"] = {
       beam.material.color.set(clear ? 0xffd23d : 0xff6b4a);
       verdict.userData.set(clear ? "can see the lamp" : "hidden by the curve");
       S.say(
-        `${clear ? "The straight line from lamp to watcher clears the ground, so the signal gets through." : "Light goes in a straight line, and the Earth curves away under it. The light meets the ground before the watcher. Raise them, or bring them closer."} This is why signal fires were lit on hilltops and lighthouses are tall. (The curve is drawn far too strong: from a real beach a child sees the sea out to about 5 km. Air also bends light a little, which adds a bit.)`,
+        `${clear ? "The straight line from lamp to watcher clears the ground, so the signal gets through." : "Light goes in a straight line, and the Earth curves away under it. The light meets the ground before the watcher. Raise them, or bring them closer."} This is why signal fires were lit on hilltops and lighthouses are tall. (The curve is drawn far too strong: from a real beach a child sees the sea out to about 4 km. Air also bends light a little, which adds a bit.)`,
       );
     };
     S.slider("Lamp height", [0, 3, 0.8, 0.1], "", (v) => {

@@ -739,7 +739,7 @@ SIMS["rust-uses-air"] = {
   },
 };
 
-/* changes.reversible-and-irreversible: egg white protein threads. Heat past about 62 °C shakes the folds open and the
+/* changes.reversible-and-irreversible: egg white protein threads. Heat past about 60 to 65 °C shakes the folds open and the
    open threads join into a net; cooling does not undo it. Six threads stand for a number nobody could count. */
 SIMS["egg-threads"] = {
   title: "A cooking egg",
@@ -808,7 +808,7 @@ SIMS["egg-threads"] = {
           : heat < hottest - 5
             ? `Cooled to ${heat} °C. The shaking slows, but the tangle stays. No thread was broken; they are only too many and too tangled to sort themselves out. This change does not go back.`
             : c < 1
-              ? `${heat} °C. From about 62 °C the folds shake open, and the open threads stick to each other.`
+              ? `${heat} °C. From somewhere around 60 to 65 °C the folds begin to shake open, and the open threads stick to each other.`
               : `${heat} °C. Cooked: the threads are joined in one net that holds the water still, so the white is solid and no longer clear.`) +
           " Six threads stand for more than anyone could count.",
       );
