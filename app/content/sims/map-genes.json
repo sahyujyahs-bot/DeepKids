@@ -1,0 +1,91 @@
+{
+  "sci.genetics.mutations": [
+    {
+      "id": "copy-of-a-copy",
+      "title": "A copy of a copy of a copy",
+      "why": "Copy a line of DNA letters six times and count the changes, with the checker off and then on."
+    }
+  ],
+  "sci.genetics.genes-switch": [
+    {
+      "id": "cat-patches",
+      "title": "Why the cat has patches",
+      "why": "Watch each early cell shut one X chromosome by chance and grow into a patch of a tortoiseshell coat."
+    }
+  ],
+  "sci.genetics.albinism": [
+    {
+      "id": "melanin-sunshade",
+      "title": "Melanin, the skin's own sunshade",
+      "why": "Slide how much melanin the melanocyte makes and see how many UV rays still reach the DNA."
+    }
+  ],
+  "sci.evolution.inheritance": [
+    {
+      "id": "hidden-copy",
+      "title": "The hidden copy",
+      "why": "Give two pea plants their pairs of colour cards and see a white flower come back from two purple parents."
+    },
+    {
+      "id": "bean-hill",
+      "title": "The bean hill",
+      "why": "Drop beans through rows of pegs and see many small chances pile into a hump, as bean lengths do."
+    }
+  ],
+  "sci.evolution.human-origins": [
+    {
+      "id": "handful-test",
+      "title": "The handful that travels",
+      "why": "Send a small handful of seeds on journey after journey and count how many kinds are left."
+    }
+  ],
+  "sci.frontiers.gene-editing": [
+    {
+      "id": "guide-race",
+      "title": "How long must the guide be?",
+      "why": "Make the guide longer, letter by letter, until it matches only one place on the strand."
+    }
+  ],
+  "sci.frontiers.life-as-a-system": [
+    {
+      "id": "take-away-a-dot",
+      "title": "Take away a dot",
+      "why": "Remove dots by chance, then remove the biggest hub, and see how much of the network stays joined."
+    }
+  ],
+  "sci.animals.vertebrate-groups": [
+    {
+      "id": "backbone-bend",
+      "title": "How many pieces make a bendy backbone?",
+      "why": "Cut the same chain into more pieces and watch many small tilts add up to a big bend."
+    }
+  ],
+  "sci.animals.birds": [
+    {
+      "id": "sleeping-grip",
+      "title": "The sleeping grip",
+      "why": "Make the bird squat and see the bent ankle pull a tendon that closes the toes round the branch."
+    }
+  ],
+  "sci.animal-behaviour.animal-societies": [
+    {
+      "id": "ant-road",
+      "title": "The ant road: choosing with no leader",
+      "why": "Change the sugar in two drops and watch scent trails decide where the colony goes."
+    }
+  ],
+  "sci.plants.new-plants-without-seeds": [
+    {
+      "id": "which-piece-grows",
+      "title": "Which piece grows?",
+      "why": "Try pieces with and without a bud and slide the days to see which become new plants."
+    }
+  ],
+  "sci.microorganisms.helpful-microbes": [
+    {
+      "id": "batter-rising",
+      "title": "Idli batter rising",
+      "why": "Set the warmth and the hours and watch the microbes' gas lift the batter, or not."
+    }
+  ]
+}
