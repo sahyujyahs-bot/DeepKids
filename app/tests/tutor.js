@@ -279,7 +279,7 @@ const ID = "sci.food.healthy-food.L1";
   const back = await p.evaluate(() => SENT[0].prompt);
   ok("IAm is told where they got to last time", /Where you got to last time: /.test(back));
   ok("IAm is shown how the last sitting ended", /How that sitting ended:[\s\S]*You: /.test(back));
-  ok("IAm is told what the child likes", /They like: space/.test(back) && /likes to guess first/.test(back));
+  ok("IAm is told what the child likes", /They love: [^\n]*space/.test(back) && /likes to guess first/.test(back));
   ok("parts done last time are still marked", /\[DONE\]/.test(back));
   ok("memory is saved with the family's data", JSON.parse(saved).units[ID].turns >= 8);
   ok(

@@ -10794,7 +10794,7 @@ function celebrate() {
 // a smaller thing done: a chime, and a few sparks where the finger was
 function smallWin() {
   sfx("ok");
-  if (motionOff() || Date.now() - lastTap.at > 1500) return;
+  if (motionOff() || Date.now() - lastTap.at > 4000) return;
   const box = document.createElement("div");
   box.className = "sparks";
   box.style.left = lastTap.x + "px";
