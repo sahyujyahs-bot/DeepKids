@@ -47,14 +47,7 @@ p{text-wrap:pretty}
 .tara{width:210px;height:210px;margin-left:-14px}
 .sky{position:absolute;inset:0}.sky~*{position:relative}
 .box{position:relative;height:700px;margin:40px 40px 0;background:#fff;border-radius:20px;flex:none}
-.o{position:absolute;border-radius:50%;background:#1f2440}
-.box .o{width:300px;height:300px;left:350px;top:200px}
-.dot .text{gap:22px;padding:30px 72px 0;justify-content:flex-start}
-.side{position:absolute;left:1080px;top:0;width:1350px;height:1080px;transform-origin:0 0;transform:rotate(90deg);background:#fff}
-.side .x{position:absolute;left:50px;top:360px;width:90px;height:90px}
-.side .o{left:1195px;top:360px;width:90px;height:90px}.side .o.in{left:1045px}
-.side .l{position:absolute;left:640px;right:0;top:397px;height:16px;background:#d7372b}
-.side p{position:absolute;left:50px;right:50px;bottom:50px;font-size:46px}
+.balls{flex:1;min-height:0;display:block;width:1080px}
 .facts{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:center;padding:70px 72px 0;flex:1;align-content:center}
 .facts b{font:400 118px/1 "Rozha One";text-align:right;color:#d7372b}
 .facts span{font-size:46px;line-height:1.2}
@@ -78,6 +71,31 @@ function picture(ref, at) {
 // a few still stars, the same every time
 const sky = `<svg class="sky" viewBox="0 0 1080 1350">${[...Array(46)].map((_, i) => `<circle cx="${(i * 397) % 1080}" cy="${i % 3 ? (i * 613) % 270 : 1130 + ((i * 97) % 90)}" r="${1.5 + (i % 3)}" fill="#fff" opacity="${0.25 + (i % 4) * 0.13}"/>`).join("")}</svg>`;
 
+// The Munker illusion: nine balls of one colour behind stripes. A ball with red stripes in front of it looks pink, with
+// green stripes green, with blue stripes lilac. Without the stripes in front, all nine look (and are) the same.
+function balls(stripes) {
+  const inks = ["#e8202f", "#12b84a", "#2438e6"],
+    H = 980,
+    W = 6,
+    lines = (k) =>
+      [...Array(Math.ceil(H / W / 3))]
+        .map((_, i) => `<path fill="${inks[k]}" d="M0 ${(i * 3 + k) * W}h1080v${W}H0z"/>`)
+        .join(""),
+    at = [0, 1, 2, 2, 0, 1, 1, 2, 0].map((k, i) => ({ k, x: 200 + (i % 3) * 340, y: 170 + Math.floor(i / 3) * 312 })),
+    round = ({ x, y }) => `<circle cx="${x}" cy="${y}" r="132"`;
+  return `<svg class="balls" viewBox="0 0 1080 ${H}" preserveAspectRatio="xMidYMin slice" shape-rendering="crispEdges"><defs>${inks
+    .map(
+      (_, k) =>
+        `<clipPath id="c${k}">${at
+          .filter((b) => b.k === k)
+          .map((b) => round(b) + "/>")
+          .join("")}</clipPath>`,
+    )
+    .join(
+      "",
+    )}</defs>${inks.map((_, k) => lines(k)).join("")}${at.map((b) => round(b) + ' fill="#f5cf9e"/>').join("")}${stripes ? inks.map((_, k) => `<g clip-path="url(#c${k})">${lines(k)}</g>`).join("") : ""}</svg>`;
+}
+
 function slideHtml(s) {
   const say = `<div class="text">${s.end ? TARA : ""}${s.t ? `<h1${s.t.length > 62 ? ' class="long"' : ""}>${s.t}</h1>` : ""}${s.p ? `<p>${s.p}</p>` : ""}</div>`,
     pic = s.pic && picture(s.pic, s.at),
@@ -85,14 +103,10 @@ function slideHtml(s) {
   let top = "",
     kind = pic ? "pic" : "";
   if (pic) top = `<div class="photo" data-pic='${JSON.stringify(pic)}'></div>`;
-  if (s.kind === "dot") {
-    kind = "dot red";
-    top = '<div class="box"><div class="o"></div></div>';
+  if (s.kind === "balls") {
+    kind = "pic";
+    top = balls(s.stripes);
   }
-  // the blind spot is about 15 degrees to the side of where the eye looks. Drawn sideways, the cross and the dot are far
-  // enough apart (7 cm on a phone) for the dot to go at about 25 cm; upright it would be 16 cm, too near to see well
-  if (s.kind === "spot")
-    return `<div class="side"><svg class="x" viewBox="0 0 80 80"><path stroke="#1f2440" stroke-width="13" d="M8 8 72 72M72 8 8 72"/></svg>${s.line ? '<div class="l"></div>' : ""}<div class="o${s.line ? " in" : ""}"></div><p>${s.p}</p></div>`;
   if (s.kind === "count") {
     kind = "pic";
     top = `<div class="taps"><div class="tap">1<span>she waits</span></div><div class="tap go">2<span>she shuts</span></div></div>`;
@@ -139,7 +153,7 @@ async function drawSlides(b, post, dir) {
         await i2.decode();
       }
       await document.fonts.ready;
-      const f = document.querySelector(".foot,.side").getBoundingClientRect(),
+      const f = document.querySelector(".foot").getBoundingClientRect(),
         ph = document.querySelector(".photo");
       return (
         f.bottom > 1351 ||

@@ -3,48 +3,40 @@
 const S = "sci.";
 module.exports = [
   {
-    id: "01-blind-spot",
-    name: "Make a dot vanish",
-    from: S + "how-we-know.models-and-diagrams.L3",
+    id: "01-same-colour-balls",
+    name: "How many colours of ball?",
+    from: "drawn for this post",
     slides: [
+      { kind: "balls", stripes: 1, t: "How many colours of ball can you see?", p: "Count them. Then swipe." },
       {
-        kind: "dot",
-        t: "This dot will vanish.",
-        p: "No trick. Your own eye will do it. Swipe, and turn your phone sideways.",
-      },
-      {
-        kind: "spot",
-        p: "<b>1.</b> Close your left eye. <b>2.</b> Stare at the cross. Do not look at the dot. <b>3.</b> Start at arm’s length. Bring the phone closer, very slowly. It goes at about 25 cm.",
+        kind: "balls",
+        t: "There is only one.",
+        p: "We took away the stripes in front of the balls. Nothing else has changed. Swipe back and look again.",
       },
       {
         look: "red",
-        t: "Did it go?",
-        p: "You just found your blind spot. All the wires of your eye leave through one small patch at the back. That patch has nothing to catch light with.<br><br>Still there? Check that your left eye is the closed one, and go slower.",
+        t: "So who changed the colour?",
+        p: "You did. Some balls have red stripes in front, some green, some blue. Your eyes and brain blend each ball with its own stripes, before you even notice.",
       },
       {
-        kind: "spot",
-        line: 1,
-        p: "Turn the phone sideways and do the same again. When the dot vanishes, what do you see in its place?",
+        t: "Knowing the answer does not help.",
+        p: "Go back to the first picture. You know the balls are all the same now. They still look different.<br><br>Zoom in very close, and the trick gets weaker.",
       },
-      {
-        t: "Most people see a line with no gap.",
-        p: "There is no light from that spot. Your brain fills it in with its best guess, and never tells you.",
-      },
-      { look: "night", end: 1, t: "So how much of what you see right now is a guess?", p: "Ask your child tonight." },
+      { look: "night", end: 1, t: "So is colour in the ball, or in you?", p: "Ask your child tonight." },
     ],
-    caption: `This dot will vanish while you are looking at the screen. 👁️
+    caption: `How many colours of ball can you see? Count before you swipe. 👀
 
-Turn your phone sideways. (If the screen turns too, lock its rotation.) Close your left eye and stare at the cross with your right eye. Start at arm's length and bring the phone closer, very slowly. At about 25 cm, a little less than a school ruler, the dot goes.
+There is only one. Every ball is exactly the same colour. Only the stripes in front of them are different.
 
-Still there? Your eye probably jumped to the dot. Keep it on the cross.
+Now go back to the first picture. You know the answer, and your eyes still will not agree.
 
-Everyone has a blind spot in each eye. We almost never notice, because the brain fills the gap with a guess.
+Show it to your child without telling them. Then ask: is colour in the ball, or in you?
 
-Try it with your child, then ask: how much of what we see is a guess?
+How many did you count? Be honest.
 
-Did the dot vanish for you? Tell us how close the phone was.
+(This is called the Munker illusion. David Novick made the versions with balls famous.)
 
-#homeschoolingindia #scienceforkids #curiouskids #learningathome #deepkids`,
+#opticalillusion #scienceforkids #curiouskids #homeschoolingindia #deepkids`,
   },
   {
     id: "02-rocket-on-a-bicycle",
