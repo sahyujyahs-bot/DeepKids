@@ -201,7 +201,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
       rows = [...body.querySelectorAll(".shoprow b")].map((b) => b.textContent.trim().toLowerCase()),
       mins = +(body.textContent.match(/about (\d+) min/) || [])[1];
     return {
-      groups: [...body.querySelectorAll("section.card h3.fs5")].map((h) => h.textContent.trim()),
+      groups: [...body.querySelectorAll("section.card h3.heading")].map((h) => h.textContent.trim()),
       rows: rows.length,
       unique: new Set(rows).size === rows.length,
       mins,
