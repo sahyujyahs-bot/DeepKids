@@ -17531,7 +17531,7 @@ Object.assign(MOSIM, {
           6: "3 to 1: Pa, in the octave above",
           7: "7 to 2: not one of the usual twelve notes, so it may sound a little off",
           8: "4 to 1: Sa, two octaves above",
-          9: "9 to 2: Ri, in the octave above",
+          9: "9 to 2: Ri, two octaves above",
         };
       KITCHEN_SOUND.vals = v;
       if (el.dataset.hum) kitchenHumTune(v);
@@ -17551,11 +17551,11 @@ Object.assign(MOSIM, {
   bow: {
     sliders: () => [
       ["press", "Bow pressure", [0, 100, 45], ""],
-      ["near", "From the bridge", [4, 30, 15], " %"],
+      ["near", "From the bridge", [5, 30, 15], " %"],
     ],
     draw(p, v) {
-      const lo = 300 / v.near,
-        hi = 15750 / v.near ** 2,
+      const lo = 4500 / v.near ** 2,
+        hi = 1050 / v.near,
         mode = v.press < lo ? "light" : v.press > hi ? "heavy" : "good",
         ub = 1 - v.near / 100,
         xb = kitNum(10 + 100 * ub),
@@ -19544,7 +19544,7 @@ const PAD_COPIES = {
 const PAD_SAYS = {
   m1: "One mirror line down the middle: every stitch has one twin across it.",
   m2: "Two mirror lines: every stitch has three more, one across each line and one across both.",
-  m4: "Four mirror lines, the two straight ones and the two corner to corner: up to eight copies of each stitch.",
+  m4: "Four mirror lines, the two straight ones and the two corner to corner: up to seven more copies of each stitch, eight in all.",
   h: "A half turn is 180 degrees: turn the cloth half way round and it looks the same, so every stitch has one copy.",
   q: "A quarter turn is 90 degrees, and 360 ÷ 90 = 4, so every stitch has three copies.",
 };
@@ -21196,7 +21196,7 @@ Object.assign(MOSIM, {
           ago >= 95
             ? `${ago} million years ago: India sits in the far south, beside Madagascar and Antarctica.`
             : ago > 50
-              ? `${ago} million years ago: ${ago >= 88 ? "India is about to part from Madagascar (that happened about 88 million years ago)." : "India has parted from Madagascar and travels north across the ocean, far faster than a plate moves today (very roughly 15 cm a year at its fastest)."}`
+              ? `${ago} million years ago: ${ago >= 88 ? "India is about to part from Madagascar (that happened about 88 million years ago)." : "India has parted from Madagascar and travels north across the ocean, far faster than a plate moves today (sources differ: very roughly 15 to 18 cm a year at its fastest)."}`
               : ago === 50
                 ? "About 50 million years ago India meets Asia. (Studies put the first touch anywhere from about 55 to 40 million years ago.)"
                 : ago > 0
@@ -22831,7 +22831,7 @@ Object.assign(MOSIM, {
               ),
             )
             .join(""),
-        say: `${SWMONTHS[v.m - 1]}. ${stage} ${SWDOING[v.m]}${SWSHIP[v.m] > 0 && SWSHIP[v.m] < 1 ? " (In the picture the voyage is stretched over the months so you can watch it. A real crossing took about forty days.)" : ""}`,
+        say: `${SWMONTHS[v.m - 1]}. ${stage} ${SWDOING[v.m]}${SWSHIP[v.m] > 0 && SWSHIP[v.m] < 1 ? " (In the picture the voyage is stretched over the months so you can watch it. A real crossing took weeks, a month or more.)" : ""}`,
       };
     },
   },

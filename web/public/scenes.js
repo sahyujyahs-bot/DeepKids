@@ -3716,12 +3716,12 @@ SIMS["salt-dissolving"] = {
 
 /* 3D scenes for the big-idea topics: how we know, zero, chance and counting, space and time, the fate of the universe,
    the very small, and the frontiers of life (list: app/content/3d_sims/MASTER.md, batches 4, 5, 7, 9, 10).
-   Engine and the way a scene is written: 12-sim-engine.js. Pieces used from other files: mechText and mechMat
-   (12-sims-mechanics.js), motRoom, motBox and motRod (12-sims-motion.js), nrgCanvas, nrgCyl, nrgCount and nrgPlay
+   Engine and the way a scene is written: 12-sim-engine.js. Pieces used from other files: mechText
+   (12-sims-mechanics.js), simMat and simPicture (12-sims-00-shared.js), motRoom, motBox and motRod (12-sims-motion.js), nrgCyl, nrgCount and nrgPlay
    (12-sims-energy.js), heatRand (12-sims-heat.js), lifeMat and lifeMesh (12-sims-life.js).
    The helpers `big*` below are shared by the scenes in this file. */
 
-// a dark rounded board to draw on, with a heading: clears the whole canvas of an nrgCanvas first
+// a dark rounded board to draw on, with a heading: clears the whole canvas of a simPicture first
 const bigBoard = (g, w, h, title) => {
   g.clearRect(0, 0, w, h);
   g.fillStyle = "rgba(8,14,32,.88)";
@@ -3775,16 +3775,16 @@ SIMS["mystery-dabba"] = {
         new T.MeshStandardMaterial({ color: 0xb9c2cc, roughness: 0.3, metalness: 0.6, transparent: true }),
         [0, 0, 0],
       ),
-      lid = motBox(T, dabba, [W + 0.16, 0.16, 2.16], mechMat(T, 0x8f99a5, 0.3), [0, H / 2 + 0.08, 0]),
+      lid = motBox(T, dabba, [W + 0.16, 0.16, 2.16], simMat(T, 0x8f99a5, 0.3), [0, H / 2 + 0.08, 0]),
       lemon = lifeMesh(
         T,
         new T.SphereGeometry(0.42, 24, 16),
-        mechMat(T, 0xf2d21f, 0.6),
+        simMat(T, 0xf2d21f, 0.6),
         [0, floorY + 0.4, 0],
         [1.2, 1, 1],
       ),
       cotton = new T.Group(),
-      rice = new T.InstancedMesh(new T.SphereGeometry(0.07, 8, 6), mechMat(T, 0xf4efe2, 0.9), 90),
+      rice = new T.InstancedMesh(new T.SphereGeometry(0.07, 8, 6), simMat(T, 0xf4efe2, 0.9), 90),
       rand = heatRand(11),
       grains = [...Array(90)].map(() => [rand() * 2 - 1, rand(), rand() * 1.4 - 0.7]),
       word = S.label("", [0, 4.1, 0], 1.1),
@@ -3795,7 +3795,7 @@ SIMS["mystery-dabba"] = {
       [-0.25, 0.1, -0.1, 0.32],
       [0, 0.25, -0.15, 0.28],
     ])
-      cotton.add(lifeMesh(T, new T.SphereGeometry(r, 16, 12), mechMat(T, 0xffffff, 1), [x, y, z]));
+      cotton.add(lifeMesh(T, new T.SphereGeometry(r, 16, 12), simMat(T, 0xffffff, 1), [x, y, z]));
     cotton.position.y = floorY + 0.4;
     dabba.add(lemon, cotton, rice);
     dabba.position.y = 2;
@@ -3890,12 +3890,12 @@ SIMS["paper-spinner-drops"] = {
         spinner.add(hinge);
         return wing;
       }),
-      board = nrgCanvas(S, [2.2, 3.2, 0], [512, 420], 0.0145),
+      board = simPicture(S, [2.2, 3.2, 0], [512, 420], 0.0145),
       rand = heatRand(7),
       drops = { 4: [], 5: [], 6: [], 7: [], 8: [] },
       TOP = 5.3;
     motBox(T, spinner, [0.02, 1, 0.68], paper, [0, 0, 0]);
-    motBox(T, spinner, [0.06, 0.3, 0.12], mechMat(T, 0x8a929c, 0.3), [0, -0.42, 0]); // the paper clip
+    motBox(T, spinner, [0.06, 0.3, 0.12], simMat(T, 0x8a929c, 0.3), [0, -0.42, 0]); // the paper clip
     scene.add(spinner);
     motRoom(S, 0x25355c, 0x5d6b52);
     camera.position.set(0, 3, 12);
@@ -4043,12 +4043,12 @@ SIMS["water-clock"] = {
         scene.add(m);
         return m;
       }),
-      marks = [...Array(11)].map(() => motBox(T, scene, [0.5, 0.035, 0.02], mechMat(T, 0x1c1410), [-0.3, 0, 1.13])),
+      marks = [...Array(11)].map(() => motBox(T, scene, [0.5, 0.035, 0.02], simMat(T, 0x1c1410), [-0.3, 0, 1.13])),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
     nrgCyl(T, scene, [1.12, 4.6], lifeMat(T, 0xcfe6ff, 0.22), [0, 3.9, 0]); // the bottle
-    nrgCyl(T, scene, [0.9, 1.6], mechMat(T, 0xaab3bd, 0.3), [0, 0.8, 0]); // an upturned steel tumbler to stand on
-    motBox(T, scene, [0.56, 12 * CM + 0.3, 0.02], mechMat(T, 0xfffbea, 1), [-0.3, HOLE_Y + 6 * CM, 1.12]); // the paper strip
-    motBox(T, scene, [7, 0.12, 3], mechMat(T, 0x4f6f8f, 0.5), [1.6, 0.06, 0]); // the tray
+    nrgCyl(T, scene, [0.9, 1.6], simMat(T, 0xaab3bd, 0.3), [0, 0.8, 0]); // an upturned steel tumbler to stand on
+    motBox(T, scene, [0.56, 12 * CM + 0.3, 0.02], simMat(T, 0xfffbea, 1), [-0.3, HOLE_Y + 6 * CM, 1.12]); // the paper strip
+    motBox(T, scene, [7, 0.12, 3], simMat(T, 0x4f6f8f, 0.5), [1.6, 0.06, 0]); // the tray
     motRoom(S, 0x25355c, 0x5b4a3e);
     S.label("Hole", [1.9, HOLE_Y + 0.45, 0], 0.7);
     S.label("A mark every", [-2.5, 4.6, 0], 0.7);
@@ -4112,7 +4112,7 @@ SIMS["water-drop-lens"] = {
       dg = dots.getContext("2d"),
       drop = lifeMesh(T, new T.SphereGeometry(1, 28, 20), lifeMat(T, 0x9fd4ff, 0.7, { roughness: 0.1 }), [0, FOIL, 0]),
       rays = [...Array(4)].map(() => motRod(S, 0.03, new T.MeshBasicMaterial({ color: 0xffd75e }))),
-      view = nrgCanvas(S, [3.5, 2.7, 0], [256, 256], 0.0125);
+      view = simPicture(S, [3.5, 2.7, 0], [256, 256], 0.0125);
     dots.width = dots.height = 256;
     dg.fillStyle = "#f3efe2";
     dg.fillRect(0, 0, 256, 256);
@@ -4130,11 +4130,11 @@ SIMS["water-drop-lens"] = {
     page.rotation.x = -Math.PI / 2;
     page.position.y = 0.02;
     scene.add(page, drop);
-    motBox(T, scene, [1.9, 0.04, 1.2], mechMat(T, 0xc9ced6, 0.35), [-1.25, FOIL, 0]); // the foil strip, in two halves
-    motBox(T, scene, [1.9, 0.04, 1.2], mechMat(T, 0xc9ced6, 0.35), [1.25, FOIL, 0]); // with the hole between them
-    for (const x of [-1.9, 1.9]) nrgCyl(T, scene, [0.42, FOIL - 0.04], mechMat(T, 0xb8923a, 0.4), [x, FOIL / 2, 0]); // coins
-    scene.add(lifeMesh(T, new T.SphereGeometry(0.5, 24, 16), mechMat(T, 0xffffff, 0.5), [0, EYE + 0.45, 0]));
-    scene.add(lifeMesh(T, new T.SphereGeometry(0.24, 20, 12), mechMat(T, 0x2a1c12, 0.4), [0, EYE + 0.08, 0]));
+    motBox(T, scene, [1.9, 0.04, 1.2], simMat(T, 0xc9ced6, 0.35), [-1.25, FOIL, 0]); // the foil strip, in two halves
+    motBox(T, scene, [1.9, 0.04, 1.2], simMat(T, 0xc9ced6, 0.35), [1.25, FOIL, 0]); // with the hole between them
+    for (const x of [-1.9, 1.9]) nrgCyl(T, scene, [0.42, FOIL - 0.04], simMat(T, 0xb8923a, 0.4), [x, FOIL / 2, 0]); // coins
+    scene.add(lifeMesh(T, new T.SphereGeometry(0.5, 24, 16), simMat(T, 0xffffff, 0.5), [0, EYE + 0.45, 0]));
+    scene.add(lifeMesh(T, new T.SphereGeometry(0.24, 20, 12), simMat(T, 0x2a1c12, 0.4), [0, EYE + 0.08, 0]));
     S.label("Eye", [-1, EYE + 0.5, 0], 0.8);
     S.label("Water drop", [-1.7, FOIL + 0.55, 0], 0.75);
     S.label("Newspaper photo", [0, -0.5, 1.6], 0.75);
@@ -4193,13 +4193,13 @@ SIMS["katori-abacus"] = {
     const { T, scene, camera } = S,
       NAMES = ["Hundreds", "Tens", "Ones"],
       steel = new T.MeshStandardMaterial({ color: 0xd5dbe2, roughness: 0.45, metalness: 0.35, side: T.DoubleSide }),
-      bean = mechMat(T, 0x8a2f2a, 0.5),
+      bean = simMat(T, 0x8a2f2a, 0.5),
       bowlShape = [...Array(13)].map((_, i) => {
         const r = (i / 12) * 1.15;
         return new T.Vector2(r, 0.5 * (r / 1.15) ** 2); // a wide, shallow katori, so the beans can be seen
       }),
       digits = [2, 0, 5],
-      board = nrgCanvas(S, [0, 3.9, 0], [512, 170], 0.0125),
+      board = simPicture(S, [0, 3.9, 0], [512, 170], 0.0125),
       katoris = NAMES.map((name) => {
         const g = new T.Group(),
           beans = [...Array(9)].map((_, i) => {
@@ -4322,7 +4322,7 @@ SIMS["toss-lab"] = {
   run(S) {
     const { T, scene, camera } = S,
       MAX = 1000,
-      board = nrgCanvas(S, [0, 4.1, 0], [512, 340], 0.0155),
+      board = simPicture(S, [0, 4.1, 0], [512, 340], 0.0155),
       faces = [1, 2, 3, 4, 5, 6].map((n) => tossDieFace(T, n)),
       coinSide = (letter, fill) => {
         const cv = document.createElement("canvas"),
@@ -4338,7 +4338,7 @@ SIMS["toss-lab"] = {
         return new T.MeshStandardMaterial({ map: new T.CanvasTexture(cv), roughness: 0.4, metalness: 0.3 });
       },
       coin = new T.Mesh(new T.CylinderGeometry(0.62, 0.62, 0.1, 32), [
-        mechMat(T, 0xb8923a, 0.4),
+        simMat(T, 0xb8923a, 0.4),
         coinSide("H", "#f2c84b"),
         coinSide("T", "#c9ced6"),
       ]),
@@ -4461,16 +4461,16 @@ SIMS["meru-board"] = {
       ROWS = 8,
       MAX = 500,
       TOP = 8.2,
-      pegMat = mechMat(T, 0x9aa7c4, 0.4),
+      pegMat = simMat(T, 0x9aa7c4, 0.4),
       pathMat = new T.MeshBasicMaterial({ color: 0xffd75e }),
       pegs = [],
-      bins = [...Array(ROWS + 1)].map(() => motBox(T, scene, [1, 1, 0.5], mechMat(T, 0x7fb2ff, 0.6), [0, 0, 0])),
+      bins = [...Array(ROWS + 1)].map(() => motBox(T, scene, [1, 1, 0.5], simMat(T, 0x7fb2ff, 0.6), [0, 0, 0])),
       ball = lifeMesh(T, new T.SphereGeometry(0.16, 16, 12), new T.MeshBasicMaterial({ color: 0xffd75e }), [
         0,
         TOP,
         0.2,
       ]),
-      numbers = nrgCanvas(S, [0, 3.9, 0.4], [760, 780], 0.0125);
+      numbers = simPicture(S, [0, 3.9, 0.4], [760, 780], 0.0125);
     for (let r = 0; r < ROWS; r++)
       for (let k = 0; k <= r; k++) pegs.push({ r, k, m: nrgCyl(T, scene, [0.13, 0.5], pegMat, [0, 0, 0], true) });
     scene.add(ball);
@@ -4602,18 +4602,18 @@ SIMS["find-the-phone"] = {
     const { T, scene, camera } = S,
       CM = 0.36,
       spot = (x, y) => [(x - 14) * CM, (9.5 - y) * CM], // from the sheet to the scene: up the sheet is away from us
-      phone = motBox(T, scene, [0.34, 0.14, 0.56], mechMat(T, 0xffd75e, 0.3), [0, 0.08, 0]),
+      phone = motBox(T, scene, [0.34, 0.14, 0.56], simMat(T, 0xffd75e, 0.3), [0, 0.08, 0]),
       phoneName = S.label("Phone", [0, 0.9, 0], 0.75),
       rings = PHONE_SATS.map((sat) => {
         const [x, z] = spot(sat.x, sat.y),
           ring = new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: sat.color })),
-          box = lifeMesh(T, new T.BoxGeometry(0.34, 0.34, 0.34), mechMat(T, sat.color, 0.4), [x, 0.2, z]);
+          box = lifeMesh(T, new T.BoxGeometry(0.34, 0.34, 0.34), simMat(T, sat.color, 0.4), [x, 0.2, z]);
         ring.rotation.x = Math.PI / 2;
         ring.position.set(x, 0.05, z);
         scene.add(ring, box);
         return { ring, box, name: S.label(sat.name, [x, 1, z], 0.85) };
       });
-    motBox(T, scene, [29 * CM, 0.04, 21 * CM], mechMat(T, 0x22304f, 1), [0, 0, 0]); // the sheet
+    motBox(T, scene, [29 * CM, 0.04, 21 * CM], simMat(T, 0x22304f, 1), [0, 0, 0]); // the sheet
     camera.position.set(0, 10.5, 7.2);
     S.orbit.target.set(0, 0, 0.4);
     S.orbit.minDistance = 7;
@@ -4670,7 +4670,7 @@ SIMS["light-clock"] = {
       X0 = -3.9, // where the moving clock starts
       STILL = -6, // where the still clock stands
       LIGHT = 2.4, // how fast the flash is drawn: the same in both clocks
-      mirror = mechMat(T, 0xc9d3e6, 0.2),
+      mirror = simMat(T, 0xc9d3e6, 0.2),
       beam = new T.MeshBasicMaterial({ color: 0xffd75e }),
       flashes = [0, 1].map(() => {
         const m = lifeMesh(
@@ -4791,7 +4791,7 @@ SIMS["three-futures"] = {
         new T.MeshBasicMaterial({ color: 0xffffff }),
         GROUPS * EACH,
       ),
-      graph = nrgCanvas(S, [3.95, 0, 0], [420, 460], 0.015),
+      graph = simPicture(S, [3.95, 0, 0], [420, 460], 0.015),
       m4 = new T.Matrix4(),
       tint = new T.Color();
     stars.position.x = -3.7;
@@ -4894,8 +4894,8 @@ SIMS["build-from-quarks"] = {
   title: "Build it from quarks",
   run(S) {
     const { T, scene, camera } = S,
-      UP = mechMat(T, 0xff8a4d, 0.4),
-      DOWN = mechMat(T, 0x5aa2ff, 0.4),
+      UP = simMat(T, 0xff8a4d, 0.4),
+      DOWN = simMat(T, 0x5aa2ff, 0.4),
       rand = heatRand(31),
       hazeOf = (count, r) => {
         const spots = new Float32Array(count * 3);
@@ -4924,11 +4924,11 @@ SIMS["build-from-quarks"] = {
         };
       }),
       fresh = lifeMesh(T, new T.SphereGeometry(0.58, 24, 16), UP, [0, 0, 0]), // the new quark that takes the empty place
-      anti = lifeMesh(T, new T.SphereGeometry(0.58, 24, 16), mechMat(T, 0xe8e8f0, 0.4), [0, 0, 0]),
+      anti = lifeMesh(T, new T.SphereGeometry(0.58, 24, 16), simMat(T, 0xe8e8f0, 0.4), [0, 0, 0]),
       antiName = S.label("new antiquark", [0, 0, 0], 0.7),
       freshName = S.label("new quark", [0, 0, 0], 0.7),
       band = motRod(S, 0.13, new T.MeshBasicMaterial({ color: 0xcfe0ff, transparent: true, opacity: 0.7 })),
-      board = nrgCanvas(S, [1.2, 3.75, 0], [512, 150], 0.015);
+      board = simPicture(S, [1.2, 3.75, 0], [512, 150], 0.015);
     scene.add(haze, pairHaze, fresh, anti);
     camera.position.set(1.2, 0.8, 12.6);
     S.orbit.target.set(1.2, 0.8, 0);
@@ -5017,13 +5017,13 @@ SIMS["ramp-or-staircase"] = {
       CM = 0.24,
       LONG = 5.2, // how far the ramp and the stairs run sideways
       MAX = 60,
-      steps = new T.InstancedMesh(new T.BoxGeometry(1, 1, 1.6), mechMat(T, 0xb98a5a, 0.8), MAX),
-      rubber = mechMat(T, 0xff7aa8, 0.7),
+      steps = new T.InstancedMesh(new T.BoxGeometry(1, 1, 1.6), simMat(T, 0xb98a5a, 0.8), MAX),
+      rubber = simMat(T, 0xff7aa8, 0.7),
       onRamp = motBox(T, scene, [0.6, 0.32, 0.9], rubber, [0, 0, 0]),
       onStairs = motBox(T, scene, [0.6, 0.32, 0.9], rubber, [0, 0, 0]),
       level = motBox(T, scene, [13.4, 0.03, 0.03], new T.MeshBasicMaterial({ color: 0xffd75e }), [0, 0, 1]),
       slope = Math.atan2(TALL * CM, LONG),
-      ramp = motBox(T, scene, [Math.hypot(LONG, TALL * CM), 0.12, 1.6], mechMat(T, 0x6d8fc9, 0.8), [
+      ramp = motBox(T, scene, [Math.hypot(LONG, TALL * CM), 0.12, 1.6], simMat(T, 0x6d8fc9, 0.8), [
         -3.7,
         (TALL * CM) / 2,
         0,
@@ -5085,7 +5085,7 @@ SIMS["pacemaker-beat"] = {
   run(S) {
     const { T, scene, camera } = S,
       SET = 60, // beats a minute below which this pacemaker steps in
-      muscle = mechMat(T, 0xb8323a, 0.6),
+      muscle = simMat(T, 0xb8323a, 0.6),
       heart = new T.Group(),
       timer = lifeMesh(
         T,
@@ -5108,16 +5108,16 @@ SIMS["pacemaker-beat"] = {
         ),
         new T.MeshBasicMaterial({ color: 0x9fd4ff }),
       ),
-      box = motBox(T, scene, [1.3, 0.9, 0.35], mechMat(T, 0xc9d3e6, 0.3), [-3.9, 3.1, 0.3]),
-      strip = nrgCanvas(S, [0.4, -3.2, 0], [640, 170], 0.0125),
+      box = motBox(T, scene, [1.3, 0.9, 0.35], simMat(T, 0xc9d3e6, 0.3), [-3.9, 3.1, 0.3]),
+      strip = simPicture(S, [0.4, -3.2, 0], [640, 170], 0.0125),
       wireName = S.label("Wire", [-2.2, 2.3, 0.6], 0.7),
       boxName = S.label("Pacemaker", [-3.9, 4, 0.3], 0.75);
     heart.add(
       lifeMesh(T, new T.SphereGeometry(1.25, 28, 20), muscle, [0, 0.1, 0], [1.1, 1.05, 0.9]),
       lifeMesh(T, new T.ConeGeometry(1.2, 2, 28), muscle, [0.15, -1.2, 0], [1, 1, 0.85]),
-      lifeMesh(T, new T.SphereGeometry(0.75, 24, 16), mechMat(T, 0x8f3b6b, 0.6), [-0.8, 1.05, 0]),
-      lifeMesh(T, new T.SphereGeometry(0.7, 24, 16), mechMat(T, 0xd0505a, 0.6), [0.8, 1.05, 0]),
-      nrgCyl(T, heart, [0.32, 1.3], mechMat(T, 0xd0505a, 0.6), [0.1, 1.9, 0]),
+      lifeMesh(T, new T.SphereGeometry(0.75, 24, 16), simMat(T, 0x8f3b6b, 0.6), [-0.8, 1.05, 0]),
+      lifeMesh(T, new T.SphereGeometry(0.7, 24, 16), simMat(T, 0xd0505a, 0.6), [0.8, 1.05, 0]),
+      nrgCyl(T, heart, [0.32, 1.3], simMat(T, 0xd0505a, 0.6), [0.1, 1.9, 0]),
       timer,
     );
     heart.children[1].rotation.z = Math.PI;
@@ -5193,14 +5193,14 @@ SIMS["strips-overlap"] = {
     const { T, scene, camera } = S,
       CELL = 0.26,
       COLORS = { A: 0x6fd08c, T: 0xff7a66, G: 0xffd75e, C: 0x6aa8ff },
-      cells = new T.InstancedMesh(new T.BoxGeometry(CELL * 0.9, CELL * 1.5, 0.12), mechMat(T, 0xffffff, 0.6), 80),
+      cells = new T.InstancedMesh(new T.BoxGeometry(CELL * 0.9, CELL * 1.5, 0.12), simMat(T, 0xffffff, 0.6), 80),
       m4 = new T.Matrix4(),
       tint = new T.Color(),
       strip = (i) => STRIPS_TEXT.slice(i * 5, i * 5 + 8),
       match = S.label("the same 3 letters", [0, 0, 0], 0.7);
     scene.add(cells);
     Object.entries(COLORS).forEach(([letter, color], i) => {
-      scene.add(lifeMesh(T, new T.BoxGeometry(0.3, 0.3, 0.12), mechMat(T, color, 0.6), [-2.4 + i * 1.6, -4.4, 0]));
+      scene.add(lifeMesh(T, new T.BoxGeometry(0.3, 0.3, 0.12), simMat(T, color, 0.6), [-2.4 + i * 1.6, -4.4, 0]));
       S.label(letter, [-1.9 + i * 1.6, -4.4, 0], 0.9);
     });
     const pileName = S.label("Cut strips, shuffled", [0, 5.1, 0], 0.9);
@@ -8179,7 +8179,7 @@ SIMS["sugar-acid-day"] = {
 /* 3D scenes about the body, food, health and medicine (list: app/content/3d_sims/batch*.md: body.body-parts, body.growing-old,
    body.gut-and-bladder-health, food.*, health.*, genetics.reading-genomes, frontiers.medicine-of-tomorrow). Engine and the
    way a scene is written: 12-sim-engine.js. Helpers from 12-sims-life.js (lifeMat, lifeMesh), 12-sims-body.js (bodyDots,
-   bodyTube, bodyRandom) and 12-sims-mechanics.js (mechText) are used. */
+   bodyTube), 12-sims-00-shared.js (simRandom) and 12-sims-mechanics.js (mechText) are used. */
 
 // a flat board whose picture is drawn in code (a graph, a page of letters): body3Board(S, width, height, [x, y, z]) gives
 // { mesh, g (the 2D drawing context), W, H (its size in pixels), done() (call after drawing) }
@@ -8433,7 +8433,7 @@ SIMS["bladder-balloon"] = {
   title: "The bladder: a bag that stretches",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(11),
+      rnd = simRandom(11),
       kidneyMat = lifeMat(T, 0x8f3b3b),
       pipeMat = lifeMat(T, 0xe9b0a0),
       wall = lifeMesh(T, new T.SphereGeometry(1, 32, 20), lifeMat(T, 0xf2a0a8, 0.4, { depthWrite: false }), [0, 0, 0]),
@@ -8666,7 +8666,7 @@ SIMS["spit-cuts-starch"] = {
     const { T, scene, camera } = S,
       N = 24,
       BREAKS = [11, 4, 18, 7, 22, 13, 2, 16, 9, 20], // the links break in this order (link k joins unit k - 1 to unit k)
-      rnd = bodyRandom(3),
+      rnd = simRandom(3),
       // the chain at the start: three rows that snake left, right, left
       home = Array.from({ length: N }, (_, i) => {
         const row = Math.floor(i / 8),
@@ -8781,7 +8781,7 @@ SIMS["winnowing-wind"] = {
   title: "Winnowing: wind sorts grain from husk",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(5),
+      rnd = simRandom(5),
       PULL = 6, // how hard the Earth pulls, in the picture's units
       DROP = 4.6,
       TOP = 2.4,
@@ -8996,7 +8996,7 @@ SIMS["sugar-and-insulin"] = {
   title: "Sugar, insulin and the cell's doors",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(9),
+      rnd = simRandom(9),
       MEAL = 36, // glucose balls that one meal brings; 5 are in the blood before the meal
       DOORS = 6,
       inBlood = Array.from(
@@ -9108,7 +9108,7 @@ SIMS["settling-bottle"] = {
   title: "The settling bottle",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(21),
+      rnd = simRandom(21),
       N = 280,
       BASE = -2.1,
       KINDS = {
@@ -9446,7 +9446,7 @@ SIMS["read-through-pore"] = {
       BASES = { A: [0x4caf50, 0.82], C: [0x4a90e2, 0.6], G: [0xf2c14e, 0.38], T: [0xe5534b, 0.16] },
       X = -2.9,
       STEP = 0.56,
-      rnd = bodyRandom(17),
+      rnd = simRandom(17),
       noise = Array.from({ length: 400 }, () => rnd() - 0.5),
       board = body3Board(S, 5, 4.2, [1.9, 0.2, 0]),
       letterMat = Object.fromEntries(
@@ -9558,7 +9558,7 @@ SIMS["body-remembers"] = {
   title: "The body remembers a germ",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(13),
+      rnd = simRandom(13),
       SPAN = 14,
       ILL = 35, // above this many germs (out of 100 at the worst) the person feels ill, in this model
       spot = () => new T.Vector3(-4.7 + rnd() * 3.9, -2.6 + rnd() * 4.9, (rnd() - 0.5) * 1.6),
@@ -36402,8 +36402,8 @@ SIMS["syringe-squeeze"] = {
 
 /* 3D scenes about materials, kitchen and metal chemistry, odd states of matter and making things (lists:
    app/content/3d_sims/batch02.md, batch03.md, batch06.md, batch07.md and batch09.md). Engine and the way a scene is
-   written: 12-sim-engine.js. Colours and text panels come from mechMat and mechText (12-sims-mechanics.js), arrows from
-   motArrow (12-sims-motion.js), meshes from lifeMesh (12-sims-life.js), the same "random" numbers every start from
+   written: 12-sim-engine.js. Colours and text panels come from simMat (12-sims-00-shared.js) and mechText (12-sims-mechanics.js), arrows from
+   simArrow (12-sims-00-shared.js), meshes from lifeMesh (12-sims-life.js), the same "random" numbers every start from
    atomRnd, and the diamond from latticeDiamond and latticeBuild (12-sims-atoms.js). The small helpers `m2*` are shared
    by the scenes in this file. Sizes in the pictures are drawn for the screen, and each scene says so. */
 
@@ -36479,7 +36479,7 @@ SIMS["cut-apple-brown"] = {
       // kind: 0 phenol, 1 enzyme, 2 oxygen, 3 lemon juice (26 + 6 + 10 + 9 = 51 dots)
       add = (kind, home) => dots.push({ kind, home, mixed: inCell(), phase: rnd() * 6.3 }),
       many = m2Many(T, ball, new T.MeshStandardMaterial({ roughness: 0.5 }), 51),
-      wallMat = mechMat(T, 0x7fae4f),
+      wallMat = simMat(T, 0x7fae4f),
       lid = lifeMesh(T, new T.BoxGeometry(7.2, 0.22, 1.4), wallMat, [0, 1.0, 0]),
       sac = lifeMesh(T, ball, lifeMat(T, 0xfff0b0, 0.35), [-1.7, -0.7, 0], [1.45, 1.25, 0.6]),
       pods = [0.9, 2.4].map((x) =>
@@ -36517,7 +36517,7 @@ SIMS["cut-apple-brown"] = {
     );
     // the slice of apple the cell belongs to, with its cut face towards us
     const face = new T.Mesh(new T.CylinderGeometry(0.85, 0.85, 0.2, 32, 1, false, 0, Math.PI), flesh),
-      skin = new T.Mesh(new T.CylinderGeometry(0.93, 0.93, 0.18, 32, 1, false, 0, Math.PI), mechMat(T, 0xc0392b));
+      skin = new T.Mesh(new T.CylinderGeometry(0.93, 0.93, 0.18, 32, 1, false, 0, Math.PI), simMat(T, 0xc0392b));
     face.rotation.set(Math.PI / 2, -Math.PI / 2, 0);
     skin.rotation.copy(face.rotation);
     skin.position.z = -0.03;
@@ -36658,14 +36658,14 @@ SIMS["fold-the-chain"] = {
         const m = lifeMesh(
           T,
           new T.SphereGeometry(0.36, 24, 16),
-          mechMat(T, c === "D" ? 0x8a4b1f : 0x8fd3f4, 0.5),
+          simMat(T, c === "D" ? 0x8a4b1f : 0x8fd3f4, 0.5),
           [0, 0, 0],
         );
         m.userData.tag = S.label(String(i + 1), [0, 0, 0], 0.42);
         chain.add(m);
         return m;
       }),
-      linkMat = mechMat(T, 0xd8dee9),
+      linkMat = simMat(T, 0xd8dee9),
       links = beads.slice(1).map(() => lifeMesh(T, new T.CylinderGeometry(0.09, 0.09, 1, 8), linkMat, [0, 0, 0])),
       touchMat = new T.MeshBasicMaterial({ color: 0xffd23f }),
       touches = [0, 1, 2, 3].map(() => lifeMesh(T, new T.BoxGeometry(0.5, 0.12, 0.12), touchMat, [0, 0, 0.3])),
@@ -36795,7 +36795,7 @@ SIMS["ruby-or-emerald"] = {
       spot = lifeMesh(T, new T.CircleGeometry(0.55, 32), outMat, [4.58, 0, 0]),
       strip = document.createElement("canvas"),
       stripMap = new T.CanvasTexture(strip),
-      metal = lifeMesh(T, new T.SphereGeometry(0.3, 24, 16), mechMat(T, 0x9aa7b5, 0.3), [0, 0, 0]),
+      metal = lifeMesh(T, new T.SphereGeometry(0.3, 24, 16), simMat(T, 0x9aa7b5, 0.3), [0, 0, 0]),
       cage = new T.Group(),
       oxygens = [
         [1, 0, 0],
@@ -36806,8 +36806,8 @@ SIMS["ruby-or-emerald"] = {
         [0, 0, -1],
       ].map((d) => ({
         d,
-        ball: lifeMesh(T, new T.SphereGeometry(0.22, 20, 14), mechMat(T, 0xe74c3c, 0.4), [0, 0, 0]),
-        rod: lifeMesh(T, new T.CylinderGeometry(0.05, 0.05, 1, 8), mechMat(T, 0xd8dee9), [0, 0, 0]),
+        ball: lifeMesh(T, new T.SphereGeometry(0.22, 20, 14), simMat(T, 0xe74c3c, 0.4), [0, 0, 0]),
+        rod: lifeMesh(T, new T.CylinderGeometry(0.05, 0.05, 1, 8), simMat(T, 0xd8dee9), [0, 0, 0]),
       })),
       gemName = S.label("ruby", [0, -1.65, 0], 0.6),
       metalName = S.label("chromium atom", [0, 4.5, 0], 0.65);
@@ -36827,7 +36827,7 @@ SIMS["ruby-or-emerald"] = {
       beamOut,
       gem,
       cage,
-      lifeMesh(T, new T.BoxGeometry(0.1, 2, 2), mechMat(T, 0xf4f4f4), [4.65, 0, 0]),
+      lifeMesh(T, new T.BoxGeometry(0.1, 2, 2), simMat(T, 0xf4f4f4), [4.65, 0, 0]),
       lifeMesh(T, new T.PlaneGeometry(8.4, 0.8), new T.MeshBasicMaterial({ map: stripMap }), [0, -2.9, 0]),
     );
     S.label("white light", [-3.2, 0.7, 0], 0.5);
@@ -36924,7 +36924,7 @@ SIMS["diamond-and-graphite"] = {
       gra = m2Graphite(),
       diamond = latticeBuild(T, dia.atoms, dia.links),
       graphite = latticeBuild(T, gra.atoms, gra.links),
-      arrows = [motArrow(S, 0xffd23f, 0.09), motArrow(S, 0xffd23f, 0.09)],
+      arrows = [simArrow(S, 0xffd23f, 0.09), simArrow(S, 0xffd23f, 0.09)],
       moved = S.label("this sheet slides", [2.6, 2.75, 0], 0.7),
       locked = S.label("locked", [-2.6, 2.75, 0], 0.55);
     diamond.group.scale.setScalar(0.42);
@@ -36975,8 +36975,8 @@ SIMS["katori-or-ball"] = {
       steel = new T.MeshStandardMaterial({ color: 0xc9d1d9, metalness: 0.7, roughness: 0.3, side: T.DoubleSide }),
       bowl = new T.Mesh(new T.BufferGeometry(), steel),
       spoon = new T.Group(),
-      down = motArrow(S, 0xe74c3c, 0.08),
-      up = motArrow(S, 0x3d9be9, 0.08),
+      down = simArrow(S, 0xe74c3c, 0.08),
+      up = simArrow(S, 0x3d9be9, 0.08),
       panel = mechText(S, [0, 0, 0], 0.012, 3, true),
       bowlName = S.label("steel katori", [0, 0, 0], 0.5),
       WATER = 8, // depth of the water, cm
@@ -36985,7 +36985,7 @@ SIMS["katori-or-ball"] = {
     tank.position.y = -1.6;
     tank.add(
       lifeMesh(T, new T.BoxGeometry(20, WATER, 9), lifeMat(T, 0x4aa3e8, 0.35), [0, WATER / 2, 0]),
-      lifeMesh(T, new T.BoxGeometry(20.6, 0.4, 9.6), mechMat(T, 0x8d99a6), [0, -0.2, 0]),
+      lifeMesh(T, new T.BoxGeometry(20.6, 0.4, 9.6), simMat(T, 0x8d99a6), [0, -0.2, 0]),
       lifeMesh(T, new T.BoxGeometry(20.3, 11, 9.3), lifeMat(T, 0xdde8f0, 0.12, { depthWrite: false }), [0, 5.5, 0]),
       bowl,
       spoon,
@@ -37076,12 +37076,12 @@ SIMS["stretch-and-let-go"] = {
       waterMat = lifeMat(T, 0x3a8fe0, 0.85),
       strips = M2_STRIPS.map((m, i) => {
         const x = (i - 1.5) * 2.1,
-          mat = mechMat(T, m.color),
+          mat = simMat(T, m.color),
           part = () => lifeMesh(T, new T.BoxGeometry(0.55, 1, 0.06), mat, [x, 0, 0]),
           bottle = new T.Group();
         bottle.add(
           lifeMesh(T, new T.CylinderGeometry(0.36, 0.36, 0.9, 20), bottleMat, [0, -0.45, 0]),
-          lifeMesh(T, new T.CylinderGeometry(0.12, 0.12, 0.2, 12), mechMat(T, 0x2e86c1), [0, 0.08, 0]),
+          lifeMesh(T, new T.CylinderGeometry(0.12, 0.12, 0.2, 12), simMat(T, 0x2e86c1), [0, 0.08, 0]),
         );
         const water = lifeMesh(T, new T.CylinderGeometry(0.31, 0.31, 1, 20), waterMat, [0, 0, 0]);
         bottle.add(water);
@@ -37093,8 +37093,8 @@ SIMS["stretch-and-let-go"] = {
       }),
       note = S.label("", [0, FLOOR + 0.35, 0.8], 0.8);
     scene.add(
-      lifeMesh(T, new T.BoxGeometry(9, 0.25, 0.5), mechMat(T, 0x6e4b2a), [0, TOP + 0.12, 0]),
-      lifeMesh(T, new T.BoxGeometry(9.6, 0.2, 2.4), mechMat(T, 0x8d99a6), [0, FLOOR - 0.1, 0]),
+      lifeMesh(T, new T.BoxGeometry(9, 0.25, 0.5), simMat(T, 0x6e4b2a), [0, TOP + 0.12, 0]),
+      lifeMesh(T, new T.BoxGeometry(9.6, 0.2, 2.4), simMat(T, 0x8d99a6), [0, FLOOR - 0.1, 0]),
       // the line where every strip ended before any water went in
       lifeMesh(T, new T.BoxGeometry(9, 0.03, 0.03), new T.MeshBasicMaterial({ color: 0xffffff }), [
         0,
@@ -37171,14 +37171,14 @@ SIMS["alloy-layers"] = {
       COLS = 13,
       GAP = 0.62,
       many = m2Many(T, new T.SphereGeometry(1, 20, 14), new T.MeshStandardMaterial({ roughness: 0.45 }), ROWS * COLS),
-      push = motArrow(S, 0xffd23f, 0.1),
+      push = simArrow(S, 0xffd23f, 0.1),
       name = S.label("", [0, 3.3, 0], 0.8),
       slipName = S.label("", [0, -2.75, 0], 0.7);
     scene.add(
       many.mesh,
-      lifeMesh(T, new T.BoxGeometry(9.4, 0.5, 1.4), mechMat(T, 0x566573), [0, -2.05, 0]),
-      lifeMesh(T, new T.BoxGeometry(0.4, 2.1, 1.4), mechMat(T, 0x566573), [-4.5, -1.0, 0]),
-      lifeMesh(T, new T.BoxGeometry(0.4, 2.1, 1.4), mechMat(T, 0x566573), [4.5, -1.0, 0]),
+      lifeMesh(T, new T.BoxGeometry(9.4, 0.5, 1.4), simMat(T, 0x566573), [0, -2.05, 0]),
+      lifeMesh(T, new T.BoxGeometry(0.4, 2.1, 1.4), simMat(T, 0x566573), [-4.5, -1.0, 0]),
+      lifeMesh(T, new T.BoxGeometry(0.4, 2.1, 1.4), simMat(T, 0x566573), [4.5, -1.0, 0]),
     );
     S.label("held still", [3.2, -2.05, 0.8], 0.5);
     camera.position.set(0, 0.5, 12.5);
@@ -37318,9 +37318,9 @@ SIMS["cut-open-zoom"] = {
       paper = new T.MeshStandardMaterial({ color: 0xf1e3c4, roughness: 0.9, side: T.DoubleSide }),
       film = new T.MeshStandardMaterial({ color: 0xbfe6ff, roughness: 0.1, side: T.DoubleSide }),
       steel = new T.MeshStandardMaterial({ color: 0xc9d1d9, metalness: 0.7, roughness: 0.3 }),
-      wood = mechMat(T, 0xa9713c),
-      cloth = mechMat(T, 0xf4f1ea),
-      lens = lifeMesh(T, new T.TorusGeometry(3.2, 0.1, 10, 64), mechMat(T, 0x2c3e50, 0.4), [0, 0, 0]),
+      wood = simMat(T, 0xa9713c),
+      cloth = simMat(T, 0xf4f1ea),
+      lens = lifeMesh(T, new T.TorusGeometry(3.2, 0.1, 10, 64), simMat(T, 0x2c3e50, 0.4), [0, 0, 0]),
       tags = [0, 1, 2].map(() => S.label("", [0, 0, 0], 0.6)),
       group = (...kids) => {
         const g = new T.Group();
@@ -37336,7 +37336,7 @@ SIMS["cut-open-zoom"] = {
             new T.MeshStandardMaterial({ roughness: 0.5 }),
             balls.length,
           ),
-          r = m2Many(T, new T.CylinderGeometry(0.05, 0.05, 1, 6), mechMat(T, 0xd8dee9), Math.max(rods.length, 1));
+          r = m2Many(T, new T.CylinderGeometry(0.05, 0.05, 1, 6), simMat(T, 0xd8dee9), Math.max(rods.length, 1));
         balls.forEach(([p, color, size], i) => b.put(i, [p[0], p[1], 0], size, [0, 0, 0], color));
         rods.forEach(([p, q], i) =>
           r.put(
@@ -37352,7 +37352,7 @@ SIMS["cut-open-zoom"] = {
         return group(b.mesh, r.mesh);
       },
       fibres = (n, color, spread, turn) => {
-        const m = m2Many(T, new T.CylinderGeometry(0.035, 0.035, 1, 6), mechMat(T, color), n);
+        const m = m2Many(T, new T.CylinderGeometry(0.035, 0.035, 1, 6), simMat(T, color), n);
         for (let i = 0; i < n; i++) {
           const a = rnd() * 6.3,
             d = Math.sqrt(rnd()) * spread;
@@ -37371,7 +37371,7 @@ SIMS["cut-open-zoom"] = {
         }
         return new T.Mesh(
           new T.TubeGeometry(new T.CatmullRomCurve3(pts), 40, 0.17, 8),
-          along ? cloth : mechMat(T, 0xd9d2c3),
+          along ? cloth : simMat(T, 0xd9d2c3),
         );
       },
       grains = () => {
@@ -37424,7 +37424,7 @@ SIMS["cut-open-zoom"] = {
       stick = () => {
         const g = group(lifeMesh(T, new T.CylinderGeometry(0.5, 0.5, 5, 24), wood, [0, 0, 0]));
         for (const r of [0.15, 0.3, 0.42]) {
-          const ring = lifeMesh(T, new T.TorusGeometry(r, 0.02, 6, 24), mechMat(T, 0x6e4b2a), [0, 2.51, 0]);
+          const ring = lifeMesh(T, new T.TorusGeometry(r, 0.02, 6, 24), simMat(T, 0x6e4b2a), [0, 2.51, 0]);
           ring.rotation.x = Math.PI / 2;
           g.add(ring);
         }
@@ -37438,7 +37438,7 @@ SIMS["cut-open-zoom"] = {
             lifeMesh(
               T,
               new T.CapsuleGeometry(0.27, 4.2 + (i % 3) * 0.5, 4, 12),
-              mechMat(T, i % 2 ? 0xb9814a : 0xa9713c),
+              simMat(T, i % 2 ? 0xb9814a : 0xa9713c),
               [((i * 1.7) % 1.5) - 0.75, (i - 4) * 0.56, 0],
             ),
           );
@@ -37568,8 +37568,8 @@ SIMS["salt-on-ice"] = {
         z: (rnd() - 0.5) * 0.8,
         ph: rnd() * 6.3,
       })),
-      leave = motArrow(S, 0xffd23f, 0.09),
-      join = motArrow(S, 0xffffff, 0.09),
+      leave = simArrow(S, 0xffd23f, 0.09),
+      join = simArrow(S, 0xffffff, 0.09),
       mercury = lifeMesh(
         T,
         new T.BoxGeometry(0.22, 1, 0.1),
@@ -37592,7 +37592,7 @@ SIMS["salt-on-ice"] = {
       lifeMesh(T, new T.SphereGeometry(0.3, 16, 12), new T.MeshBasicMaterial({ color: 0xe74c3c }), [-5.1, -2.25, 0]),
     );
     for (const c of [0, -10, -20]) {
-      scene.add(lifeMesh(T, new T.BoxGeometry(0.3, 0.04, 0.06), mechMat(T, 0x2c3e50), [-4.85, tempY(c), 0.05]));
+      scene.add(lifeMesh(T, new T.BoxGeometry(0.3, 0.04, 0.06), simMat(T, 0x2c3e50), [-4.85, tempY(c), 0.05]));
       S.label(String(c).replace("-", "−"), [-4.4, tempY(c), 0], 0.45);
     }
     S.label("ice", [-2.9, 2.75, 0], 0.6);
@@ -37698,7 +37698,7 @@ SIMS["liquid-crystal-pixel"] = {
   run(S) {
     const { T, scene, camera } = S,
       LAYERS = 9,
-      rods = m2Many(T, new T.CapsuleGeometry(0.11, 0.55, 4, 10), mechMat(T, 0x5dade2, 0.4), LAYERS * 4),
+      rods = m2Many(T, new T.CapsuleGeometry(0.11, 0.55, 4, 10), simMat(T, 0x5dade2, 0.4), LAYERS * 4),
       waves = m2Many(T, new T.BoxGeometry(0.09, 1.5, 0.09), new T.MeshBasicMaterial({ color: 0xffd23f }), LAYERS + 5),
       stripes = (turned) => {
         const cv = document.createElement("canvas"),
@@ -37728,7 +37728,7 @@ SIMS["liquid-crystal-pixel"] = {
       stripes(false),
       stripes(true),
       spot,
-      lifeMesh(T, new T.BoxGeometry(0.15, 2.8, 2.8), mechMat(T, 0x1b2631), [4.65, 0, 0]),
+      lifeMesh(T, new T.BoxGeometry(0.15, 2.8, 2.8), simMat(T, 0x1b2631), [4.65, 0, 0]),
       lifeMesh(T, new T.BoxGeometry(0.3, 2.6, 2.6), new T.MeshBasicMaterial({ color: 0xfdfefe }), [-4.9, 0, 0]),
     );
     S.label("lamp", [-4.9, 1.8, 0], 0.55);
@@ -37791,9 +37791,9 @@ SIMS["lotus-leaf-drop"] = {
     const { T, scene, camera } = S,
       rnd = atomRnd(3),
       leaf = new T.Group(),
-      bumps = m2Many(T, new T.SphereGeometry(1, 10, 8), mechMat(T, 0x7fc66a), 34 * 9),
+      bumps = m2Many(T, new T.SphereGeometry(1, 10, 8), simMat(T, 0x7fc66a), 34 * 9),
       dust = Array.from({ length: 14 }, (_, i) => ({ x: -2.7 + i * 0.42, z: (rnd() - 0.5) * 0.7, a: rnd() * 6.3 })),
-      specks = m2Many(T, new T.BoxGeometry(0.18, 0.14, 0.18), mechMat(T, 0x3e2723), dust.length),
+      specks = m2Many(T, new T.BoxGeometry(0.18, 0.14, 0.18), simMat(T, 0x3e2723), dust.length),
       drop = new T.Mesh(
         new T.BufferGeometry(),
         new T.MeshStandardMaterial({ color: 0x8fd0ff, transparent: true, opacity: 0.6, roughness: 0.05 }),
@@ -37803,7 +37803,7 @@ SIMS["lotus-leaf-drop"] = {
       dustName = S.label("dust", [1.6, 1.2, 0], 0.5),
       VOLUME = (4 / 3) * Math.PI * 0.62 ** 3;
     leaf.add(
-      lifeMesh(T, new T.BoxGeometry(9, 0.4, 3.2), mechMat(T, 0x4c9a4a), [0, -0.2, 0]),
+      lifeMesh(T, new T.BoxGeometry(9, 0.4, 3.2), simMat(T, 0x4c9a4a), [0, -0.2, 0]),
       bumps.mesh,
       specks.mesh,
       drop,
@@ -37882,7 +37882,7 @@ SIMS["tube-lean"] = {
       CM = 0.16, // scene units for each centimetre
       table = new T.Group(),
       stand = new T.Group(),
-      card = lifeMesh(T, new T.BoxGeometry(15, 0.4, 15), mechMat(T, 0xe67e22), [0, 0.2, 0]),
+      card = lifeMesh(T, new T.BoxGeometry(15, 0.4, 15), simMat(T, 0xe67e22), [0, 0.2, 0]),
       katori = lifeMesh(
         T,
         new T.SphereGeometry(5, 24, 12, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2),
@@ -37902,13 +37902,13 @@ SIMS["tube-lean"] = {
       pointName = S.label("balance point", [0, 0, 0], 0.7),
       footName = S.label("base", [0, 0, 0], 0.5);
     stand.add(
-      lifeMesh(T, new T.CylinderGeometry(3.35, 3.35, 30, 28, 1, true), mechMat(T, 0xfdf2d0), [0, 15, 0]),
+      lifeMesh(T, new T.CylinderGeometry(3.35, 3.35, 30, 28, 1, true), simMat(T, 0xfdf2d0), [0, 15, 0]),
       card,
       katori,
     );
     stand.children[0].material.side = T.DoubleSide;
     table.add(
-      lifeMesh(T, new T.BoxGeometry(46, 1.2, 20), mechMat(T, 0x8d6e4b), [0, -0.6, 0]),
+      lifeMesh(T, new T.BoxGeometry(46, 1.2, 20), simMat(T, 0x8d6e4b), [0, -0.6, 0]),
       stand,
       point,
       string,
@@ -37917,7 +37917,7 @@ SIMS["tube-lean"] = {
     );
     table.scale.setScalar(CM);
     table.position.set(-0.8, -2.6, 0);
-    scene.add(table, lifeMesh(T, new T.BoxGeometry(11, 0.2, 4), mechMat(T, 0x566573), [0, -3.6, 0]));
+    scene.add(table, lifeMesh(T, new T.BoxGeometry(11, 0.2, 4), simMat(T, 0x566573), [0, -3.6, 0]));
     camera.position.set(0, 1.2, 12.5);
     S.orbit.target.set(0, 0.4, 0);
     S.orbit.minDistance = 6;
@@ -38014,10 +38014,10 @@ SIMS["pulp-to-sheet"] = {
       mould = new T.Group(),
       mesh = document.createElement("canvas"),
       drips = m2Many(T, new T.SphereGeometry(0.06, 8, 6), lifeMat(T, 0x6ab7f5), 10),
-      press = lifeMesh(T, new T.BoxGeometry(4.3, 0.3, 2.8), mechMat(T, 0x6e4b2a), [0, 0, 0]),
+      press = lifeMesh(T, new T.BoxGeometry(4.3, 0.3, 2.8), simMat(T, 0x6e4b2a), [0, 0, 0]),
       stepName = S.label("", [0, 3.3, 0], 0.8),
       mouldName = S.label("mould (a screen)", [3.3, 0, 0], 0.7),
-      wallMat = mechMat(T, 0x7b5b3a),
+      wallMat = simMat(T, 0x7b5b3a),
       g = mesh.getContext("2d");
     mesh.width = mesh.height = 128;
     g.strokeStyle = "rgba(230,230,230,.9)";
@@ -38129,16 +38129,16 @@ SIMS["fill-the-bus"] = {
       lanes = M2_RIDES.map((r, i) => ({
         ...r,
         z: [-2.3, -1.1, 1.3][i],
-        many: m2Many(T, box, mechMat(T, r.color, 0.5), PEOPLE),
-        heads: m2Many(T, new T.SphereGeometry(0.06, 8, 6), mechMat(T, 0xfde3a7), PEOPLE),
-        cans: m2Many(T, new T.CylinderGeometry(0.11, 0.11, 1, 10), mechMat(T, 0xf1c40f, 0.4), 34),
+        many: m2Many(T, box, simMat(T, r.color, 0.5), PEOPLE),
+        heads: m2Many(T, new T.SphereGeometry(0.06, 8, 6), simMat(T, 0xfde3a7), PEOPLE),
+        cans: m2Many(T, new T.CylinderGeometry(0.11, 0.11, 1, 10), simMat(T, 0xf1c40f, 0.4), 34),
       })),
       panel = mechText(S, [0, 0, 0], 0.012, 4, true);
     lanes.forEach((l, i) => {
       scene.add(l.many.mesh, l.heads.mesh, l.cans.mesh);
       S.label(l.name, [-4.2, 0.5, [-2.3, -0.6, 1.7][i]], 0.45);
     });
-    scene.add(lifeMesh(T, new T.BoxGeometry(11.5, 0.1, 6.4), mechMat(T, 0x4a4f57), [0.4, -0.05, 0]));
+    scene.add(lifeMesh(T, new T.BoxGeometry(11.5, 0.1, 6.4), simMat(T, 0x4a4f57), [0.4, -0.05, 0]));
     S.label("fuel for the trip", [3.9, 0.9, -3], 0.7);
     camera.position.set(0, 8.5, 8.5);
     S.orbit.target.set(0.3, 0, 0);
@@ -44770,19 +44770,19 @@ SIMS["plant-day"] = {
 
 /* 3D scenes about caring for the Earth, waste, water, weather and climate, and a few on electricity, light and sound
    (group "planet3"; lists: app/content/3d_sims/batch*.md). Engine and the way a scene is written: 12-sim-engine.js.
-   Reuses esMat, esGlass (12-sims-earthsound.js), evBox (12-sims-everyday.js), mechText (12-sims-mechanics.js),
-   motArrow (12-sims-motion.js), waveDots, waveCurve, waveBeep (12-sims-waves.js) and earthSkin (12-sims-seasons.js).
+   Reuses simMat and simArrow (12-sims-00-shared.js), esGlass (12-sims-earthsound.js), evBox (12-sims-everyday.js), mechText (12-sims-mechanics.js),
+   waveDots, waveCurve, waveBeep (12-sims-waves.js) and earthSkin (12-sims-seasons.js).
    The small helpers `p3*` are shared by the scenes in this file. Sizes in the pictures are drawn for the screen, and
    each scene says so. */
 // a round post, tank or disc with its centre at [x, y, z]
 const p3Cyl = (T, [top, bottom, h], color, [x, y, z], parent, mat) => {
-  const m = new T.Mesh(new T.CylinderGeometry(top, bottom, h, 24), mat || esMat(T, color));
+  const m = new T.Mesh(new T.CylinderGeometry(top, bottom, h, 24), mat || simMat(T, color));
   m.position.set(x, y, z);
   parent?.add(m);
   return m;
 };
 const p3Ball = (T, r, color, [x, y, z], parent, mat) => {
-  const m = new T.Mesh(new T.SphereGeometry(r, 24, 16), mat || esMat(T, color));
+  const m = new T.Mesh(new T.SphereGeometry(r, 24, 16), mat || simMat(T, color));
   m.position.set(x, y, z);
   parent?.add(m);
   return m;
@@ -44795,7 +44795,7 @@ const p3Pipe = (T, pts, r, color, parent) => {
       "catmullrom",
       0.1,
     ),
-    m = new T.Mesh(new T.TubeGeometry(curve, pts.length * 12, r, 8), esMat(T, color));
+    m = new T.Mesh(new T.TubeGeometry(curve, pts.length * 12, r, 8), simMat(T, color));
   m.userData.curve = curve;
   parent?.add(m);
   return m;
@@ -44931,11 +44931,11 @@ SIMS["twin-pit-toilet"] = {
       fresh = new T.Color(0x7a6a35),
       manure = new T.Color(0x33251a),
       soak = waveDots(T, 28, 0x6fb7ff, 0.07),
-      heap = new T.Mesh(new T.ConeGeometry(0.55, 0.5, 16), esMat(T, 0x33251a, 0.95)),
+      heap = new T.Mesh(new T.ConeGeometry(0.55, 0.5, 16), simMat(T, 0x33251a, 0.95)),
       pits = [-1.7, 1.7].map((x, i) => {
         p3Cyl(T, [0.9, 0.9, 2.2], 0, [x, -1.3, 0], scene, esGlass(T, 0.22));
         for (let k = 0; k < 5; k++) {
-          const ring = new T.Mesh(new T.TorusGeometry(0.9, 0.045, 8, 28, 5.6), esMat(T, 0xb5553a, 0.9));
+          const ring = new T.Mesh(new T.TorusGeometry(0.9, 0.045, 8, 28, 5.6), simMat(T, 0xb5553a, 0.9));
           ring.rotation.set(Math.PI / 2, 0, k * 0.7);
           ring.position.set(x, -0.35 - k * 0.47, 0);
           scene.add(ring);
@@ -45248,7 +45248,7 @@ SIMS["water-to-the-home"] = {
     evBox(T, [11, 0.6, 0.04], 0x3d93e0, [0, -1.45, FRONT + 0.02], scene);
     S.label("groundwater", [2.6, -1.45, FRONT + 0.1], 0.55);
     // hill, cloud, lake
-    const hill = new T.Mesh(new T.ConeGeometry(1.6, 2.2, 24), esMat(T, 0x4f8a4a, 0.95));
+    const hill = new T.Mesh(new T.ConeGeometry(1.6, 2.2, 24), simMat(T, 0x4f8a4a, 0.95));
     hill.position.set(-4.4, 1.1, -0.6);
     scene.add(hill);
     for (const [dx, r] of [
@@ -45392,11 +45392,11 @@ SIMS["ice-sunlight-loop"] = {
         scene,
         new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 }),
       ),
-      capMat = esMat(T, 0xffffff, 0.5),
+      capMat = simMat(T, 0xffffff, 0.5),
       cap = new T.Mesh(new T.BufferGeometry(), capMat),
       rays = RAYS.map(() => ({
-        sun: motArrow(S, 0xffd24a, 0.05),
-        back: motArrow(S, 0xffffff, 0.05),
+        sun: simArrow(S, 0xffd24a, 0.05),
+        back: simArrow(S, 0xffffff, 0.05),
         warm: p3Ball(T, 0.17, 0xff7a3a, [0, 0, 0], scene),
       })),
       bars = [
@@ -45555,7 +45555,7 @@ SIMS["weather-station"] = {
       MM = 0.032, // drawn height of one millimetre of rain in a gauge
       vane = new T.Group(),
       cups = new T.Group(),
-      gusts = [0, 1, 2].map(() => motArrow(S, 0xbfe6ff, 0.08)),
+      gusts = [0, 1, 2].map(() => simArrow(S, 0xbfe6ff, 0.08)),
       gauges = [
         [1.5, 0.28],
         [3.1, 0.75],
@@ -45575,7 +45575,7 @@ SIMS["weather-station"] = {
     // the wind vane: its arrow points to where the wind comes from
     p3Cyl(T, [0.06, 0.06, 2.6], 0x8d949e, [-2.2, 1.3, 0], scene);
     evBox(T, [0.07, 0.07, 1.7], 0xe04a3a, [0, 0, 0.1], vane);
-    const tip = new T.Mesh(new T.ConeGeometry(0.17, 0.45, 14).rotateX(-Math.PI / 2), esMat(T, 0xe04a3a));
+    const tip = new T.Mesh(new T.ConeGeometry(0.17, 0.45, 14).rotateX(-Math.PI / 2), simMat(T, 0xe04a3a));
     tip.position.z = -0.95;
     evBox(T, [0.04, 0.55, 0.6], 0xe04a3a, [0, 0, 0.85], vane);
     vane.add(tip);
@@ -45718,7 +45718,7 @@ SIMS["sleeping-leaves-clock"] = {
           lasts = (b - a + 24) % 24;
         return since < lasts ? p3Part(Math.min(since, lasts - since) / 1.5) : 0;
       },
-      leafMat = esMat(T, 0x4fa34a, 0.8),
+      leafMat = simMat(T, 0x4fa34a, 0.8),
       leaves = [
         [1.3, 0],
         [1.3, Math.PI],
@@ -45832,7 +45832,7 @@ SIMS["washing-machine-list"] = {
     for (let i = 0; i < 3; i++) evBox(T, [1.5, 0.07, 0.02], 0x9aa3ad, [0, 0, 0], drum).rotation.z = (i * Math.PI) / 3;
     drum.position.set(X, 1.6, 1.02);
     water.position.set(X, 1.6, 1.04);
-    const ring = new T.Mesh(new T.TorusGeometry(R + 0.08, 0.08, 10, 40), esMat(T, 0x8d949e, 0.4));
+    const ring = new T.Mesh(new T.TorusGeometry(R + 0.08, 0.08, 10, 40), simMat(T, 0x8d949e, 0.4));
     ring.position.x = R + 0.1;
     door.add(ring);
     p3Cyl(T, [R, R, 0.02], 0, [R + 0.1, 0, 0], door, esGlass(T, 0.25)).rotation.x = Math.PI / 2;
@@ -49674,7 +49674,7 @@ SIMS["moon-months"] = {
     S.orbit.target.set(0, 0, 0.5);
     S.orbit.maxDistance = 22;
     S.slider("Year", [1, 34, 1, 1], "", (v) => ((year = v), show()));
-    S.toggle("Add an extra month when the gap is a month", false, (on) => ((patch = on), show()));
+    S.toggle("Add the 13th month", false, (on) => ((patch = on), show()));
   },
 };
 
