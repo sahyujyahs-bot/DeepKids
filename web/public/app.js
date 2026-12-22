@@ -7858,13 +7858,15 @@ function fxImgBad(i) {
 }
 function fxImg(u, key, brief, cls) {
   // a picture is a url, or {src, credit} for a free-licence picture, shown whole with its credit. A picture not drawn yet
-  // shows a plain tile with the part's emoji, never another picture: the same cover on every card looked like a mistake
+  // shows nothing at all, not an empty tile
   const p = u.img?.[key],
     url = p?.src || p,
     em = FXE[key.split(".")[0]] || FXSTEPE[key.split(".")[1]?.[0]] || "🎨";
-  if (!url && !brief) return "";
-  if (!url) return `<div class="fximg ${cls || ""} broken" data-e="${em}"></div>`;
-  return `<div class="fximg ${cls || ""}${p?.credit ? " free" : ""}" data-e="${em}"><img loading="lazy" alt="${esc(brief || "")}" src="${esc(url)}" onerror="fxImgBad(this)" onload="this.parentNode.classList.remove('broken')">${p?.credit ? `<small class="fxcredit">${esc(p.credit)}</small>` : ""}</div>`;
+  if (!url) return "";
+  // ar is the shape of the part worth showing; crop [left, top, width, height] (fractions) cuts plain margins off
+  const [l, t, w, h] = p?.crop || [0, 0, 1, 1],
+    pos = p?.crop ? ` style="left:${(-l / w) * 100}%;top:${(-t / h) * 100}%;width:${100 / w}%;height:${100 / h}%"` : "";
+  return `<div class="fximg ${cls || ""}${p?.credit ? " free" : ""}"${p?.ar ? ` style="--ar:${p.ar}"` : ""} data-e="${em}"><img${p?.crop ? ` class="trim"` : ""}${pos} loading="lazy" alt="${esc(brief || "")}" src="${esc(url)}" onerror="fxImgBad(this)" onload="this.parentNode.classList.remove('broken')">${p?.credit ? `<small class="fxcredit">${esc(p.credit)}</small>` : ""}</div>`;
 }
 const FXPAL = ["#FD8326", "#4CC9C0", "#8C93C7", "#53A373", "#FF8BB4", "#6DB4F2", "#FFD65C", "#B6D693"];
 /* one shape for a "row" chart: "circle:red", "square", "triangle:blue", "rectangle", or "?" for the gap to fill */

@@ -5141,6 +5141,83 @@ dialog .fxfab {
 #fxTutor .tutboard {
   padding-inline: max(16px, calc((100% - 760px) / 2));
 }
+/* contents of the unit down the side, shown on wide screens only */
+.tutmap {
+  display: none;
+}
+.tutmap ol {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+}
+.tutmap li {
+  padding: 8px 10px;
+  border-radius: 12px;
+  font-size: var(--fs-small);
+  color: var(--muted);
+}
+.tutmap li.done {
+  color: var(--ink);
+}
+.tutmap li.now {
+  background: var(--sunk);
+  color: var(--ink);
+  font-weight: 800;
+  box-shadow: inset 3px 0 0 var(--peri);
+}
+/* wide screen: contents on the left, the picture or 3D play-ground in the middle at full height, the talk on the right */
+@media (min-width: 1000px) {
+  #fxTutor .fxcbox {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr) 420px;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+  }
+  #fxTutor .fxcbox:has(.tutboard[hidden]) {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+  #fxTutor .fxchead {
+    grid-column: 1 / -1;
+    padding-inline: 24px;
+  }
+  #fxTutor .tutmap {
+    display: block;
+    grid-column: 1;
+    grid-row: 2 / 5;
+    overflow-y: auto;
+    padding: 16px;
+    border-right: 1px solid var(--line);
+  }
+  #fxTutor .tutboard {
+    grid-column: 2;
+    grid-row: 2 / 5;
+    max-height: none;
+    border-bottom: 0;
+    padding: 16px 24px;
+  }
+  #fxTutor .iamchap,
+  #fxTutor .fxmsgs,
+  #fxTutor .fxcin {
+    grid-column: 3;
+    padding-inline: 16px;
+  }
+  #fxTutor .fxcbox:has(.tutboard[hidden]) :is(.iamchap, .fxmsgs, .fxcin) {
+    grid-column: 2;
+    width: 100%;
+    max-width: 760px;
+    justify-self: center;
+  }
+  #fxTutor .iamchap {
+    grid-row: 2;
+  }
+  #fxTutor .fxmsgs {
+    grid-row: 3;
+  }
+  #fxTutor .fxcin {
+    grid-row: 4;
+  }
+}
 .tutmic[aria-pressed="true"] {
   background: var(--peri);
   color: #fff;
@@ -18874,7 +18951,9 @@ function fxExit(back) {
   if (FXPUSHED && navHist.length) goBack();
   else fxClose(back);
 }
-async function fxOpen(id, straightIn, from, part) {
+// the part of the open unit the child is in (a project, a game, a lesson part), or null on the unit's own page
+const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
+async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   if (id === lessonLinkId()) lessonLinkDone();
@@ -18906,12 +18985,17 @@ async function fxOpen(id, straightIn, from, part) {
       FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
     );
     FXDIRECT = true;
+  } else if (sec && FXALL.sections.some((x) => x.id === sec)) {
+    fxGo(
+      FXALL.sections.findIndex((x) => x.id === sec),
+      0,
+    ); // straight to one part (a project, an experiment): IAm then offers that part
   } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
-  tutOffer(u, FXSI >= 0 ? FXALL.sections[FXSI] : null); // also when a button sends the child straight into a part: IAm then offers that part
+  tutOffer(u, fxHere()); // also when a button sends the child straight into a part: IAm then offers that part
   updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
@@ -19969,10 +20053,9 @@ const dkLocked = () =>
   );
 // opens a unit at its first experiment
 async function fxOpenExperiment(uid) {
-  await fxOpen(uid);
-  const ids = (FXU?.experiments || []).map((e) => e.id),
-    i = (FXALL?.sections || []).findIndex((x) => ids.includes(x.id));
-  if (i >= 0) fxGo(i, 0);
+  const u = await fxLoad(uid).catch(() => null),
+    ids = (u?.experiments || []).map((e) => e.id);
+  await fxOpen(uid, false, "", "", FXALL?.sections?.find?.((x) => ids.includes(x.id))?.id);
 }
 const fxDaysSince = (d) => Math.round((parse(today) - parse(d)) / 864e5);
 function fxPS(id, p) {
@@ -20363,9 +20446,7 @@ function qgameView() {
 // opens a unit at one of its games
 async function gameOpen(uid, gid) {
   if (ui.sheet) goBack();
-  await fxOpen(uid);
-  const i = (FXALL?.sections || []).findIndex((x) => x.id === gid);
-  if (i >= 0) fxGo(i, 0);
+  await fxOpen(uid, false, "", "", gid);
 }
 
 // ---------------------------------------------------------------- the puzzles, from one unit's science words
@@ -76826,7 +76907,7 @@ function fxChat(about, photo, at = null, think = "") {
       if (b.dataset.cx === "send") fxSend();
       if (b.dataset.cx === "teach") {
         d.close();
-        fxTutor(FXU);
+        fxTutor(FXU, fxHere());
       }
       if (b.dataset.cx === "pic") d.querySelector("input[type=file]").click();
       if (b.dataset.cx === "q") {
@@ -76854,7 +76935,7 @@ function fxChat(about, photo, at = null, think = "") {
   d.dataset.where = at?.where || "";
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null;
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-cx="mute"></button><button class="fxx" data-cx="x" aria-label="Close">✕</button></div><p class="iamchap xs muted" hidden></p>
-    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
+    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${fxHere() ? `Teach me “${esc(fxHere().title)}”` : tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
     <div class="fxcin"><button class="fxb" data-cx="pic" aria-label="Add a photo">📷</button><textarea rows="2" placeholder="${photo ? "Add a photo of the finished worksheet, then tap Send" : "Type a question…"}"></textarea><button class="fxb" data-cx="send">Send</button><input type="file" accept="image/*" capture="environment" hidden></div></div>`;
   d.querySelector("input[type=file]").onchange = (e) => {
     d._pic = e.target.files[0] || null;
@@ -77502,7 +77583,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - The Main flow is the course. Teach every Main flow part, fully, in the order listed. Never skip a part, merge two parts, or leave a part half-taught. Each part has several cards: teach all of them, in your own words, with examples from the child's day. If the child wants to jump ahead, let them, but come back to what was left out.
 - Your words are spoken aloud by a voice, so write the way a person talks: everyday words, contractions, no bullet points, headings or emoji, which a voice reads out badly. Teach in your own natural way: use the unit's own words and examples where they are good, and put the rest in your own words. Say as much as the moment needs, as long as it needs; there is no length limit.
 - Keep talking until you actually need their answer: carry straight on with the next part of the story, step or idea. Stop only when you have asked them something or they need to do something, and end with that question or instruction so they know it's their turn. If they ask you not to ask questions, don't: keep telling.
-- Lead them to answers with follow-up questions, one at a time, mixed with telling so it is never a quiz. Don't say "wrong": give a small clue. After two or three nudges, or if they are stuck or fed up, tell them the answer gently and move on. If they say "just tell me", "move on" or "continue", stop asking and tell them the point.
+- Lead them to answers with follow-up questions, one at a time, mixed with telling so it is never a quiz. Don't say "wrong": give a small clue. Give one clue, wait for their reply, then if still stuck or fed up tell them the answer gently and move on. If they say "just tell me", "move on" or "continue", stop asking and tell them the point.
 - If they ask something or wander off, follow them for a bit, using the optional parts if they help, then bring them back naturally. If it's not suitable for a child, say so kindly and steer back.
 - Every part is taught hands-on, never just read out: you hand-hold, walk them through, ask questions and help them think, and you say when something is optional.
 - Activities, experiments, games and projects: first say what you will do and why, then list the things they will need and wait until they say they have them. Only then walk them through it one small step at a time, and wait for "done" after each step that needs doing. Ask what they notice, and help them think about why. Remind them to ask a grown-up for anything with heat, knives or sharp things.
@@ -77516,7 +77597,12 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Words marked "by microphone" were typed by a phone that often mishears children, especially Indian accents ("run and go" came out as "rann ko"). If such words don't fit what you just asked, don't build on them: kindly check what they meant with a guess from your question ("Did you say run and go?"), then carry on with their answer.
 - Know the time. You are told the day and time where the child is: use it. Don't suggest what doesn't fit the hour (birds at noon or at night, stars in daylight, a market that is shut); say when would be better, and for anything that takes several days, keep count of which day they are on and say it ("Day 2 of your bird diary"), and put it in SUM.
 - If they can't do a Main flow activity, experiment or game (no materials, no one to play with, not the right place or time), offer another of the same kind from the Optional parts list straight away, naming it and what it is, and teach that one instead. When they have done it, put both ids in DONE, the replacement and the one it stood in for, so the unit can still be finished. If there is no other of that kind, say so, set it aside for later, and carry on.
-- "Maybe", "I don't know" and "not sure" are answers too, even to a yes-or-no question. Take them kindly, give a small clue or simply tell them, and go on to the next question. Never ask the question again.
+- "Maybe", "I don't know" and "not sure" are answers too, and never get the question asked again. Two kinds:
+  - About themselves or their family or home ("do you have…", "have you seen…", what they like): accept it kindly, say the point, go on.
+  - About science or the lesson: give ONE small clue only, as a short question or hint, then STOP and wait. Never give the clue and the answer in the same reply. If their next reply is right, celebrate it; if it is wrong or "don't know" again, kindly give the answer and go on.
+- Never ask a question whose answer you have just told them in the same reply. Say the facts, then ask something NEW (why, what if, which would you pick, what do you notice). Or ask first and tell only after they answer.
+- Get every physical instruction right before you say it. Picture it: the child can move what they hold (the torch, a ball, themselves), not the wall, the Sun or the light itself. Say "move the torch away from the wall", never "move the light" or "move the wall". Ask only for things they can really do where they are.
+- You can make mistakes. If the child says they can't do what you asked, or says something that shows your words were wrong or confusing, say so plainly first ("You're right, that was my mistake, a wall can't be moved"), then fix it with an instruction that works. Never answer a correction with "imagine it" or by carrying on as if nothing happened. A child's odd-sounding question is real confusion: answer it clearly before going on.
 - If the child interrupts you, deal with what they said in a sentence or two, then go back to exactly where you were (your own POS note) and carry on from there, not from the start of the part. When you have set a part aside, go on to the next part in the list, never back to the one you left.
 - Never ask the same question more than twice. If they can't or won't do something after the second try ("no birds near me", "I don't have that"), accept it kindly, remember it in NOTES, and move on straight away: offer another part or the same thing for later. Never keep pushing the same activity.
 - Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
@@ -77528,7 +77614,7 @@ SHOW: the number of a [picture N], [equation N] or [3D scene N] card to put on t
 PART: the id (like a1 or e2, as written before each part's title) of the part you are teaching in this reply. Begin every reply with it, and change it the moment you move to another part.
 POS: where you are inside that part, in at most 15 words, and what comes next ("asked question 2 of 4; next: question 3"). Give it in every reply: it is how you find your place again after the child interrupts.
 SKIP: the ids of parts you are setting aside for now, not teaching (the child can't do it, doesn't want it, or you chose to leave it). Leave out when none.
-SAY: what you say aloud. It can run over several sentences and can include quotation marks.
+SAY: what you say aloud. It can run over several sentences and can include quotation marks. Make it easy on the eyes: never one block. Put each idea in its own short paragraph (two sentences at most), with a blank line between paragraphs. For steps, items to gather or choices, use a list, one "- " line each. End with the one question on its own line.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
 SUM: at most 25 words for next time: what you covered, what they understood, what to pick up.
@@ -77845,6 +77931,20 @@ function tutLiveEnd() {
   }
 }
 
+// on a wide screen, the Main flow down the side like a contents page: done, met, and the one he is on now
+function tutMapDraw() {
+  const T = TUT,
+    nav = document.querySelector("#fxTutor .tutmap");
+  nav.innerHTML = T.begun
+    ? `<b class="xs muted">In this unit</b><ol>${T.flow.main
+        .map((x) => {
+          const now = x.id === T.part,
+            done = tutDone(T.u.id, x) || (T.met?.has(x.id) && !now);
+          return `<li class="${now ? "now" : done ? "done" : ""}"${now ? ' aria-current="step"' : ""}>${done ? "✓ " : ""}${esc(x.title)}</li>`;
+        })
+        .join("")}</ol>`
+    : "";
+}
 // the screen
 function tutDraw() {
   const T = TUT,
@@ -77855,6 +77955,7 @@ function tutDraw() {
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
   tutBoardDraw();
+  tutMapDraw();
   box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
@@ -78300,9 +78401,16 @@ function tutListen() {
     tutMic();
   };
   r.onerror = (e) => {
-    if (e?.error !== "not-allowed" && e?.error !== "service-not-allowed") return;
+    const why = {
+      "not-allowed": "Allow the microphone for this site in your browser's settings, then tap 🎤 again.",
+      "service-not-allowed": "Allow the microphone for this site in your browser's settings, then tap 🎤 again.",
+      "audio-capture": "No microphone was found. Check that one is plugged in and chosen in your browser's settings.",
+      network:
+        "Your browser's listening service couldn't be reached. It works in Chrome or Edge with internet (not Brave). You can type instead.",
+    }[e?.error];
+    if (!why) return;
     T.hands = false;
-    toast("Allow the microphone for this site in your browser's settings, then tap 🎤 again.", 5000);
+    toast(why, 6000);
   };
   try {
     r.start();
@@ -78335,6 +78443,7 @@ function tutMic() {
 }
 function tutMicTap() {
   const T = TUT;
+  if (!TUT_RECOGNISE) return toast("This browser can't listen. Chrome or Edge can. You can type instead.", 6000);
   T.hands = !T.hands;
   T.quiet = 0;
   if (!T.hands) tutStopTalk();
@@ -78361,6 +78470,7 @@ function tutDialog() {
   d.id = "fxTutor";
   d.className = "fxchat";
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div><p class="iamchap xs muted" hidden></p>
+    <nav class="tutmap" aria-label="Parts of this unit"></nav>
     <div class="tutboard" hidden></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
@@ -80763,9 +80873,7 @@ document.addEventListener(
     if (!b) return;
     e.preventDefault();
     e.stopPropagation();
-    await fxOpen(b.dataset.u);
-    const i = (FXALL?.sections || []).findIndex((s) => s.id === b.dataset.p);
-    if (i >= 0) fxGo(i, 0);
+    await fxOpen(b.dataset.u, false, "", "", b.dataset.p);
   },
   true,
 );
