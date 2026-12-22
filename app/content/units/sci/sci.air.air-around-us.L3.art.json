@@ -450,6 +450,17 @@
    0.89
   ]
  },
+ "spot.7": {
+  "src": "media/img/sci.air.air-around-us.L3/spot.7.webp",
+  "drawn": true,
+  "ar": 1.592,
+  "crop": [
+   0.0312,
+   0.1817,
+   0.9375,
+   0.785
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.air.air-around-us.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

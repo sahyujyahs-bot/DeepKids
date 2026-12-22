@@ -1055,15 +1055,77 @@
      "title": "15 means cards (ways to carry things or send messages)",
      "items": [
       "Walking",
-      "Cycle",
-      "Auto",
-      "Bus",
-      "Metro",
+      {
+       "f": "Cycle",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-01.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Auto",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-02.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Bus",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-03.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Metro",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-04.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 1.498
+       }
+      },
       "Goods train",
-      "Ship",
-      "Aeroplane",
-      "Pipeline",
-      "Ambulance",
+      {
+       "f": "Ship",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-06.jpg",
+        "credit": "dendoktoor, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Aeroplane",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-07.jpg",
+        "credit": "schauhi, via Pixabay",
+        "ar": 1.257,
+        "crop": [
+         0.1138,
+         0.3319,
+         0.3725,
+         0.5108
+        ]
+       }
+      },
+      {
+       "f": "Pipeline",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-08.jpg",
+        "credit": "jdblack, via Pixabay",
+        "ar": 1.49
+       }
+      },
+      {
+       "f": "Ambulance",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-1-09.jpg",
+        "credit": "AKuptsova, via Pixabay",
+        "ar": 1.504
+       }
+      },
       "Phone call",
       "Internet on a phone",
       "Radio and TV",

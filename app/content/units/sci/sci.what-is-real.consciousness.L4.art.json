@@ -245,6 +245,17 @@
    0.9668
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.379,
+  "crop": [
+   0.045,
+   0.06,
+   0.91,
+   0.88
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-real.consciousness.L4/setup.e1.0.webp",
   "drawn": true,

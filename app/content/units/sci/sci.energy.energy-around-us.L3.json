@@ -636,7 +636,14 @@
         "ar": 1.331
        }
       },
-      "IDLI",
+      {
+       "f": "IDLI",
+       "img": {
+        "src": "media/cards/energy-around-us-L3-g2-0-02.jpg",
+        "credit": "mcthrissur, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "CHILD",
       "MARBLE LIFTED UP",
       "CRATER IN THE ATTA",

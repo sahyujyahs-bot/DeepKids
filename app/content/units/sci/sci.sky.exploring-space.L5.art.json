@@ -351,6 +351,17 @@
    0.93
   ]
  },
+ "setup.g1.3": {
+  "src": "media/img/sci.sky.exploring-space.L5/setup.g1.3.webp",
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.1325,
+   0.11,
+   0.735,
+   0.78
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.sky.exploring-space.L5/story.0.webp",
   "drawn": true,

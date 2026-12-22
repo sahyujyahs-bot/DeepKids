@@ -271,6 +271,17 @@
    0.9361
   ]
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.life-chemistry.enzymes.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.169,
+  "crop": [
+   0.0975,
+   0.0633,
+   0.7962,
+   0.9083
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.life-chemistry.enzymes.L4/setup.e1.0.webp",
   "drawn": true,

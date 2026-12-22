@@ -388,7 +388,14 @@
         "ar": 1.331
        }
       },
-      "stone",
+      {
+       "f": "stone",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-02.jpg",
+        "credit": "PublicDomainPictures, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "rain cloud",
       "steel tumbler",
       "plastic bucket",
@@ -400,7 +407,14 @@
         "ar": 1.42
        }
       },
-      "sand",
+      {
+       "f": "sand",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-07.jpg",
+        "credit": "mokhaladmusavi, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "auto-rickshaw",
       {
        "f": "coconut",
@@ -410,9 +424,30 @@
         "ar": 0.75
        }
       },
-      "river",
-      "brick",
-      "curd",
+      {
+       "f": "river",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-10.jpg",
+        "credit": "12019, via Pixabay",
+        "ar": 1.754
+       }
+      },
+      {
+       "f": "brick",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-11.jpg",
+        "credit": "Kapa65, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "curd",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-12.jpg",
+        "credit": "Pexels, via Pixabay",
+        "ar": 0.562
+       }
+      },
       "wooden spoon",
       {
        "f": "potted tulsi",
@@ -425,7 +460,14 @@
       "dry moong seed",
       "cotton shirt",
       "temple tank with fish",
-      "paper",
+      {
+       "f": "paper",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-18.jpg",
+        "credit": "KAVOWO, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "salt from the salt pans",
       {
        "f": "a pet dog",
@@ -443,10 +485,24 @@
         "ar": 0.75
        }
       },
-      "honey",
+      {
+       "f": "honey",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-22.jpg",
+        "credit": "Daria-Yakovleva, via Pixabay",
+        "ar": 0.75
+       }
+      },
       "a pearl",
       "a silk saree",
-      "glass",
+      {
+       "f": "glass",
+       "img": {
+        "src": "media/cards/caring-L3-g1-0-25.jpg",
+        "credit": "mrganso, via Pixabay",
+        "ar": 0.699
+       }
+      },
       "a road with grass growing through cracks",
       "a bird's nest",
       "a beehive",

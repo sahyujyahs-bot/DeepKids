@@ -236,6 +236,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.animal-behaviour.migration.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0575,
+   0.0,
+   0.8862,
+   1.0
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.animal-behaviour.migration.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

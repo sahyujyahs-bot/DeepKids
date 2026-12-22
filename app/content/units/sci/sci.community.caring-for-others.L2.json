@@ -2063,7 +2063,14 @@
      "kind": "cards",
      "title": "16 cards to cut out: 8 helpers and 8 jobs",
      "items": [
-      "Braille",
+      {
+       "f": "Braille",
+       "img": {
+        "src": "media/cards/caring-for-others-L2-g2-0-00.jpg",
+        "credit": "BlenderTimer, via Pixabay",
+        "ar": 1.778
+       }
+      },
       "Reads by touch, with raised dots",
       "White cane",
       "Sweeps ahead to find steps, poles and holes",
@@ -2071,13 +2078,27 @@
       "Makes sounds louder",
       "Sign language",
       "Talks with the hands, face and body",
-      "Ramp",
+      {
+       "f": "Ramp",
+       "img": {
+        "src": "media/cards/caring-for-others-L2-g2-0-08.jpg",
+        "credit": "eak_kkk, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Lets wheels roll up to a higher place",
       "Jaipur Foot",
       "A foot that bends, so the wearer can squat and walk on rough ground",
       "Tactile tiles",
       "Bumpy tiles whose lines mean go on and dots mean stop",
-      "Handrail",
+      {
+       "f": "Handrail",
+       "img": {
+        "src": "media/cards/caring-for-others-L2-g2-0-14.jpg",
+        "credit": "BeJan, via Pixabay",
+        "ar": 1.541
+       }
+      },
       "A bar to hold for a steady grip on a stair or a ramp"
      ]
     }

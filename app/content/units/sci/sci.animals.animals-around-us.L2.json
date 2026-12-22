@@ -662,10 +662,24 @@
      "kind": "cards",
      "title": "5 covering cards",
      "items": [
-      "Feathers",
+      {
+       "f": "Feathers",
+       "img": {
+        "src": "media/cards/animals-around-us-L2-g2-0-00.jpg",
+        "credit": "shuppet, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Hair or fur",
       "Scales",
-      "Shell",
+      {
+       "f": "Shell",
+       "img": {
+        "src": "media/cards/animals-around-us-L2-g2-0-03.jpg",
+        "credit": "julesroman, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Bare skin"
      ]
     },
@@ -685,8 +699,28 @@
      "kind": "cards",
      "title": "4 extra cards",
      "items": [
-      "Wings",
-      "Fins",
+      {
+       "f": "Wings",
+       "img": {
+        "src": "media/cards/animals-around-us-L2-g2-2-00.jpg",
+        "credit": "burtamus, via Pixabay",
+        "ar": 1.72,
+        "crop": [
+         0.0,
+         0.1276,
+         1.0,
+         0.8724
+        ]
+       }
+      },
+      {
+       "f": "Fins",
+       "img": {
+        "src": "media/cards/animals-around-us-L2-g2-2-01.jpg",
+        "credit": "ivabalk, via Pixabay",
+        "ar": 1.504
+       }
+      },
       "A long tail",
       "Nothing extra"
      ]

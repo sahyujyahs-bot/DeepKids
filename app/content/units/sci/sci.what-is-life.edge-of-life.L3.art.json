@@ -602,6 +602,22 @@
    0.7615
   ]
  },
+ "spot.4": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.724,
+  "crop": [
+   0.0,
+   0.2267,
+   1.0,
+   0.7733
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

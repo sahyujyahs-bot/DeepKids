@@ -240,6 +240,33 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.0525,
+   0.0517,
+   0.845,
+   0.8783
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.073,
+  "crop": [
+   0.1325,
+   0.0433,
+   0.735,
+   0.9133
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.e1.0.webp",
   "drawn": true,
@@ -302,6 +329,22 @@
    0.0433,
    0.96,
    0.93
+  ]
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 2.022,
+  "crop": [
+   0.0312,
+   0.2917,
+   0.9375,
+   0.6183
   ]
  },
  "story.0": {

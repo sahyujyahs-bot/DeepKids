@@ -724,6 +724,22 @@
    0.6456
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.forces.stretching-springs.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.678,
+  "crop": [
+   0.1062,
+   0.3633,
+   0.77,
+   0.6117
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.forces.stretching-springs.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": "media/img/sci.forces.stretching-springs.L3/story.0.webp",
  "story.2": "media/img/sci.forces.stretching-springs.L3/story.2.webp",
  "story.3": "media/img/sci.forces.stretching-springs.L3/story.3.webp",

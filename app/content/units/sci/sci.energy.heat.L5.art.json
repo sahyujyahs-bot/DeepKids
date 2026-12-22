@@ -314,6 +314,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.energy.heat.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.199,
+  "crop": [
+   0.0575,
+   0.0267,
+   0.875,
+   0.9733
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.energy.heat.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.053,
+  "crop": [
+   0.0825,
+   0.02,
+   0.7175,
+   0.9083
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.energy.heat.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
