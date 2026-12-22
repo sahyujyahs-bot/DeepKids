@@ -160,7 +160,7 @@ const ID = "sci.food.healthy-food.L1";
   await say("what now");
   const p2 = await p.evaluate(() => SENT[0].prompt);
   ok("done parts are marked and their text is not sent again", /\[DONE\]/.test(p2));
-  ok("IAm is pointed at the next part to teach", new RegExp("The next part to teach is PART 3").test(p2));
+  ok("IAm is pointed at the next part to teach", new RegExp("The app has you on PART 3").test(p2));
 
   // 4b. IAm keeps talking by himself until he needs an answer, up to a limit, and the child can cut in
   const part = (t, w = false) => wait(t, { wait: w });
@@ -438,16 +438,16 @@ const ID = "sci.food.healthy-food.L1";
     "IAm is told to say when science has no deeper definition, and that charge is not a push or pull",
     await p.evaluate(
       () =>
-        TUT_METHOD.includes("no deeper definition") &&
-        TUT_METHOD.includes("not a push or a pull") &&
-        TUT_METHOD.includes("say its name") &&
-        TUT_METHOD.includes("short quiz") &&
-        TUT_METHOD.includes("by microphone") &&
-        TUT_METHOD.includes("same question more than twice") &&
-        TUT_METHOD.includes("Know the time") &&
-        TUT_METHOD.includes("another of the same kind") &&
+        DATA.iam.method.includes("no deeper definition") &&
+        DATA.iam.method.includes("not a push or a pull") &&
+        DATA.iam.method.includes("say its name") &&
+        DATA.iam.method.includes("short quiz") &&
+        DATA.iam.method.includes("by microphone") &&
+        DATA.iam.method.includes("same question more than twice") &&
+        DATA.iam.method.includes("Know the time") &&
+        DATA.iam.method.includes("another of the same kind") &&
         tutReply("PART: a1\nSAY: hi").part === "a1" &&
-        TUT_METHOD.includes("wait until they say they have them"),
+        DATA.iam.method.includes("wait until they say they have them"),
     ),
   );
   ok(
@@ -477,25 +477,54 @@ const ID = "sci.food.healthy-food.L1";
     }),
   );
   ok(
-    "his place is kept: parts are found by id, title or number; a part set aside comes last; unmet parts are named off-limits",
+    "his place is kept: parts are found by id, title or number; the app names the part he is on, and a part set aside comes last; unmet parts are named off-limits",
     await p.evaluate(() => {
       const m = TUT.flow.main,
-        keep = [TUT.part, TUT.skipped, TUT.met, TUT.pos];
+        keep = [TUT.part, TUT.skipped, TUT.met];
+      TUT.part = null;
       TUT.skipped = new Set([m[0].id]);
       TUT.met = new Set();
-      TUT.pos = "asked question 2 of 4";
       const pr = tutPrompt("hello", false, false, false).join("\n"),
         r =
           tutPartRef(m[1].id)?.id === m[1].id &&
           tutPartRef(m[1].title)?.id === m[1].id &&
           tutPartRef("PART 2")?.id === m[1].id &&
           new RegExp(
-            "The next part to teach is PART " + (m.indexOf(m.find((x) => x !== m[0] && !tutDone(TUT.u.id, x))) + 1),
+            "The app has you on PART " + (m.indexOf(m.find((x) => x !== m[0] && !tutDone(TUT.u.id, x))) + 1),
           ).test(pr) &&
           /Set aside for now/.test(pr) &&
-          /asked question 2 of 4/.test(pr) &&
           /met only these parts/.test(pr);
-      [TUT.part, TUT.skipped, TUT.met, TUT.pos] = keep;
+      [TUT.part, TUT.skipped, TUT.met] = keep;
+      return r;
+    }),
+  );
+  // the app keeps the part: finishing it hands over to the next one, and the prompt says so; he sees the last 30 lines
+  ok(
+    "the app tracks the part: done hands over to the next, the prompt names it, 30 lines of talk go with it",
+    await p.evaluate(() => {
+      const m = TUT.flow.main,
+        keep = [TUT.part, TUT.skipped, TUT.chat],
+        D = fxSt().done[TUT.u.id] || (fxSt().done[TUT.u.id] = {}),
+        was = { ...D };
+      TUT.skipped = null;
+      Object.keys(D).forEach((k) => delete D[k]);
+      TUT.part = m[0].id;
+      const first = tutNow()?.id === m[0].id;
+      tutMark([m[0].id]);
+      const next = tutNow()?.id === m[1].id;
+      TUT.chat = Array.from({ length: 40 }, (_, i) => ({ r: i % 2 ? "ai" : "me", t: "line number " + i }));
+      const pr = tutPrompt("hi", false, false, false).join("\n");
+      const r =
+        first &&
+        next &&
+        pr.includes("line number 39") &&
+        pr.includes("line number 10") &&
+        !pr.includes("line number 9\n") &&
+        !/\bPOS:/.test(pr) &&
+        pr.includes("The app has you on PART 2");
+      Object.keys(D).forEach((k) => delete D[k]);
+      Object.assign(D, was);
+      [TUT.part, TUT.skipped, TUT.chat] = keep;
       return r;
     }),
   );
@@ -506,7 +535,7 @@ const ID = "sci.food.healthy-food.L1";
         .filter((i) => tutShowable(FXALL[i]))
         .slice(0, 2);
     TUT.live = null;
-    TUT.chat.push({ r: "ai", t: "Two pictures.", show: two });
+    TUT.chat.push({ r: "ai", t: "Two pictures.", show: two, part: TUT.part });
     for (let i = 0; i < 30; i++) TUT.chat.push({ r: "ai", t: "A line of words ".repeat(8), show: [] });
     tutDraw();
     const bd = document.querySelector("#fxTutor .tutboard"),

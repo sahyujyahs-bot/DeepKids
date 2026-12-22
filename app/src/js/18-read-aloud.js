@@ -84,6 +84,7 @@ const voxSentences = (text) =>
   (
     String(text)
       .replace(/\s+/g, " ")
+      .replace(/(^| )- /g, "$1")
       .replace(/ ?([·•]) ?/g, ". ")
       .match(/[^.!?।:;]+[.!?।:;]*/g) || []
   )

@@ -355,6 +355,11 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
 data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay', 'cloth', 'boardgames', 'maps', 'kinetic')}
 
+# IAm's teaching rules (app/content/IAM_TUTOR.md): each "## name" section is one piece of his prompt
+_iam = open(os.path.join(APP, 'content', 'IAM_TUTOR.md')).read().split('\n## ')[1:]
+data['iam'] = {t.split('\n', 1)[0].strip(): t.split('\n', 1)[1].strip() for t in _iam}
+assert set(data['iam']) == {'method', 'format'}, 'IAM_TUTOR.md needs a method and a format section'
+
 # multi-day things to make: how many days they take, and what to check on each day (stream/checkins.json), so the app can send a check-in each day
 CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))
 for L in data['stream'].values():
