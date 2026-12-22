@@ -1,0 +1,3370 @@
+{
+ "id": "deeptime",
+ "name": "Deep Time and Evolution",
+ "for": [
+  "Evolution",
+  "Prehistoric Life"
+ ],
+ "match": [
+  "evolution",
+  "evolve",
+  "dinosaur",
+  "fossil",
+  "prehistoric",
+  "ancient life",
+  "extinct",
+  "mammoth",
+  "trilobite",
+  "natural selection"
+ ],
+ "about": "Twelve sittings that take a child who loves dinosaurs, fossils or evolution through the whole story of life: how old the Earth is and how rocks are dated, how fossils form and where India's are found, how all living beings are one family, how variation, inheritance and natural selection work, how whales walked on the shores of the subcontinent, why the great dinosaurs died and what India's volcanoes had to do with it, where humans come from, and what is dying out today. Each sitting has something real to make, measure or count at home, meets the people who did the work in India and beyond, says plainly what is still argued over, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "walk",
+   "n": 1,
+   "title": "How old is old? The forty-five step walk",
+   "question": "People say the Earth is thousands of millions of years old. How big is a number like that, and where do dinosaurs and people fit in?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find the oldest thing in your home. Is it a grandparent? The house? A brass lamp? Now pick up a pebble, or put your hand on a granite kitchen counter. That stone is older than every person, every building and every language there has ever been. Today you will walk through the whole age of the Earth with your own feet, and find out how late in the walk everything you know turns up.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 40H112"
+       ],
+       [
+        "cut",
+        "M8 34V46M31 36V44M71 36V44M96 36V44M103 36V44"
+       ],
+       [
+        "red",
+        "M112 33V47"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        28,
+        "Earth forms"
+       ],
+       [
+        33,
+        56,
+        "first sure life"
+       ],
+       [
+        71,
+        28,
+        "shells"
+       ],
+       [
+        93,
+        56,
+        "dinosaurs"
+       ],
+       [
+        110,
+        26,
+        "today"
+       ]
+      ],
+      "caption": "A line for all of Earth's time, from the Earth forming on the left to today on the right. The first sure signs of life come less than a quarter of the way along. Animals with shells come near the end, dinosaurs later still, and today is the red mark at the very end."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Walk the whole of time",
+     "need": "A corridor, terrace, lane or playground where you can take 45 steps in a line. Seven small things to put down as markers (slippers, cups, stones). A ruler or measuring tape. Chalk if you have some.",
+     "steps": [
+      {
+       "t": "Each step you take today is worth 100 million years. That is 10 crore years in one step. The Earth is about 4,500 million years old, so the whole walk is 45 steps."
+      },
+      {
+       "t": "Stand at the start and put down marker 1: the Earth forms from dust and rock circling the young Sun. Now walk, counting your steps aloud."
+      },
+      {
+       "t": "At step 10, put down marker 2: the first signs of life that nearly all scientists accept. Every living being is a single tiny cell."
+      },
+      {
+       "t": "At step 21, marker 3: tiny living beings in the sea have begun to fill the air with oxygen. At step 29, marker 4: cells with many parts inside, and the first seaweeds. Fossils of this age have been found at Chitrakoot in central India."
+      },
+      {
+       "t": "Just before step 40, marker 5: animals with shells, legs and eyes, such as trilobites. Notice how far you have walked with no animal big enough to see."
+      },
+      {
+       "t": "Just before step 43, marker 6: the first dinosaurs and, close behind them, the first mammals. A third of the way into your very last step, marker 7: a great dying. Every dinosaur except the birds is gone."
+      },
+      {
+       "t": "Step 45 is today. Now measure the length of one of your steps in centimetres. All of human history fits in the last sliver of that last step. You will work out how thin the sliver is in the maths below."
+      }
+     ],
+     "record": [
+      {
+       "k": "stepLen",
+       "label": "Length of one of your steps",
+       "unit": "cm"
+      },
+      {
+       "k": "surprise",
+       "label": "The marker that surprised you most",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Before you look back at your markers: where on the 45-step walk did the dinosaurs first appear?",
+     "options": [
+      "About halfway, near step 22",
+      "In the last three steps",
+      "Near the start, by step 5"
+     ],
+     "answer": 1,
+     "why": "In the last three steps. Dinosaurs feel like the very beginning of everything, because they are the oldest animals most of us hear about. But when the first dinosaur hatched, the Earth was already about 4,270 million years old, and life had been going for well over 3,000 million years. If you guessed halfway, you guessed what most grown-ups guess."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Million years ago",
+      "min": 0,
+      "max": 4500,
+      "start": 4500,
+      "unit": "million years ago",
+      "show": [
+       {
+        "at": [
+         4001,
+         4500
+        ],
+        "say": "The Earth and the Moon form. The surface is often molten. No rock from the very beginning has lasted, but tiny hard crystals called zircons have: the oldest found so far, from the Jack Hills of Australia, are about 4,400 million years old."
+       },
+       {
+        "at": [
+         3501,
+         4000
+        ],
+        "say": "There are oceans. The oldest whole rocks known today were made in this stretch. Some scientists read traces of life in rocks this old, and others are not convinced."
+       },
+       {
+        "at": [
+         2401,
+         3500
+        ],
+        "say": "Life for certain. Every living being is one cell. Some build layered mounds in shallow seas, called stromatolites. Iron settles on the sea floor in rusty bands: much of the iron ore of Karnataka, Odisha and Jharkhand comes from such ancient banded rocks."
+       },
+       {
+        "at": [
+         1601,
+         2400
+        ],
+        "say": "Tiny sea-dwellers who make food from sunlight are giving off oxygen, and the air slowly changes. For many other living beings of that time, oxygen is a poison."
+       },
+       {
+        "at": [
+         541,
+         1600
+        ],
+        "say": "Bigger cells with many parts inside. Seaweeds. Near the end of this stretch, the first soft-bodied animals."
+       },
+       {
+        "at": [
+         253,
+         540
+        ],
+        "say": "Shells, trilobites, fish, then forests, insects and four-legged animals on land. Swampy forests of this time became the coal of the Damodar valley in Jharkhand and West Bengal."
+       },
+       {
+        "at": [
+         67,
+         252
+        ],
+        "say": "The time of the dinosaurs, the first mammals, the first birds and the first flowers. India breaks away from the southern lands and drifts north as an island."
+       },
+       {
+        "at": [
+         1,
+         66
+        ],
+        "say": "After the great dying, mammals and birds spread into every kind of home. India meets Asia and the Himalaya rise. Whales, grasses, apes."
+       },
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Today. One step of this slider is a million years. Our own kind of human has been here for about 300,000 years: less than a third of one step."
+       }
+      ]
+     },
+     "do": "Slide slowly from the left end, 4,500 million years ago, to today. Stop wherever the words change.",
+     "see": "Most of the slider is a world of single cells. Everything with eyes fits in the last eighth. Your walk and this slider tell the same story at two sizes."
+    },
+    {
+     "type": "know",
+     "title": "Deep time",
+     "text": "By measuring rocks from the Earth, the Moon and from space, scientists have found that the Earth is about 4,540 million years old. In Indian counting that is 454 crore years. In the counting used in many books, a thousand million is called a billion, so you will also see '4.54 billion years'.\n\nNumbers this big slide off the mind. A million and a billion sound like neighbours, and they are not. A million seconds is about eleven and a half days. A billion seconds is nearly thirty-two years. That gap is why geologists use a special name for the age of the Earth: deep time.\n\nThree things to keep from your walk. Life began early. For most of the story, living beings were too small to see. And everything we think of as ancient, such as trilobites, dinosaurs and mammoths, belongs to the last part.\n\nHere is what we know so far: the age of the Earth is one of the best-measured numbers in science, good to about 50 million years either way. In session 3 you will find out how anyone can measure it.",
+     "unit": "sci.evolution.story-of-life"
+    },
+    {
+     "type": "math",
+     "title": "Lakhs, crores, and the sliver at the end",
+     "text": "Big numbers become friendly when you turn them into something you can count or measure.",
+     "worked": [
+      {
+       "t": "One step is 100 million years. In Indian counting, 100 million is 10 crore.",
+       "eq": "100,000,000 = 10,00,00,000"
+      },
+      {
+       "t": "How many steps from the start is 'first sure life', 3,500 million years ago?",
+       "eq": "(4,500 − 3,500) ÷ 100 = 10 steps"
+      },
+      {
+       "t": "How many seconds in a day?",
+       "eq": "60 × 60 × 24 = 86,400"
+      },
+      {
+       "t": "So a million seconds is",
+       "eq": "1,000,000 ÷ 86,400 = about 11.6 days"
+      },
+      {
+       "t": "Our own kind of human, Homo sapiens, is about 300,000 years old, which is 0.3 million. As a part of one 100-million-year step:",
+       "eq": "0.3 ÷ 100 = 0.003 of a step"
+      },
+      {
+       "t": "Nila's step is 50 cm, which is 500 mm. Her human sliver is",
+       "eq": "500 × 0.003 = 1.5 mm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your step is {stepLen} cm long. How thick is the human sliver at the end of your walk, in millimetres?",
+       "a": "Multiply your step length in centimetres by 0.03. A 40 cm step gives 1.2 mm, about the thickness of a matchstick.",
+       "hint": "Change cm to mm (× 10), then × 0.003."
+      },
+      {
+       "q": "Writing was invented about 5,000 years ago. On Nila's walk, with 500 mm steps, how long is all of written history?",
+       "a": "5,000 years is 0.005 million years. 0.005 ÷ 100 × 500 mm = 0.025 mm. That is thinner than one hair.",
+       "hint": "Do it the same way as the human sliver."
+      },
+      {
+       "q": "How many crore years ago did the first dinosaurs live, if it was 230 million years ago?",
+       "a": "23 crore years ago.",
+       "hint": "10 million is 1 crore."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Shen Kuo and Ibn Sina",
+     "when": "Shen Kuo lived 1031 to 1095; Ibn Sina about 980 to 1037",
+     "where": "Song-dynasty China; Bukhara and Persia",
+     "text": "Long before anyone could measure the age of a rock, two scholars read the land and saw that it must be very old. Ibn Sina, writing in Persia about a thousand years ago, said that mountains are made slowly, some lifted up and some carved out by water over long ages, and that stones holding the shapes of sea animals show where the sea once was. A few decades later Shen Kuo, an official travelling through the Taihang mountains in China, found a band of sea shells in a cliff hundreds of kilometres from the coast. He wrote that the cliff must once have been a seashore, and that the land in between was built up by mud carried down by rivers.",
+     "credit": "Books on the history of geology often begin in Europe in the 1600s and 1700s. Ibn Sina and Shen Kuo wrote the same ideas down six centuries earlier and are rarely named."
+    },
+    {
+     "type": "history",
+     "title": "How long did people think the world had lasted?",
+     "text": "Many peoples imagined time on a huge scale. The Puranas of India speak of a kalpa, one 'day of Brahma', lasting 4,320 million years. Jain teachers taught that time has no beginning at all. These numbers did not come from measuring rocks, and nobody should claim they did. But they show people who were comfortable thinking in thousands of millions of years long ago.\n\nIn Europe, scholars tried to add up the ages of the people named in the Bible. In 1650 James Ussher, an Irish archbishop, worked out that the world began in 4004 BCE. That date was printed in Bibles for two hundred years.\n\nIn 1788 James Hutton, a Scottish farmer and geologist, studied cliffs where flat layers of rock lay across the cut-off edges of older, tilted layers. Each layer had been mud on a sea floor. Making, tilting, wearing down and covering them would need a length of time he could not put a number on. It took until the 1900s, and the discovery you will meet in session 3, to put a number on it.",
+     "when": "from ancient times to 1788"
+    },
+    {
+     "type": "open",
+     "q": "When did life begin?",
+     "views": [
+      {
+       "who": "Abigail Allwood and others who studied the Pilbara rocks of Western Australia",
+       "view": "Layered mounds about 3,430 million years old there were built by living mats of microbes. Nearly all scientists accept signs of life from about 3,500 million years ago."
+      },
+      {
+       "who": "Allen Nutman's team (2016)",
+       "view": "Small cone shapes in rocks 3,700 million years old at Isua, Greenland, are also mounds built by microbes. That would push life back another 200 million years."
+      },
+      {
+       "who": "Abigail Allwood's team, who went to Isua to check (2018)",
+       "view": "The Isua shapes are stretched and squeezed rock. They were not made by life."
+      },
+      {
+       "who": "Elizabeth Bell, Mark Harrison and colleagues (2015)",
+       "view": "A speck of carbon sealed inside a zircon 4,100 million years old has the mix of carbon that living beings leave. It may be a trace of life, or it may have another cause. One speck cannot settle it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your Deep Time Book. Draw your walk as a long line across two pages. Mark your seven markers and write the step number at each. Colour the part of the line where every living being was a single cell. Then finish this sentence: 'The thing that surprised me most about time was…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "stone",
+   "n": 2,
+   "title": "How a living being becomes a stone",
+   "question": "How can a leaf, a shell or a giant dinosaur turn into rock, and why do so few ever do?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A leaf falls on the path outside your home. A snail's empty shell lies in a flowerpot. Where will they be in one year? Most likely eaten, rotted, crushed or washed away. That is the normal end of nearly every body. A fossil is what is left on the very rare day when a body is buried before any of that can happen. Today you make the two commonest kinds of fossil with your hands.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M0 20H120V34H0Z"
+       ],
+       [
+        "paper",
+        "M0 34H120V48H0Z"
+       ],
+       [
+        "soft",
+        "M0 48H120V62H0Z"
+       ],
+       [
+        "paper",
+        "M0 62H120V80H0Z"
+       ],
+       [
+        "thin",
+        "M0 14C20 10 40 18 60 14S100 10 120 14"
+       ],
+       [
+        "cut",
+        "M60.5 55.0L60.6 55.2L60.5 55.5L60.3 55.8L60.0 56.0L59.6 56.0L59.2 55.8L58.8 55.5L58.6 55.0L58.6 54.4L58.9 53.9L59.3 53.4L60.0 53.1L60.8 53.2L61.5 53.5L62.0 54.2L62.3 55.0L62.2 55.9L61.8 56.8L61.0 57.4L60.0 57.8L58.9 57.6L57.9 57.1L57.1 56.2L56.8 55.0L56.9 53.7L57.6 52.6L58.6 51.7L60.0 51.4L61.4 51.5L62.7 52.3L63.7 53.5L64.1 55.0L63.9 56.6L63.1 58.1L61.7 59.1L60.0 59.5L58.2 59.3L56.6 58.4L55.5 56.9L55.0 55.0"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        29,
+        "newest mud"
+       ],
+       [
+        22,
+        43,
+        "older"
+       ],
+       [
+        22,
+        74,
+        "oldest"
+       ],
+       [
+        84,
+        57,
+        "a buried shell"
+       ],
+       [
+        60,
+        9,
+        "river"
+       ]
+      ],
+      "caption": "A cut through the ground under a river. Four layers of mud lie one on top of another, the newest at the top and the oldest at the bottom. A spiral shell is buried in the third layer down."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A mould, a cast and a settling jar",
+     "need": "For the fossil: stiff atta dough or clay (two cups atta, one cup salt and a little water makes a dough that dries hard), a shell, a leaf with strong veins, a key or coin, a few drops of oil. For the cast: plaster of Paris if you have some, or a second dough of another colour. For the jar: a clear jar with a lid, a spoon each of small stones, sand and garden soil, water.",
+     "steps": [
+      {
+       "t": "Flatten a ball of dough as thick as your finger. Rub a drop of oil on the shell and press the shell firmly into the dough. Lift the shell out. The hollow left behind is called a mould: a fossil of the shape, with nothing of the shell in it.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M10 44H52V62H10Z"
+         ],
+         [
+          "paper",
+          "M20 44C24 54 38 54 42 44Z"
+         ],
+         [
+          "soft",
+          "M68 44H110V62H68Z"
+         ],
+         [
+          "fill",
+          "M78 44C82 32 96 32 100 44Z"
+         ],
+         [
+          "cut",
+          "M54 52L66 52M63.7 50.8L66 52L63.7 53.2"
+         ]
+        ],
+        "text": [
+         [
+          31,
+          72,
+          "mould: a hollow"
+         ],
+         [
+          89,
+          72,
+          "cast: a copy"
+         ]
+        ],
+        "caption": "On the left a block of dough with a hollow where a shell was pressed in: the mould. On the right the hollow has been filled and the filling turned out as a raised copy of the shell: the cast."
+       }
+      },
+      {
+       "t": "Do the same with the leaf, vein side down, and with the key. Look closely: how much fine detail did each one leave?"
+      },
+      {
+       "t": "Make a cast. A grown-up mixes a little plaster of Paris with water until it is like thick curd and pours it into one mould. Or press a ball of different-coloured dough, dusted with flour, into the mould and lift it out. The copy that comes out is a cast. Leave everything to dry for a day or two."
+      },
+      {
+       "t": "Now the settling jar. Put the stones, sand and soil in the jar, fill it nearly to the top with water, close the lid tightly and shake hard for ten seconds. Put it down and watch for five minutes without touching it."
+      },
+      {
+       "t": "Drop a small 'body' (a bead, a seed, a bit of leaf) onto the settled layers. Add another spoon of soil, shake very gently just above the layers, and let it settle again. Your body is buried."
+      }
+     ],
+     "record": [
+      {
+       "k": "settleFirst",
+       "label": "What settled to the bottom first (stones, sand or soil)",
+       "unit": ""
+      },
+      {
+       "k": "detail",
+       "label": "Which gave the finest detail (shell, leaf or key)",
+       "unit": ""
+      },
+      {
+       "k": "clearMin",
+       "label": "Minutes until the water was nearly clear",
+       "unit": "min"
+      }
+     ],
+     "safety": "Plaster of Paris warms up as it sets. A grown-up mixes and pours it. Never leave a finger or hand inside setting plaster, and do not pour leftover plaster down a sink."
+    },
+    {
+     "type": "predict",
+     "q": "Think of every animal who has ever lived. About how many of them became a fossil that somebody has found?",
+     "options": [
+      "Most of them",
+      "About half",
+      "So few that it is far less than one in a million"
+     ],
+     "answer": 2,
+     "why": "Far, far fewer than one in a million. To become a fossil a body must be buried fast, before being eaten or rotting away. It helps to have hard parts such as shell, bone, teeth or wood. The mud must harden into rock. The rock must not be melted, crushed or worn away for millions of years. Then it must come back to the surface in a place where someone is looking. If you guessed 'most', that is a fair guess from museums, which are full of fossils. But a museum shows the winners of a very long lottery."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Step in the making of a fossil",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "A plant-eating dinosaur dies beside a river in what is now Madhya Pradesh. Within days, other animals, insects and microbes are feeding on the body."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Weeks later only bones and teeth are left. The river floods and spreads a thick layer of mud over them. Under the mud there is little air, so rotting slows almost to a stop."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Year after year, flood after flood, more layers pile up. The bones now lie deep. The weight above squeezes the mud."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Water carrying dissolved minerals seeps through the mud and through the tiny holes inside the bones. Grain by grain, minerals fill the holes and take the place of the bone. The shape stays. The stuff changes to stone."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "The mud has become rock. Millions of years pass. The land is pushed up, tilted and cracked."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Rain and rivers wear the rock away from above. One day the edge of a bone shows at the surface, and a child grazing goats, or a schoolteacher, or a geologist, stops and looks."
+       }
+      ]
+     },
+     "do": "Move the slider one step at a time and read each stage. At which step could the whole thing most easily have failed?",
+     "see": "It could fail at every step, and usually does at the second: no quick burial, no fossil. That is why fossils are common in rocks made from mud, sand and lime laid down by water, and are almost never found in rock that was once molten."
+    },
+    {
+     "type": "know",
+     "title": "Four ways to last",
+     "text": "Turned to stone. Minerals fill and replace bone, shell or wood, as in the slider. At Tiruvakkarai in Tamil Nadu, whole tree trunks about 20 million years old lie on the ground as stone logs. At Akal near Jaisalmer there are stone trunks about nine times older.\n\nMould and cast. This is what you made. The body is gone and only the shape is left, as a hollow in the rock or as a filling of the hollow. Most shell fossils are moulds and casts.\n\nTraces. A footprint, a burrow, a nest of eggs, a tooth mark or a lump of dung is a fossil too. A trace can tell what a living animal did: how fast they walked, what they ate, whether they nested together.\n\nSealed whole. Now and then a body is shut away from air so completely that soft parts last: insects in tree resin that hardened to amber, or mammoths in frozen ground. Amber about 50 million years old from the lignite mines of Gujarat holds ants, bees and spiders from the forests of the island that was India.\n\nCoal, oil and gas are fossils as well: the pressed and cooked remains of ancient forests and sea life. That is why they are called fossil fuels.",
+     "unit": "sci.evolution.fossils-and-extinction"
+    },
+    {
+     "type": "know",
+     "title": "Why your jar settled in bands",
+     "text": "In your jar the stones dropped first, then the sand, and the fine soil last, because small light grains are held up longer by the water. Rivers, lakes and seas sort what they carry in the same way, and lay it down in layers. Rock made like this is called sedimentary rock: sandstone from sand, shale from mud, limestone mostly from shells and the limy mud of the sea.\n\nThe other two great kinds of rock are poor keepers of fossils. Igneous rock, such as granite and the black basalt of the Deccan, was once molten. Metamorphic rock, such as marble, has been heated and squeezed until anything inside was smeared out.\n\nSo a fossil hunter begins with a map of the rocks. Where the map shows old mud, sand and lime, there is hope.",
+     "unit": "sci.planet-earth.rocks"
+    },
+    {
+     "type": "math",
+     "title": "A lottery, in numbers",
+     "text": "Nobody knows the true chance that a body becomes a found fossil. But pretend numbers can show why it must be tiny. When chances have to happen one after another, you multiply them.",
+     "worked": [
+      {
+       "t": "Pretend 1 body in 1,000 is buried quickly enough.",
+       "eq": "1 in 1,000"
+      },
+      {
+       "t": "Pretend 1 in 1,000 of those lasts inside rock until today.",
+       "eq": "1,000 × 1,000 = 10,00,000 (ten lakh, or one million)"
+      },
+      {
+       "t": "Pretend 1 in 1,000 of those is at the surface where someone finds it.",
+       "eq": "1,000 × 1,000 × 1,000 = 100 crore (one billion)"
+      },
+      {
+       "t": "These are made-up numbers, chosen only to show how the multiplying works. The real point: three small chances in a row make a very, very small chance."
+      },
+      {
+       "t": "A real count. In Dhar district of Madhya Pradesh, a team reported in 2023 that they had found 256 fossil dinosaur eggs in 92 nests.",
+       "eq": "256 ÷ 92 = about 2.8 eggs found per nest"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Some of the Dhar nests held as many as 20 eggs. If a nest once held 20 and only 3 were found, what fraction of the eggs were found?",
+       "a": "3 out of 20, or 3/20. Even in one of the richest egg sites in the world, most of what was laid is gone.",
+       "hint": "Found ÷ laid."
+      },
+      {
+       "q": "If 1 leaf in 100 is buried and 1 in 100 of those lasts, how many leaves would a tree need to drop for one to last?",
+       "a": "100 × 100 = 10,000 leaves.",
+       "hint": "Multiply the two chances."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Vandana Prasad and Caroline Strömberg; and Mary Anning",
+     "when": "Prasad and Strömberg published in 2005; Mary Anning lived 1799 to 1847",
+     "where": "Lucknow, India, and Stockholm, Sweden; Lyme Regis, England",
+     "text": "Vandana Prasad, of the Birbal Sahni Institute in Lucknow, studied the last thing most people would pick up: lumps of fossil dung, called coprolites, left by giant plant-eating dinosaurs in central India about 66 million years ago. Under the microscope she and Caroline Strömberg found tiny glassy grains that plants make inside their leaves, called phytoliths. Each kind of plant makes grains of its own shape. Some of these were the shapes that only grasses make. Until then, most scientists thought grasses appeared after the big dinosaurs were gone. The dung showed that at least five kinds of grass were already growing in India, and that those dinosaurs ate them along with palms and conifers.\n\nThe first person to work out what such lumps are was Mary Anning. She grew up poor in a seaside town in England, where the cliffs crumble in winter storms, and she and her brother Joseph sold what fell out of them. In 1811 Joseph found a huge skull, and the next year Mary, about twelve years old, found and dug out the rest of the animal: an ichthyosaur, a sea reptile shaped like a dolphin. In 1823 she found the first complete plesiosaur. She noticed that certain grey lumps, when broken open, held fish scales and small bones, and reasoned that they were fossil dung. She taught herself anatomy by cutting up fish and cuttlefish, and scientists came from across Europe to ask her opinion.",
+     "credit": "Prasad and Strömberg's find was reported around the world as 'dinosaurs ate grass', often without the name of the Indian scientist who led the work. Their co-authors were Habib Alimohammadian and Ashok Sahni. The Geological Society of London, where Mary Anning's finds were discussed, did not admit any woman as a member until 1919, and many of her fossils were described in print, without her name, by the men who bought them."
+    },
+    {
+     "type": "open",
+     "q": "Could a dinosaur or a mammoth ever be brought back?",
+     "views": [
+      {
+       "who": "Mary Schweitzer and colleagues (from 2005)",
+       "view": "Stretchy, see-through material and what look like blood vessels can be found inside some dinosaur bones 68 million years old, and bits of protein too. Soft stuff can last far longer than anyone thought."
+      },
+      {
+       "who": "Thomas Kaye and colleagues (2008)",
+       "view": "Much of that soft material could be slime made by bacteria who moved into the bone later. The argument is still going on, though more teams now report ancient proteins."
+      },
+      {
+       "who": "Researchers who read ancient DNA, such as Love Dalén's and Eske Willerslev's teams",
+       "view": "DNA breaks into shorter and shorter pieces after death. The oldest DNA read so far is about 2 million years old, from frozen soil in Greenland, and more than a million years old from mammoth teeth. Nobody has found dinosaur DNA, and most researchers do not expect to."
+      },
+      {
+       "who": "Colossal Biosciences, a company (Beth Shapiro and George Church)",
+       "view": "In 2025 the company showed three wolf pups and called them dire wolves, a kind that died out over 10,000 years ago. The pups are grey wolves in whom about 20 changes were made to the DNA, copied from ancient dire wolf bones. The company plans the same for elephants and mammoths."
+      },
+      {
+       "who": "Many other biologists, among them wolf specialists of the world conservation union IUCN",
+       "view": "Those pups are changed grey wolves, not dire wolves: the two kinds differ at a huge number of places in their DNA. A dire wolf also learned how to live from dire wolf parents in a world that is gone. And money and care may be better spent on the elephants, wolves and others who are alive now."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your mould and your cast side by side and label them. Draw your jar with its bands and label what each band is made of. Then look around your room and write: which three things here have the best chance of becoming fossils, and why? (Think: hard or soft? Likely to be buried?)",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "n": 3,
+   "title": "The clocks inside rocks",
+   "question": "Nobody was there to watch. So how can anyone say a rock is 66 million years old?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a pile of newspapers, or the clothes waiting to be washed. Which one was put down first? The one at the bottom. You know this without having seen anyone make the pile. Layers of rock are read the same way: lower is older. That tells you the order. But it does not tell you how many years. For that you need a clock that was started when the rock was made and has been ticking ever since. Today you build that kind of clock from coins.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 14H100V26H20Z"
+       ],
+       [
+        "soft",
+        "M20 26H100V38H20Z"
+       ],
+       [
+        "paper",
+        "M20 38H100V50H20Z"
+       ],
+       [
+        "soft",
+        "M20 50H100V62H20Z"
+       ],
+       [
+        "cut",
+        "M110 16L110 60M111.2 57.7L110 60L108.8 57.7"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        22,
+        "put down last"
+       ],
+       [
+        60,
+        58,
+        "put down first"
+       ],
+       [
+        110,
+        70,
+        "older"
+       ]
+      ],
+      "caption": "A pile of four layers. The top layer was put down last and the bottom layer first. An arrow beside the pile points downward, labelled 'older'."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The halving game",
+     "need": "64 coins, or 64 small squares of card with a dot on one side. A box or steel dabba with a lid. Paper and pencil. For the last step, a helper.",
+     "steps": [
+      {
+       "t": "Put all 64 coins in the box. Each coin is one unsteady atom inside a new rock. Close the lid and shake well. One shake stands for a fixed stretch of time."
+      },
+      {
+       "t": "Open the box and take out every coin that shows heads (or the dot). Those atoms have changed into another kind. Count the coins left and write the number down."
+      },
+      {
+       "t": "Shake again with only the coins that are left. Take out the heads, count what is left, and write it down. Keep going until no coin is left."
+      },
+      {
+       "t": "Look at your list. Each shake removed about half of whatever was there. It did not remove the same number each time."
+      },
+      {
+       "t": "Now be a rock detective. Look away while your helper starts again with 64 coins and does a secret number of shakes (between one and five), removing the heads each time. They hand you the box. Count the coins and say how many shakes were done."
+      }
+     ],
+     "record": [
+      {
+       "k": "half1",
+       "label": "Coins left after shake 1",
+       "unit": ""
+      },
+      {
+       "k": "half2",
+       "label": "Coins left after shake 2",
+       "unit": ""
+      },
+      {
+       "k": "half3",
+       "label": "Coins left after shake 3",
+       "unit": ""
+      },
+      {
+       "k": "shakes",
+       "label": "Shakes until no coin was left",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You begin with 64 coins. After three shakes, about how many are still in the box?",
+     "options": [
+      "About 32",
+      "About 8",
+      "None"
+     ],
+     "answer": 1,
+     "why": "About 8. Half of 64 is 32, half of 32 is 16, half of 16 is 8. If you said none, you were thinking that the coins leave at a steady rate, like water from a tap. But each shake takes half of what is left, so the pile shrinks fast at first and then slower and slower. Your own count may have been 6 or 11. With only a few coins, chance has room to wobble."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Half-lives gone by",
+      "steps": [
+       0,
+       10,
+       0
+      ],
+      "start": 1024,
+      "factor": 0.5,
+      "step": "half-lives",
+      "unit": "unchanged atoms left, out of 1,024"
+     },
+     "do": "Slide from 0 to 10, one step at a time. Each step is one 'half-life': the time in which half of the atoms change.",
+     "see": "The bars fall away quickly and then flatten into a long tail, just like your coin counts. After 10 half-lives only 1 atom in 1,024 is unchanged. Past that point there is too little left to measure well, so every clock of this kind has a limit to how far back it can reach."
+    },
+    {
+     "type": "know",
+     "title": "Atoms that keep time",
+     "text": "Most atoms last for ever. A few kinds are unsteady: sooner or later each one changes into another kind of atom. Nobody can say when any single atom will change. But in a huge crowd of them, half will change in a fixed time, and nothing ordinary (heat, cold, pressure, wetness) speeds it up or slows it down. That fixed time is called the half-life. Your coins did the same: you could not say which coin would show heads, but you could say that about half would.\n\nTo read the clock, a scientist counts how many of the first kind of atom are left in a crystal and how many of the kind they turn into have built up. From the two counts and the half-life comes the age.\n\nDifferent atoms make clocks for different jobs. Carbon-14 has a half-life of about 5,730 years. It is taken in by every living being and starts to run down at death, so it dates bone, wood, cloth and charcoal back to about 50,000 years. It is useless for dinosaurs: after 66 million years not one atom of it is left.\n\nFor deep time there are slow clocks. Uranium-238 turns into lead with a half-life of about 4,470 million years, and potassium-40 into the gas argon with a half-life of about 1,250 million years. These clocks start when molten rock cools. So geologists date a layer of lava or volcanic ash below a fossil and another above, and know the fossil's age lies between the two.\n\nThe oldest grains found in India so far are zircon crystals from Kendujhar district in Odisha, reported in 2018 to be about 4,240 million years old.",
+     "unit": "sci.the-very-small.nucleus"
+    },
+    {
+     "type": "know",
+     "title": "How do we know the clocks are right?",
+     "text": "A good scientist does not trust one clock. The same rock is dated with two different kinds of atom, in different laboratories, and the answers are compared. They agree.\n\nFor the last 50,000 years there are other counts to check against, each quite separate: the yearly rings of very old trees, the thin yearly layers of mud at the bottom of some lakes, the yearly layers of snow in the ice of Greenland and Antarctica, and the growth bands of corals. Carbon-14 dates are checked against these, and corrected by them where needed.\n\nThe oldest rule is the simplest: lower layers are older, unless the rocks have been turned over. Nicolas Steno wrote it down in 1669. In 1815 a canal surveyor in England, William Smith, drew the first map of a whole country's rocks after he noticed that each layer held its own kinds of fossil shells, always in the same order. A fossil found in the 'wrong' layer would be a real shock, and in two hundred years of digging the order has held.",
+     "unit": "sci.space-time.time"
+    },
+    {
+     "type": "math",
+     "title": "Halving, and reading an age",
+     "text": "To find an age, count how many times the unsteady atoms have halved, then multiply by the half-life.",
+     "worked": [
+      {
+       "t": "Halve 64 until you reach 1.",
+       "eq": "64 → 32 → 16 → 8 → 4 → 2 → 1: six halvings"
+      },
+      {
+       "t": "A piece of old charcoal has one quarter of the carbon-14 that fresh wood has. A quarter is a half of a half: two half-lives.",
+       "eq": "2 × 5,730 = 11,460 years"
+      },
+      {
+       "t": "A bone has one eighth left: three half-lives.",
+       "eq": "3 × 5,730 = 17,190 years"
+      },
+      {
+       "t": "The half-life of uranium-238 is about 4,470 million years. The Earth is about 4,540 million years old. So nearly one half-life has passed.",
+       "eq": "About half of the uranium-238 the Earth began with has turned into lead"
+      }
+     ],
+     "ask": [
+      {
+       "q": "After shake 1 you had {half1} coins, after shake 2 {half2}, after shake 3 {half3}. Is each number close to half of the one before?",
+       "a": "Halve each number and compare it with the next. They will be close, but seldom exact: with few coins, chance wobbles. A real crystal holds so many atoms that the wobble is far too small to see.",
+       "hint": "64 ÷ 2, then your first number ÷ 2, and so on."
+      },
+      {
+       "q": "Charcoal from an ancient cooking fire has one sixteenth of its carbon-14 left. About how long ago did the fire burn?",
+       "a": "One sixteenth is four halvings. 4 × 5,730 = 22,920 years ago.",
+       "hint": "Half, quarter, eighth, sixteenth."
+      },
+      {
+       "q": "Your helper handed you a box with 8 coins, starting from 64. How many shakes?",
+       "a": "Three shakes: 64 → 32 → 16 → 8.",
+       "hint": "Count the halvings."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "people",
+     "who": "Marie Skłodowska Curie, Ellen Gleditsch, Arthur Holmes and Clair Patterson",
+     "when": "1898 to 1956",
+     "where": "Paris, Oslo, London and California",
+     "text": "In 1898 Marie Curie, working in a leaky shed in Paris, showed that some atoms give off rays by themselves, and named this radioactivity. Ellen Gleditsch, a Norwegian chemist who trained in Curie's laboratory, then made some of the most careful measurements of a half-life yet, that of radium. Without exact half-lives no rock can be dated. In 1913 Arthur Holmes, aged 23, used uranium and lead to show that some rocks were about 1,600 million years old, at a time when the famous physicist Lord Kelvin's figure for the whole Earth was under 100 million. Kelvin had worked from how fast a hot Earth would cool, and could not have known that radioactive atoms keep heating it from inside. In 1956 Clair Patterson measured the lead in meteorites, which formed together with the Earth, and got 4,550 million years. That number has barely changed since.",
+     "credit": "Ellen Gleditsch is seldom named in the story of dating rocks. Bertram Boltwood worked out the first uranium-and-lead ages in 1907 and is also often left out. Patterson went on to find that lead from petrol was poisoning the air and fought for years, against the companies that made it, to have it removed."
+    },
+    {
+     "type": "open",
+     "q": "Are we living in a new chapter of Earth's time?",
+     "views": [
+      {
+       "who": "The Anthropocene Working Group (Colin Waters, Jan Zalasiewicz and colleagues)",
+       "view": "Yes. Since about 1950 humans have left a layer the whole world over: fallout from bomb tests, plastics, ash, concrete. They proposed a new chapter, the Anthropocene, marked in the mud of Crawford Lake in Canada."
+      },
+      {
+       "who": "The geologists' committees who voted in March 2024",
+       "view": "They voted the proposal down. A chapter of Earth's time is usually millions of years long, and a start date of about 1950 leaves out thousands of years of farming and forest clearing."
+      },
+      {
+       "who": "Erle Ellis, Philip Gibbard and others",
+       "view": "Call it an 'event' that is still unfolding, like the slow rise of oxygen long ago, and do not give it a fixed start date."
+      },
+      {
+       "who": "An Indian footnote",
+       "view": "The chapter we are officially in is the Meghalayan Age, named in 2018 after a stalagmite in Mawmluh Cave in Meghalaya, which records a great drought about 4,200 years ago. Some scientists argue about that choice too: they doubt the drought was felt across the whole world."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a graph of your halving game. Along the bottom write the shake numbers 0, 1, 2, 3 and so on. Up the side mark coins from 0 to 64. Put a dot for each count and join the dots. Under the graph, explain to someone who was not there how a box of coins can work as a clock.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "n": 4,
+   "title": "India, the island that sailed",
+   "question": "Why are there sea shells high in the Himalaya, dinosaurs under Gujarat and Telangana, and the same fossil leaves in India and Antarctica?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In some homes there is a smooth black stone with a spiral pressed into it, kept with great care. It is called a shaligram, and for a very long time people have carried these stones down from the Kali Gandaki river in the Himalaya of Nepal and honoured them as a sign of Vishnu. The spiral is the shell of an ammonite, a sea animal related to squids, who lived about 150 million years ago. So here is a puzzle that people held in their hands for centuries: what is a sea animal doing in the highest mountains on Earth?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M26 40a34 30 0 1 0 68 0a34 30 0 1 0 -68 0Z"
+       ],
+       [
+        "cut",
+        "M63.0 40.0L63.2 40.3L63.4 40.7L63.4 41.1L63.3 41.6L63.0 42.1L62.6 42.6L62.0 42.9L61.3 43.1L60.5 43.2L59.7 43.0L58.9 42.6L58.1 41.9L57.5 41.1L57.1 40.1L56.9 38.9L57.1 37.7L57.5 36.5L58.2 35.4L59.2 34.4L60.4 33.6L61.9 33.2L63.4 33.0L65.1 33.3L66.6 33.9L68.1 34.9L69.3 36.2L70.2 37.9L70.8 39.8L70.9 41.8L70.5 43.8L69.7 45.8L68.4 47.5L66.7 49.0L64.7 50.1L62.4 50.7L59.9 50.8L57.5 50.3L55.1 49.3L53.0 47.7L51.3 45.7L50.0 43.2L49.3 40.5L49.3 37.7L49.8 34.8L51.1 32.1L52.9 29.6L55.3 27.6L58.1 26.2L61.3 25.4L64.6 25.3L67.9 26.0L71.0 27.4L73.8 29.6L76.0 32.3L77.6 35.5L78.5 39.1L78.6 42.8L77.8 46.5L76.2 50.0L73.8 53.1L70.8 55.7L67.1 57.5L63.2 58.5L59.0 58.5L54.9 57.7L51.0 55.9L47.5 53.2L44.7 49.8L42.7 45.8L41.6 41.4L41.5 36.8L42.5 32.3L44.4 28.0L47.4 24.2L51.1 21.1L55.5 18.9L60.3 17.7L65.3 17.6L70.3 18.6L75.0 20.7L79.1 23.9L82.5 28.0L84.9 32.7L86.2 38.0L86.4 43.4L85.3 48.8L83.0 53.9L79.5 58.4L75.2 62.1L70.0 64.7"
+       ],
+       [
+        "thin",
+        "M88 40L80 38M84 52L77 48M74 62L69 56M60 66L58 59M46 62L49 56M38 52L44 48M36 38L43 38M40 26L46 30M50 17L53 24M64 14L64 21M77 20L74 26"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "an ammonite in a river stone"
+       ]
+      ],
+      "caption": "A rounded dark river stone with the coiled spiral shell of an ammonite showing on its face, crossed by short rib lines."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Put the southern lands back together",
+     "need": "A world map or atlas (a printed one, or one a grown-up finds for you), thin paper for tracing, a pencil, child-safe scissors, colour pencils, a plain sheet.",
+     "steps": [
+      {
+       "t": "Trace the outlines of South America, Africa, Madagascar, India, Australia and Antarctica. Trace India along the coast only, without the Himalaya. Cut the six shapes out."
+      },
+      {
+       "t": "Slide South America's bulging east coast into Africa's hollow west coast. They fit better than chance would allow. People noticed this on the first good maps, four hundred years ago."
+      },
+      {
+       "t": "Now tuck Madagascar against the east coast of Africa, and India's west coast against Madagascar. Put Antarctica below them and Australia beside Antarctica, touching India's east coast. Nudge until the gaps are as small as you can make them."
+      },
+      {
+       "t": "With a green pencil, colour a patch on India, Africa, South America, Australia and Antarctica. On every one of these lands, the same fossil leaf has been found: a tongue-shaped leaf called Glossopteris. On your joined-up map the green patches make one forest."
+      },
+      {
+       "t": "A hunt for another day: look at the polished stone of floors, steps and old buildings near you. Yellow limestone from Jaisalmer, and some grey and brown limestones, show the cut shapes of shells. Granite and black basalt never do. Do you remember from the last sitting why not?"
+      }
+     ],
+     "record": [
+      {
+       "k": "fitGaps",
+       "label": "How well the six pieces fitted (snug, some gaps, big gaps)",
+       "unit": ""
+      },
+      {
+       "k": "stones",
+       "label": "Stone floors or steps you looked at",
+       "unit": ""
+      },
+      {
+       "k": "shells",
+       "label": "Stones in which you found shell shapes",
+       "unit": ""
+      }
+     ],
+     "safety": "Scissors: use child-safe ones, or ask a grown-up to cut."
+    },
+    {
+     "type": "predict",
+     "q": "Rock near the very top of Mount Everest is limestone with the remains of sea animals in it. What is the best explanation?",
+     "options": [
+      "A great flood once covered the highest mountains",
+      "The rock was made on a sea floor and was pushed up when India pressed into Asia",
+      "Birds carried shells up there"
+     ],
+     "answer": 1,
+     "why": "The rock itself was made under the sea, from limy mud and shells, more than 400 million years ago. Much later it was squeezed and lifted, a few millimetres a year, as India pushed into Asia. The flood idea was held by many thoughtful people for centuries, and it deserves a fair test: a flood would dump a jumble of shells on top of the land. What we find are neat sea-floor layers, thousands of metres thick, with the animals lying where they lived, folded and tilted like a pushed tablecloth."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Million years ago",
+      "min": 0,
+      "max": 150,
+      "start": 150,
+      "unit": "million years ago",
+      "items": [
+       [
+        "soft",
+        "M0 0L120 0L120 22L96 26L70 20L40 24L0 18Z",
+        "M0 0L120 0L120 22L96 26L70 20L40 24L0 18Z"
+       ],
+       [
+        "soft",
+        "M0 34L16 36L22 50L16 70L0 74Z",
+        "M0 34L16 36L22 50L16 70L0 74Z"
+       ],
+       [
+        "soft",
+        "M24 56L28 54L30 62L26 66Z",
+        "M24 56L28 54L30 62L26 66Z"
+       ],
+       [
+        "soft",
+        "M30 74L70 72L120 76L120 80L30 80Z",
+        "M30 74L70 72L120 76L120 80L30 80Z"
+       ],
+       [
+        "fill",
+        "M52 22L72 22L66 34L62 44L56 34Z",
+        "M32 54L50 52L46 62L42 72L36 64Z"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        10,
+        "Asia"
+       ],
+       [
+        8,
+        54,
+        "Africa"
+       ],
+       [
+        90,
+        78,
+        "Antarctica"
+       ]
+      ],
+      "caption": "A simple map seen from above. Asia lies across the top, Africa on the left with the island of Madagascar beside it, and Antarctica along the bottom. India is a small coloured wedge. At 150 million years ago India sits at the bottom, tucked between Madagascar and Antarctica. As the slider moves towards today, India slides north across the ocean until its top edge presses into Asia.",
+      "show": [
+       [
+        [
+         121,
+         150
+        ],
+        "India is not yet India. The land is one piece of a great southern continent, joined to Madagascar, Africa, Antarctica and Australia. Kutch lies under a warm shallow sea full of ammonites and sea reptiles."
+       ],
+       [
+        [
+         89,
+         120
+        ],
+        "The southern continent is tearing apart. India and Madagascar, still joined, have broken from Antarctica and Australia."
+       ],
+       [
+        [
+         67,
+         88
+        ],
+        "India splits from Madagascar and sets off north alone, an island as big as a continent. Titanosaurs nest along what is now the Narmada valley."
+       ],
+       [
+        [
+         51,
+         66
+        ],
+        "India passes over a hot place deep in the Earth. Lava pours out in flow after flow and builds the Deccan. This is the fastest part of the journey."
+       ],
+       [
+        [
+         1,
+         50
+        ],
+        "India meets Asia. The sea between them, called Tethys, is squeezed shut and its floor is folded up into the Himalaya. The first whales live on the shrinking shores."
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        "Today. India is still pushing north-east at about 4 to 5 centimetres a year, roughly as fast as your fingernails grow. That push is why the Himalaya still rise and why the north of India has earthquakes."
+       ]
+      ]
+     },
+     "do": "Start at 150 million years ago and slide slowly towards today. Watch the coloured wedge.",
+     "see": "India crossed several thousand kilometres of ocean. For tens of millions of years the animals and plants on board were cut off from every other land. This is a simple picture: the real coasts changed shape on the way, and the other lands were moving too."
+    },
+    {
+     "type": "know",
+     "title": "Eight windows into India's past",
+     "text": "Because India has been joined to southern lands, alone at sea, and then pressed into Asia, its rocks hold a very wide range of fossils. Here are eight places to know. Find each one on a map of India.\n\n1. The Pranhita-Godavari valley, Telangana. River and lake beds from the early days of the dinosaurs. Barapasaurus, one of the earliest known giant long-necked dinosaurs, was found here.\n2. Kutch, Gujarat. A sea floor from the middle of the dinosaur age: ammonites by the thousand, and in 2016 India's first skeleton of an ichthyosaur. Younger rocks nearby held Vasuki, one of the longest snakes ever known.\n3. The Narmada valley, from Jabalpur in Madhya Pradesh to Balasinor in Gujarat. The last dinosaurs of India: nesting grounds of titanosaurs and the meat-eater Rajasaurus. Far younger gravels of the same river held the skull bone of an early human.\n4. Ariyalur, Tamil Nadu. A sea that lapped over the south about 100 to 66 million years ago left ammonites, sea urchins and shells in the limestone now dug for cement.\n\n5. The Deccan, Maharashtra and around. Thin beds of lake mud caught between the lava flows hold frogs, fish, snails and plants who lived in the quiet times between eruptions.\n6. Spiti and the high Himalaya. The floor of the Tethys sea, lifted four to five kilometres into the air, with its ammonites.\n7. The Siwalik hills, along the foot of the Himalaya from Jammu to Uttarakhand and beyond. Sand and gravel washed off the rising mountains over the last 18 million years or so, with elephants' relatives, giant tortoises, a giraffe relative with horns, and apes.\n8. The Rajmahal hills, Jharkhand. Fossil plants from the age of dinosaurs, and Tiruvakkarai in Tamil Nadu, the stone trunks you read about.\n\nHere is what we know so far: these are the places where rocks of the right kind happen to lie at the surface and where someone has looked. Large parts of India's past are still missing from the record.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 92,
+      "items": [
+       [
+        "paper",
+        "M40 6L48 8L50 16L58 22L72 27L80 26L92 24L100 22L98 30L92 36L88 34L84 30L78 32L80 40L74 48L64 58L60 70L56 84L52 88L48 80L42 64L38 50L36 44L30 44L24 40L22 36L28 34L30 26L34 20L36 12Z"
+       ],
+       [
+        "thin",
+        "M30 43L54 40"
+       ],
+       [
+        "dark",
+        "M54.5 52a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M22.5 37a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M42.5 41a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M56.5 76a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M42.5 54a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M45.5 11a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M42.5 17a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ],
+       [
+        "dark",
+        "M74.5 37a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0Z"
+       ]
+      ],
+      "text": [
+       [
+        61,
+        51,
+        "1"
+       ],
+       [
+        19,
+        36,
+        "2"
+       ],
+       [
+        44,
+        37,
+        "3"
+       ],
+       [
+        63,
+        77,
+        "4"
+       ],
+       [
+        40,
+        56,
+        "5"
+       ],
+       [
+        52,
+        10,
+        "6"
+       ],
+       [
+        40,
+        19,
+        "7"
+       ],
+       [
+        81,
+        39,
+        "8"
+       ]
+      ],
+      "caption": "A rough outline map of India with eight numbered dots. 1 is in Telangana, 2 in Kutch in the far west, 3 on the Narmada river across the middle, 4 in Tamil Nadu in the south, 5 in Maharashtra, 6 high in the Himalaya, 7 along the foot of the Himalaya, and 8 in Jharkhand in the east."
+     },
+     "unit": "sci.planet-earth.structure-of-earth"
+    },
+    {
+     "type": "people",
+     "who": "Savitri Sahni and Birbal Sahni",
+     "when": "Birbal Sahni lived 1891 to 1949; the institute was founded in 1946",
+     "where": "Lucknow, Uttar Pradesh",
+     "text": "Birbal Sahni studied fossil plants. From broken pieces of stem, leaf and flower found in the Rajmahal hills, he rebuilt whole plants that nobody had seen for more than a hundred million years. He showed that the fossil plants of India match those of the other southern lands, which was strong evidence that the lands had once been joined, at a time when most geologists in Europe and America still thought continents could not move. In 1946 he and his wife Savitri Sahni founded an institute for the study of fossil plants in Lucknow, giving their own money, books and fossil collections to start it. On 3 April 1949 Jawaharlal Nehru laid the foundation stone of its building. A week later Birbal Sahni died. Savitri Sahni took charge. She saw the building finished and the scientists settled in, and she guided the institute as its president for about twenty years.",
+     "credit": "The institute carries Birbal Sahni's name. That it exists at all is Savitri Sahni's work as much as his, and she is rarely mentioned. Birbal's nephew, Ashok Sahni (born 1941), became one of India's leading students of dinosaurs and their eggs."
+    },
+    {
+     "type": "people",
+     "who": "Pamela Robinson, Sohan Lal Jain, T. S. Kutty, Tapan Roy Chowdhury and Sankar Chatterjee",
+     "when": "fieldwork 1958 to 1961; named 1975",
+     "where": "Indian Statistical Institute, Kolkata, and the Pranhita-Godavari valley",
+     "text": "In the late 1950s Pamela Robinson, a British fossil scientist, was invited to the Indian Statistical Institute in Kolkata, where she helped set up and guide a small team to study India's ancient reptiles. The team went to the Pranhita-Godavari valley. Near a village called Pochampally they found a field strewn with huge bones: about three hundred of them, from at least six animals. They belonged to a long-necked plant-eater some 14 metres long, who had lived more than 180 million years ago. The team named the dinosaur Barapasaurus tagorei. 'Bara pa' means 'big leg' in several Indian languages, and 'tagorei' honours Rabindranath Tagore, because the main dig was in 1961, a hundred years after the poet's birth. The skeleton was put together in Kolkata in 1977 and stands there still.",
+     "credit": "The villagers who showed the team where bones lay, and the workers who dug them out and carried them, are not named in the scientific papers."
+    },
+    {
+     "type": "history",
+     "title": "When a fossil turns out not to be one",
+     "text": "Science is done by people, and people make mistakes, and now and then they cheat. What matters is that claims are checked.\n\nFor more than twenty years a professor at Panjab University, Vishwa Jit Gupta, published hundreds of papers on fossils he said he had found in the Himalaya. In 1989 an Australian scientist, John Talent, showed that many of them came from other countries: some had been bought or taken from collections. A whole chapter of Himalayan geology had to be done again.\n\nIn 2021 a team reported that a leaf-shaped mark on a rock wall at Bhimbetka in Madhya Pradesh was Dickinsonia, one of the earliest animals, about 550 million years old. It was big news. In 2023 other geologists, led by Joseph Meert, went back and found the mark peeling off the rock. It was the remains of a wild bees' hive. The first team looked at the new evidence and agreed.\n\nThe first story is of a fraud caught. The second is of an honest mistake put right by its own authors. Both are science working as it should.",
+     "when": "1989 and 2021 to 2023"
+    },
+    {
+     "type": "open",
+     "q": "When did India touch Asia?",
+     "views": [
+      {
+       "who": "Yani Najman and many other geologists",
+       "view": "About 50 to 55 million years ago. That is when sea-floor mud stops being laid down between the two lands and sand from Asia first appears on Indian rocks."
+      },
+      {
+       "who": "Jonathan Aitchison and colleagues (2007)",
+       "view": "Much later, about 35 million years ago. What India met at 55 million years ago was a chain of volcanic islands out in the Tethys, with Asia still far off."
+      },
+      {
+       "who": "Douwe van Hinsbergen and colleagues (2012)",
+       "view": "Both, in two stages. A strip of land that had broken off the north of India arrived first, about 50 million years ago, and the main body of India followed about 25 million years ago."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your joined-up southern lands onto a page and write the name of each piece. Beside it draw a rough map of India and mark the eight fossil windows, with one animal or plant drawn next to each. Circle the one nearest to where you live. Could your family visit it one day?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "tree",
+   "n": 5,
+   "title": "One family",
+   "question": "Am I really related to a crow, a gecko, a tulsi plant and a mushroom?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Count the fingers on your hand. Now look at the front foot of a gecko on the wall, and at a picture of a frog's hind foot. Five, five, five. A crow has rearranged things for flying and perching, but inside a crow's wing are the same arm bones as yours. Why would animals who live such different lives be built on one plan? The simplest answer is the one this sitting is about: they got the plan from the same ancestor.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M27.8 78L27.8 72L12 14M27.8 72L43.5 64L28 14M43.5 64L59 56L44 14M59 56L74 46L60 14M74 46L88 36L76 14M88 36L100 26L92 14M100 26L108 14"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        9,
+        "tulsi"
+       ],
+       [
+        29,
+        4,
+        "mushroom"
+       ],
+       [
+        45,
+        9,
+        "ant"
+       ],
+       [
+        60,
+        9,
+        "fish"
+       ],
+       [
+        76,
+        9,
+        "you"
+       ],
+       [
+        92,
+        9,
+        "gecko"
+       ],
+       [
+        108,
+        9,
+        "crow"
+       ]
+      ],
+      "caption": "A family tree drawn as a branching line that starts from one stem at the bottom. The first branch to split off leads to tulsi. Next mushroom splits off, then ant, then fish, then you. The last split is between gecko and crow, who sit side by side at the top right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Sort your neighbours into nested loops",
+     "need": "A large sheet of paper and a pencil. Eight living beings you can look at or know well: yourself, a crow, a gecko, a dog or cat, a fish (at the market, in a tank or in a picture), an ant, a tulsi or neem plant, and a mushroom.",
+     "steps": [
+      {
+       "t": "Write the eight names on scraps of paper so you can move them about."
+      },
+      {
+       "t": "Draw a very big loop. Inside go all those whose bodies are built of cells with a small bag, the nucleus, holding their DNA. That is all eight. Label the loop 'cells with a nucleus'."
+      },
+      {
+       "t": "Inside it draw a loop for those who must eat other living beings for food and cannot make food from sunlight. Who is left outside this loop? Inside it, draw a smaller loop for those who move about and have muscles and nerves: the animals."
+      },
+      {
+       "t": "Inside the animal loop, draw a loop for those with a backbone. Inside that, a loop for those with four limbs (count wings and arms as limbs). Inside that, a loop for those with hair who feed their babies milk."
+      },
+      {
+       "t": "Look at what you have: loops inside loops, like a set of steel dabbas, and no loop cuts across another. Now turn it into a tree. Each loop is a branch. Whoever shares the smallest loop with you sits on the twig next to yours."
+      }
+     ],
+     "record": [
+      {
+       "k": "backbone",
+       "label": "How many of your eight have a backbone",
+       "unit": ""
+      },
+      {
+       "k": "closest",
+       "label": "Who shares your smallest loop",
+       "unit": ""
+      },
+      {
+       "k": "hardest",
+       "label": "Who was hardest to place",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Who is the closer relative of a mushroom: a tulsi plant, or you?",
+     "options": [
+      "The tulsi plant",
+      "Me",
+      "Neither is closer than the other"
+     ],
+     "answer": 1,
+     "why": "You. A mushroom stays in one place and grows from the soil, so for centuries scholars sorted mushrooms with the plants, and if you chose tulsi you chose as they did. But a mushroom cannot make food from light. A mushroom takes in food made by others, as you do, stores it in the same form your liver does, and builds cell walls from the stuff insects use for their shells. When DNA could be read, the DNA agreed: the ancestors of mushrooms and of animals went on together for a long time after the ancestors of plants had branched away."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       10,
+       2
+      ],
+      "what": "Generations back"
+     },
+     "do": "Read this tree upside down: the dot at the top is you. One step down is your two parents, the next your four grandparents. Slide to add generations, and watch the count of places in the bottom row.",
+     "see": "Ten generations back, about 250 to 300 years ago, your tree has 1,024 places for ancestors. Thirty generations back, about 800 years ago, the tree has over a hundred crore places, which is more than all the people alive in the world at that time. So the same people must fill many places at once, and everybody's tree runs into everybody else's. All humans are cousins. Keep going back for long enough and the tree runs into the trees of chimpanzees, crows and tulsi."
+    },
+    {
+     "type": "know",
+     "title": "How we know all life is one family",
+     "text": "The idea is called common ancestry: any two living beings, traced back far enough, share an ancestor. Five kinds of evidence point the same way.\n\nThe same code. Every living being ever tested, from the bacteria in curd to a banyan to you, keeps their building instructions in DNA or in RNA, a close relative of DNA, written with the same four chemical letters and read by nearly the same rule-book. There is no reason a mushroom and a tiger must use the same rule-book, unless they inherited it.\n\nLoops inside loops. Your sorting made neat nested loops. Things that are designed one by one, such as vehicles, do not sort that way: a cycle, a scooter, a car and a lorry share wheels, engines and seats in every mixture. Living beings sort into nests because features were handed down branch by branch.\n\nFossils in order, the same bones doing different jobs, and the way bodies form before birth: you will meet each of these in the coming sittings.\n\nFollowing the DNA back, biologists reason that everything alive today descends from one population of cells who lived perhaps 4,000 million years ago. These cells are called LUCA, the last universal common ancestor. LUCA was not the first living being. Others lived before and alongside, and left no descendants that we know of.",
+     "unit": "sci.evolution.family-tree-of-life"
+    },
+    {
+     "type": "know",
+     "title": "How alike is alike?",
+     "text": "Any two humans on Earth, from anywhere, match at about 999 of every 1,000 DNA letters. Our nearest living relatives are chimpanzees and bonobos. Where their DNA can be lined up letter for letter with ours, about 98 or 99 letters in 100 are the same. There are also stretches that cannot be lined up, because pieces have been copied, lost or moved, so the full difference is larger. The number you get depends on what you count, and honest sources say which.\n\nYou may hear that humans are 'half banana'. That figure is not about letters. It says that for a large share of our genes, by some counts about half, a banana plant has a recognisable cousin gene, doing a similar basic job inside the cell. That is still a remarkable fact about a fruit and a person.\n\nNone of this means humans came from chimpanzees, or from bananas. It means we share ancestors: with chimpanzees, ancestors who lived perhaps 6 to 8 million years ago; with banana plants, single cells who lived well over a thousand million years ago.",
+     "unit": "sci.evolution.closest-cousins"
+    },
+    {
+     "type": "people",
+     "who": "Lynn Margulis",
+     "when": "1938 to 2011; her key paper was printed in 1967",
+     "where": "Boston and Amherst, United States",
+     "text": "Lynn Margulis looked at the small parts inside our cells that turn food into usable energy, called mitochondria, and at the green parts inside plant cells that catch sunlight. Each has DNA of their own, and each divides by themselves, like bacteria. She proposed that they are bacteria, or were: long ago, one kind of cell took in another, and instead of being digested the guest stayed, and the two have lived as one ever since. Her paper was turned down by about fifteen journals before one printed it in 1967. For years many biologists laughed at the idea. When DNA could be read, the letters showed that mitochondria are indeed relatives of free-living bacteria. Every cell of your body is an ancient partnership. So the tree of life does not only branch. At a few great moments, branches joined.",
+     "credit": "The idea was older than Margulis. Konstantin Mereschkowski in Russia proposed it in 1905 and Ivan Wallin in America in the 1920s, and both were dismissed. Margulis gathered the evidence and would not let the question drop."
+    },
+    {
+     "type": "history",
+     "title": "Sorting life before anyone thought of a family tree",
+     "text": "People have always sorted living beings, and Indian thinkers did so with care. The Chandogya Upanishad groups them by how they begin: born from an egg, born alive, or sprouting from a seed. Later texts, including the medical works linked with the names of Charaka and Sushruta, add a fourth group for the small creatures who seem to arise from warmth and damp. Jain teachers sorted living beings by how many senses each has, from one sense to five, and taught that every one of them, down to the smallest, is someone who feels.\n\nIn 1735 Carl Linnaeus in Sweden set out the system of nested groups that biologists still use, and he had the nerve to put humans in the same group as apes and monkeys. But for Linnaeus the groups were just a tidy arrangement.\n\nIn July 1837 a young Charles Darwin drew a small branching sketch in a notebook and wrote two words above it: 'I think'. The idea in the sketch was that the nested groups are a family tree. Groups sit inside groups because branches grew from branches.",
+     "when": "from about 2,500 years ago to 1837"
+    },
+    {
+     "type": "open",
+     "q": "Is it a tree, or a web?",
+     "views": [
+      {
+       "who": "W. Ford Doolittle (1999)",
+       "view": "Bacteria often pass genes sideways, to neighbours who are not their offspring. So for most of life's history, which was all microbes, the right picture is a web or a net."
+      },
+      {
+       "who": "Researchers who compare the genes almost never passed sideways, such as Peer Bork's group (2006)",
+       "view": "A core set of genes still gives one clear branching tree. The sideways swaps are like vines growing between the branches of a real tree."
+      },
+      {
+       "who": "Thijs Ettema's team (2015) and others",
+       "view": "Even the trunk is in question. Microbes found in mud from the deep sea floor suggest that cells like ours arose from inside one of the two great groups of microbes. If so, life has two main branches, and the three shown in most books need redrawing."
+      },
+      {
+       "who": "Patrick Forterre and others",
+       "view": "And where do viruses go? Some biologists say viruses are ancient living beings and belong in the picture. Others say viruses are travellers between branches and cannot be given a branch of their own."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your loops-inside-loops. On the facing page, draw the same eight living beings as a tree, with yourself on one twig. On each branch point, write one thing that everyone above that point shares. Then add one more living being of your own choice and decide where they join.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "vary",
+   "n": 6,
+   "title": "No two alike",
+   "question": "Why don't I look exactly like my sister, my brother, my parents, or anyone else who has ever lived?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Tip a handful of groundnuts in their shells, or rajma, onto a plate. At a glance they are all the same. Now look properly. Line five of them up. One is longer, one is fatter, one has a deeper crease. No two are alike, and all of them came from the same kind of plant, perhaps from the same field. This small plain fact, that living beings of one kind differ from each other, is the raw material for everything in the rest of this journey.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M9 36a7 5 0 1 0 14 0a7 5 0 1 0 -14 0Z"
+       ],
+       [
+        "paper",
+        "M27 36a9 5 0 1 0 18 0a9 5 0 1 0 -18 0Z"
+       ],
+       [
+        "paper",
+        "M49 36a11 6 0 1 0 22 0a11 6 0 1 0 -22 0Z"
+       ],
+       [
+        "paper",
+        "M76 36a8 4.5 0 1 0 16 0a8 4.5 0 1 0 -16 0Z"
+       ],
+       [
+        "paper",
+        "M94 36a10 5.5 0 1 0 20 0a10 5.5 0 1 0 -20 0Z"
+       ],
+       [
+        "thin",
+        "M6 54H114M6 51V57M24 52V56M42 52V56M60 51V57M78 52V56M96 52V56M114 51V57"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        18,
+        "five from one packet"
+       ],
+       [
+        60,
+        68,
+        "measure each one"
+       ]
+      ],
+      "caption": "Five beans from one packet lying in a row above a ruler. Each bean is a slightly different length and thickness."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure thirty",
+     "need": "Thirty of one kind of thing that grew: groundnuts in the shell, rajma or other large beans, bhindi, tamarind seeds, or thirty leaves from one tree. A ruler with millimetres. Paper and pencil. Later, a measuring tape and the people at home.",
+     "steps": [
+      {
+       "t": "Measure the length of each of your thirty, to the nearest millimetre. Write every number down in a list."
+      },
+      {
+       "t": "Find the shortest and the longest. Split the gap between them into five or six equal groups, for example 20 to 22 mm, 23 to 25 mm, 26 to 28 mm and so on."
+      },
+      {
+       "t": "Go down your list and put one tally mark in the right group for each measurement. Make every fifth mark a stroke across the other four."
+      },
+      {
+       "t": "Draw a bar graph: one bar for each group, as tall as that group's count. Look at the shape before you read on."
+      },
+      {
+       "t": "People vary too. Measure the hand span (thumb tip to little-finger tip, hand stretched wide) of everyone at home, and write each one beside the person's age."
+      }
+     ],
+     "record": [
+      {
+       "k": "vShort",
+       "label": "Shortest of your thirty",
+       "unit": "mm"
+      },
+      {
+       "k": "vLong",
+       "label": "Longest of your thirty",
+       "unit": "mm"
+      },
+      {
+       "k": "vCommon",
+       "label": "The group with the most tally marks",
+       "unit": ""
+      },
+      {
+       "k": "spanMine",
+       "label": "My own hand span",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You plant the biggest groundnut in the packet and the smallest. Each grows into a plant. What will the new nuts be like?",
+     "options": [
+      "The big nut's plant gives only big nuts, the small one's only small",
+      "There is no difference at all between the two plants",
+      "The big nut's plant tends to give somewhat bigger nuts, but the two overlap a lot, and soil and water matter too"
+     ],
+     "answer": 2,
+     "why": "The third. Around 1903 a Danish scientist, Wilhelm Johannsen, did this very experiment with beans, weighing thousands of them over several generations. He found that part of the difference in size is passed on from parent to offspring, and part is caused by where on the plant the bean grew and how well the plant was fed, and that part is not passed on. If you chose the first answer, you were right that size runs in families. It just does not run perfectly."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "toss",
+      "sides": [
+       "copy A",
+       "copy a"
+      ],
+      "odds": [
+       1,
+       1
+      ],
+      "pick": "A mother bean plant has two slightly different copies of one gene. Call them A and a. Each of her seeds gets just one of the two, by chance. Each press is one seed. Guess: out of 10 seeds, how many will get copy A?"
+     },
+     "do": "Press 'Toss once' ten times and count how many seeds got copy A. Press 'Start again' and make another ten. Do this four times. Then press 'Toss 100' a few times.",
+     "see": "Ten seeds might give 5 and 5, or 7 and 3, or even 9 and 1. A hundred seeds come out close to half and half. Now remember that a plant or a person has about twenty thousand genes, and a toss like this happens for each stretch of DNA, from the mother's side and from the father's side. The chance of two children of the same parents getting exactly the same mix is so small that it has never happened, except for identical twins, who begin as one fertilised egg."
+    },
+    {
+     "type": "know",
+     "title": "Where the differences come from",
+     "text": "Inside nearly every cell of a bean plant, a crow or a child are long threads of DNA. They hold the instructions for building and running the body, and a stretch that holds one instruction is called a gene. You have two full sets: one from your mother and one from your father.\n\nShuffling. When your mother's body made the egg cell you grew from, her own two sets were shuffled and half were dealt out. The same happened in your father. Your brother or sister was dealt a different half from each parent. That is why you are like them and not the same as them.\n\nNew changes. Each time DNA is copied, a few letters are copied wrongly, or a piece is doubled or dropped. These changes are called mutations. Every child is born with a few dozen that neither parent has. Most make no difference at all, a few cause harm, and now and then one turns out to be useful.\n\nSurroundings. Food, sunlight, illness, practice and chance shape a body as well. Two plants grown from cuttings of the same plant will grow differently in rich and poor soil. Differences made this way are real, but they are not written into the DNA handed to the next generation.\n\nSo no two alike, for three reasons at once. Here is what we know so far: for most features, such as height or the length of a groundnut, many genes each add a little and the surroundings add more, and untangling the shares is hard work that is far from finished.",
+     "unit": "sci.evolution.inheritance"
+    },
+    {
+     "type": "know",
+     "title": "A mutation is not good or bad by itself",
+     "text": "Whether a change in DNA helps or harms can depend on where its owner lives. The best-studied example matters to many families in India.\n\nOne small change in one gene alters the red stuff in blood that carries oxygen. A child who gets the changed gene from both parents has sickle cell disease, which is painful and serious and needs medical care. A child who gets one changed copy and one usual copy is usually healthy, and is also harder for the malaria parasite to harm.\n\nSo in places where malaria has been common for a very long time, people with one copy were more likely to live and have children, and the changed gene became common. It is found in many communities of central and southern India, among them Adivasi communities, and was first reported in India from the Nilgiri hills in 1952. Where there is no malaria, the same change brings only its cost. The gene did not change. The place did.",
+     "unit": "sci.genetics.mutations"
+    },
+    {
+     "type": "math",
+     "title": "Reading your thirty",
+     "text": "Thirty numbers are hard to hold in the head. A graph and three small sums turn them into something you can say in one sentence.",
+     "worked": [
+      {
+       "t": "Yazhini measured 30 groundnut shells. The shortest was 21 mm and the longest 38 mm. The range is",
+       "eq": "38 − 21 = 17 mm"
+      },
+      {
+       "t": "Her groups and tallies: 21 to 23 mm: 2. 24 to 26: 5. 27 to 29: 9. 30 to 32: 8. 33 to 35: 4. 36 to 38: 2.",
+       "eq": "2 + 5 + 9 + 8 + 4 + 2 = 30"
+      },
+      {
+       "t": "Her tallest bar is 27 to 29 mm. Few nuts are very short or very long, and most are in the middle. The graph is a hill."
+      },
+      {
+       "t": "Why a hill? Toss four coins and count the heads. There is only one way to get 0 heads and one way to get 4, but six ways to get 2.",
+       "eq": "1, 4, 6, 4, 1"
+      },
+      {
+       "t": "When many small causes each push a little up or a little down, most results land in the middle. A nut's length has many small causes: many genes, and the sun, water and soil that reached that one pod."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your shortest was {vShort} mm and your longest {vLong} mm. What is your range?",
+       "a": "Take the shortest from the longest.",
+       "hint": "Longest − shortest."
+      },
+      {
+       "q": "Is your graph a hill, with the tallest bar near the middle? If it has two humps, what might that mean?",
+       "a": "A hill is the usual shape. Two humps often mean two different kinds were mixed in the packet, or two different fields. Scientists look for humps like this for exactly that reason.",
+       "hint": "Look at where the tall bars are."
+      },
+      {
+       "q": "In Yazhini's count, what fraction of the nuts were in the two middle groups?",
+       "a": "9 + 8 = 17 out of 30, a bit more than half.",
+       "hint": "Add the two tallest bars."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 8V64H112"
+       ],
+       [
+        "fill",
+        "M20 56H32V64H20Z"
+       ],
+       [
+        "fill",
+        "M35 44H47V64H35Z"
+       ],
+       [
+        "fill",
+        "M50 28H62V64H50Z"
+       ],
+       [
+        "fill",
+        "M65 32H77V64H65Z"
+       ],
+       [
+        "fill",
+        "M80 48H92V64H80Z"
+       ],
+       [
+        "fill",
+        "M95 56H107V64H95Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        52,
+        "2"
+       ],
+       [
+        41,
+        40,
+        "5"
+       ],
+       [
+        56,
+        24,
+        "9"
+       ],
+       [
+        71,
+        28,
+        "8"
+       ],
+       [
+        86,
+        44,
+        "4"
+       ],
+       [
+        101,
+        52,
+        "2"
+       ],
+       [
+        60,
+        74,
+        "length, shortest to longest"
+       ]
+      ],
+      "caption": "A bar graph of thirty groundnut lengths in six groups from shortest to longest. The bars are 2, 5, 9, 8, 4 and 2 tall, making the shape of a hill with its top in the middle."
+     },
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "E. K. Janaki Ammal; and Gregor Mendel, Rosalind Franklin and Har Gobind Khorana",
+     "when": "Janaki Ammal lived 1897 to 1984; the thread of inheritance was traced between 1866 and 1968",
+     "where": "Thalassery in Kerala and Coimbatore; Brno; London; Punjab and the United States",
+     "text": "Janaki Ammal studied the threads inside plant cells that carry the DNA, called chromosomes, and counted them in thousands of kinds of plants. In the 1930s she worked at the Sugarcane Breeding Institute in Coimbatore. India then depended on sweeter kinds of cane brought from South-East Asia, which did not grow well in much of the country. By crossing sugarcane with wild grasses and other relatives, and choosing among the varied offspring, she helped to make canes that were sweet and also suited to Indian soil and weather. This is variation put to work: no cross, no differences; no differences, nothing to choose from. In 1945 she and C. D. Darlington published an atlas of the chromosome numbers of about ten thousand kinds of cultivated plants. Late in life she spoke out to save the rainforest of Silent Valley in Kerala.\n\nHow inheritance works was pieced together slowly. In 1866 Gregor Mendel, a monk in the town of Brno, published eight years of experiments with garden peas, showing that features are passed on as separate units, two for each feature, one from each parent. Almost nobody read the paper until 1900, sixteen years after his death. In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty showed that the units are made of DNA. In May 1952, in London, Rosalind Franklin and her student Raymond Gosling took an X-ray picture known as Photo 51, the clearest evidence yet that DNA is a twisted ladder. Har Gobind Khorana, born in 1922 in a village in Punjab where his first lessons were held under a tree, later worked out with others how the letters of DNA spell out the parts of a protein, and shared the Nobel Prize in 1968.",
+     "credit": "As a woman from a family that others looked down on for its caste, Janaki Ammal was passed over and made unwelcome by colleagues at Coimbatore, and the credit for the new canes usually goes to the men who ran the institute. Rosalind Franklin's picture and measurements were shown, without her knowledge, to James Watson and Francis Crick, who built the correct model of DNA in 1953. She died in 1958, aged 37, and the Nobel Prize went to three men in 1962."
+    },
+    {
+     "type": "open",
+     "q": "How much of how we turn out is written in our genes?",
+     "views": [
+      {
+       "who": "Loïc Yengo and a very large group of researchers (2022)",
+       "view": "They compared the DNA and heights of over five million people and found more than twelve thousand places in the DNA that each nudge height by a tiny amount. Together these explain much of why people of European ancestry differ in height."
+      },
+      {
+       "who": "Researchers who point to who was measured",
+       "view": "Most of those five million were of European ancestry. The same list explains much less of the differences among Indians or Africans. Until many more people from the rest of the world are studied, the picture is lopsided."
+      },
+      {
+       "who": "Eric Turkheimer and others",
+       "view": "For how tall we grow, and still more for how we think and behave, genes and surroundings work through each other from the first day. Asking what share is due to each may be the wrong question, like asking how much of a rectangle's area is due to its length."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or copy your tally and draw your bar graph. Under it write your shortest, longest, range and most common group. Then draw your own hand, life size, with the span measured, and next to it the hand span of the oldest and youngest person at home. In what ways are the three hands the same? In what ways different?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "select",
+   "n": 7,
+   "title": "The hunt: natural selection in your own hands",
+   "question": "How do living beings come to fit their homes so well, when nobody designed them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A green grasshopper sits on a green blade and you nearly step on her. A brown gecko is flat against a brown wall. A stick insect looks like a twig, down to the knots. In an Indian garden, some female common mormon butterflies wear the red and white marks of a quite different butterfly, the common rose, whom birds leave alone because of a bad taste. How does such a fit come about? Remember two things you found in the last sitting: no two are alike, and some differences are passed on. Today you add a hungry bird, and watch what happens over four generations.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M4 10H116V70H4Z"
+       ],
+       [
+        "thin",
+        "M4 22H116M4 34H116M4 46H116M4 58H116"
+       ],
+       [
+        "fill",
+        "M17.8 18a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M49.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M85.8 28a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M97.8 60a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M31.8 52a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M67.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M57.8 62a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "paper",
+        "M11.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "paper",
+        "M41.8 26a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "paper",
+        "M77.8 50a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "paper",
+        "M103.8 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "which ones do you see first?"
+       ]
+      ],
+      "caption": "A striped cloth with small dots of three colours scattered on it. Some dots stand out sharply against the cloth and others are hard to see."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Be the hungry bird",
+     "need": "A patterned bedsheet, a printed sari or dupatta, or a patch of lawn. Four kinds of small dry things in four colours, 20 of each: whole green moong, black urad, red masoor and yellow chana dal work well, or bits of paper in four colours. A cup. A helper with a watch or phone timer. Paper and pencil.",
+     "steps": [
+      {
+       "t": "Spread the cloth flat. This is the place where your 'insects' live. Count out 20 of each colour: 80 insects in all. Look away while your helper scatters them all over the cloth."
+      },
+      {
+       "t": "You are a bird, and you must eat. When your helper says go, pick up insects one at a time, using only a thumb and one finger, and drop each into the cup. Take whichever you see first. Your helper stops you when exactly 40 have been eaten. Be quick: a slow bird starves."
+      },
+      {
+       "t": "The 40 left on the cloth survived. Collect them, sort them by colour, and write down how many of each colour lived."
+      },
+      {
+       "t": "Each survivor now has one young of the same colour. So add one more of that colour for every survivor. You are back to 80, but no longer 20 of each. This is generation 2. Write the four numbers down."
+      },
+      {
+       "t": "Scatter and hunt again in the same way, two more times, to reach generation 4. Write the four numbers down each time."
+      },
+      {
+       "t": "Last, change the world. Move everything to a quite different background (a plain floor, a newspaper, grass) and start again with 20 of each. Does the same colour win?"
+      }
+     ],
+     "record": [
+      {
+       "k": "winner",
+       "label": "Colour with the most at generation 4",
+       "unit": ""
+      },
+      {
+       "k": "winCount",
+       "label": "How many of that colour at generation 4",
+       "unit": ""
+      },
+      {
+       "k": "loser",
+       "label": "Colour with the fewest at generation 4",
+       "unit": ""
+      },
+      {
+       "k": "loseCount",
+       "label": "How many of that colour at generation 4",
+       "unit": ""
+      },
+      {
+       "k": "winner2",
+       "label": "Colour that won on the second background",
+       "unit": ""
+      }
+     ],
+     "safety": "Keep small seeds away from babies and toddlers, who may put them in the mouth or nose. Rinse the dal afterwards and cook it as usual."
+    },
+    {
+     "type": "predict",
+     "q": "During your game, did any single dal change colour?",
+     "options": [
+      "Yes, the survivors slowly turned the colour of the cloth",
+      "No. Not one changed. The mix changed",
+      "Only the young ones changed"
+     ],
+     "answer": 1,
+     "why": "Not one changed. A green moong stayed green from start to finish. What changed was the population: the share of each colour in the whole crowd. This is the idea people most often get wrong about evolution, so if you chose the first answer you are in very large company. A single living being does not evolve. Populations do, across generations, because some kinds leave more young than others."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Generations",
+      "steps": [
+       0,
+       40,
+       0
+      ],
+      "start": 100,
+      "factor": 1.1,
+      "step": "generations",
+      "unit": "of the kind with a small advantage (the other kind stays at 100)"
+     },
+     "do": "Imagine two kinds of beetle, 100 of each. One kind is very slightly better hidden, so that in each generation they leave 11 young for every 10 the other kind leaves. Slide the generations forward.",
+     "see": "For the first few generations you can hardly see a difference: 110, 121, 133. After 7 generations the better-hidden kind has doubled. After 25 there are more than ten times as many, and after 40 more than forty times. A real place has room for only so many beetles, so in the end the better-hidden kind crowds the other out. An advantage far too small to notice in one lifetime is enough.",
+     "wish": "A small field of about 40 dots in two colours on a coloured background. A 'bird' button removes half the dots, taking the easier-to-see colour more often (a slider sets how much more often). A 'Next generation' button doubles the survivors. A bar underneath shows the share of each colour, generation by generation. A second slider changes the background colour, so the child can reverse which colour wins."
+    },
+    {
+     "type": "know",
+     "title": "Four ingredients and no designer",
+     "text": "What you played is called natural selection. It needs four things, and every one of them is an ordinary fact you can check.\n\nOne: more are born than can live. A frog lays thousands of eggs. A neem tree drops thousands of seeds. If all of them lived, the world would be knee-deep in frogs in a few years. Most die young.\n\nTwo: they vary. No two alike. Three: some of the differences are passed on from parents to young.\n\nFour: in a particular place, some differences make it a little more likely that their owner lives and has young. On your cloth, colour did. Those owners leave more young, the young inherit the difference, and so the next generation holds more of that kind. Repeat for thousands of generations and a population comes to fit its home astonishingly well. Nobody chose. Nobody planned. The hungry bird was not trying to make green insects.\n\nThree cautions. It is not 'survival of the strongest': on your cloth the winner was the best hidden, and in other lives the winner is the best at sharing, at caring for young or at needing little. It has no goal: when you changed the background, a different colour won, and neither winner was 'higher' than the other. And living beings do not get the changes they need because they need them. The differences come first, by chance, in the DNA. Selection, which is not chance at all, then sorts them.",
+     "unit": "sci.evolution.natural-selection"
+    },
+    {
+     "type": "know",
+     "title": "Seen happening",
+     "text": "Natural selection is not only something worked out from fossils. People have watched and measured it.\n\nOn a tiny island in the Galápagos, a drought in 1977 killed most of the plants that make small soft seeds. Of the seed-eating finches there, more than eight in ten died. The ones with slightly deeper beaks could crack the big hard seeds that were left, and more of them lived. Their young, hatched the next year, had beaks about half a millimetre deeper on average than the generation before the drought. A few years later, very heavy rains brought small seeds back, and the average beak shifted the other way.\n\nIn India, spraying of the insect-killer DDT against malaria mosquitoes began on a large scale in the 1950s. Within about ten years, mosquitoes who were not killed by it were being found. The spray did not teach any mosquito to resist. A few already differed in a way that let them live, and they were the ones who left young. The same thing happens with bacteria and the medicines we call antibiotics, which is why a doctor tells you to take them only when truly needed.\n\nAnd humans can be the hungry bird. In Gorongosa in Mozambique, during fifteen years of war, elephants were shot for their ivory. Before the war about one female elephant in five had no tusks. Among those who lived through it, about one in two had none, and many of their daughters were born without tusks too.",
+     "unit": "sci.evolution.population-change"
+    },
+    {
+     "type": "math",
+     "title": "Counting a change",
+     "text": "To see evolution in your own numbers, turn each count into a share of the whole.",
+     "worked": [
+      {
+       "t": "Kavya played on a green printed sheet. At the start each colour was 20 out of 80.",
+       "eq": "20 ÷ 80 = one quarter"
+      },
+      {
+       "t": "After the first hunt, 16 green moong, 12 black urad, 8 yellow chana and 4 red masoor were left. Each has one young.",
+       "eq": "32 + 24 + 16 + 8 = 80"
+      },
+      {
+       "t": "At generation 4 she had 47 green, 22 black, 9 yellow and 2 red.",
+       "eq": "47 + 22 + 9 + 2 = 80"
+      },
+      {
+       "t": "Green went from a quarter to more than half.",
+       "eq": "47 out of 80 is more than 40 out of 80"
+      },
+      {
+       "t": "Red went from 20 to 2. One more unlucky hunt and red would be gone from this cloth for good: extinct here."
+      },
+      {
+       "t": "A small edge, multiplied. 11 young for every 10 means multiplying by 1.1 each generation.",
+       "eq": "1.1 × 1.1 × 1.1 × 1.1 × 1.1 × 1.1 × 1.1 = about 1.95, nearly double in 7 generations"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your winning colour had {winCount} out of 80 at generation 4. Is that more than half? More than three quarters?",
+       "a": "Half of 80 is 40 and three quarters is 60. Compare your number with those.",
+       "hint": "Half of 80, then half again and add."
+      },
+      {
+       "q": "Your losing colour had {loseCount} left. If the same share is eaten in each hunt, about how many more generations before there are none?",
+       "a": "If the colour roughly halves each generation, count the halvings until you are below 1. From 4: 2, 1, then gone, so about three more.",
+       "hint": "Remember the halving game."
+      },
+      {
+       "q": "On the second background, {winner2} won. What does that tell you about the word 'best'?",
+       "a": "There is no best colour. There is only a best colour for a place. Change the place and the winner changes.",
+       "hint": "Compare your two winners."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Rosemary Grant and Peter Grant",
+     "when": "both born 1936; on the island from 1973",
+     "where": "Daphne Major, a small island in the Galápagos, Ecuador",
+     "text": "Rosemary and Peter Grant went to a bare volcanic island smaller than many villages, with no fresh water, and came back for part of every year for forty years. They and their students caught, measured and ringed nearly every finch on the island, generation after generation, and knew the birds one by one. Because they knew who lived, who died, who paired with whom and how deep each beak was, they could show selection happening in a single season, and then show it swinging the other way. They also showed, from the birds' family records and later from DNA, how a newcomer finch from another island founded a line of finches who kept to themselves: the possible beginning of a new kind.",
+     "credit": "The famous drought measurements of 1977 were made on the island by two students, Peter Boag and Laurene Ratcliffe. The Grants' daughters, Nicola and Thalia, grew up helping with the work. In some accounts Rosemary Grant is left out or named as a helper, though the study was an equally shared life's work."
+    },
+    {
+     "type": "open",
+     "q": "Is natural selection the main driver of change, or is much of it chance?",
+     "views": [
+      {
+       "who": "Tomoko Ohta and Motoo Kimura (1968 and 1973)",
+       "view": "Most changes in DNA neither help nor harm, or do so only very slightly. They become common or vanish by luck, as your red masoor might have. On this view, much of the difference between kinds of living beings, counted letter by letter in the DNA, is chance and not selection."
+      },
+      {
+       "who": "Andrew Kern and Matthew Hahn (2018)",
+       "view": "Now that whole genomes can be read, selection turns out to leave its mark across far more of the DNA than that view allowed."
+      },
+      {
+       "who": "Kevin Laland and colleagues (2014)",
+       "view": "The standard account leaves out too much: the way bodies develop makes some changes likely and others impossible, and living beings change their own surroundings, as earthworms change soil and beavers build ponds. The account needs widening."
+      },
+      {
+       "who": "Hopi Hoekstra, Gregory Wray and colleagues (2014)",
+       "view": "Those things matter, and they are already being studied inside the standard account. It needs no overhaul."
+      },
+      {
+       "who": "What none of them doubts",
+       "view": "That living beings have changed over time and share ancestors, and that natural selection is real and is what makes bodies fit the lives they lead. The argument is about shares."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table with four rows (your four colours) and four columns (generations 1 to 4) and fill in your counts. Draw four lines on one graph, one for each colour, across the generations. Then write the four ingredients of natural selection in your own words, and say where each one was in your game.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "whale",
+   "n": 8,
+   "title": "The whale who walked, and the museum in your body",
+   "question": "Did the ancestors of whales really walk on the shores of India, and does my own body remember an older shape?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take hold of your upper arm. There is one long bone inside. Below the elbow there are two: you can feel them twist over each other when you turn your palm up and down. Then a cluster of small bones in the wrist, and then five fingers. One, two, many, five. Now here is the strange thing. Open the flipper of a whale and you find one bone, two bones, a cluster of small bones, and five lines of finger bones. The same is true inside the wing of a bat and of a crow, and the front leg of a frog. Why would a flipper have fingers?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 8H28V30H20Z"
+       ],
+       [
+        "paper",
+        "M18 32H22.5V54H18Z"
+       ],
+       [
+        "paper",
+        "M25.5 32H30V54H25.5Z"
+       ],
+       [
+        "dark",
+        "M18.4 58a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M22.4 58a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M26.4 58a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "cut",
+        "M17 62L13 74M20.5 62L19 76M24 62L24 77M27.5 62L29 76M31 62L35 73"
+       ],
+       [
+        "paper",
+        "M82 8H98V20H82Z"
+       ],
+       [
+        "paper",
+        "M80 22H88.5V32H80Z"
+       ],
+       [
+        "paper",
+        "M91.5 22H100V32H91.5Z"
+       ],
+       [
+        "dark",
+        "M82.4 36a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M88.4 36a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M94.4 36a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "cut",
+        "M80 40L72 66M85 40L81 72M90 40L90 74M95 40L98 70M100 40L106 60"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        4,
+        "your arm"
+       ],
+       [
+        90,
+        4,
+        "whale flipper"
+       ],
+       [
+        52,
+        20,
+        "1 bone"
+       ],
+       [
+        52,
+        34,
+        "2 bones"
+       ],
+       [
+        52,
+        48,
+        "many small"
+       ],
+       [
+        52,
+        68,
+        "5 fingers"
+       ]
+      ],
+      "caption": "Two sets of bones side by side. On the left a human arm: one long upper bone, two forearm bones, a group of small wrist bones and five fingers. On the right a whale's flipper: one short thick bone, two short bones, a group of small bones and five long lines of finger bones spreading out."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Four tests on the body you live in",
+     "need": "Yourself, a mirror, a mat or bed, and as many family members as will join in.",
+     "steps": [
+      {
+       "t": "One, two, many, five. Feel along your arm from shoulder to fingertips and count the bones at each stage. Then do the same down your leg: one thigh bone, two shin bones, a cluster in the ankle, five toes. The same plan again."
+      },
+      {
+       "t": "The wrist cord. Rest your hand palm up. Touch the tip of your thumb to the tip of your little finger and bend your wrist a little towards you. In most people a thin cord, a tendon, stands up in the middle of the wrist. Some people have none in one wrist or in both. The muscle it belongs to helps animals who climb or walk on their front limbs. In us it makes almost no difference to grip. Test everyone at home, both wrists."
+      },
+      {
+       "t": "Goosebumps. Next time you are cold, or a song gives you a shiver, look at your forearm. Each tiny bump is a small muscle pulling one hair upright. On a furry animal this fluffs the coat to hold warm air and makes them look bigger to an enemy. On us there is very little coat left to fluff."
+      },
+      {
+       "t": "Swim two ways. Lie face down on the mat. First wriggle your body from side to side, as a fish or a lizard does. Then try to move along by arching your back up and down, as a dog does when running flat out. Which way does a dolphin's or a whale's tail beat? Look for a video with a grown-up if you are not sure."
+      }
+     ],
+     "record": [
+      {
+       "k": "tested",
+       "label": "People I tested",
+       "unit": ""
+      },
+      {
+       "k": "noCord",
+       "label": "People with no cord in at least one wrist",
+       "unit": ""
+      },
+      {
+       "k": "whaleWay",
+       "label": "A whale's tail beats (side to side, or up and down)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do the swimming on a mat or bed, never in water for this test."
+    },
+    {
+     "type": "predict",
+     "q": "Who is the closest living relative of whales and dolphins?",
+     "options": [
+      "Sharks",
+      "Seals and sea lions",
+      "Hippopotamuses"
+     ],
+     "answer": 2,
+     "why": "Hippos. Sharks are fish and breathe with gills. Whales breathe air, are warm-blooded and feed their babies milk, so they are mammals, and a shark is no closer to a whale than to you. Seals are a sensible guess, but they are cousins of bears and dogs who went into the sea much later and by themselves. DNA shows that whales belong with the hoofed animals who have an even number of toes (deer, cattle, goats, pigs, camels) and that among those the hippos are closest. The fossils found in Pakistan and India say the same."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Million years ago",
+      "min": 0,
+      "max": 50,
+      "start": 50,
+      "unit": "million years ago",
+      "items": [
+       [
+        "paper",
+        "M10 44L26 32L44 26L66 27L86 33L100 38L114 34L100 42L70 52L44 54L24 50Z",
+        "M22 40L32 32L44 30L64 29L82 31L88 36L110 34L88 40L66 46L44 46L32 44Z"
+       ],
+       [
+        "cut",
+        "M40 52L50 62",
+        "M46 46L44 66"
+       ],
+       [
+        "cut",
+        "M40 52L50 62",
+        "M52 46L52 66"
+       ],
+       [
+        "cut",
+        "M84 47L86 50",
+        "M80 44L84 66"
+       ],
+       [
+        "cut",
+        "M84 47L86 50",
+        "M74 45L76 66"
+       ],
+       [
+        "dark",
+        "M29 28L32 28L32 31L29 31Z",
+        "M22 38L25 38L25 41L22 41Z"
+       ],
+       [
+        "dark",
+        "M23 41L25 41L25 43L23 43Z",
+        "M30 35L32 35L32 37L30 37Z"
+       ]
+      ],
+      "text": [],
+      "caption": "A simple side view of an animal's body that changes as the slider moves. At 50 million years ago the animal has four legs, a thin tail and a nostril at the tip of the snout. Towards today the body grows long and smooth, the front legs become flippers, the hind legs shrink to almost nothing, the tail thickens, and the nostril moves to the top of the head.",
+      "show": [
+       [
+        [
+         49,
+         50
+        ],
+        "Pakicetus, found in Pakistan. About the size of a wolf, with four running legs and a long tail. From outside you would never guess. But the ear bone has a thick, heavy wall: the mark of a whale."
+       ],
+       [
+        [
+         47,
+         48
+        ],
+        "Indohyus, found in Kashmir: the size of a large cat, hoofed, a plant-eater with heavy bones for wading, and a cousin of the first whales. And Ambulocetus, from Pakistan: about three metres long, with huge hind feet, who could walk on land and swim."
+       ],
+       [
+        [
+         43,
+         46
+        ],
+        "The whales of Kutch. Bones from the lignite mines and dry stream beds of Gujarat show long-snouted swimmers with strong tails and short legs, at home along the coast."
+       ],
+       [
+        [
+         35,
+         42
+        ],
+        "Basilosaurus and Dorudon: whales who never came ashore. They still had hind legs, with knees and toes, about as long as your arm, on bodies of five to eighteen metres."
+       ],
+       [
+        [
+         1,
+         34
+        ],
+        "Whales split into two great branches: those with teeth, who find their food with sound, and those who strain the sea through plates of baleen."
+       ],
+       [
+        [
+         0,
+         0
+        ],
+        "Today. A blue whale can be 30 metres long. Deep inside, near the tail, lie two small bones not joined to the backbone: all that is left of the hips. A whale still unborn grows small buds of hind legs for a short while, and then the buds shrink away."
+       ]
+      ]
+     },
+     "do": "Slide slowly from 50 million years ago to today. Watch the nostril and the hind legs.",
+     "see": "The nostril moves from the tip of the snout to the top of the head, where a swimmer can breathe without lifting the face. The hind legs shrink but never quite vanish. This is a simple picture. The real story was not one animal changing shape. It was many kinds, living side by side, most of whom left no descendants.",
+     "wish": "The same idea drawn properly: a row of five side-view skeletons with soft body outlines (Pakicetus, Indohyus, Ambulocetus, Kutchicetus, Dorudon and a modern dolphin) that the slider fades between, with the ear bone, the nostril and the hip and hind-leg bones picked out in colour in every one."
+    },
+    {
+     "type": "know",
+     "title": "The walking whales of the subcontinent",
+     "text": "About 50 million years ago India was closing on Asia. Between them lay the last of the Tethys sea: warm, shallow and full of food. Along its shores lived small hoofed animals, and some of their descendants went further and further into the water. Nearly the whole of this story has been dug from the rocks of Pakistan and India.\n\nHow can anyone tell that a four-legged animal the size of a wolf was a whale? By small, odd features that only whales have. One is in the ear: the bone around the middle ear has one wall that is very thick and dense. Pakicetus had it. So did little Indohyus from Kashmir, which showed that Indohyus's family were the nearest cousins of whales. Another is in the ankle: early whales with legs had an ankle bone shaped like a double pulley, the shape found in deer, goats, pigs and hippos and in no other animals. That bone tied whales to the hoofed mammals, just as their DNA does.\n\nThe chemistry of the teeth tells where an animal drank. The oxygen in river water and in sea water differs slightly, and teeth keep a record. The earliest whales still drank fresh water. Later ones had moved fully into the sea.\n\nRemember your two ways of swimming. A fish, with a backbone that bends from side to side, beats the tail left and right. A running mammal's backbone bends up and down. Whales kept the mammal's way: the tail beats up and down. In a sense a whale gallops through the sea.\n\nHere is what we know so far: Indohyus was not the grandparent of whales but a cousin who lived at about the same time, and each new fossil shifts the branches a little.",
+     "unit": "sci.animals.vertebrate-groups"
+    },
+    {
+     "type": "know",
+     "title": "Old parts in a new body",
+     "text": "The one-two-many-five plan is far older than whales. It goes back to fishes with fleshy, bony fins who lived in shallow water some 375 million years ago. A fossil of one such animal, with a flat head, a neck and fins that had a shoulder, an elbow and a wrist inside, was found in the Canadian Arctic in 2004. Elders of the Inuit people of Nunavut were asked to name the animal, and chose Tiktaalik, their word for a large river fish. Every animal with four limbs, including you, has inherited that fin and changed it for a new job. A new body is always a reworked old one.\n\nThat is why bodies carry leftovers. Your tailbone is three to five small bones joined together at the bottom of your spine: for a few weeks before you were born you had a small tail, which shrank back. Your goosebumps fluff fur you no longer have. Many people have muscles to move their ears and cannot use them. Your wrist cord, or the lack of one, is a leftover in the middle of being lost.\n\nA caution. A leftover is not always useless. The tailbone anchors muscles you use every day. The appendix, long called useless, may be a safe shelter for helpful gut microbes, as William Parker and colleagues proposed in 2007. An old part can pick up a new job.",
+     "unit": "sci.body.skeleton"
+    },
+    {
+     "type": "math",
+     "title": "A family survey, and a million generations",
+     "text": "Counts turn into fractions, and a very long time turns into a number of lifetimes.",
+     "worked": [
+      {
+       "t": "Fathima tested 7 people at home. Two of them had no wrist cord in at least one wrist.",
+       "eq": "2 out of 7, or 2/7"
+      },
+      {
+       "t": "Studies in different parts of the world have found very different shares, from a few people in a hundred to more than twenty in a hundred. It varies from one population to another, as you would expect of a feature that makes little difference to survival."
+      },
+      {
+       "t": "From walking Pakicetus to whales who never came ashore took about 10 million years.",
+       "eq": "50 − 40 = 10 million years"
+      },
+      {
+       "t": "Suppose, as a rough guess, a new generation every 10 years.",
+       "eq": "10,000,000 ÷ 10 = 1,000,000 generations"
+      },
+      {
+       "t": "Pretend the nostril moved 50 cm in all, from snout tip to the top of the head. That is 500 mm.",
+       "eq": "500 mm ÷ 1,000,000 = 0.0005 mm in each generation"
+      },
+      {
+       "t": "So a mother and her daughter would have differed by far less than the width of a hair. No whale ever noticed anything changing."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You tested {tested} people and {noCord} had no cord in at least one wrist. What fraction is that?",
+       "a": "Write the second number over the first. If you tested 6 and found 1, the fraction is 1/6.",
+       "hint": "Part over whole."
+      },
+      {
+       "q": "If hind legs 60 cm long shrank away over 1,000,000 generations, how much shorter was each generation's leg, on average?",
+       "a": "600 mm ÷ 1,000,000 = 0.0006 mm.",
+       "hint": "Change cm to mm first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Friedlinde Obergfell, A. Ranga Rao, Sunil Bajpai, Lisa Noelle Cooper and Hans Thewissen",
+     "when": "rocks collected from about 1971; the study was published in 2007",
+     "where": "Kalakot in Rajouri district, Jammu and Kashmir; Dehradun; Roorkee; Ohio",
+     "text": "In the hills of Kalakot an Indian geologist, A. Ranga Rao, found a few teeth and bits of jaw of a small unknown animal. He named them Indohyus in 1971 and, over the years, collected many more blocks of rock from the same bed, most of which he never had the chance to open. After his death his wife, Friedlinde Obergfell, herself a scientist who had written papers with him, kept the whole collection safe. Decades later she let Hans Thewissen and his team study it. As Thewissen tells the story, a skull was being cleaned in the laboratory when the ear region broke open, and there inside was the thick, heavy wall of bone that until that moment had been seen only in whales. The team, which included Lisa Noelle Cooper and two Indian scientists, Sunil Bajpai of IIT Roorkee and B. N. Tiwari of the Wadia Institute in Dehradun, also found that the leg bones were thick and heavy, like those of animals who wade. Sunil Bajpai has gone on to name several of the early whales of Kutch.",
+     "credit": "Ranga Rao did not live to learn what his little animal meant. Without Friedlinde Obergfell's years of keeping the rocks, there would have been nothing to study. The walking whale Ambulocetus was found in Pakistan in the early 1990s by a team that included S. Taseer Hussain and Muhammad Arif, who are named far less often than Thewissen."
+    },
+    {
+     "type": "open",
+     "q": "Why did the ancestors of whales go into the water?",
+     "views": [
+      {
+       "who": "Hans Thewissen and colleagues",
+       "view": "To hide. Indohyus ate plants on land and waded into streams when danger came, as the small mouse-deer of African and Asian forests do today. Feeding in the water came later."
+      },
+      {
+       "who": "Other researchers, among them Philip Gingerich",
+       "view": "For food. The warm, shallow Tethys was rich in fish, and the early whales' teeth are those of fish-catchers."
+      },
+      {
+       "who": "Jean-Renaud Boisserie and colleagues",
+       "view": "A piece is still missing. Hippos are the nearest living relatives of whales, yet the oldest hippo fossils are tens of millions of years younger than the first whales. Which fossil animals link the two, and what their common ancestor looked like, is still argued over."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your arm bones and a whale's flipper bones side by side and colour the matching bones in matching colours: one colour for the single bone, one for the pair, one for the small cluster, one for the fingers. Write your family's wrist-cord result as a fraction. Then write: 'A whale swims by bending the backbone … because …'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "n": 9,
+   "title": "The day, and the years, the dinosaurs' world ended",
+   "question": "What killed the great dinosaurs: a rock from space, the volcanoes of India, or both?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "If you travel through Maharashtra, from Mumbai up into the Western Ghats, look at the hills. They rise in flat steps, like a giant's staircase. Each step is one flow of lava that poured out, spread and cooled before the next one came. The caves of Ajanta and Ellora are carved into this rock. The black soil that grows cotton is this rock, crumbled. Geologists call it the Deccan Traps, from an old Swedish word for stairs. It was made at almost exactly the time the great dinosaurs vanished, and whether that is cause or chance is one of the liveliest arguments in science.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M4 70H116V60H100V48H82V36H62V24H40V36H26V48H14V60H4Z"
+       ],
+       [
+        "thin",
+        "M14 60H100M26 48H82M40 36H62"
+       ]
+      ],
+      "text": [
+       [
+        51,
+        20,
+        "youngest flow"
+       ],
+       [
+        60,
+        67,
+        "oldest flow"
+       ],
+       [
+        60,
+        10,
+        "each step is one lava flow"
+       ]
+      ],
+      "caption": "A hill shaped like a flight of steps on both sides, built from flat layers. The lowest layer is labelled the oldest flow and the top layer the youngest flow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make craters in a thali",
+     "need": "A deep thali or tray, enough atta or rice flour to fill it about 3 cm deep, a spoon of turmeric, cocoa or kumkum, a sieve or tea strainer, a marble and a larger ball or round stone, a ruler, newspaper to put underneath.",
+     "steps": [
+      {
+       "t": "Put the tray on newspaper on the floor. Fill it with flour, level the top gently without pressing down, and sieve a thin even layer of coloured powder over the whole surface."
+      },
+      {
+       "t": "Hold the marble 30 cm above the tray and let go. Do not throw. Look closely before you touch anything: the hollow, the raised rim, and the streaks of white flour flung out over the coloured surface.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M6 50H114V70H6Z"
+         ],
+         [
+          "paper",
+          "M40 50C46 64 74 64 80 50Z"
+         ],
+         [
+          "dark",
+          "M57 54a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+         ],
+         [
+          "cut",
+          "M40 50L36 46M80 50L84 46"
+         ],
+         [
+          "thin",
+          "M34 48L14 44M36 46L22 36M86 48L106 44M84 46L98 36"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "hollow"
+         ],
+         [
+          30,
+          32,
+          "rim"
+         ],
+         [
+          92,
+          30,
+          "flung-out flour"
+         ]
+        ],
+        "caption": "A cut through a tray of flour after a marble has landed. The marble sits at the bottom of a bowl-shaped hollow much wider than the marble. The edge of the hollow is raised into a rim, and streaks of flour have been flung outward on both sides."
+       }
+      },
+      {
+       "t": "Measure across the crater from rim to rim and write the number down. Measure across the marble too."
+      },
+      {
+       "t": "Smooth a fresh patch, or use another part of the tray. Drop the same marble from 1 metre. Measure the crater."
+      },
+      {
+       "t": "Drop the larger ball from 1 metre and measure again. Which mattered more: a bigger rock or a faster one?"
+      }
+     ],
+     "record": [
+      {
+       "k": "marble",
+       "label": "Width of the marble",
+       "unit": "mm"
+      },
+      {
+       "k": "craterLow",
+       "label": "Crater width, marble from 30 cm",
+       "unit": "mm"
+      },
+      {
+       "k": "craterHigh",
+       "label": "Crater width, marble from 1 m",
+       "unit": "mm"
+      },
+      {
+       "k": "craterBig",
+       "label": "Crater width, large ball from 1 m",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Work on the floor so nothing falls far. Keep marbles away from very young children. Do not breathe in the powder: sieve it gently."
+    },
+    {
+     "type": "predict",
+     "q": "The crater at Chicxulub in Mexico, made 66 million years ago, is about 180 km across. About how wide was the rock from space that made it?",
+     "options": [
+      "About 180 km, the same as the crater",
+      "About 10 km",
+      "About 100 metres"
+     ],
+     "answer": 1,
+     "why": "About 10 km, give or take a few: roughly the height of Mount Everest and then a bit more. You saw in your tray that a crater is much wider than the thing that makes it, and that a faster fall makes a wider crater. That rock arrived at something like 20 kilometres every second. If you chose 180 km, you were assuming a hole is the size of what made it, which is true of a footprint and not of a crash."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Million years ago",
+      "min": 0,
+      "max": 500,
+      "start": 500,
+      "unit": "million years ago",
+      "show": [
+       {
+        "at": [
+         451,
+         500
+        ],
+        "say": "Nearly all animals live in the sea: trilobites, shelled squid-like hunters, the first fishes. The land is almost bare."
+       },
+       {
+        "at": [
+         440,
+         450
+        ],
+        "say": "First great dying, about 445 million years ago. A sharp ice age locks water up as ice and the shallow seas drain away. Perhaps 8 in every 10 kinds of sea animal are lost."
+       },
+       {
+        "at": [
+         381,
+         439
+        ],
+        "say": "Life recovers and spreads. Fishes with jaws. The first plants and small animals move onto land."
+       },
+       {
+        "at": [
+         359,
+         380
+        ],
+        "say": "Second great dying, in several waves between about 372 and 359 million years ago. Reef builders are hit hardest. The causes are still argued over: seas that ran short of oxygen are one."
+       },
+       {
+        "at": [
+         255,
+         358
+        ],
+        "say": "Great swampy forests, giant dragonflies, the first reptiles. The lands join into one. Glossopteris forests cover what will be India."
+       },
+       {
+        "at": [
+         250,
+         254
+        ],
+        "say": "Third and worst, about 252 million years ago: the Great Dying. Enormous eruptions in Siberia pour out lava and gas for thousands of years. Perhaps 8 or 9 in every 10 kinds of sea animal are lost, and the last trilobites with them. A ravine at Guryul near Srinagar in Kashmir keeps the layers from just before and just after."
+       },
+       {
+        "at": [
+         204,
+         249
+        ],
+        "say": "Slow recovery. The first dinosaurs and the first mammals appear."
+       },
+       {
+        "at": [
+         199,
+         203
+        ],
+        "say": "Fourth, about 201 million years ago, as the great land tears apart and lava floods out where the Atlantic will open. Many large reptiles die out. The dinosaurs come through, and spread."
+       },
+       {
+        "at": [
+         69,
+         198
+        ],
+        "say": "The long age of dinosaurs. Barapasaurus in Telangana, sea reptiles over Kutch, the first birds, the first flowers."
+       },
+       {
+        "at": [
+         64,
+         68
+        ],
+        "say": "Fifth, 66 million years ago. A rock from space strikes Mexico while the Deccan volcanoes are erupting. Every dinosaur except the birds is lost, along with the ammonites and the great sea reptiles. About three in four kinds of animal and plant disappear."
+       },
+       {
+        "at": [
+         1,
+         63
+        ],
+        "say": "Mammals and birds spread into the empty places. Whales, bats, elephants, apes."
+       },
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Today. Session 12 asks whether a sixth has begun."
+       }
+      ]
+     },
+     "do": "Slide from 500 million years ago to today and stop at each of the five great dyings. For each one, read what the cause seems to have been.",
+     "see": "Three of the five are tied to huge outpourings of lava, and one, perhaps, to a rock from space. After every one of them life recovered, but slowly, over millions of years, and never with the same cast. Without the fifth, there would be no elephants, no whales and no you."
+    },
+    {
+     "type": "know",
+     "title": "Two suspects",
+     "text": "The rock from space. In 1980 four scientists in California, the chemists Helen Michel and Frank Asaro and the father and son Luis and Walter Alvarez, reported a thin layer of clay in Italy, laid down exactly when the dinosaurs vanish, that held far more of a rare metal called iridium than normal. Iridium is scarce in the Earth's crust and richer in rocks from space. The same layer has since been found all over the world, including at Anjar in Kutch and beside the Um Sohryngkew river in Meghalaya, where it was studied by Narendra Bhandari's team from Ahmedabad. The crater itself was found buried under the coast of Mexico. The crash would have started fires, sent great waves across the seas, and thrown up enough dust and soot to darken the sky for months or years. Plants and the tiny floating plants of the sea stopped growing, and everyone who ate them, or ate those who ate them, starved.\n\nThe volcanoes. The Deccan lavas today cover about five lakh square kilometres of western and central India, and are more than two kilometres thick in the Western Ghats. Before wearing away they covered perhaps three times as much. They erupted over several hundred thousand years, starting before the crash and going on after. Eruptions on that scale release two gases in vast amounts: one warms the whole planet over thousands of years, and the other makes acid rain and short, sharp cold spells.\n\nWho came through? Mostly the small: those who could shelter in burrows or water, and eat seeds, insects or rotting matter. Mammals no bigger than a mongoose. Frogs, turtles and crocodiles in rivers and lakes. And one branch of small feathered dinosaurs, whom we call birds. The link was first proposed in the 1860s, after a fossil with a reptile's teeth and tail and a bird's feathers was found in Germany in 1861. It was settled from 1996 onward, when farmers and scientists in Liaoning in China, among them Ji Qiang and Xu Xing, found small dinosaurs preserved with their feathers on, some of whom clearly could not fly. Feathers came first, for warmth or for show, and flight later. The crow on your window bars is a living dinosaur.",
+     "unit": "sci.planet-earth.volcanoes-and-earthquakes"
+    },
+    {
+     "type": "math",
+     "title": "Crater sums and lava sums",
+     "text": "Compare your craters by dividing, and get a feel for the Deccan by multiplying.",
+     "worked": [
+      {
+       "t": "Ammu's marble was 16 mm across. From 30 cm the crater was 40 mm wide.",
+       "eq": "40 ÷ 16 = 2.5 times as wide as the marble"
+      },
+      {
+       "t": "From 1 m the same marble made a crater 56 mm wide.",
+       "eq": "56 ÷ 16 = 3.5 times as wide"
+      },
+      {
+       "t": "The crater in Mexico is about 180 km wide and the rock was about 10 km.",
+       "eq": "180 ÷ 10 = 18 times as wide"
+      },
+      {
+       "t": "Why so much more than in flour? Speed. Her marble hit at about 4 metres a second. The rock hit at about 20 kilometres a second, which is 20,000 metres a second.",
+       "eq": "20,000 ÷ 4 = 5,000 times as fast"
+      },
+      {
+       "t": "The Deccan: take five lakh square kilometres of lava with an average thickness of, say, 1 km.",
+       "eq": "5,00,000 × 1 = 5,00,000 cubic kilometres of rock"
+      },
+      {
+       "t": "One cubic kilometre is a block 1 km long, 1 km wide and 1 km high. Five lakh of them is enough to bury the whole of India about 150 metres deep.",
+       "eq": "5,00,000 km³ ÷ 33,00,000 km² = about 0.15 km"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your marble was {marble} mm wide and its crater from 1 m was {craterHigh} mm wide. How many times as wide as the marble is the crater?",
+       "a": "Divide the crater's width by the marble's width.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "From 30 cm your crater was {craterLow} mm and from 1 m it was {craterHigh} mm. The drop was more than three times as high. Was the crater three times as wide?",
+       "a": "No, much less than three times. Height adds speed, but a crater grows more slowly than the height of the drop does. Scientists who study craters use rules found from thousands of test shots like yours.",
+       "hint": "Divide the second by the first."
+      }
+     ],
+     "unit": "sci.sky.moons-asteroids-comets"
+    },
+    {
+     "type": "people",
+     "who": "Harsha Dhiman, Vishal Verma and Guntupalli V. R. Prasad; and Aaliya Sultana Babi",
+     "when": "the eggs study was published in 2023",
+     "where": "Dhar district, Madhya Pradesh; Balasinor and Raiyoli, Gujarat",
+     "text": "Harsha Dhiman, a researcher at the University of Delhi, led the team that mapped a huge titanosaur nesting ground in Dhar district: 92 nests and 256 eggs. The eggs were of six kinds, more than the kinds of titanosaur known from bones, so more kinds of dinosaur lived there than anyone has yet found. The nests lay so close together that the huge parents could hardly have walked among them, which suggests the eggs were buried and left, as crocodiles and turtles do. One egg had a second shell inside the first, something seen in birds and never before in a reptile. One of the paper's authors, Vishal Verma, is a schoolteacher in Dhar who has spent years of his own time finding, recording and protecting the fossils of his district.\n\nIn Gujarat, eggs were first noticed in the early 1980s in the limestone of a cement quarry at Raiyoli near Balasinor, and the bones of Rajasaurus were dug there by Suresh Srivastava of the Geological Survey of India. Since then Aaliya Sultana Babi, of the former ruling family of Balasinor, has made herself the site's guardian and guide: she has learned the science, shows thousands of visitors round, and works with the village to stop fossils being broken or carried off.",
+     "credit": "The quarry workers of Raiyoli, who first handed in the round 'stones', and the villagers of Dhar, some of whom had long kept such eggs with reverence, are not named in any paper. Rajasaurus was named in 2003 by a team that included Suresh Srivastava, Ashok Sahni, Jeffrey Wilson and Paul Sereno, twenty years after the bones were dug."
+    },
+    {
+     "type": "history",
+     "title": "India, just before the end",
+     "text": "The rocks lying just under the Deccan lava, from Jabalpur to Gujarat, show us India in the last few hundred thousand years before the end. India was then an island, and the dinosaurs here had been on their own for a long time.\n\nThere were titanosaurs, long-necked plant-eaters, some longer than a bus. There was Rajasaurus, a heavy meat-eater about as long as a small bus, with a low single horn on the head: the name means 'king lizard of the Narmada'. And there were snakes who hunted dinosaur hatchlings. One fossil from Gujarat shows a snake three and a half metres long coiled around a broken egg in a titanosaur's nest, with a hatchling close by.\n\nThe titanosaurs came back to the same river plains to lay, year after year, across a belt a thousand kilometres long. Their round eggs, 15 to 17 centimetres across, are among India's commonest dinosaur fossils. Then, layer by layer, the lava covers them.",
+     "when": "about 67 to 66 million years ago"
+    },
+    {
+     "type": "open",
+     "q": "The rock, the volcanoes, or both?",
+     "views": [
+      {
+       "who": "Pincelli Hull and more than thirty colleagues (2020)",
+       "view": "The rock. The sudden changes in sea life and in temperature line up with the crash. Most of the gas from the Deccan had come out a few hundred thousand years earlier, and the world had already warmed and cooled again without a mass dying."
+      },
+      {
+       "who": "Gerta Keller, with Thierry Adatte and colleagues in India and elsewhere",
+       "view": "The volcanoes. For more than thirty years Keller has argued that the Deccan eruptions were the main killer and that the crash was one more blow at most. Dates from crystals in the Deccan (Blair Schoene's team, 2019) put a very large burst of lava just before the dying."
+      },
+      {
+       "who": "Courtney Sprain, Paul Renne and colleagues (2019)",
+       "view": "Their dates, from a different rock clock, put most of the lava after the crash. Renne and Mark Richards suggest the shock of the crash may even have shaken the Deccan into erupting faster. The two sets of dates do not yet agree, and both teams say so."
+      },
+      {
+       "who": "Alfio Alessandro Chiarenza and colleagues (2020)",
+       "view": "Computer models of the climate show the dark, cold years after the crash leaving almost nowhere on Earth fit for the big dinosaurs. The volcanoes' warming may even have softened the cold and helped life recover."
+      },
+      {
+       "who": "Sankar Chatterjee",
+       "view": "A second, even larger crater, which he named Shiva, may lie under the sea off Mumbai. Most geologists who have looked at the evidence do not think it is a crater."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your tray from above after the three drops, and write each crater's width beside it. Then make a page with two columns headed 'The rock' and 'The volcanoes'. Under each, write the evidence for that suspect. At the bottom, write what you think today and what new evidence would change your mind.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "human",
+   "n": 10,
+   "title": "Us: the newest twig",
+   "question": "Where did people come from, and who made the stone tools that lie buried in Tamil Nadu and Andhra Pradesh?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Touch the tip of your thumb to the tip of each finger on the same hand, one after another. Easy. No other animal can do it with quite your strength and precision. Now look at the sole of your foot: there is an arch, and the big toe lies in line with the rest. A chimpanzee's big toe sticks out sideways like a thumb, for gripping branches. Your hand is the hand of a tool-maker and your foot is the foot of a long-distance walker. Both shapes are written in stone, in tools and footprints millions of years old.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 6C44 22 36 44 44 62C50 74 70 74 76 62C84 44 76 22 60 6Z"
+       ],
+       [
+        "thin",
+        "M60 6L58 30L62 50L58 70M58 30L46 38M62 50L74 44M58 30L70 26M62 50L50 56"
+       ],
+       [
+        "cut",
+        "M86 6V72M83 6H89M83 72H89"
+       ]
+      ],
+      "text": [
+       [
+        102,
+        40,
+        "about 15 cm"
+       ],
+       [
+        60,
+        79,
+        "a handaxe: stone, shaped on both faces"
+       ]
+      ],
+      "caption": "A stone handaxe shaped like a large teardrop, pointed at the top and rounded at the bottom, with lines showing where flakes of stone were struck off. A measuring line beside the handaxe shows that the tool is about 15 centimetres long."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Thumbs off, and a trail of footprints",
+     "need": "Paper tape or two soft cloth strips. A shirt with buttons, a pencil and paper, a jar with a screw lid, a banana or orange. A watch or phone timer. Water in a bucket and a dry stretch of floor, or dry sand. A measuring tape.",
+     "steps": [
+      {
+       "t": "First time yourself, with your hands as they are: do up three buttons, write your name, open the jar. Write the three times down."
+      },
+      {
+       "t": "Now a grown-up tapes each of your thumbs loosely against the side of your palm, so that the thumb cannot swing across to meet the fingers. Do the same three jobs again and time them. Then try to peel the fruit. Take the tape off after five minutes."
+      },
+      {
+       "t": "Footprints. Wet the soles of your feet, shake off the drips and walk across the dry floor at your normal pace. Before the prints dry, measure one step: from the back of one heel to the back of the next heel."
+      },
+      {
+       "t": "Wet your feet again and run across. Measure one running step in the same way."
+      },
+      {
+       "t": "Measure the length of one footprint, heel to big toe, and measure your height. Look at the shape of your print: is there a gap on the inside edge where the arch did not touch?"
+      }
+     ],
+     "record": [
+      {
+       "k": "btnWith",
+       "label": "Three buttons, thumbs free",
+       "unit": "s"
+      },
+      {
+       "k": "btnWithout",
+       "label": "Three buttons, thumbs taped",
+       "unit": "s"
+      },
+      {
+       "k": "stepWalk",
+       "label": "One walking step",
+       "unit": "cm"
+      },
+      {
+       "k": "stepRun",
+       "label": "One running step",
+       "unit": "cm"
+      },
+      {
+       "k": "foot",
+       "label": "Length of my footprint",
+       "unit": "cm"
+      },
+      {
+       "k": "height",
+       "label": "My height",
+       "unit": "cm"
+      }
+     ],
+     "safety": "The tape must be loose and comes off after five minutes. A wet floor is slippery: walk and run on a surface with grip, with a grown-up nearby."
+    },
+    {
+     "type": "predict",
+     "q": "In our ancestors, which came first: walking upright on two legs, or a big brain?",
+     "options": [
+      "A big brain, and walking followed",
+      "Walking upright, by millions of years",
+      "Both at about the same time"
+     ],
+     "answer": 1,
+     "why": "Walking upright came first, by a long way. Footprints pressed into volcanic ash at Laetoli in Tanzania show two or three people of an early kind walking upright about 3.7 million years ago, and their brains were about the size of a chimpanzee's. If you chose the big brain, so did most scientists a hundred years ago. They were so sure of it that in 1912 a faked 'fossil' from Piltdown in England, a human skull joined to an ape's jaw, fooled many of them for forty years, because it showed exactly what they expected to see."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Thousand years ago",
+      "min": 0,
+      "max": 2000,
+      "start": 2000,
+      "unit": "thousand years ago",
+      "show": [
+       {
+        "at": [
+         1501,
+         2000
+        ],
+        "say": "Africa is home to several kinds of early humans. One kind, Homo erectus, tall and long-legged, has already walked out of Africa and is living across Asia."
+       },
+       {
+        "at": [
+         1001,
+         1500
+        ],
+        "say": "At Attirampakkam near Chennai, beside the Kortallaiyar river, someone is making large teardrop-shaped handaxes. No bones of the makers have been found."
+       },
+       {
+        "at": [
+         386,
+         1000
+        ],
+        "say": "Handaxe-makers live across much of India, from the Hunsgi valley in Karnataka to the Narmada and the Siwalik foothills."
+       },
+       {
+        "at": [
+         301,
+         385
+        ],
+        "say": "At Attirampakkam the big handaxes give way to smaller tools struck from carefully prepared stones. In Africa, the earliest people with faces like ours appear."
+       },
+       {
+        "at": [
+         75,
+         300
+        ],
+        "say": "Several kinds of human share the world: our own kind in Africa, Neanderthals in Europe and West Asia, and the little-known Denisovans in Asia. Somewhere in this stretch a person whose skull bone was found beside the Narmada at Hathnora is alive."
+       },
+       {
+        "at": [
+         74,
+         74
+        ],
+        "say": "The Toba volcano in Sumatra erupts: the largest eruption of the last two million years. Ash falls across India, and it can still be seen as a pale band in the ground at Jwalapuram in Andhra Pradesh and in the Son valley."
+       },
+       {
+        "at": [
+         46,
+         73
+        ],
+        "say": "According to most studies of DNA, this is when the ancestors of nearly all people living outside Africa today spread out of Africa and around the coasts of Asia. They met Neanderthals and Denisovans on the way and had children with them."
+       },
+       {
+        "at": [
+         12,
+         45
+        ],
+        "say": "Our kind is everywhere from India to Australia. Tiny, sharp stone blades, beads and paintings. The other kinds of human are gone. The last ice age reaches its coldest and ends."
+       },
+       {
+        "at": [
+         1,
+         11
+        ],
+        "say": "Farming begins. Villages, then the cities of the Indus. On a cold island north of Siberia the very last woolly mammoths live until about 4,000 years ago, after the great pyramids of Egypt were built."
+       },
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Today: one kind of human, about 800 crore of us, in every part of the world."
+       }
+      ]
+     },
+     "do": "Slide from two million years ago towards today. One step of the slider is a thousand years.",
+     "see": "For nearly all of this time there were several kinds of human alive at once. Being the only kind is new and unusual. And notice how much of the Indian record is stone tools without bones: we often know what people made long before we know who they were."
+    },
+    {
+     "type": "know",
+     "title": "A bush with one twig left",
+     "text": "Humans are animals, of the group called apes. Our closest living relatives are chimpanzees and bonobos. We did not come from them. We and they come from the same ancestors, apes who lived in Africa perhaps 6 to 8 million years ago and who were neither chimpanzees nor humans.\n\nFrom there the human side branched like a bush. More than twenty kinds are known from fossils. Some walked upright but kept small brains and long climbing arms. Later ones made stone tools, used fire and spread across Africa, Asia and Europe. Many kinds lived at the same time. All but one have died out.\n\nOur own kind, Homo sapiens, appears in African fossils about 300,000 years ago. The DNA of people living today says the same: the deepest branches of the human family are all in Africa, and everyone outside Africa descends mostly from groups who left it between about 70,000 and 50,000 years ago.\n\nMostly, but not wholly. When the DNA of Neanderthals was read from old bones in 2010, it turned out that people outside Africa carry a little Neanderthal DNA, usually between one and two parts in a hundred. Many people in Asia and the Pacific also carry DNA from the Denisovans, a kind of human first recognised from the DNA in one finger bone.\n\nOne more thing the DNA shows. Humans as a whole vary less in their DNA than chimpanzees do, though there are 800 crore of us and only a few lakh of them. Skin colour, the difference people have made the most of, changes smoothly across the world with the strength of the sun, and is the work of a small share of our genes. The DNA does not sort humans into separate 'races'. There is one young, closely related family.",
+     "unit": "sci.evolution.human-origins"
+    },
+    {
+     "type": "math",
+     "title": "Reading a footprint",
+     "text": "People who study ancient footprints use two simple ratios. You can find your own.",
+     "worked": [
+      {
+       "t": "Sahana is 130 cm tall and her footprint is 20 cm long. Her foot as a share of her height:",
+       "eq": "20 ÷ 130 = about 0.15, or 15 in every 100"
+      },
+      {
+       "t": "For most people the foot is close to 15 hundredths of the height. So a footprint gives a height.",
+       "eq": "height = about foot length ÷ 0.15"
+      },
+      {
+       "t": "One of the Laetoli walkers left prints about 18.5 cm long.",
+       "eq": "18.5 ÷ 0.15 = about 123 cm tall"
+      },
+      {
+       "t": "Sahana's walking step is 55 cm and her running step 95 cm. The longer the step for the same leg, the faster the mover.",
+       "eq": "95 ÷ 55 = about 1.7 times as long"
+      },
+      {
+       "t": "The Toba eruption was about 74,000 years ago. With a new generation every 25 years or so, how many generations ago is that?",
+       "eq": "74,000 ÷ 25 = about 3,000 generations"
+      },
+      {
+       "t": "And the first Homo sapiens, 300,000 years ago?",
+       "eq": "300,000 ÷ 25 = 12,000 generations"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your footprint is {foot} cm long and you are {height} cm tall. Divide the first by the second. Is your answer near 0.15?",
+       "a": "Most people get between 0.14 and 0.16. Children's feet are sometimes a little longer for their height than grown-ups' feet.",
+       "hint": "Foot ÷ height."
+      },
+      {
+       "q": "Your running step was {stepRun} cm and your walking step {stepWalk} cm. How many times as long was the running step?",
+       "a": "Divide the running step by the walking step. An answer between 1.5 and 2 is usual.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "Buttons took you {btnWith} seconds with thumbs and {btnWithout} seconds without. How many times as long?",
+       "a": "Divide the second by the first. For many children the answer is 3 or more.",
+       "hint": "Without ÷ with."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Shanti Pappu and Kumar Akhilesh",
+     "when": "digging at Attirampakkam since 1999; main reports in 2011 and 2018",
+     "where": "Attirampakkam, Tiruvallur district, Tamil Nadu; Sharma Centre for Heritage Education, Chennai",
+     "text": "Sixty kilometres from Chennai, in gullies cut by the rains, stone tools wash out of the red earth. Shanti Pappu and Kumar Akhilesh have dug there, slowly and carefully, for more than twenty years, working with people from the village. They dug down through nine metres of layers and recorded the exact position of thousands of tools. To date the deepest handaxes they used a clock you have met: unsteady atoms, in this case ones that form in quartz while it lies at the surface and run down after it is buried. The handaxes turned out to be at least a million years old, and by the team's best estimate about 1.5 million, far older than anyone had thought for India. In 2018 they reported that a newer, more complex way of making tools appears in the layers about 385,000 years ago, give or take some 60,000 years. Until then that way of working stone was thought to have reached India only about 125,000 years ago. Not everyone accepts the newer claim: some specialists have questioned how the tools were classified. And nobody yet knows what kind of human made either set of tools, because in that soil bone does not last.",
+     "credit": "The site was first found in 1863 by Robert Bruce Foote, a geologist, a few months after he picked up India's first recognised handaxe at Pallavaram, now inside Chennai. The village workers who have dug at Attirampakkam season after season are thanked in the reports but are not authors."
+    },
+    {
+     "type": "history",
+     "title": "Footprints in ash, and the fossil finders of East Africa",
+     "text": "In 1976, at Laetoli in Tanzania, some scientists on Mary Leakey's team were fooling about, throwing lumps of dried elephant dung at each other. One of them, Andrew Hill, fell, and found his face next to animal tracks pressed into hardened volcanic ash. Two years later another member of the team, Paul Abell, spotted what looked like part of a human heel print. Mary Leakey, who had already spent more than forty years digging in East Africa, led the uncovering of a trail about 27 metres long: two walkers side by side, perhaps with a third stepping in the larger one's prints. The ash was about 3.7 million years old. The feet had arches and big toes in line. These people walked as you do.\n\nMany of the most important human fossils from Kenya, Tanzania and Ethiopia were found by African field workers whose names are seldom printed. Kamoya Kimeu of Kenya, who died in 2022, found dozens, among them in 1984 the nearly complete skeleton of a boy who lived 1.5 million years ago. The skeleton known as Lucy, a small upright walker 3.2 million years old, was found in Ethiopia in 1974 by Donald Johanson and Tom Gray.\n\nIn 2013, in a cave in South Africa, bones of an unknown kind of human lay in a chamber reached by a crack only 18 centimetres wide. The call went out for skilled diggers who were also small and unafraid of tight places. Six women were chosen: Marina Elliott, Becca Peixotto, Hannah Morris, Alia Gurtov, Lindsay Hunter and Elen Feuerriegel. They brought out more than 1,500 bones.",
+     "when": "1974 to 1984"
+    },
+    {
+     "type": "open",
+     "q": "Did the Toba eruption nearly finish us, and who was living at Jwalapuram?",
+     "views": [
+      {
+       "who": "Stanley Ambrose (1998)",
+       "view": "Toba's ash and gas dimmed the sun for years. The cold killed plants and animals across the world, and humans fell to a few thousand people. That is why all humans today are so alike."
+      },
+      {
+       "who": "Michael Petraglia, Ravi Korisettar and their team (2007)",
+       "view": "At Jwalapuram in Kurnool district, the same kinds of stone tools lie under the ash and above it. Whoever lived there came through the eruption. The team thinks they may have been people of our own kind, in India much earlier than usually said."
+      },
+      {
+       "who": "Chris Clarkson, J. N. Pal and colleagues (2020)",
+       "view": "At Dhaba in the Son valley of Madhya Pradesh, tool-making carries on without a break from about 80,000 to 65,000 years ago, right across the time of Toba."
+      },
+      {
+       "who": "Paul Mellars and colleagues (2013)",
+       "view": "The Jwalapuram tools could have been made by an older kind of human. Our own kind reached India later, about 55,000 years ago, bringing tiny blades and beads, as the DNA of living people suggests."
+      },
+      {
+       "who": "Christine Lane, Chad Yost and others who studied lake mud in East Africa",
+       "view": "The mud laid down just after Toba shows no long, deep cold there. The 'narrow neck' in human numbers that DNA does show is better explained by small groups leaving Africa than by a volcano."
+      },
+      {
+       "who": "What is missing",
+       "view": "A human bone from either Indian site. Until one is found, nobody can say who the tool-makers were."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Trace your hand and, next to it, press or trace your footprint. On the hand, mark the thumb and write what you could not do without it. On the foot, mark the arch and the big toe. Write your foot ÷ height number. Then draw the layers at Jwalapuram as you imagine them: tools, a thick pale band of ash, tools again. What does that drawing tell you?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "n": 11,
+   "title": "Who worked it out, and what else do people say?",
+   "question": "Who first thought that living beings change over time, and why do people tell such different stories about beginnings?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask three people in your family, one at a time: 'Where did the first people come from?' You may get three different answers: a story from a holy book, a story a grandmother told, something from a science lesson, or 'nobody knows'. Listen to each one properly and write a line about it. Today is about how the scientific answer was worked out, by whom, what they got wrong, and how that answer sits alongside the stories people hold dear.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M58 74L58 58L44 46L36 30L28 16M36 30L42 18M44 46L52 34L50 20M52 34L60 24M58 58L72 48L70 34L64 22M70 34L78 22M72 48L86 42L92 28M86 42L98 38"
+       ],
+       [
+        "thin",
+        "M26 16L30 16M40 18L44 18M48 20L52 20M58 24L62 24M62 22L66 22M76 22L80 22M90 28L94 28"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        62,
+        "'I think'"
+       ],
+       [
+        58,
+        79,
+        "one beginning"
+       ],
+       [
+        96,
+        18,
+        "many endings"
+       ]
+      ],
+      "caption": "A rough branching sketch like the one Charles Darwin drew in a notebook in 1837. A single stem at the bottom divides again and again into many twigs. Some twigs end in a short cross-bar and some stop short. The words 'I think' are written beside it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The copying chain",
+     "need": "Ten or more small sheets of paper, a pencil, and four to eight people. If you have fewer people, each person can take more than one turn on different days.",
+     "steps": [
+      {
+       "t": "On the first sheet draw a simple animal, with about ten clear features: ears, a tail, spots, whiskers. Do not show anyone. Number the sheet 1."
+      },
+      {
+       "t": "Show sheet 1 to the next person for ten seconds only, then hide it. They draw the animal from memory on a new sheet, numbered 2. The third person sees only sheet 2, for ten seconds, and draws sheet 3."
+      },
+      {
+       "t": "After sheet 3, split the chain. Show sheet 3 to two different people, separately. One starts line A (sheets 4A, 5A, 6A) and the other line B (4B, 5B, 6B). Each person sees only the sheet just before their own."
+      },
+      {
+       "t": "Lay all the sheets out on the floor in the shape of the chain: 1, 2, 3, then two branches. Look for the first place where each change crept in. Did a change, once made, get copied onward?"
+      },
+      {
+       "t": "Now the detective test. Shuffle the sheets and give them, with the numbers hidden, to someone who was not there. Can they rebuild the order and the two branches, just from which drawings are most alike?"
+      }
+     ],
+     "record": [
+      {
+       "k": "copies",
+       "label": "Sheets in the whole chain",
+       "unit": ""
+      },
+      {
+       "k": "bigChange",
+       "label": "The biggest change between sheet 1 and the last sheets",
+       "unit": ""
+      },
+      {
+       "k": "rebuilt",
+       "label": "Could the detective rebuild the branches (yes, partly, no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "If humans and chimpanzees share an ancestor, why are there still chimpanzees?",
+     "options": [
+      "Chimpanzees are the ones who did not manage to change",
+      "One old population split into two. Both lines kept changing in their own ways, and both are alive today",
+      "Chimpanzees will turn into humans later"
+     ],
+     "answer": 1,
+     "why": "One population split in two, as your copying chain did after sheet 3. Sheet 6A did not come from sheet 6B, and neither is 'more finished' than the other. They are cousins with a shared ancestor, sheet 3, who no longer exists in either line. You and your cousin share a grandmother in the same way: your cousin is not your ancestor, and is certainly allowed to exist. Chimpanzees have been changing for just as long as we have. They are very good at being chimpanzees."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 800,
+      "max": 2025,
+      "start": 800,
+      "unit": "CE",
+      "show": [
+       {
+        "at": [
+         800,
+         1000
+        ],
+        "say": "In Basra, in today's Iraq, al-Jahiz writes a huge 'Book of Animals'. He describes animals struggling for food and being shaped by where they live. Some historians read this as an early hint of selection. Others say that is reading too much into it."
+       },
+       {
+        "at": [
+         1001,
+         1700
+        ],
+        "say": "In 1377 Ibn Khaldun, in North Africa, describes the world as a gradual chain from minerals to plants to animals to humans, each stage shading into the next."
+       },
+       {
+        "at": [
+         1701,
+         1808
+        ],
+        "say": "Carl Linnaeus sorts all life into nested groups and places humans among the apes. In 1796 Georges Cuvier shows that mammoth bones belong to no living kind of elephant, Indian or African. Kinds can die out completely: a new and shocking idea."
+       },
+       {
+        "at": [
+         1809,
+         1857
+        ],
+        "say": "In 1809 Jean-Baptiste Lamarck says plainly that kinds of living beings change into new kinds over time. His idea of how (that changes earned in a lifetime are passed on) will not hold up, but he has said the main thing. Mary Anning digs up sea reptiles unlike anything alive."
+       },
+       {
+        "at": [
+         1858,
+         1859
+        ],
+        "say": "Alfred Russel Wallace, ill with fever in the islands of Indonesia, writes out the idea of natural selection and posts it to Charles Darwin, who has been quietly gathering evidence for the same idea for twenty years. Both are read out in London on 1 July 1858. Darwin's book follows in 1859."
+       },
+       {
+        "at": [
+         1860,
+         1899
+        ],
+        "say": "The idea that life has evolved wins over most naturalists within twenty years. How it happens is argued for much longer. Mendel's peas lie unread. In 1875 Antoinette Brown Blackwell publishes a book answering Darwin's claim that women are lesser."
+       },
+       {
+        "at": [
+         1900,
+         1952
+        ],
+        "say": "Mendel is rediscovered. By the 1940s, genes, mutations and natural selection have been joined into one account, with much of the mathematics done by J. B. S. Haldane, who later made India his home. In 1925 a teacher in Tennessee, in the United States, is put on trial for teaching evolution."
+       },
+       {
+        "at": [
+         1953,
+         2000
+        ],
+        "say": "DNA. Now relatedness can be read letter by letter, and it matches the tree drawn from bones. In 1987 Rebecca Cann, Mark Stoneking and Allan Wilson trace the DNA passed down through mothers and find that the trail leads back to Africa."
+       },
+       {
+        "at": [
+         2001,
+         2025
+        ],
+        "say": "Whole genomes, and DNA from ancient bones. In 2018, when a Union minister said evolution was wrong because nobody had seen an ape turn into a human, India's three academies of science answered together that the statement had no scientific basis. In 2023 evolution was dropped from the Class 10 science textbook, and more than 1,800 scientists and teachers signed a letter asking for its return."
+       }
+      ]
+     },
+     "do": "Slide from the year 800 to today and read how the idea grew.",
+     "see": "No single person 'discovered evolution'. The idea was built over a thousand years by people in many countries, most of whom were partly right and partly wrong. That is how nearly all big ideas in science are made."
+    },
+    {
+     "type": "know",
+     "title": "What Darwin and Wallace said, and what they did not",
+     "text": "They said two things. First, that all living beings are related and have changed over long ages: 'descent with modification', the thing your copying chain did. Second, that the main cause of bodies fitting their lives so well is natural selection, the thing your dal hunt did.\n\nThey did not say that humans came from the monkeys or apes alive today. They did not say that life climbs a ladder towards something better or more human: a bacterium alive today has been evolving for exactly as long as you have. They did not say that the strongest win. And they did not explain how life first began, or how features are inherited. Darwin's own guess about inheritance was wrong.\n\nA word that causes trouble is 'theory'. In everyday talk it means a guess. In science it means the opposite: a large explanation that ties together a great many facts and has passed a great many tests, such as the theory that matter is made of atoms, or that germs cause disease. Evolution is a theory in that second sense. It could have failed any of thousands of tests: fossils in the wrong order, or DNA sorting living beings into quite different groups than bones do. It passed them.\n\nDarwin was also wrong about some things that mattered, and so were many who used his name. He wrote that women's minds were inferior to men's, which was the prejudice of his time and class and no finding of science: Antoinette Brown Blackwell told him so in print. After him, others twisted 'survival of the fittest' into an excuse for empire, for letting the poor suffer, and for deciding who should be allowed to have children. That misuse, called eugenics, did terrible harm in many countries. A true account of how nature works is not a guide to how people should treat each other.",
+     "unit": "sci.how-we-know.science-and-right-wrong"
+    },
+    {
+     "type": "know",
+     "title": "Stories of beginnings, and what the evidence shows",
+     "text": "Every people has told how the world and its living beings began. The Santal tell of a goose and a gander whose two eggs hatched into the first woman and man, Pilchu Budhi and Pilchu Haram. The Khasi tell of sixteen families in the sky, of whom seven came down a golden ladder to a hill called Sohpetbneng and stayed. The Book of Genesis tells of a making in six days, and the Quran of a making in six days or ages. Jain teachers say the universe was never made at all, and that each of its countless living beings is a someone. A hymn in the Rig Veda asks where everything came from and ends, with great honesty, by saying that perhaps even the highest seer in heaven does not know.\n\nYou will also hear that the ten avatars of Vishnu, beginning with a fish, then a tortoise, a boar and a man-lion, 'are' evolution. The biologist J. B. S. Haldane was among those who enjoyed pointing out the likeness. It is a loose likeness and worth keeping loose: the stories are about the rescue of the world and the keeping of right order, and they do not say that the tortoise was the fish's descendant.\n\nWhat does the evidence show? That the Earth is about 4,540 million years old. That life has changed greatly over that time. That living beings, humans included, share ancestors. These are as well tested as anything in science. Some people read their sacred stories as accounts of exactly what happened, and on those points the rocks, the fossils and the DNA do not agree with that reading. Very many others, of every religion, hold their stories as true in another way: as teaching about who we are to one another and how to live. Many working scientists are among them.\n\nYou do not have to stop loving a story to follow the evidence. And you do not have to bend the evidence to keep the story. Ask of any claim: how do we know? Who checked?",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "people",
+     "who": "Alfred Russel Wallace, Ali of Sarawak, John Edmonstone and Charles Darwin",
+     "when": "Wallace 1823 to 1913; Darwin 1809 to 1882; the joint reading was on 1 July 1858",
+     "where": "the islands of Indonesia and Malaysia; Edinburgh; Kent, England",
+     "text": "Charles Darwin was rich, and could spend twenty years at home testing his idea on pigeons, barnacles and earthworms before he dared to publish. Alfred Russel Wallace had to earn his living, by collecting birds and insects in the islands of South-East Asia and selling them. In those eight years he was helped above all by Ali, a teenager from Sarawak, who began as his cook and became his chief collector: Ali shot, skinned and preserved thousands of birds, nursed Wallace through fevers, and himself found the strange bird of paradise that carries Wallace's name. In 1858, ill with malaria, Wallace thought of natural selection, wrote it out in two evenings and posted it to the one man he thought would understand. Darwin was stunned. Friends arranged for both men's writings to be read at the same meeting, with neither present.\n\nAnd before any of this, a student of sixteen in Edinburgh paid for lessons in preserving birds from John Edmonstone, a man who had been enslaved in Guyana and was now free and working in the city. The student was Darwin. The skill was what made his collections on the voyage of the Beagle possible, and Edmonstone's talk of the rainforest is thought to have fed his wish to travel.",
+     "credit": "Wallace was the junior partner in fame, though he reached the idea by himself. Ali is known by a single name and one photograph. Edmonstone was not mentioned by name in Darwin's own account. Hundreds of unnamed island hunters and guides collected the animals on which both men's ideas rest."
+    },
+    {
+     "type": "people",
+     "who": "Helen Spurway and J. B. S. Haldane",
+     "when": "Spurway 1915 to 1978; Haldane 1892 to 1964; in India from 1957",
+     "where": "Kolkata and Bhubaneswar",
+     "text": "Helen Spurway and J. B. S. Haldane were two of Britain's best-known biologists when, in 1957, they left for good and came to India, first to the Indian Statistical Institute in Kolkata and then to Bhubaneswar. Haldane became an Indian citizen. He had done much of the mathematics that showed how small advantages spread through a population, the very thing your slider showed in session 7. In India the two of them insisted that good science does not need costly machines. They set their young Indian colleagues to work with what was at hand: counting the petals on flowers along a road, measuring the varied seeds from a single tree, watching how wasps build and how silk moths behave. It is the kind of science you have been doing in this journey.",
+     "credit": "Haldane is remembered and Spurway far less, though she was a geneticist of standing with her own body of work. The Indian scientists who worked with them, among them Krishna Dronamraju, S. D. Jayakar and T. A. Davis, carried the work on."
+    },
+    {
+     "type": "open",
+     "q": "Did Lamarck have a point after all?",
+     "views": [
+      {
+       "who": "Eva Jablonka and Marion Lamb (2005)",
+       "view": "Yes, in part. Besides the letters of the DNA, cells carry chemical tags that switch genes on and off, and some tags set during a parent's life can pass to the young. Evolution has more than one channel of inheritance."
+      },
+      {
+       "who": "Enrico Coen and colleagues (1999), and Oded Rechavi's laboratory",
+       "view": "There are solid cases. A wild flower first described by Linnaeus, with an odd symmetrical shape, owes that shape to a tag on a gene and not to a change in the letters, and has bred true for over two hundred years. In tiny worms, the effects of starving can be traced for several generations."
+      },
+      {
+       "who": "Edith Heard and Robert Martienssen (2014)",
+       "view": "In mammals, including humans, nearly all such tags are wiped clean in the making of eggs and sperm. Evidence that they last across generations, or matter for evolution, is thin so far."
+      },
+      {
+       "who": "Where it stands",
+       "view": "Nobody is reviving the idea that a giraffe's neck grew through stretching. The question is whether these tags are a small footnote to evolution or a missing chapter."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your copying chain into the book in its branching shape, or draw it small. Circle each place where a change first appeared. On the next page, write down the three answers your family gave about where the first people came from, each in the teller's own words, and say what you think each story is for. Finish with: 'One thing I would ask Darwin or Wallace is…'",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "n": 12,
+   "title": "Extinction today, and your Museum of Deep Time",
+   "question": "Are animals and plants dying out in our own time, can it be stopped, and what can one child do?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask the oldest person you know: 'Which birds, animals and plants did you see every day as a child that you hardly see now?' Listen for sparrows nesting in the roof, vultures circling over the edge of town, fireflies, the roar of frogs on the first night of rain, a tree whose fruit is no longer sold. Write the list down. Then ask the opposite question: what do they see now that was not there before? You have just collected a kind of evidence no fossil can give: a witness.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 40H114"
+       ],
+       [
+        "dark",
+        "M12 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M24 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M36 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M48 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M60 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M72 16a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M84 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M96 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M106 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M18 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M42 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M66 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M90 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M28 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "dark",
+        "M76 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "when grandmother was a child"
+       ],
+       [
+        60,
+        74,
+        "today"
+       ]
+      ],
+      "caption": "Above a line, thirteen dots stand for birds seen when grandmother was a child. Below the line, only two dots stand for the same birds seen today."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ten-minute neighbour count",
+     "need": "A notebook and pencil, a watch, a place to sit quietly where you can see some sky, some plants and some ground: a balcony, a doorstep, a terrace, a park bench. The list you collected from an elder.",
+     "steps": [
+      {
+       "t": "Sit still for two minutes first. Animals who hid when you arrived will come back."
+      },
+      {
+       "t": "For exactly ten minutes, write down every kind of living being you see or hear, and put a tally mark each time you see another one of that kind. If you do not know a name, describe them: 'small brown bird, white cheek'. Count plants by kind, without tallies."
+      },
+      {
+       "t": "Count up: how many kinds, and how many individual animals altogether."
+      },
+      {
+       "t": "Compare your list with the elder's list. Who is on theirs and not on yours?"
+      },
+      {
+       "t": "Do the same count at the same place and the same time of day on two more days this week, and once a month after that. One count is a snapshot. A row of counts is a record, and records are what saved the birds you will read about below."
+      }
+     ],
+     "record": [
+      {
+       "k": "kinds",
+       "label": "Kinds of living beings in ten minutes",
+       "unit": ""
+      },
+      {
+       "k": "animals",
+       "label": "Animals counted altogether",
+       "unit": ""
+      },
+      {
+       "k": "missing",
+       "label": "Kinds on the elder's list that I did not see",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the 1980s vultures were among the commonest large birds in India. By 2007 more than 97 in every 100 were gone. What was the main cause?",
+     "options": [
+      "Hunting",
+      "A medicine given to sick cattle",
+      "Not enough food"
+     ],
+     "answer": 1,
+     "why": "A medicine. For years nobody knew. Hunting was rare, since many communities respect vultures, and there were plenty of dead cattle to eat. If you guessed one of those, so did the experts at first, and they also suspected a new disease. The answer, found in 2003 and 2004, was a common painkiller called diclofenac, given to ailing cattle. A vulture who fed on the body of a cow or buffalo treated shortly before death suffered kidney failure within days."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "scoop",
+      "share": 0.3,
+      "sizes": [
+       5,
+       20,
+       50
+      ]
+     },
+     "do": "The bowl is a forest with 100 animals in it. The coloured ones belong to one rare kind. You cannot count the whole forest. Take a scoop of 5 several times, then scoops of 20, then scoops of 50, and watch where each lands against the true share.",
+     "see": "Scoops of 5 land all over the place: one says the rare kind is nearly gone, the next says they are everywhere. Scoops of 50 cluster close to the truth. A single short count, like your ten minutes, is a small scoop. That is why one person's count cannot tell us how a kind of bird is doing, and why thousands of people's counts, added together year after year, can. It is also what the fossil record is: a few small scoops from a very large bowl."
+    },
+    {
+     "type": "know",
+     "title": "Dying out is normal. This speed is not",
+     "text": "By far the greater part of all the kinds of living beings who have ever lived are extinct. On your dal cloth, red nearly vanished in four generations. Kinds have always come and gone. What matters is how fast.\n\nScientists keep a list, called the Red List, of kinds whose numbers have been properly checked. Of all those checked so far, more than a quarter are at risk of dying out, at the time of writing. The causes, in rough order: homes destroyed (forests cut, wetlands drained, grasslands ploughed or built on), hunting and trade, animals and plants carried by people to places where they crowd out the locals, pollution, and a climate that is changing faster than many can move or adapt.\n\nIndia has lost some for ever. The Asiatic cheetah was declared gone from India in 1952. The pink-headed duck has not been surely seen since about 1949, nor the Himalayan quail since 1876. Further back, India had ostriches until about 25,000 years ago, and giants such as Stegodon and the straight-tusked elephant of the Narmada. Others are at the edge: the great Indian bustard, a tall bird of the dry grasslands, is down to fewer than 200, and by most counts about 150.\n\nBut the list also runs the other way. The Asiatic lion, down to a few dozen in the Gir forest of Gujarat a century ago, was counted at 891 in 2025. The one-horned rhinoceros of Assam and Nepal has gone from a few hundred to about four thousand. Olive ridley turtles still come ashore on the Odisha coast in their lakhs to nest, watched over by forest staff and volunteers from the fishing villages. Every one of these recoveries began with people counting, noticing and refusing to shrug.",
+     "unit": "sci.ecology.biodiversity"
+    },
+    {
+     "type": "know",
+     "title": "The vulture story: how a cause was found",
+     "text": "In the 1990s Vibhu Prakash, who had counted the vultures of Keoladeo in Rajasthan for years, saw the nests empty out and birds sitting hunched with drooping necks. Because he had earlier counts, he could prove the fall. A team working in Pakistan, led by Lindsay Oaks with Munir Virani and local students, examined hundreds of dead vultures and found the same kidney damage in them all. They tested and ruled out one cause after another and arrived at diclofenac. India announced a ban on its use for animals in 2006 and offered farmers a safe replacement. Breeding centres were set up, the first at Pinjore in Haryana.\n\nThe fall slowed. But vultures raise only one chick a year, the banned drug was still being sold for years, and other painkillers that harm vultures came into use and had to be banned in their turn. Numbers are still very low.\n\nWhy does it matter to anyone but vultures? With no vultures to clean a carcass in an hour, dead cattle lay rotting, and the number of feral dogs and the spread of disease rose. One study in 2024 estimated that the loss of vultures led to about a lakh more human deaths a year in India in the early 2000s. Lose one neighbour and the whole street feels it.",
+     "unit": "sci.ecology.interdependence"
+    },
+    {
+     "type": "math",
+     "title": "Halving again",
+     "text": "In session 3 you halved coins to make a clock. The same sum describes a kind of animal in trouble, and a doubling sum describes one in recovery.",
+     "worked": [
+      {
+       "t": "Counts along the same roads showed that one kind of Indian vulture was falling by about 44 in every 100 each year, nearly a halving every year."
+      },
+      {
+       "t": "Start with 1,000 birds and halve each year.",
+       "eq": "1,000 → 500 → 250 → 125 → 62 → 31"
+      },
+      {
+       "t": "After 5 years about 31 in every 1,000 are left.",
+       "eq": "31 out of 1,000 is about 3 in every 100"
+      },
+      {
+       "t": "That is how a bird can go from 'everywhere' to 'almost none' in the time it takes a child to go from Class 1 to Class 6."
+      },
+      {
+       "t": "Recovery is slow because it runs on births. If a population grows by one tenth a year, how long to double?",
+       "eq": "1.1 × 1.1 × 1.1 × 1.1 × 1.1 × 1.1 × 1.1 = about 1.95: seven years"
+      },
+      {
+       "t": "A tenth a year is fast for a large animal. So five bad years can take thirty or forty good years to undo."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {kinds} kinds in ten minutes. If a friend counts for only one minute, will they find a tenth as many kinds?",
+       "a": "No, usually more than a tenth. The common kinds turn up in the first minute. It is the rare kinds that need long counts and many counters, and the rare kinds are the ones in danger.",
+       "hint": "Think about the scoops."
+      },
+      {
+       "q": "A wetland had 800 birds of one kind. They halve every 2 years. How many are left after 6 years?",
+       "a": "Three halvings: 800 → 400 → 200 → 100.",
+       "hint": "6 ÷ 2 = 3 halvings."
+      },
+      {
+       "q": "Lions in Gir: 287 were counted in 1936 and 891 in 2025. About how many times as many?",
+       "a": "891 ÷ 287 is about 3 times as many.",
+       "hint": "Divide the bigger by the smaller."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Bano Haralu and the people of Pangti; Aitanna and Bharat Bhushan",
+     "when": "Pangti, 2012 onward; Reddipalli, 1986",
+     "where": "Wokha district, Nagaland; Kadapa district, Andhra Pradesh",
+     "text": "Every October, Amur falcons, small birds of prey no heavier than a guava, arrive in Nagaland in enormous flocks on the way from Siberia to southern Africa: one of the longest journeys of any bird. In 2012 Bano Haralu, a journalist from Nagaland, with Ramki Sreenivasan, Shashank Dalvi and Rokohebi Kuotsu, found that at the Doyang reservoir beside Pangti village the roosting falcons were being netted for food and for sale in their tens of thousands. They filmed it, made it known, and went to work with the village, its church and its council. The people of Pangti did the rest. The village council banned the netting. Men who had trapped falcons became their paid and unpaid guards. The next year almost none were killed, and three falcons fitted with tiny trackers and named Naga, Wokha and Pangti were followed all the way to South Africa and back. Pangti now calls itself the falcon capital of the world.\n\nIn Andhra Pradesh a small night bird of the scrub forest, Jerdon's courser, had not been seen since 1900 and was written off as extinct. In January 1986 Aitanna, a bird trapper of Reddipalli village who knew the scrub at night better than anyone, caught one and sent word to Bharat Bhushan, a young researcher who had been searching for months. The forest around was made a sanctuary.",
+     "credit": "In both stories the people who made the difference were those who lived there and had the most to give up. Aitanna later worked as a forest watcher. The courser has scarcely been seen in recent years, and is still being searched for."
+    },
+    {
+     "type": "open",
+     "q": "Has a sixth great dying begun?",
+     "views": [
+      {
+       "who": "Gerardo Ceballos, Paul Ehrlich and colleagues (2015)",
+       "view": "Yes. Even on cautious counts, animals with backbones have been dying out over the last century up to a hundred times faster than the normal rate seen in fossils."
+      },
+      {
+       "who": "Anthony Barnosky and colleagues (2011)",
+       "view": "Not yet, by the measure of the Big Five, in each of which about three quarters of all kinds were lost. So far we have lost a small share. But if the kinds now at risk are all lost, we could reach that level within a few centuries."
+      },
+      {
+       "who": "Douglas Erwin, who studies the Great Dying",
+       "view": "Be careful with the comparison. In a true mass extinction whole webs of life collapse together, and by then it is far too late to act. Saying we are in one tells people nothing can be done, and that is false: we are not there, and we can stop short."
+      },
+      {
+       "who": "Robert Cowie and colleagues (2022)",
+       "view": "The lists mostly count birds and mammals. Count snails, insects and other small animals too, and perhaps one kind in ten has already gone since about the year 1500. The dying is further along than the official lists show."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last pages, and the real thing. Set up your Museum of Deep Time on a table, a shelf or a stretch of floor. Put out, in order of time: your 45-step walk drawn as a strip, your mould and cast, your halving graph, your joined-up southern lands and India map, your tree of eight neighbours, your bar graph of thirty, your dal-hunt table, your arm-and-flipper drawing, your crater results, your hand and footprint, your copying chain, and your neighbour count. Write a small label for each: what it is, and the one idea it shows. Invite your family and guide them through, oldest exhibit first. Then choose one thing to do for a living neighbour and write it on the last page with a date: a shallow bowl of water kept filled, a patch of native plants, your count repeated every month for a year and shared with a grown-up through a bird or tree count that people across India join, or a letter to your school or ward about a pond or a tree.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Deep Time Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: all of Earth's time walked out in 45 steps and drawn as a strip, a mould and a cast, a halving graph that works as a clock, the southern lands fitted back together and a map of India's fossil sites, a family tree of eight living neighbours, a bar graph of thirty measured seeds, a table of natural selection played with dal over four generations, their own arm drawn beside a whale's flipper, crater measurements, a hand and a footprint with their ratios, a copying chain that branches like a family tree, the beginnings stories their own family tells, and a count of the living beings outside their door. They also have a small museum they built and guided their family through, one promise to a living neighbour with a date on it, and a list of questions that science has not yet answered."
+ }
+}

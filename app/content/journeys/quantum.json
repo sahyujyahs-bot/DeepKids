@@ -1,0 +1,2842 @@
+{
+ "id": "quantum",
+ "name": "Atoms and Quantum Physics",
+ "for": [
+  "Quantum Physics",
+  "Atoms & Particles"
+ ],
+ "match": [
+  "quantum",
+  "atom",
+  "atoms",
+  "particle",
+  "electron",
+  "photon",
+  "proton",
+  "neutron",
+  "nucleus",
+  "quark",
+  "subatomic",
+  "wave particle"
+ ],
+ "about": "Twelve sessions that take a child from tearing a strip of paper in half to the open questions of today's physics: atoms and what is inside them, light as wave and as photon, energy steps and colours, chance, tunnelling and the Sun, the quantum physics in the body and the phone, particles and antimatter. Every session has an experiment with things from an ordinary home, real maths, and the people who found things out, with Indian scientists and overlooked women given their due, and nothing is made simpler by making it untrue.",
+ "sessions": [
+  {
+   "id": "small",
+   "n": 1,
+   "title": "How small can a piece get?",
+   "question": "If I keep tearing a piece of paper in half, will I ever reach a piece that cannot be made smaller?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at the back of your hand, then at a page, then at water in a glass. All three look smooth and whole. For more than two thousand years people argued about this: is stuff smooth all the way down, or is everything built from tiny separate pieces, far too small to see? Today you begin with the same test the first thinkers used. You need only a strip of paper.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M6 10H114V18H6Z"
+       ],
+       [
+        "paper",
+        "M6 24H60V32H6Z"
+       ],
+       [
+        "paper",
+        "M6 38H33V46H6Z"
+       ],
+       [
+        "paper",
+        "M6 52H19.5V58H6Z"
+       ],
+       [
+        "fold",
+        "M60 8V20"
+       ],
+       [
+        "fold",
+        "M33 22V34"
+       ],
+       [
+        "fold",
+        "M19.5 36V48"
+       ]
+      ],
+      "text": [
+       [
+        90,
+        30,
+        "half"
+       ],
+       [
+        60,
+        44,
+        "half of the half"
+       ],
+       [
+        50,
+        57,
+        "and again"
+       ]
+      ],
+      "caption": "A long strip of paper, and under it the same strip halved once, twice and three times. Each piece is half as long as the one above."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The halving race, and a drop that spreads on its own",
+     "need": "One page from an old notebook or a newspaper, a ruler, a clear glass of water, and one drop of ink, food colour or strong tea decoction.",
+     "steps": [
+      {
+       "t": "Tear a long strip off the page, about two fingers wide. Measure how long the strip is and write the number down."
+      },
+      {
+       "t": "Fold the strip in half, press the fold hard with your nail, and tear along the fold. Put one half aside. That was halving number 1."
+      },
+      {
+       "t": "Halve the piece in your hand again. Keep going, and count every halving out loud. Stop when your fingers cannot fold or tear the piece any more."
+      },
+      {
+       "t": "Look at your last piece beside the ruler. Is it wider than one millimetre, or smaller? Keep all the pieces in a row for your notebook."
+      },
+      {
+       "t": "Now the second test. Fill the glass and let the water stand until it is completely still. Let one drop of ink fall in. Do not stir, do not touch the glass. Look again after 1 minute, 5 minutes and at the end of the session."
+      }
+     ],
+     "record": [
+      {
+       "k": "len",
+       "label": "Length of your strip at the start",
+       "unit": "cm"
+      },
+      {
+       "k": "halves",
+       "label": "Halvings before your fingers gave up",
+       "unit": "halvings"
+      },
+      {
+       "k": "ink",
+       "label": "What the ink had done by the end (a few words)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Imagine fingers and scissors as fine as you like. Starting from a strip 30 cm long, about how many halvings would bring you down to a piece as wide as one atom?",
+     "options": [
+      "About 30",
+      "About 1,000",
+      "About a million"
+     ],
+     "answer": 0,
+     "why": "About 30. Most people guess a far bigger number, because atoms are so small. But halving shrinks things very fast: ten halvings make a piece about a thousand times smaller, twenty make it a million times smaller, and thirty make it a billion times smaller. You managed {halves} of the thirty with your own fingers."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Halving a 30 cm strip",
+      "steps": [
+       0,
+       30,
+       0
+      ],
+      "start": 300000000,
+      "factor": 0.5,
+      "step": "halvings",
+      "unit": "nanometres"
+     },
+     "do": "The strip is 30 cm long, which is 300 million nanometres (a nanometre is a millionth of a millimetre). Slide to add halvings one at a time. Stop at the number your own fingers reached. Then go on to 10, to 20 and to 30.",
+     "see": "After 10 halvings the piece is about 293,000 nanometres long, a third of a millimetre. After 20 it is about 286 nanometres, smaller than a bacterium and shorter than a wave of light. After 30 it is about 0.28 of a nanometre, which is roughly the width of one atom. The bars soon become too small to draw: the numbers go on long after the eye gives up."
+    },
+    {
+     "type": "know",
+     "title": "Atoms: what we know so far",
+     "text": "Everything you can touch, pour or breathe is made of atoms. They are real, separate pieces, and they are small in a way that is hard to believe: most atoms are between one tenth and one half of a nanometre across. A nanometre is one millionth of a millimetre. A human hair is several hundred thousand atoms wide. One drop of water holds more than a thousand billion billion water molecules, each made of three atoms.\n\nAtoms come in kinds, called elements. At the time of writing 118 elements are known, and around ninety of them are found in nature on Earth. Gold is made only of gold atoms, and the oxygen you breathe only of oxygen atoms. Water is hydrogen atoms and oxygen atoms joined together.\n\nThe word atom comes from a Greek word meaning 'cannot be cut'. The name stuck, but it turned out to be wrong: an atom has parts, and can be broken. You meet the parts in the next session. What stays true is this: if you break a gold atom, the pieces are no longer gold. An atom is the smallest piece of an element that is still that element.",
+     "unit": "sci.the-very-small.atoms"
+    },
+    {
+     "type": "know",
+     "title": "How we know, when nobody can see them",
+     "text": "Your ink drop is a clue. Nobody stirred the glass, yet the colour moved. Part of that is slow currents in the water. But even in perfectly still water the colour spreads, more slowly, because water molecules never stop moving and they knock the ink about.\n\nIn 1827 the botanist Robert Brown looked through a microscope at tiny specks that had come out of pollen grains into water. The specks jiggled without rest, and so did specks of dust and stone. In 1905 Albert Einstein worked out the maths: if water is made of molecules, their uneven knocks must make small specks jiggle by an amount you can calculate. From 1908 Jean Perrin in Paris measured the jiggling with great care. It matched. That was when the last serious doubters accepted that atoms are real.\n\nToday there are microscopes that feel a surface with a needle whose tip is a single atom. The first was built in 1981 by Gerd Binnig and Heinrich Rohrer in Zurich. The pictures show rows of bumps, one bump for each atom. Be clear about what these pictures are: maps made by feeling, not photographs. Waves of light are thousands of times wider than an atom, so light cannot show one. You will see why in session 3, and how the needle works in session 9.",
+     "unit": "sci.materials.what-is-it-made-of"
+    },
+    {
+     "type": "math",
+     "title": "Thirty halvings",
+     "text": "Halving again and again is the same as dividing by 2 again and again. The useful thing to remember is that ten halvings divide by 1,024, which is close to one thousand.",
+     "worked": [
+      {
+       "t": "One halving of a 30 cm strip.",
+       "eq": "30 ÷ 2 = 15 cm"
+      },
+      {
+       "t": "Ten halvings: divide by about a thousand.",
+       "eq": "30 cm ÷ 1,000 = 0.03 cm"
+      },
+      {
+       "t": "Twenty halvings: divide by about a million (a thousand thousands).",
+       "eq": "30 cm ÷ 1,000,000 = 0.00003 cm"
+      },
+      {
+       "t": "Thirty halvings: divide by about a billion (a thousand millions).",
+       "eq": "30 cm ÷ 1,000,000,000 = 0.00000003 cm = 0.3 nanometre"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your fingers managed {halves} halvings. How many more would it take to reach 30?",
+       "a": "30 minus your number. If you did 8, there are 22 still to go.",
+       "hint": "Take your number away from 30."
+      },
+      {
+       "q": "After 3 halvings, how long is a 30 cm strip?",
+       "a": "3.75 cm. 30, then 15, then 7.5, then 3.75.",
+       "hint": "Halve three times: 30 → 15 → 7.5 → ?"
+      },
+      {
+       "q": "Why do so few halvings reach something as tiny as an atom?",
+       "a": "Because each halving works on what is already small. The pieces do not shrink by the same amount each time; they shrink by the same share, and that adds up to a billion times after only 30 steps.",
+       "hint": "Compare what the 1st halving removes (15 cm) with what the 10th removes."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Kanada and the Vaisheshika thinkers, Jain thinkers, and Leucippus and Democritus",
+     "when": "Somewhere between about 2,600 and 2,200 years ago; the exact dates are not known",
+     "where": "India and Greece, separately",
+     "text": "These thinkers did your halving race in their heads. In India, Kanada, who is named as the founder of the Vaisheshika school, reasoned that cutting cannot go on for ever, so there must be a last, smallest piece. The Sanskrit word is paramanu. The Vaisheshika texts say that paramanus cannot be seen, are never destroyed, and join in twos and then in threes to build the things we see. Jain thinkers also taught that matter is built of paramanus. In Greece, Leucippus and his student Democritus reached a similar idea and called the piece atomos.\n\nNone of them could test the idea. It was careful reasoning, not experiment, and their atoms are not the same as the atoms of today's science. Other great thinkers, such as Aristotle in Greece, argued just as carefully that matter is smooth and can be cut for ever. For two thousand years nobody could say who was right.",
+     "credit": "Many books begin the story of the atom with Democritus alone. The Indian schools reasoned their way to the idea on their own, and Leucippus, who taught Democritus, is hardly ever mentioned."
+    },
+    {
+     "type": "history",
+     "title": "From an idea to a fact",
+     "when": "1803 to 1909",
+     "text": "In the first years of the 1800s John Dalton, a teacher in Manchester, noticed that elements always join in fixed, simple shares by weight. He argued that this makes sense only if each element comes in atoms with a weight of their own. Chemists used his idea for a hundred years.\n\nEven so, around 1900 well-known scientists such as Ernst Mach and Wilhelm Ostwald still said that atoms were only a handy way of thinking, since nobody had seen one. After Jean Perrin's measurements, Ostwald changed his mind in public. Changing your mind when the evidence comes in is science working as it should."
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 1 of your quantum book. Stick your paper pieces in a row, biggest to smallest, and number the halvings. Under them write: 'I reached halving number __. An atom is at about halving number 30.' Then draw what your ink drop looked like at the start and at the end."
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "n": 2,
+   "title": "What is inside an atom?",
+   "question": "Nobody can see inside an atom. So how did anyone find out what is in there?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "When someone hands you a wrapped present, you find out about the inside without opening the paper: you shake it, weigh it in your hand, tap it. Scientists study the inside of an atom in the same spirit. They throw something small and fast at the atom and watch how it bounces. Today you do this with marbles and a hidden object.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M30 20H90V54H30Z"
+       ],
+       [
+        "fold",
+        "M51 37A9 9 0 1 0 69 37A9 9 0 1 0 51 37Z"
+       ],
+       [
+        "red",
+        "M8 30L28 30M26.1 28.9L28 30L26.1 31.1"
+       ],
+       [
+        "red",
+        "M8 44L28 44M26.1 42.9L28 44L26.1 45.1"
+       ],
+       [
+        "thin",
+        "M30 30H52L40 12"
+       ],
+       [
+        "thin",
+        "M30 44H52L46 62"
+       ],
+       [
+        "dark",
+        "M4.4 30A1.6 1.6 0 1 0 7.6 30A1.6 1.6 0 1 0 4.4 30Z"
+       ],
+       [
+        "dark",
+        "M4.4 44A1.6 1.6 0 1 0 7.6 44A1.6 1.6 0 1 0 4.4 44Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "board, raised a little"
+       ],
+       [
+        60,
+        39,
+        "?"
+       ],
+       [
+        16,
+        62,
+        "marbles in"
+       ]
+      ],
+      "caption": "A board seen from above with a hidden round object under it, drawn as a dotted circle. Two marbles roll in from the left, hit the hidden object and bounce out at the top and bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the hidden shape",
+     "need": "A big flat book, tray or sheet of cardboard; four erasers or bottle caps to raise it a little; a helper; a few objects to hide (an upturned steel katori, a matchbox, a small box set cornerwise); 10 marbles or large round seeds such as dried peas or kabuli chana; paper and pencil.",
+     "steps": [
+      {
+       "t": "Turn your back. Your helper places one object on the floor and covers it with the board, resting on the four erasers, so that marbles can roll under but you cannot see in."
+      },
+      {
+       "t": "Roll marbles under the board, one at a time, from every side. Watch where each one comes out. Did it go straight through, turn aside, or come back to you?"
+      },
+      {
+       "t": "On paper, draw the board as a rectangle. For each marble draw a line going in and a line coming out."
+      },
+      {
+       "t": "Look at your lines. Where must the hidden thing be? Is its edge round or flat? Draw your guess, then lift the board and check."
+      },
+      {
+       "t": "Round two. Your helper hides one very small thing, such as a single bottle cap, in the middle of the biggest board you have. Roll 20 marbles from 20 different places along one side, without aiming. Count how many hit something."
+      }
+     ],
+     "record": [
+      {
+       "k": "shape",
+       "label": "Was your guess of the shape right? (yes, nearly, no)",
+       "unit": ""
+      },
+      {
+       "k": "hits",
+       "label": "Round two: marbles that hit the small thing",
+       "unit": "out of 20"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In 1909 two researchers fired tiny, fast particles at a leaf of gold about a thousand atoms thick. Everyone expected the particles to fly through with hardly a wobble. What happened?",
+     "options": [
+      "Every particle went straight through",
+      "Every particle bounced back",
+      "Nearly all went through, but about 1 in 8,000 bounced back towards the source"
+     ],
+     "answer": 2,
+     "why": "Nearly all went through, and about 1 in 8,000 came back. Nobody had expected even one. It was like your round two: most marbles pass, and now and then one hits something small and hard. The surprise told them that an atom has a tiny, heavy centre."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M57.5 40A2.5 2.5 0 1 0 62.5 40A2.5 2.5 0 1 0 57.5 40Z"
+       ],
+       [
+        "fold",
+        "M30 40A30 30 0 1 0 90 40A30 30 0 1 0 30 40Z"
+       ],
+       [
+        "red",
+        "M6.2 18A1.8 1.8 0 1 0 9.8 18A1.8 1.8 0 1 0 6.2 18Z"
+       ],
+       [
+        "red",
+        "M6.2 62A1.8 1.8 0 1 0 9.8 62A1.8 1.8 0 1 0 6.2 62Z"
+       ],
+       [
+        "red",
+        "M6.2 41A1.8 1.8 0 1 0 9.8 41A1.8 1.8 0 1 0 6.2 41Z"
+       ],
+       [
+        "thin",
+        "M8 18H112M8 62H112"
+       ],
+       [
+        "thin",
+        "M8 41L56 40.5"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "dotted ring: the edge of the atom (not to scale)"
+       ],
+       [
+        60,
+        33,
+        "nucleus"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M8 18L112 18",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M8 62L112 62",
+        "dur": 3.4,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M8 41L56 40.5L8 36",
+        "dur": 3.8,
+        "loop": true
+       }
+      ],
+      "caption": "Three fast particles fly at an atom from the left. Two pass straight through. The third is aimed almost exactly at the tiny nucleus in the middle and bounces back the way it came."
+     },
+     "do": "Watch the three red particles. Two miss the centre. One is aimed almost straight at it.",
+     "see": "The two that miss fly straight on. The one that meets the centre is thrown back. In the real experiment the centre is far smaller than in this picture, so only about 1 particle in 8,000 came back. The particle and the centre both carry positive electric charge, and like charges push each other away: the particle is turned round by that push without ever touching."
+    },
+    {
+     "type": "know",
+     "title": "The first part to be found: the electron, 1897",
+     "text": "In 1897 J. J. Thomson, in Cambridge, studied a glowing beam inside a glass tube with the air pumped out. He showed that the beam is a stream of particles, each with negative electric charge and each far lighter than the lightest atom, hydrogen: about 1,800 times lighter, by today's measurements. He got the same particles whatever metal he used. So they must be a part of every atom. They were named electrons.\n\nA whole atom has no electric charge overall, so somewhere in it there must be positive charge to balance the electrons. Thomson made a fair guess: the positive charge is spread through the whole atom like the dough of a laddu, with the electrons dotted in it like raisins. A good guess in science is one you can test. Twelve years later his own former student, Ernest Rutherford, had it tested."
+    },
+    {
+     "type": "know",
+     "title": "The nucleus, 1909 to 1911",
+     "text": "In Manchester, Hans Geiger and Ernest Marsden fired alpha particles at thin gold. Alpha particles are fast, positively charged particles that shoot out of some radioactive elements. The two men sat for hours in a darkened room, counting faint flashes on a small screen through a microscope, each flash being one particle landing.\n\nIf Thomson's laddu picture were right, nothing in a gold atom could turn a fast alpha particle round. But some came back. In 1911 Rutherford worked out what that means. All the positive charge, and almost all the weight, of an atom sits in a tiny centre: the nucleus. The electrons are outside it.\n\nLater the nucleus was found to have parts too. The proton, with positive charge, was named by Rutherford in 1920. The neutron, with no charge, was found by James Chadwick in 1932. The number of protons decides which element an atom is: 1 for hydrogen, 6 for carbon, 79 for gold.\n\nOne caution. You may see atoms drawn as a little Sun with planets going round. Physicists gave that picture up in the 1920s. Electrons do not circle like planets, and an atom is not 'mostly empty': each electron is spread through the atom as a kind of cloud. Sessions 5 and 6 show what that means.",
+     "unit": "sci.the-very-small.inside-the-atom"
+    },
+    {
+     "type": "math",
+     "title": "A mustard seed on a cricket pitch",
+     "text": "A gold atom is about 20,000 times wider than its nucleus. (For other atoms the number is anywhere between about 10,000 and 100,000.) Scale it up to things you know.",
+     "worked": [
+      {
+       "t": "Let the nucleus be a mustard seed, 1 mm across. The atom is 20,000 times wider.",
+       "eq": "1 mm × 20,000 = 20,000 mm"
+      },
+      {
+       "t": "Change millimetres to metres. There are 1,000 mm in a metre.",
+       "eq": "20,000 ÷ 1,000 = 20 m"
+      },
+      {
+       "t": "A cricket pitch is about 20 m long. So: a mustard seed in the middle of a circle as wide as a cricket pitch is long.",
+       "eq": "seed : pitch = nucleus : atom"
+      },
+      {
+       "t": "Yet that seed holds more than 999 parts in every 1,000 of the atom's weight.",
+       "eq": "nucleus > 99.9% of the mass"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In round two, {hits} of your 20 marbles hit the small thing. What fraction is that?",
+       "a": "Your number over 20. For example 3 hits is 3/20.",
+       "hint": "Hits on top, 20 below."
+      },
+      {
+       "q": "If 1 particle in 8,000 bounces back, about how many bounce back out of 80,000?",
+       "a": "About 10.",
+       "hint": "80,000 is ten lots of 8,000."
+      },
+      {
+       "q": "If the nucleus were a marble 1 cm across, how wide would the gold atom be?",
+       "a": "20,000 cm, which is 200 metres.",
+       "hint": "1 cm × 20,000, then divide by 100 to get metres."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ernest Marsden and Hans Geiger",
+     "when": "Marsden 1889 to 1970; Geiger 1882 to 1945. The experiment: 1909",
+     "where": "Manchester, England",
+     "text": "Ernest Marsden was 20 years old and had not yet finished his degree. Rutherford wanted to give him a small project to learn on, and suggested he check whether any alpha particles came backwards off a metal sheet. Nobody thought any would. Marsden looked, and found them. He and Geiger then counted carefully and published the result in 1909 under their two names.\n\nRutherford said later that it was the most incredible thing that had happened to him in his life, as if you fired a huge shell at a sheet of tissue paper and it came back and hit you. Marsden later moved to New Zealand and worked in science there for the rest of his life.",
+     "credit": "This is nearly always called 'Rutherford's gold foil experiment'. Rutherford asked the question and explained the answer; the watching and counting, flash by flash in the dark, were done by Geiger and Marsden."
+    },
+    {
+     "type": "history",
+     "title": "Thirty-five years to take the atom apart",
+     "when": "1897 to 1932",
+     "text": "1897: Thomson finds the electron. 1909: Geiger and Marsden see alpha particles bounce back. 1911: Rutherford explains it with the nucleus. 1920: the proton gets its name. 1932: Chadwick finds the neutron.\n\nOne person usually left out of this story is Harriet Brooks (1876 to 1933), Rutherford's first research student, in Canada. She did early work on radioactivity, including on the radioactive gas now called radon. When she became engaged to be married, the women's college where she taught told her she would have to give up her post. She wrote back that it was her duty to her work and to women not to accept that. In those years many women scientists were pushed out in the same way."
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw your map from the hidden-shape game, with the lines of every marble. Under it draw a tiny dot in the middle of a long line and label it 'mustard seed on a cricket pitch: the nucleus in a gold atom'. Write one sentence: how did people learn about the nucleus without seeing it?"
+    }
+   ]
+  },
+  {
+   "id": "wave",
+   "n": 3,
+   "title": "Is light a wave?",
+   "question": "What is light? How could I tell a wave from a stream of tiny balls?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Tap still water with two fingers and two sets of rings spread out. Where the rings meet they pass straight through each other, which two balls could never do. And where they cross they add up: where two crests meet the water rises higher, and where a crest meets a dip the water lies flat. Adding up and cancelling out is the mark of a wave. Today you look for that mark in light.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M37 40A8 8 0 1 0 53 40A8 8 0 1 0 37 40Z"
+       ],
+       [
+        "thin",
+        "M29 40A16 16 0 1 0 61 40A16 16 0 1 0 29 40Z"
+       ],
+       [
+        "thin",
+        "M21 40A24 24 0 1 0 69 40A24 24 0 1 0 21 40Z"
+       ],
+       [
+        "thin",
+        "M13 40A32 32 0 1 0 77 40A32 32 0 1 0 13 40Z"
+       ],
+       [
+        "thin",
+        "M67 40A8 8 0 1 0 83 40A8 8 0 1 0 67 40Z"
+       ],
+       [
+        "thin",
+        "M59 40A16 16 0 1 0 91 40A16 16 0 1 0 59 40Z"
+       ],
+       [
+        "thin",
+        "M51 40A24 24 0 1 0 99 40A24 24 0 1 0 51 40Z"
+       ],
+       [
+        "thin",
+        "M43 40A32 32 0 1 0 107 40A32 32 0 1 0 43 40Z"
+       ],
+       [
+        "dark",
+        "M43.5 40A1.5 1.5 0 1 0 46.5 40A1.5 1.5 0 1 0 43.5 40Z"
+       ],
+       [
+        "dark",
+        "M73.5 40A1.5 1.5 0 1 0 76.5 40A1.5 1.5 0 1 0 73.5 40Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "two sets of rings"
+       ],
+       [
+        60,
+        77,
+        "they cross, add up and cancel"
+       ]
+      ],
+      "caption": "Two sets of spreading rings on water, from two points side by side. The rings overlap and cross each other in the middle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch light behaving like a wave",
+     "need": "A wide plate or thali with a little water; a thin cotton cloth such as a handkerchief or a dupatta; at night, one small light far away (a street lamp, a torch at the far end of the room, the tiny lamp on a charger).",
+     "steps": [
+      {
+       "t": "Water first. Tap the middle of the water with one finger, gently and steadily, and watch the rings."
+      },
+      {
+       "t": "Now tap with two fingers a little apart, both at the same moment, again and again. Look for places where the water heaves and thin lines between them where it stays almost calm. A lamp overhead helps you see them."
+      },
+      {
+       "t": "Now light. After dark, stretch the cloth tight and hold it close to one eye. Look through it at the small far-away light. You should see not one light but a pattern of bright spots, often in a cross or a grid, with coloured edges. Count the spots."
+      },
+      {
+       "t": "Turn the cloth slowly, like a steering wheel. What does the pattern do?"
+      },
+      {
+       "t": "Try a finer cloth, with threads closer together. Are the spots nearer to each other, or further apart?"
+      },
+      {
+       "t": "Last, hold two fingers very close together in front of one eye and look at the light through the narrow gap. Bring the fingers closer until thin dark lines appear in the gap."
+      }
+     ],
+     "safety": "Never look at the Sun, and never look into a laser. Use only a small, far-away lamp.",
+     "record": [
+      {
+       "k": "spots",
+       "label": "Bright spots you counted through the cloth",
+       "unit": "spots"
+      },
+      {
+       "k": "finer",
+       "label": "With the finer cloth the spots were (closer / further apart)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Suppose light were made of tiny balls flying in straight lines. What would you see when you look at a far lamp through the cloth?",
+     "options": [
+      "One lamp, only a little dimmer",
+      "A grid of many bright spots",
+      "Nothing at all"
+     ],
+     "answer": 0,
+     "why": "Balls would pass straight through the holes or be stopped by the threads, so you would see one dimmer lamp. You saw {spots} spots. The extra spots are what waves do: after each tiny gap the light spreads out, and the spread-out waves from many gaps add up in some directions and cancel in others."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Move the first slider and watch the humps crowd together or spread apart. Then move the second slider and watch them grow taller or flatter.",
+     "see": "The distance from one crest to the next is called the wavelength. For light, wavelength is colour: red light has the longest waves you can see and violet the shortest. The height of the wave is brightness. A finer cloth spread your spots further apart, and red light is spread more than blue, which is why your spots had coloured edges."
+    },
+    {
+     "type": "know",
+     "title": "Light plus light can make darkness",
+     "text": "Around 1700 the two greatest scientists in Europe disagreed. Isaac Newton thought light was a stream of tiny particles. Christiaan Huygens thought it was a wave. Newton was so famous that for a hundred years most people simply took his side.\n\nIn the first years of the 1800s Thomas Young, a doctor in London, let light from one source pass through two narrow openings very close together. On the wall behind he saw a row of bright and dark bands. At the dark bands, light from one opening had met light from the other and the two had cancelled. Balls cannot cancel each other. Waves can. You saw the same thing through your cloth and between your fingers.\n\nIn the 1860s James Clerk Maxwell worked out what is waving: electric and magnetic fields, travelling together at about 300,000 kilometres every second. Unlike sound or water waves, light needs nothing to travel in. It crosses empty space, which is how sunlight reaches you.",
+     "unit": "sci.light.what-is-light"
+    },
+    {
+     "type": "know",
+     "title": "One family of waves",
+     "text": "Maxwell's maths said there should be waves of the same kind far longer and far shorter than any light the eye can see. They were found one after another. Radio waves can be metres or kilometres long. Microwaves are centimetres or millimetres. Then come infrared, the narrow band we see, ultraviolet, X-rays and gamma rays, each shorter than the last. They are all the same thing, differing only in wavelength. Your eyes pick up only a thin slice of the family.",
+     "unit": "sci.light.invisible-light"
+    },
+    {
+     "type": "math",
+     "title": "How long is a wave of light?",
+     "text": "Waves of light are measured in nanometres. There are 1,000,000 nanometres in one millimetre. Red light is about 700 nanometres from crest to crest, green-blue about 500, violet about 400.",
+     "worked": [
+      {
+       "t": "How many green-blue waves fit in one millimetre?",
+       "eq": "1,000,000 ÷ 500 = 2,000 waves"
+      },
+      {
+       "t": "Many hairs are about 0.07 mm wide. How many waves fit across one?",
+       "eq": "2,000 × 0.07 = 140 waves"
+      },
+      {
+       "t": "An atom is about 0.2 nanometres wide. How many atoms fit along one wave?",
+       "eq": "500 ÷ 0.2 = 2,500 atoms"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many waves of violet light (400 nanometres) fit in one millimetre?",
+       "a": "2,500.",
+       "hint": "1,000,000 ÷ 400."
+      },
+      {
+       "q": "One wave of light is as long as about 2,500 atoms in a row. Why does that mean no light microscope can ever show a single atom?",
+       "a": "A wave cannot show details much smaller than itself. It washes over an atom the way a big sea wave washes over a pebble without changing shape.",
+       "hint": "Think of trying to feel a grain of sand while wearing a thick boxing glove."
+      },
+      {
+       "q": "The gaps in your cloth are perhaps a fifth of a millimetre. About how many green-blue waves wide is that?",
+       "a": "About 400.",
+       "hint": "2,000 waves in a millimetre; take one fifth."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jagadish Chandra Bose",
+     "when": "1858 to 1937; his short-wave experiments were done from 1894 to 1900",
+     "where": "Presidency College, Calcutta (now Kolkata)",
+     "text": "Bose taught physics at Presidency College, where he was at first offered much less pay than British professors for the same work. He refused to accept any salary for three years in protest, and went on teaching, until the college gave way. He had no proper laboratory, so he built his instruments himself in a very small room.\n\nWith them he made and detected waves only 5 millimetres long, far shorter than anyone else was using, and showed that they behave just as light does: they reflect, bend and can be blocked or turned by the right materials. In 1895, at a public showing in Calcutta, his waves passed through walls, rang a bell and set off a small charge of gunpowder in another room. Waves of this length are used today in radar and in fast phone networks. Bose did not want to earn money from patents; he believed discoveries should be free for all to use.",
+     "credit": "A study published in 1998 by the engineers' society IEEE found that the detector used for Guglielmo Marconi's famous radio signal across the Atlantic in 1901 was a design of Bose's, used without his name. Marconi shared the Nobel Prize in 1909. Bose is not the S. N. Bose you will meet next session: there are two great physicists called Bose in this story."
+    },
+    {
+     "type": "history",
+     "title": "The bright spot that was meant as a joke",
+     "when": "About 1020, and 1818",
+     "text": "A thousand years ago in Cairo, Ibn al-Haytham, who was born in Basra, tested ideas about light in a darkened room and wrote the Book of Optics. He showed by experiment that we see because light comes into the eye from things, and that light travels in straight lines. He is one of the first people known to have insisted that an idea about nature must be tested.\n\nIn 1818 the young French engineer Augustin Fresnel entered a wave theory of light in a competition. One of the judges, Siméon Poisson, believed in particles and set out to make the wave idea look silly. He calculated that, if Fresnel were right, the shadow of a small round disc would have a bright spot exactly in its middle, which he thought was plainly absurd. Another judge, François Arago, did the experiment. The bright spot was there."
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw the pattern of spots you saw through the cloth, with the colours at their edges. Beside it write what a stream of tiny balls would have shown instead, and one sentence beginning 'Light must be a wave because…'. Keep this page: next session something will not fit."
+    }
+   ]
+  },
+  {
+   "id": "photon",
+   "n": 4,
+   "title": "Or is light made of pieces?",
+   "question": "Last time light was a wave. So why does light arrive in separate little packets?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Listen to rain on a tin roof. In a light drizzle you hear each drop: tick, tick, tick. In a downpour the ticks join into one steady roar, and from far away the roar sounds smooth. Is a bright light a truly smooth thing, or a roar made of separate ticks, too many and too small to tell apart? Around 1900 physicists were forced to ask exactly this.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M20 58L100 46L104 52L24 64Z"
+       ],
+       [
+        "dark",
+        "M38.8 14A1.2 1.2 0 1 0 41.2 14A1.2 1.2 0 1 0 38.8 14Z"
+       ],
+       [
+        "dark",
+        "M56.8 24A1.2 1.2 0 1 0 59.2 24A1.2 1.2 0 1 0 56.8 24Z"
+       ],
+       [
+        "dark",
+        "M70.8 10A1.2 1.2 0 1 0 73.2 10A1.2 1.2 0 1 0 70.8 10Z"
+       ],
+       [
+        "dark",
+        "M84.8 30A1.2 1.2 0 1 0 87.2 30A1.2 1.2 0 1 0 84.8 30Z"
+       ],
+       [
+        "dark",
+        "M48.8 38A1.2 1.2 0 1 0 51.2 38A1.2 1.2 0 1 0 48.8 38Z"
+       ],
+       [
+        "thin",
+        "M40 16V22M58 26V32M72 12V18M86 32V38M50 40V46"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "grains fall one at a time"
+       ],
+       [
+        62,
+        68,
+        "tick, tick, tick on the plate"
+       ]
+      ],
+      "caption": "A tilted steel plate with single grains falling onto it one at a time, each making its own tick."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ticks and a roar, and a glow that red light cannot wake",
+     "need": "A steel plate; a spoonful of rice, ragi or mustard seeds; a phone with a camera and a torch. If you have them: something that glows in the dark (a sticker, a toy, the hands of a watch) and a piece of red see-through plastic, a red sweet wrapper or a red balloon skin.",
+     "steps": [
+      {
+       "t": "Hold the plate tilted over a bowl. From pinched fingers let the grains fall one at a time. Count the ticks in 10 seconds."
+      },
+      {
+       "t": "Now pour the rest in a steady stream. You hear a hiss, not ticks. It is the same grains. Only the number each second has changed."
+      },
+      {
+       "t": "In a very dark room, point the phone camera at the darkest corner and look at the screen. The picture is speckled and it shimmers. Part of that speckle comes from the camera's own electronics. Part of it is there because light arrives at the camera as separate packets, and in the dark there are few enough for the count to be uneven."
+      },
+      {
+       "t": "If you have a glow-in-the-dark thing: keep it in a closed drawer for 10 minutes so that it stops glowing. Cover the phone torch with the red plastic and shine red light on it for one whole minute. Take it into the dark. Is it glowing?"
+      },
+      {
+       "t": "Now shine the bare white torch on it for only 5 seconds. Take it into the dark again."
+      }
+     ],
+     "record": [
+      {
+       "k": "ticks",
+       "label": "Ticks you counted in 10 seconds",
+       "unit": "ticks"
+      },
+      {
+       "k": "red",
+       "label": "Glow after one minute of red light (none / faint / bright)",
+       "unit": ""
+      },
+      {
+       "k": "white",
+       "label": "Glow after 5 seconds of white light (none / faint / bright)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "When light shines on a clean piece of the metal sodium, electrons can be knocked out of the metal. Which light knocks electrons out?",
+     "options": [
+      "Very bright red light, because it carries the most energy in total",
+      "Dim violet light, even when it is very faint; red light never does, however bright",
+      "Both, if you wait long enough"
+     ],
+     "answer": 1,
+     "why": "Dim violet light does it at once. Red light never does, even if it is blinding and you wait all day. If light were only a smooth wave, bright red light should shake electrons loose in the end. That it never does was the puzzle. It is the same kind of thing you may have seen with your glow test: a whole minute of red did little, and a few seconds of white, which contains blue and violet, did a lot."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Wavelength of the light shining on sodium metal",
+      "min": 300,
+      "max": 700,
+      "start": 650,
+      "unit": "nanometres",
+      "show": [
+       {
+        "at": [
+         300,
+         399
+        ],
+        "say": "Ultraviolet, which the eye cannot see. Each packet of light carries a lot of energy. Electrons fly out of the metal fast."
+       },
+       {
+        "at": [
+         400,
+         510
+        ],
+        "say": "Violet, blue and green-blue light. Each packet has enough energy to free an electron. Electrons come out, and the shorter the wave the faster they leave. Making the light brighter gives more electrons, not faster ones."
+       },
+       {
+        "at": [
+         511,
+         540
+        ],
+        "say": "Green. You are at the edge for sodium, near 525 nanometres. The exact edge depends on how clean the metal surface is. Each packet has only just enough energy, or just too little."
+       },
+       {
+        "at": [
+         541,
+         700
+        ],
+        "say": "Yellow, orange and red light. No electrons come out at all. Turning the brightness up changes nothing: every packet is too small, and an electron cannot save up two."
+       }
+      ]
+     },
+     "do": "Start at red, 650. Slide slowly towards violet and find the place where electrons first appear.",
+     "see": "There is a sharp edge. On the long-wave side nothing happens, however bright the light. On the short-wave side electrons come out at once, however dim. Colour decides whether anything happens; brightness only decides how many."
+    },
+    {
+     "type": "know",
+     "title": "Planck's lumps and Einstein's packets",
+     "text": "In 1900 Max Planck, in Berlin, was trying to explain the colour of the glow from hot things: why iron in a forge goes from dull red to orange to yellow-white as it heats. The best physics of the day gave a nonsense answer. Planck found that the sums came out right only if hot matter gives out light energy in fixed lumps, never in between. The size of a lump is set by the colour of the light: the faster the wave wiggles, the bigger the lump. Planck did not like his own idea. He called it an act of desperation.\n\nIn 1905 Albert Einstein took it seriously. He proposed that light itself travels as separate packets of energy. Violet packets carry nearly twice the energy of red ones. One electron is knocked out by one packet. A red packet is too small for sodium, and a million red packets do not help, because each electron meets them one at a time. That explains the sharp edge you found with the slider.\n\nRobert Millikan, in Chicago, thought the idea must be wrong and spent ten years measuring in order to show it. By 1916 his measurements had proved Einstein right, and he said so. In 1923 Arthur Compton showed that X-ray packets bounce off electrons like one ball off another. The packets were named photons in 1926.",
+     "unit": "sci.the-very-small.light-wave-or-packet"
+    },
+    {
+     "type": "know",
+     "title": "So which is it: wave or packet?",
+     "text": "Both sets of experiments are real, and nobody can throw either away. Light spreads, bends round threads and cancels itself, as only a wave does. Light also arrives in whole packets, one here, one there, never half a packet, as only a particle does.\n\nSo light is not a tiny ball, and it is not a ripple like the ones on water. It is something we have no everyday picture for, because nothing we can hold behaves like this. 'Wave' and 'particle' are two borrowed words, each of which fits part of the time.\n\nWhat physicists can do is describe it exactly with maths. In that maths the wave tells you where the packets are likely to land. Next session you will build that with your own hands, one dot at a time."
+    },
+    {
+     "type": "math",
+     "title": "Counting photons",
+     "text": "If photons are separate, why does a lamp look perfectly smooth? Because there are so many of them. One watt of green light, about what a bright torch gives out, is roughly 3 billion billion photons every second.",
+     "worked": [
+      {
+       "t": "A thousand has 3 zeros, a million has 6, a billion has 9.",
+       "eq": "1,000,000,000 = one billion"
+      },
+      {
+       "t": "A billion billion is a billion, a billion times over. Add the zeros.",
+       "eq": "9 zeros + 9 zeros = 18 zeros"
+      },
+      {
+       "t": "Write 3 billion billion in full.",
+       "eq": "3,000,000,000,000,000,000 photons each second"
+      },
+      {
+       "t": "There are about 8 billion people. Share one second of the torch's photons among everyone on Earth.",
+       "eq": "3,000,000,000,000,000,000 ÷ 8,000,000,000 = 375,000,000 each"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {ticks} ticks in 10 seconds. How many is that in one second?",
+       "a": "Your number divided by 10.",
+       "hint": "Move the decimal point one place."
+      },
+      {
+       "q": "How many zeros are there in a billion billion?",
+       "a": "18.",
+       "hint": "9 and 9."
+      },
+      {
+       "q": "Why did the pouring grains sound smooth, though they were the same separate grains?",
+       "a": "Too many landed each second for the ear to separate them. In the same way the eye cannot separate billions of billions of photons a second.",
+       "hint": "Think of the drizzle and the downpour."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Satyendra Nath Bose",
+     "when": "1894 to 1974; the letter was sent in June 1924",
+     "where": "Born in Calcutta; in 1924 he was teaching at Dacca University (now Dhaka, Bangladesh)",
+     "text": "S. N. Bose was a 30-year-old lecturer. While preparing to teach his students Planck's law of glowing things, he grew unhappy with every proof in the books, because each one mixed the new idea of packets with the old idea of smooth waves. He found a proof that used photons alone. The key was a new way of counting: he treated photons of the same colour as so completely alike that it makes no sense to ask which one is which.\n\nA leading British journal turned his paper down. So Bose posted it to Einstein, whom he had never met, and asked whether, if Einstein thought it worth printing, he would arrange for it to appear in a German journal. Einstein saw at once what it was. He translated it into German himself, sent it in under Bose's name, and added a note saying that it was an important step forward.\n\nEinstein then applied Bose's counting to atoms and predicted a new state of matter that appears close to the coldest temperature possible. It was first made in a laboratory in 1995. Every particle that follows Bose's counting is now called a boson, in his honour: the photon is one, and so is the Higgs boson. You will try Bose's counting yourself in session 8.",
+     "credit": "Bose was proposed for the Nobel Prize several times and never received it, though several prizes have gone to work that rests on his. He taught in Bengali as well as English, and argued all his life that science should be taught in the language a child speaks at home."
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Make a page with two columns. In the first write 'Light acts like a wave when…' and list what you saw in session 3. In the second write 'Light acts like packets when…' and list what you found today. At the bottom write the question this leaves in your mind."
+    }
+   ]
+  },
+  {
+   "id": "slits",
+   "n": 5,
+   "title": "The two-gap puzzle",
+   "question": "What happens if you send light, or electrons, through two gaps one single piece at a time?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put your last two sessions side by side. Bright and dark bands need a wave that goes through both gaps and cancels itself. But light arrives as whole photons, one here, one there. So what happens if the light is made so dim that only one photon at a time is on its way? Where does each one land? This has been done, with photons and with electrons, and the answer is one of the strangest facts in all of science.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M8 40A2 2 0 1 0 12 40A2 2 0 1 0 8 40Z"
+       ],
+       [
+        "cut",
+        "M50 6V32M50 37V43M50 48V74"
+       ],
+       [
+        "thin",
+        "M12 40L50 34.5M12 40L50 45.5"
+       ],
+       [
+        "fold",
+        "M50 34.5L100 14M50 34.5L100 66M50 45.5L100 14M50 45.5L100 66"
+       ],
+       [
+        "cut",
+        "M105 6V74"
+       ],
+       [
+        "dark",
+        "M100 11H105V17H100Z"
+       ],
+       [
+        "dark",
+        "M100 24H105V30H100Z"
+       ],
+       [
+        "dark",
+        "M100 37H105V43H100Z"
+       ],
+       [
+        "dark",
+        "M100 50H105V56H100Z"
+       ],
+       [
+        "dark",
+        "M100 63H105V69H100Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        50,
+        "source"
+       ],
+       [
+        50,
+        79,
+        "wall with two gaps"
+       ],
+       [
+        100,
+        5,
+        "screen"
+       ]
+      ],
+      "caption": "A source on the left, a wall with two narrow gaps in the middle, and a screen on the right showing five separate dark bands where things have landed, with empty spaces between them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build the pattern dot by dot",
+     "need": "Two sheets of paper, a pencil, a ruler, a cup or small bag.",
+     "steps": [
+      {
+       "t": "On one sheet rule 9 tall columns side by side and number them 1 to 9 along the bottom. This is your screen."
+      },
+      {
+       "t": "Tear the other sheet into 20 small chits. Write 5 on eight of them, 3 on four, 7 on four, 1 on two and 9 on two. Fold each one and put them all in the cup."
+      },
+      {
+       "t": "Shake the cup. Pull out one chit without looking. Put one dot anywhere in the column with that number. Fold the chit and put it back. That is one electron landing."
+      },
+      {
+       "t": "Do this 10 times, then stop and look. Is there any pattern yet? Could you have said where dot number 11 would go?"
+      },
+      {
+       "t": "Carry on to 60 dots. Hold the sheet at arm's length and look again."
+      },
+      {
+       "t": "Count the dots in column 5 and in column 4."
+      }
+     ],
+     "record": [
+      {
+       "k": "c5",
+       "label": "Dots in column 5 after 60 draws",
+       "unit": "dots"
+      },
+      {
+       "k": "c4",
+       "label": "Dots in column 4 after 60 draws",
+       "unit": "dots"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the real experiment, electrons are sent at a wall with two gaps so slowly that only one electron is in the machine at any moment. Each makes one dot on the screen. After many thousands of electrons, what do the dots show?",
+     "options": [
+      "Two heaps, one behind each gap",
+      "Many stripes, exactly as waves through two gaps would make",
+      "An even smear with no pattern"
+     ],
+     "answer": 1,
+     "why": "Stripes. Tiny balls thrown through two gaps would make two heaps, and that is what almost everyone expects. But the dots build up into many stripes, with empty bands between them where almost no electron ever lands. Each electron arrived alone, as one dot, and yet the whole pattern is the pattern of a wave that went through both gaps."
+    },
+    {
+     "type": "play",
+     "wish": "The two-gap experiment, dot by dot. A source on the left, a wall with two gaps, a screen on the right. Dots appear on the screen one at a time at places chosen by chance from the true two-gap wave pattern, and stay. A slider sets how many have landed (1 to 5,000) and a small bar chart beside the screen counts dots in each band. A switch 'detector at the gaps: off / on': when on, a small mark shows which gap each one passed, and the dots build two overlapping heaps with no stripes. A second switch closes one gap: one wide heap, no stripes.",
+     "pic": {
+      "k": "slider",
+      "label": "Electrons that have landed on the screen so far",
+      "min": 1,
+      "max": 5000,
+      "start": 1,
+      "unit": "electrons",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One electron, one dot. It landed at one exact place. Nothing told you beforehand where."
+       },
+       {
+        "at": [
+         2,
+         30
+        ],
+        "say": "A scatter of dots. It looks like no pattern at all, just like your sheet after 10 chits."
+       },
+       {
+        "at": [
+         31,
+         300
+        ],
+        "say": "Some places are filling faster than others. You might begin to suspect stripes."
+       },
+       {
+        "at": [
+         301,
+         1500
+        ],
+        "say": "Stripes are showing: crowded bands, with nearly empty bands between them."
+       },
+       {
+        "at": [
+         1501,
+         5000
+        ],
+        "say": "Clear bright and dark stripes, the same as light waves make through two gaps. Every dot was one whole electron. With a detector at the gaps that records which gap each electron used, the stripes do not form: you get a plain spread with no dark bands."
+       }
+      ]
+     },
+     "do": "Slide slowly from 1 electron up to 5,000 and read what the screen shows at each stage.",
+     "see": "No single dot tells you anything. The stripes exist only in the crowd. This is the heart of quantum physics: the wave does not say where one electron will land. It gives the chance of each place, and the chances show up when many have landed."
+    },
+    {
+     "type": "know",
+     "title": "What is actually seen",
+     "text": "Keep the facts apart from the talk about them. Here is what every laboratory finds.\n\nOne: each electron arrives as a single dot in one place. Nobody has ever caught half an electron, or a smear.\n\nTwo: nobody can say where the next dot will land. Not because the machines are poor: there seems to be nothing to know in advance.\n\nThree: after many dots, stripes appear, with bands where almost none land. Close one gap and the stripes go. So each lone electron is affected by both gaps.\n\nFour: put a detector at the gaps that records which gap each electron passed. Every electron is found at one gap, never both, and the stripes vanish.\n\nThe idea that matter has waves came from Louis de Broglie in 1924. In 1927 Clinton Davisson and Lester Germer in America, and George Thomson in Britain, showed that electrons really do behave as waves. George was the son of J. J. Thomson from session 2: the father showed that the electron is a particle, and the son that it is a wave. The two-gap test with electrons was first done by Claus Jönsson in 1961. Since then it has been done with whole atoms, and in 2019 a team in Vienna led by Markus Arndt did it with molecules of about 2,000 atoms each.\n\nYour chit game is a model, so be clear what is true in it. True: each dot lands in one place, no one can say where the next will go, and the pattern shows only in the crowd. Not true: you put the pattern into the cup yourself. In nature the pattern comes from the wave.",
+     "unit": "sci.the-very-small.waves-of-matter"
+    },
+    {
+     "type": "know",
+     "title": "What 'looking' means here, and what this does not prove",
+     "text": "The detector in fact four is a thing, not a mind. To find out which gap an electron used, something must meet the electron: a photon must bounce off, or the electron must nudge some part of a device. Any meeting that leaves a record of the path, anywhere, removes the stripes. Even stray air molecules or stray light can do it, which is why these experiments are done in a vacuum and in the dark. The stripes vanish whether or not any person ever reads the record.\n\nYou will meet books, videos and advertisements saying that quantum physics proves that your thoughts create reality, or that wishing hard changes the world, or that some product heals by 'quantum energy'. Quantum physics does not say this. No experiment has ever shown a thought changing the result of a measurement. The word 'observe' in physics means 'something interacted and left a record', and a detector does it as well as a person.\n\nWhen someone makes such a claim, ask three questions. Which experiment? Done by whom? What exactly was measured? A real result has answers to all three.",
+     "unit": "sci.the-very-small.quantum"
+    },
+    {
+     "type": "math",
+     "title": "Your dot pattern in numbers",
+     "text": "Your cup held 20 chits. The share of chits with each number is the chance of that column on every draw.",
+     "worked": [
+      {
+       "t": "Eight of the 20 chits say 5. The chance of column 5 on any one draw:",
+       "eq": "8/20 = 2/5 = 40 in every 100"
+      },
+      {
+       "t": "In 60 draws, the number of dots you should expect in column 5:",
+       "eq": "60 × 8/20 = 24"
+      },
+      {
+       "t": "No chit says 4. Expected dots in column 4:",
+       "eq": "60 × 0/20 = 0"
+      },
+      {
+       "t": "Four chits say 3. Expected dots in column 3:",
+       "eq": "60 × 4/20 = 12"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You got {c5} dots in column 5. Is it exactly 24? Why might it not be?",
+       "a": "It is probably near 24 but not exactly 24. Chance gives the average over many draws, not a promise for any one run.",
+       "hint": "Would two families doing this get the very same sheet?"
+      },
+      {
+       "q": "What is the chance that the next chit says 1?",
+       "a": "2/20, which is 1/10.",
+       "hint": "Two chits out of twenty."
+      },
+      {
+       "q": "If you made 600 draws, about how many dots would you expect in column 5? Would the stripes look clearer or less clear than with 60?",
+       "a": "About 240. Clearer: the bigger the crowd, the closer the shares come to the true chances.",
+       "hint": "600 is ten times 60."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Pier Giorgio Merli, GianFranco Missiroli and Giulio Pozzi",
+     "when": "1974",
+     "where": "Bologna, Italy",
+     "text": "These three were the first to do the experiment exactly as you modelled it: electrons sent through one at a time, and the stripes filmed as they built up dot by dot. They used an ordinary electron microscope with a clever attachment, and made a short film of the result for students.\n\nIn 1989 Akira Tonomura and his team in Japan did the same with better equipment, and their pictures became famous around the world.",
+     "credit": "In 2002 readers of the magazine Physics World voted this the most beautiful experiment in physics. For years before and after, most accounts gave the credit to later teams and left the Bologna three out. Their work came from a small laboratory and was published in a journal for physics teachers, where few researchers looked."
+    },
+    {
+     "type": "open",
+     "q": "Everyone agrees on the four facts and on the maths, which has passed every test for a hundred years. What nobody has settled is what is really going on between the source and the screen. No experiment so far has been able to choose between these views, and surveys of physicists find no majority for any of them.",
+     "views": [
+      {
+       "who": "Niels Bohr and Werner Heisenberg (the 'Copenhagen' view, 1920s)",
+       "view": "Physics can give only the chances of what will be measured. Asking what the electron 'really did' when nothing recorded it is a question with no answer."
+      },
+      {
+       "who": "Louis de Broglie (1927) and David Bohm (1952), the 'pilot wave' view",
+       "view": "The electron is a real particle with a real path through one gap. It is steered by a real wave, which goes through both."
+      },
+      {
+       "who": "Hugh Everett (1957), the 'many worlds' view",
+       "view": "The wave is all there is and it never stops being a wave. Every possible result happens, each in its own branch of the world, and we see only our branch."
+      },
+      {
+       "who": "Giancarlo Ghirardi, Alberto Rimini and Tullio Weber (1986), and Roger Penrose",
+       "view": "The wave really does collapse to one place by itself, very rarely for one particle and almost at once for big things. This view predicts tiny differences, and experiments are looking for them."
+      },
+      {
+       "who": "Carlo Rovelli ('relational' view) and Christopher Fuchs ('QBism')",
+       "view": "The wave is not a thing in space. It describes what one system, or one person, can know and expect about another."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Stick in your dot sheet. Under it write the four facts in your own words. Then answer this as if to a friend: 'Someone told me quantum physics means your thoughts change reality. Is that right?' Which of the five views do you find most interesting, and why? You do not have to choose one. Nobody else has managed to."
+    }
+   ]
+  },
+  {
+   "id": "colours",
+   "n": 6,
+   "title": "Why every atom has its own colours",
+   "question": "Why does salt turn a flame yellow, and why can an atom shine only in certain exact colours?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pluck a veena or guitar string, or shake a rope tied at one end. The string settles into one hump, or two, or three. It never holds one and a half. A wave that is shut in between two ends can take only certain shapes. Now remember session 5: an electron is a wave too. An electron held inside an atom is a shut-in wave. Today you find out what that does to light.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "dark",
+        "M10 6V70M110 6V70"
+       ],
+       [
+        "cut",
+        "M10 16Q60 -2 110 16"
+       ],
+       [
+        "cut",
+        "M10 38Q35 24 60 38Q85 52 110 38"
+       ],
+       [
+        "cut",
+        "M10 60Q26.7 48 43.3 60Q60 72 76.7 60Q93.3 48 110 60"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        24,
+        "1 hump"
+       ],
+       [
+        60,
+        48,
+        "2 humps"
+       ],
+       [
+        60,
+        74,
+        "3 humps"
+       ]
+      ],
+      "caption": "A rope fixed at both ends, drawn three times: swinging in one hump, in two humps and in three humps. There is no picture of one and a half humps, because the rope will not hold that shape."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Steps on a rope, lines in a rainbow",
+     "need": "A skipping rope or 3 metres of thick string; a door handle or window grille to tie it to; an old CD or DVD; as many kinds of lamp as you can find (an LED bulb, a tube light or CFL, a phone torch); a grown-up at the gas stove with a pinch of salt on a dry steel spoon.",
+     "steps": [
+      {
+       "t": "Tie one end of the rope to the handle. Hold the other end and stand back until it sags a little. Swing your hand slowly up and down until the whole rope moves as one hump."
+      },
+      {
+       "t": "Swing faster until the rope splits into two humps with a still point in the middle. Then try for three. Count the most humps you can hold steady."
+      },
+      {
+       "t": "Now try to hold one and a half humps. What does the rope do?"
+      },
+      {
+       "t": "Hold the CD, shiny side up, near your eye and tilt it until the reflection of an LED bulb spreads into a band of colours. Is the band smooth, one colour running into the next?"
+      },
+      {
+       "t": "Do the same with a tube light or CFL. Look for separate stripes of colour with darker gaps between them. Count the stripes. (These lamps hold a little mercury vapour, and some of the stripes are mercury's own colours.)"
+      },
+      {
+       "t": "The grown-up's step. With the gas flame low and blue, the grown-up tips a few grains of salt from the spoon into the flame. You stand two steps back. Your job is to call out the colour the moment it flashes."
+      }
+     ],
+     "safety": "Only a grown-up goes near the flame. Stand two steps back, tie back long hair and loose sleeves. Never look at the Sun in the CD.",
+     "record": [
+      {
+       "k": "humps",
+       "label": "Most humps you could hold steady",
+       "unit": "humps"
+      },
+      {
+       "k": "stripes",
+       "label": "Separate stripes seen in the tube light or CFL",
+       "unit": "stripes"
+      },
+      {
+       "k": "flame",
+       "label": "Colour of the flame with salt",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Hydrogen gas in a glass tube is made to glow with electricity, and the light is spread out into its colours. What is seen?",
+     "options": [
+      "A full smooth rainbow",
+      "A few sharp lines of colour with darkness between them",
+      "White light only"
+     ],
+     "answer": 1,
+     "why": "A few sharp lines. In the part the eye can see there are four: one red, one blue-green, one blue-violet and one violet, always at exactly the same places. A hot solid, like a lamp wire or the Sun's glowing surface, gives a smooth rainbow. A thin glowing gas of one element gives only that element's own lines."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "standing",
+      "length": [
+       20,
+       100,
+       50
+      ],
+      "humps": [
+       1,
+       5,
+       1
+      ],
+      "v": 340
+     },
+     "do": "Raise the number of humps from 1 to 5 and read the note each time. Then change the length and do it again.",
+     "see": "Only whole numbers of humps fit, and each gives one fixed note. Nothing in between is allowed. An electron's wave shut inside an atom is like this: only certain shapes fit, and each shape has its own exact energy. (The electron's wave fills the space all round the nucleus, so its shapes are richer than a rope's. The rule of 'only what fits' is the same.)"
+    },
+    {
+     "type": "know",
+     "title": "Steps, not a ramp",
+     "wish": "An energy ladder for hydrogen. Rungs 1 to 6 drawn closer together towards the top. The child taps a rung to lift the electron there; the electron then drops to rung 2 and a wiggly photon flies off, drawn in the real colour of that line (red from 3, blue-green from 4, blue-violet from 5, violet from 6), and a line of that colour lights up in a dark strip below, building the spectrum. A drop to rung 1 sends off a photon marked 'ultraviolet: invisible'.",
+     "text": "Think of the energy an electron can have inside an atom as a staircase, not a ramp. The electron can be on step 1, or step 2, or step 3, and never in between. These are called energy levels.\n\nWhen an electron drops from a higher step to a lower one, the energy difference leaves the atom as one photon. A big drop makes a photon with a lot of energy: violet, or ultraviolet. A small drop makes a red or infrared one. Because the steps are fixed, the colours are fixed. To climb, the electron must take in exactly the right amount: from a photon of the right colour, or from a knock in a hot flame.\n\nEach element has a different number of protons pulling on its electrons, so each has a different staircase and a different set of colours. Sodium, which is in salt, has one drop that gives yellow-orange light. That was the flash you saw at the stove, and it is the colour of the old orange street lamps.\n\nThe word quantum means a fixed amount. People say 'a quantum leap' to mean a huge change. In physics it is the smallest change there can be.\n\nNiels Bohr proposed the staircase for hydrogen in 1913. He pictured electrons circling like planets, which was wrong, but the steps were right. In 1925 and 1926 Werner Heisenberg, Max Born, Pascual Jordan, Erwin Schrödinger and Paul Dirac built the full theory, in which the steps come out of the electron's wave, as the notes come out of your rope.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 78,
+      "items": [
+       [
+        "cut",
+        "M30 70H90"
+       ],
+       [
+        "cut",
+        "M30 40H90"
+       ],
+       [
+        "cut",
+        "M30 26H90"
+       ],
+       [
+        "cut",
+        "M30 19H90"
+       ],
+       [
+        "cut",
+        "M30 15H90"
+       ],
+       [
+        "red",
+        "M45 26L45 39M46.1 37.1L45 39L43.9 37.1"
+       ],
+       [
+        "red",
+        "M60 19L60 39M61.1 37.1L60 39L58.9 37.1"
+       ],
+       [
+        "red",
+        "M75 15L75 39M76.1 37.1L75 39L73.9 37.1"
+       ],
+       [
+        "fill",
+        "M43.2 26A1.8 1.8 0 1 0 46.8 26A1.8 1.8 0 1 0 43.2 26Z"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        71,
+        "step 1"
+       ],
+       [
+        100,
+        41,
+        "step 2"
+       ],
+       [
+        100,
+        27,
+        "3"
+       ],
+       [
+        100,
+        20,
+        "4"
+       ],
+       [
+        100,
+        14,
+        "5"
+       ],
+       [
+        45,
+        50,
+        "red"
+       ],
+       [
+        61,
+        56,
+        "blue-green"
+       ],
+       [
+        78,
+        50,
+        "violet"
+       ]
+      ],
+      "caption": "The energy steps of a hydrogen atom drawn as rungs that get closer together towards the top. Arrows show an electron dropping to step 2 from steps 3, 4 and 5. The short drop gives red light, the longer drops give blue-green and blue-violet."
+     },
+     "unit": "sci.the-very-small.quantum"
+    },
+    {
+     "type": "know",
+     "title": "An element found on the Sun, from Guntur",
+     "text": "Since each element has its own lines, light is a fingerprint. Spread out the light from a flame, a lamp or a star and you can read what is in there without touching it.\n\nOn 18 August 1868 a total eclipse of the Sun crossed India. At Guntur, in what is now Andhra Pradesh, the French astronomer Pierre Janssen spread out the light from the Sun's glowing edge and saw a bright yellow line where no known element had one. Two months later Norman Lockyer in England saw the same line, and he and the chemist Edward Frankland decided it must belong to an unknown element. They named it helium, after the Greek word for the Sun. Helium was not found on Earth until 1895. It is the gas in party balloons, and the second most common element in the universe.",
+     "unit": "sci.light.light-fingerprints"
+    },
+    {
+     "type": "math",
+     "title": "A schoolteacher's number puzzle",
+     "text": "In 1885 nobody knew about energy steps. All that was known were the four hydrogen lines, measured in nanometres: about 656, 486, 434 and 410. Johann Balmer, a 60-year-old teacher at a girls' school in Basel, Switzerland, loved number puzzles. He found one rule that gives all four. Take a whole number n, starting from 3. Multiply n by itself. Divide that by the same number less 4. Multiply by 364.5. A calculator is welcome here.",
+     "worked": [
+      {
+       "t": "n = 3. Three threes are 9. Then 9 less 4 is 5.",
+       "eq": "364.5 × 9 ÷ 5 = 656.1  (the red line)"
+      },
+      {
+       "t": "n = 4. Four fours are 16. Then 16 less 4 is 12.",
+       "eq": "364.5 × 16 ÷ 12 = 486.0  (the blue-green line)"
+      },
+      {
+       "t": "n = 6. Six sixes are 36. Then 36 less 4 is 32.",
+       "eq": "364.5 × 36 ÷ 32 = 410.1  (the violet line)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Work out the line for n = 5 yourself.",
+       "a": "364.5 × 25 ÷ 21 = 433.9, the blue-violet line.",
+       "hint": "Five fives are 25, and 25 less 4 is 21."
+      },
+      {
+       "q": "Balmer's rule also gives a line for n = 7. Where is it, and why had nobody seen it with their eyes?",
+       "a": "364.5 × 49 ÷ 45 = 396.9. That is just beyond violet, in the ultraviolet, which eyes cannot see. Lines there were found in photographs of starlight.",
+       "hint": "Seven sevens are 49, and 49 less 4 is 45. Violet ends near 400."
+      },
+      {
+       "q": "Balmer could not say why his rule worked. Now you can guess. The 4 is 2 × 2. Which step does the electron land on to make these lines, and what is n?",
+       "a": "It lands on step 2. The number n is the step it fell from: 3, 4, 5 or 6. Bohr explained this 28 years after Balmer found the rule.",
+       "hint": "Look at the arrows in the ladder picture."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Meghnad Saha and Cecilia Payne",
+     "when": "Saha 1893 to 1956; Payne 1900 to 1979. The work: 1920 and 1925",
+     "where": "Calcutta, India, and Harvard, USA",
+     "text": "Meghnad Saha was born in Shaoratoli, a village near Dhaka, the son of a small shopkeeper. His family belonged to a community that others treated as low-caste. As a student in Calcutta he was barred by some hostel-mates from eating in the same dining room as them. In 1920, at 26, he published an equation that tells how hot a gas must be for its atoms to lose electrons, and so which lines will show in its light. It turned the lines in a star's light into a thermometer.\n\nIn 1925 Cecilia Payne, a young Englishwoman working at Harvard, used Saha's equation on the light of many stars. She found that stars are almost entirely hydrogen and helium. That is correct, and it changed our picture of the universe. But the leading astronomer of the day, Henry Norris Russell, told her the result could not be right, and she added a sentence to her thesis saying it was probably not real. Four years later Russell reached the same answer by another route.",
+     "credit": "For many years the discovery of what stars are made of was credited to Russell. Saha was proposed for the Nobel Prize several times and never received it. He also founded a physics institute in Kolkata that now carries his name, worked on flood control for the Damodar river, and in 1952 was elected to the first Lok Sabha."
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw, side by side, what you saw in the CD for two different lamps: one smooth band and one with separate stripes. Colour them. Under them copy Balmer's four sums as a table: n, n × n, n × n less 4, and the answer. Add your flame colour and the name of the element that made it."
+    }
+   ]
+  },
+  {
+   "id": "raman",
+   "n": 7,
+   "title": "A blue sea and a discovery in Calcutta",
+   "question": "Why is the sea blue, and what did C. V. Raman and K. S. Krishnan find when they looked more closely at scattered light?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A glass of water is clear. The sky has no blue paint in it, yet it is blue, and the same Sun that is white at noon is orange at sunset. In 1921 a physicist from Tamil Nadu stood on the deck of a ship in the Mediterranean Sea, looked at the deep blue water, and did not believe the explanation in the books. Seven years later his question led to a discovery that used everything you learned in sessions 4 and 6.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M44 16H76V60H44Z"
+       ],
+       [
+        "soft",
+        "M46 24H74V58H46Z"
+       ],
+       [
+        "dark",
+        "M6 36H20V44H6Z"
+       ],
+       [
+        "red",
+        "M22 40L42 40M40.1 38.9L42 40L40.1 41.1"
+       ],
+       [
+        "thin",
+        "M78 40L110 40M108.1 38.9L110 40L108.1 41.1"
+       ],
+       [
+        "thin",
+        "M60 22L60 6M58.9 7.9L60 6L61.1 7.9"
+       ],
+       [
+        "thin",
+        "M54 24L44 8M44.1 10.2L44 8L45.9 9.1"
+       ],
+       [
+        "thin",
+        "M66 24L76 8M74.1 9.1L76 8L75.9 10.2"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        52,
+        "torch"
+       ],
+       [
+        98,
+        34,
+        "goes through"
+       ],
+       [
+        98,
+        48,
+        "(orange)"
+       ],
+       [
+        92,
+        8,
+        "scattered (bluish)"
+       ],
+       [
+        60,
+        68,
+        "water with a little milk"
+       ]
+      ],
+      "caption": "A torch shines from the left through a glass of water with a little milk in it. Light going straight through comes out orange on the right. Light scattered sideways and upwards looks bluish."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A sky and a sunset in a glass",
+     "need": "A clear glass or jar of water, a few drops of milk, a spoon, a phone torch, a sheet of white paper, a darkened room.",
+     "steps": [
+      {
+       "t": "In the dark room, shine the torch through the side of the glass of clean water. Look from the side. Can you see the beam inside the water?"
+      },
+      {
+       "t": "Add two drops of milk and stir. Shine the torch again and look from the side. What colour is the beam now?"
+      },
+      {
+       "t": "Hold the white paper behind the glass so the light that has passed right through falls on it. What colour is that patch?"
+      },
+      {
+       "t": "Add milk one drop at a time, stirring each time, and watch both the beam from the side and the patch on the paper. Stop when the patch is clearly orange. Count your drops."
+      }
+     ],
+     "record": [
+      {
+       "k": "side",
+       "label": "Colour of the beam seen from the side",
+       "unit": ""
+      },
+      {
+       "k": "drops",
+       "label": "Drops of milk when the patch turned orange",
+       "unit": "drops"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Why is the sky blue?",
+     "options": [
+      "It reflects the blue sea",
+      "The air scatters blue light sideways much more than red light",
+      "Air is a pale blue gas"
+     ],
+     "answer": 1,
+     "why": "The molecules of the air scatter short waves, blue and violet, far more strongly than long red waves. So blue light reaches your eye from every part of the sky. At sunset the light comes to you through much more air, most of the blue has been scattered away sideways, and what is left is orange and red. Your glass did both: bluish from the side, orange straight through. Lord Rayleigh worked this out in 1871."
+    },
+    {
+     "type": "know",
+     "title": "Why the sea is blue",
+     "text": "Lord Rayleigh, who explained the sky, said the sea is blue simply because it reflects the sky. C. V. Raman tested that on his voyage home from England in 1921. He looked at the sea through a small crystal prism turned so that it cut out the sky's reflection from the surface. The water was still a deep blue. So the colour comes from inside the water. Raman showed that water molecules themselves scatter light, as air molecules do.\n\nHere is what we know today. Water also soaks up a little red light as the light passes through. In deep, clear water that is the larger part of the reason for the blue, and the scattering Raman studied sends that blue light back up to your eye. Both are needed. Raman was right that Rayleigh was wrong, and the full answer took others to finish. That is how science usually goes.\n\nIn your glass, the scattering is done by tiny blobs of fat and protein from the milk. They are much bigger than air molecules, so the colours are paler than the sky's.",
+     "unit": "sci.light.colour"
+    },
+    {
+     "type": "know",
+     "title": "The Raman effect, 28 February 1928",
+     "text": "Back in Calcutta, Raman and his students spent seven years studying how liquids scatter light. They worked at the Indian Association for the Cultivation of Science, with simple equipment: sunlight gathered by a telescope lens, coloured glass filters, bottles of clear liquid, and their own eyes.\n\nThey sent violet light into a liquid and looked at the scattered light through a second filter that should have blocked all of it. A faint glow still came through. A tiny share of the light had changed colour inside the liquid.\n\nHere is why. A molecule's atoms can wobble against each other only in fixed steps of energy, a staircase like the one in session 6. Nearly every photon bounces off a molecule unchanged. But very rarely, a photon hands over exactly one step of energy to the molecule and flies off a little redder. Or it picks one step up and flies off a little bluer. The change is a whole step, never a part of one. It was direct proof that light and matter trade energy in quanta. And since every kind of molecule has its own steps, the change in colour is a fingerprint of the molecule.\n\nToday a Raman instrument shines a laser on a thing and reads what it is made of without touching it: a tablet, a gemstone, the paint on an old mural, a powder at an airport. NASA's rover Perseverance carries Raman instruments on Mars. In India, 28 February is National Science Day.",
+     "unit": "sci.chemistry-detectives.finding-out-whats-inside"
+    },
+    {
+     "type": "math",
+     "title": "One in ten million",
+     "text": "The Raman effect is extremely faint. Of the photons a liquid scatters, roughly one in ten million changes colour. (The exact share depends on the liquid.) That is why it took seven years and very sharp eyes to find.",
+     "worked": [
+      {
+       "t": "Out of 10,000,000 scattered photons, about 1 has changed colour. How many out of a billion?",
+       "eq": "1,000,000,000 ÷ 10,000,000 = 100"
+      },
+      {
+       "t": "Suppose you could check one photon every second. How many seconds until you expect to meet one that changed?",
+       "eq": "10,000,000 seconds"
+      },
+      {
+       "t": "A day has 86,400 seconds. How many days is that?",
+       "eq": "10,000,000 ÷ 86,400 = about 116 days"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many zeros are there in ten million?",
+       "a": "Seven: 10,000,000.",
+       "hint": "A million has six."
+      },
+      {
+       "q": "You needed {drops} drops of milk before the patch turned orange. What do you think would happen with twice as many?",
+       "a": "More scattering: a deeper orange or red patch, and then so little light gets through that the patch goes dark. Try it.",
+       "hint": "Each drop adds more blobs for the light to meet."
+      },
+      {
+       "q": "If the effect is so faint, why can a modern instrument read it in seconds?",
+       "a": "A laser sends a huge number of photons of one exact colour, and electronic detectors can count single photons. One in ten million of a billion billion is still a very large number.",
+       "hint": "Remember from session 4 how many photons a bright light sends each second."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Chandrasekhara Venkata Raman and Kariamanikkam Srinivasa Krishnan",
+     "when": "Raman 1888 to 1970; Krishnan 1898 to 1961",
+     "where": "Raman was born in Tiruchirappalli and Krishnan in Watrap, both in Tamil Nadu; the discovery was made in Calcutta",
+     "text": "A doctor judged Raman not strong enough to travel to England to study, and there were almost no research jobs in India. So at 18 he joined the government's finance service. For ten years he did his office work by day and his experiments early in the morning and late at night, in the laboratory of the Indian Association for the Cultivation of Science. In 1917 he gave up a well-paid post to become a professor.\n\nK. S. Krishnan joined him as a research student. In the first weeks of 1928 Krishnan did much of the day-by-day experimenting, and his diary records it. The first reports of the effect were sent out under both their names. In 1930 the Nobel Prize in Physics went to Raman alone. He was the first Asian to win a Nobel Prize in science. Krishnan went on to become the first director of the National Physical Laboratory in Delhi.",
+     "credit": "Krishnan is seldom named beside the effect he helped to find. In Moscow, Grigory Landsberg and Leonid Mandelstam saw the same effect in quartz crystals in the same month, a few days before the Calcutta team, but published later. They too received no share of the prize."
+    },
+    {
+     "type": "history",
+     "title": "Who was allowed into the laboratory",
+     "when": "1933 to 1945",
+     "text": "In 1933 Raman became director of the Indian Institute of Science in Bangalore. That year Kamala Bhagvat, who had topped her class in Bombay, applied to do research there. Raman refused her because she was a woman. She would not accept that. She went to him and demanded a reason, and he let her in on trial for a year. Her work was so good that he opened the institute to women afterwards. As Kamala Sohonie she became, in 1939, the first Indian woman to earn a PhD in a science, at Cambridge, and she spent her life studying the food value of the pulses and palm sap that poor families depend on.\n\nAnna Mani, born in Peermade in Kerala in 1918, did research in Raman's laboratory in the 1940s on the light given out by diamonds and rubies. She published five papers and handed in her thesis. The university refused her the PhD, because she did not hold a master's degree. She went on to lead the making of India's weather instruments and to map the sunshine and wind of the whole country, work that India's solar and wind power still builds on.\n\nA person can make a great discovery and also be unfair. Both things are true of Raman, and a fair history says both."
+    },
+    {
+     "type": "open",
+     "q": "Many hands and two countries were involved in this discovery, and one person got the prize. Who should the credit for a discovery go to?",
+     "views": [
+      {
+       "who": "The Nobel committee for physics, 1930",
+       "view": "Gave the prize to Raman alone. He had led the search for seven years, published first, and shown the effect in many different liquids."
+      },
+      {
+       "who": "Many physicists in Russia, then and now",
+       "view": "Landsberg and Mandelstam saw the effect on their own and slightly earlier, and should have shared the prize. In Russia the effect is often called 'combination scattering', not the Raman effect."
+      },
+      {
+       "who": "Historians of Indian science",
+       "view": "Several have argued that Krishnan's part in the experiments was large enough for him to be named a co-discoverer. By all accounts Krishnan himself never claimed this, and always spoke of the discovery as Raman's."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Draw your glass with the bluish beam and the orange patch, and label which light was scattered and which went through. Then write a short, fair paragraph about C. V. Raman for someone who has never heard of him: what he found, who worked with him, and how he treated Kamala Sohonie. Can you admire a discovery and still say the person was unfair?"
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "n": 8,
+   "title": "Nature's dice",
+   "question": "If nobody can say what one atom will do next, how can physics predict anything at all?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your dot sheet from session 5. No one could say where any one dot would land, yet after 60 dots you could describe the pattern with confidence. Quantum physics is full of this: single events that cannot be predicted, and crowds that can be predicted very exactly. Today coins stand in for atoms, and you find the rule that crowds obey.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M10 14H22V62H10Z"
+       ],
+       [
+        "fill",
+        "M30 38H42V62H30Z"
+       ],
+       [
+        "fill",
+        "M50 50H62V62H50Z"
+       ],
+       [
+        "fill",
+        "M70 56H82V62H70Z"
+       ],
+       [
+        "fill",
+        "M90 59H102V62H90Z"
+       ],
+       [
+        "cut",
+        "M6 62H110"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        10,
+        "32"
+       ],
+       [
+        36,
+        34,
+        "16"
+       ],
+       [
+        56,
+        46,
+        "8"
+       ],
+       [
+        76,
+        52,
+        "4"
+       ],
+       [
+        96,
+        55,
+        "2"
+       ],
+       [
+        60,
+        69,
+        "coins left after each shake"
+       ]
+      ],
+      "caption": "A bar chart of coins left after each shake: 32, then 16, 8, 4 and 2. Each bar is half as tall as the one before."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Coin atoms, and two coins counted two ways",
+     "need": "32 coins, or 32 tamarind seeds or buttons marked on one side; a box or dabba with a lid; two more coins; paper and pencil.",
+     "steps": [
+      {
+       "t": "Each coin is an atom of a kind that can break up. Put all 32 in the box, shake well and tip them out."
+      },
+      {
+       "t": "Every coin showing heads has 'decayed'. Take those away. Count the coins left and write the number. That was shake 1."
+      },
+      {
+       "t": "Put the coins that are left back in the box. Shake, tip, take away the heads, count. Go on until no coins are left. How many shakes did it take?"
+      },
+      {
+       "t": "Draw a bar for the number left after each shake. Then do the whole thing a second time and draw those bars beside the first set. Which shakes came out the same? Which did not?"
+      },
+      {
+       "t": "Now the second game. Toss two coins together, 40 times. Each time put a tally mark under one of three headings: 'two heads', 'two tails', 'one of each'."
+      }
+     ],
+     "record": [
+      {
+       "k": "s1",
+       "label": "Coins left after shake 1",
+       "unit": "coins"
+      },
+      {
+       "k": "s3",
+       "label": "Coins left after shake 3",
+       "unit": "coins"
+      },
+      {
+       "k": "mixed",
+       "label": "Times you got 'one of each' in 40 tosses of two coins",
+       "unit": "out of 40"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Before you count your tallies: when two coins are tossed, which result is the most likely?",
+     "options": [
+      "Two heads",
+      "Two tails",
+      "One of each"
+     ],
+     "answer": 2,
+     "why": "One of each, because there are two ways to get it: the first coin heads and the second tails, or the other way round. Two heads can happen in only one way. So 'one of each' should come about half the time, around 20 times in 40. You got {mixed}. Hold on to this: S. N. Bose found that photons do not count this way, and you will see how in the maths below."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Unstable atoms left",
+      "steps": [
+       0,
+       10,
+       0
+      ],
+      "start": 1024,
+      "factor": 0.5,
+      "step": "half-lives",
+      "unit": "atoms"
+     },
+     "do": "Start with 1,024 atoms. Slide one half-life at a time and watch the bar. How many half-lives until only 1 atom is left?",
+     "see": "Each step removes half of what is still there: 512, 256, 128 and on down to 1 after ten steps. The loss is big at first and tiny at the end, but the share lost is always one half. Your coins did the same, a little unevenly, because 32 is a small crowd. A real speck of matter has billions of billions of atoms, so its curve is almost perfectly smooth."
+    },
+    {
+     "type": "know",
+     "title": "Half-life",
+     "text": "The nuclei of some atoms are unstable. Sooner or later such a nucleus throws out a particle and becomes a different element. This is radioactive decay.\n\nFor one nucleus, nobody can say when. And a nucleus does not wear out with time: one that has lasted a million years is exactly as likely to decay in the next second as one made a moment ago. Your coins were like that. A coin that had survived three shakes still had an even chance on the fourth.\n\nFor a crowd, the rule is exact. In a fixed time, half of them decay, whichever half that turns out to be. That time is the half-life, and each kind of nucleus has its own. For one kind of iodine used in hospitals it is 8 days. For carbon-14 it is about 5,730 years. For potassium-40, which is in bananas, in coconut water and in you, it is about 1.25 billion years.\n\nCarbon-14 is how the ages of old wood, cloth, seeds and bone are measured. Every living being takes in carbon-14 while alive and stops at death, and after that the amount halves every 5,730 years. Samples from the dig at Keezhadi in Tamil Nadu were dated in this way to about 2,600 years ago.",
+     "unit": "sci.the-very-small.nucleus"
+    },
+    {
+     "type": "know",
+     "title": "Is the chance real, or do we just not know enough?",
+     "text": "A coin toss is chancy only because we do not know the details. If you knew exactly how hard the coin was flicked and how it spun, you could work out how it would land.\n\nIn 1926 Max Born said that quantum chance is different: the wave gives only the chances, and there are no hidden details behind them. Einstein could not accept this. He wrote to Born that he was sure God does not play dice, and he looked for the missing details for the rest of his life.\n\nIn 1964 John Bell found a way to test the matter by experiment, using pairs of particles made together and measured far apart. The experiments have been done many times, with more and more care, by John Clauser and Stuart Freedman in 1972, by Alain Aspect in 1982, by Anton Zeilinger and many others. The simple kind of hidden details that Einstein hoped for does not match what is measured. Aspect, Clauser and Zeilinger received the Nobel Prize in 2022.\n\nThat still leaves the views you met in session 5. The argument over what the chance means is not over.",
+     "unit": "sci.order-chaos.chance"
+    },
+    {
+     "type": "math",
+     "title": "Two ways to count two coins",
+     "text": "Ordinary coins can be told apart: this one and that one. So there are four equally likely results. Bose saw that two photons of the same colour cannot be told apart at all, even in principle. Then 'this one heads, that one tails' and 'that one heads, this one tails' are not two results. They are one.",
+     "worked": [
+      {
+       "t": "Coins you can tell apart: four equally likely results.",
+       "eq": "HH, HT, TH, TT → chance of 'both the same' = 2/4 = 1/2"
+      },
+      {
+       "t": "Bose's counting for things that cannot be told apart: three equally likely results.",
+       "eq": "both H, both T, one of each → chance of 'both the same' = 2/3"
+      },
+      {
+       "t": "In 40 tries, how many times 'both the same' in each way of counting?",
+       "eq": "coins: 40 × 1/2 = 20     photons: 40 × 2/3 = about 27"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You got 'one of each' {mixed} times in 40. Is that nearer to 20 (ordinary counting) or to 13 (Bose's counting)?",
+       "a": "It should be nearer 20. Your coins can be told apart, so they follow ordinary counting.",
+       "hint": "40 less 27 leaves 13 for 'one of each' in Bose's counting."
+      },
+      {
+       "q": "In Bose's counting, are particles found doing the same thing more often, or less often, than coins would be?",
+       "a": "More often: 2/3 of the time, not 1/2. Photons really do behave like this. Their readiness to join others in exactly the same state is what makes a laser possible.",
+       "hint": "Compare 2/3 with 1/2."
+      },
+      {
+       "q": "You start with 32 coin atoms. How many do you expect after 3 shakes? Compare with your own number, {s3}.",
+       "a": "4. Half of 32 is 16, half of 16 is 8, half of 8 is 4. Your number is probably close but not always 4.",
+       "hint": "Halve three times."
+      },
+      {
+       "q": "A hospital has 1,000 units of the iodine with a half-life of 8 days. How much is left after 24 days?",
+       "a": "125 units. 24 days is three half-lives: 1,000 → 500 → 250 → 125.",
+       "hint": "How many lots of 8 days are in 24?"
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "John Stewart Bell",
+     "when": "1928 to 1990; his test was published in 1964",
+     "where": "Born in Belfast, Northern Ireland; worked at CERN, near Geneva",
+     "text": "Bell grew up in a family with very little money, and worked for a year as a laboratory assistant before he could go to university. At CERN his daily job was designing particle accelerators. The deep questions of quantum physics were something he worked on in his spare time, because most physicists then thought such questions a waste of effort.\n\nHis short paper of 1964 turned an argument that had seemed to be philosophy into something that could be measured. He died in 1990, before the experiments based on his idea were honoured with a Nobel Prize, which is not given after death.\n\nElectrons, by the way, follow the opposite rule to photons. No two electrons will ever share exactly the same state. Wolfgang Pauli found this rule in 1925. It is why the electrons in an atom fill the steps one after another instead of all crowding onto the lowest, and it is a large part of why solid things take up room and you do not sink through the floor.",
+     "credit": "Stuart Freedman, who did the first experiment with John Clauser while still a student, died in 2012 and so could not share the 2022 prize. And as early as 1949 Chien-Shiung Wu, with her student Irving Shaknov, had measured pairs of linked photons; you will meet her in session 11."
+    },
+    {
+     "type": "open",
+     "q": "Is quantum chance truly built into nature, or is something still hidden from us?",
+     "views": [
+      {
+       "who": "Max Born, and most working physicists since",
+       "view": "The chance is real and basic. There is nothing further to know that would tell you when one nucleus will decay."
+      },
+      {
+       "who": "Albert Einstein",
+       "view": "A theory that gives only chances must be incomplete. He hoped a deeper theory would one day be found beneath it."
+      },
+      {
+       "who": "David Bohm and those who follow the pilot-wave view",
+       "view": "There is no real chance. Every particle has an exact position that we cannot know, and Bell's work shows that distant particles must then affect each other instantly."
+      },
+      {
+       "who": "Hugh Everett and the many-worlds view",
+       "view": "Nothing is left to chance, because every result happens. It only looks like chance from inside one branch."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Stick in or redraw your two bar charts of coins left after each shake. Mark where your two runs differed. Write your tallies for the two-coin game and the fractions 2/4 and 2/3 beside them. Finish this sentence: 'I cannot say what one atom will do, but I can say…'"
+    }
+   ]
+  },
+  {
+   "id": "tunnel",
+   "n": 9,
+   "title": "Through the wall: why the Sun shines",
+   "question": "How can a particle get past a wall it does not have the energy to climb, and what has that to do with the Sun?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Roll a marble gently at a hump. If it is too slow it climbs part of the way, stops and rolls back. Do it a thousand times and it rolls back a thousand times. In the everyday world there are no exceptions. But you have seen that a particle is also a wave of chance, and a wave does not stop dead at a wall. A little of it leaks through. Without that leak the Sun would be dark.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M40 58Q60 14 80 58Z"
+       ],
+       [
+        "cut",
+        "M6 58H114"
+       ],
+       [
+        "red",
+        "M13 54A3 3 0 1 0 19 54A3 3 0 1 0 13 54Z"
+       ],
+       [
+        "red",
+        "M22 54L38 54M36.1 52.9L38 54L36.1 55.1"
+       ],
+       [
+        "fold",
+        "M38 52Q48 34 38 44"
+       ],
+       [
+        "thin",
+        "M36 46L24 50M26.2 50.4L24 50L25.5 48.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "the hump"
+       ],
+       [
+        22,
+        44,
+        "too slow: rolls back"
+       ],
+       [
+        98,
+        52,
+        "never here"
+       ]
+      ],
+      "caption": "A marble rolls from the left towards a hump. It is too slow to get over, climbs a little way and rolls back. It is never found on the far side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The hill that stops a marble, and light that leaks where it should not",
+     "need": "A marble or small ball; a thick book and a towel to lay over it as a smooth hump; a plain clear glass tumbler filled with water; your own fingers.",
+     "steps": [
+      {
+       "t": "Lay the towel over the book to make a hump. Roll the marble at it very gently, 10 times, with the same soft push. How many times does it get over?"
+      },
+      {
+       "t": "Push a little harder each time until the marble just gets over. Below that push it never crosses. Above it, it always does. There is no 'sometimes'."
+      },
+      {
+       "t": "Now the glass of water. Hold it up in dry fingers and look steeply down through the top of the water at the inside of the side wall. The wall looks like a silver mirror. Light inside the water that meets the side at this slant cannot get out into the air. All of it is turned back."
+      },
+      {
+       "t": "Keep looking down at the silver wall and press a fingertip hard against the outside of the glass there. Look at what shows through: not your whole finger, only the fine ridges of your fingerprint, where skin truly touches glass."
+      },
+      {
+       "t": "Wet the fingertip and press again. Does more of it show?"
+      }
+     ],
+     "record": [
+      {
+       "k": "over",
+       "label": "Gentle rolls that got over the hump",
+       "unit": "out of 10"
+      },
+      {
+       "k": "ridges",
+       "label": "Could you see the ridges of your fingerprint? (yes / no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The centre of the Sun is at about 15 million degrees. To join together and give out energy, two protons must almost touch, but both are positive, so they push each other away. By the physics known before 1928, is the Sun hot enough?",
+     "options": [
+      "Yes, easily",
+      "No. It would need to be hundreds of times hotter, so the Sun should not shine at all",
+      "Only at its surface"
+     ],
+     "answer": 1,
+     "why": "No. At 15 million degrees the protons are moving fast, but nowhere near fast enough to force their way together against the push between them. By the old physics the Sun is far too cold to shine. Yet it does, and has done for about 4.6 billion years. The marble that 'never' crosses the hump is the clue."
+    },
+    {
+     "type": "play",
+     "wish": "A tunnelling picture. A wave of chance rolls in from the left and meets a wall drawn as a tall block. Most of the wave bounces back; inside the wall the wave shrinks quickly; a small wave carries on at the far side. Slider one makes the wall thicker, and the wave on the far side shrinks very fast. Slider two makes the wall taller. A counter fires 1,000 particles and shows how many are found on each side.",
+     "pic": {
+      "k": "grow",
+      "what": "Particles that get through",
+      "steps": [
+       0,
+       6,
+       0
+      ],
+      "start": 1000000,
+      "factor": 0.1,
+      "step": "layers of wall",
+      "unit": "out of every 1,000,000"
+     },
+     "do": "This is a made-up wall in which every layer lets through one particle in ten. Add layers one at a time and watch how many of a million particles reach the far side.",
+     "see": "One layer: 100,000 get through. Two layers: 10,000. Six layers: just 1 in a million. Each extra layer does not take away a fixed number: it divides by ten again. Real walls follow the same kind of rule with their own numbers. This is why tunnelling matters for electrons and protons crossing very thin walls, and why you will never tunnel through a door."
+    },
+    {
+     "type": "know",
+     "title": "Tunnelling",
+     "text": "A particle that meets a wall it has too little energy to cross is nearly always turned back. But its wave does not end sharply at the wall. Inside the wall the wave fades quickly, and if the wall is thin enough a little of it is left on the far side. That means there is a small chance of finding the particle there. This is called tunnelling. Nothing is dug and no hole is left. The particle did not borrow energy and climb. It is simply found on the far side, some of the time.\n\nYou saw a cousin of this in your glass. Where there was air between your skin and the glass, the light was turned back completely. Where a ridge touched, light got through. If the gap of air is thinner than one wave of light, some light leaks across a gap it 'cannot' cross. In 1897 Jagadish Chandra Bose, whom you met in session 3, measured exactly this in Calcutta with two prisms and his short radio waves, moving the prisms apart and watching the leak die away. The maths of his leaking waves is the same maths as tunnelling, thirty years before anyone wrote of tunnelling.\n\nIn 1928 George Gamow, a young physicist born in Odessa, and separately Ronald Gurney and Edward Condon, used tunnelling to explain the radioactive decay you modelled with coins. An alpha particle is shut inside a nucleus by a wall it cannot climb. Every so often one tunnels out. A wall only a little thicker makes the wait enormously longer, which is why half-lives run from less than a second to billions of years.\n\nYour phone or pen drive stores what you save by pushing electrons through a very thin wall by tunnelling, and they stay trapped on the other side. And the microscope from session 1 that feels single atoms works by measuring electrons tunnelling across the gap between its needle and the surface.",
+     "unit": "sci.the-very-small.quantum"
+    },
+    {
+     "type": "know",
+     "title": "Why the Sun shines",
+     "text": "In 1929 Robert Atkinson and Fritz Houtermans applied Gamow's new idea to the stars. Protons in the Sun's centre cannot climb the wall of the push between them. But when two come close, there is a very small chance that one tunnels through, and they join. Ten years later Hans Bethe and others worked out the full chain of steps by which hydrogen becomes helium.\n\nThe chance is tiny. A proton in the Sun's centre waits, on average, billions of years before it joins another. But the Sun has so many protons that joining happens all the time. A little mass goes missing with each joining and comes out as energy: this is what Einstein's E = mc² describes. Every second the Sun turns about 4 million tonnes of its mass into light and heat.\n\nSo the sunlight on your face, the warmth that makes the monsoon, the rice, the mango and the neem tree all depend on particles getting through a wall they cannot climb. And the slowness of the tunnelling is a gift: it is why the Sun burns steadily for billions of years and does not go off all at once.",
+     "unit": "sci.sky.the-sun"
+    },
+    {
+     "type": "math",
+     "title": "Dividing by ten, again and again",
+     "text": "In session 1 you halved. A wall that lets one in ten through divides by ten for each layer, which shrinks numbers much faster still.",
+     "worked": [
+      {
+       "t": "A million particles meet a wall one layer thick.",
+       "eq": "1,000,000 ÷ 10 = 100,000 get through"
+      },
+      {
+       "t": "Three layers: divide by ten three times.",
+       "eq": "1,000,000 ÷ 10 ÷ 10 ÷ 10 = 1,000"
+      },
+      {
+       "t": "The Sun changes 4 million tonnes of mass into energy each second. In one minute:",
+       "eq": "4,000,000 × 60 = 240,000,000 tonnes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A million particles meet a wall 4 layers thick. How many get through?",
+       "a": "100.",
+       "hint": "Take four zeros off 1,000,000."
+      },
+      {
+       "q": "In the atom-feeling microscope, pulling the needle back by one tenth of a nanometre, less than the width of an atom, cuts the tunnelling current to about one tenth. What happens if it is pulled back by three tenths of a nanometre?",
+       "a": "The current falls to about one thousandth. That steep fall is why the needle can feel bumps as small as single atoms.",
+       "hint": "Divide by ten three times."
+      },
+      {
+       "q": "The Sun loses 240 million tonnes every minute. Should we worry that it will soon be used up?",
+       "a": "No. The Sun is so vast that in all its 4.6 billion years it has lost far less than a thousandth of its mass in this way.",
+       "hint": "The Sun's mass, written in tonnes, is a 2 followed by 27 zeros."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Lise Meitner",
+     "when": "1878 to 1968; the discovery was made in December 1938",
+     "where": "Born in Vienna; worked in Berlin for thirty years; fled to Sweden",
+     "text": "Lise Meitner was the second woman ever to earn a doctorate in physics at the University of Vienna. In Berlin, women were not allowed in the chemistry institute's laboratories, so she worked without pay in a converted carpenter's room in the basement. Over thirty years she and the chemist Otto Hahn became one of the best teams in the world for studying the nucleus, and she became a professor.\n\nMeitner was of Jewish birth. In July 1938, aged 59, she had to escape from Nazi Germany in secret, leaving almost everything behind. She kept guiding the Berlin experiments by letter. That December Hahn and Fritz Strassmann wrote to her that when uranium was struck by neutrons they found barium, an element about half as heavy, and could not explain it.\n\nAt Christmas, on a walk in the snow in Kungälv, Sweden, Meitner and her nephew Otto Frisch worked it out. The uranium nucleus had split in two. They calculated the energy set free, using E = mc², and it matched. Frisch named the splitting 'fission'. It is how nuclear power stations work, including those at Kudankulam and Kalpakkam in Tamil Nadu, and it is also how the first atomic bombs worked. Meitner was asked to join the bomb project and refused.",
+     "credit": "The 1944 Nobel Prize in Chemistry for fission went to Otto Hahn alone. Meitner was proposed for a Nobel Prize many times and never received one. Fritz Strassmann was also left out. So was the chemist Ida Noddack, who had suggested in 1934 that a nucleus might break into large pieces and was ignored. Element 109 is now named meitnerium."
+    },
+    {
+     "type": "open",
+     "q": "How long does a particle take to tunnel through a wall? It sounds like a simple question, and physicists have argued about it for decades.",
+     "views": [
+      {
+       "who": "Aephraim Steinberg's group, University of Toronto (2020)",
+       "view": "They used very cold rubidium atoms and a wall made of laser light, and found that the atoms spend a short but real time inside the wall: well under a thousandth of a second."
+      },
+      {
+       "who": "Igor Litvinyuk, Robert Sang and their team, Griffith University, Australia (2019)",
+       "view": "They watched electrons tunnel out of hydrogen atoms under strong laser light and found no delay they could measure. If tunnelling takes time there, it is shorter than about two billionths of a billionth of a second."
+      },
+      {
+       "who": "A number of theorists",
+       "view": "The question has no single answer. 'How long' depends on what kind of clock you use to ask, and different clocks measure different things."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw two pictures side by side. One: a marble and a hump, with the words 'never gets over'. Two: a wave meeting a thin wall, with a small wave on the far side and the words 'sometimes found here'. Then draw the Sun and write, in your own words, why it could not shine without tunnelling."
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 10,
+   "title": "Quantum in your body and in your pocket",
+   "question": "Where is quantum physics in my own body, in my phone and around my home?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every time you see anything, this is what happens. A photon enters your eye and is caught by one molecule in one cell at the back of the eye. The molecule is called retinal, and your body makes it from vitamin A in foods such as carrots, papaya and drumstick leaves. The photon's energy is exactly enough to snap the molecule from a bent shape into a straight one. That snap, one photon to one molecule, is where your seeing begins. Today you test how good your eyes are at it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M44 35A26 26 0 1 0 96 35A26 26 0 1 0 44 35Z"
+       ],
+       [
+        "dark",
+        "M45 35A5 5 0 1 0 55 35A5 5 0 1 0 45 35Z"
+       ],
+       [
+        "soft",
+        "M90 16Q100 35 90 54"
+       ],
+       [
+        "red",
+        "M4 35Q6.2 31 8.5 35Q10.8 39 13 35Q15.2 31 17.5 35Q19.8 39 22 35Q24.2 31 26.5 35Q28.8 39 31 35Q33.2 31 35.5 35Q37.8 39 40 35"
+       ],
+       [
+        "red",
+        "M40 35L44 35M42.1 33.9L44 35L42.1 36.1"
+       ],
+       [
+        "thin",
+        "M52 35L92 35M90.1 33.9L92 35L90.1 36.1"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        24,
+        "a photon"
+       ],
+       [
+        50,
+        22,
+        "pupil"
+       ],
+       [
+        104,
+        20,
+        "retina:"
+       ],
+       [
+        106,
+        27,
+        "the cells"
+       ],
+       [
+        106,
+        34,
+        "that catch"
+       ],
+       [
+        106,
+        41,
+        "light"
+       ]
+      ],
+      "caption": "An eye seen from the side. A photon, drawn as a short wiggly arrow, comes in through the pupil at the front and travels to the retina, the layer of light-catching cells at the back."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How little light can your eyes catch?",
+     "need": "A room you can make very dark at night; a helper with a clock who stays outside or keeps time without a lit screen; a TV remote control and a phone camera.",
+     "steps": [
+      {
+       "t": "At night, sit in the room with the light on and look around. Switch the light off. At once, count how many separate things you can make out."
+      },
+      {
+       "t": "Sit still in the dark. No screens. When your helper says 5 minutes have passed, count again."
+      },
+      {
+       "t": "Count once more at 10 minutes. Your eyes have been changing all this time, and go on improving for about half an hour."
+      },
+      {
+       "t": "Find the faintest thing you can see. Look straight at it. Then look a little to one side of it. Which way shows it better?"
+      },
+      {
+       "t": "Hold up two pieces of clothing of different colours. Can you tell the colours apart in the dim, or only light from dark?"
+      },
+      {
+       "t": "Light on again. Point the remote at the phone's camera and press any button while you watch the phone screen. Many cameras show a flashing light at the tip of the remote that your own eyes cannot see. (If the back camera shows nothing, try the selfie camera.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "d0",
+       "label": "Things you could see just after the light went off",
+       "unit": "things"
+      },
+      {
+       "k": "d10",
+       "label": "Things you could see after 10 minutes",
+       "unit": "things"
+      },
+      {
+       "k": "remote",
+       "label": "Did the camera show the remote flashing? (yes / no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "What is the least light that one of the rod cells in a human eye can respond to?",
+     "options": [
+      "About a million photons",
+      "About a thousand photons",
+      "A single photon"
+     ],
+     "answer": 2,
+     "why": "A single photon. In 1979 Denis Baylor, Trevor Lamb and King-Wai Yau measured the tiny electric signal that one rod cell gives on catching one photon. (They worked with rod cells from toads; the same was later found for the rods of monkeys.) Back in 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York had shown that people who have sat in the dark can report a flash when fewer than ten photons are caught by their rods. A study in 2016 reported that people can sometimes sense just one, and that is still being checked. You went from {d0} things to {d10} because your rods were getting ready."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 4
+     },
+     "do": "Each lamp is one switch, on or off. Tap them to make 5, then 10, then 15. How many different numbers can four switches make, counting zero?",
+     "see": "Four switches make 16 different numbers, 0 to 15. Each extra switch doubles the count. A switch in a phone is called a transistor. It has no moving parts: a small voltage lets electrons through a sliver of silicon, or stops them. A phone chip holds billions of them. Silicon can be made to switch in this way only because its electrons, like those of a single atom, are allowed certain energies and forbidden others."
+    },
+    {
+     "type": "know",
+     "title": "You, counted in atoms",
+     "text": "A grown-up's body holds about 7 billion billion billion atoms: a 7 followed by 27 zeros. A child has fewer, in step with their weight. Counted one by one, about 6 in every 10 are hydrogen, about 1 in 4 are oxygen and about 1 in 10 are carbon. Everything else, the calcium in your bones and the iron in your blood, is in the small share left over.\n\nYour seeing, as you found, begins with single photons, and it has limits set by their energy. Your rod cells work in dim light but do not tell colours apart, and there are few of them at the very centre of your gaze, which is why looking slightly to one side helped. The remote control sends infrared photons. Each one has too little energy to snap the retinal molecule straight, so however many arrive, you see nothing. It is the red light and the sodium again, from session 4. The camera's silicon needs less energy, so the camera sees them.\n\nYou are also very slightly radioactive, like every living being. The potassium-40 and carbon-14 in a grown body give several thousand decays every second, each one a nucleus doing what your coins did in session 8. This is natural and has been true of every animal and plant that ever lived.\n\nAnd the rule from session 8 that no two electrons will share a state is what keeps your atoms from collapsing into each other. You are held up by quantum physics.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "know",
+     "title": "The quantum things in your home",
+     "text": "The LED. Inside is a tiny crystal with a fixed gap between two allowed energies for its electrons. An electron drops across the gap and gives out one photon. The size of the gap sets the colour. Red LEDs were made in 1962. Blue ones need a much bigger gap and defeated everyone for thirty years, until Isamu Akasaki, Hiroshi Amano and Shuji Nakamura in Japan succeeded in the early 1990s. They shared the Nobel Prize in 2014. A white LED bulb is a blue LED covered with a powder that glows yellow, and the two together look white. Look again in your CD from session 6.\n\nThe solar cell. This is an LED run backwards. A photon arrives and lifts an electron across the gap, and the electron is pushed round a wire as electric current. A photon with less energy than the gap does nothing, however many arrive. The solar parks at Pavagada in Karnataka and Bhadla in Rajasthan are among the largest in the world.\n\nThe phone. Its transistors were first made in 1947 by John Bardeen, Walter Brattain and William Shockley in America. The kind inside every phone today was made in 1959 by Mohamed Atalla, who was born in Egypt, and Dawon Kahng, who was born in Korea. Their names are far less known. The phone's memory uses tunnelling, as you learned last time. Its internet arrives as laser light in glass threads, and a laser works because photons follow Bose's counting. Its map knows where you are because satellites carry clocks that count the steps of a quantum jump in atoms. One second is now defined as exactly 9,192,631,770 of those steps in a caesium atom.",
+     "unit": "sci.electricity.special-materials"
+    },
+    {
+     "type": "know",
+     "title": "MRI: the protons in your body answer by radio",
+     "text": "If a doctor needs to see inside a knee or a brain without cutting and without X-rays, they may use an MRI scanner. It works with the protons at the centre of the hydrogen atoms in your body's water and fat.\n\nA proton has a quantum property called spin, which makes each proton a very weak magnet. Inside the scanner's huge magnet, tens of thousands of times stronger than the Earth's magnetism, a proton's spin is allowed only two states: along the magnet, or against it. It is two steps of a staircase again. A radio wave whose photons have exactly the energy of that step flips some protons to the higher one. When they drop back they send out faint radio signals of their own. Protons in different tissues drop back at different speeds, and a computer turns the signals into a picture.\n\nIsidor Rabi first measured this kind of flip in 1938. Felix Bloch and Edward Purcell found it in ordinary solids and liquids in 1946. In the 1970s Paul Lauterbur and Peter Mansfield showed how to make pictures with it, and received the Nobel Prize in 2003. Raymond Damadian, who built the first scanner big enough for a whole person in 1977, was left out. He protested in full-page newspaper advertisements, and people still disagree about whether he should have been included.",
+     "unit": "sci.magnets.electromagnets"
+    },
+    {
+     "type": "math",
+     "title": "A seven and 27 zeros",
+     "text": "Big numbers become manageable when you count the zeros.",
+     "worked": [
+      {
+       "t": "Atoms in a grown-up of about 70 kg: a 7 with 27 zeros.",
+       "eq": "7,000,000,000,000,000,000,000,000,000"
+      },
+      {
+       "t": "About 6 in every 10 are hydrogen. Take six tenths.",
+       "eq": "7 × 6 ÷ 10 = 4.2, so about a 4 with 27 zeros"
+      },
+      {
+       "t": "A child of 35 kg is half the weight, so has about half the atoms.",
+       "eq": "7 ÷ 2 = 3.5, so a 35 with 26 zeros"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many different numbers can 8 switches make?",
+       "a": "256. Keep doubling: 2, 4, 8, 16, 32, 64, 128, 256.",
+       "hint": "Four switches gave 16. Double once for each extra switch."
+      },
+      {
+       "q": "A phone chip may hold 10 billion transistors. How many zeros is that? How many more zeros does the count of atoms in a grown-up have?",
+       "a": "10 billion has 10 zeros. The atom count has 27, which is 17 more.",
+       "hint": "A billion has 9 zeros."
+      },
+      {
+       "q": "You saw {d0} things at first and {d10} after ten minutes. How many times more is that?",
+       "a": "Divide the second number by the first. Going from 2 things to 8 is four times as many.",
+       "hint": "If the first number was 0, just write how many more."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Many birds find their way across the world using the Earth's weak magnetism. Amur falcons, for example, gather in Nagaland every year on their way from north-east Asia to southern Africa. Do birds sense magnetism through a quantum effect in their eyes?",
+     "views": [
+      {
+       "who": "Klaus Schulten (who proposed it in 1978), and Henrik Mouritsen and Peter Hore with their teams in Oldenburg and Oxford",
+       "view": "Yes, probably. Light striking a protein in the bird's eye makes a pair of electrons whose linked spins are affected by the direction of the Earth's magnetism. In 2021 they showed that this protein, made in the laboratory to the European robin's own recipe, responds to magnetism."
+      },
+      {
+       "who": "Joseph Kirschvink and others",
+       "view": "Birds and many other animals carry tiny grains of a magnetic iron mineral in their bodies, and these may act as the sensor, with no need for the quantum effect."
+      },
+      {
+       "who": "Many biologists who study migration",
+       "view": "Both may be in use, one as a compass and one as a kind of map. Nobody has yet shown, in a living bird finding their way, which sense they are actually using."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Walk round your home and list ten things that could not work without quantum physics. Beside each write which idea it uses: fixed energy steps, photons, tunnelling or spin. (You may count yourself and the Sun.) Then record your dark-room numbers and draw where in your field of view the faintest thing was easiest to see."
+    }
+   ]
+  },
+  {
+   "id": "zoo",
+   "n": 11,
+   "title": "The particle hunters",
+   "question": "What are protons made of, what is antimatter, and who found out?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold out your hand, palm up. Particles from space strike the top of the air all the time and set off showers of other particles that rain down to the ground. About one of these, a muon, passes through every square centimetre each minute. So dozens go through your hand every minute, day and night, and you feel nothing. They are called cosmic rays. Before there were giant machines, this free rain was how new particles were found, by people patient enough to climb mountains and wait.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "fold",
+        "M6 10H114"
+       ],
+       [
+        "red",
+        "M60 2L60 12M61.1 10.1L60 12L58.9 10.1"
+       ],
+       [
+        "thin",
+        "M60 12L40 40L30 70M60 12L60 70M60 12L80 40L92 70M40 40L48 70M80 40L74 70"
+       ],
+       [
+        "cut",
+        "M6 70H114"
+       ],
+       [
+        "dark",
+        "M58.5 12A1.5 1.5 0 1 0 61.5 12A1.5 1.5 0 1 0 58.5 12Z"
+       ]
+      ],
+      "text": [
+       [
+        94,
+        7,
+        "top of the air"
+       ],
+       [
+        26,
+        24,
+        "a shower of"
+       ],
+       [
+        26,
+        31,
+        "new particles"
+       ],
+       [
+        60,
+        75,
+        "the ground, and you"
+       ]
+      ],
+      "caption": "A particle from space hits the top of the air and sets off a shower of new particles that spreads out as it comes down to the ground."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a proton",
+     "need": "Small things in two colours, about ten of each (rajma and moong, or two colours of buttons); a few small bowls or paper circles; paper and pencil.",
+     "steps": [
+      {
+       "t": "Protons and neutrons are not the smallest pieces. Each is made of three smaller particles called quarks. Let a rajma be an 'up' quark, with an electric charge of +2/3. Let a moong be a 'down' quark, with a charge of −1/3. A bowl is one particle, and it must hold exactly three quarks."
+      },
+      {
+       "t": "Find the three quarks whose charges add up to exactly +1. That is a proton. Write down your recipe."
+      },
+      {
+       "t": "Find the three whose charges add up to 0. That is a neutron."
+      },
+      {
+       "t": "What do three ups make? And three downs? Work out the charges. (Both are real particles. They last far less than a billionth of a second.)"
+      },
+      {
+       "t": "Build the nucleus of a helium atom: two protons and two neutrons in four bowls. Count how many up quarks and how many down quarks you used."
+      }
+     ],
+     "record": [
+      {
+       "k": "ups",
+       "label": "Up quarks in your helium nucleus",
+       "unit": "ups"
+      },
+      {
+       "k": "downs",
+       "label": "Down quarks in your helium nucleus",
+       "unit": "downs"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A proton is made of three quarks. What share of the proton's mass do the masses of the three quarks themselves add up to?",
+     "options": [
+      "All of it",
+      "About half",
+      "About one hundredth"
+     ],
+     "answer": 2,
+     "why": "About one hundredth. Nearly all the mass of a proton is the energy of the quarks rushing about and of the force that holds them in, and energy has mass: that is E = mc² once more. Since almost all your weight is protons and neutrons, almost all your weight is energy held inside them."
+    },
+    {
+     "type": "know",
+     "title": "Quarks",
+     "text": "In 1964 Murray Gell-Mann and, separately, George Zweig proposed that protons, neutrons and the dozens of similar particles then turning up in experiments are all built from a few smaller pieces. Gell-Mann named them quarks. Zweig was a young researcher visiting CERN; his long paper was never printed in a journal, and for years he got little credit.\n\nIn 1968, at Stanford in California, electrons were fired at protons and some bounced off as if they had struck small hard points inside. It was the trick of session 2 again, one level down: throw something small and watch how it bounces.\n\nA proton is two ups and a down. A neutron is two downs and an up. The quarks are held by the strongest force known, carried by particles called gluons. That force has an odd habit: it does not weaken as quarks are pulled apart. Nobody has ever pulled a single quark out alone, and according to the theory nobody ever will. As far as anyone can measure, quarks and electrons have no size and no parts. Whether that is the last layer is not known.",
+     "unit": "sci.the-very-small.inside-the-atom"
+    },
+    {
+     "type": "know",
+     "title": "Antimatter is real",
+     "text": "In 1928 Paul Dirac wrote an equation for the electron that obeyed both quantum physics and Einstein's relativity. The equation had two answers where he wanted one. He came to believe the second was real: a twin of the electron with the same mass and the opposite charge. In 1932 Carl Anderson found the twin's track in a photograph of cosmic rays. It was named the positron. Every kind of particle has such an antimatter twin.\n\nWhen a particle meets its twin, both vanish and their mass becomes photons. This is used in hospitals. For a PET scan a person is given a sugar carrying atoms that give off positrons. Each positron meets an electron within a millimetre or so, two photons fly off in opposite directions, and detectors trace them back to show which parts of the body are using the most sugar. Even a banana gives off a positron now and then, from its potassium-40.\n\nAt CERN, physicists make whole atoms of antihydrogen and hold them in magnetic traps. In 2023 the ALPHA team there showed that antihydrogen falls downward under gravity, as ordinary matter does. There is a deep puzzle here, and you meet it next session: the early universe should have made matter and antimatter in equal amounts.",
+     "unit": "sci.the-very-small.antimatter"
+    },
+    {
+     "type": "math",
+     "title": "Adding thirds",
+     "text": "Your bowls were sums in fractions. All the charges are thirds, so add the tops and keep the 3 below.",
+     "worked": [
+      {
+       "t": "Proton: up, up, down.",
+       "eq": "2/3 + 2/3 − 1/3 = 3/3 = +1"
+      },
+      {
+       "t": "Neutron: up, down, down.",
+       "eq": "2/3 − 1/3 − 1/3 = 0/3 = 0"
+      },
+      {
+       "t": "Helium nucleus: 2 protons and 2 neutrons.",
+       "eq": "ups: 2 + 2 + 1 + 1 = 6     downs: 1 + 1 + 2 + 2 = 6"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the charge of three up quarks together? And of three downs?",
+       "a": "Three ups: 6/3 = +2. Three downs: −3/3 = −1.",
+       "hint": "Add the tops: 2 + 2 + 2, and then −1 − 1 − 1."
+      },
+      {
+       "q": "An anti-up quark has charge −2/3 and an anti-down has +1/3. What is the charge of an antiproton, made of two anti-ups and one anti-down?",
+       "a": "−2/3 − 2/3 + 1/3 = −3/3 = −1. The exact opposite of a proton.",
+       "hint": "Flip every sign in the proton sum."
+      },
+      {
+       "q": "You counted {ups} ups and {downs} downs in helium. A helium nucleus has charge +2. Check it from the quarks.",
+       "a": "Six ups give 12/3 = +4. Six downs give −6/3 = −2. Together +2.",
+       "hint": "6 × 2/3, then 6 × 1/3."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Bibha Chowdhuri",
+     "when": "1913 to 1991; the mountain experiments were done from 1938 to 1942",
+     "where": "Kolkata, Darjeeling and Sandakphu",
+     "text": "Bibha Chowdhuri was the only woman in her master's class in physics at Calcutta University. She joined Debendra Mohan Bose at the Bose Institute to study cosmic rays. They had no costly equipment, so they used photographic plates: a fast particle passing through leaves a faint line of dark grains. She and D. M. Bose carried plates up to Darjeeling and higher still to Sandakphu, left them for months, and then studied the tracks under a microscope. From the tracks they worked out the mass of a new kind of particle, about 200 times the mass of an electron, and published the results in the journal Nature in 1941 and 1942.\n\nTo go further they needed more sensitive plates, and during the Second World War none could be had in India. In England, Cecil Powell used the same method with the better plates and in 1947 found the particle called the pion. He received the Nobel Prize in 1950.\n\nChowdhuri took her PhD in Manchester and in 1949 became the first woman researcher at the Tata Institute of Fundamental Research. She later took part in the experiments more than two kilometres underground in the Kolar Gold Fields in Karnataka. There, in 1965, a team from Bombay, Osaka and Durham caught some of the first neutrinos ever seen that were made by cosmic rays in the air, in the same months as a team in a South African mine. She went on working into her old age and received no major award. In 2019 a star was named Bibha after her.",
+     "credit": "Powell named Bose and Chowdhuri's work in his own book, but his prize was not shared with them, nor with César Lattes of Brazil and Giuseppe Occhialini of Italy, who worked with him on the discovery. The plate method itself had been developed in Vienna by Marietta Blau with Hertha Wambacher. Blau, who was Jewish, had to flee in 1938 and lost her place in research. Erwin Schrödinger proposed her for the Nobel Prize, and she never received it."
+    },
+    {
+     "type": "people",
+     "who": "Chien-Shiung Wu",
+     "when": "1912 to 1997; the experiment ran from late 1956 to January 1957",
+     "where": "Born in Liuhe, near Shanghai, China; worked at Columbia University, New York",
+     "text": "Wu's father had founded a school for girls at a time when few girls in China were sent to school, and she was one of its first pupils. By the 1950s she was known as the most careful experimenter in the world on the kind of radioactive decay in which a nucleus throws out an electron.\n\nIn 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, asked a question everyone thought was already settled. If you watch any process in a mirror, does the mirror version also obey the laws of nature? Physicists were sure that nature does not tell left from right. Lee and Yang pointed out that for one of the forces, called the weak force, nobody had checked. They asked Wu how it could be tested.\n\nShe designed the test and gave up a long-planned voyage, which would have been her first journey back towards China in twenty years, to do it at once. With a team in Washington she cooled radioactive cobalt to a few thousandths of a degree above the coldest temperature possible, lined up its nuclei with a magnet, and counted the electrons flying out along the magnet and against it. If nature could not tell left from right, the two counts would be equal. They were not. Nature, in the weak force, does tell left from right.",
+     "credit": "Lee and Yang received the Nobel Prize that same year, 1957. Wu, whose experiment proved them right, was not included. In 1978 she was given the first Wolf Prize in Physics. She said later that she wondered whether the tiny atoms and nuclei, or the mathematical symbols, had any preference for being handled by men or by women."
+    },
+    {
+     "type": "open",
+     "q": "Neutrinos are the lightest particles of matter known, and tens of billions from the Sun pass through your thumbnail every second. To study them, Indian physicists plan the India-based Neutrino Observatory inside a hill in Theni district, Tamil Nadu. At the time of writing it has not been built. Should it be built there?",
+     "views": [
+      {
+       "who": "The scientists of the observatory project, from the Tata Institute and many Indian universities",
+       "view": "A detector must sit under a kilometre of solid rock to be shielded from cosmic rays, and this hill is among the best sites in the country. The laboratory would give off no radiation, would answer open questions about neutrinos, and would carry on what the Kolar experiments began."
+      },
+      {
+       "who": "People of nearby villages, and environmental groups such as Poovulagin Nanbargal",
+       "view": "Blasting a long tunnel in the Western Ghats, close to protected forest and a path used by tigers, risks the water, the forest and the animals who live there. The people who live nearest were not properly asked."
+      },
+      {
+       "who": "The government of Tamil Nadu",
+       "view": "Has told the Supreme Court that it does not want the project at this site, because of the harm it could do to the hills and their wildlife."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Draw your proton and neutron bowls with the charges written on each quark and the sums beside them. Then choose Bibha Chowdhuri, Marietta Blau or Chien-Shiung Wu and write five sentences about her: what she found, how she found it, and who received the prize. Last, write what you think about the observatory at Theni, giving one reason from each side."
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "n": 12,
+   "title": "What nobody knows yet, and your own quantum museum",
+   "question": "What is still unknown, and how can I show other people what I have found out?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Seventeen kinds of particle. That is all it takes, as far as anyone has found, to build every atom, every colour, every rock, tree and animal, the light of the Sun and the pictures on a phone. The list is called the Standard Model, and it has passed every test for fifty years. And yet everything it describes adds up to only about one twentieth of what the universe contains. Today you lay out what is known, mark where the knowing stops, and open a museum.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 78,
+      "items": [
+       [
+        "paper",
+        "M8 5.0H23V18.5H8Z"
+       ],
+       [
+        "paper",
+        "M25 5.0H40V18.5H25Z"
+       ],
+       [
+        "paper",
+        "M42 5.0H57V18.5H42Z"
+       ],
+       [
+        "paper",
+        "M8 20.5H23V34.0H8Z"
+       ],
+       [
+        "paper",
+        "M25 20.5H40V34.0H25Z"
+       ],
+       [
+        "paper",
+        "M42 20.5H57V34.0H42Z"
+       ],
+       [
+        "soft",
+        "M8 36.0H23V49.5H8Z"
+       ],
+       [
+        "soft",
+        "M25 36.0H40V49.5H25Z"
+       ],
+       [
+        "soft",
+        "M42 36.0H57V49.5H42Z"
+       ],
+       [
+        "soft",
+        "M8 51.5H23V65.0H8Z"
+       ],
+       [
+        "soft",
+        "M25 51.5H40V65.0H25Z"
+       ],
+       [
+        "soft",
+        "M42 51.5H57V65.0H42Z"
+       ],
+       [
+        "fill",
+        "M64 5.0H79V18.5H64Z"
+       ],
+       [
+        "fill",
+        "M64 20.5H79V34.0H64Z"
+       ],
+       [
+        "fill",
+        "M64 36.0H79V49.5H64Z"
+       ],
+       [
+        "fill",
+        "M64 51.5H79V65.0H64Z"
+       ],
+       [
+        "dark",
+        "M90 28H105V41.5H90Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        73,
+        "matter: 6 + 6"
+       ],
+       [
+        72,
+        73,
+        "carriers: 4"
+       ],
+       [
+        98,
+        24,
+        "Higgs"
+       ]
+      ],
+      "caption": "The Standard Model drawn as a chart of 17 boxes: twelve boxes of matter particles on the left, six quarks in the top two rows and six leptons in the bottom two; a column of four force carriers; and one box on its own for the Higgs boson."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The zoom ladder and a home quantum museum",
+     "need": "17 small cards or chits; a strip of paper about 2 metres long (old newspaper sheets taped end to end will do); pens; and things from earlier sessions: your board and marbles, the cloth, the CD, the cup of chits, the box of coins.",
+     "steps": [
+      {
+       "t": "Make the 17 cards. Six quarks: up, down, charm, strange, top, bottom. Six leptons: electron, muon, tau, and three kinds of neutrino. Four force carriers: photon, gluon, W and Z. And the Higgs boson. Put a star on the ones every atom in you is built from: up, down and electron, held together by gluons and photons."
+      },
+      {
+       "t": "Make the zoom ladder. Mark 19 equal steps along the long strip. Step 0 is you, about 1 metre. Each step down is ten times smaller. Write: 1, your hand; 2, a fingernail; 3, a mustard seed; 4, the width of a hair; 5, a red blood cell; 6, a bacterium; 7, a virus; 8, the skin of a cell; 9, a sugar molecule; 10, an atom."
+      },
+      {
+       "t": "Leave steps 11 to 14 blank: nothing is known that is that size. At step 15 write 'a proton'. Leave 16 and 17 blank. At step 18 write 'quarks and electrons are smaller than this. No size has been found.'"
+      },
+      {
+       "t": "Choose three experiments from earlier sessions to be your museum's stations. Good ones are the hidden shape (session 2), the cloth and the far light (session 3), the CD rainbow (session 6), dot by dot (session 5) and the coin atoms (session 8)."
+      },
+      {
+       "t": "For each station write a card with four lines: what to do; what you will see; what it shows; who found it out. Name at least one person on each card whom your visitors will not have heard of."
+      },
+      {
+       "t": "Make a last station called 'Nobody knows yet' and write on it the open questions from this session. Then invite your family or neighbours, let them try each station with their own hands, and ask each visitor which one surprised them most."
+      }
+     ],
+     "record": [
+      {
+       "k": "visitors",
+       "label": "Visitors to your museum",
+       "unit": "people"
+      },
+      {
+       "k": "best",
+       "label": "The station that surprised them most",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Add together all the atoms in all the stars, planets, gas clouds and living beings in the universe. About what share of the universe's total contents is that?",
+     "options": [
+      "Nearly all of it",
+      "About half",
+      "About one twentieth"
+     ],
+     "answer": 2,
+     "why": "About one twentieth, or 5 parts in 100. Measurements of the oldest light in the sky and of how galaxies move say that about 27 parts in 100 are 'dark matter', which pulls with gravity but gives out and blocks no light, and about 68 parts are 'dark energy', which is making the universe spread out faster and faster. Nobody knows what either of them is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Steps down the zoom ladder (each step is ten times smaller)",
+      "min": 0,
+      "max": 18,
+      "start": 0,
+      "unit": "steps",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Things you can see and hold: you at about 1 metre, your hand, a fingernail at about 1 centimetre."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "The edge of what bare eyes can see: a mustard seed, then the width of a hair, a tenth of a millimetre."
+       },
+       {
+        "at": [
+         5,
+         7
+        ],
+        "say": "The world of the light microscope and beyond: a red blood cell, a bacterium, and at step 7 a virus, smaller than a wave of light and so invisible to any light microscope."
+       },
+       {
+        "at": [
+         8,
+         9
+        ],
+        "say": "Molecules. A few nanometres: the thin skin around a cell, then a single sugar molecule."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "An atom. Ten steps from you. This is where the energy staircase and the electron's wave rule everything."
+       },
+       {
+        "at": [
+         11,
+         14
+        ],
+        "say": "Nothing. Between the size of an atom and the size of its nucleus there are no known objects at all. Remember the mustard seed on the cricket pitch."
+       },
+       {
+        "at": [
+         15,
+         15
+        ],
+        "say": "A proton: fifteen steps from you. Three quarks and the energy that holds them."
+       },
+       {
+        "at": [
+         16,
+         18
+        ],
+        "say": "Smaller than a thousandth of a proton. Experiments have looked down to here for any size or parts in a quark or an electron, and have found none so far."
+       }
+      ]
+     },
+     "do": "Slide down the ladder one step at a time and check each step against the strip you made.",
+     "see": "Ten steps take you from yourself to an atom. Five more reach the proton. Below that the ladder goes on, and nobody knows whether there is another rung with something on it. In session 1 it took about thirty halvings to reach an atom. Ten steps of ten is the same journey, because ten halvings are about three steps of ten."
+    },
+    {
+     "type": "know",
+     "title": "The Standard Model: what it explains and where it stops",
+     "text": "The Standard Model was put together in the 1960s and 1970s by many people in many countries. Its last missing piece was a particle proposed in 1964 by Peter Higgs, and in the same year by François Englert and Robert Brout and by three others. It was found on 4 July 2012 at CERN, by two teams of about 3,000 people each. Indian institutes built parts of one of the two detectors. The particle is a boson, so every time it is named, S. N. Bose is named with it.\n\nThe model's predictions have been checked, in some cases, to better than one part in a billion. No theory in the history of science has been tested more exactly. Still, everyone who works on it knows it is not the whole story. Here is what it leaves out.\n\nGravity. The model has no place for it. You will find the views on this below.\n\nDark matter. In the 1970s Vera Rubin and Kent Ford measured how fast stars circle in the outer parts of galaxies. The stars move so fast that the galaxies ought to fly apart, unless they hold several times more matter than can be seen. None of the 17 particles fits.\n\nMatter and antimatter. The young universe should have made equal amounts of both, which would then have wiped each other out and left only light. A little matter was left over, and we are made of it. The lopsidedness that Chien-Shiung Wu's kind of experiment can measure is real, but far too small to explain this.\n\nNeutrinos. The model said they have no mass. Experiments in Japan and Canada, honoured with the Nobel Prize in 2015, showed that they have a little.",
+     "unit": "sci.story-of-universe.dark-matter-and-energy"
+    },
+    {
+     "type": "math",
+     "title": "Powers of ten",
+     "text": "Your ladder is a way of counting by tens. Each step down divides by 10. Each step up multiplies by 10.",
+     "worked": [
+      {
+       "t": "From you (1 metre) to an atom is 10 steps down.",
+       "eq": "1 m ÷ 10, ten times over = 0.0000000001 m"
+      },
+      {
+       "t": "From the width of a hair (step 4) to an atom (step 10) is 6 steps.",
+       "eq": "10 × 10 × 10 × 10 × 10 × 10 = 1,000,000 times smaller"
+      },
+      {
+       "t": "Blow an atom up to your size: 10 steps up. Blow yourself up by the same amount.",
+       "eq": "1 m × 10, ten times over = 10,000,000,000 m = 10 million km"
+      },
+      {
+       "t": "The Moon is about 384,000 km away. How many Moon-distances tall would you be?",
+       "eq": "10,000,000 ÷ 384,000 = about 26"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many steps are there from an atom (step 10) to a proton (step 15)? How many times smaller is that?",
+       "a": "5 steps: 100,000 times smaller.",
+       "hint": "One zero for each step."
+      },
+      {
+       "q": "A virus is at step 7 and a bacterium at step 6. About how many viruses could lie in a row across one bacterium?",
+       "a": "About 10.",
+       "hint": "One step is ten times."
+      },
+      {
+       "q": "In session 1, ten halvings made a strip about 1,000 times shorter. How many steps of ten is that?",
+       "a": "Three. So 30 halvings are about 9 steps of ten, which is roughly the journey from a 30 cm strip to an atom.",
+       "hint": "1,000 = 10 × 10 × 10."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Vera Rubin",
+     "when": "1928 to 2016; her galaxy measurements were made in the 1960s and 1970s",
+     "where": "Washington DC, USA",
+     "text": "When Vera Rubin wanted to study astronomy, Princeton University told her that it did not admit women to that course. She studied elsewhere, attending evening classes while raising small children. In 1965 she became the first woman officially allowed to use the great telescope at Palomar in California, where there was no women's toilet; she cut a skirt out of paper and stuck it on the figure on the door.\n\nShe chose to measure how galaxies spin because, she said, it was a problem nobody would bother her about. With the instrument-maker Kent Ford she found, in galaxy after galaxy, that the outer stars move too fast. Her careful numbers were what finally made astronomers take dark matter seriously. The Swiss astronomer Fritz Zwicky had pointed to missing matter in 1933 and had been ignored.",
+     "credit": "Rubin never received a Nobel Prize, though many physicists said she should have. A large new observatory in Chile, which released its first pictures of the sky in 2025, is named after her."
+    },
+    {
+     "type": "open",
+     "q": "What is dark matter?",
+     "views": [
+      {
+       "who": "The teams of the LZ experiment in the USA, XENONnT in Italy and PandaX in China",
+       "view": "It is probably an unknown kind of heavy particle that almost never touches ordinary matter. They wait for one to strike a tank of liquid xenon deep underground. At the time of writing, none has been seen."
+      },
+      {
+       "who": "The ADMX team at the University of Washington",
+       "view": "It may be a vast number of extremely light particles called axions. They search with a strong magnet and a very sensitive radio receiver."
+      },
+      {
+       "who": "Mordehai Milgrom (1983) and others",
+       "view": "There may be no dark matter at all. Perhaps the law of gravity itself is slightly different where the pull is very weak, as at the edges of galaxies."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "How does gravity fit together with quantum physics? Each theory works superbly on its own ground, and nobody has yet joined them in a way that has been tested.",
+     "views": [
+      {
+       "who": "String theorists, among them Ashoke Sen, who was born in Kolkata",
+       "view": "Every particle is a tiny vibrating string, and one way of vibrating gives gravity. The maths needs more directions of space than the three we know. No experiment has confirmed it so far."
+      },
+      {
+       "who": "Loop quantum gravity, begun in 1986 by Abhay Ashtekar, who was born in Maharashtra, with Carlo Rovelli and Lee Smolin",
+       "view": "Space itself is made of tiny separate pieces, so there is a smallest possible length. If so, your halving in session 1 really would have to stop. No experiment has confirmed this either."
+      },
+      {
+       "who": "Sougato Bose and colleagues in London, and Chiara Marletto and Vlatko Vedral in Oxford (both proposals 2017)",
+       "view": "Stop arguing and test it. They have proposed a table-top experiment to see whether gravity alone can link two tiny masses in the quantum way. Building it is extremely hard and it has not yet been done."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Finish your book. Make a cover, and a contents page listing your twelve sessions. Add a page of twelve words explained in your own words: atom, nucleus, electron, photon, wavelength, energy level, quantum, half-life, tunnelling, quark, antimatter, boson. Stick in your three station cards. On the last page write 'My own question', the one thing you most want to find out that nobody has yet answered, and sign and date it."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Quantum Book",
+  "closing": "You now have a book you made yourself: paper pieces from your halving race, a map of a hidden shape, light patterns drawn from a cloth and a CD, a sheet of sixty dots, bar charts of decaying coins, quark sums, a ladder from yourself down to the proton, and a page of questions nobody has answered. You have done, with rope and rice and coins, what Marsden, Bose, Raman, Krishnan, Saha, Meitner, Chowdhuri and Wu did with their instruments: you asked a clear question, tried it with your hands, counted, and said honestly what you found and what is still unknown. You also ran a museum and taught other people. The last page is yours alone, and it may be the most important one. Every discovery in this book began as one person's question."
+ }
+}

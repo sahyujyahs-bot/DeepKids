@@ -1,0 +1,2560 @@
+{
+ "id": "microbes",
+ "name": "Microbes",
+ "for": [
+  "Microorganisms"
+ ],
+ "match": [
+  "microbe",
+  "microbes",
+  "bacteria",
+  "virus",
+  "viruses",
+  "germ",
+  "germs",
+  "microscope",
+  "fungi",
+  "mould",
+  "mold",
+  "yeast",
+  "microorganism",
+  "microorganisms"
+ ],
+ "about": "Twelve sittings that take a child who loves the tiny living world through everything about it: how to see the unseen, the five kinds of tiny beings, the ones that make curd and idli, the ones in soil, sea and gut, germs and handwashing, how illnesses spread, vaccines and medicines, rot and fermentation, life at the edges, and how life began. Each sitting has something to try with things from an ordinary home, and the history and people include many Indian scientists and many whose work was overlooked.",
+ "sessions": [
+  {
+   "id": "see",
+   "n": 1,
+   "title": "A drop of water, a world inside",
+   "question": "Are there living beings too small to see, and how would anyone ever find out?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pour water from the tap into a glass and look through it. It looks clear and empty. Yet a slice of bread left out for a week grows green fuzz, and one spoon of curd turns a whole pot of milk. Something is at work that your eyes cannot catch. For almost all of human history nobody could look at it. Today you make a tool for looking, from a drop of water.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 40A20 20 0 1 0 50 40A20 20 0 1 0 10 40Z"
+       ],
+       [
+        "dark",
+        "M22.8 36A1.2 1.2 0 1 0 25.2 36A1.2 1.2 0 1 0 22.8 36ZM32.8 44A1.2 1.2 0 1 0 35.2 44A1.2 1.2 0 1 0 32.8 44ZM26.8 48A1.2 1.2 0 1 0 29.2 48A1.2 1.2 0 1 0 26.8 48ZM34.8 34A1.2 1.2 0 1 0 37.2 34A1.2 1.2 0 1 0 34.8 34Z"
+       ],
+       [
+        "thin",
+        "M54 40L70 40M67.7 38.8L70 40L67.7 41.2"
+       ],
+       [
+        "cut",
+        "M72 40A22 22 0 1 0 116 40A22 22 0 1 0 72 40Z"
+       ],
+       [
+        "dark",
+        "M82 34A4 4 0 1 0 90 34A4 4 0 1 0 82 34ZM95 46A5 5 0 1 0 105 46A5 5 0 1 0 95 46ZM89 50A3 3 0 1 0 95 50A3 3 0 1 0 89 50ZM99 32A3 3 0 1 0 105 32A3 3 0 1 0 99 32Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        70,
+        "a drop"
+       ],
+       [
+        94,
+        70,
+        "looked at closely"
+       ],
+       [
+        30,
+        14,
+        "too small to see"
+       ]
+      ],
+      "caption": "A drop of water on the left with specks too small to see. An arrow points to a large circle on the right where the same specks are big enough to see."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A microscope made from a drop of water",
+     "need": "A piece of clear plastic (a clean sweet wrapper, a plastic folder or the lid of a food tub), a cup of water, a toothpick or a clean pencil tip, a newspaper or any printed page, a hair, a pinch of salt. A phone and a grown-up for the last step.",
+     "steps": [
+      {
+       "t": "Lay the clear plastic flat on a printed page. Dip the toothpick in the water and let one small round drop fall on the plastic, right over a small letter."
+      },
+      {
+       "t": "Bring your eye close to the drop and look down through it. Move your head until the letter looks big and sharp. A small, round, tall drop makes a stronger lens. If your drop is wide and flat, touch its edge with a corner of tissue to take some water away.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M10 50L110 50V54H10Z"
+         ],
+         [
+          "paper",
+          "M50 50A10 10 0 0 1 70 50Z"
+         ],
+         [
+          "cut",
+          "M60 6L60 36M61.2 33.7L60 36L58.8 33.7"
+         ],
+         [
+          "thin",
+          "M54 50L50 50"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          4,
+          "your eye"
+         ],
+         [
+          60,
+          70,
+          "printed page"
+         ],
+         [
+          90,
+          44,
+          "water drop"
+         ]
+        ],
+        "caption": "A side view. An eye looks down through a small round drop of water sitting on clear plastic above a printed page."
+       }
+      },
+      {
+       "t": "Use your drop to look at other things: a grain of salt, a hair, the threads of your clothes, the dots of a printed picture, the skin of a leaf. Tip the plastic from side to side to see more."
+      },
+      {
+       "t": "With a grown-up: open the phone's camera. Hold the plastic with its drop a finger-width in front of the camera lens (not touching it). Move in and out very slowly until the picture turns sharp. It may take many tries. Take a photo of what you find."
+      },
+      {
+       "t": "Tip the water away, dry the plastic, and wash your hands."
+      }
+     ],
+     "record": [
+      {
+       "k": "letterBig",
+       "label": "About how many times wider did the letter look through the drop? (a guess)",
+       "unit": "times"
+      },
+      {
+       "k": "seenThing",
+       "label": "The thing that surprised you most",
+       "unit": ""
+      }
+     ],
+     "safety": "Never let water touch the phone itself. Never look at the Sun through a drop: a water drop can gather sunlight into a hot spot and hurt your eye."
+    },
+    {
+     "type": "predict",
+     "q": "The tiny glass lenses that Antoni van Leeuwenhoek made were smaller than a pea. For looking at very small things, which lens is stronger?",
+     "options": [
+      "A big, flat, wide lens",
+      "A very small, very round lens",
+      "They are the same strength"
+     ],
+     "answer": 1,
+     "why": "A smaller, rounder lens bends light more sharply, so it makes things look bigger. You saw this with your own drop: a small tall drop beats a wide flat one. That is why Leeuwenhoek's lenses were so tiny, and why he had to hold his eye right up against them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lens",
+      "f": 5,
+      "dist": [
+       6,
+       40,
+       20
+      ]
+     },
+     "do": "This lens has a focal length of 5 cm. Slide the thing from far away (40) towards the lens, stopping at 20, 10, 7 and 6. Read where its upside-down picture forms and how big it is.",
+     "see": "As the thing comes closer to the lens, but stays just beyond 5 cm, its picture forms farther away and grows bigger and bigger. A microscope uses exactly this: a strong lens with a short focus, and the thing held very near. Leeuwenhoek's tiny lenses could do this better than any larger one."
+    },
+    {
+     "type": "know",
+     "title": "A drop of water is a lens",
+     "text": "Light bends when it goes from air into water or glass. This bending is called refraction. When the surface is curved, the light at the edge bends more than the light in the middle, and the rays come together. That is all a lens is. A small round drop is shaped like a little ball, so it bends light strongly and makes close things look bigger.\n\nA microscope is a strong little lens held very close to what you want to see, with your eye behind it. Leeuwenhoek's lenses were tiny balls or discs of glass, smaller than a pea. The best ones that survive show things about two hundred to two hundred and seventy times wider than they are. Your drop is weaker than that. Here is what we know so far: with a drop you may see the fibres of cloth, the dots of print, the grains of salt, and perhaps something in a drop of pond water. The smallest living beings, the bacteria, are at the very edge of what the best old single lenses could show.",
+     "unit": "sci.light.refraction"
+    },
+    {
+     "type": "people",
+     "who": "Antoni van Leeuwenhoek and Robert Hooke",
+     "when": "1665, and 1670s to 1720s",
+     "where": "London, and Delft in the Netherlands",
+     "text": "Robert Hooke, in London, published Micrographia in 1665: large drawings of a flea, a louse, and the blue mould on leather, and the little boxes he saw in a slice of cork, which he called cells. Antoni van Leeuwenhoek was a cloth merchant in Delft with no university training. He ground his own lenses, and he looked at everything: rainwater, pond water, pepper soaked in water, the scum on his own teeth. From 1673 he wrote letters to the Royal Society in London about the tiny swimming beings he saw, which he called animalcules. At first, many members did not believe him. Hooke and others looked again with good lenses and agreed.",
+     "credit": "Leeuwenhoek kept the way he made his best lenses secret, so for a long time few others could see what he saw. His daughter Maria looked after his work and his microscopes in his old age and after his death."
+    },
+    {
+     "type": "history",
+     "title": "Lenses before Leeuwenhoek",
+     "when": "about 1000 to 1600",
+     "text": "Ibn al-Haytham, who was born in Basra and worked in Cairo, wrote his Book of Optics about the year 1011 to 1021. He showed by experiments that we see because light comes into the eye, and he studied how glass and water bend light. Reading stones and then spectacles followed: spectacles appear in northern Italy at the end of the 1200s. Around 1600, makers in the Netherlands put two lenses together to make the first compound microscopes and telescopes. Who was first is argued about, and the names Janssen and Lipperhey are both given. Each step stood on the earlier ones, from many countries."
+    },
+    {
+     "type": "open",
+     "q": "When Leeuwenhoek saw something moving in a drop of water, how could he be sure it was alive?",
+     "views": [
+      {
+       "who": "Leeuwenhoek",
+       "view": "They swam, turned, darted away and sometimes stopped and started again. He watched them for hours and wrote that they were living animals."
+      },
+      {
+       "who": "Royal Society members who doubted in 1676",
+       "view": "Maybe they were bubbles or bits of dust pushed about by currents. They asked others to look again with good lenses before they accepted it."
+      },
+      {
+       "who": "Biologists today",
+       "view": "We look for several signs together: feeding, growing, making more of themselves and answering the world. Some of the tiniest beings, the viruses, do not fit neatly, and scientists argue about them. You will meet that argument in the last sessions."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw one thing as you see it with your eyes and then as you saw it through your water drop. Write how much bigger it looked and what you could see that you could not before.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "kinds",
+   "n": 2,
+   "title": "Five kinds of tiny someones",
+   "question": "Are all the very small living things the same kind, and how small is small?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Green fuzz on bread. Foam on idli batter. A stomach ache. A sour taste in curd. These are the work of very different beings, not one kind. 'Microbe' only means 'too small to see with your eyes alone.' It is a size, not a family, just as 'big animals' would not be one family. Today you meet the five main kinds, and you measure how small they are.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 60H112"
+       ],
+       [
+        "fill",
+        "M14.8 52A1.2 1.2 0 1 0 17.2 52A1.2 1.2 0 1 0 14.8 52Z"
+       ],
+       [
+        "fill",
+        "M31.8 52A2.2 2.2 0 1 0 36.2 52A2.2 2.2 0 1 0 31.8 52Z"
+       ],
+       [
+        "fill",
+        "M52 51A4 4 0 1 0 60 51A4 4 0 1 0 52 51Z"
+       ],
+       [
+        "fill",
+        "M76 48A8 8 0 1 0 92 48A8 8 0 1 0 76 48Z"
+       ],
+       [
+        "soft",
+        "M98 44A10 10 0 1 0 118 44A10 10 0 1 0 98 44Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        70,
+        "virus"
+       ],
+       [
+        34,
+        70,
+        "bacterium"
+       ],
+       [
+        56,
+        70,
+        "yeast"
+       ],
+       [
+        84,
+        70,
+        "protist"
+       ],
+       [
+        16,
+        28,
+        "each one bigger"
+       ]
+      ],
+      "caption": "A row of circles getting bigger from left to right: a virus, a bacterium, a yeast cell and a protist. They show that the tiny beings come in many sizes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure a dot that is too small to measure",
+     "need": "A ruler marked in millimetres, a very sharp pencil, paper.",
+     "steps": [
+      {
+       "t": "With the sharp pencil draw the smallest dot you can. Then draw nine more beside it in a straight row, each just touching the next. You now have a row of 10 dots."
+      },
+      {
+       "t": "One dot is too small for the ruler. But ten in a row are long enough. Measure the whole row in millimetres. Write the number down."
+      },
+      {
+       "t": "Divide by 10 to find the width of one dot. Measuring a group and dividing is how scientists measure very small things too."
+      },
+      {
+       "t": "Do the same with a hair if you can: lay ten hairs side by side (from a brush or from different people) and measure the row."
+      }
+     ],
+     "record": [
+      {
+       "k": "rowMm",
+       "label": "Length of your row of 10 dots",
+       "unit": "mm"
+      },
+      {
+       "k": "hairRow",
+       "label": "Length of a row of 10 hairs (if you did it)",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A dot half a millimetre wide has bacteria lying across it in a line. A typical bacterium is about 2 micrometres wide (a micrometre is a thousandth of a millimetre). About how many fit across the dot?",
+     "options": [
+      "About 25",
+      "About 250",
+      "About 25,000"
+     ],
+     "answer": 1,
+     "why": "Half a millimetre is 500 micrometres. Divide by 2 and you get about 250. Most people guess far too few, because it is hard to feel how small a micrometre is. If you said 25, you were off by ten times, which is a very ordinary mistake with tiny numbers."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Width of a being, in micrometres",
+      "min": 0,
+      "max": 100,
+      "start": 2,
+      "unit": "micrometres",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Less than one micrometre. Most viruses are here, about 0.02 to 0.3 micrometres across. You need an electron microscope to see them."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Many bacteria are here. A common gut bacterium called E. coli is about 2 micrometres long. Archaea are about the same size."
+       },
+       {
+        "at": [
+         4,
+         10
+        ],
+        "say": "Yeast cells are about 5 to 10 micrometres across. A string of ten would still fit across your dot."
+       },
+       {
+        "at": [
+         11,
+         100
+        ],
+        "say": "Many protists, such as amoebas and the swimmer Paramecium, are from about 10 up to a few hundred micrometres. A human hair is very roughly 70 across. You can just see the biggest of these without a lens."
+       }
+      ]
+     },
+     "do": "Slide from 0 up to 100 and read the words in each range. Then go back and stop at 2 and at 70.",
+     "see": "The smallest beings are thousands of times smaller than the biggest, and they are all in a size we call microscopic. A virus is to a bacterium what a bacterium is to a hair, only more so."
+    },
+    {
+     "type": "know",
+     "title": "The five kinds",
+     "text": "Bacteria are single cells with no nucleus, and they live nearly everywhere. Some, like the cyanobacteria, catch sunlight and make food as plants do. Some make curd. A few cause illness. In 2022 scientists reported a bacterium in the mangroves of Guadeloupe, Thiomargarita magnifica, up to about 2 centimetres long, big enough to see without a lens.\n\nArchaea also have no nucleus, and for a long time were taken for a kind of bacteria. In 1977 Carl Woese and George Fox showed from their genes that they are a separate branch of life. Many live in places that are very hot or salty, but they also live in soil, the sea and our guts.\n\nFungi include yeasts (single cells), moulds (fine threads) and mushrooms (the fruiting part of a thread-body hidden in soil or wood). They are not plants. Their closest cousins among the big groups are the animals.\n\nProtists are a mixed group of beings with a nucleus that are not animals, plants or fungi: amoebas, Paramecium, the algae in a pond, and the parasite that causes malaria. Scientists are still arguing how to sort them, because they are not one family.\n\nViruses are not made of cells. They are tiny packages of DNA or RNA in a coat, and they do their work inside the cells of others. Whether they count as alive is still argued about, and we come back to it in the last sessions. All five kinds are someones with their own ways of living, not things.",
+     "unit": "sci.microorganisms.microbes-everywhere"
+    },
+    {
+     "type": "math",
+     "title": "How many fit?",
+     "text": "Micro means a millionth. A micrometre is a millionth of a metre, or a thousandth of a millimetre. So 1 mm = 1000 micrometres. With that one fact you can compare the tiny beings with something you can see.",
+     "worked": [
+      {
+       "t": "A dot half a millimetre wide, in micrometres:",
+       "eq": "0.5 mm = 500 micrometres"
+      },
+      {
+       "t": "Bacteria 2 micrometres wide, side by side across the dot:",
+       "eq": "500 ÷ 2 = 250"
+      },
+      {
+       "t": "Yeast cells 5 micrometres wide:",
+       "eq": "500 ÷ 5 = 100"
+      },
+      {
+       "t": "Viruses 0.1 micrometre wide:",
+       "eq": "500 ÷ 0.1 = 5000"
+      },
+      {
+       "t": "In a flat square of the dot, 250 bacteria across and 250 down:",
+       "eq": "250 × 250 = 62,500 bacteria"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Ten dots make a row 4 mm long. How wide is one dot in millimetres, and how many 2-micrometre bacteria would fit across it?",
+       "a": "One dot is 0.4 mm, which is 400 micrometres. 400 ÷ 2 = 200 bacteria.",
+       "hint": "Divide the row by 10, then change millimetres to micrometres by multiplying by 1000."
+      },
+      {
+       "q": "A hair is about 70 micrometres wide. How many yeast cells of 5 micrometres side by side make the width of one hair?",
+       "a": "70 ÷ 5 = 14 yeast cells.",
+       "hint": "Divide the hair's width by one yeast cell's width."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Lynn Margulis",
+     "when": "1938 to 2011; her best-known paper is from 1967",
+     "where": "United States",
+     "text": "Lynn Margulis argued that the energy-making parts of our own cells, the mitochondria, and the green parts of plant cells, the chloroplasts, were once free bacteria that moved into larger cells and stayed, and the two have lived together ever since. She sent her paper to many journals, and by her own account about fifteen turned it down. Today, for mitochondria and chloroplasts, this is how nearly every biologist sees it. Which means that every cell of your body carries the descendants of bacteria.",
+     "credit": "Others had the idea before her: the Russian botanist Konstantin Mereschkowski wrote about it in 1905. Margulis brought the evidence together and kept pressing it."
+    },
+    {
+     "type": "history",
+     "title": "How the tiny ones were sorted",
+     "when": "1866 to 1977",
+     "text": "For a long time life was sorted into plants and animals, and the tiny ones were pushed in where they seemed to fit. In 1866 Ernst Haeckel suggested a third group for single-celled beings and called it Protista. In 1969 Robert Whittaker proposed five kingdoms. In 1977 Carl Woese and George Fox, comparing the genes in a piece of the cell's machinery found in all life, showed that the bacteria-like beings split into two very old branches, bacteria and archaea, so life has three great branches: bacteria, archaea and the cells with a nucleus. Sorting is not finished. Every few years scientists move the lines."
+    },
+    {
+     "type": "open",
+     "q": "How many kinds of microbes are there on Earth?",
+     "views": [
+      {
+       "who": "Microbiologists who count what they can grow and name",
+       "view": "A few thousand to some tens of thousands of kinds of bacteria and archaea have been named. Most have never been grown in a lab, and we know them only from their genes."
+      },
+      {
+       "who": "Kenneth Locey and Jay Lennon, in a 2016 paper",
+       "view": "They used patterns in the numbers to guess that there could be up to about a trillion kinds of microbes."
+      },
+      {
+       "who": "Other microbiologists",
+       "view": "Some think that figure is far too high, and they point out that even the meaning of 'a kind' is hard to fix for beings that swap genes. Nobody knows."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a family chart with five boxes: bacteria, archaea, fungi, protists, viruses. In each draw a small picture and write one thing about them. Then write where in your own home you have met each one.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "curd",
+   "n": 3,
+   "title": "A spoon of curd, a pot of milk",
+   "question": "How can one spoon of old curd turn a whole pot of milk into curd by morning?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Your grandmother or aunt keeps back one spoon of curd. At night she stirs it into warm milk. By morning the whole pot has set, and next evening there is again one spoon to keep. It has gone on in some kitchens for generations. Nobody stirred the whole pot. So how did one spoon become a whole pot? In this session you look at the numbers behind it. (The Cooking and Baking journeys go deeper into the kitchen side. Here we count.)",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M16 50A4 4 0 1 0 24 50A4 4 0 1 0 16 50Z"
+       ],
+       [
+        "paper",
+        "M36 40H64V64H36Z"
+       ],
+       [
+        "paper",
+        "M80 28H112V66H80Z"
+       ],
+       [
+        "dark",
+        "M86.5 40A1.5 1.5 0 1 0 89.5 40A1.5 1.5 0 1 0 86.5 40ZM94.5 46A1.5 1.5 0 1 0 97.5 46A1.5 1.5 0 1 0 94.5 46ZM102.5 38A1.5 1.5 0 1 0 105.5 38A1.5 1.5 0 1 0 102.5 38ZM90.5 54A1.5 1.5 0 1 0 93.5 54A1.5 1.5 0 1 0 90.5 54ZM98.5 58A1.5 1.5 0 1 0 101.5 58A1.5 1.5 0 1 0 98.5 58ZM104.5 50A1.5 1.5 0 1 0 107.5 50A1.5 1.5 0 1 0 104.5 50ZM88.5 32A1.5 1.5 0 1 0 91.5 32A1.5 1.5 0 1 0 88.5 32Z"
+       ],
+       [
+        "thin",
+        "M24 50L34 50M31.7 48.8L34 50L31.7 51.2"
+       ],
+       [
+        "thin",
+        "M66 50L78 50M75.7 48.8L78 50L75.7 51.2"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        72,
+        "one spoon"
+       ],
+       [
+        50,
+        36,
+        "milk"
+       ],
+       [
+        96,
+        72,
+        "by morning"
+       ]
+      ],
+      "caption": "One spoon of curd goes into a small pot of milk, and then a bigger pot full of dots is shown, which are the bacteria that multiplied."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A fair test of how much starter",
+     "need": "Milk, a spoon of fresh plain curd (from home or a shop; plain, with no sugar or flavour), three clean small cups or jars with lids or plates, a teaspoon, a warm place (a cupboard, or a pot wrapped in a cloth), a pencil and tape for labels. A grown-up to heat the milk.",
+     "steps": [
+      {
+       "t": "A grown-up boils the milk and lets it cool until it is lukewarm: a clean finger dipped in feels slightly warm, not hot. Pour the same amount into each of the three cups."
+      },
+      {
+       "t": "Label the cups A, B and C. Into A stir one level teaspoon of curd. Into B stir one quarter teaspoon. Into C stir nothing. Cover each cup. Stir with a clean spoon each time."
+      },
+      {
+       "t": "Put all three cups side by side in the same warm place, away from sunlight. Note the time. This is a fair test: the only thing that differs between the cups is the amount of starter."
+      },
+      {
+       "t": "Every hour or two, gently tilt each cup a little. 'Set' means the milk stays together like a soft jelly and does not slide. Write the time each cup sets. Check up to 24 hours."
+      },
+      {
+       "t": "Do not taste these cups: they are an experiment. A grown-up pours them away afterwards, and you wash the cups and your hands."
+      }
+     ],
+     "record": [
+      {
+       "k": "hoursA",
+       "label": "Hours until cup A (1 teaspoon) set",
+       "unit": "hours"
+      },
+      {
+       "k": "hoursB",
+       "label": "Hours until cup B (a quarter teaspoon) set",
+       "unit": "hours"
+      },
+      {
+       "k": "cupC",
+       "label": "What happened in cup C (no starter)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up boils the milk. Do not taste the experiment cups. Throw away any cup that smells rotten or grows fuzz, and do not open it close to your face."
+    },
+    {
+     "type": "predict",
+     "q": "Cup B has only a quarter as much starter as cup A. When will B set?",
+     "options": [
+      "It will never set",
+      "A little later than A, not four times later",
+      "At exactly the same moment as A"
+     ],
+     "answer": 1,
+     "why": "Every bacterium splits into two again and again, so the number doubles at each step. With a quarter as many to begin with, B needs just two more doublings to catch up, which is only a short extra wait. If you said 'four times later', you were thinking as if they grow by adding, like 1, 2, 3, 4. They grow by doubling, which is far faster."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Bacteria in the milk",
+      "steps": [
+       0,
+       30,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "doublings",
+      "unit": "bacteria"
+     },
+     "do": "Slide up one doubling at a time and say each number aloud. Stop at 10, at 20 and at 30.",
+     "see": "After 10 doublings there are about a thousand. After 20 there are over a million. After 30, over a billion, from one single bacterium. That is how a spoon of curd, which holds a huge number of them, quickly fills a pot. In a real pot the growth slows and stops when the milk's sugar runs low and the sourness builds up."
+    },
+    {
+     "type": "know",
+     "title": "What the bacteria do in the milk",
+     "text": "Curd is made by lactic acid bacteria, such as the ones called Lactobacillus. Milk has a sugar called lactose. The bacteria take in lactose for energy, and as waste they make lactic acid. Acid is what makes curd taste sour. It also makes the milk's proteins clump together, and that is why liquid milk turns into a soft set.\n\nThe sourness has another effect: many other microbes that would spoil milk cannot grow in acid, so curd keeps longer than milk in a warm kitchen. The bacteria we want, we invite; the acid they make keeps out many we do not.\n\nIn India the starter has many names: jaman in Hindi, and urai in Tamil, among others. Ask an elder what it is called in your home language. Here is what we know so far: the mix of bacteria differs from one kitchen's starter to another, and from one batch to the next, which is one reason every household's curd tastes a little different.",
+     "unit": "sci.microorganisms.helpful-microbes"
+    },
+    {
+     "type": "math",
+     "title": "Growing by doubling",
+     "text": "Adding and doubling start the same way but end very differently. A doubling means times 2, over and over. We write ten doublings as 2 × 2 × 2 ... ten times, which is 1024.",
+     "worked": [
+      {
+       "t": "Start with 1. After each doubling:",
+       "eq": "1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024"
+      },
+      {
+       "t": "So after 10 doublings from one bacterium:",
+       "eq": "1024"
+      },
+      {
+       "t": "After 20 doublings, which is 1024 × 1024:",
+       "eq": "1,048,576"
+      },
+      {
+       "t": "If one doubling takes 30 minutes, 10 doublings take:",
+       "eq": "10 × 30 = 300 minutes = 5 hours"
+      },
+      {
+       "t": "Cup B starts with a quarter as many as A, which is two doublings fewer. If a doubling takes 30 minutes, B sets later by:",
+       "eq": "2 × 30 = 60 minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A doubling takes 40 minutes. Cup B has a quarter of A's starter. About how much later will B set than A?",
+       "a": "A quarter is two doublings fewer, so 2 × 40 = 80 minutes, about an hour and a bit.",
+       "hint": "A quarter is half of a half, so it is two doublings."
+      },
+      {
+       "q": "Start with 1 bacterium. How many after 6 doublings?",
+       "a": "64",
+       "hint": "1, 2, 4, 8, 16, 32, 64."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Stamen Grigorov",
+     "when": "1905",
+     "where": "Geneva, from Bulgaria",
+     "text": "Stamen Grigorov was a young Bulgarian medical student in Geneva. In 1905 he looked at the thick, sour yoghurt that families in his home country made, and found the bacterium that sours it. Later, scientists named it Lactobacillus bulgaricus. A few years after, the Russian scientist Ilya Mechnikov wrote that people who ate a lot of soured milk lived long lives, and made the idea famous. Whether sour milk really makes people live longer is something nobody has shown.",
+     "credit": "The people who first learned to make curd, in many places in the world, were farmers and cooks, mostly women, who handed the starter from one kitchen to the next. Their names were not written down, but the knowledge was theirs."
+    },
+    {
+     "type": "history",
+     "title": "Setting milk, long ago",
+     "when": "thousands of years",
+     "text": "People who kept cows, buffaloes, sheep, goats and camels in many places learned to turn milk into curd and cheese. Where and when it began first is not known, because soft food does not last in the ground. In India, curd, buttermilk and ghee are written about in very old texts, and every region has its own forms: the mor of Tamil Nadu, the mosaru of Karnataka, the perugu of Andhra and Telangana, the dahi of the north and east, the lassi of Punjab."
+    },
+    {
+     "type": "open",
+     "q": "Where did the first starter come from? How did anyone get curd before there was a spoon of curd to keep?",
+     "views": [
+      {
+       "who": "Dairy scientists",
+       "view": "Raw milk always carries a few of the right bacteria from the animal, the milking vessel and the air. Left warm, milk will sometimes sour into curd by itself, and people learned to keep the batch that worked."
+      },
+      {
+       "who": "Historians of food",
+       "view": "We have no record of the first time. It was probably found many times in many places, by chance, and kept because it was good."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write down your set-times (cup A {hoursA} hours, cup B {hoursB} hours), then draw a bar for each (taller means longer). Write one sentence about what the bars tell you about how many bacteria each cup began with.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "ground",
+   "n": 4,
+   "title": "The ones who look after the soil and the sea",
+   "question": "What do the tiny beings in soil and sea do for the plants, animals and people above them?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A mango leaf falls in the garden. In a few weeks of rain it is brown. In a few more it is gone. A coconut shell lasts far longer, and a plastic bag may last for many years. What took the leaf away? Nobody carried it off. A crowd of tiny beings in the soil ate it, and what they left became soil. Walk to a patch of ground under a tree and look at the leaves from the top of the pile to the bottom.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 40H116"
+       ],
+       [
+        "paper",
+        "M20 30C30 20 44 24 48 36C38 40 28 38 20 30Z"
+       ],
+       [
+        "fill",
+        "M20 46H116V70H20Z"
+       ],
+       [
+        "dark",
+        "M38.5 56A1.5 1.5 0 1 0 41.5 56A1.5 1.5 0 1 0 38.5 56ZM60.5 60A1.5 1.5 0 1 0 63.5 60A1.5 1.5 0 1 0 60.5 60ZM82.5 54A1.5 1.5 0 1 0 85.5 54A1.5 1.5 0 1 0 82.5 54ZM98.5 62A1.5 1.5 0 1 0 101.5 62A1.5 1.5 0 1 0 98.5 62Z"
+       ],
+       [
+        "red",
+        "M60 44L60 56M61.2 53.7L60 56L58.8 53.7"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        18,
+        "fresh leaf"
+       ],
+       [
+        70,
+        78,
+        "rich dark soil"
+       ],
+       [
+        90,
+        20,
+        "eaten and turned into soil"
+       ]
+      ],
+      "caption": "A leaf lies on the ground above a layer of dark soil with dots in it. An arrow shows that the leaf goes down into the soil."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Who eats what? A burying test",
+     "need": "A pot or box of damp garden soil (outdoors), a strip of old cotton cloth, a strip of paper (plain, such as newspaper), a strip of plastic from a carrier bag, all cut the same size, three lolly sticks or pencils for labels, a grown-up. Gloves if you like.",
+     "steps": [
+      {
+       "t": "Cut three strips about the same size, 10 cm by 3 cm: cotton cloth, paper, plastic."
+      },
+      {
+       "t": "Bury all three in the same pot of damp soil, side by side, a hand's depth down. Push a labelled stick above each. Same soil, same pot, same day: that makes it a fair test."
+      },
+      {
+       "t": "Keep the soil damp like a wrung-out sponge, in a shady place outdoors. Do not drown it."
+      },
+      {
+       "t": "After two weeks, a grown-up helps you dig the strips up gently. Wash them in water and spread them on a plate. Compare each with a fresh strip of the same kind kept in the house. Which has holes, goes soft or has changed colour?"
+      },
+      {
+       "t": "Put the strips back and look again in four more weeks to see the changes grow. Wash your hands afterwards."
+      }
+     ],
+     "record": [
+      {
+       "k": "cottonAfter",
+       "label": "What happened to the cotton",
+       "unit": ""
+      },
+      {
+       "k": "paperAfter",
+       "label": "What happened to the paper",
+       "unit": ""
+      },
+      {
+       "k": "plasticAfter",
+       "label": "What happened to the plastic",
+       "unit": ""
+      }
+     ],
+     "safety": "Wear gloves or wash your hands well after touching soil, and never put your hands near your mouth or eyes while you dig. Do this outdoors, not in the kitchen."
+    },
+    {
+     "type": "predict",
+     "q": "After two weeks in damp soil, which of the three strips will have changed the least?",
+     "options": [
+      "The cotton",
+      "The paper",
+      "The plastic"
+     ],
+     "answer": 2,
+     "why": "Cotton and paper are made of plant fibres, which soil fungi and bacteria know how to eat. Most plastics are not food for them, so the plastic strip hardly changes. That is why a plastic bag can last for many years while a leaf is gone in weeks. Your cotton and paper may change at different speeds, depending on the soil, the wet and the warmth. That is something to find out."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 30H116"
+       ],
+       [
+        "dark",
+        "M60 30V10M60 30C50 40 40 46 28 58M60 30C70 40 80 46 92 58M60 30V66"
+       ],
+       [
+        "fill",
+        "M31 52A3 3 0 1 0 37 52A3 3 0 1 0 31 52ZM85 54A3 3 0 1 0 91 54A3 3 0 1 0 85 54ZM57 58A3 3 0 1 0 63 58A3 3 0 1 0 57 58Z"
+       ],
+       [
+        "cut",
+        "M18.2 6A1.8 1.8 0 1 0 21.8 6A1.8 1.8 0 1 0 18.2 6Z"
+       ],
+       [
+        "red",
+        "M34.2 52A1.8 1.8 0 1 0 37.8 52A1.8 1.8 0 1 0 34.2 52Z"
+       ]
+      ],
+      "caption": "A dal or groundnut plant with a root. Blue dots, which are nitrogen from the air, travel down into small lumps on the roots. Red dots travel up the plant as nitrogen the plant can use.",
+      "moves": [
+       {
+        "item": 3,
+        "path": "M20 6Q30 30 36 50",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M36 52Q50 40 60 28L60 14",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 2,
+        "dur": 1.5
+       }
+      ],
+      "text": [
+       [
+        26,
+        10,
+        "air"
+       ],
+       [
+        88,
+        70,
+        "lumps on roots"
+       ],
+       [
+        78,
+        18,
+        "into the plant"
+       ]
+      ]
+     },
+     "do": "Watch the dots for a few turns. The lumps on the roots are home to bacteria called rhizobia.",
+     "see": "Plants need nitrogen to build their proteins. The air is nearly four-fifths nitrogen, but plants cannot use it in that form. Rhizobia in the root lumps of dal, groundnut, peas and beans change it into a form the plant can use, and the plant feeds them sugar in return. That is why farmers grow pulses and then another crop: the soil is richer afterwards.",
+     "wish": "Under the soil, bacteria clusters pulsing in root lumps with nitrogen dots entering and leaving; a slider for the number of plants."
+    },
+    {
+     "type": "know",
+     "title": "Eaters, builders and partners",
+     "text": "In soil, fungi and bacteria are the great recyclers. They break down dead leaves, wood, dung and animal bodies, and what they release is taken up by plant roots again. Without them, the dead would pile up and the nutrients would stay locked inside them.\n\nSome are partners of plants. The rhizobia live in nodules on pulse roots. Many fungi wrap around roots or enter them, and their thread-like bodies reach water and minerals farther than roots can alone, and the plant gives them sugars in return. In the flooded paddy fields where rice grows, blue-green cyanobacteria also take nitrogen from the air, and some farmers add them or a small floating fern called Azolla, which hosts a nitrogen-fixing cyanobacterium, to feed the rice.\n\nIn the sea, tiny cyanobacteria and algae drift in the sunlit water and make food from light, as plants do, and some of the oxygen we breathe comes from them. A common estimate is that about half of the world's oxygen comes from the ocean's tiny sunlight-eaters, but the share is hard to measure, so call it a rough figure. Among them are the Prochlorococcus, tiny cyanobacteria that are very numerous and were only found in the 1980s, by Sallie (Penny) Chisholm and her colleagues.",
+     "unit": "sci.ecology.cycles-and-decomposers"
+    },
+    {
+     "type": "people",
+     "who": "Sallie 'Penny' Chisholm",
+     "when": "1980s onwards",
+     "where": "Massachusetts Institute of Technology, USA",
+     "text": "Penny Chisholm was a scientist who studied life in the ocean. In the 1980s, her team looked at ocean water with a machine that sorts cells by how they glow under a light, and they found a tiny kind of cyanobacteria that nobody had known, in huge numbers. They named the new beings Prochlorococcus. They are now thought to be among the most numerous living beings on Earth. She has spent her life studying how many different kinds there are and how they live together.",
+     "credit": "The idea that something so common was missed shows how much of the ocean was unknown. Many people on research ships, including many technicians whose names are not in the papers, collected the samples."
+    },
+    {
+     "type": "history",
+     "title": "Finding the soil's partners",
+     "when": "1880s to 1900s",
+     "text": "For hundreds of years farmers across the world knew that growing pulses left a field richer: Indian farming has always had pulses rotated with grain. How it worked was found only in the 1880s: Hermann Hellriegel and Hermann Wilfarth showed in 1886 that pulses take nitrogen from the air with the help of something in their root lumps, and in 1888 Martinus Beijerinck in Delft grew the bacteria that live there. Farmers had the knowledge long before the science. Later, Indian scientists, including those at the Indian Agricultural Research Institute in Delhi, worked on growing blue-green bacteria as a fertiliser for rice fields."
+    },
+    {
+     "type": "open",
+     "q": "Do trees really share food and warnings through networks of fungi in the soil?",
+     "views": [
+      {
+       "who": "Suzanne Simard and others",
+       "view": "In a study published in 1997 she showed that carbon moved between birch and fir trees through fungal threads, and she argues forests are linked by such networks, and older trees may help young ones."
+      },
+      {
+       "who": "Justin Karst, Melanie Jones, Jason Hoeksema, in 2023",
+       "view": "They went through many papers and said some strong claims, such as trees sending warnings or 'mother trees' feeding their young, had gone further than the evidence, and that more careful tests are needed."
+      },
+      {
+       "who": "Many other forest scientists",
+       "view": "Fungal networks are real and important. How much food moves through them, and whether trees benefit, is still under study."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "After two weeks, draw the three strips as you dug them up. Write which one changed the most and which the least, and one sentence about why. Then write one thing in the ground that the tiny ones do for you.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "n": 5,
+   "title": "Who lives on me and in me?",
+   "question": "Does my body have tiny beings living on it and in it, and what are they doing there?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Your stomach rumbles. Your mouth tastes different in the morning. After a course of medicine, your tummy may feel odd for days. Your body is not only yours. It is also a home. On your skin, in your mouth, and most of all in your gut live very large numbers of bacteria, archaea, fungi and viruses. Most do you no harm, and many do you good. They are your neighbours, from the day you were born.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M60 8C50 8 46 16 48 24C40 28 34 40 36 56C38 70 46 74 60 74C74 74 82 70 84 56C86 40 80 28 72 24C74 16 70 8 60 8Z"
+       ],
+       [
+        "dark",
+        "M55 22A1 1 0 1 0 57 22A1 1 0 1 0 55 22ZM63 20A1 1 0 1 0 65 20A1 1 0 1 0 63 20ZM51 40A1 1 0 1 0 53 40A1 1 0 1 0 51 40ZM67 44A1 1 0 1 0 69 44A1 1 0 1 0 67 44ZM57 58A1 1 0 1 0 59 58A1 1 0 1 0 57 58ZM65 62A1 1 0 1 0 67 62A1 1 0 1 0 65 62ZM51 66A1 1 0 1 0 53 66A1 1 0 1 0 51 66ZM69 34A1 1 0 1 0 71 34A1 1 0 1 0 69 34Z"
+       ],
+       [
+        "thin",
+        "M100 20L80 30M82.6 30.1L80 30L81.5 27.9"
+       ],
+       [
+        "thin",
+        "M100 64L76 60M78.0 61.6L76 60L78.5 59.1"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        16,
+        "mouth"
+       ],
+       [
+        100,
+        60,
+        "gut"
+       ],
+       [
+        24,
+        40,
+        "skin too"
+       ]
+      ],
+      "caption": "A body outline with dots in it, showing that microbes live in the mouth, the gut and on the skin."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How long is the pipe inside you?",
+     "need": "A ball of string or wool, scissors, tape measure, paper, pencil. A grown-up to measure with you.",
+     "steps": [
+      {
+       "t": "Your gut is a long pipe from your mouth to the other end, folded up inside your belly. Books give different lengths for it, from about five metres to nine metres, because muscles keep it shorter in a living person. Today, use five metres."
+      },
+      {
+       "t": "Cut a piece of string 5 metres long, measured with the tape. Lay it out on the floor in a straight line. Walk along it and count your steps. Compare with how tall you are in steps."
+      },
+      {
+       "t": "Now draw a circle on paper the width of your belly. Try to coil the 5 metres of string inside the circle without crossing the edge. That is how the gut fits: folded and folded."
+      },
+      {
+       "t": "For three days, keep a food diary: write each food you eat that is made by tiny beings (curd, buttermilk, idli, dosa, appam, bread, pickle, pazhaya sadam) and each food with plenty of fibre (dal, vegetables, fruits, whole grains, ragi). Fibre is the part of plants that we cannot digest and that the gut microbes feast on."
+      }
+     ],
+     "record": [
+      {
+       "k": "gutSteps",
+       "label": "How many of your steps long is 5 metres of string",
+       "unit": "steps"
+      },
+      {
+       "k": "madeFoods",
+       "label": "How many foods made by tiny beings you ate in three days",
+       "unit": "foods"
+      },
+      {
+       "k": "fibreFoods",
+       "label": "How many different fibre foods you ate in three days",
+       "unit": "foods"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "For a long time textbooks said that a person carries about ten times more microbes than human cells. In 2016 three scientists, Ron Sender, Shai Fuchs and Ron Milo, counted again with care. What did they find?",
+     "options": [
+      "About ten times more microbes, as before",
+      "About one microbe for each human cell, give or take",
+      "Far fewer microbes than human cells"
+     ],
+     "answer": 1,
+     "why": "They estimated about as many microbe cells as human cells, roughly one to one, though the numbers shift from person to person and from day to day. The old ten-to-one figure came from a rough guess made in the 1970s and was repeated for decades. This is a good example of science correcting itself. Even a one-to-one count is a huge crowd: tens of trillions of microbes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Place along the gut (0 mouth, 1 food pipe, 2 stomach, 3 small intestine, 4 large intestine)",
+      "min": 0,
+      "max": 4,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Mouth. Hundreds of kinds of bacteria live on the teeth, tongue and cheeks. Brushing keeps them from growing too thick."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Food pipe. Food passes through in a few seconds. Few microbes live here."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Stomach. Very acidic, so only a few tough microbes live here. One, Helicobacter pylori, does, and sometimes causes ulcers."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Small intestine. Most food is taken into the blood here. More microbes live in the later part than the first part."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Large intestine. This is where most of the gut microbes live. They feast on the fibre we cannot digest, and make useful things from it, such as vitamin K and some of the B vitamins, and acids that feed the cells of the gut wall."
+       }
+      ]
+     },
+     "do": "Slide from the mouth to the end and read what lives at each stop.",
+     "see": "The crowd is not spread evenly. The mouth and the large intestine are busy, the stomach nearly empty. Each stop has different conditions, so different kinds live there. Which kinds live in a person depends on food, on where they live and on how they were born and fed."
+    },
+    {
+     "type": "know",
+     "title": "Neighbours that work for you",
+     "text": "Your gut microbes break down fibre that you cannot digest on your own. They make vitamin K and some B vitamins. They teach the body's defenders, the immune system, what is a neighbour and what is a stranger. And a crowded gut leaves less room for troublemakers to settle.\n\nBabies begin to collect their microbes at birth and from milk. Human milk has special sugars that the baby cannot digest at all. They are there to feed certain gut bacteria, Bifidobacteria, so that the baby is born with a feast for the neighbours the baby needs.\n\nA course of antibiotics can upset the gut crowd for a time, which is one reason why medicines for infections should be taken only when a doctor says so. Skin too is crowded: tens of kinds live on a hand, and they differ in damp skin and dry skin. Here is what we know so far: scientists can now read the genes of whole gut crowds, but they do not yet know exactly what most of the members do.",
+     "unit": "sci.body.gut-and-bladder-health"
+    },
+    {
+     "type": "people",
+     "who": "Robin Warren and Barry Marshall",
+     "when": "1982 to 2005",
+     "where": "Perth, Australia",
+     "text": "Doctors believed that the stomach was far too acidic for anything to live in it, and that ulcers came from stress and spicy food. A pathologist, Robin Warren, saw curved bacteria in stomach samples. A young doctor, Barry Marshall, worked with him, and in 1982 they grew the bacteria, which they later called Helicobacter pylori. Many doctors laughed. They showed that ulcers can be cured with antibiotics, and in 2005 they were given the Nobel Prize. Please never try to do anything like what Marshall did to prove his point, which was to swallow the bacteria himself. That was dangerous.",
+     "credit": "A Greek doctor, John Lykoudis, is reported to have treated ulcers with antibiotics from the late 1950s and was ignored. Before him, the Polish professor Walery Jaworski described spiral bacteria in the stomach in 1889."
+    },
+    {
+     "type": "history",
+     "title": "Food that is made by tiny beings, all across India",
+     "when": "for many generations",
+     "text": "Many Indian foods are made with the help of microbes, and many families ate them long before anyone knew why. In Tamil Nadu, rice cooked and left in water overnight becomes pazhaya sadam, eaten the next morning with onion and curd. In Odisha it is pakhala, and Odisha marks Pakhala Dibasa on 20 March. In Bengal and Assam, it is panta bhat and poita bhat. In Karnataka and Andhra, the sour rice water is kanji or ganji. Kerala and Tamil Nadu make appam and idli batters; Kashmir and Himachal have their own fermented breads; the Northeast has fermented bamboo shoots and soyabean foods such as axone in Nagaland and kinema in Sikkim. Families say they are good for the stomach. The studies are few, so here is what we know so far: they are rich in the microbes that make them, and in fibre, and people like them."
+    },
+    {
+     "type": "open",
+     "q": "Do the 'probiotic' drinks and capsules sold in shops help healthy people?",
+     "views": [
+      {
+       "who": "Companies that sell them",
+       "view": "They say live bacteria in drinks and capsules improve gut health."
+      },
+      {
+       "who": "Many doctors and researchers",
+       "view": "For some conditions, such as some kinds of diarrhoea after antibiotics, particular products have been shown to help. For healthy people the evidence is mixed."
+      },
+      {
+       "who": "Cooks and grandparents",
+       "view": "Everyday fermented foods such as curd and buttermilk are cheaper and have been eaten for ages. Whether they work the same way as capsules is not known."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw an outline of your body. Mark with dots the places where microbes live, and write what each crowd does for you. Add three foods from your diary that feed or come from them.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "soap",
+   "n": 6,
+   "title": "Germs, hands and soap",
+   "question": "Do germs really travel on hands, and why does washing with soap work better than water alone?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of everything your hands touched since you woke up: a door, a tap, a cup, a pet, a phone. Now think of how many hands touched that door before yours. Most of the microbes on those things are harmless, and a few can make us ill. 'Germ' is the everyday word for the ones that can. You cannot see any of them. Today you make them visible, using yellow turmeric.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 30H34V52H12Z"
+       ],
+       [
+        "thin",
+        "M34 40L48 40"
+       ],
+       [
+        "fill",
+        "M50 40A2 2 0 1 0 54 40A2 2 0 1 0 50 40ZM58 38A2 2 0 1 0 62 38A2 2 0 1 0 58 38ZM66 42A2 2 0 1 0 70 42A2 2 0 1 0 66 42ZM74 36A2 2 0 1 0 78 36A2 2 0 1 0 74 36Z"
+       ],
+       [
+        "paper",
+        "M86 30H108V52H86Z"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        62,
+        "hand 1"
+       ],
+       [
+        97,
+        62,
+        "hand 2"
+       ],
+       [
+        60,
+        20,
+        "a trail"
+       ]
+      ],
+      "caption": "One hand on the left and another on the right, with dots between them to show that something small passes from one hand to the next."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The turmeric trail",
+     "need": "Turmeric powder, water, soap (or ash, if that is what you have), a bowl, a clean cloth, a plate, a cup, a door handle or a switch, a timer or a song of about 20 seconds. A friend or grown-up is helpful. (Glitter works too, if you have it.)",
+     "steps": [
+      {
+       "t": "Put a pinch of turmeric on one palm and rub both hands together. This is your 'germ hand'. Do not touch your face."
+      },
+      {
+       "t": "Touch five things in turn: a cup, a plate, a door handle, a friend's hand, a light switch. Count the yellow smudges you can find afterwards. This is a trail."
+      },
+      {
+       "t": "Round 2: put turmeric on your hands again. Rinse them in plain water for 20 seconds, rubbing. Look at your hands. How much yellow is left?"
+      },
+      {
+       "t": "Round 3: put turmeric on again. This time wet your hands, soap them, and rub everything for 20 seconds: palms, backs, between the fingers, thumbs, fingertips and under the nails. Rinse and look again."
+      },
+      {
+       "t": "Wipe the smudges away with a damp cloth. Keep the same amount of turmeric, the same time and the same water each round, so that only soap changes: that is a fair test."
+      }
+     ],
+     "record": [
+      {
+       "k": "trail",
+       "label": "Number of things your yellow hand touched that carried a smudge",
+       "unit": "smudges"
+      },
+      {
+       "k": "waterOnly",
+       "label": "How much yellow was left after plain water (a lot, a little, none)",
+       "unit": ""
+      },
+      {
+       "k": "withSoap",
+       "label": "How much yellow was left after soap (a lot, a little, none)",
+       "unit": ""
+      }
+     ],
+     "safety": "Turmeric stains cloth, so use old cloths. Keep your hands away from your eyes. Wash up well afterwards. Turmeric is only a picture of how germs travel. It does not show where real germs are."
+    },
+    {
+     "type": "predict",
+     "q": "Why does soap work better than water alone?",
+     "options": [
+      "Soap is a poison that kills all the germs on the skin",
+      "Soap grabs both water and oily dirt, so it lifts the germs off the skin and rinses them away",
+      "Soap makes the water hotter"
+     ],
+     "answer": 1,
+     "why": "Soap molecules have one end that likes water and one end that likes oil and fat. Most dirt on hands is held on by a thin film of oil. The soap's oily ends dig into it, and the watery ends pull it into the water, so rubbing and rinsing carry it away. Soap does not mainly kill; it lifts and washes off. Some viruses have a coat of fat, and the soap breaks that coat too. Hot water is not needed: the rubbing and the 20 seconds are."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 66H116"
+       ],
+       [
+        "dark",
+        "M52 56A8 8 0 1 0 68 56A8 8 0 1 0 52 56Z"
+       ],
+       [
+        "fill",
+        "M25.5 16A2.5 2.5 0 1 0 30.5 16A2.5 2.5 0 1 0 25.5 16Z"
+       ],
+       [
+        "fill",
+        "M89.5 16A2.5 2.5 0 1 0 94.5 16A2.5 2.5 0 1 0 89.5 16Z"
+       ],
+       [
+        "fill",
+        "M57.5 10A2.5 2.5 0 1 0 62.5 10A2.5 2.5 0 1 0 57.5 10Z"
+       ],
+       [
+        "red",
+        "M60 64L60 72"
+       ]
+      ],
+      "caption": "Dirt on the skin shown as a dark blob. Three small soap dots move in to surround it, then it is lifted away by the water.",
+      "moves": [
+       {
+        "item": 2,
+        "path": "M28 16L52 50",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M92 16L68 50",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M60 10L60 46",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "the skin"
+       ],
+       [
+        60,
+        28,
+        "soap"
+       ],
+       [
+        96,
+        52,
+        "dirt or germ"
+       ]
+      ]
+     },
+     "do": "Watch the soap dots move in on the dark blob of dirt, over and over.",
+     "see": "The soap gathers round the blob, lifts it up, and the water carries it off. That is why rubbing for the full 20 seconds matters: the soap needs time to reach everything.",
+     "wish": "Soap molecules as small shapes with a round head and a long tail. They gather around a drop of oil on skin with their tails pointing in, lift it, and a stream of water carries the whole ball away; the child can press 'rub' and 'rinse'."
+    },
+    {
+     "type": "know",
+     "title": "What 'germ' means, and when to wash",
+     "text": "Most microbes do no harm. Only a few can cause disease, and those are the ones we call germs. Germs can be bacteria, viruses, fungi or protists. Handwashing works because many germs pass from hand to hand, from hands to food, and from hands to the face, eyes and mouth.\n\nWash with soap and water for about 20 seconds, with rubbing: before eating or cooking, after using the toilet, after cleaning a baby, after touching animals or rubbish, after coughing or sneezing into your hands, and when you come in from outside. Where there is no soap, ash rubbed on the hands and rinsed has been shown in some studies to work nearly as well, and is far better than water alone. In the villages of many states, ash and mud have long been used for cleaning. Soap is still the best choice when you have it. Global Handwashing Day is on 15 October each year.",
+     "unit": "sci.health.hygiene"
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale, Mary Seacole and Ignaz Semmelweis",
+     "when": "1847 to 1860s",
+     "where": "Vienna, and the Crimean War",
+     "text": "In 1847 in the hospital in Vienna, Dr Ignaz Semmelweis noticed that many more mothers died of fever after childbirth in the ward run by doctors than in the ward run by midwives. The doctors came straight from cutting open the dead. He told them to wash their hands in a chlorinated lime solution, and deaths fell steeply. Many doctors were offended and did not follow him, and he died in 1865, shut away in an asylum. In the Crimean War of the 1850s, the nurse Florence Nightingale found that far more soldiers died from disease in the dirty hospital at Scutari than from wounds. After the drains were mended and the air and water cleaned, deaths fell. She drew diagrams to show it, and wrote that sanitation mattered in India too, for soldiers and villages.",
+     "credit": "Mary Seacole, a Jamaican-Scottish nurse, set up her own place near the front line and cared for soldiers, and her work was left out of the story for a hundred years. The mothers in Vienna, whose deaths made the pattern, were never named."
+    },
+    {
+     "type": "history",
+     "title": "The long argument about germs",
+     "when": "1850s to 1880s",
+     "text": "People used to think disease came from bad air. Louis Pasteur in France showed in the 1860s that tiny living things cause rot and ferment, and Robert Koch in Germany showed in 1876 that one particular bacterium causes anthrax, and in 1882 another causes tuberculosis. To grow bacteria alone on a flat jelly, Koch's lab first used gelatin, which melted. Fanny Hesse, who worked with her husband Walther in that lab, is said to have suggested agar, a jelly from red seaweed, which her family had learned of from Java. Agar did not melt at body warmth, and it is still used in labs round the world. India's coasts, such as those of Tamil Nadu, grow and harvest red seaweed for agar even now."
+    },
+    {
+     "type": "open",
+     "q": "Can we be too clean?",
+     "views": [
+      {
+       "who": "David Strachan, 1989",
+       "view": "He noticed that children with more brothers and sisters had less hay fever, and wondered if early infections protect against allergies. This became known as the 'hygiene hypothesis'."
+      },
+      {
+       "who": "Graham Rook and others",
+       "view": "The better idea may be 'old friends': we have lost contact with harmless microbes from soil, animals and food that our bodies once met all the time, so the immune system is less well trained."
+      },
+      {
+       "who": "Many doctors today",
+       "view": "Washing hands and keeping food clean does not cause allergies. The problem, if there is one, is missing harmless microbes, not missing germs. Hands should still be washed at the right times."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a poster in your own language to teach younger children when and how to wash their hands. Use the three pictures from your trail test, and write the times to wash.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "spread",
+   "n": 7,
+   "title": "How one sick person can make a village sick",
+   "question": "How does a disease travel from person to person, and what does it take to stop it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "One child comes to school with a cold. Within a week, half of the class is sneezing. One sick person in a village, one dirty well, one mosquito: an illness can spread a very long way from a very small start. But it does not always. Some illnesses fade out on their own. What makes the difference? You are going to play a game that spreads an illness over a small village, and see.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M56 12A4 4 0 1 0 64 12A4 4 0 1 0 56 12Z"
+       ],
+       [
+        "fill",
+        "M40 32A4 4 0 1 0 48 32A4 4 0 1 0 40 32ZM72 32A4 4 0 1 0 80 32A4 4 0 1 0 72 32Z"
+       ],
+       [
+        "fill",
+        "M28 52A4 4 0 1 0 36 52A4 4 0 1 0 28 52ZM50 52A4 4 0 1 0 58 52A4 4 0 1 0 50 52ZM62 52A4 4 0 1 0 70 52A4 4 0 1 0 62 52ZM84 52A4 4 0 1 0 92 52A4 4 0 1 0 84 52Z"
+       ],
+       [
+        "thin",
+        "M60 16L44 28M60 16L76 28M44 36L32 48M44 36L54 48M76 36L66 48M76 36L88 48"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        5,
+        "1 sick"
+       ],
+       [
+        60,
+        72,
+        "each passes it to 2 more"
+       ]
+      ],
+      "caption": "A tree of dots. One person at the top passes the illness to two, and each of those passes it to two more."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The village game",
+     "need": "A sheet of paper, a pencil, 16 beans or small coins for 'sick', 4 pebbles for 'protected', one coin to flip.",
+     "steps": [
+      {
+       "t": "Draw a square grid of 4 by 4: sixteen houses. Put one bean on a house near the middle: someone there is sick."
+      },
+      {
+       "t": "Each day: look at every empty house that touches a bean (above, below, left or right, not corners). Flip the coin once for each of those houses. Heads: the illness reaches that house, so put a bean there. Tails: not this day. Beans stay on the grid."
+      },
+      {
+       "t": "Play five days. After each day, count the beans and write the number down."
+      },
+      {
+       "t": "Play again from the start. This time put the 4 pebbles on any 4 houses before day 1: protected houses can never get sick, and no bean goes on a pebble. Play five days and count again."
+      },
+      {
+       "t": "Play each version a second time with a friend, and compare. The coin makes each game different."
+      }
+     ],
+     "record": [
+      {
+       "k": "day3",
+       "label": "Beans after day 3, nobody protected",
+       "unit": "houses"
+      },
+      {
+       "k": "day5",
+       "label": "Beans after day 5, nobody protected",
+       "unit": "houses"
+      },
+      {
+       "k": "day5Pebbles",
+       "label": "Beans after day 5, 4 houses protected",
+       "unit": "houses"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Four of the sixteen houses are protected with pebbles. Compared with nobody protected, how many fewer houses do you think are sick on day 5?",
+     "options": [
+      "Exactly 4 fewer",
+      "Usually more than 4 fewer, because pebbles also stand in the way of the illness",
+      "About the same number"
+     ],
+     "answer": 1,
+     "why": "Protected houses are not only safe themselves. They also act as walls: the illness cannot pass through them, so houses behind a pebble may be spared too. It depends on where you put the pebbles and on the luck of the coin, so your own numbers will vary. That is how protecting some people can protect others. You may have found your own pattern."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       8,
+       4
+      ],
+      "what": "Rounds of spreading (each sick person passes the illness to 2 new people)"
+     },
+     "do": "Slide the number of rounds up from 1 to 8 and say the count of people at the bottom each time.",
+     "see": "1, 2, 4, 8, 16, 32, 64, 128, 256. The numbers double each round. Eight rounds from a single sick person reach 256 new people. This quick growth is why a few cases can become many in only a few weeks, and why stopping the early chains matters most."
+    },
+    {
+     "type": "know",
+     "title": "How an illness travels, and where to break the chain",
+     "text": "A disease needs a germ, a way to travel, and a person the germ can enter. The ways include: through the air from breathing, coughing and sneezing (colds, flu, measles, tuberculosis); through water and food (cholera, typhoid); through touch (skin infections); through the bites of insects (malaria, dengue, and chikungunya spread by mosquitoes); and from animals (rabies from a dog's bite).\n\nTo stop it you can break any link in the chain: boil or treat drinking water, cover food, wash hands, use mosquito nets and clear standing water, give vaccines, and stay away from others while you are sick. Which link is easiest to break differs from disease to disease.\n\nHere is what we know so far: we describe spread with a 'spread number', the average number of others a sick person infects. If it is more than 1, the illness grows; if less than 1, it fades out. Real spread is not as neat as the game: people meet in groups, some people pass on much more than others, and weather and crowding matter.",
+     "unit": "sci.health.how-diseases-spread"
+    },
+    {
+     "type": "math",
+     "title": "The spread number",
+     "text": "If each sick person passes the illness on to 2 new people, the total keeps doubling. If each passes it to fewer than 1 on average, the chain dies out, and the total stays small.",
+     "worked": [
+      {
+       "t": "Spread number 2. People newly sick in each round (first round is the 1 sick person), added up over 5 rounds:",
+       "eq": "1 + 2 + 4 + 8 + 16 = 31"
+      },
+      {
+       "t": "Spread number 0.5, so each sick person passes it to half a person on average. People in each round:",
+       "eq": "1, 0.5, 0.25, 0.125 ..."
+      },
+      {
+       "t": "Add them all up. The total gets closer and closer to:",
+       "eq": "2"
+      },
+      {
+       "t": "There is a short way to find the total when the spread number is less than 1: divide 1 by (1 minus the spread number). For 0.5:",
+       "eq": "1 ÷ (1 − 0.5) = 1 ÷ 0.5 = 2"
+      },
+      {
+       "t": "For spread number 0.9, which is nearly 1:",
+       "eq": "1 ÷ (1 − 0.9) = 1 ÷ 0.1 = 10"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The spread number is 0.75. About how many people in all will be sick, counting the first one?",
+       "a": "1 ÷ (1 − 0.75) = 1 ÷ 0.25 = 4 people.",
+       "hint": "Use 1 ÷ (1 − spread number)."
+      },
+      {
+       "q": "The spread number is 3. How many are newly sick in round 4, if round 1 is the first sick person?",
+       "a": "1, 3, 9, 27. Round 4 has 27 people.",
+       "hint": "Multiply by 3 each round."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sambhu Nath De, Hemendra Nath Chatterjee and Dilip Mahalanabis",
+     "when": "1953 to 1971",
+     "where": "Kolkata and West Bengal",
+     "text": "Cholera spreads by water and kills by draining the body of water. In 1953 Dr Hemendra Nath Chatterjee in Kolkata gave patients a dilute solution of salt and glucose by mouth, and wrote about it in the medical journal The Lancet. Few took notice then. In 1959, Dr Sambhu Nath De, also of Kolkata, showed that the cholera bacterium makes a poison, a toxin, that makes the gut pour out water, which was something doctors had looked for since Robert Koch. In 1971, during the war in Bangladesh, millions of refugees crowded into camps near the Indian border, and cholera broke out. Dr Dilip Mahalanabis and his team used salt-and-sugar water by mouth, and far fewer died than in camps where they had no such treatment. In the 1960s, other researchers had shown why it works: sugar helps the gut take in salt and water together. Today oral rehydration saves a huge number of children's lives each year. The Lancet later called it one of the greatest medical advances of the century.",
+     "credit": "De's work was recognised much later and abroad, and he is little remembered even in India. Chatterjee's paper was not noticed for a long time. The workers in the refugee camps, nurses and volunteers, many of them women, who mixed and gave the drink, are not named in most accounts."
+    },
+    {
+     "type": "history",
+     "title": "Finding how diseases travel",
+     "when": "1854 to 1922",
+     "text": "In 1854, in London, Dr John Snow noticed that cholera deaths grouped around one water pump in Broad Street, and he asked for its handle to be taken off. In the same year in Florence, Filippo Pacini saw the cholera bacterium under a microscope, and almost no one listened to him for thirty years. In 1883 to 1884 Robert Koch studied cholera in Egypt and in Kolkata and showed the same bacterium in both. In 1897, in Secunderabad, Ronald Ross found the malaria parasite in the stomach of a mosquito, which showed how malaria is spread. He won a Nobel Prize in 1902. The malaria patients on whom he depended, such as a man called Hussain Khan (the spelling varies), who was paid a small sum for each mosquito he let feed on him, are hardly ever credited. In Kolkata in the early 1920s, Upendranath Brahmachari made a medicine called urea stibamine against kala-azar, a disease caused by a protist, in a time when it was killing many in eastern India. He was proposed for the Nobel Prize more than once and never received it."
+    },
+    {
+     "type": "open",
+     "q": "How much do colds, flu and other lung illnesses spread through big drops, through touch, and through tiny floating particles in the air?",
+     "views": [
+      {
+       "who": "Charles Chapin, early 1900s, and the medical teaching that followed",
+       "view": "Big drops from coughs fall fast and travel only a short way, so touch and nearness matter most."
+      },
+      {
+       "who": "William and Mildred Weeks Wells, 1930s",
+       "view": "They showed that tiny dried droplets can float for a long time and carry tuberculosis. Their work was set aside for many years."
+      },
+      {
+       "who": "Lidia Morawska, Linsey Marr and others in recent years",
+       "view": "Many illnesses spread by tiny particles that float through a room, so fresh air and open windows matter. Health agencies have changed their wording over time, and scientists still argue how much each way matters for each illness."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Your counts at day 5 were {day5} and {day5Pebbles}. Draw your village game grid at day 5, once with no pebbles and once with 4 pebbles. Write what you found and one real thing a village can do to break the chain of an illness.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "vaccine",
+   "n": 8,
+   "title": "Practice for the body",
+   "question": "How can a tiny dose of something harmless teach the body to beat a disease it has never met?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask a grown-up for your vaccination card. It lists the days you were given each vaccine, and the clinic that gave it. Each line is a lesson the body has learned. Smallpox used to be one of the great killers all over the world, and today it is gone; the last natural case was in 1977. Some illnesses that made children ill in our grandparents' time are now rare. How can a tiny prick make such a difference?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M24 12H96V68H24Z"
+       ],
+       [
+        "thin",
+        "M30 24L90 24M30 34L90 34M30 44L90 44M30 54L70 54"
+       ],
+       [
+        "fill",
+        "M83 54A3 3 0 1 0 89 54A3 3 0 1 0 83 54Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "a vaccination card"
+       ]
+      ],
+      "caption": "A card with lines on it, one for each vaccine given, and a stamp at the corner."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The lock and key game",
+     "need": "Paper, scissors, pencil, a timer or phone clock, a friend or grown-up.",
+     "steps": [
+      {
+       "t": "Cut 20 paper shapes, all different (a star, a tilted square, a fat zigzag...). These are the body's defenders, the antibodies, each with its own shape. Mix them in a bag or heap."
+      },
+      {
+       "t": "The friend secretly draws one 'germ' shape on a card, not the same as a simple shape: a notched circle, or a bent star. One of your 20 defenders fits it exactly, because the friend traced one defender to make it."
+      },
+      {
+       "t": "Round 1: the friend shows you the germ card. Find the defender that fits, by trying one after another. Time how long it takes. This is a body meeting a germ for the first time."
+      },
+      {
+       "t": "Round 2: a different germ card, same method. Time it again."
+      },
+      {
+       "t": "Round 3: this is the vaccine. The friend shows you a third germ card for five seconds and takes it away, and you look at it carefully. Mix the shapes again, then find the matching defender. Time it. Does seeing the picture first help? (You may also be getting better at the game itself, which is a real puzzle for any experiment: how do you know what made the difference?)"
+      }
+     ],
+     "record": [
+      {
+       "k": "time1",
+       "label": "Seconds in round 1 (first meeting)",
+       "unit": "s"
+      },
+      {
+       "k": "time2",
+       "label": "Seconds in round 2 (another first meeting)",
+       "unit": "s"
+      },
+      {
+       "k": "time3",
+       "label": "Seconds in round 3 (after seeing a picture first)",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "What does a vaccine do?",
+     "options": [
+      "It gives you a small dose of the real illness",
+      "It shows the body a harmless picture of the germ, so the defenders can practise and remember",
+      "It makes the body stronger in general against every illness"
+     ],
+     "answer": 1,
+     "why": "A vaccine shows the body something that looks like part of the germ without the illness. The body's defenders make antibodies against it and keep a memory. Some vaccines contain a germ that has been killed, some only a small piece of one, and some the weakened living germ (the measles vaccine and the BCG are like this). When the real germ comes, the defenders know it at once and are far quicker than they would be on a first meeting. If you picked the first or third, you are in good company: many people believe those things."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "Protected houses",
+        "cdgoal"
+       ],
+       [
+        "Not protected",
+        "cdx"
+       ]
+      ],
+      "cell": 1,
+      "unit": "houses"
+     },
+     "do": "This village has 100 houses. An illness spreads so that each sick person would pass it to 4 others if nobody were protected. Paint 75 houses as protected. Look at the totals.",
+     "see": "If each sick person would meet 4 people who could fall ill, then protecting 3 of every 4 people leaves them just 1 who can. The illness then no longer grows. When enough of a village is protected, even people who cannot be vaccinated, like tiny babies, are kept safer. This is sometimes called herd protection. It works only if the protected are spread through the village and not clumped all together."
+    },
+    {
+     "type": "know",
+     "title": "How the body learns",
+     "text": "The body's defenders are cells called white blood cells. Some make antibodies, small shapes that fit parts of a germ the way a key fits a lock, and hold on to them so that other cells can destroy them. After an infection or a vaccine, some of these cells stay as memory cells, which keep a record of what the germ looked like for months, years or a lifetime.\n\nVaccines come in several kinds: killed germs, weakened living germs, small pieces of a germ (such as for hepatitis B), the poison made by a germ, made harmless (for tetanus), and kinds that give the body's own cells a message to make one harmless piece of a germ. Many need more than one dose, or a booster later, because the body needs repeated practice for the memory to last.\n\nA sore arm, a small fever or tiredness for a day or two is common, and means the defenders are busy. Serious side effects are rare, and health workers watch for them carefully. Here is what we know so far: how long protection lasts differs from vaccine to vaccine, and some germs change so quickly that the vaccine must be updated, as for flu.",
+     "unit": "sci.body.immune-system"
+    },
+    {
+     "type": "math",
+     "title": "How many people need to be protected?",
+     "text": "If each sick person would pass an illness to R others in an unprotected crowd, then the illness stops growing when each of them can reach only 1 person who can still fall ill. The share who must be protected is 1 minus 1 over R.",
+     "worked": [
+      {
+       "t": "R = 2. The share to protect:",
+       "eq": "1 − 1/2 = 1/2, which is 50%"
+      },
+      {
+       "t": "R = 4:",
+       "eq": "1 − 1/4 = 3/4, which is 75%"
+      },
+      {
+       "t": "R = 10:",
+       "eq": "1 − 1/10 = 9/10, which is 90%"
+      },
+      {
+       "t": "Measles is one of the most catching illnesses, with R often said to be between 12 and 18. For R = 15:",
+       "eq": "1 − 1/15 = 14/15, about 93%"
+      }
+     ],
+     "ask": [
+      {
+       "q": "R = 5. What share of people must be protected? Give it as a fraction and a percentage.",
+       "a": "1 − 1/5 = 4/5, which is 80%.",
+       "hint": "Find 1 − 1/R."
+      },
+      {
+       "q": "No vaccine is perfect. If a vaccine protects only 9 of every 10 people who get it, and R = 4, will protecting 75% of the village with this vaccine be enough?",
+       "a": "No. Only 9/10 of 75% are really protected, which is 67.5%. You need more people vaccinated to get to 75% protected.",
+       "hint": "Find 9/10 of 75."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Waldemar Haffkine",
+     "when": "1860 to 1930; his plague vaccine, 1897",
+     "where": "Mumbai (Bombay), India",
+     "text": "Waldemar Haffkine was born in Odessa and trained as a bacteriologist in Paris. He made a vaccine against cholera and tried it first on himself in 1892. He came to India in 1893, and his cholera vaccine was tested in Kolkata and elsewhere. In 1896 plague came to Bombay. In January 1897 he made a plague vaccine, injected himself first on 10 January, and then took it to thousands of ordinary people at a time of great fear. The Plague Research Laboratory he led later became the Haffkine Institute in Parel, Mumbai. In 1902, in a village called Mulkowal in Punjab, nineteen people died of tetanus after getting a dose from one bottle of his vaccine. He was blamed and lost his post, and in 1907 an inquiry by Britain's Lister Institute cleared him, finding that the contamination had not happened in his laboratory.",
+     "credit": "The records name few of the people who worked beside him. Many Indian doctors, clerks, laboratory workers and the thousands who came forward to be inoculated carried out the work, and their names are mostly lost. Haffkine himself was forgotten for many years."
+    },
+    {
+     "type": "history",
+     "title": "Before the needle, and the end of smallpox",
+     "when": "1000s to 1980",
+     "text": "Smallpox killed about three in every ten people who caught it, and left others scarred or blind. In India people prayed to Sheetala, and in Tamil Nadu to Mariamman, to keep it away. People in India, China, Africa and Turkey also practised variolation: a little matter from a smallpox sore was put into a scratch, to give a mild case that protected for life. In India the inoculators, called tikadars, were described by a British surgeon, John Holwell, in 1767. In Istanbul, Lady Mary Wortley Montagu saw it and in 1721 had her own children inoculated in London. In Boston, an enslaved man, Onesimus, told Cotton Mather what his people in Africa did. In 1796, Edward Jenner, a doctor in England, tested cowpox on a boy, James Phipps, after hearing that milkmaids who had caught cowpox did not catch smallpox; the milkmaid Sarah Nelmes gave him the sore matter. A farmer, Benjamin Jesty, had done the same for his family in 1774.\n\nIn 1967 the World Health Organization began a worldwide campaign. India had one of the worst outbreaks in 1974. In 1975 health workers, many of them local volunteers, searched house to house, found each new case, and vaccinated everyone around. A cash reward was paid to people who reported cases. India's last known smallpox case was a woman, found in May 1975, and India was certified free in 1977. The last natural case in the world was in Somalia, in 1977, and the World Health Organization declared smallpox gone in 1980. Rahima Banu, a three-year-old girl in Bangladesh, had the last case of the more deadly form in 1975. Polio followed in India: after a campaign from 1995 with millions of volunteers, the last case in India was in January 2011, and in March 2014 India and the other countries of the World Health Organization's South-East Asia region were certified polio-free."
+    },
+    {
+     "type": "open",
+     "q": "Can the world finish polio, as it finished smallpox?",
+     "views": [
+      {
+       "who": "The global polio programme and Rotary International",
+       "view": "Yes. Cases have fallen by nearly all, and only a few countries still have natural polio."
+      },
+      {
+       "who": "Some public-health researchers",
+       "view": "The cost is high, and the money might save more lives if spent on everyday vaccines and clinics. Some also point out that the oral vaccine, made from weakened living germs, can rarely change back into a harmful form and cause polio in places where few are protected."
+      },
+      {
+       "who": "Health workers in the field",
+       "view": "It depends on reaching every child, including those in places hard to reach or where people fear the vaccine, and that depends on trust."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "With a grown-up, write a timeline of the vaccines on your own card: the name, the date and what it protects against. Then write in your own words how a vaccine works, as if explaining it to a younger child.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "drugs",
+   "n": 9,
+   "title": "Medicines from moulds, and the germs that learn",
+   "question": "Why do medicines that once cured an illness sometimes stop working?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A hundred years ago, a small cut that went bad could kill a strong adult. Then came the medicines called antibiotics, and some illnesses that had been deadly became easy to cure. Now doctors worry that some of them are failing. Why would a medicine stop working? The germs did not decide anything. Something much simpler happens, and you can play it with rice and dal.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M27 30A3 3 0 1 0 33 30A3 3 0 1 0 27 30ZM37 38A3 3 0 1 0 43 38A3 3 0 1 0 37 38ZM23 44A3 3 0 1 0 29 44A3 3 0 1 0 23 44ZM43 26A3 3 0 1 0 49 26A3 3 0 1 0 43 26ZM33 52A3 3 0 1 0 39 52A3 3 0 1 0 33 52Z"
+       ],
+       [
+        "dark",
+        "M51 48A3 3 0 1 0 57 48A3 3 0 1 0 51 48Z"
+       ],
+       [
+        "thin",
+        "M60 40L80 40M77.7 38.8L80 40L77.7 41.2"
+       ],
+       [
+        "dark",
+        "M91 34A3 3 0 1 0 97 34A3 3 0 1 0 91 34ZM99 44A3 3 0 1 0 105 44A3 3 0 1 0 99 44ZM87 48A3 3 0 1 0 93 48A3 3 0 1 0 87 48Z"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        66,
+        "many ordinary"
+       ],
+       [
+        54,
+        60,
+        "one tough"
+       ],
+       [
+        96,
+        66,
+        "only the tough are left"
+       ]
+      ],
+      "caption": "A group of ordinary bacteria with one tough one on the left. An arrow leads to a group on the right of only tough ones."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The rice and dal game",
+     "need": "A plate or bowl, 40 grains of rice, 2 grains of dal (any pulse that looks different), paper and pencil.",
+     "steps": [
+      {
+       "t": "The rice grains are ordinary bacteria. The 2 dal grains are bacteria that, by chance, are not hurt by a certain medicine. Nobody made them like that: a very few bacteria in any crowd are just a little different. Put all 42 on the plate."
+      },
+      {
+       "t": "Medicine day: take away 36 of the rice grains, leaving 4 rice. The medicine does not hurt the dal. Count the rice and the dal, and write down the share that are dal."
+      },
+      {
+       "t": "Growth day: for every grain on the plate, add another one just like it, because every bacterium splits in two. Count again."
+      },
+      {
+       "t": "Medicine day again: take away 7 of the 8 rice grains. The dal stay. Count and write."
+      },
+      {
+       "t": "Growth day again: double every grain once more. Look at the plate. Who is in the crowd now?"
+      },
+      {
+       "t": "Now play a different way. Start again with 40 rice and 2 dal. Give the medicine only once, then stop (as if somebody stopped taking it too early), and let the crowd grow for three days of doubling. How many rice grains are there? How many dal?"
+      }
+     ],
+     "record": [
+      {
+       "k": "dal1",
+       "label": "Dal grains after the second medicine day",
+       "unit": "grains"
+      },
+      {
+       "k": "rice1",
+       "label": "Rice grains after the second medicine day",
+       "unit": "grains"
+      },
+      {
+       "k": "riceStop",
+       "label": "Rice grains after one medicine day and three doublings",
+       "unit": "grains"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Does a medicine make bacteria tough, or does it find the tough ones that were already there?",
+     "options": [
+      "The medicine changes the bacteria and makes them tough",
+      "A few bacteria were already a little different by chance, and the medicine takes away the others so that the tough ones are left to multiply",
+      "The bacteria decide to become tough when they feel the medicine"
+     ],
+     "answer": 1,
+     "why": "Whenever bacteria divide, a tiny change in the copy of their genes happens now and then, by chance. A very few of these changes help the bacteria shrug off a medicine. The medicine itself does not cause them. It only clears away the rest, so that the tough ones have the whole plate to themselves. This is natural selection, which you can watch in the dal game. Bacteria can also hand tough genes to each other, even across kinds, like passing round a recipe."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "The family of one tough bacterium",
+      "steps": [
+       0,
+       24,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "doublings",
+      "unit": "bacteria"
+     },
+     "do": "Imagine all the ordinary bacteria are gone and one tough one is left. Slide up the doublings from 0 to 24.",
+     "see": "After 10 doublings there are about a thousand. After 20 over a million, after 24 about sixteen million. A single survivor can refill the whole space in a few hours. That is why it matters so much that one tough bacterium is not left behind and is not passed to others."
+    },
+    {
+     "type": "know",
+     "title": "What antibiotics are, and what they cannot do",
+     "text": "Antibiotics are medicines that kill bacteria or stop them from growing. Many are made from other microbes: penicillin comes from a mould called Penicillium, and streptomycin from a soil bacterium. Microbes have been fighting each other with chemicals for much longer than we have been making medicine.\n\nAntibiotics do not work against viruses, so they do not help colds or flu. Taking them when they will not help, taking leftovers, buying them without a doctor's advice, or giving them to farm animals to make them grow, gives the tough bacteria more chances. Doctors in Chennai joined with others in 2012 to write the Chennai Declaration, a plan for India to use antibiotics with more care.\n\nBacteria are not the only way. Bacteriophages are viruses that hunt bacteria, and some doctors try them against infections that no antibiotic can cure. Here is what we know so far: there are new antibiotics, but very few, and growing bacteria that resist them is quicker than finding new ones.",
+     "unit": "sci.health.diseases-and-medicines"
+    },
+    {
+     "type": "math",
+     "title": "How a tiny share becomes the whole crowd",
+     "text": "These numbers are made up to show the idea, with a simple pattern. Suppose a crowd holds 1,000,000 bacteria and just 1 of them can survive the medicine.",
+     "worked": [
+      {
+       "t": "The medicine kills 99.99 of every 100 ordinary ones, so only 1 in 10,000 survives. Ordinary bacteria left:",
+       "eq": "999,999 ÷ 10,000 ≈ 100"
+      },
+      {
+       "t": "Tough ones left: 1, since the medicine does not hurt the tough ones. The share of tough ones, before and after:",
+       "eq": "1 in 1,000,000  →  1 in 101, about 1%"
+      },
+      {
+       "t": "The share is about ten thousand times bigger. Now the survivors grow for 10 doublings:",
+       "eq": "× 1024: tough 1,024; ordinary about 102,400"
+      },
+      {
+       "t": "A second round of the medicine kills 99.99% of the ordinary ones again. Ordinary left:",
+       "eq": "102,400 ÷ 10,000 ≈ 10"
+      },
+      {
+       "t": "Now the crowd is 1,024 tough and about 10 ordinary. Share of tough:",
+       "eq": "1,024 ÷ 1,034 ≈ 99%"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In the rice and dal game, you start with 40 rice and 2 dal. After the first medicine day, 4 rice and 2 dal remain. What fraction of the grains are dal?",
+       "a": "2 out of 6, which is 1/3.",
+       "hint": "Add the grains first."
+      },
+      {
+       "q": "Before the medicine, what fraction were dal? How many times bigger is the share after?",
+       "a": "2 out of 42, which is 1/21. Now it is 1/3, which is 7 times as big.",
+       "hint": "1/3 divided by 1/21 is 21/3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Dorothy Hodgkin, Norman Heatley, Howard Florey, Ernst Chain and Alexander Fleming",
+     "when": "1928 to 1945",
+     "where": "London and Oxford",
+     "text": "In 1928 Alexander Fleming saw that a mould that had landed on one of his dishes had cleared the bacteria around it. He could not purify the substance, and nothing came of it for years. In Oxford, from 1939, Howard Florey and Ernst Chain led a team to make penicillin as a medicine, and Norman Heatley, a biochemist, worked out how to extract it in the quantities needed, using bedpans and milk churns when no better equipment could be found. In 1945, Dorothy Hodgkin found the shape of the penicillin molecule using X-rays, and in 1964 she won the Nobel Prize in Chemistry for the shape of other important molecules. Fleming, Florey and Chain shared the Nobel Prize in 1945.",
+     "credit": "Heatley did not share the Nobel Prize. Ernest Duchesne, a young French army doctor, wrote in 1897 that moulds could fight bacteria, and was not noticed. Anne Miller, a nurse in Connecticut, was in March 1942 the first patient in the USA whose life was saved by penicillin."
+    },
+    {
+     "type": "history",
+     "title": "Medicines, credit and who got it",
+     "when": "1940s to today",
+     "text": "In 1943 Albert Schatz, a young student working in Selman Waksman's lab at Rutgers in the USA, found streptomycin, the first drug that worked against tuberculosis. The Nobel Prize in 1952 went to Waksman alone, and in a court case Schatz won recognition as co-discoverer. Yellapragada Subbarow, from Bhimavaram in Andhra Pradesh, worked in the USA for the Lederle company and helped lead the lab where aureomycin, an early antibiotic, was found (the main credit went to his colleague Benjamin Duggar), and his lab made cancer medicines including methotrexate. Earlier he and Cyrus Fiske found phosphocreatine, and Subbarow's measurements helped lead to the energy molecule ATP. Fiske got most of the credit, and Harvard did not give Subbarow a lasting post. Many people say he is far less remembered than he should be. In India, a factory called Hindustan Antibiotics at Pimpri near Pune began making penicillin in the 1950s, and India later became one of the world's biggest makers of medicines."
+    },
+    {
+     "type": "open",
+     "q": "Should you always finish the whole course of an antibiotic?",
+     "views": [
+      {
+       "who": "Doctors' traditional advice",
+       "view": "Yes. Stopping too early may leave the toughest bacteria alive, which then multiply."
+      },
+      {
+       "who": "Martin Llewelyn and colleagues, 2017",
+       "view": "For many common infections, taking the medicine for longer than needed gives the bacteria more time to learn. They said the rule should be to stop when the doctor says so, not by habit."
+      },
+      {
+       "who": "Many doctors today",
+       "view": "Short courses work for some infections and not for others. Never stop or change a course on your own: ask the doctor how long, and never share or save tablets."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the rice and dal plate at the start, after medicine, and after growth. Write in your own words why the dal grains took over, and why that is not the medicine's fault or the bacteria's choice.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "n": 10,
+   "title": "Bubbles, mould and pickles",
+   "question": "Why do some foods go bad, while others get better when tiny beings eat them?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Two things happen to food that sits in a warm kitchen. Idli batter rises, bubbles and smells sour, and is the better for it. A cut mango left on the counter grows a grey fuzz and goes soft, and is thrown away. In both cases tiny beings are eating. Why is one a feast and the other a waste? Today you start a test that takes days, so you will look at it again each day.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 30H48V64H14Z"
+       ],
+       [
+        "dark",
+        "M21.5 40A2.5 2.5 0 1 0 26.5 40A2.5 2.5 0 1 0 21.5 40ZM32 36A2 2 0 1 0 36 36A2 2 0 1 0 32 36ZM35 48A3 3 0 1 0 41 48A3 3 0 1 0 35 48ZM24 54A2 2 0 1 0 28 54A2 2 0 1 0 24 54Z"
+       ],
+       [
+        "paper",
+        "M72 30H106V64H72Z"
+       ],
+       [
+        "thin",
+        "M76 38L82 34M84 34L90 40M92 36L100 42M80 52L98 56"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        74,
+        "batter: rises"
+       ],
+       [
+        89,
+        74,
+        "mango: fuzz"
+       ]
+      ],
+      "caption": "On the left a pot of batter with bubbles. On the right a pot with fuzzy threads on top, showing mould."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Which bag goes mouldy first? And a bottle that blows up a balloon",
+     "need": "Four slices of bread, four clear zip bags, tape, a marker, a teaspoon, water, a fridge and a warm shelf. For the bottle: a small clean plastic bottle, a balloon, dry yeast (from the kitchen), sugar, warm water, a bowl. A grown-up helps.",
+     "steps": [
+      {
+       "t": "Label the bags: 1 dry warm, 2 damp warm, 3 dry cold, 4 damp cold. Put one slice in each. In bags 2 and 4, sprinkle one teaspoon of water over the slice. Squeeze out most of the air, seal each bag, and tape the seal shut. Never open these bags."
+      },
+      {
+       "t": "Put bags 1 and 2 on a warm shelf, and bags 3 and 4 in the fridge. This test changes two things (wet or dry, warm or cold) but never both for the same pair, so each pair differs in one thing only."
+      },
+      {
+       "t": "Look at the bags every day through the plastic, and write the day when you first see a fuzzy spot or a change of colour. Watch for 10 days. At the end a grown-up puts the sealed bags in the bin. Wash your hands after touching them."
+      },
+      {
+       "t": "Bottle: a grown-up puts a teaspoon of yeast, two teaspoons of sugar and a cup of warm (not hot) water in the bottle. Stretch a balloon over its mouth. Make a second bottle with yeast and water but no sugar. Wait. Look every ten minutes."
+      },
+      {
+       "t": "The yeast eats the sugar and makes a gas. The balloon on the sugar bottle swells up, and the one on the no-sugar bottle does not. A grown-up pours away the contents. Do not taste anything."
+      }
+     ],
+     "record": [
+      {
+       "k": "day1",
+       "label": "Day when bag 1 (dry, warm) first showed fuzz",
+       "unit": "day"
+      },
+      {
+       "k": "day2",
+       "label": "Day when bag 2 (damp, warm) first showed fuzz",
+       "unit": "day"
+      },
+      {
+       "k": "day3",
+       "label": "Day when bag 3 (dry, cold) first showed fuzz",
+       "unit": "day"
+      },
+      {
+       "k": "day4",
+       "label": "Day when bag 4 (damp, cold) first showed fuzz",
+       "unit": "day"
+      },
+      {
+       "k": "balloon",
+       "label": "Minutes until the sugar bottle's balloon began to stand up",
+       "unit": "minutes"
+      }
+     ],
+     "safety": "Never open the mould bags: breathing mould spores can bother people with asthma or allergies, and anyone who is sensitive should not handle them. A grown-up bins them sealed. Never taste the bottle or anything that grew. Keep both away from food."
+    },
+    {
+     "type": "predict",
+     "q": "Which bag will grow fuzz first?",
+     "options": [
+      "Dry and cold",
+      "Damp and warm",
+      "Dry and warm"
+     ],
+     "answer": 1,
+     "why": "Moulds are fungi, and like all living beings they need water and a comfortable warmth. Damp and warm gives them both, so they grow fastest there. Cold slows them, though it does not stop them, and dry bread makes it hard for them to start. If you said dry and warm, the dryness is likely to hold them back for longer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature of food in degrees Celsius",
+      "min": 0,
+      "max": 100,
+      "start": 30,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         4
+        ],
+        "say": "Fridge cold. Most food-spoiling microbes grow slowly here, and a few kinds still grow a little."
+       },
+       {
+        "at": [
+         5,
+         24
+        ],
+        "say": "Cool to room temperature. Growth speeds up as it gets warmer."
+       },
+       {
+        "at": [
+         25,
+         45
+        ],
+        "say": "Warm. Most microbes that spoil food and most helpful ones, yeast and curd bacteria, grow fastest in this range."
+       },
+       {
+        "at": [
+         46,
+         59
+        ],
+        "say": "Hot. Growth slows, and yeast dies at about 55 to 60 degrees. Some heat-loving microbes still grow."
+       },
+       {
+        "at": [
+         60,
+         100
+        ],
+        "say": "Cooking heat. Most microbes are killed by being kept this hot. But a few bacteria can make tough seeds called spores that survive boiling."
+       }
+      ]
+     },
+     "do": "Slide from 0 up to 100 and read the words at each range. Then find where the fridge, your warm shelf and a cooking pot would be.",
+     "see": "Food safety rules say to keep food either cold, below about 5 degrees, or hot, above about 60, and not to leave it sitting in the warm middle. That middle is where microbes grow fastest, whether we want them to or not."
+    },
+    {
+     "type": "know",
+     "title": "Making, spoiling and keeping",
+     "text": "Fermentation and rot are both microbes eating. In fermentation we choose them: curd bacteria, yeast in dough, the mixed microbes in batter. We give them food and warmth, and what they make as waste is useful to us: lactic acid, alcohol, gas. Their waste also keeps out many other microbes, which is why fermented foods keep.\n\nIn rot, the microbes come uninvited and they make waste that we call a bad smell, and sometimes a poison. Some moulds, such as Aspergillus flavus on groundnuts and grain, make aflatoxins, which can make people seriously ill, so never eat food that has mould on it, even if you cut the spot off.\n\nTo keep food, people stop the microbes: drying in the sun (vathal in Tamil Nadu, papad, dried fish), salt (as in the mango pickle avakaya of Andhra, lime pickles of Kerala and Tamil Nadu), sugar, oil, smoke, acid, and cold. All of them make it hard for microbes to get water or to grow. Yeast turns sugar into alcohol and carbon dioxide gas, which is the gas that blew up your balloon and makes dough and batter rise.",
+     "unit": "sci.food.food-safety"
+    },
+    {
+     "type": "math",
+     "title": "Reading a fair test",
+     "text": "A fair test changes one thing and keeps the rest the same. Here are some made-up numbers to show how to read a test like your bag test.",
+     "worked": [
+      {
+       "t": "Made-up days until fuzz: dry warm 8, damp warm 3, dry cold 14, damp cold 9. Effect of damp, when warm:",
+       "eq": "8 − 3 = 5 days sooner"
+      },
+      {
+       "t": "Effect of damp, when cold:",
+       "eq": "14 − 9 = 5 days sooner"
+      },
+      {
+       "t": "Effect of cold, when dry:",
+       "eq": "14 − 8 = 6 days later"
+      },
+      {
+       "t": "Effect of cold, when damp:",
+       "eq": "9 − 3 = 6 days later"
+      },
+      {
+       "t": "Both effects are about the same wherever you look. So wet and cold seem to push on mould separately. A one-time test cannot say this for sure. You would repeat it, and take the average of your results:",
+       "eq": "(3 + 4 + 3) ÷ 3 = 3.3 days"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In your own test, subtract to find how much sooner damp made fuzz appear when it was warm.",
+       "a": "Day of bag 1 minus day of bag 2.",
+       "hint": "Use your own numbers."
+      },
+      {
+       "q": "A friend's three tries for the damp warm bag came to 3, 4 and 5 days. What is the average?",
+       "a": "(3 + 4 + 5) ÷ 3 = 4 days.",
+       "hint": "Add them and divide by 3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Louis Pasteur, Eduard Buchner and Kamala Sohonie",
+     "when": "1860s, 1897 and 1930s to 1960s",
+     "where": "Paris, Berlin and Mumbai",
+     "text": "In the 1850s and 1860s, Louis Pasteur showed that fermenting and rotting need living microbes, and that they do not appear from nothing. He boiled broth in flasks with long swan necks that let air in but caught the dust, and the broth stayed clear for as long as the neck stayed unbroken. In 1897 the German chemist Eduard Buchner found that juice pressed from yeast, with no living cells, could still ferment sugar. It showed that the work is done by enzymes, which are the cell's chemical workers. Kamala Sohonie, born in 1911, was the first Indian woman to earn a PhD in a science subject, at Cambridge in 1939. She had first been turned away from the Indian Institute of Science in Bangalore because she was a woman. Later in Mumbai, she studied the nutrition of neera, the sweet sap of the palm flower, which makes toddy once yeasts have fermented it. She found that neera has vitamins and iron, and worked to bring it to people who needed better food.",
+     "credit": "Charles Cagniard de la Tour and Theodor Schwann had already shown, in 1837, that yeast is a living being that buds, and were laughed at by famous chemists. Palm-sap tappers in Kerala, Tamil Nadu and Andhra had always known neera turns to toddy within hours."
+    },
+    {
+     "type": "history",
+     "title": "Does rot make life, or do living things make rot?",
+     "when": "1668 to 1862",
+     "text": "For thousands of years many people believed that rotting meat made flies, and mud made frogs, from nothing. In 1668 Francesco Redi in Italy covered jars of meat with cloth, and flies did not appear. People then said that tiny beings were different, and could still arise from rot. Lazzaro Spallanzani boiled broth in sealed flasks in the 1760s, and no life appeared, but others said he had spoiled the 'life force' in the air. Pasteur's swan-neck flasks ended the argument in the 1860s. How life first started on Earth is a different question, and still open. We come back to it in session 11."
+    },
+    {
+     "type": "open",
+     "q": "Where do the microbes in a naturally fermented batter or starter come from?",
+     "views": [
+      {
+       "who": "Cooks and microbiologists",
+       "view": "From the grain and the dal themselves, which carry microbes on their skins, from the hands, the grinding stone or mixer, the vessel and the air of the kitchen."
+      },
+      {
+       "who": "Researchers who studied sourdough, 2021",
+       "view": "A large study of sourdough starters found that microbes came from many places at once: the flour, the baker's hands, the air and the water, and that where in the world a starter was made did not predict which microbes it held."
+      },
+      {
+       "who": "Everyone who makes idli",
+       "view": "The batter works best in a warm kitchen, and a cold winter night is slow. Why one batter is better than another is not fully understood."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a table of your four bags with the day each grew fuzz, and a chart of the days. Write which two things you changed and what you learned. Add the balloon result.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "edges",
+   "n": 11,
+   "title": "The edges of life, and how it all began",
+   "question": "How hot, cold or salty can a living being live, and where did the very first ones come from?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In Tamil Nadu, the salt pans near Thoothukudi and Marakkanam shine in the sun, and in some seasons their water turns pink or red. In Maharashtra, Lonar Lake, which fills a crater, has water that is salty and soapy, and in 2020 it turned pink for a while. Few fish or plants can live in waters like these. Yet they are full of life. Which beings live there, and what is the hottest, coldest, saltiest place a living being has been found?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 8V72"
+       ],
+       [
+        "fill",
+        "M14 60H26V64H14Z"
+       ],
+       [
+        "fill",
+        "M14 44H26V48H14Z"
+       ],
+       [
+        "fill",
+        "M14 28H26V32H14Z"
+       ],
+       [
+        "fill",
+        "M14 12H26V16H14Z"
+       ],
+       [
+        "red",
+        "M60 64L60 14M58.8 16.3L60 14L61.2 16.3"
+       ]
+      ],
+      "text": [
+       [
+        46,
+        62,
+        "ice"
+       ],
+       [
+        50,
+        46,
+        "body"
+       ],
+       [
+        50,
+        30,
+        "hot spring"
+       ],
+       [
+        56,
+        14,
+        "deep vent"
+       ],
+       [
+        96,
+        40,
+        "life lives all along"
+       ]
+      ],
+      "caption": "A vertical line with marks for ice, body warmth, a hot spring and a deep-sea vent, from cold at the bottom to hot at the top. An arrow along it shows that life is found all along."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Salty water and the freezer",
+     "need": "Three small cups, a teaspoon, salt, water, a freezer, a marker.",
+     "steps": [
+      {
+       "t": "Put half a cup of cold water in each of three cups. Label them 1, 2, 3."
+      },
+      {
+       "t": "Cup 1: plain water. Cup 2: stir in 2 level teaspoons of salt until they dissolve. Cup 3: stir in 6 level teaspoons of salt, and keep stirring: nearly all of it will dissolve."
+      },
+      {
+       "t": "Put all three cups in the freezer on the same shelf at the same time. This keeps the test fair: only the salt differs."
+      },
+      {
+       "t": "Look after one hour, three hours and the next morning. Which are solid, slushy or liquid? Write down what you see each time."
+      },
+      {
+       "t": "Take them out, and tip them into the sink."
+      }
+     ],
+     "record": [
+      {
+       "k": "cup1",
+       "label": "Cup 1, plain water, in the morning (solid, slush, liquid)",
+       "unit": ""
+      },
+      {
+       "k": "cup2",
+       "label": "Cup 2, 2 spoons of salt",
+       "unit": ""
+      },
+      {
+       "k": "cup3",
+       "label": "Cup 3, 6 spoons of salt",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not taste the frozen cups. Leave nothing glass in the freezer."
+    },
+    {
+     "type": "predict",
+     "q": "What is the hottest temperature at which scientists have found a living being growing? (Water boils at 100 °C at sea level.)",
+     "options": [
+      "About 50 °C, hotter than a hot summer day",
+      "About 80 °C, hot enough to hurt your hand",
+      "Above 100 °C, hotter than boiling water"
+     ],
+     "answer": 2,
+     "why": "In the deep sea, the water pressure is so high that water stays liquid far above 100 °C near hot vents. In 2008, a team led by Ken Takai reported an archaean called Methanopyrus kandleri, strain 116, growing at 122 °C. Records like this may well be broken. If you said 80, you were thinking of the hot springs on land, where beings such as Thermus live happily at about 70 °C."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature of the water in °C",
+      "min": 0,
+      "max": 125,
+      "start": 37,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Cold. Many microbes live in ice, snow and sea ice. Some are reported to keep growing slowly below freezing, in very salty water that stays liquid."
+       },
+       {
+        "at": [
+         11,
+         35
+        ],
+        "say": "Mild. This range is where most of the life we know best lives, including soil bacteria and pond protists."
+       },
+       {
+        "at": [
+         36,
+         45
+        ],
+        "say": "Body warmth. This is where bacteria that live in us, like E. coli, grow best."
+       },
+       {
+        "at": [
+         46,
+         80
+        ],
+        "say": "Hot springs. Thermus aquaticus was found in a hot spring in Yellowstone, USA, and grows at about 70 °C. Hot springs in India, such as Manikaran in Himachal Pradesh, hold heat-loving microbes too."
+       },
+       {
+        "at": [
+         81,
+         121
+        ],
+        "say": "Very hot. Almost all the beings known to grow this hot are archaea, in volcanic pools and near deep-sea vents."
+       },
+       {
+        "at": [
+         122,
+         125
+        ],
+        "say": "122 °C is the highest temperature at which anything has been reported to grow, in 2008. Above that, nothing is known to live."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 125 and read what is known at each range.",
+     "see": "Life is found all along the scale. Where we once drew a line, we have found someone living past it. Scientists call these beings extremophiles, 'lovers of extremes', but for them it is just home. It is their ordinary place in the world."
+    },
+    {
+     "type": "know",
+     "title": "Lovers of heat, cold, salt, acid and pressure",
+     "text": "Thermophiles love heat. Psychrophiles love cold. Halophiles love salt: the pink colour of salt pans and of Lonar Lake in 2020 is usually put down to salt-loving archaea and algae, which make red or pink colour in their cells. Acidophiles live in water as sour as vinegar or sourer. Some beings live deep underground in rock, or deep in the sea under a great weight of water. Many of them are archaea, but there are bacteria and fungi too.\n\nThey matter to us. Thermus aquaticus was collected from a hot spring in Yellowstone by Thomas Brock and Hudson Freeze in the 1960s. A tough copy-making enzyme taken from these bacteria, called Taq, does not break at high heat, which made it possible to copy DNA quickly in a machine. That method, PCR, is used for tests of illness, in crime investigations and in nearly every genetics lab. A bacterium living in a hot spring made it possible.\n\nHere is what we know so far: the range of places where life can live is much bigger than we thought, and this makes many scientists think life may be possible in places elsewhere in the Universe, too.",
+     "unit": "sci.what-is-life.edge-of-life"
+    },
+    {
+     "type": "people",
+     "who": "Alice Chien and Thomas Brock",
+     "when": "1960s and 1976",
+     "where": "Yellowstone National Park and the United States",
+     "text": "Thomas Brock, a microbiologist, went to Yellowstone's hot springs in the 1960s with the question: is there a top temperature for life? He and Hudson Freeze found Thermus aquaticus growing at about 70 °C. In 1976, a graduate student, Alice Chien, with colleagues, showed that this bacterium holds an enzyme that copies DNA and still works at high heat. About ten years later, Kary Mullis used that kind of enzyme in the copying method PCR, and won the Nobel Prize in 1993.",
+     "credit": "Her name is seldom mentioned when the story of PCR is told. Scientists in India too study heat-loving microbes from hot springs such as Manikaran and Unkeshwar in Maharashtra."
+    },
+    {
+     "type": "history",
+     "title": "Ideas about how life began",
+     "when": "1920s to now",
+     "text": "In 1924 the Russian scientist Alexander Oparin, and in 1929 the British scientist J. B. S. Haldane, each wrote that life may have begun in warm, watery places on the young Earth, from simple chemicals joined by lightning and sunlight. Haldane later moved to India, in 1957, and worked in Kolkata and then in Bhubaneswar until he died in 1964. In 1952 Stanley Miller, working with Harold Urey, sent sparks through a mix of gases and found that some of the building blocks of life, amino acids, were made. Since then, scientists have found that many of life's building blocks can form in many ways, including in rocks that have fallen from space. Nobody has yet made a living cell from non-living things, and how the first one came to be is not known."
+    },
+    {
+     "type": "open",
+     "q": "How did life begin?",
+     "views": [
+      {
+       "who": "The 'RNA world' scientists, such as Walter Gilbert, Leslie Orgel and, in later years, Jack Szostak",
+       "view": "The first living things may have used RNA both to store information and to do chemical work. Thomas Cech and Sidney Altman found in the 1980s that RNA can act as a chemical worker, which gave this idea a push."
+      },
+      {
+       "who": "Scientists who think life began at deep-sea vents, such as Michael Russell, William Martin and Nick Lane",
+       "view": "Warm, mineral-rich water pouring through tiny holes in rock could have supplied energy and a place for early chemistry, before genes."
+      },
+      {
+       "who": "The 'metabolism first' scientists",
+       "view": "Cycles of chemical reactions that feed themselves might have come before any copying molecule."
+      },
+      {
+       "who": "Svante Arrhenius, Fred Hoyle and Chandra Wickramasinghe",
+       "view": "Life, or its ingredients, may have come to Earth from space. Most scientists think there is not enough evidence, but scientists do study meteorites and samples brought back from asteroids for the building blocks of life. The idea also would not explain where life began in the first place."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Are viruses alive?",
+     "views": [
+      {
+       "who": "André Lwoff and many others, last century",
+       "view": "Viruses are not alive on their own. They have no cell, no metabolism and cannot make more of themselves without a cell, and are better thought of as packets of instructions."
+      },
+      {
+       "who": "Patrick Forterre and others",
+       "view": "The living thing is the virus-infected cell, a 'virocell', making viruses, and the virus particle is like a seed or spore: a resting form of a living being."
+      },
+      {
+       "who": "Scientists who study giant viruses",
+       "view": "Giant viruses, such as Mimivirus, found in 2003 by Didier Raoult, Bernard La Scola and their colleagues, are as big as some bacteria and carry hundreds of genes, and make the line harder to draw."
+      },
+      {
+       "who": "Scientists studying the origin of viruses",
+       "view": "Some think viruses are escaped pieces of cells, others that they come from very ancient cells that lost parts, and others that they may have been there from the start. It is unsettled. In this journey we call them 'they', as living beings are, because they do the work of life through cells, whatever the final answer."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a trading card for one extremophile: draw it, write where they live, how hot or cold or salty it is there, and one thing they have given us. Then write one thing you think about how life began, as a question you would like to ask a scientist.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "guide",
+   "n": 12,
+   "title": "My microbe field guide",
+   "question": "Which microbes work in my own home, and can I make a field guide that shows how I can tell?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Microbes cannot be seen with your eyes. But you can see what they do. Bubbles in batter, a sour smell, fuzz on bread, a green coat on a damp wall, a swollen balloon, the earthy smell when the first rain hits dry ground: all of these are clues. A naturalist who tracks a tiger by pawprints is working in the same way. Today you walk through your own home and read the signs. Then you make a guide that someone else could use.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 60V30L60 10L106 30V60Z"
+       ],
+       [
+        "thin",
+        "M50 60V42H70V60"
+       ],
+       [
+        "fill",
+        "M28 44A2 2 0 1 0 32 44A2 2 0 1 0 28 44ZM88 40A2 2 0 1 0 92 40A2 2 0 1 0 88 40ZM34 52A2 2 0 1 0 38 52A2 2 0 1 0 34 52ZM82 52A2 2 0 1 0 86 52A2 2 0 1 0 82 52Z"
+       ],
+       [
+        "red",
+        "M30 36L30 28M28.8 30.3L30 28L31.2 30.3"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "your home"
+       ],
+       [
+        30,
+        22,
+        "clue"
+       ],
+       [
+        90,
+        32,
+        "clue"
+       ]
+      ],
+      "caption": "The outline of a house with small dots in several rooms, each one marking a clue that microbes are at work."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A walk through the home",
+     "need": "Paper and pencil, a grown-up, your water-drop lens from session 1 and the sealed bread bags from session 10 if you still have them.",
+     "steps": [
+      {
+       "t": "With a grown-up, walk through your home slowly. In each room, look for the work of microbes. Places to look: the kitchen (batter, curd, pickle, bread, the compost or vegetable peels), the fridge, the bathroom corners, a damp wall or window frame, plant pots and soil, the sink and drain, the dustbin, the water filter."
+      },
+      {
+       "t": "For every clue, write: where it was, what you saw or smelled, which kind of being you think is at work (bacteria, archaea, fungi, protists, viruses) and why, and whether the work is helpful, harmful, or both. Write 'probably' where you are guessing. Do not touch mould, drains or the bin, and do not smell anything that looks mouldy."
+      },
+      {
+       "t": "Look at your sealed bread bags, if you still have them, through the plastic. Use your drop lens on something safe, such as a leaf, a pinch of soil in water, or a grain of rice."
+      },
+      {
+       "t": "Choose at least eight clues for your guide."
+      },
+      {
+       "t": "Wash your hands when you are done."
+      }
+     ],
+     "record": [
+      {
+       "k": "clueCount",
+       "label": "Number of different clues you found",
+       "unit": "clues"
+      },
+      {
+       "k": "bestClue",
+       "label": "Your best clue (what and where)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not touch mould, drains, the bin, the toilet or anything that smells bad, and do not try to grow anything from them or from your body. Stay with a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "Studies that swab home surfaces and count the microbes often find the most on:",
+     "options": [
+      "The toilet seat",
+      "Damp kitchen things such as sponges and cloths",
+      "Nowhere has any"
+     ],
+     "answer": 1,
+     "why": "A damp sponge is warm, wet and full of food scraps, which is just what microbes like. Often they carry more than a toilet seat, which is dry and cleaned more often. A big number of microbes does not mean danger, as most of them are harmless. What matters is which ones they are, and whether they can get from the sponge to our food or our mouths. That is why we wash sponges and cloths often and keep them dry between uses."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "●",
+      "total": 12,
+      "pick": "Tap one dot for each different clue you found in your home walk. Stop when you have counted them all."
+     },
+     "do": "Tap a dot for each clue. Then sort them by kind in your head: which clues are bubbles, which are smells, which are colours, which are fuzz?",
+     "see": "A guide works because the clues repeat. Most kinds of clue in a house fall into four or five groups. Once you can name the group, you can tell a helper from a trouble-maker faster."
+    },
+    {
+     "type": "know",
+     "title": "Reading the signs",
+     "text": "Bubbles and a sour smell in batter or dough: yeast and bacteria making gas and acid. Fuzzy, coloured patches on food: fungi, which are moulds. A slimy film on damp surfaces: bacteria, often in a shared coat. Green on damp walls: algae. A rotten egg or sour smell in a drain: bacteria that live without air. A swollen sealed packet or a tin: microbes made gas inside. The sweet earthy smell of the first rain on dry soil: it comes from a chemical called geosmin, made by soil bacteria called Streptomyces, and the smell has a name, petrichor. The name was made up in 1964 by two Australian scientists, Isabel Joy Bear and Richard Thomas. In Kannauj in Uttar Pradesh, perfume makers capture the smell of first rain by distilling baked clay, in mitti attar.\n\nHere is what we know so far: you can tell the group by the clue, but only a lab can tell the exact kind. A field guide says 'probably' for a reason. The real naturalists of the microbe world read genes, and those readings have shown that most microbes have still not been named.",
+     "unit": "sci.microorganisms.microbes-everywhere"
+    },
+    {
+     "type": "people",
+     "who": "Alice Evans",
+     "when": "1881 to 1975; her key paper, 1918",
+     "where": "United States",
+     "text": "Alice Evans, a dairy bacteriologist working for the US government, found that bacteria in raw cow's milk, which cause disease in cows, were closely related to bacteria that caused a long, painful fever in people. Doctors and dairy farmers did not want to believe a woman scientist with no university doctorate, and pasteurising milk was slow to spread. She was proved right, and in 1928 was elected the first woman president of the Society of American Bacteriologists. In your home, a grown-up boils milk for just this reason.",
+     "credit": "The many dairy workers and farmers, among them many women who milk the animals, who had long noticed that some milk made people sick, and whose observations were not recorded."
+    },
+    {
+     "type": "history",
+     "title": "Libraries of living microbes",
+     "when": "1880s to now",
+     "text": "Since Robert Koch's time, scientists have kept and shared collections of living microbes, so that others can study the same ones. In India, the Microbial Type Culture Collection at the CSIR Institute of Microbial Technology in Chandigarh keeps thousands of kinds of bacteria, archaea, yeasts and moulds, which scientists can ask for, and there is a national collection in Pune too. A field guide is like such a collection, drawn on paper: it helps one person pass on to another what they have learned."
+    },
+    {
+     "type": "open",
+     "q": "Who lives in our homes, and which ones should we want to keep?",
+     "views": [
+      {
+       "who": "Rob Dunn and colleagues at North Carolina State University",
+       "view": "They collected dust and swabs from many homes in many countries and found thousands of kinds of microbes and many that nobody had named. Most are harmless, and some may be useful. They suggest we need to understand the living things in our homes more, and not to fear them."
+      },
+      {
+       "who": "Many doctors and public-health workers",
+       "view": "Where food is prepared, where we use the toilet and where someone is ill, cleaning and washing hands matter. These are the places where germs can pass from one person to another."
+      },
+      {
+       "who": "Many families",
+       "view": "A home with an open window, a plant pot, a curd pot and a fermenting batter has a very different crowd of microbes from a sealed one. Which is better for health is a question science has only begun to ask."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make your Microbe Field Guide: at least eight pages, one clue per page. For each, draw the clue, write where you found it, which kind of microbe you think is at work (and 'probably'), whether it helps or harms, and one thing you want to find out. Add a cover and a page 'About me and my neighbours': the beings that live in you and on you. Show it to someone at home and see if they can use it.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Microbe Field Guide",
+  "closing": "By the end the child has a book of their own: drawings of what a water drop shows, a family chart of the five kinds of tiny beings, a curd and a rice-and-dal experiment with numbers, a body map of the neighbours that live in and on them, a handwashing poster, a village game, their own vaccine timeline, a set of mould bags and a salty freezer test, a trading card for a lover of extremes, and a field guide of at least eight clues to the microbes working in their home, which they can show to anyone."
+ }
+}

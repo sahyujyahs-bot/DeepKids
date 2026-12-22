@@ -1,0 +1,2754 @@
+{
+ "id": "civilizations",
+ "name": "History of Civilizations",
+ "for": [
+  "History of Civilizations"
+ ],
+ "match": [
+  "history",
+  "civilization",
+  "civilisation",
+  "ancient",
+  "empire",
+  "kingdom",
+  "archaeology",
+  "indus",
+  "harappa",
+  "egypt",
+  "mesopotamia",
+  "maya"
+ ],
+ "about": "Twelve sittings that take a child who loves the ancient world through how we know the past at all, why people settled and built cities, the Indus (Harappan) cities and their unread script, the other river lands, the kingdoms of Africa, the Americas and every part of India, how trade carried numbers, cloth and ideas, and why cities end. Each sitting has something real to do with things from an ordinary home, keeps the open arguments open with the names of the people on each side, and ends in a museum of the child's own family history.",
+ "sessions": [
+  {
+   "id": "clues",
+   "n": 1,
+   "title": "How do we know what happened before anyone alive was born?",
+   "question": "Nobody alive saw the first cities. So how can anyone say what happened there?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of something that happened in your family before you were born: a wedding, a move to a new town, a flood. You were not there, yet you know something about it. How? Perhaps someone told you. Perhaps there is a photograph, a letter, or a steel trunk that came on the train. Told, written, and left behind: these are the only three ways anyone knows anything about the past, whether it is your family or a city 4,500 years old.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 14H36V58H6Z"
+       ],
+       [
+        "paper",
+        "M45 14H75V58H45Z"
+       ],
+       [
+        "paper",
+        "M84 14H114V58H84Z"
+       ],
+       [
+        "fill",
+        "M14 44Q21 26 28 44Q21 50 14 44Z"
+       ],
+       [
+        "thin",
+        "M52 26L68 26M52 32L68 32M52 38L64 38M52 44L68 44"
+       ],
+       [
+        "soft",
+        "M93 30a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+       ],
+       [
+        "thin",
+        "M92 50Q99 38 106 50"
+       ],
+       [
+        "thin",
+        "M107 27Q111 30 107 33M110 24Q116 30 110 36"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        66,
+        "things"
+       ],
+       [
+        60,
+        66,
+        "writing"
+       ],
+       [
+        99,
+        66,
+        "memory"
+       ],
+       [
+        60,
+        8,
+        "three kinds of clue"
+       ]
+      ],
+      "caption": "Three cards. The first shows a broken pot, for things left behind. The second shows lines of writing. The third shows a person speaking, for memory passed on by mouth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The shelf dig",
+     "need": "One shelf, drawer, school bag or handbag that belongs to someone in your family (ask them first), paper and a pencil.",
+     "steps": [
+      {
+       "t": "Ask the owner if you may look. Then pretend you have never met them. You are a stranger who found this shelf 2,000 years from now."
+      },
+      {
+       "t": "Take out ten things, one at a time, and list them. Do not skip the boring ones: a bus ticket, a hair clip, a bill, a dried flower."
+      },
+      {
+       "t": "Beside each thing write one true sentence that the thing proves ('this person could read Tamil') and one guess it only hints at ('this person liked sweets')."
+      },
+      {
+       "t": "Now cross out everything that would rot away in damp soil in a few hundred years: paper, cloth, food, wood, leather. Count what is left."
+      },
+      {
+       "t": "Show the owner your list of guesses. Ask them which are wrong, and what important thing about them is not on the shelf at all."
+      }
+     ],
+     "record": [
+      {
+       "k": "things",
+       "label": "Things you listed",
+       "unit": ""
+      },
+      {
+       "k": "kept",
+       "label": "Things that would last in damp soil",
+       "unit": ""
+      },
+      {
+       "k": "wrong",
+       "label": "Guesses the owner said were wrong",
+       "unit": ""
+      },
+      {
+       "k": "missing",
+       "label": "One important thing that was not on the shelf",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A cotton sari, a wooden ladle and a clay pot are buried together in damp soil for 4,000 years. Which is a digger most likely to find?",
+     "options": [
+      "The sari, because cloth is soft and bends",
+      "The ladle, because wood is strong",
+      "Pieces of the pot"
+     ],
+     "answer": 2,
+     "why": "Pieces of the pot. Baked clay does not rot, and nobody bothers to carry away a broken pot. Cotton and wood are food for fungi and bacteria, and in damp soil they are eaten within years or centuries. That is why so much of the past we can dig up is pots, stone, metal and bone, and so little is cloth, baskets, wooden toys or food. If you chose the ladle, you were right that wood is strong; it only lasts in very dry, frozen or waterlogged places."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "scoop",
+      "share": 0.3,
+      "sizes": [
+       5,
+       20,
+       50
+      ]
+     },
+     "do": "Pretend the bowl is a buried city of 100 houses. In 30 of them (the coloured dots) lived people who worked with beads. You cannot see that yet. Dig 5 houses, then 20, then 50, a few times each.",
+     "see": "A dig of 5 houses can tell you 'nobody here made beads' or 'nearly everybody did'. A bigger dig lands closer to the truth. Most of every ancient city is still under the ground: most of Mohenjo-daro, one of the best-known cities of the Indus, has never been dug. So every sentence about the past really means 'from what has been found so far'."
+    },
+    {
+     "type": "know",
+     "title": "Three kinds of clue, and what each one hides",
+     "text": "Things left behind. Pots, walls, tools, bones, seeds, rubbish. The people who study them are archaeologists. Things do not lie on purpose, but they are silent. A pot cannot tell you the potter's name or what she was thinking. You counted {kept} lasting things on your shelf out of {things}: the rest of that person's life would be invisible.\n\nWriting. Letters, laws, poems, bills, words cut into stone. Writing can give names, dates and reasons. But somebody chose what to write, and until quite recently very few people could write at all. About 3,300 years ago the Egyptian king Ramesses II fought the Hittite army at Kadesh (about 1274 BCE). He had the battle carved on temple walls as a great victory of his own. Hittite records tell it differently, and the two sides later signed a peace treaty; copies from both sides survive. In India, the praise of King Samudragupta on the Allahabad pillar was composed by Harishena, a poet who worked for him. A king's own poet is not a neutral witness.\n\nMemory passed on by mouth. Songs, family stories, epics, proverbs. In Mali, West Africa, families of singers called jeli (or griots) have kept the story of the ruler Sundiata for about 800 years. In India the Vedic hymns were carried by voice alone, with careful methods of checking, for many centuries before anyone wrote them down. Many Adivasi communities keep their history in songs. Spoken memory keeps what the writers left out, but it changes as each teller shapes it.\n\nA careful historian never trusts one kind of clue alone. She asks of every source: who made this, for whom, and why? What did they want me to believe? And whose voice is missing?",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "math",
+     "title": "How much of a life survives?",
+     "text": "You can turn your shelf dig into a fraction. It tells you how much a future digger would have to work with.",
+     "worked": [
+      {
+       "t": "Yazhini listed 10 things from her grandmother's shelf. Only 3 would last in the soil: a steel tumbler, a glass bangle and a coin.",
+       "eq": "3 out of 10"
+      },
+      {
+       "t": "So 7 out of 10 things would vanish.",
+       "eq": "10 − 3 = 7"
+      },
+      {
+       "t": "Out of every 100 such things, about 30 would last and 70 would vanish.",
+       "eq": "3 × 10 = 30"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {kept} lasting things out of {things}. How many would vanish?",
+       "a": "Take the lasting ones away from the total.",
+       "hint": "Total minus lasting."
+      },
+      {
+       "q": "Yazhini's grandmother's favourite songs, her cooking and her jokes are not things at all. Which of the three kinds of clue could keep them?",
+       "a": "Memory passed on by mouth, or writing if somebody writes them down. That somebody could be you.",
+       "hint": "Not the first kind."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Uma Chakravarti, Kumkum Roy and Romila Thapar",
+     "when": "Working from the 1960s to today",
+     "where": "Delhi, India",
+     "text": "For a long time history books about ancient India were mostly lists of kings and wars. These three historians, among others, asked different questions of the same old texts. Uma Chakravarti (born 1941) searched for the lives of women, servants, enslaved people and labourers, and wrote about them in a book called 'Everyday Lives, Everyday Histories'. Kumkum Roy studied how old texts set rules for women and for households, and who gained from those rules. Romila Thapar (born 1931) showed how to read every source by asking who wrote it and why. They also pointed readers to the Therigatha, verses composed by Buddhist nuns from about 2,500 years ago onwards: some of the oldest surviving poetry by women anywhere, in which a nun who had been a mother, a wife or a labourer speaks in her own voice.",
+     "credit": "The nuns of the Therigatha, many of whom came from poor families, were named in their own verses but left out of most history books until historians like these put them back."
+    },
+    {
+     "type": "open",
+     "q": "Can a story passed on by mouth count as history?",
+     "views": [
+      {
+       "who": "Robert Lowie, an anthropologist in the USA, writing in 1915",
+       "view": "No. He wrote that he could give oral traditions no historical value at all, because stories change with every teller."
+      },
+      {
+       "who": "Jan Vansina (1929–2017), a historian who worked with communities in Central Africa",
+       "view": "Yes, if tested. Oral tradition is a source like any other. Compare versions from different tellers, check them against things dug up and against writing, and ask who gains from each version."
+      },
+      {
+       "who": "Many Adivasi, Aboriginal and other indigenous communities",
+       "view": "Our histories are ours to keep and to tell. They carry meanings and duties, not only dates, and outsiders should ask before using them."
+      },
+      {
+       "who": "Historians who work with written records",
+       "view": "Writing is biased too. A stone inscription is a king's version; a song may be a farmer's. The fair thing is to test both in the same way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page one of your book. Draw your shelf dig: the things that would last and the things that would vanish. Underneath, write three questions a historian asks of every source: Who made this? Why? Whose voice is missing?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "layers",
+   "n": 2,
+   "title": "How old is it? Layers, long counts and a clock inside charcoal",
+   "question": "How can anyone tell that a pot is 4,000 years old and not 400?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a pile that grows by itself: the newspapers in the corner, the clothes on a chair, the notebooks on your shelf. The one at the bottom was put there first. Nobody wrote a date on the pile, and yet the pile is a calendar. An old town is the same. People build with mud brick, the house crumbles, they level the rubble and build on top. After a thousand years the town stands on a hill of its own past. In Tamil such a mound is called a medu or thidal; in Hindi a tila or theri.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M14 56H106V66H14Z"
+       ],
+       [
+        "paper",
+        "M14 44H106V56H14Z"
+       ],
+       [
+        "soft",
+        "M14 30H106V44H14Z"
+       ],
+       [
+        "paper",
+        "M14 20H106V30H14Z"
+       ],
+       [
+        "fill",
+        "M34 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       ],
+       [
+        "fill",
+        "M70 48H76V51H70Z"
+       ],
+       [
+        "fill",
+        "M50 38l4 -4l4 4Z"
+       ],
+       [
+        "fill",
+        "M86 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       ],
+       [
+        "cut",
+        "M8 22L8 64M6.6 61.4L8 64L9.4 61.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "top: newest"
+       ],
+       [
+        60,
+        74,
+        "bottom: oldest"
+       ]
+      ],
+      "caption": "A cut through a mound showing four layers of soil, one on another. Each layer holds a small find. The top layer is the newest and the bottom layer is the oldest."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Dig a jar, then stretch a timeline",
+     "need": "A clear jar or tall glass; four dry things of different colours (rice, masoor dal, rava, tea leaves, sand); four tiny finds (a button, a bead, a coin, a paper clip); a spoon; a long strip of paper or a ball of thread about 60 cm long; a ruler.",
+     "steps": [
+      {
+       "t": "Ask someone to build the jar while you look away: a layer of one grain, one find hidden in it, then the next layer and the next find, four layers in all. They secretly write down which find went in first."
+      },
+      {
+       "t": "Before you dig, look through the glass and draw the layers. Number them 1 (bottom) to 4 (top)."
+      },
+      {
+       "t": "Dig with the spoon, one layer at a time, into four separate bowls. Write each find beside the number of the layer it came from. A find with no layer number is only a pretty thing; a find with a layer number is evidence."
+      },
+      {
+       "t": "Say which find was put in first and which last. Check with the builder."
+      },
+      {
+       "t": "Now the timeline. On your strip mark a dot at the right end: 'today'. Let 1 centimetre stand for 100 years. Mark 20 cm back (2,000 years ago), 46 cm back (the great Indus cities) and 50 cm back (5,000 years ago). Keep the strip: you will add to it in every session."
+      },
+      {
+       "t": "Mark your own birth. How far from 'today' is it?"
+      }
+     ],
+     "record": [
+      {
+       "k": "order",
+       "label": "Did you get the order of the finds right? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "mylife",
+       "label": "Your own life on the strip, in millimetres (1 mm = 10 years)",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A digger finds a coin stamped 1950 lying BELOW a layer that holds a coin from 1800. What is the most likely explanation?",
+     "options": [
+      "The dates on the coins are wrong",
+      "Someone long ago dug a hole here, or an animal burrowed, and the layers got mixed",
+      "Lower layers are sometimes newer"
+     ],
+     "answer": 1,
+     "why": "Layers get disturbed. People dig wells, graves and rubbish pits; rats, ants and tree roots carry things down. A good digger looks for the outline of the pit in the soil. The rule 'lower is older' was first written down for rock layers by Nicolas Steno in 1669, and it holds only where nothing has cut through. If you doubted the coins, that is a fair thought too: one find alone should never settle a date."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Half-lives gone by",
+      "steps": [
+       0,
+       8,
+       0
+      ],
+      "start": 1024,
+      "factor": 0.5,
+      "step": "half-lives",
+      "unit": "carbon-14 atoms left"
+     },
+     "do": "A grain of rice was harvested with 1,024 atoms of a special carbon, carbon-14, inside. Slide one step at a time. Each step is about 5,730 years.",
+     "see": "Every step, half of what was left is gone: 1,024, then 512, then 256. The loss is steady, so by counting how much is left a laboratory can count the years backwards. After 8 or 9 steps (about 50,000 years) so little is left that the clock can no longer be read."
+    },
+    {
+     "type": "know",
+     "title": "The clock inside anything that once lived",
+     "text": "Layers give an order: older, newer. They do not give a number of years. For that, the most used tool is radiocarbon dating.\n\nHigh in the air, rays from space keep making a rare kind of carbon called carbon-14. Plants take carbon in from the air as they grow. Animals, including us, get carbon by eating plants or by eating those who ate plants. So everyone alive carries a small, steady share of carbon-14.\n\nWhen a plant or an animal dies, they stop taking carbon in. The carbon-14 already inside slowly changes into another kind of atom. Half is gone after about 5,730 years, half of the rest after another 5,730, and so on. A laboratory measures how much is left in a burnt seed, a piece of charcoal, a bone or a thread, and works out how long ago the living being died.\n\nHere is what the method cannot do. It works only on things that were once alive, so a stone tool or a clay pot is usually dated by the charcoal or seeds found in the same layer. The amount of carbon-14 in the air has not always been the same, so results are corrected against tree rings counted year by year. And every date comes with a 'give or take'. That is why this journey says 'about' so often. 'About 2600 BCE' is the honest way to say it.",
+     "unit": "sci.the-very-small.nucleus"
+    },
+    {
+     "type": "math",
+     "title": "Counting years across BCE and CE",
+     "text": "Most history books count years from one starting point. Years after it are CE (the Common Era; the same years are also called AD). Years before it are BCE (also called BC), and they count backwards: 500 BCE is earlier than 200 BCE. Other calendars count from other starting points, such as the Saka era used in India's national calendar, the Hijri calendar and the Tamil Thiruvalluvar year. Whichever you use, the gap between two events stays the same.",
+     "worked": [
+      {
+       "t": "How long ago was 580 BCE, if this year is 2026 CE? Add the years before the starting point to the years after it.",
+       "eq": "580 + 2026 = 2606"
+      },
+      {
+       "t": "There was no year 0 (1 BCE was followed by 1 CE), so take away 1. For 'about' dates that one year does not matter.",
+       "eq": "about 2,600 years ago"
+      },
+      {
+       "t": "How long did the great Indus cities last, from about 2600 BCE to about 1900 BCE? Both are BCE, so subtract.",
+       "eq": "2600 − 1900 = 700 years"
+      },
+      {
+       "t": "On your strip, 700 years is 7 cm. Your own life is less than 1 mm.",
+       "eq": "700 ÷ 100 = 7"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Brahmagupta wrote his rules for zero in 628 CE. About how many years ago was that?",
+       "a": "Subtract 628 from this year. In 2026 that is 1,398 years, so about 1,400 years ago.",
+       "hint": "Both dates are CE, so subtract."
+      },
+      {
+       "q": "Which came first: 1500 BCE or 300 BCE?",
+       "a": "1500 BCE. BCE years count backwards, so the bigger number is further back.",
+       "hint": "Think of your strip: which mark is further from 'today'?"
+      },
+      {
+       "q": "A burnt seed has only one quarter of the usual carbon-14 left. About how long ago did the plant die?",
+       "a": "A half, then a half of that: two half-lives. 2 × 5,730 = 11,460 years, so about 11,500 years.",
+       "hint": "How many halvings take you from a whole to a quarter?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sheela Kusumgar and D. P. Agrawal; Willard Libby, James Arnold and Ernest Anderson",
+     "when": "1940s to 1970s",
+     "where": "Mumbai and Ahmedabad, India; Chicago, USA",
+     "text": "Radiocarbon dating was worked out in Chicago in the late 1940s by Willard Libby with James Arnold and Ernest Anderson. They tested it on wood whose age was already known from written records in Egypt. Libby received the Nobel Prize in 1960. In India a radiocarbon laboratory was set up at the Tata Institute of Fundamental Research in Mumbai in the early 1960s. There Sheela Kusumgar and D. P. Agrawal dated samples from sites all over the subcontinent, and their book of 1974 gave Indian archaeology its first long list of measured dates in place of guesses.",
+     "credit": "Carbon-14 itself was discovered in 1940 by Martin Kamen and Sam Ruben, who are seldom named. The prize went to Libby alone."
+    },
+    {
+     "type": "history",
+     "title": "How the Indus cities got their age before the carbon clock existed",
+     "when": "1924",
+     "text": "In September 1924 photographs of strange square seals from Harappa and Mohenjo-daro were printed in a London news magazine. Nobody knew how old they were. Within weeks, scholars of ancient Iraq (among them A. H. Sayce, and C. J. Gadd and Sidney Smith) wrote in to say that seals just like these had turned up in Mesopotamia, in layers already dated by the lists of kings written there. So the Indus cities had to be at least as old: more than 4,000 years. Using a dated layer in one place to date a find in another is called cross-dating. Radiocarbon later confirmed it."
+    },
+    {
+     "type": "open",
+     "q": "How far back do the beginnings of the Indus civilisation go?",
+     "views": [
+      {
+       "who": "L. S. Rao and other excavators of the Archaeological Survey of India at Bhirrana, Haryana, and a team led by Anindya Sarkar at IIT Kharagpur (2016)",
+       "view": "Charcoal from the lowest layers at Bhirrana gave dates of 9,000 years ago or more, so village life there began very early and grew into the Indus cities."
+      },
+      {
+       "who": "Other archaeologists who have reviewed those dates",
+       "view": "A few very old charcoal pieces are not enough. Old wood can be burnt long after the tree died, and charcoal can move between layers. More dates on short-lived things like seeds are needed before the early figure is accepted."
+      },
+      {
+       "who": "Excavators of Mehrgarh in Balochistan (Catherine Jarrige, Jean-François Jarrige and colleagues)",
+       "view": "Farming villages at Mehrgarh go back to about 7000 BCE, and many crafts of the later cities can be traced from there. The roots are long and lie in more than one region."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your timeline strip into your book (fold it if you must). Write the scale beside it: 1 cm = 100 years. Draw your jar and number its layers. Then finish this sentence: 'A date in history should always say about, because…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "settle",
+   "n": 3,
+   "title": "Why did people settle down, and what did it do to their bodies?",
+   "question": "People moved about gathering and hunting for a very long time. Why did so many stop and become farmers?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your plate at the next meal. Rice, wheat, ragi, jowar, bajra and maize are all the seeds of grasses. Dal, rajma and chana are the seeds of plants of the bean family. Nearly everything is a seed that people chose, saved and sowed again, year after year, for thousands of years. Before that, for most of the time humans have existed, nobody farmed. People gathered plants, fished and hunted, and moved with the seasons.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 70V30M20 46Q12 40 12 32M20 46Q28 40 28 32M20 36Q14 30 15 24M20 36Q26 30 25 24"
+       ],
+       [
+        "fill",
+        "M20 30Q17 22 20 14Q23 22 20 30Z"
+       ],
+       [
+        "cut",
+        "M34 42L52 42M49.4 43.4L52 42L49.4 40.6"
+       ],
+       [
+        "soft",
+        "M56 44a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+       ],
+       [
+        "fill",
+        "M62.5 42a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+       ],
+       [
+        "fill",
+        "M68.5 48a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+       ],
+       [
+        "fill",
+        "M73.5 40a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+       ],
+       [
+        "fill",
+        "M69.5 43a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+       ],
+       [
+        "fill",
+        "M64.5 48a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+       ],
+       [
+        "cut",
+        "M88 42L100 42M97.4 43.4L100 42L97.4 40.6"
+       ],
+       [
+        "thin",
+        "M106 60V40M106 48Q102 44 102 40M106 48Q110 44 110 40"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        78,
+        "grass"
+       ],
+       [
+        70,
+        68,
+        "seeds kept"
+       ],
+       [
+        106,
+        70,
+        "sown again"
+       ]
+      ],
+      "caption": "A stalk of grass with a full ear of grain, an arrow to a bowl of saved seeds, and an arrow to a young plant: seed is saved and sown again."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Grind your own flour",
+     "need": "Two tablespoons of raw rice, ragi or wheat; a stone mortar and pestle, an ammikal or sil-batta, or a rolling pin and a wooden board with a clean cloth; a clock; a fine sieve or tea strainer.",
+     "steps": [
+      {
+       "t": "Kneel or squat on the floor as people did at a grinding stone. Note the time."
+      },
+      {
+       "t": "Grind the two spoons of grain. Keep going until it looks like flour. Stop if anything hurts."
+      },
+      {
+       "t": "Sieve it. Whatever stays in the sieve is not flour yet: grind that again."
+      },
+      {
+       "t": "Note the time when all of it has passed through the sieve. Which parts of your body are tired? Point to them: toes, knees, back, arms, wrists."
+      },
+      {
+       "t": "Ask the person who cooks how many spoons of flour your family uses in a day for dosa, roti or puttu."
+      }
+     ],
+     "record": [
+      {
+       "k": "mins",
+       "label": "Minutes to grind two tablespoons",
+       "unit": "min"
+      },
+      {
+       "k": "tired",
+       "label": "The part of your body that tired first",
+       "unit": ""
+      },
+      {
+       "k": "spoons",
+       "label": "Spoons of flour your family uses in a day",
+       "unit": "spoons"
+      }
+     ],
+     "safety": "Keep fingers clear of the pestle. A heavy grinding stone is lifted by a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "In many parts of the world, when people changed from gathering and hunting to farming, what happened to how tall adults grew?",
+     "options": [
+      "They grew taller, because farms gave more food",
+      "They grew shorter",
+      "Nothing changed"
+     ],
+     "answer": 1,
+     "why": "In many places (not all) the skeletons of early farmers are shorter than those of the foragers before them, and their teeth have more holes. Farming gave more food from each field, but often fewer kinds of food, and a bad harvest meant hunger. If you said taller, your reasoning was sensible: more food should mean bigger bodies. The surprise is that more food for the whole village did not mean better food for each person."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Harvests",
+      "steps": [
+       0,
+       4,
+       0
+      ],
+      "start": 1,
+      "factor": 20,
+      "step": "harvests",
+      "unit": "grains"
+     },
+     "do": "Suppose one grain, sown and looked after, gives back 20 grains. Suppose you eat none and sow them all. Slide through four harvests.",
+     "see": "1, 20, 400, 8,000, 160,000. This is the power that pulled people towards farming: grain can be multiplied and, unlike fruit or fish, dry grain can be stored for years. Stored grain can feed people who do not farm: potters, builders, priests, soldiers, rulers. It can also be counted, taxed and taken. The real number is never a neat 20; it changes with the plant, the soil and the rain."
+    },
+    {
+     "type": "know",
+     "title": "Farming began in many places, not one",
+     "text": "Nobody invented farming once and taught the world. People in different places, who had never met, each worked it out with the plants and animals around them.\n\nIn Southwest Asia (today's Iraq, Syria, Türkiye, Iran and their neighbours) people were growing wheat and barley, and keeping goats and sheep, by about 11,000 to 10,000 years ago. In China, people grew rice along the Yangtze river and millets along the Yellow River by about 9,000 years ago. In Mexico, people slowly changed a wild grass called teosinte into maize, starting about 9,000 years ago. In the Andes mountains people grew potatoes; in Africa, sorghum, pearl millet and African rice; in New Guinea, taro and bananas.\n\nIn South Asia, the village of Mehrgarh in Balochistan (now in Pakistan) was growing barley and wheat by about 7000 BCE. The humped zebu cattle of India were tamed in this region. Mehrgarh also holds some of the oldest cotton thread ever found, and teeth that were drilled by a skilled hand between 7,500 and 9,000 years ago: the earliest known dentistry. In South India, by about 4,500 to 5,000 years ago, people were growing millets, horse gram and green gram and herding cattle; their great heaps of burnt cattle dung, called ashmounds, still stand in Karnataka and Andhra Pradesh.\n\nRivers mattered because a river in flood spreads fresh, fine mud over the fields, brings water to dry land, and carries boats. The first big cities grew beside the Tigris and Euphrates, the Nile, the Indus and the Yellow River. But many farmers never lived by a great river, and many people never took up farming at all.",
+     "unit": "sci.food.where-food-comes-from"
+    },
+    {
+     "type": "know",
+     "title": "What the bones remember",
+     "text": "Your bones and teeth keep a record of your life. Bone is living tissue. Where a muscle pulls hard and often, the bone grows thicker. Where a joint is pressed again and again, the bone surface changes shape.\n\nAt Abu Hureyra in Syria, one of the earliest farming villages, the scientist Theya Molleson studied the skeletons. Many had toe bones bent from being curled under for hours, knees worn by kneeling, thick upper arm bones, and damage in the lower back. These are the marks of kneeling at a grinding stone and pushing forward and back, day after day. She found them most often in women's skeletons. You ground for {mins} minutes and your {tired} got tired first; these people ground for hours every day.\n\nTeeth tell more. Soft, starchy food sticks to teeth and feeds the bacteria who make holes in them, so farmers' teeth have more cavities than foragers' teeth. Grit from the grinding stone wore teeth flat.\n\nThis is one way we learn about people who never appear in writing. No scribe wrote down who ground the grain. The grinders wrote it themselves, in their bones.",
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "math",
+     "title": "The daily grind, worked out",
+     "text": "Use your own numbers to find out what hand-grinding cost in time.",
+     "worked": [
+      {
+       "t": "Nila took 6 minutes to grind 2 tablespoons.",
+       "eq": "6 ÷ 2 = 3 minutes for each spoon"
+      },
+      {
+       "t": "Her family uses about 40 spoons of flour a day.",
+       "eq": "40 × 3 = 120 minutes"
+      },
+      {
+       "t": "That is 2 hours of grinding every day, before any cooking begins.",
+       "eq": "120 ÷ 60 = 2 hours"
+      },
+      {
+       "t": "In a year: 2 hours a day for 365 days.",
+       "eq": "2 × 365 = 730 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You took {mins} minutes for 2 spoons, and your family uses {spoons} spoons a day. How many minutes of grinding is that?",
+       "a": "Halve your minutes to get the time for one spoon, then multiply by the number of spoons.",
+       "hint": "First find the minutes for one spoon."
+      },
+      {
+       "q": "A skilled grinder with a good stone is much faster than you were. Does that change who did the work?",
+       "a": "No. It changes how long the work took, not whose body carried it. Speed is skill, and skill is knowledge too.",
+       "hint": "Think about what the bones showed."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Catherine Jarrige and Jean-François Jarrige; Theya Molleson; Rahibai Popere",
+     "when": "1974 onwards; 1980s and 1990s; today",
+     "where": "Mehrgarh, Balochistan; London; Ahmednagar district, Maharashtra",
+     "text": "Catherine Jarrige and Jean-François Jarrige led the French team that dug at Mehrgarh from 1974, working with Pakistan's Department of Archaeology. Their work showed that farming in South Asia has deep local roots. Theya Molleson of the Natural History Museum in London read the work of grinding in the bones of Abu Hureyra and published it in 1994. And the oldest farming job of all, choosing and saving seed, is still done: Rahibai Popere, a farmer of the Mahadev Koli Adivasi community in Maharashtra, has saved many old local kinds of rice, beans and millets in her seed bank and taught thousands of farmers to do the same. She received the Padma Shri in 2020.",
+     "credit": "The first seed-savers have no names. Many researchers think women, who did most of the plant gathering in many foraging peoples, had a large part in taming crops; nobody can prove who did what, and both women and men surely knew plants."
+    },
+    {
+     "type": "open",
+     "q": "Was farming a good deal for the people who took it up?",
+     "views": [
+      {
+       "who": "Jared Diamond, in a 1987 essay",
+       "view": "No. He called farming the worst mistake in human history: more work, worse food, more disease from crowding, and the beginning of rich and poor."
+      },
+      {
+       "who": "James C. Scott (1936–2024), in 'Against the Grain'",
+       "view": "Grain suited rulers more than farmers. It ripens all at once, above the ground, and can be counted and taxed. Many early farmers were pushed or forced, and many ran away."
+      },
+      {
+       "who": "David Graeber and David Wengrow, in 'The Dawn of Everything' (2021)",
+       "view": "It was not one decision. For thousands of years people farmed a little, gave it up and took it up again. They were experimenting, not falling into a trap."
+      },
+      {
+       "who": "Many archaeologists",
+       "view": "Farming let more children survive and let people stay near their dead, their stores and each other. Life was harder in some ways and safer in others, and the answer differs from valley to valley."
+      },
+      {
+       "who": "Peoples who still live mainly by gathering, fishing and hunting, such as the Jarawa of the Andaman Islands and the Hadza of Tanzania",
+       "view": "Their way of life is not an earlier stage that farming replaced. It is a choice that works, as long as their forests and lands are left to them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw yourself at the grinding stone and mark the parts of your body that got tired. Write your numbers: minutes for two spoons, and the minutes it would take to grind a day's flour for your family. Add 'about 7000 BCE: farming at Mehrgarh' to your timeline strip. How many centimetres from today is that?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "cities",
+   "n": 4,
+   "title": "The cities with drains: Mohenjo-daro, Dholavira, Lothal, Rakhigarhi",
+   "question": "What was it like inside a city 4,500 years ago, and who planned it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pour a mug of water down your kitchen sink or bathroom drain and try to follow it. Where does the pipe leave the house? Is the drain in the street open or covered? Where does it go after that? Getting clean water in and dirty water out is the hardest problem of any crowded place. About 4,500 years ago, the people of the Indus cities solved it better than most cities did for the next 4,000 years.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 12H42V42H8Z"
+       ],
+       [
+        "paper",
+        "M78 12H112V42H78Z"
+       ],
+       [
+        "paper",
+        "M8 52H42V74H8Z"
+       ],
+       [
+        "paper",
+        "M78 52H112V74H78Z"
+       ],
+       [
+        "soft",
+        "M42 6H78V76H42Z"
+       ],
+       [
+        "fill",
+        "M44 6H48V76H44Z"
+       ],
+       [
+        "thin",
+        "M42 30L48 30M42 62L48 62"
+       ],
+       [
+        "soft",
+        "M22 26a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+       ],
+       [
+        "thin",
+        "M46 14L46 72M44.6 69.4L46 72L47.4 69.4"
+       ]
+      ],
+      "text": [
+       [
+        25,
+        48,
+        "house"
+       ],
+       [
+        26,
+        20,
+        "well"
+       ],
+       [
+        63,
+        40,
+        "street"
+       ],
+       [
+        95,
+        48,
+        "house"
+       ],
+       [
+        52,
+        10,
+        "drain"
+       ]
+      ],
+      "caption": "A street seen from above with houses on both sides. A covered drain runs along the edge of the street, and small drains from each house join it. One house has a round well."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a street drain that cleans itself",
+     "need": "A long tray, a plank or a strip of thick cardboard; kitchen foil or a strip of plasticine or wet clay to shape a channel; a few books to prop one end; a ruler; a cup of water with a spoon of used tea leaves or sand stirred in; a small bowl.",
+     "steps": [
+      {
+       "t": "Shape a channel about as wide as your thumb along the tray. Put the bowl at one end to catch the water. Do this at the sink, in the bathroom or outdoors."
+      },
+      {
+       "t": "Lay the tray flat. Pour in a little of the dirty water at the far end. Does it reach the bowl? Where do the tea leaves stop?"
+      },
+      {
+       "t": "Raise the far end by 1 cm with a thin book. Pour again. Then 2 cm, then 5 cm. Each time, look at how much of the tea leaves the water carried along."
+      },
+      {
+       "t": "Now make a small pit in the middle of the channel (press a bottle cap into the clay, or dent the foil). Pour again. What collects in the pit? Harappan drains had pits like this, which workers emptied."
+      },
+      {
+       "t": "Cover part of your drain with flat lids (bits of card or biscuits). Can you still lift one lid to clean it?"
+      }
+     ],
+     "record": [
+      {
+       "k": "slope",
+       "label": "Height of the raised end when the water first flowed well",
+       "unit": "cm"
+      },
+      {
+       "k": "pit",
+       "label": "What collected in the pit",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Mohenjo-daro has been dug for over a hundred years. Which of these has been found there for certain?",
+     "options": [
+      "A royal palace with a throne",
+      "A huge temple with statues of gods",
+      "A large brick bathing pool, made watertight"
+     ],
+     "answer": 2,
+     "why": "The pool, known as the Great Bath: about 12 metres long, 7 metres wide and 2.4 metres deep, lined with closely fitted bricks and a layer of natural tar. No building that is clearly a palace has been found, and none that is clearly a temple. Other ancient cities are full of kings' statues and giant tombs. The Indus cities are not, and nobody is sure why. If you guessed a palace, that is what the first excavators expected too."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "House",
+        "cdf"
+       ],
+       [
+        "Street",
+        "cdgoal"
+       ],
+       [
+        "Drain",
+        "cdx"
+       ]
+      ],
+      "mirror": false,
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "Plan a city block. Paint streets that run straight across and straight down. Fill the spaces with houses. Then give every house a drain square that touches a street. Count how many squares went to streets and drains.",
+     "see": "The more squares you give to streets and drains, the fewer are left for houses, and somebody has to agree to that. In the Indus cities the main streets ran roughly north to south and east to west, and house drains emptied into street drains. That takes shared rules, and people willing to follow them, before the first brick is laid."
+    },
+    {
+     "type": "know",
+     "title": "What has been found",
+     "text": "The Indus civilisation (also called Harappan, after Harappa, the first of its cities to be dug) had its great city period from about 2600 BCE to about 1900 BCE. Well over a thousand of its settlements have been found, across today's Pakistan and north-west India, with one trading post far away on the Amu Darya river in Afghanistan. That is a wider spread than ancient Egypt or Mesopotamia had at the time. Five places were large cities: Mohenjo-daro, Harappa and Ganweriwala in Pakistan, Rakhigarhi in Haryana and Dholavira in Gujarat.\n\nHouses were built of baked or sun-dried bricks made in one proportion everywhere: the thickness, the width and the length were as 1 to 2 to 4. Many houses had a bathing floor that sloped to a drain, and their own well or a shared one. One researcher, Michael Jansen, has estimated that Mohenjo-daro had about 700 wells. Street drains were covered with bricks or stone slabs that could be lifted for cleaning.\n\nWe do not know what the people called themselves or their cities. 'Mohenjo-daro' is a later Sindhi name, usually explained as 'mound of the dead'. We do not know their language. We have found no royal tombs and very few weapons of war, though that does not prove there was no fighting.\n\nSomebody dug the wells, fired millions of bricks and cleaned the drain pits. Their names are lost. The drains are their signature.",
+     "unit": "sci.water.water-at-home"
+    },
+    {
+     "type": "know",
+     "title": "Three cities you can visit in India",
+     "text": "Dholavira stands on Khadir island in the salt desert of Kutch, Gujarat, where almost no rain falls for most of the year. Its people built dams across two seasonal streams and cut a chain of huge tanks into the rock, so that every drop of monsoon rain was led into storage. Unlike the brick cities, Dholavira is built largely of stone. Near one gate, diggers found ten large signs of the Indus script, each about 37 cm high, that had once been set on a board: perhaps the oldest signboard in the world. Dholavira became a UNESCO World Heritage Site in 2021.\n\nLothal, near the Gulf of Khambhat in Gujarat, was a small town of bead-makers and traders. Beside it lies a brick basin more than 200 metres long. S. R. Rao, who dug Lothal, said it was a dockyard where boats came in at high tide. Others, beginning with Lawrence Leshnik in 1968, argued it was a tank for drinking water or for fields. In 2024 a team at IIT Gandhinagar studied old river channels in satellite pictures and reported that a branch of the Sabarmati once flowed past the town, which supports the dockyard. The question is not closed for everyone.\n\nRakhigarhi in Haryana is the largest Indus site in India, spread over several mounds with a living village on top. In 2019 scientists read DNA from a woman buried there about 4,500 years ago. Hers is the only Indus-city genome read so far, and what it means for the story of India's peoples is argued about: we return to it in session eleven.",
+     "unit": "sci.water.rainwater-harvesting"
+    },
+    {
+     "type": "math",
+     "title": "The 1 : 2 : 4 brick",
+     "text": "A common Harappan house brick was about 7 cm thick, 14 cm wide and 28 cm long. Bigger bricks for city walls kept the same proportion. Try it with matchboxes, dominoes or erasers.",
+     "worked": [
+      {
+       "t": "Width is twice the thickness.",
+       "eq": "7 × 2 = 14"
+      },
+      {
+       "t": "Length is twice the width.",
+       "eq": "14 × 2 = 28"
+      },
+      {
+       "t": "So two bricks side by side are exactly as wide as one brick is long. Bricks laid across can sit neatly on bricks laid along, and every joint is covered by the brick above.",
+       "eq": "14 + 14 = 28"
+      },
+      {
+       "t": "A city-wall brick 10 cm thick, in the same proportion:",
+       "eq": "10 : 20 : 40"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A brick in the same proportion is 6 cm thick. How wide and how long is it?",
+       "a": "12 cm wide and 24 cm long.",
+       "hint": "Double, then double again."
+      },
+      {
+       "q": "Measure a brick in a wall near you. Is it 1 : 2 : 4?",
+       "a": "Many Indian bricks today are about 23 cm long, 11 cm wide and 7 cm thick. The length is about twice the width, as in a Harappan brick, so the bricks still lock together, but the brick is thicker for its width. Yours may differ: brick sizes vary from region to region.",
+       "hint": "Divide each side by the thickness."
+      },
+      {
+       "q": "Build two walls of matchboxes, five rows high. In one, stack each box exactly on the one below. In the other, let each box sit across the joint below it. Push each gently from the side. Which stands?",
+       "a": "The wall with covered joints. A straight joint running up a wall is a ready-made crack.",
+       "hint": "Look at any brick wall and see which way was used."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rakhaldas Banerji, Daya Ram Sahni and Madho Sarup Vats; later R. S. Bisht, S. R. Rao, Amarendra Nath and Vasant Shinde",
+     "when": "1921 onwards",
+     "where": "Harappa and Mohenjo-daro (now in Pakistan); Dholavira and Lothal in Gujarat; Rakhigarhi in Haryana",
+     "text": "Daya Ram Sahni (1879–1939) began digging at Harappa in 1921. Rakhaldas Banerji (1885–1930) began at Mohenjo-daro in 1922 and saw that its seals matched Harappa's, 600 km away: two cities of one unknown civilisation. Their chief, John Marshall, announced the discovery to the world in 1924. Later, J. P. Joshi found Dholavira in 1967–68 and R. S. Bisht dug there from 1990 to 2005; S. R. Rao (1922–2013) dug Lothal from 1955 to 1962; Amarendra Nath and then Vasant Shinde led the work at Rakhigarhi.\n\nPeople had known of old bricks at Harappa long before. In the 1850s, builders of the railway between Lahore and Multan carted them away to lay under the track, and a large part of the city was lost before anyone understood what it was.",
+     "credit": "The announcement carried Marshall's name, and for decades many books gave him the discovery. Banerji's own full report on Mohenjo-daro was printed only many years after his death. And at every site the earth was moved, and many finds first spotted, by local labourers whose names were seldom written down."
+    },
+    {
+     "type": "open",
+     "q": "Who ran the Indus cities? No palace, throne or royal tomb has been found.",
+     "views": [
+      {
+       "who": "Shereen Ratnagar, historian and archaeologist",
+       "view": "There must have been a state with rulers. Standard bricks, weights and far-off trading posts need someone with the power to organise them, even if we have not recognised their buildings."
+      },
+      {
+       "who": "Jonathan Mark Kenoyer, who has dug at Harappa for decades",
+       "view": "Probably several groups shared and competed for power: merchants, landowners and religious leaders, city by city, with no single king over all."
+      },
+      {
+       "who": "Gregory Possehl (1941–2011)",
+       "view": "It was a different kind of society from Egypt or Mesopotamia: 'faceless', without the kings and palaces those lands had."
+      },
+      {
+       "who": "Adam Green, in a 2021 study",
+       "view": "The evidence fits people governing themselves in councils, with wealth spread fairly evenly. Cities do not need a ruling class."
+      },
+      {
+       "who": "A caution all of them share",
+       "view": "The famous small statue called the 'Priest-King' got that name as a guess by the first excavators. Nothing shows that the man was a priest or a king."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your block plan from the grid, with streets, houses and drains. Draw one 1 : 2 : 4 brick with its three measurements. Write the slope at which your model drain worked. On your timeline strip, colour the 7 cm from 2600 BCE to 1900 BCE and label it 'Indus cities'.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "weights",
+   "n": 5,
+   "title": "Seven little cubes: how the Harappans weighed the world",
+   "question": "How can a few stone cubes weigh anything, and how did cities a thousand kilometres apart agree on them?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the weights in a vegetable shop that still uses a pan balance, or at the numbers printed on packets in your kitchen: 50 g, 100 g, 200 g, 500 g, 1 kg. Somebody chose those steps. If a kilogram in your town were heavier than a kilogram in the next town, nobody could trade fairly. Remember the 1 : 2 : 4 bricks from the last session? The people of the Indus cities loved doubling, and they used it for their weights too.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M60 14L60 66M24 22L96 22M24 22L16 46M24 22L32 46M96 22L88 46M96 22L104 46"
+       ],
+       [
+        "soft",
+        "M14 46H34Q24 56 14 46Z"
+       ],
+       [
+        "soft",
+        "M86 46H106Q96 56 86 46Z"
+       ],
+       [
+        "fill",
+        "M20 40H28V46H20Z"
+       ],
+       [
+        "fill",
+        "M92 42H96V46H92Z"
+       ],
+       [
+        "fill",
+        "M97 42H101V46H97Z"
+       ],
+       [
+        "thin",
+        "M48 66L72 66"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        64,
+        "the thing"
+       ],
+       [
+        96,
+        64,
+        "the weights"
+       ],
+       [
+        60,
+        8,
+        "level beam: equal"
+       ]
+      ],
+      "caption": "A pan balance with a level beam. One pan holds the thing being weighed. The other holds small cube weights."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A hanger balance and four doubling weights",
+     "need": "A clothes hanger; two matching paper cups or small katoris; thread; a door handle or hook; 15 coins of the same kind (or 15 identical buttons or pebbles of one size); four small bags or squares of cloth with rubber bands; things to weigh: a spoon, a small onion, a lemon, an eraser.",
+     "steps": [
+      {
+       "t": "Hang a cup from each end of the hanger with thread of equal length. Hang the hanger on the door handle. Slide the threads until the empty hanger hangs level."
+      },
+      {
+       "t": "Make four weights. Bag 1 holds 1 coin. Bag 2 holds 2 coins. Bag 3 holds 4 coins. Bag 4 holds 8 coins. Label them 1, 2, 4, 8."
+      },
+      {
+       "t": "Put a spoon in the left cup. Try bags in the right cup until the hanger is as level as you can get it. Always try the biggest bag first: if the weights side drops, take that bag out and try the next size down."
+      },
+      {
+       "t": "Add up the labels of the bags in the cup. That is the weight of the spoon, measured in coins."
+      },
+      {
+       "t": "Weigh three more things. Then ask someone else to weigh the same things without seeing your answers. Do you agree?"
+      }
+     ],
+     "record": [
+      {
+       "k": "spoon",
+       "label": "Weight of the spoon",
+       "unit": "coins"
+      },
+      {
+       "k": "heavy",
+       "label": "The heaviest thing you weighed, and its weight in coins",
+       "unit": ""
+      },
+      {
+       "k": "agree",
+       "label": "Did the second person get the same weights? (yes or no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "With just four bags (1, 2, 4 and 8 coins), how many different whole-number weights can you make?",
+     "options": [
+      "4, one for each bag",
+      "8, because the biggest bag is 8",
+      "15: every number from 1 to 15"
+     ],
+     "answer": 2,
+     "why": "Every whole number from 1 to 15, and each in exactly one way. 3 is 2 + 1. 5 is 4 + 1. 11 is 8 + 2 + 1. 15 is all four. If you said 4 or 8, you counted the bags; the trick is that bags can be combined, and doubling makes sure no two combinations give the same total."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 4
+     },
+     "do": "The lamps are your four bags: 8, 4, 2 and 1. Switch lamps on to make 5. Then 11. Then 13. Then every number from 1 to 15 in order.",
+     "see": "Each number needs its own pattern of on and off, and there is only one pattern for each. This is counting in twos, called binary. It is the same way a computer stores every number, as ons and offs. Harappan weighers were doing it with stone cubes about 4,500 years ago."
+    },
+    {
+     "type": "know",
+     "title": "The stone cubes",
+     "text": "All across the Indus region, diggers find small cubes of a hard banded stone called chert, cut very exactly and polished, with no marks on them. They are weights.\n\nWhen they are put in order, the smaller ones follow a pattern. Call the lightest common one 1. Then come 2, 4, 8, 16, 32 and 64: seven cubes, each double the one before. The unit weighs about 0.87 of a gram, less than a paper clip. The cube found most often is the '16', about 13.7 grams. Above 64, the heavier weights change to steps like 160, 200, 320 and 640: doubling mixed with tens.\n\nThe weights found at Harappa match those found at Dholavira and Lothal, over a thousand kilometres away, and they stayed the same for about 700 years. No ancient neighbour had a system this even.\n\nWhy start at about 0.87 gram? Many researchers think the base was a seed. The small red-and-black seed of the gunja plant (kundumani in Tamil, ratti in Hindi) is famous for being nearly the same weight from seed to seed, and Indian jewellers weighed gold in ratti until recent times. About eight ratti make one Harappan unit. This is a reasonable idea, not a proven one. The Harappans measured length carefully too: a piece of an ivory scale found at Lothal has lines only about 1.7 millimetres apart.",
+     "unit": "math.weight-capacity.weight"
+    },
+    {
+     "type": "math",
+     "title": "Why doubling needs the fewest weights",
+     "text": "A trader wants to weigh anything from 1 to 127 units, to the nearest unit, carrying as few stones as possible.",
+     "worked": [
+      {
+       "t": "With seven doubling weights the heaviest load is all of them together.",
+       "eq": "1 + 2 + 4 + 8 + 16 + 32 + 64 = 127"
+      },
+      {
+       "t": "Each sum of doubling weights is one less than the next weight would be.",
+       "eq": "1 + 2 + 4 = 7, and the next weight is 8"
+      },
+      {
+       "t": "To weigh 45: start with the biggest weight that fits, then the biggest that fits in what is left.",
+       "eq": "45 = 32 + 8 + 4 + 1"
+      },
+      {
+       "t": "In grams, the '16' cube is 16 units of about 0.87 g.",
+       "eq": "16 × 0.87 = 13.92, about 14 g"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Which cubes make 100?",
+       "a": "64 + 32 + 4.",
+       "hint": "64 fits. What is left? Does 32 fit in that?"
+      },
+      {
+       "q": "If the weights went 1, 2, 3, 4, 5, 6, 7 instead, how many weights would still be needed to reach 127?",
+       "a": "Many more: 1 to 7 only add up to 28. You would need weights 1 to 16 (which add to 136) to pass 127. Doubling does it with seven.",
+       "hint": "Add 1 + 2 + 3 … and see how slowly it grows."
+      },
+      {
+       "q": "A second person weighed your spoon. If their answer was different from your {spoon} coins, what could be the reason?",
+       "a": "The hanger was not level to begin with, the threads were not equal, or one of you rounded up and the other down. This is why a city needs one agreed set of weights and an agreed way of using them.",
+       "hint": "Think about what could differ between two weighings."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The stone-bead makers of Khambhat, with Kuldeep Bhan, Massimo Vidale and Jonathan Mark Kenoyer",
+     "when": "Studied in the 1980s and 1990s; the craft is far older",
+     "where": "Khambhat (Cambay), Gujarat",
+     "text": "The Harappans who cut weights and drilled long red carnelian beads left no names and no handbooks. So how do we know how the work was done? In Khambhat, not far from Lothal, families still shape and drill agate and carnelian by hand. Archaeologists spent years learning from these craftspeople: how the stone is heated to deepen its colour, chipped, ground and drilled, and how long each bead takes. Then they looked for the same waste flakes, drill tips and half-made beads in Harappan workshops, and found them. A single long carnelian bead of the kind sent to Mesopotamia took many days of drilling.",
+     "credit": "The knowledge came from working bead-makers of Khambhat, who are rarely named in the books that use what they taught."
+    },
+    {
+     "type": "history",
+     "title": "From ratti and tola to the kilogram",
+     "when": "About 2600 BCE to 2019 CE",
+     "text": "Seed-based weights lasted in India for thousands of years. Until the middle of the twentieth century, goldsmiths weighed in ratti, masha and tola: 8 ratti made 1 masha, and 12 masha made 1 tola. But a seer or a maund weighed differently from one region to the next. India chose the metric system by a law of 1956, and metric weights came into use from 1958. For 130 years the kilogram itself was a metal cylinder locked in a vault near Paris, and every country's kilogram was a copy of it. Since 2019 the kilogram has been defined from a fixed number in physics, so that no object is needed at all. The problem is the one the Harappans faced: how do people who will never meet agree on 'how much'?"
+    },
+    {
+     "type": "open",
+     "q": "Who kept the weights the same in every city for 700 years, when we can find no king?",
+     "views": [
+      {
+       "who": "Jonathan Mark Kenoyer",
+       "view": "Many weights were found near city gates. He suggests officials there weighed goods coming in and charged a tax, so the cities themselves kept the standard."
+      },
+      {
+       "who": "Shereen Ratnagar",
+       "view": "A standard this strict across such distances points to a state with authority behind it."
+      },
+      {
+       "who": "Researchers who see the cities as self-governing, such as Adam Green",
+       "view": "Traders and craft groups can agree on standards among themselves, because everyone gains from fair weights. No ruler is needed."
+      },
+      {
+       "who": "What nobody knows",
+       "view": "How new weights were checked against old ones, who was allowed to make them, and what happened to a trader who cheated."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your hanger balance. Make a table of the things you weighed and their weights in coins, and show which bags made each weight (for example 11 = 8 + 2 + 1). Write the seven Harappan steps: 1, 2, 4, 8, 16, 32, 64.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "seals",
+   "n": 6,
+   "title": "The writing nobody can read",
+   "question": "The Indus people wrote. Why can nobody read what they wrote, and how were other lost scripts cracked?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hunt around your home for marks that say 'this is mine', 'I made this' or 'this is genuine': a logo on a soap, a signature, the stamp on a letter, a rubber stamp from a parent's office, the pressed seal on a gas cylinder or a medicine bottle. None of them is a sentence. Each still carries a message. The most common writing from the Indus cities is on small square stone seals, and they did a job like these.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M36 12H84V60H36Z"
+       ],
+       [
+        "thin",
+        "M48 50V40H44L46 36H60L66 30M60 36V50M52 40V50M66 30L70 22M66 30L72 30"
+       ],
+       [
+        "thin",
+        "M44 18L44 26M41 22L47 22"
+       ],
+       [
+        "thin",
+        "M51 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       ],
+       [
+        "thin",
+        "M62 18L62 26M65 18L65 26"
+       ],
+       [
+        "thin",
+        "M70 26L73 18L76 26"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        70,
+        "an Indus seal"
+       ],
+       [
+        60,
+        8,
+        "signs on top"
+       ],
+       [
+        100,
+        44,
+        "animal"
+       ]
+      ],
+      "caption": "A square seal. Along the top is a row of four signs. Below stands an animal with one horn, seen from the side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make your own seal",
+     "need": "Stiff dough made from two spoons of atta or maida, one spoon of salt and a little water (or clay, or plasticine); a blunt pencil or a toothpick; a bottle cap; a little soft dough or plasticine to stamp into.",
+     "steps": [
+      {
+       "t": "Press stiff dough into the bottle cap and smooth the top flat. This is your seal."
+      },
+      {
+       "t": "With the blunt pencil, press the first letter of your name into it, making deep, clean grooves. Add a small picture of an animal or plant you like."
+      },
+      {
+       "t": "Press the seal firmly into a flat piece of soft dough and lift it straight up. Look at the print. What happened to the grooves? Which way round is your letter?"
+      },
+      {
+       "t": "Make a second seal. This time cut the letter back to front, so that the print comes out the right way. Check by holding the seal up to a mirror before you stamp."
+      },
+      {
+       "t": "Tie a small parcel with thread, press a blob of soft dough over the knot and stamp it. Could anyone open the parcel without your knowing?"
+      }
+     ],
+     "record": [
+      {
+       "k": "flip",
+       "label": "Did the first print come out back to front? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "raised",
+       "label": "Were the grooves raised or sunken in the print?",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "On Indus seals the signs are carved back to front. Why would a carver do that on purpose?",
+     "options": [
+      "It was a secret code",
+      "So that the print in wet clay comes out the right way round",
+      "The carvers made mistakes"
+     ],
+     "answer": 1,
+     "why": "A seal is made to be pressed into clay, and a print is a mirror picture, as your first seal showed. Lumps of clay with seal prints on one side and the marks of cord, cloth or reed matting on the other have been found at Lothal and elsewhere: they once sealed bundles of goods. From prints, and from signs squeezed in at one edge when the writer ran out of room, researchers worked out that the script usually ran from right to left."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many different signs a script has",
+      "min": 20,
+      "max": 3000,
+      "start": 26,
+      "unit": "signs",
+      "show": [
+       {
+        "at": [
+         20,
+         45
+        ],
+        "say": "An alphabet: one sign for each single sound. English has 26 letters, Greek 24, Arabic 28."
+       },
+       {
+        "at": [
+         46,
+         120
+        ],
+        "say": "Probably one sign for each syllable, such as ka, ki, ku. Linear B of ancient Greece had about 87 such signs. The Cherokee script, invented by Sequoyah in 1821, has about 85."
+       },
+       {
+        "at": [
+         121,
+         900
+        ],
+        "say": "Too many for syllables alone. A mixture: some signs for whole words, some for sounds. Egyptian hieroglyphs used about 700. Counts of Indus signs fall here: about 400 to 600 or more, depending on who counts."
+       },
+       {
+        "at": [
+         901,
+         3000
+        ],
+        "say": "Mostly one sign for each word or part of a word. A reader of Chinese needs several thousand."
+       }
+      ]
+     },
+     "do": "Slide from 20 signs up to 3,000 and read what kind of script each number suggests.",
+     "see": "Counting the different signs is the first thing a code-breaker does, because the number hints at how the script works, even before a single word is read. The Indus count, in the hundreds, suggests a mixture of word-signs and sound-signs, if it is writing in the full sense. That 'if' is one of the arguments below."
+    },
+    {
+     "type": "know",
+     "title": "What has been found, and why it is so hard",
+     "text": "Several thousand objects with Indus signs are known: seals, seal prints, pots, copper tablets, bangles and one signboard at Dholavira. The seals are mostly squares two or three centimetres across, cut from soft soapstone and then baked hard. Most show an animal: a one-horned animal often called the 'unicorn' is the commonest, and there are humped bulls, elephants, rhinoceroses, tigers and water buffaloes, each carved by someone who had clearly watched them closely.\n\nThree things make the script hard to read. First, the texts are very short. A typical one has about five signs, and the longest known has about 26. Second, nobody knows which language, or languages, the people spoke. Third, no text has been found that says the same thing in the Indus script and in a script we can read.\n\nSome things are agreed. The direction is usually right to left. Certain signs come mostly at the ends of texts and others at the beginnings, so the order is not random. Short strokes seem to be numbers.\n\nBeyond that, honest researchers say: we do not know. Many people have announced that they have read the script. None of the readings has convinced the others.",
+     "unit": "sci.community.sending-messages"
+    },
+    {
+     "type": "know",
+     "title": "Writing was invented more than once, and lost scripts have been cracked before",
+     "text": "Writing began separately in several places. In Mesopotamia, by about 3300 BCE, record-keepers in the city of Uruk pressed signs into wet clay to count grain, sheep and beer; this grew into the wedge-shaped script called cuneiform. Egypt had hieroglyphs by about 3200 BCE. In China, questions to the ancestors were cut into ox bones and turtle shells by about 1200 BCE, in signs that are the direct ancestors of Chinese writing today. In Mexico and Central America, the Olmec, Zapotec and Maya peoples made scripts of their own. In most of these places the first writing was accounts. Poems and stories came later.\n\nIndia's oldest readable script is Brahmi, the parent of nearly every script of India, Sri Lanka, Tibet and Southeast Asia. It had been forgotten too. In 1837 James Prinsep in Kolkata, working with Indian scholars and with copies sent from all over the country, read Brahmi again, and the edicts of the emperor Ashoka could be heard after two thousand years.\n\nEgyptian was cracked in 1822 by Jean-François Champollion, helped by the earlier work of Thomas Young and by the Rosetta Stone, which carries one text in three scripts. Maya writing was cracked in the 1950s and after: Yuri Knorozov in Russia showed in 1952 that many signs stand for syllables, and Tatiana Proskouriakoff showed in 1960 that the stone monuments record the lives of real rulers. In every case the code-breakers had long texts, or a known language, or the same text in two scripts. For the Indus script we have, so far, none of the three."
+    },
+    {
+     "type": "people",
+     "who": "Alice Kober",
+     "when": "1906–1950",
+     "where": "Brooklyn, New York, USA",
+     "text": "Linear B is a script found on clay tablets in Crete and Greece. Alice Kober, a college teacher, worked on it at her dining table after her classes, for years. Paper was scarce during the war, so she cut tens of thousands of small cards by hand from old greeting cards and book covers and filed them in empty cigarette cartons. Without guessing at the language, she proved that the words changed their endings in regular sets, the way 'walk, walks, walked' do. That showed how the signs must be linked. She died in 1950, aged 43. Two years later Michael Ventris used her method to read Linear B as an early form of Greek.",
+     "credit": "For decades the story was told as Ventris's alone. Kober's part was restored largely by later writers who went back to her papers."
+    },
+    {
+     "type": "people",
+     "who": "Iravatham Mahadevan",
+     "when": "1929–2018",
+     "where": "Tamil Nadu, India",
+     "text": "Iravatham Mahadevan was an administrator, not a university professor, and taught himself the study of old inscriptions. In 1977 he published a full list of every known Indus text, sign by sign, with tables showing where each sign occurs: 417 different signs by his count. Nearly everyone who studies the script, whatever their own view, still starts from his tables or from the photographic collection begun by Asko Parpola in Finland. Mahadevan also spent decades reading the oldest Tamil inscriptions, cut into rock shelters in the hills of Tamil Nadu in the Tamil-Brahmi script. He always called his own ideas about the Indus signs suggestions, not a decipherment."
+    },
+    {
+     "type": "open",
+     "q": "What is the Indus script, and what language does it write?",
+     "views": [
+      {
+       "who": "Iravatham Mahadevan and Asko Parpola",
+       "view": "It is real writing, a mixture of word-signs and sound-signs, and the language was most likely an early Dravidian one, related to the ancestors of Tamil, Telugu, Kannada and Malayalam. Neither claimed to have proved it."
+      },
+      {
+       "who": "S. R. Rao (1922–2013)",
+       "view": "The signs turned into an alphabet late in the Indus period and wrote an early Indo-Aryan language related to Sanskrit. Most specialists have not accepted his reading."
+      },
+      {
+       "who": "Steve Farmer, Richard Sproat and Michael Witzel, in 2004",
+       "view": "It is not writing at all. The texts are too short. The signs were emblems of families, gods or offices, like badges, and did not record speech."
+      },
+      {
+       "who": "Rajesh Rao, Nisha Yadav, Mayank Vahia and colleagues, in 2009",
+       "view": "Measured by computer, the order of the signs is neither rigid nor random. It has the kind of flexibility that languages have. This supports, though it cannot prove, that the signs record language."
+      },
+      {
+       "who": "Bahata Ansumali Mukhopadhyay, in 2019",
+       "view": "The signs mostly stand for whole meanings, not sounds, and the seals and tablets worked like stamps and tokens for trade, tax and permits."
+      },
+      {
+       "who": "Where it stands",
+       "view": "Unsolved. In January 2025 the government of Tamil Nadu announced a prize of one million US dollars for a decipherment that experts accept. A long text, or one text in two scripts, would change everything, and most Indus sites have not been dug."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stamp or draw your seal in your book, both the seal and its print. Invent five signs of your own and write a three-sign message with them. Give it to someone in your family. Can they read it? What would they need from you in order to crack it?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "rivers",
+   "n": 7,
+   "title": "Three more rivers: the Nile, the Two Rivers and the Yellow River",
+   "question": "What happened in the other great river lands, and who did the work there?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find the Nile on a map or globe. It flows north for thousands of kilometres through the Sahara, where almost no rain falls, and on a picture taken from space its banks are a thin green ribbon in yellow sand. Now find the Tigris and Euphrates in Iraq, and the Yellow River (Huang He) in northern China. In all three places, as on the Indus, people in a dry land learned to lift river water onto their fields, and cities grew. One of the first machines they used is one you can build today.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M0 0H120V80H0Z"
+       ],
+       [
+        "fill",
+        "M58 80Q52 60 60 44Q68 28 58 0H64Q74 28 66 44Q58 60 64 80Z"
+       ],
+       [
+        "paper",
+        "M46 80Q40 60 48 44Q56 28 46 0H58Q68 28 60 44Q52 60 58 80Z"
+       ],
+       [
+        "paper",
+        "M64 80Q58 60 66 44Q74 28 64 0H76Q86 28 78 44Q70 60 76 80Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        40,
+        "desert"
+       ],
+       [
+        100,
+        40,
+        "desert"
+       ],
+       [
+        44,
+        70,
+        "fields"
+       ]
+      ],
+      "caption": "A river running through desert, seen from above. A narrow strip of fields lies along each bank, with sand beyond."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a shaduf, the water-lifting lever",
+     "need": "A ruler or a straight stick about 30 cm long; a pencil; thread or rubber bands; a chair; a paper cup or bottle cap with a thread handle; coins and a small bag or a lump of dough for a counterweight; two bowls, one with water.",
+     "steps": [
+      {
+       "t": "Tie the pencil across the top rail of the chair back, or tape it to the edge of a table so that it sticks out. This is the pivot."
+      },
+      {
+       "t": "Rest the ruler across the pencil at its middle and tie it loosely with thread or a rubber band so it can still tilt like a see-saw."
+      },
+      {
+       "t": "Hang the little cup from one end. Fix the bag for coins at the other end."
+      },
+      {
+       "t": "Put the bowl of water on the floor under the cup and the empty bowl on a stool beside it. Dip the cup, then add coins to the bag one at a time until the full cup rises almost by itself."
+      },
+      {
+       "t": "Now slide the ruler so the pivot is nearer the coin end. Does the cup need more coins or fewer to rise?"
+      },
+      {
+       "t": "Count how many cups you can lift from the low bowl to the high bowl in one minute."
+      }
+     ],
+     "record": [
+      {
+       "k": "coins",
+       "label": "Coins needed to lift the full cup, pivot in the middle",
+       "unit": "coins"
+      },
+      {
+       "k": "coins2",
+       "label": "Coins needed with the pivot nearer the coins",
+       "unit": "coins"
+      },
+      {
+       "k": "cups",
+       "label": "Cups lifted in one minute",
+       "unit": "cups"
+      }
+     ],
+     "safety": "Do this where spilled water does no harm."
+    },
+    {
+     "type": "predict",
+     "q": "Who built the great pyramids at Giza in Egypt, about 4,500 years ago?",
+     "options": [
+      "Enslaved people driven with whips",
+      "Egyptian workers who were fed, housed and buried with respect beside the pyramids",
+      "Nobody knows anything about the builders"
+     ],
+     "answer": 1,
+     "why": "In 1990 the tombs of pyramid workers were found close to the pyramids, and nearby the archaeologists Mark Lehner and Zahi Hawass uncovered their town: bakeries, breweries, sleeping halls, and the bones of a great many cattle, sheep and goats who had been brought to feed them. The workers' skeletons show heavy labour and also healed injuries, which means someone treated them. Teams scribbled their gang names on the stones. The whip-and-slave picture comes from a Greek visitor two thousand years later and from films. Egypt did have enslaved people in other times and places; the pyramid builders were a core of skilled workers, joined by farmers who came to work in turns."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       4
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "The load is your cup of water. Move the pivot towards the load, then away from it, and watch how hard you must push at the other end.",
+     "see": "With the pivot near the load, a small push lifts a heavy load, but your end must travel a long way. A shaduf uses this: a long arm, a stone on the short end, and a person who only has to guide it. Shadufs are shown in Mesopotamian and Egyptian pictures over 4,000 years old. The same machine lifted water from wells across India until electric pumps came; in Tamil it is called an etram, in Hindi a dhenkli. Remember your hanger balance? That was a lever too, with the pivot exactly in the middle."
+    },
+    {
+     "type": "know",
+     "title": "Three river lands",
+     "text": "Mesopotamia means 'between the rivers': the Tigris and Euphrates, in today's Iraq. By about 3300 BCE the city of Uruk held tens of thousands of people. There was little stone or timber, so people built with mud brick and wrote on clay. Floods came at the wrong time for the crops, so farmers dug canals, and canals need many hands and much agreement. The land was a patchwork of city-states (Ur, Uruk, Lagash and others) that traded and fought. Their traders knew the Indus people: Indus seals and carnelian beads have been found at Ur, and Mesopotamian tablets speak of ships from a land called Meluhha, which most scholars think was the Indus region.\n\nEgypt lay along the Nile, which rose every summer and left a coat of black mud on the fields. The Egyptians called their country Kemet, 'the black land'. It was joined into one kingdom about 3100 BCE, and the largest pyramids were built between about 2600 and 2500 BCE, in the very years when Mohenjo-daro was being laid out.\n\nIn China, farmers along the Yellow River grew millet in soft yellow soil that the river carries by the tonne. The river also changed course and drowned whole districts, again and again. By about 1600 BCE the Shang kings ruled there, with bronze-casting of great skill. Further south, on the Yangtze, the rice-growing city of Liangzhu, with large dams and fine jade work, had risen and ended a thousand years before the Shang.\n\nFour river lands, then, counting the Indus. They shared the big ideas: stored grain, cities, record-keeping. They did not share a plan. Egypt put its wealth into tombs for kings. The Indus cities put theirs into wells and drains.",
+     "unit": "sci.water.rivers"
+    },
+    {
+     "type": "know",
+     "title": "Cities need rules: the first written laws",
+     "text": "When thousands of strangers live together, quarrels over water, debts and boundaries cannot all be settled by the elders of one family. Rules began to be written down.\n\nThe oldest set of laws found so far is from the city of Ur, in the name of King Ur-Nammu, about 2100 BCE. Most of its punishments are fines in silver. About 350 years later King Hammurabi of Babylon had 282 laws cut into a black stone pillar taller than a person, which is now in the Louvre museum in Paris. Some of his laws protected the weak: a builder whose house fell down was held responsible. But the same injury was punished differently depending on whether the victim was a noble, a commoner or an enslaved person, and many laws treated wives and daughters as under a man's control. A law being written down does not make it fair. It makes it possible to point at it and argue.\n\nIn India, the emperor Ashoka (ruled about 268 to 232 BCE) had his orders cut into rocks and pillars from Afghanistan to Karnataka, in the everyday languages of each region, and in Greek and Aramaic in the north-west. They ask officials to be just, and they tell of medical care, wells and shade trees provided for humans and for other animals.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "math",
+     "title": "The lever rule",
+     "text": "A lever balances when the weight multiplied by its distance from the pivot is the same on both sides. Check it against your shaduf.",
+     "worked": [
+      {
+       "t": "Kayal's full cup weighs as much as 4 coins and hangs 15 cm from the pivot.",
+       "eq": "4 × 15 = 60"
+      },
+      {
+       "t": "Her coin bag also hangs 15 cm from the pivot. To balance it needs:",
+       "eq": "60 ÷ 15 = 4 coins"
+      },
+      {
+       "t": "She slides the ruler so the bag is only 10 cm from the pivot and the cup 20 cm.",
+       "eq": "4 × 20 = 80"
+      },
+      {
+       "t": "Now the bag needs:",
+       "eq": "80 ÷ 10 = 8 coins"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You needed {coins} coins with the pivot in the middle and {coins2} with the pivot nearer the coins. Does that match the rule?",
+       "a": "It should need more coins when the coins are nearer the pivot. It will not match exactly: the ruler, the cup and the thread have weight too.",
+       "hint": "A shorter arm needs a heavier weight."
+      },
+      {
+       "q": "A real shaduf lifts a bucket weighing 12 kg on an arm 3 m long. The stone hangs 1 m from the pivot on the other side. How heavy must the stone be to balance?",
+       "a": "12 × 3 = 36, and 36 ÷ 1 = 36 kg.",
+       "hint": "Weight × distance must be equal on both sides."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Enheduanna; the tomb-builders of Deir el-Medina; Fu Hao and Zheng Zhenxiang",
+     "when": "About 2300 BCE; about 1155 BCE; about 1200 BCE and 1976 CE",
+     "where": "Ur, Iraq; Thebes, Egypt; Anyang, China",
+     "text": "Enheduanna was high priestess at Ur and daughter of King Sargon of Akkad. She composed hymns and signed them. She is the earliest author, anywhere in the world, whose name we know.\n\nAt Deir el-Medina in Egypt lived the stone-cutters and painters who made the royal tombs. About 1155 BCE, when their pay in grain was weeks late, they put down their tools, walked out and sat down behind a temple, saying they were hungry. A scribe wrote it all on papyrus. It is the earliest strike recorded anywhere. They were given grain, and had to protest again when the pay was late once more.\n\nFu Hao lived about 1200 BCE. Writing on oracle bones says she led armies of thousands and conducted great ceremonies. Her tomb at Anyang was found unrobbed in 1976 by a team led by the archaeologist Zheng Zhenxiang, and it held hundreds of bronzes and jades, many marked with her name.",
+     "credit": "Enheduanna was left out of most histories of literature until quite recently, though her works were copied in Mesopotamian schools for centuries. The Deir el-Medina workers are known only because one of their own scribes thought their protest worth recording."
+    },
+    {
+     "type": "open",
+     "q": "Which is the oldest civilisation?",
+     "views": [
+      {
+       "who": "Many older textbooks",
+       "view": "Mesopotamia, because the earliest known writing and the earliest big city, Uruk, are there."
+      },
+      {
+       "who": "Archaeologists working at Göbekli Tepe in Türkiye, begun by Klaus Schmidt",
+       "view": "Huge carved stone pillars were raised there about 11,500 years ago by people who did not farm. Great shared building projects came before farming and cities, not after."
+      },
+      {
+       "who": "David Wengrow and David Graeber",
+       "view": "Very large settlements without palaces or kings existed in Ukraine about 6,000 years ago. If size makes a city, the list of 'firsts' has to be redrawn."
+      },
+      {
+       "who": "People in many countries today",
+       "view": "Ours is the oldest. This is said, with pride, in India, China, Egypt, Iraq, Iran, Greece and elsewhere, and new early dates are often welcomed more warmly than they are checked."
+      },
+      {
+       "who": "Many historians",
+       "view": "'First' is the wrong question. It was never a race, the answer changes with every dig, and it depends entirely on what you decide to call a civilisation. A better question is what each people worked out, and what they learned from one another."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your shaduf and label the pivot, the load and the counterweight. Add to your timeline: Uruk (about 3300 BCE), the Giza pyramids (about 2550 BCE), Hammurabi (about 1750 BCE), the workers' strike (about 1155 BCE). Which of them were happening while the Indus cities stood?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "n": 8,
+   "title": "Nothing that changed everything: zero, the Maya count and the knotted cords",
+   "question": "Who invented zero, and how did people far apart come up with such similar ideas?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Some clocks and old buildings use Roman numbers: I, V, X, L, C. Write 48 as XLVIII and 19 as XIX, and try to multiply them without changing them into our numbers. It is very hard. Now do 48 × 19 the usual way. The numbers you use every day are a tool, as much as the lever was, and one of the best ever made. The key part is the smallest: a sign for nothing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 16H54V60H8Z"
+       ],
+       [
+        "paper",
+        "M66 16H112V60H66Z"
+       ],
+       [
+        "thin",
+        "M23 16L23 60M38 16L38 60"
+       ],
+       [
+        "fill",
+        "M12.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "fill",
+        "M12.5 46a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "fill",
+        "M43.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "fill",
+        "M43.5 38a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "fill",
+        "M43.5 46a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "fill",
+        "M43.5 54a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ]
+      ],
+      "text": [
+       [
+        15,
+        24,
+        "100s"
+       ],
+       [
+        30,
+        24,
+        "10s"
+       ],
+       [
+        46,
+        24,
+        "1s"
+       ],
+       [
+        31,
+        70,
+        "pebbles: 2, none, 4"
+       ],
+       [
+        89,
+        42,
+        "204"
+       ],
+       [
+        89,
+        70,
+        "written"
+       ]
+      ],
+      "caption": "On the left, a counting board with three columns: two pebbles in the hundreds, none in the tens, four in the ones. On the right, the same number written as 204."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A counting board, a missing column, and your age in Maya",
+     "need": "Paper, a pencil, about 30 small counters (dry beans, pebbles or dal), and a metre of thick thread or wool.",
+     "steps": [
+      {
+       "t": "Draw three columns on paper and label them 100s, 10s and 1s. Show 204 with counters: 2 in the hundreds, none in the tens, 4 in the ones. Show 240 and 24 the same way."
+      },
+      {
+       "t": "Now write those three numbers using only the digits, with no columns and no zero: just '2 4'. Show it to someone and ask which number you mean. Can they tell?"
+      },
+      {
+       "t": "Invent a mark that means 'this column is empty' and write the three numbers again. You have just done what people in Babylon, in Central America and in India each did."
+      },
+      {
+       "t": "Maya numbers. A dot is 1. A bar is 5. A shell is 0. Write the numbers 1 to 19 with dots and bars: 7 is a bar with two dots above it; 13 is two bars and three dots; 19 is three bars and four dots."
+      },
+      {
+       "t": "Write your age in Maya numbers. Then write the number of people in your home."
+      },
+      {
+       "t": "A knot record. On a thread, tie one knot for each person in your home. Leave a gap, then tie one knot for each pet, plant or other being you look after. Hang it up. You have made a simple khipu."
+      }
+     ],
+     "record": [
+      {
+       "k": "guess",
+       "label": "Could your reader tell 204, 240 and 24 apart without a zero? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "age",
+       "label": "Your age: how many bars and how many dots?",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The Babylonians wrote place-value numbers for more than a thousand years with no sign for an empty place. How did a reader tell which number was meant?",
+     "options": [
+      "They could not; it caused mistakes",
+      "Mostly from what the text was about, and sometimes from a gap",
+      "They wrote the number out in words beside it"
+     ],
+     "answer": 1,
+     "why": "Mostly from the context, the way you know whether 'two fifty' means ₹2.50 or ₹250. Sometimes a scribe left a gap. If you chose 'it caused mistakes', you are partly right as well: it sometimes did. Only around 300 BCE did Babylonian scribes begin to put a sign of two small wedges in an empty place, and even then never at the end of a number."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wheel",
+      "a": [
+       3,
+       13,
+       13
+      ],
+      "b": [
+       3,
+       20,
+       20
+      ],
+      "beat": 0.4
+     },
+     "do": "The Maya sacred calendar ran two counts side by side: the numbers 1 to 13 and a list of 20 named days. Leave the rings at 13 and 20 and watch for both hands to be at the top together. Then try smaller pairs, like 4 and 6, or 3 and 5.",
+     "see": "13 and 20 meet again only after 260 beats: a 260-day cycle that Maya day-keepers in the highlands of Guatemala still count today. Two cycles meet again after the smallest number that both divide into. For 4 and 6 that is 12. For 13 and 20, which share no factor, it is 13 × 20. The Maya ran this cycle against a 365-day year too; those two meet every 52 years."
+    },
+    {
+     "type": "know",
+     "title": "Three peoples, three empty-place signs",
+     "text": "A place-value system needs a way to show an empty place. At least three peoples invented one, separately.\n\nIn Babylon the two-wedge sign appeared around 300 BCE. It was only a spacer. It was never used alone as a number.\n\nIn Central America, the Maya and their neighbours counted in twenties, and used a sign, often drawn as a shell, for a completed, empty place. Their dated stone monuments go back about 2,000 years. With these numbers Maya astronomers predicted eclipses and followed the planet Venus with great accuracy. They had no contact at all with Asia, Africa or Europe.\n\nIn India a dot, called bindu or shunya ('empty'), marked the empty place, and later became a small circle. The oldest dated zeros written in this way that survive are on stone: an inscription of 683 CE at Sambor in Cambodia, which uses Indian numerals, and one of 876 CE in a small temple at Gwalior, which records a gift of land 270 hastas long and 50 garlands of flowers a day. The idea is certainly older than the stones. A birch-bark book of sums called the Bakhshali manuscript is full of dot zeros, but its age is disputed: one laboratory study in 2017 put some leaves as early as the 3rd or 4th century CE, and several historians of mathematics think the whole book is later.",
+     "unit": "math.number-sense.zero"
+    },
+    {
+     "type": "know",
+     "title": "From an empty place to a number, and from India to the world",
+     "text": "The bigger step was to treat zero as a number like any other, one you can add and subtract. In 628 CE the astronomer Brahmagupta, at Bhillamala in today's Rajasthan, wrote rules for it. A number minus itself is zero. A number plus zero is itself. A number times zero is zero. He also gave rules for 'debts' and 'fortunes', which are what we call negative and positive numbers. For dividing zero by zero he gave the answer zero. Mathematicians today say that answer was wrong, and that dividing by zero has no answer at all. Being first does not mean being right about everything.\n\nThe Indian way of writing numbers travelled with traders and scholars. In Baghdad, about 825 CE, Muhammad ibn Musa al-Khwarizmi wrote a book explaining calculation 'with the Hindu numerals'; our word 'algorithm' comes from his name. The Arabic word for zero, sifr, a translation of shunya, became both 'cipher' and 'zero'. In 1202 Leonardo of Pisa, called Fibonacci, who had learned the numerals as a boy from traders in North Africa, explained them in Latin. Europe was slow to take them up: in 1299 the city of Florence forbade its money-changers to use them in their account books, partly because a 0 is so easy to alter into a 6 or a 9.\n\nSo the numbers on your ruler were shaped in India, taught to the world in Arabic, and have been used everywhere for only a few hundred years.",
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "math",
+     "title": "Counting in twenties, and reading a khipu",
+     "text": "We count in tens: each place is worth ten times the place to its right. The Maya counted in twenties and wrote the places one above the other, with the ones at the bottom.",
+     "worked": [
+      {
+       "t": "The bottom place counts ones, up to 19. The next place up counts twenties.",
+       "eq": "one dot above, shell below = 1 × 20 + 0 = 20"
+      },
+      {
+       "t": "To write 45: how many twenties fit?",
+       "eq": "45 = 2 × 20 + 5"
+      },
+      {
+       "t": "So two dots in the upper place and one bar in the lower place.",
+       "eq": "•• above, ▬ below"
+      },
+      {
+       "t": "The Inca of the Andes kept numbers on knotted cords called khipu, in tens. Knots near the bottom of a cord are ones, the next group up is tens, then hundreds. A stretch of cord left bare is a zero.",
+       "eq": "3 knots, bare space, 5 knots = 305"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A Maya number has three dots in the upper place and two bars in the lower place. What is it?",
+       "a": "3 × 20 + 10 = 70.",
+       "hint": "Each bar is 5. The upper place counts twenties."
+      },
+      {
+       "q": "How would you write 100 in Maya numbers?",
+       "a": "100 = 5 × 20 + 0, so one bar in the upper place and a shell in the lower place.",
+       "hint": "How many twenties make 100?"
+      },
+      {
+       "q": "A khipu cord has 2 knots, then 4 knots, then a bare space at the bottom. What number is it?",
+       "a": "240. The bare space at the bottom means no ones.",
+       "hint": "Hundreds, tens, ones, from the top down."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The khipu-keepers of the Inca; Sabine Hyland and the elders of San Juan de Collata; Leland Locke; Manny Medrano",
+     "when": "About 1400–1532 CE; studied 1912 to today",
+     "where": "The Andes mountains, Peru",
+     "text": "The Inca state ran the length of the Andes, with roads, storehouses and a census, and it had no writing on paper or stone. Its records were khipus, made and read by trained officials called khipukamayuq. After the Spanish conquest of 1532 many khipus were burned, and in 1583 a church council in Lima ordered them destroyed. About a thousand survive. In 1912 Leland Locke showed how the knots record numbers in tens. In 2017 Manny Medrano, then a university student, matched six khipus to a Spanish census of one valley. In the same years the anthropologist Sabine Hyland was shown two khipus kept in secret for generations by the village of San Juan de Collata. The elders told her the cords were letters between leaders, and she found that their colours, fibres and twists could stand for sounds.",
+     "credit": "The Collata khipus were kept safe by the villagers themselves for over two hundred years, and it was their own account that pointed the research in a new direction."
+    },
+    {
+     "type": "open",
+     "q": "Could the khipus hold stories and names, and not only numbers?",
+     "views": [
+      {
+       "who": "Spanish writers of the 1500s",
+       "view": "They reported that khipu-keepers recited histories, laws and messages from their cords, though the writers could not say how."
+      },
+      {
+       "who": "Gary Urton",
+       "view": "Each knot involves many yes-or-no choices: the colour, the fibre, the direction of the twist. Together these could carry much more than numbers."
+      },
+      {
+       "who": "Sabine Hyland",
+       "view": "The Collata khipus appear to spell out the names of family groups by sound. If so, some khipus were a kind of writing you read with your fingers as well as your eyes."
+      },
+      {
+       "who": "More cautious researchers",
+       "view": "Two khipus from one village, made after the conquest, cannot tell us how the Inca used them. Until a khipu is read in full and checked, this stays a possibility."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your age, today's day of the month and the number 20 in Maya numbers. Draw your khipu and write what each group of knots stands for. Add to your timeline: Brahmagupta, 628 CE; the Gwalior zero, 876 CE; Fibonacci's book, 1202 CE.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "n": 9,
+   "title": "Pepper, cloth and beads: how things and ideas crossed the seas",
+   "question": "How did pepper from Kerala reach Rome, and what came back the other way?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open the spice box in your kitchen and smell each one. Every spice in it began as a plant growing wild in one part of the world, and reached your home because people carried seeds, cuttings and sacks across deserts and oceans. Some arrived thousands of years ago. One of the most 'Indian' of them all arrived only about five hundred years ago. Can you guess which?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M30 40a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+       ],
+       [
+        "thin",
+        "M51 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       ],
+       [
+        "thin",
+        "M52 19a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "thin",
+        "M70 29a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "thin",
+        "M70 51a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "thin",
+        "M52 61a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "thin",
+        "M34 51a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "thin",
+        "M34 29a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "fill",
+        "M55 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ],
+       [
+        "soft",
+        "M55 19a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ],
+       [
+        "fill",
+        "M73 29a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ],
+       [
+        "soft",
+        "M73 51a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ],
+       [
+        "fill",
+        "M55 61a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ],
+       [
+        "soft",
+        "M37 51a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ],
+       [
+        "fill",
+        "M37 29a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "a spice box"
+       ]
+      ],
+      "caption": "A round spice box seen from above, with seven small bowls of spices inside."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Map your kitchen",
+     "need": "Your kitchen shelf and spice box, a large sheet of paper, pencils, and a globe, atlas or map on a phone to copy from.",
+     "steps": [
+      {
+       "t": "Draw a rough map of the world on the big sheet: just the outlines of the continents, with a star where you live."
+      },
+      {
+       "t": "Pick ten foods from your kitchen. Use this list of where each plant first grew. Pepper, cardamom and turmeric: South India and South Asia. Ginger, mango and brinjal: South and Southeast Asia. Cinnamon: Sri Lanka. Cloves and nutmeg: a few small islands of eastern Indonesia. Cumin, coriander and methi: West Asia and the lands around the Mediterranean Sea. Hing: Iran and Afghanistan. Tea: China and the hills where India, Myanmar and China meet. Coffee: Ethiopia. Chilli, tomato, potato, maize, groundnut, cashew, papaya, guava, pumpkin and cocoa: the Americas."
+      },
+      {
+       "t": "Write each food on the map at its first home and draw an arrow from there to your star."
+      },
+      {
+       "t": "Count the arrows from each continent."
+      },
+      {
+       "t": "Plan one meal your family often eats. Cross out everything in it that came from the Americas. What is left?"
+      }
+     ],
+     "record": [
+      {
+       "k": "local",
+       "label": "Foods out of ten that first grew in South Asia",
+       "unit": ""
+      },
+      {
+       "k": "americas",
+       "label": "Foods out of ten that first grew in the Americas",
+       "unit": ""
+      },
+      {
+       "k": "far",
+       "label": "The food that travelled furthest to reach you",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "For about how long has chilli been used in Indian cooking?",
+     "options": [
+      "About 5,000 years, since the Indus cities",
+      "About 2,000 years",
+      "About 500 years"
+     ],
+     "answer": 2,
+     "why": "About 500 years. Chilli plants were first grown by the peoples of Mexico and Central and South America. Portuguese ships brought them to India in the 1500s. Before that, the heat in Indian food came from black pepper, long pepper (pippali) and ginger. Tomatoes and potatoes arrived later still. If you chose 5,000 years, it is an easy guess to make: food that feels as if it has always been ours often has not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Month of the year (1 is January)",
+      "min": 1,
+      "max": 12,
+      "start": 6,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "The north-east monsoon. Steady winds blow from India towards Arabia and Africa. Ships loaded with pepper, cloth and beads sail home to the west."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "The winds are changing. Ships wait in port, and are repaired and loaded."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "The south-west monsoon. Strong winds blow from Africa and Arabia towards India. Ships from the Red Sea run before the wind and reach Kerala in about forty days. In the stormiest weeks the ports of the west coast close."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "The winds are turning again. Traders sell and buy while they wait."
+       },
+       {
+        "at": [
+         11,
+         12
+        ],
+        "say": "The north-east monsoon begins. The wind now blows from India towards the west: time to sail back."
+       }
+      ]
+     },
+     "do": "Slide through the twelve months and read which way the wind blows over the Arabian Sea.",
+     "see": "The wind reverses twice a year, as regularly as a clock. A sailor who knows this can cross the open sea to India in one season and be blown home in the next. The Roman writer Pliny gave the crossing as about forty days: roughly 3,200 km, or about 80 km a day, slower than walking pace but never stopping. The same reversal works in the Bay of Bengal, and carried ships between India's east coast and Southeast Asia. Traders had to stay for months in the foreign port waiting for the wind, and while they waited they learned languages, married, built places of worship and swapped ideas.",
+     "wish": "A simple map of the Arabian Sea with the coasts of East Africa, Arabia and India. A month slider turns the wind arrows round, and a small ship sails with them: towards Kerala from June to September, back to the west from November to February, and waiting in port in between."
+    },
+    {
+     "type": "know",
+     "title": "Trade is as old as cities",
+     "text": "The Indus cities traded by sea 4,500 years ago. Their long carnelian beads, the ones that took days to drill, were buried with the rulers of Ur in Mesopotamia. Their seals have been found in Iraq, Bahrain and Oman. Blue lapis lazuli came to them from the mountains of Afghanistan.\n\nTwo thousand years ago the trade was larger. A Greek-speaking sailor's handbook of about the 1st century CE lists the ports of India one by one and what each sold. The greatest was Muziris on the Kerala coast, where ships loaded black pepper. Tamil poems of the same age describe the handsome ships of the Yavanas (people from the west) arriving with gold and leaving with pepper. A papyrus now kept in Vienna records the loan for one voyage from Muziris, on a ship named Hermapollon, with a cargo worth a fortune. Thousands of Roman gold and silver coins have been dug up in Tamil Nadu and Kerala, and the Roman writer Pliny grumbled about how much gold flowed to India each year. At Arikamedu near Puducherry, Roman wine jars and local bead workshops were found together.\n\nIndia's other great export was cotton cloth. Cotton thread is known from Mehrgarh, and scraps of dyed cotton survived at Mohenjo-daro. Printed Indian cottons from centuries ago have been found in the dry soil of old Cairo in Egypt. English words keep the memory: 'calico' comes from Kozhikode (Calicut), and 'chintz' from the Hindi chheent.\n\nThe winds that made this possible were known to Indian, Arab and East African sailors long before Greek writers gave the credit to a Greek pilot named Hippalus.",
+     "unit": "sci.weather.monsoon-and-oceans"
+    },
+    {
+     "type": "know",
+     "title": "Africa's kingdoms on the same web",
+     "text": "South of Egypt, along the Nile in today's Sudan, lay Kush. Its city of Kerma was already large about 4,500 years ago. Around 750 BCE the kings of Kush conquered Egypt and ruled it for about a century. Later, at their capital Meroë, the Kushites smelted iron on a large scale, wrote in a script of their own, and built pyramids: more pyramids stand in Sudan today than in Egypt. Kush was often led by ruling queens with the title kandake. One of them, Amanirenas, fought the army of Rome about 25 BCE and won a peace treaty on good terms. The Meroitic script can be sounded out, but the language is still mostly not understood.\n\nIn Ethiopia the kingdom of Aksum traded with India through its Red Sea port; a hoard of gold coins of the Kushan kings of north India was found in an Ethiopian monastery.\n\nIn southern Africa stands Great Zimbabwe, built by ancestors of the Shona people between about 1100 and 1450 CE: walls of fitted granite blocks up to 11 metres high, with no mortar. Its rulers traded gold and ivory through ports on the Indian Ocean, and glass beads from India and dishes from China and Persia were found there.\n\nIn West Africa, the empire of Mali grew rich on gold and salt carried across the Sahara. When its ruler Mansa Musa travelled to Mecca in 1324 he gave away so much gold in Cairo that, a writer of the time reported, its price stayed low for years. Mali's city of Timbuktu became a city of scholars and books. In 2012, when the old manuscripts were in danger from fighting, the librarian Abdel Kader Haidara and many helpers smuggled hundreds of thousands of them to safety in metal trunks."
+    },
+    {
+     "type": "know",
+     "title": "East across the Bay of Bengal",
+     "text": "Traders, monks and craftspeople crossed between India and Southeast Asia for at least 2,000 years. Tamil merchant groups with names like 'The Five Hundred' and Manigramam left inscriptions in Tamil in Thailand (9th century), in Sumatra (1088 CE) and at the Chinese port of Quanzhou (1281 CE).\n\nIdeas travelled with them. Buddhism went from India to Sri Lanka, Southeast Asia, China, Korea and Japan. The scripts of Thai, Khmer, Burmese and Javanese all descend from the Brahmi family of southern India. The Ramayana was retold as the Ramakien in Thailand, the Reamker in Cambodia and the Kakawin Ramayana in Java. The great monuments of Borobudur in Java (about 800 CE) and Angkor Wat in Cambodia (about 1150 CE) use Indian ideas in ways found nowhere in India.\n\nThat last point matters. Some older books called this region 'Greater India', as if its people had only copied. Historians of Southeast Asia have shown that local rulers and artists chose what suited them and made it their own. Things flowed the other way too: cloves and nutmeg, areca nut, sugarcane, the banana and the outrigger boat all reached India from the east. And the contact was not always peaceful: in 1025 CE the fleet of the Chola king Rajendra I raided the ports of the Srivijaya kingdom in Sumatra and Malaya."
+    },
+    {
+     "type": "people",
+     "who": "Gertrude Caton-Thompson, Kathleen Kenyon and Dorothy Norie; Vimala Begley",
+     "when": "1929; 1989–1992",
+     "where": "Great Zimbabwe; Arikamedu, Puducherry",
+     "text": "When Europeans first saw Great Zimbabwe in the 1800s, many refused to believe that Africans had built it, and credited Phoenicians, Arabs or the Queen of Sheba. In 1929 the archaeologist Gertrude Caton-Thompson led an all-women team there, dug carefully through undisturbed layers, and reported that every find was African and medieval. An earlier digger, David Randall-MacIver, had said the same in 1905. Many settlers were furious, and as late as the 1970s the white-minority government of Rhodesia pressed its museum staff not to say that Africans built the walls. When the country became independent in 1980 it took the monument's name: Zimbabwe.\n\nAt Arikamedu, a famous dig of 1945 had presented the site as a Roman trading station. Vimala Begley led new excavations there from 1989 to 1992 and showed that the port was busy before the Roman trade began and long after it ended. It was an Indian port with foreign visitors, not a foreign outpost.",
+     "credit": "The builders of Great Zimbabwe were denied their own work for a century, for political reasons, against the evidence."
+    },
+    {
+     "type": "open",
+     "q": "Where exactly was Muziris, the great pepper port?",
+     "views": [
+      {
+       "who": "P. J. Cherian and the Kerala Council for Historical Research, who have dug at Pattanam near Kochi since 2007",
+       "view": "Pattanam is part of Muziris. It has Roman wine-jar pieces, West Asian pottery, beads, a brick wharf and a dug-out canoe, from the right centuries."
+      },
+      {
+       "who": "Some other historians and archaeologists",
+       "view": "The finds show a trading settlement, but nothing found so far names it Muziris. The old writers describe a river mouth, and the coast has been reshaped by floods, most famously in 1341. The main port may lie elsewhere, or under the sea or under silt."
+      },
+      {
+       "who": "What would settle it",
+       "view": "An inscription with the name, or the remains of the large warehouses and the temple that old texts mention. Neither has been found yet."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste your kitchen map in your book, or draw it again smaller. Write a menu for a meal that a Chola-age cook could have made, using nothing from the Americas. Add to your timeline: Muziris and the Roman trade (about 1 to 200 CE), Mansa Musa's journey (1324 CE), chilli reaches India (1500s CE).",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "kingdoms",
+   "n": 10,
+   "title": "Many Indias at once: Keeladi to Thanjavur, Kalinga to Assam",
+   "question": "After the Indus cities, who lived where in India, and how do we know their names?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take a coin from a purse and look at it as a historian. Whose symbol is on it? The four lions on Indian coins were carved for the emperor Ashoka about 2,250 years ago, on a pillar at Sarnath. How many scripts can you see? What year is it? What is it made of? A coin is a tiny official inscription. Most of what we know about India's old kingdoms comes from two things: coins, and words cut into stone and copper. Around a hundred thousand such inscriptions have been recorded in India, and more than half of them are in the south.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 40a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+       ],
+       [
+        "thin",
+        "M14 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+       ],
+       [
+        "paper",
+        "M62 40a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+       ],
+       [
+        "thin",
+        "M66 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+       ],
+       [
+        "fill",
+        "M26 46V36H30V32H38V36H42V46Z"
+       ],
+       [
+        "thin",
+        "M24 50L44 50"
+       ]
+      ],
+      "text": [
+       [
+        86,
+        44,
+        "₹ 5"
+       ],
+       [
+        86,
+        54,
+        "2019"
+       ],
+       [
+        34,
+        72,
+        "symbol"
+       ],
+       [
+        86,
+        72,
+        "value, year"
+       ]
+      ],
+      "caption": "The two faces of a coin. One face carries a state symbol. The other carries the value and the year."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Take a rubbing, read an inscription",
+     "need": "Three or four different coins, thin paper, a soft pencil or crayon, and a notebook for a walk.",
+     "steps": [
+      {
+       "t": "Lay thin paper over a coin, hold it still and rub gently with the side of the pencil until the picture comes through. Do both faces of each coin. People who study inscriptions take copies of stone carvings in a similar way, with damp paper and ink."
+      },
+      {
+       "t": "For each rubbing write down what the coin tells you for certain (the year, the value, the scripts) and what it leaves out (who earned it, what it bought)."
+      },
+      {
+       "t": "Put your coins in order from oldest to newest."
+      },
+      {
+       "t": "Now go on an inscription walk with a grown-up. Look for words fixed in stone or metal: a foundation stone on a school or bridge, a plaque at a temple, mosque, church or gurdwara, a name on an old gate, a statue's base. Copy three of them by hand, with their dates."
+      },
+      {
+       "t": "For each one ask: who paid for this stone? Who is named? Who did the work and is not named?"
+      }
+     ],
+     "record": [
+      {
+       "k": "oldcoin",
+       "label": "Year on your oldest coin",
+       "unit": ""
+      },
+      {
+       "k": "oldstone",
+       "label": "Oldest date you found on an inscription",
+       "unit": ""
+      },
+      {
+       "k": "scripts",
+       "label": "How many different scripts you saw",
+       "unit": ""
+      }
+     ],
+     "safety": "Never rub, chalk or touch the carvings on an ancient monument: copy them by drawing. Rubbing wears old stone away."
+    },
+    {
+     "type": "predict",
+     "q": "About 1,100 years ago, an inscription on a temple wall at Uttaramerur in Tamil Nadu set out how the village chose the members of its committees. How was it done?",
+     "options": [
+      "The king sent a list",
+      "The richest family chose",
+      "Names on palm-leaf tickets were put in a pot, and a child drew them out"
+     ],
+     "answer": 2,
+     "why": "Each ward wrote the names of those who qualified on palm-leaf tickets, the tickets went into a pot, and a young boy drew them out in front of the whole assembly. Members served a year and had to show accounts; anyone caught cheating was barred, along with their relatives. It is a remarkable record of self-government. It also had limits, and the inscription is plain about them: only men between 35 and 70 who owned land, had a house on their own plot and knew the sacred texts could have their names in the pot. Women, the landless and most castes were outside it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year (a minus sign means BCE)",
+      "min": -600,
+      "max": 1700,
+      "start": -600,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         -600,
+         -322
+        ],
+        "say": "Many states share the north; Magadha in Bihar grows strongest. The Buddha and Mahavira teach. Far south, a brick-built town stands by the Vaigai river at Keeladi. Iron is in use across the land."
+       },
+       {
+        "at": [
+         -321,
+         -185
+        ],
+        "say": "The Mauryas rule most of the subcontinent from Pataliputra (Patna). Ashoka's edicts name his free southern neighbours: the Cholas, Pandyas, Keralaputras and Satiyaputras."
+       },
+       {
+        "at": [
+         -184,
+         300
+        ],
+        "say": "Satavahanas in the Deccan. Kushans in the north-west. Kharavela in Kalinga (Odisha). In the Tamil country the Chera, Chola and Pandya kings, and the poets of the Sangam. Roman ships at Muziris."
+       },
+       {
+        "at": [
+         301,
+         600
+        ],
+        "say": "Guptas in the north; Vakatakas in the Deccan, where the Ajanta caves are painted; Pallavas at Kanchipuram; Kadambas in Karnataka, with the oldest known Kannada inscription; Kamarupa in Assam. Nalanda begins."
+       },
+       {
+        "at": [
+         601,
+         900
+        ],
+        "say": "Harsha in the north is stopped at the Narmada by Pulakeshin II of the Chalukyas. Pallavas carve Mamallapuram. Rashtrakutas cut the Kailasa temple at Ellora from one rock. Palas in Bengal and Bihar support Nalanda."
+       },
+       {
+        "at": [
+         901,
+         1300
+        ],
+        "say": "Cholas at Thanjavur; Hoysalas in Karnataka; Kakatiyas at Warangal under Queen Rudrama Devi; Eastern Gangas build Konark; the Delhi Sultanate from 1206, with Razia as Sultan from 1236 to 1240; the Ahoms enter Assam in 1228."
+       },
+       {
+        "at": [
+         1301,
+         1700
+        ],
+        "say": "Vijayanagara at Hampi from about 1336; the Bahmani and Deccan sultanates; the Gajapatis in Odisha; the Mughals from 1526; the Ahoms defeat a Mughal fleet at Saraighat in 1671; the Marathas rise."
+       }
+      ]
+     },
+     "do": "Slide slowly from 600 BCE to 1700 CE. At each stop, count how many different kingdoms are named.",
+     "see": "At no point in these 2,300 years is there one India under one ruler with one language. There are always several centres at once, in the south, the Deccan, the north, the east and the north-east, trading, fighting, marrying and borrowing from one another. A history that follows only one of them leaves most of the country out.",
+     "wish": "An outline map of the Indian subcontinent. A year slider from 600 BCE to 1700 CE lights up soft patches where each kingdom named in the words stood, so the child sees several at once and sees them shift."
+    },
+    {
+     "type": "know",
+     "title": "The Tamil south: poems, potsherds and three old kingdoms",
+     "text": "The oldest Tamil literature is called Sangam poetry: more than two thousand poems by several hundred poets, among them dozens of women, of whom Avvaiyar is the best known. Most scholars place the poems between about 300 BCE and 300 CE, though the dates are argued over. They are unusual among ancient writings because so many are about ordinary people: a mother waiting for a son, salt merchants with their carts, fishers, farmers, hill people, a hungry drummer. They name three ruling families: the Cheras in Kerala and western Tamil Nadu, the Cholas on the Kaveri river and the Pandyas at Madurai.\n\nFor a long time there were poems but few excavated towns to match them. Then, from 2014–15, archaeologists began digging at Keeladi, near Madurai on the Vaigai river. They found brick walls, drains, ring wells, furnaces, spindle whorls for spinning thread, dice, gold ornaments, and pieces of pots with people's names scratched on them in the Tamil-Brahmi script. Ordinary people there could write their names. At Kodumanal, in western Tamil Nadu, there was a town of gem-cutters and iron-workers; at Adichanallur, a huge burial ground of large clay urns.\n\nHow old these places are is one of the liveliest arguments in Indian archaeology today, and it comes at the end of this session.\n\nOne work from this age still does its job. The Kallanai, a stone dam across the Kaveri near Tiruchirappalli, is credited by tradition to the Chola king Karikala about 2,000 years ago. It was strengthened in the 1800s, and it still turns river water into the canals of the delta.",
+     "unit": "sci.india.heritage"
+    },
+    {
+     "type": "know",
+     "title": "Cholas and Vijayanagara: what the stones say about ordinary people",
+     "text": "The later Cholas ruled from the Kaveri delta from about 850 to 1279 CE. In 1010 CE King Rajaraja I completed the great temple at Thanjavur, with a tower more than 60 metres high. Its base is covered in inscriptions, and they are less about the king than you might expect. They list the temple's staff: four hundred dancers, each by name, with the number of the house she was given and the village she came from; and also singers, drummers, accountants, tailors, lamp-lighters, washermen, goldsmiths and carpenters, with what each was paid. For once, working people were written into stone.\n\nChola metalworkers cast bronze figures by the lost-wax method: a model in wax, coated in clay, the wax melted out and metal poured in. Families at Swamimalai still cast this way. Queen Sembiyan Mahadevi, in the 900s, had many brick temples rebuilt in stone and ordered some of the finest bronzes; a whole style is named after her.\n\nFrom about 1336 the city of Vijayanagara, at Hampi on the Tungabhadra in Karnataka, was the capital of a kingdom covering most of the south, where Kannada, Telugu, Tamil and Sanskrit were all used at court. Visitors from Persia and Portugal in the 1400s and 1500s described markets selling everything from roses to rubies, and canals built then still water fields today. The city was sacked in 1565 after a battle against an alliance of Deccan sultanates. Two women writers of that world: Gangadevi, a princess who wrote a Sanskrit poem about her husband's campaign to Madurai, and Molla, a potter's daughter who wrote a Ramayana in clear, everyday Telugu.",
+     "unit": "sci.india.unity-in-diversity"
+    },
+    {
+     "type": "know",
+     "title": "North, east and north-east",
+     "text": "About 261 BCE Ashoka's army conquered Kalinga, today's Odisha. In one of his own edicts he gives the cost: a hundred thousand killed, a hundred and fifty thousand carried away, and many more dead afterwards. He says that this now pains him. It is very rare for a ruler to carve his regret for a victory into rock. Remember, though, the question from session one: this is the conqueror's account. No inscription gives Kalinga's side. Some generations later Kalinga had its own strong king, Kharavela, whose inscription in a cave near Bhubaneswar lists his deeds year by year.\n\nAt Nalanda in Bihar a great monastery and place of learning grew from about the 5th century CE and lasted some seven hundred years. Students came from China, Korea, Tibet and Indonesia. The Chinese monk Xuanzang studied there in the 630s and described its libraries and debates.\n\nIn Assam, the Ahoms, who came across the hills from the east in 1228, ruled for about six hundred years and kept year-by-year chronicles called buranjis, first in their own Tai language and later in Assamese. Their royal burial mounds at Charaideo joined the World Heritage list in 2024. In Kashmir, Kalhana wrote a history of the valley's rulers in 1148–49 and said that a historian must be free of love and hatred; he gives a long account of the powerful Queen Didda. In Gujarat, Queen Udayamati had the stepwell called Rani ki Vav built at Patan about 1063 CE: seven levels of stairs and sculpture going down to the water."
+    },
+    {
+     "type": "people",
+     "who": "Vijaya Ramaswamy and Leslie Orr",
+     "when": "1980s to 2020",
+     "where": "Tamil Nadu; Delhi; Montreal",
+     "text": "Temple inscriptions are hard to read: old script, old Tamil, thousands of them, mostly about gifts of land, sheep and lamps. Vijaya Ramaswamy (1953–2020) went through them looking for weavers, and wrote the history of South India's handloom communities over a thousand years: where they lived, what taxes they paid, how they protested and moved away when taxes were too heavy. She also wrote about women saints and working women. Leslie Orr read thousands of Chola-period inscriptions looking for 'temple women', and found that they were recorded mostly as donors with property of their own, not as the helpless figures later writers imagined.",
+     "credit": "The inscriptions were first copied, village by village, by epigraphists of the Archaeological Survey and their local assistants over more than a century. Without those copies none of this could be read."
+    },
+    {
+     "type": "open",
+     "q": "How old are town life and writing in Tamil Nadu?",
+     "views": [
+      {
+       "who": "The Tamil Nadu State Department of Archaeology (K. Rajan, R. Sivanantham and colleagues)",
+       "view": "Charcoal from Keeladi, tested in laboratories abroad, gave a date of about 580 BCE for a layer with Tamil-Brahmi writing. So town life and literacy on the Vaigai go back to the 6th century BCE, the same time as the cities of the Ganga plain. In 2025 the department also reported dates for iron from Sivagalai as early as about 3300 BCE, which would be among the earliest iron anywhere."
+      },
+      {
+       "who": "K. Amarnath Ramakrishna, who led the first two seasons at Keeladi for the Archaeological Survey of India before being transferred in 2017",
+       "view": "His report places the earliest phase of Keeladi between the 8th and 5th centuries BCE."
+      },
+      {
+       "who": "The Archaeological Survey of India, in 2025",
+       "view": "It asked for the report to be revised, saying the earliest dates need more evidence and that the first phase may begin no earlier than about 300 BCE. He declined to change his findings. The matter has become a public dispute between the state and the central government."
+      },
+      {
+       "who": "Specialists in scripts",
+       "view": "Earlier, Iravatham Mahadevan dated the oldest Tamil-Brahmi to about the 3rd or 2nd century BCE. Potsherds with Brahmi letters from Anuradhapura in Sri Lanka and from Tamil Nadu have since pushed many scholars towards earlier dates. How much earlier depends on whether each dated charcoal truly belongs with each inscribed sherd."
+      },
+      {
+       "who": "What would help",
+       "view": "Full publication of every trench and date, more dates on short-lived seeds, and independent laboratories repeating the iron results. Pride in a region's past is a fair feeling, and it is a separate thing from the evidence, in Tamil Nadu and everywhere else."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste your coin rubbings in order of age. Copy one inscription from your walk and answer under it: who paid, who is named, who is missing? Choose one stop on the slider and add all its kingdoms to your timeline strip, one above another, to show that they existed at the same time.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "endings",
+   "n": 11,
+   "title": "When a city empties: endings, and what really ends",
+   "question": "What happened to the Indus cities? Did the people vanish?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Is there a locked-up house, a closed cinema, a dry well or a dead factory near where you live? Ask a grown-up why it was left. You will rarely get one reason. 'The owner died, and the children were abroad, and the roof leaked, and the road moved.' The people did not vanish. They went somewhere. Hold on to that as we look at the end of the Indus cities, because for a long time books told that story as a mystery with one villain.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 30H36V60H10Z"
+       ],
+       [
+        "paper",
+        "M42 22H68V60H42Z"
+       ],
+       [
+        "soft",
+        "M74 34H100V60H74Z"
+       ],
+       [
+        "thin",
+        "M4 60L116 60"
+       ],
+       [
+        "thin",
+        "M74 34L100 60M100 34L74 60"
+       ],
+       [
+        "fill",
+        "M20 46H26V60H20Z"
+       ],
+       [
+        "fill",
+        "M52 44H58V60H52Z"
+       ],
+       [
+        "cut",
+        "M96 70L114 70M111.4 71.4L114 70L111.4 68.6"
+       ]
+      ],
+      "text": [
+       [
+        87,
+        28,
+        "left empty"
+       ],
+       [
+        60,
+        76,
+        "where did they go?"
+       ]
+      ],
+      "caption": "A street of three houses. Two have doors. The third is crossed out as empty, and an arrow points away along the road."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A river that will not stay put",
+     "need": "A baking tray or a large plate; damp sand or fine soil; a mug of water; five small pebbles; a book. Do this outdoors or in a bathroom.",
+     "steps": [
+      {
+       "t": "Fill the tray with damp sand, a finger deep, and smooth it. Prop one end on the book to make a gentle slope."
+      },
+      {
+       "t": "Pour a thin, steady trickle of water at the top and let it cut a channel. Draw the channel's path in your notebook."
+      },
+      {
+       "t": "Place five pebbles along the bank of your river. These are towns."
+      },
+      {
+       "t": "Keep pouring for another minute, sometimes faster, as in a flood. Watch the bends. Does the channel stay where it was?"
+      },
+      {
+       "t": "Now slide a pencil under one side of the tray to tilt it slightly sideways, as an earthquake might tilt the land. Pour again. Count the towns that are no longer beside the water."
+      },
+      {
+       "t": "Last, pour only a few drops at a time, as in a run of weak monsoons. How far down the tray does the water get now?"
+      }
+     ],
+     "record": [
+      {
+       "k": "lost",
+       "label": "Towns out of five that lost their river",
+       "unit": ""
+      },
+      {
+       "k": "reach",
+       "label": "Did the weak trickle reach the bottom of the tray? (yes or no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Between about 1900 and 1700 BCE the big Indus cities shrank and emptied. What does the evidence say happened to most of the people?",
+     "options": [
+      "Invaders killed them",
+      "A single great flood drowned them",
+      "They moved, mostly east and south, into smaller towns and villages"
+     ],
+     "answer": 2,
+     "why": "In the centuries when the cities shrank, the number of villages in Haryana, western Uttar Pradesh and Gujarat went up. People moved towards better-watered land and lived in smaller settlements. The invasion idea was put forward in 1947 by Mortimer Wheeler, pointing to groups of skeletons at Mohenjo-daro. In 1964 George Dales went through the records and showed that the skeletons came from different times and were not the dead of one battle, and that the city has no layer of burning or destruction. If you chose invasion, you chose what was printed in schoolbooks for decades."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year BCE (slide left to move forward in time)",
+      "min": 1300,
+      "max": 2600,
+      "start": 2600,
+      "unit": "BCE",
+      "show": [
+       {
+        "at": [
+         2201,
+         2600
+        ],
+        "say": "The cities are at their height. Seals, weights and bricks are the same from Gujarat to Punjab. Ships carry beads to Mesopotamia."
+       },
+       {
+        "at": [
+         1901,
+         2200
+        ],
+        "say": "Records of ancient rainfall from a cave in Meghalaya and from a dried-up lake in Haryana show the summer monsoon growing weaker. Mesopotamia and Egypt are in trouble in the same centuries. The cities carry on, more crowded."
+       },
+       {
+        "at": [
+         1701,
+         1900
+        ],
+        "say": "The cities shrink. Drains are no longer cleaned; houses are built across streets. Seals with writing and the cube weights go out of use. Sea trade with Mesopotamia fades. New villages appear to the east and in Gujarat."
+       },
+       {
+        "at": [
+         1300,
+         1700
+        ],
+        "say": "Village life. No cities and no script, but the same crops (with more rice and millets), pottery, bangles, carts and crafts carry on. New people and languages arrive from the north-west and mix with those already here."
+       }
+      ]
+     },
+     "do": "Start at 2600 BCE and slide slowly to the left, towards 1300 BCE. Read each stage.",
+     "see": "There is no single day on which the Indus civilisation ended. It took two or three hundred years, which is ten generations. A child born in the middle of it might have noticed only that grandmother's stories were about a bigger, busier town.",
+     "wish": "A river seen from above with five small towns on its banks. A slider for time slowly thins the river and shifts its course, and the towns left without water fade while new small villages appear further east."
+    },
+    {
+     "type": "know",
+     "title": "The suspects",
+     "text": "Here are the causes researchers argue for. Most now think several worked together.\n\nA weaker monsoon. About 4,200 years ago the summer rains weakened for a long time. One record is a stalagmite, a stone column that grows drop by drop, in Mawmluh cave in Meghalaya; geologists have named the present chapter of Earth's history the 'Meghalayan Age' after it. Another is at Kotla Dahar, a dried lake in Haryana, where the shells of water snails who lived there keep a chemical trace of how much the lake was drying.\n\nRivers that moved or failed. Many Indus towns lay along the Ghaggar-Hakra, now a seasonal stream that dies in the desert. In 2012 Liviu Giosan's team argued that it had been a monsoon-fed river which dwindled as the rains weakened. In 2017 Ajit Singh, Sanjeev Gupta and colleagues showed that the Sutlej, a Himalayan river that had once flowed down this valley, had left it about 8,000 years ago, long before the cities. So those towns were built beside a small river to begin with, perhaps because a gentle river was safer than a violent one. Many people identify the Ghaggar-Hakra with the Sarasvati praised in the Rigveda; scholars disagree about that, and about what it would mean for dates.\n\nLost trade. Mesopotamia, the best customer, was itself in turmoil.\n\nSickness and violence. Skeletons from the last period at Harappa show more injuries and more signs of infectious disease than earlier ones.\n\nYour sand tray showed two of these. A river does not need a villain in order to move.",
+     "unit": "sci.weather.climate-change"
+    },
+    {
+     "type": "know",
+     "title": "Who came, who stayed: an argument still going on",
+     "text": "Most languages of north India today, including Hindi, Bengali, Marathi and Punjabi, as well as Sanskrit, belong to the Indo-European family, which also includes Persian, Greek and English. Most languages of the south belong to the Dravidian family. Others belong to the Austroasiatic family (Santali, Khasi, Mundari) and the Tibeto-Burman family (many languages of the north-east). How did this pattern come about?\n\nIn 2019 two studies of ancient DNA were published by large teams that included Vasant Shinde, Niraj Rai, Vagheesh Narasimhan and David Reich. One read the genome of the woman buried at Rakhigarhi whom you met in session four. Her ancestry was a mixture already old in the region, and she had none of the ancestry found in herders of the Central Asian grasslands. The other study found that this grassland ancestry appears in South Asia after about 2000 BCE, and is present, in different amounts, in most Indians today, mixed with the ancestry of the Indus people and of still earlier inhabitants.\n\nMost geneticists and linguists read this as people moving in from the north-west in the centuries after the cities declined, bringing early Indo-European speech, and mixing with those already here. It was not a conquest that destroyed the cities, which were already emptying. Some scholars in India argue instead that the Indo-European languages began in India and spread outwards, and some of the scientists on those very teams have stressed in public how much of the ancestry is local. The same data are being read in different ways, and one woman's genome is a small scoop, as you saw in session one.\n\nWhat is not in doubt is that nearly everyone in South Asia today descends from several of these groups together. Nobody is 'pure' anything.",
+     "unit": "sci.genetics.reading-genomes"
+    },
+    {
+     "type": "know",
+     "title": "Other endings, and the people who did not vanish",
+     "text": "The Maya. Between about 800 and 950 CE the great cities of the southern Maya lowlands, in today's Guatemala and southern Mexico, stopped raising monuments and were left to the forest. Lake mud and cave records show severe droughts in those years; there was also constant war between cities, and crowded land. But cities in the north, such as Chichén Itzá, flourished afterwards, and more than six million Maya people live in the region today, speaking about thirty Mayan languages.\n\nThe Inca. Their state fell in 1532–33 to a few hundred Spanish soldiers. That is less strange than it sounds: a disease brought from Europe had already swept through the Andes and is thought to have killed the emperor, two of his sons were at war over the throne, and many peoples the Inca had conquered sided with the newcomers. Quechua, the language of the Inca, is still spoken by millions.\n\nRapa Nui (Easter Island). A famous account says the islanders cut down all their trees to move their giant statues and destroyed their own society. The researchers Terry Hunt and Carl Lipo argue that rats who arrived with the first canoes ate the palm seeds, that the islanders coped well, and that the real disaster came in the 1860s with slave raids and disease from outside.\n\nIn each case, ask what ended. Usually it was the rulers, the big buildings and the record-keeping. The farmers, the languages, the recipes and the craft skills went on, changed."
+    },
+    {
+     "type": "people",
+     "who": "Yama Dixit; Gwen Robbins Schug and Veena Mushrif-Tripathy",
+     "when": "2012 to 2014",
+     "where": "Kotla Dahar, Haryana; Harappa; Pune",
+     "text": "Yama Dixit, working with David Hodell and Cameron Petrie, drilled into the bed of the vanished lake at Kotla Dahar, picked out the shells of snails who had lived there thousands of years ago, and measured the kinds of oxygen locked in them. In a drying lake the heavier kind builds up. The shells showed the lake shrinking sharply about 4,100 years ago: direct evidence of failing rain from inside the Indus region itself. Gwen Robbins Schug, Veena Mushrif-Tripathy and their colleagues re-examined skeletons dug up at Harappa decades before. They found that injuries and signs of leprosy and tuberculosis became more common in the city's last period, and that some people, to judge by their graves, were treated as outsiders. Hard times did not fall on everyone equally.",
+     "credit": "The bones had lain in museum stores for sixty years or more before anyone asked them these questions."
+    },
+    {
+     "type": "open",
+     "q": "Is 'collapse' even the right word?",
+     "views": [
+      {
+       "who": "Jared Diamond, in 'Collapse' (2005)",
+       "view": "Yes. Societies have destroyed themselves by wearing out their land and water, and we should learn from them."
+      },
+      {
+       "who": "Joseph Tainter, in 1988",
+       "view": "Societies grow more and more complicated to solve their problems, until the cost of all that organisation is more than people gain from it. Then becoming simpler is a sensible choice, not a disaster."
+      },
+      {
+       "who": "Patricia McAnany, Norman Yoffee and the writers of 'Questioning Collapse' (2010)",
+       "view": "The word hides the survivors. People adapted, moved and carried on, and their descendants are alive and often still on the same land. 'Collapse' is how it looks if you only care about kings and monuments."
+      },
+      {
+       "who": "Many descendants, such as Maya communities today",
+       "view": "We did not disappear. Calling our ancestors a 'lost civilisation' has been used to treat the living as if they had no claim to their own past."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the path of your sand-tray river before and after, with the five towns. Ask an older person in your family: 'Why did our family leave the last place we lived?' Write down every reason they give. Was there only one? On your timeline, mark 'about 1900 BCE: Indus cities begin to empty' and draw an arrow onward, not a full stop.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "museum",
+   "n": 12,
+   "title": "Your own museum: the history only your family can write",
+   "question": "Can I be a historian of my own family, and what will I do about the people nobody wrote down?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "What is the oldest thing in your home that a person made? A brass lamp, a grinding stone, a sewing machine, a wedding photograph, a prayer book, a trunk, a recipe nobody has written down? In eleven sessions you have used every tool of the historian: things, writing and spoken memory; layers and timelines; measuring; asking who is missing. All of it works on a family as well as on a city. And for your family there is something no professor has: you can still ask.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 12H112V64H8Z"
+       ],
+       [
+        "thin",
+        "M8 40L112 40"
+       ],
+       [
+        "soft",
+        "M16 22H32V38H16Z"
+       ],
+       [
+        "soft",
+        "M40 30a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       ],
+       [
+        "soft",
+        "M66 38L74 20L82 38Z"
+       ],
+       [
+        "soft",
+        "M92 24H104V38H92Z"
+       ],
+       [
+        "paper",
+        "M16 44H32V50H16Z"
+       ],
+       [
+        "paper",
+        "M40 44H56V50H40Z"
+       ],
+       [
+        "paper",
+        "M66 44H82V50H66Z"
+       ],
+       [
+        "paper",
+        "M90 44H106V50H90Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "our family museum"
+       ],
+       [
+        60,
+        72,
+        "each thing has a label"
+       ]
+      ],
+      "caption": "A shelf holding four objects in a row. Under each object is a small label card."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build the museum",
+     "need": "An elder to talk to (in person or on the phone); five to eight family objects or photographs, borrowed with permission; small cards or cut paper for labels; your timeline strip, or a new one; a table or shelf; a notebook.",
+     "steps": [
+      {
+       "t": "The interview. Ask the oldest person you can reach these five questions, and write the answers in their own words. Where were you born, and what was the house like? What work did your mother do, and your grandmother? What did you eat on an ordinary day? What was the biggest change you saw? Who in our family is hardly ever talked about?"
+      },
+      {
+       "t": "If you can, ask a second relative about one of the same events. Where their stories differ, write down both. Do not choose a winner."
+      },
+      {
+       "t": "Choose five to eight objects. For each, write a label with five lines. What it is. Who made or used it. When, with the word 'about' if you are not sure. Where. How we know: is your source the thing itself, something written, or someone's memory?"
+      },
+      {
+       "t": "Make a family timeline with a scale that fits. Try 1 cm for every 2 years: a hundred years is then 50 cm. Mark births, moves, marriages, jobs, and one or two events from the wider world that your family lived through."
+      },
+      {
+       "t": "Draw a map with an arrow for every move your family made that anyone remembers."
+      },
+      {
+       "t": "Make one label for a person who is missing: someone whose name, face or work has not come down to you. Write what you do know and what you could not find out."
+      },
+      {
+       "t": "Open the museum. Invite your family, guide them round, and ask each visitor to add one thing you did not know."
+      }
+     ],
+     "record": [
+      {
+       "k": "oldest",
+       "label": "The oldest date in your museum",
+       "unit": ""
+      },
+      {
+       "k": "objects",
+       "label": "Objects on show",
+       "unit": ""
+      },
+      {
+       "k": "gens",
+       "label": "Generations back that you can name at least one person",
+       "unit": ""
+      },
+      {
+       "k": "gmothers",
+       "label": "Great-grandmothers whose names you found, out of 4",
+       "unit": ""
+      },
+      {
+       "k": "gfathers",
+       "label": "Great-grandfathers whose names you found, out of 4",
+       "unit": ""
+      }
+     ],
+     "safety": "Ask before borrowing. Some memories are painful: if someone does not want to answer, thank them and move on. Their silence is theirs to keep."
+    },
+    {
+     "type": "predict",
+     "q": "You have 2 parents by birth, 4 grandparents and 8 great-grandparents. How many great-great-grandparents?",
+     "options": [
+      "10",
+      "12",
+      "16"
+     ],
+     "answer": 2,
+     "why": "Sixteen. Each step back doubles the number: 2, 4, 8, 16. If you said 10 or 12 you were adding, and this pattern multiplies, like the Harappan weights. Now look at your record: how many of your 8 great-grandparents can you name? Most people can name only a few, and in many families the men's names are remembered better than the women's. Your family may also include people joined to you by adoption, by care and by marriage; they are your history as much as anyone."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       6,
+       3
+      ],
+      "what": "Generations back"
+     },
+     "do": "Each level is one generation further back. Slide from 1 (your parents) to 6 and count the people in the last row.",
+     "see": "Six generations back, about 150 years ago, there were 64 people whose lives all had to happen for you to be here. Each had work, a language, favourite foods, fears and jokes. A written family tree usually follows one line of fathers and leaves out the other 63. You named {gmothers} of your great-grandmothers and {gfathers} of your great-grandfathers. The gap between those two numbers, in your family and in most, is what historians like Uma Chakravarti have spent their lives trying to close."
+    },
+    {
+     "type": "know",
+     "title": "You are now a source",
+     "text": "Every label you wrote is a claim about the past, and someone may read it long after you. So write it as you wished the ancient scribes had.\n\nSay how you know. 'Paati's brass lamp, bought about 1960, according to Paati' is worth far more than 'old lamp'.\n\nSay 'about' when you are not sure, and say what you could not find out. A gap honestly marked helps the next historian. A gap filled with a guess misleads them.\n\nKeep both versions when people disagree. The disagreement is itself a piece of evidence about your family.\n\nNotice what kind of family history survives. Families that owned land or held office often have papers, deeds and photographs. Families who worked on other people's land, who were kept from schooling because of caste or because they were girls, who crossed a border in 1947 with what they could carry, or who moved from place to place for work, often have few papers or none. That does not mean they have less history. Their archive is memory, song, recipe and skill, and it is lost unless someone writes it down. You can.",
+     "unit": "sci.family.my-family"
+    },
+    {
+     "type": "math",
+     "title": "Counting your ancestors back to the Indus",
+     "text": "Use doubling, and about 25 years for each generation.",
+     "worked": [
+      {
+       "t": "Ten generations back is about 250 years ago. The number of ancestors in that one row:",
+       "eq": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024"
+      },
+      {
+       "t": "Twenty generations back, about 500 years ago:",
+       "eq": "1,024 × 1,024 = more than a million"
+      },
+      {
+       "t": "Thirty generations back, about 750 years ago, in Chola times:",
+       "eq": "more than a thousand million"
+      },
+      {
+       "t": "But the whole world then held only a few hundred million people. So the same people must appear in your tree again and again, by many different paths, and in everyone else's tree too."
+      },
+      {
+       "t": "How many generations to the Indus cities, about 4,600 years ago?",
+       "eq": "4600 ÷ 25 = 184 generations"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many ancestors are in the row seven generations back?",
+       "a": "128. Double 64.",
+       "hint": "The tree showed 64 at six."
+      },
+      {
+       "q": "If everyone alive in a region a few thousand years ago who has any descendants today is an ancestor of nearly everyone there now, what does that say about a claim that one group alone descends from the people of the Indus cities?",
+       "a": "It cannot be right. The doubling means those people's descendants are spread through a vast number of families, across South Asia and beyond, mixed with everyone who came before and after.",
+       "hint": "Think about how fast the number of ancestors outgrows the number of people."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Hema Rairkar and Guy Poitevin; the women singers of Maharashtra; P. Sainath; Urvashi Butalia; Guneeta Singh Bhalla",
+     "when": "1990s to today",
+     "where": "Maharashtra; Delhi; Punjab; across India",
+     "text": "Remember grinding grain in session three? For centuries women in the villages of Maharashtra sang as they turned the grindstone before dawn: short songs about work, mothers, brothers, hard marriages, the saint-poets and Dr Ambedkar. Nobody wrote them down. From the 1990s Hema Rairkar and Guy Poitevin, with a team of village women, collected more than a hundred thousand of these songs from over three thousand singers. They can be read and heard in the People's Archive of Rural India, which the journalist P. Sainath founded in 2014 to record the lives of ordinary working people. In the same spirit Urvashi Butalia spent years listening to women who had lived through the Partition of 1947 and published their accounts in 1998, and Guneeta Singh Bhalla began an archive in which volunteers have recorded thousands of Partition memories before the last witnesses are gone.",
+     "credit": "The singers are the authors. The archive lists each of them by name and village."
+    },
+    {
+     "type": "open",
+     "q": "Who should keep the things of the past?",
+     "views": [
+      {
+       "who": "Large museums such as the British Museum",
+       "view": "Great collections let visitors from everywhere compare all the world's cultures in one place, and objects taken long ago are now cared for and studied there."
+      },
+      {
+       "who": "Governments and communities of the places the objects came from, including Egypt, Nigeria, Greece and India",
+       "view": "Many of these things were taken by force or by unfair deals under foreign rule. They belong where their makers' descendants live. Germany began returning Benin bronzes to Nigeria in 2022, and Australia returned a stolen Chola bronze Nataraja to India in 2014."
+      },
+      {
+       "who": "Volunteer groups such as the India Pride Project",
+       "view": "Many temple bronzes were stolen in recent decades, not centuries ago. Ordinary people can trace them by matching old photographs with auction catalogues, and have helped bring a number home."
+      },
+      {
+       "who": "A question nearer home",
+       "view": "When India and Pakistan were divided in 1947, the finds from the Indus cities were divided as well. The small bronze 'Dancing Girl' of Mohenjo-daro is in New Delhi and the 'Priest-King' is in Karachi. People on both sides are descendants of that civilisation. Who should hold its things?"
+      },
+      {
+       "who": "Your own museum",
+       "view": "The lamp is on your shelf, but the story came from your grandmother. Who owns the story? What did she ask you to leave out?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy every museum label into your book, and draw or photograph each object beside its label. Paste in the family timeline and the map of moves. Give the 'missing person' label a page to itself.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Last page. Write three things you now know about the past, three things nobody knows yet, and the one question you most want to dig for next. Sign and date it. It is a source now.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of the Past",
+  "closing": "By the end your child has a book in their own hand: a shelf dig and the three questions a historian asks of every source, a timeline strip drawn to scale that has grown with every sitting, a grinding-stone page with their own minutes worked out, a planned city block and a 1 : 2 : 4 brick, a table of things weighed on a hanger balance with four doubling weights, a seal and its print, a labelled shaduf, their age in Maya numbers and a knotted cord record, a map of where the food in their kitchen first grew, coin rubbings and a copied inscription, a river that moved in a sand tray, and one real thing they made at the end: a museum of their own family, with labels that say how each fact is known, a map of the family's moves, and a page for a person nobody wrote down. They also have a list of questions that historians have not yet answered."
+ }
+}

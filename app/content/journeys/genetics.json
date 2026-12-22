@@ -1,0 +1,2681 @@
+{
+ "id": "genetics",
+ "name": "Genetics and Life",
+ "for": [
+  "Genetics",
+  "Life"
+ ],
+ "match": [
+  "genetics",
+  "gene",
+  "genes",
+  "dna",
+  "rna",
+  "heredity",
+  "inherit",
+  "inheritance",
+  "genome",
+  "chromosome",
+  "cell",
+  "cells",
+  "life"
+ ],
+ "about": "Twelve sittings that take a child who loves living things from the question 'what is alive?' to cells, DNA and RNA, how a gene makes a protein, Mendel's peas, why brothers and sisters differ, mutations, blood groups, the people who found the double helix, the three billion letters of the genome, the seed keepers and gene editors of India and the world, and what genes can never tell us about a person or a people. Each sitting has something real to do with things from an ordinary home, from pulling DNA out of a banana to tossing coins for pea plants, and adds a page to a book that ends with a family tree made kindly.",
+ "sessions": [
+  {
+   "id": "alive",
+   "n": 1,
+   "title": "What does being alive mean?",
+   "question": "A dry seed sits still for a year. A flame moves, grows and spreads. Which one is alive, and how can anyone tell?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look around the kitchen. A dry moong seed in a jar does nothing you can see. A spoon of curd sits quietly. A stone on the windowsill sits quietly too. A flame on the stove dances, eats gas and can spread. Before you read on, decide for yourself: which of these four are alive? Today you test your own answer.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M14 44A8 5 0 1 0 30 44A8 5 0 1 0 14 44Z"
+       ],
+       [
+        "red",
+        "M60 56C50 50 54 38 60 28C66 38 70 50 60 56Z"
+       ],
+       [
+        "dark",
+        "M88 52L92 40L102 37L110 44L108 54L96 57Z"
+       ],
+       [
+        "thin",
+        "M8 62L112 62"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        72,
+        "moong seed"
+       ],
+       [
+        60,
+        72,
+        "flame"
+       ],
+       [
+        99,
+        72,
+        "stone"
+       ],
+       [
+        60,
+        12,
+        "who is alive?"
+       ]
+      ],
+      "caption": "A moong seed, a flame and a stone in a row, with the question: who is alive?"
+     }
+    },
+    {
+     "type": "try",
+     "title": "The alive-or-not sort",
+     "need": "Paper and pencil. Ten dry moong seeds (or any whole dal or rajma), ten small stones, two scraps of cloth, water. Things to look at: a spoon of curd, a potato or onion from the basket, a fallen leaf, a running fan, a pinch of salt, a flame (a grown-up lights the stove or a diya and you only look).",
+     "steps": [
+      {
+       "t": "Rule three columns on a page: ALIVE, NOT ALIVE, NOT SURE. Write each of these in the column you believe: moong seed, stone, curd, potato, fallen leaf, fan, salt, flame, yourself, and one animal you can see from the window."
+      },
+      {
+       "t": "Now test every one with the same five questions. Do they take in food or energy? Do they grow? Do they make more of their own kind? Do they answer when the world around them changes? Do they keep their inside steady when the outside changes? Put a tick or a cross for each."
+      },
+      {
+       "t": "Move anything you have changed your mind about. NOT SURE is an honest column. Scientists use that column too."
+      },
+      {
+       "t": "Wrap ten moong seeds in a wet cloth and ten small stones in another wet cloth. Keep both damp in a bowl. Look again tomorrow and the day after."
+      }
+     ],
+     "record": [
+      {
+       "k": "notSure",
+       "label": "How many things ended in NOT SURE",
+       "unit": ""
+      },
+      {
+       "k": "sprouted",
+       "label": "Seeds that sprouted after two days (fill in later)",
+       "unit": "out of 10"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A dry moong seed has been in a jar for a whole year without growing, eating or moving. What do most biologists say about the seed?",
+     "options": [
+      "The seed is dead, and water brings a new life",
+      "The seed is alive, and waiting",
+      "The seed is a thing, like a stone, until water arrives"
+     ],
+     "answer": 1,
+     "why": "Alive and waiting. Inside the seed is a tiny plant made of whole cells, working so slowly that nothing shows. Water wakes them. If you chose another answer, notice why: none of the five questions gets a clear yes from a dry seed, and yet your wet cloth will show who was alive. In 2005, Sarah Sallon and Elaine Solowey in Israel planted date seeds about two thousand years old, found at the old fort of Masada. One of them grew into a palm."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Test number",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Test 1: living beings move. But a banyan stays in one place for centuries, and a flame and a river move all day. This test fails both ways."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Test 2: living beings grow. But salt crystals grow, and so do icicles and sand dunes. A grown-up grandmother has stopped growing and is fully alive."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Test 3: living beings take in food. A flame takes in wax or gas and air, and gives out waste gases. A dry seed takes in nothing for years."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Test 4: living beings make more of their own kind. Fire spreads into more fires. A mule, the child of a horse and a donkey, almost never has children, and nobody doubts that a mule is alive."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Test 5: living beings answer the world around them. A touch-me-not folds her leaves. But a thermostat answers heat, and a phone answers your finger."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Test 6: living beings are made of cells and carry instructions, copied from parent to child, that can change over many generations. Every being we agree is alive passes this one. A virus carries the instructions but has no cell of their own. So even this test leaves someone at the border."
+       }
+      ]
+     },
+     "do": "Slide through the six tests, one at a time. For each, think of one living being who fails the test, and one thing that is not alive that passes.",
+     "see": "No single test sorts the world cleanly. Biologists use several signs together, and even then a few cases stay at the border. That is how the question really stands today."
+    },
+    {
+     "type": "know",
+     "title": "What we can say, and where the border is",
+     "text": "Nobody has a definition of life that every scientist accepts. What we have is a list of signs that living beings on Earth share. They are made of one or more cells. They take in energy and materials and use them to build and mend themselves. They keep their insides steady. They answer what happens around them. They make more of their kind, and they pass on written instructions for building a body. Over many generations those instructions change, so living kinds change too. One being need not show every sign at every moment: your dry seed shows almost none, and a mule will not have children.\n\nThe instructions are the heart of this journey. In every living being we know, they are kept in very long molecules called DNA, with a partner molecule called RNA. DNA and RNA are not lifeless code sitting on a shelf. They fold, pair up, get read, get mended and do work. In this journey they are called 'they', as every living being is.\n\nViruses stand at the border. A virus is a short set of instructions, DNA or RNA, inside a coat of protein. Outside a cell, a virus does nothing at all: no feeding, no growing. Inside a cell, they use the cell's own workers to make thousands of copies of themselves, and their instructions change over generations just as ours do. Some viruses are surprisingly large. Mimivirus, found in water from a cooling tower in Bradford, England, in 1992, was taken for a bacterium for years and was recognised as a virus only in 2003. They carry more instructions than some bacteria do.\n\nSo are viruses alive? Scientists disagree, and you will see their reasons below. Here is what we know so far: life is easier to recognise than to define.",
+     "unit": "sci.what-is-life.signs-of-life"
+    },
+    {
+     "type": "know",
+     "title": "Life at the edge",
+     "text": "Viruses are not the only puzzle. A tardigrade, a water animal smaller than a full stop, can dry out completely and stay that way for years with no measurable activity, then walk away when wet. Bacteria can sleep as spores for a very long time. A dry seed is the same kind of puzzle on your kitchen shelf.\n\nEach puzzle teaches the same thing: 'alive' is not one switch. Being alive is many kinds of work going on together, and the work can slow almost to nothing and start again, as long as the cell and the instructions inside stay whole.",
+     "unit": "sci.what-is-life.edge-of-life"
+    },
+    {
+     "type": "people",
+     "who": "Jagadish Chandra Bose",
+     "when": "1858 to 1937; his plant work from about 1900",
+     "where": "Presidency College and the Bose Institute, Calcutta (now Kolkata)",
+     "text": "Bose asked whether plants answer the world as animals do. He built instruments fine enough to show a plant's tiny movements and electrical signals, among them the crescograph, which magnified a plant's growth many thousands of times so that growing could be watched as it happened. He showed that plants respond to touch, heat, cold and chemicals with electrical signals. Many physiologists of his day did not accept this. Today the electrical signals of plants are studied in laboratories around the world. Some of Bose's own wider claims, such as that plants and metals respond alike, went beyond what his evidence could carry, and they are not accepted.",
+     "credit": "Bose's instruments were built in Calcutta by Indian craftspeople he trained, at a time when such instruments were normally ordered from Europe. Their names are seldom given in the accounts of his work."
+    },
+    {
+     "type": "open",
+     "q": "What is life? And are viruses alive?",
+     "views": [
+      {
+       "who": "A NASA committee in 1994, in words often credited to the biochemist Gerald Joyce",
+       "view": "A working definition for the search for life on other worlds: life is a chemical system that keeps itself going and can evolve. By this, a single virus outside a cell does not count, and a mule is an awkward case."
+      },
+      {
+       "who": "Carol Cleland, philosopher of science, University of Colorado",
+       "view": "We should not try to define life yet. We know only one family of life, Earth's, and all of that family is related. Defining life now is like trying to define water before anyone knew about molecules. First we need a theory of life, and perhaps a second example."
+      },
+      {
+       "who": "Patrick Forterre, virologist, and others who study giant viruses",
+       "view": "A virus's true living form is the infected cell, which he calls a virocell. The particle travelling between cells is more like a seed. By this view viruses are alive."
+      },
+      {
+       "who": "David Moreira and Purificación López-García, biologists who wrote 'Ten reasons to exclude viruses from the tree of life' in 2009",
+       "view": "Viruses cannot copy themselves or make their own proteins without a cell, so they are not living beings, though they matter enormously to life."
+      },
+      {
+       "who": "Jain teachers, in a tradition more than two thousand years old",
+       "view": "A teaching, separate from what science has measured: life (jiva) is present far more widely than we assume, in plants and in the smallest beings, and so each of them is owed care."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 1 of your book. Copy your three columns as they ended up. Write your own best definition of 'alive' in one or two sentences. Then write the name of one being or thing that your definition has trouble with. Come back in two days and add what happened to the seeds and to the stones."
+    }
+   ]
+  },
+  {
+   "id": "cell",
+   "n": 2,
+   "title": "The smallest someone: a cell",
+   "question": "What is a cell, and how many of them does it take to make me?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time, one sign of life had no exceptions among the beings we agree are alive: they are made of cells. Pull one layer off a cut onion and look at the inner side. A skin as thin as wet tissue paper peels away. That skin is one single layer of cells, laid side by side like bricks in a wall. You are made of cells too, and so is the onion, the ant on the wall and the green film in the flowerpot saucer.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 14H110V62H10Z"
+       ],
+       [
+        "thin",
+        "M10 26L110 26"
+       ],
+       [
+        "thin",
+        "M10 38L110 38"
+       ],
+       [
+        "thin",
+        "M10 50L110 50"
+       ],
+       [
+        "thin",
+        "M30 14L30 26M50 14L50 26M70 14L70 26M90 14L90 26"
+       ],
+       [
+        "thin",
+        "M40 26L40 38M60 26L60 38M80 26L80 38M100 26L100 38"
+       ],
+       [
+        "thin",
+        "M30 38L30 50M50 38L50 50M70 38L70 50M90 38L90 50"
+       ],
+       [
+        "thin",
+        "M40 50L40 62M60 50L60 62M80 50L80 62M100 50L100 62"
+       ],
+       [
+        "dark",
+        "M18.6 20A1.4 1.4 0 1 0 21.4 20A1.4 1.4 0 1 0 18.6 20ZM40.6 21A1.4 1.4 0 1 0 43.4 21A1.4 1.4 0 1 0 40.6 21ZM58.6 19A1.4 1.4 0 1 0 61.4 19A1.4 1.4 0 1 0 58.6 19ZM78.6 21A1.4 1.4 0 1 0 81.4 21A1.4 1.4 0 1 0 78.6 21ZM98.6 20A1.4 1.4 0 1 0 101.4 20A1.4 1.4 0 1 0 98.6 20ZM28.6 33A1.4 1.4 0 1 0 31.4 33A1.4 1.4 0 1 0 28.6 33ZM50.6 32A1.4 1.4 0 1 0 53.4 32A1.4 1.4 0 1 0 50.6 32ZM68.6 33A1.4 1.4 0 1 0 71.4 33A1.4 1.4 0 1 0 68.6 33ZM90.6 32A1.4 1.4 0 1 0 93.4 32A1.4 1.4 0 1 0 90.6 32ZM18.6 44A1.4 1.4 0 1 0 21.4 44A1.4 1.4 0 1 0 18.6 44ZM38.6 45A1.4 1.4 0 1 0 41.4 45A1.4 1.4 0 1 0 38.6 45ZM59.6 44A1.4 1.4 0 1 0 62.4 44A1.4 1.4 0 1 0 59.6 44ZM80.6 45A1.4 1.4 0 1 0 83.4 45A1.4 1.4 0 1 0 80.6 45ZM99.6 44A1.4 1.4 0 1 0 102.4 44A1.4 1.4 0 1 0 99.6 44ZM29.6 56A1.4 1.4 0 1 0 32.4 56A1.4 1.4 0 1 0 29.6 56ZM48.6 57A1.4 1.4 0 1 0 51.4 57A1.4 1.4 0 1 0 48.6 57ZM69.6 56A1.4 1.4 0 1 0 72.4 56A1.4 1.4 0 1 0 69.6 56ZM89.6 57A1.4 1.4 0 1 0 92.4 57A1.4 1.4 0 1 0 89.6 57Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "onion skin, close up"
+       ],
+       [
+        60,
+        72,
+        "each box is one cell; each dot a nucleus"
+       ]
+      ],
+      "caption": "Onion skin seen close up: rows of long boxes like bricks. Each box is one cell, and the dot inside each is a nucleus."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Onion bricks, and counting what is too many to count",
+     "need": "An onion (a grown-up does the cutting), a clear plastic lid or a clean glass plate, water, a torch or a bright window, a phone camera or a magnifying glass. A drop of ink or food colour if you have some. Then: uncooked rice, a teaspoon and a cup.",
+     "steps": [
+      {
+       "t": "A grown-up cuts the onion into quarters. Take one fleshy layer and bend the layer backwards until there is a snap. Then peel off the thin clear skin from the inner side."
+      },
+      {
+       "t": "Lay a small piece of the skin flat on the clear lid with one drop of water (and a tiny touch of ink or food colour, if you have some, to stain the cells). Smooth out the wrinkles."
+      },
+      {
+       "t": "Hold the lid in front of a torch or a bright window. Look with the magnifying glass, or bring the phone camera as close as the lens will focus and zoom in. Look for rows of tiny long boxes."
+      },
+      {
+       "t": "If you cannot see the boxes, write that down. It is a real result. People looked at onions for thousands of years and nobody saw a cell until lenses were good enough."
+      },
+      {
+       "t": "Now count what is too many to count. Count the grains of rice in one level teaspoon. Then count how many teaspoons fill the cup. You will not count every grain in the cup. You will work them out."
+      }
+     ],
+     "record": [
+      {
+       "k": "sawCells",
+       "label": "Did you see the cell boxes? (yes, faintly, no)",
+       "unit": ""
+      },
+      {
+       "k": "riceSpoon",
+       "label": "Grains of rice in one teaspoon",
+       "unit": "grains"
+      },
+      {
+       "k": "spoonsCup",
+       "label": "Teaspoons that fill the cup",
+       "unit": "spoons"
+      }
+     ],
+     "safety": "A grown-up does the cutting. Wash your hands after handling onion, before touching your eyes."
+    },
+    {
+     "type": "predict",
+     "q": "An elephant is thousands of times heavier than a mouse. How do their cells compare?",
+     "options": [
+      "The elephant's cells are giant cells",
+      "The cells are about the same size, and the elephant has far more of them",
+      "The mouse has more cells, packed tighter"
+     ],
+     "answer": 1,
+     "why": "About the same size, and many, many more of them. Most animal cells are a few hundredths of a millimetre across, whoever they belong to. A big body is built from more cells, not bigger ones. Guessing 'giant cells' is reasonable: the first people to think about this guessed the same. There are real exceptions: the yolk of a hen's egg began as one single cell, and some nerve cells in a giraffe's neck are metres long, though far thinner than a hair."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Times every cell has divided",
+      "steps": [
+       0,
+       46,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "doublings",
+      "unit": "cells"
+     },
+     "do": "You began as one cell. Slide one step at a time and watch each doubling. Stop at 10, at 20, at 30 and at 45, and say the number aloud.",
+     "see": "Ten doublings make about a thousand cells. Twenty make about a million. Forty-five make about 35 lakh crore (35 trillion), which is close to the number of cells in a grown human. Doubling gets to enormous numbers in very few steps. Here is what the picture leaves out: a real body does not double neatly. Some cells divide often, some rarely, many die on purpose along the way, and each takes up a different job."
+    },
+    {
+     "type": "know",
+     "title": "What a cell is, and the crowd that is you",
+     "text": "A cell is the smallest someone who is fully alive. Each cell has a thin, oily skin called a membrane, which chooses what comes in and what goes out. Inside is a watery, crowded space where the cell's work is done. In your cells, and in the cells of onions, mushrooms and mosquitoes, there is also a nucleus: a bag within the cell where the DNA is kept. Plant cells add a stiff outer wall, which is why your onion cells look like bricks.\n\nBacteria are single cells with no nucleus. Their DNA floats free inside them. They are not less than us. Their way of living is far older than ours and they are found in more places than any animal.\n\nEvery cell comes from a cell. You were once one cell, smaller than a full stop, made when an egg cell from your mother and a sperm cell from your father joined. That cell divided into two, the two into four, and so on, and the cells took up different work: skin, bone, nerve, blood.\n\nHow many cells are you now? In 2016 Ron Sender, Shai Fuchs and Ron Milo estimated about 30 trillion human cells in a 70 kilogram adult, that is 30 lakh crore. Most of them, by number, are red blood cells. They also estimated about 38 trillion bacteria living on and in the same person, mostly in the gut. So by number of cells you are about half human and half bacteria, though the bacteria are so small that together they weigh only about 200 grams.\n\nInside almost every one of your cells are mitochondria, small bodies that release energy from food. They have their own tiny ring of DNA and they divide on their own. The best explanation is that they were once free bacteria who moved into a larger cell, more than a billion years ago, and never left.",
+     "unit": "sci.what-is-life.cells"
+    },
+    {
+     "type": "math",
+     "title": "Counting by sample",
+     "text": "Nobody counted 30 trillion cells one by one. They counted a small, known part and multiplied, the way you did with rice. An answer found this way is called an estimate. A good estimate says how it was made, so someone else can check it.",
+     "worked": [
+      {
+       "t": "Yazhini counts 310 grains in one teaspoon. She rounds this to 300.",
+       "eq": "310 ≈ 300"
+      },
+      {
+       "t": "Her cup holds 40 teaspoons.",
+       "eq": "300 × 40 = 12,000 grains"
+      },
+      {
+       "t": "A kilogram of rice is about 5 such cups.",
+       "eq": "12,000 × 5 = 60,000 grains"
+      },
+      {
+       "t": "Ten doublings from one cell.",
+       "eq": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024"
+      },
+      {
+       "t": "30 trillion, written in full, is 3 followed by 13 zeros.",
+       "eq": "30,000,000,000,000 = 30 lakh crore"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {riceSpoon} grains in a teaspoon and {spoonsCup} teaspoons in a cup. About how many grains are in your cup?",
+       "a": "Multiply the two numbers. Rounding the first to the nearest ten or hundred makes this easier, and the answer is still a fair estimate.",
+       "hint": "Grains in a spoon × spoons in a cup."
+      },
+      {
+       "q": "If one cell divides into two every day, on which day are there more than 1,000 cells?",
+       "a": "After 10 doublings there are 1,024 cells: day 10.",
+       "hint": "Keep doubling: 2, 4, 8, 16…"
+      },
+      {
+       "q": "Two honest teams estimate the cells in a body and get 30 trillion and 36 trillion. Is one of them lying?",
+       "a": "No. Estimates depend on what was sampled and what was assumed, such as the size of the person. Close answers from different methods make both more believable.",
+       "hint": "Think of two people estimating your cup of rice with different spoons."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Lynn Margulis",
+     "when": "1938 to 2011; her key paper came out in 1967",
+     "where": "Boston University and the University of Massachusetts, USA",
+     "text": "As a young biologist, Margulis argued that the mitochondria in our cells, and the green chloroplasts in plant cells, are descended from free-living bacteria who came to live inside larger cells. Her paper was turned down by about fifteen journals before one printed it in 1967. For years the idea was treated as odd. Then came the evidence: mitochondria and chloroplasts have their own DNA, built like the DNA of bacteria. Today her idea is in every biology textbook. It changed the picture of life from a story only of competition to one that includes beings joining together.",
+     "credit": "Margulis was not the first to think of this. Konstantin Mereschkowski in Russia proposed it for chloroplasts in 1905, and Ivan Wallin in the USA for mitochondria in the 1920s. Both were dismissed. Margulis brought the evidence together and kept arguing until it was tested."
+    },
+    {
+     "type": "history",
+     "title": "How people came to see cells",
+     "when": "1665 to 1855",
+     "text": "In 1665 Robert Hooke in London looked at a thin slice of cork through a microscope he had built and saw rows of empty boxes. They reminded him of small rooms, so he called them cells. He was looking at the dead walls of plant cells.\n\nIn the 1670s Antonie van Leeuwenhoek, a cloth merchant in Delft in the Netherlands with no university training, ground tiny lenses better than anyone else's. In pond water, and in scrapings from his own teeth, he saw single living cells swimming. Nobody had known such beings existed.\n\nIn 1838 and 1839 Matthias Schleiden and Theodor Schwann in Germany proposed that all plants and animals are made of cells. Where do new cells come from? In 1852 Robert Remak in Berlin showed, by watching frog embryos, that cells arise only when a cell divides. Rudolf Virchow made the idea famous in 1855, without crediting Remak. Remak, who was Jewish, was refused a full professorship at his university for most of his career."
+    },
+    {
+     "type": "open",
+     "q": "Are you one being, or a community?",
+     "views": [
+      {
+       "who": "Lynn Margulis and biologists who use the word 'holobiont'",
+       "view": "An animal or plant together with all the microbes living in and on them is the real living whole. You have never lived a day without your bacteria, and your body does not work properly without them."
+      },
+      {
+       "who": "Biologists who keep the usual idea of an organism",
+       "view": "Your microbes come and go, differ from person to person, and are not passed on the way your own cells' DNA is. A human is one organism who hosts many others."
+      },
+      {
+       "who": "Ron Milo's group in 2016, and Ian Hatton, Eric Galbraith and colleagues in 2023",
+       "view": "Even the count is an estimate. The 2016 study gave about 30 trillion human cells for a 70 kg man. The 2023 study gave about 36 trillion for a man, 28 trillion for a woman and 17 trillion for a ten-year-old child."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 2. Draw what you saw of the onion skin, even if it was only a blur, and write what you used to look. Beside it draw one cell with a membrane, a nucleus and a few mitochondria, and label them. Underneath write your rice estimate, and this sentence with your own ending: 'I began as one cell, and now…'"
+    }
+   ]
+  },
+  {
+   "id": "dna",
+   "n": 3,
+   "title": "Meeting DNA",
+   "question": "Can I see DNA with my own eyes, and what do they look like up close?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you learned that a cell with a nucleus keeps DNA inside. A banana is made of cells, so every bite of banana holds banana DNA. So does every grain of rice, every leaf of palak and every piece of fish. You have eaten DNA at every meal of your life. Today you take the DNA out of a fruit and look at them.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M10 40Q20 20 30 40T50 40T70 40T90 40T110 40"
+       ],
+       [
+        "red",
+        "M10 40Q20 60 30 40T50 40T70 40T90 40T110 40"
+       ],
+       [
+        "thin",
+        "M20 31L20 49M40 31L40 49M60 31L60 49M80 31L80 49M100 31L100 49M14 34L14 46M26 34L26 46M34 34L34 46M46 34L46 46M54 34L54 46M66 34L66 46M74 34L74 46M86 34L86 46M94 34L94 46M106 34L106 46"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "DNA: a twisted ladder"
+       ],
+       [
+        60,
+        70,
+        "two strands, joined by rungs"
+       ]
+      ],
+      "caption": "DNA drawn as a twisted ladder: two strands winding around each other, joined by rungs."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pull the DNA out of a banana",
+     "need": "Half a ripe banana (or three strawberries), a bowl and fork, half a glass of water, half a teaspoon of salt, two teaspoons of dish-washing liquid or shampoo, a tea strainer or a clean thin cloth, a narrow clear glass, a toothpick or thin stick, and surgical spirit from a chemist's shop, made very cold in the freezer for an hour. A grown-up handles the spirit.",
+     "steps": [
+      {
+       "t": "Mash the banana in the bowl until no lumps are left. Mashing breaks the fruit into small groups of cells."
+      },
+      {
+       "t": "Stir the salt and the dish-washing liquid gently into the half glass of water. Try not to make foam. Pour this into the mash and stir slowly for two minutes."
+      },
+      {
+       "t": "Strain the mixture through the tea strainer or cloth into the narrow glass until the glass is about one-third full. Throw the pulp in the compost."
+      },
+      {
+       "t": "A grown-up tilts the glass and pours the ice-cold spirit slowly down the inside wall, until there is about as much spirit as banana liquid. The spirit floats on top as a clear layer. Do not stir."
+      },
+      {
+       "t": "Watch the line where the two layers meet for five minutes. White, cloudy threads rise into the spirit. Dip the stick in and turn it slowly to wind them up."
+      }
+     ],
+     "record": [
+      {
+       "k": "sawDna",
+       "label": "Did white threads appear? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "dnaMinutes",
+       "label": "Minutes until you first saw them",
+       "unit": "min"
+      }
+     ],
+     "safety": "Surgical spirit is a poison and catches fire easily. A grown-up pours, far from the stove or any flame. Nobody tastes anything in this experiment. Afterwards pour everything down the sink with plenty of water and wash your hands."
+    },
+    {
+     "type": "predict",
+     "q": "Why did the recipe need dish-washing liquid?",
+     "options": [
+      "To clean the banana",
+      "To break open the oily skins around each cell and each nucleus",
+      "To make the DNA white"
+     ],
+     "answer": 1,
+     "why": "Soap breaks up oil and fat. That is how it cleans a greasy plate. The membrane around a cell, and the one around the nucleus, are made of fatty molecules, so the soap pulls them apart and the DNA spills out. If you guessed cleaning, you had the right idea about what soap does. The salt helps the DNA strands clump together, and the cold spirit finishes the job, because DNA dissolves in water but not in spirit."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M8 28L112 28"
+       ],
+       [
+        "cut",
+        "M8 52L112 52"
+       ],
+       [
+        "thin",
+        "M14 28L14 52M22 28L22 52M30 28L30 52M38 28L38 52M46 28L46 52M54 28L54 52M62 28L62 52M70 28L70 52M78 28L78 52M86 28L86 52M94 28L94 52M102 28L102 52M110 28L110 52"
+       ],
+       [
+        "red",
+        "M4 40A4 4 0 1 0 12 40A4 4 0 1 0 4 40Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M8 40L112 40",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "one strand"
+       ],
+       [
+        60,
+        66,
+        "the partner strand"
+       ],
+       [
+        60,
+        76,
+        "red dot: the copying enzyme"
+       ]
+      ],
+      "caption": "DNA drawn as a flat ladder. A red dot, standing for a copying enzyme, travels along the ladder from left to right."
+     },
+     "do": "Watch the red dot travel along the ladder. The dot stands for the enzyme that copies DNA. Count the rungs the dot passes in one trip.",
+     "see": "In a real cell the ladder is unzipped down the middle and each half is used as a pattern to build a new partner, so one ladder becomes two identical ladders. In your cells the copying enzymes add roughly 50 letters every second, and many of them work at once along each DNA molecule.",
+     "wish": "A DNA ladder of about 12 rungs with letters A, T, G, C. A 'copy' button unzips the ladder from one end; free letters drift in and the correct partner (A with T, G with C) snaps onto each half, until two identical ladders stand side by side. A 'wrong letter' button lets the child try to place a mismatched letter and see it rejected."
+    },
+    {
+     "type": "know",
+     "title": "What DNA are like",
+     "text": "The white threads on your stick are not one DNA molecule. A single DNA molecule is far too thin to see, about two millionths of a millimetre across. You are looking at many millions of them from millions of banana cells, tangled together like cotton, with some other molecules from the fruit caught in the tangle.\n\nUp close, each DNA molecule is a ladder twisted into a spiral. The two long sides are chains of sugar and phosphate. The rungs are made of four kinds of small flat pieces called bases. Their names are adenine, thymine, guanine and cytosine, written A, T, G and C.\n\nEach rung is a pair of bases, and the pairing is strict. A pairs only with T. G pairs only with C. So if you know one side of the ladder, you know the other. This is how DNA can be copied: the two sides are pulled apart, and each side is the pattern for a new partner.\n\nThe order of the bases along one side is the message, in the way that the order of letters makes a word. AGT and TGA are built from the same pieces and say different things. Next time you will read the message.\n\nDNA are packed into bundles called chromosomes. Each of your body cells with a nucleus holds 46 of them. A banana cell from the shop holds 33: three sets of 11. An odd number of sets makes it very hard for the plant to form seeds, which is why your banana had only tiny dark specks. Banana farmers grow each new plant from a shoot of an older one.",
+     "unit": "sci.genetics.dna-and-rna"
+    },
+    {
+     "type": "math",
+     "title": "Two metres in every cell",
+     "text": "If all the DNA in one of your cells were joined end to end and pulled straight, the thread would be about 2 metres long. The nucleus that holds all of them is about 6 thousandths of a millimetre across. To feel how tight the packing is, make everything bigger by the same amount.",
+     "worked": [
+      {
+       "t": "Make the nucleus as big as a cricket ball, about 7 cm across. How many times bigger is that? 7 cm is 70 mm.",
+       "eq": "70 ÷ 0.006 ≈ 11,700 times"
+      },
+      {
+       "t": "Make the DNA thread longer by the same amount.",
+       "eq": "2 m × 11,700 = 23,400 m"
+      },
+      {
+       "t": "That is more than 23 kilometres of thread inside one cricket ball.",
+       "eq": "23,400 m = 23.4 km"
+      },
+      {
+       "t": "The thread would still be very fine: thinner than a sewing thread.",
+       "eq": "0.000002 mm × 11,700 ≈ 0.02 mm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Ten of your cells hold how many metres of DNA altogether?",
+       "a": "10 × 2 = 20 metres.",
+       "hint": "2 metres in each."
+      },
+      {
+       "q": "How many cells does it take to hold 1 kilometre of DNA?",
+       "a": "1,000 ÷ 2 = 500 cells. Five hundred cells together are still too small to see.",
+       "hint": "1 km is 1,000 m."
+      },
+      {
+       "q": "One side of a piece of DNA reads A T G G C A. What does the other side read?",
+       "a": "T A C C G T.",
+       "hint": "A pairs with T, and G pairs with C."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Friedrich Miescher",
+     "when": "1844 to 1895; the discovery was in 1869",
+     "where": "Tübingen, Germany, and later Basel, Switzerland",
+     "text": "Miescher, a young Swiss doctor who was hard of hearing and chose laboratory work for that reason, wanted to know what a cell's nucleus is made of. He collected used bandages from a nearby hospital, washed the white blood cells out of the pus, and separated their nuclei. Inside he found a substance nobody had described, rich in phosphorus and unlike any protein. He named the substance nuclein. Our name for them is DNA. He later found a great deal more in the sperm of salmon from the river Rhine.",
+     "credit": "The patients whose bandages he used are not named anywhere. And for about seventy-five years after Miescher, most scientists believed that DNA was too plain a molecule to carry inheritance, and that proteins must be the carriers. His discovery waited that long to be understood."
+    },
+    {
+     "type": "open",
+     "q": "How much of our DNA does something?",
+     "views": [
+      {
+       "who": "The ENCODE project, a group of several hundred scientists, in 2012",
+       "view": "About 80 per cent of human DNA shows some kind of activity in some kind of cell: these stretches get copied into RNA, or proteins attach to them. So most of our DNA may have a function."
+      },
+      {
+       "who": "Dan Graur and other evolutionary biologists, in 2013 and since",
+       "view": "Activity is not the same as use. Much of that activity may be noise. By comparing species, only around a tenth of our DNA, perhaps up to 15 per cent, seems to be kept from changing by evolution, which is the best sign of doing a needed job."
+      },
+      {
+       "who": "T. Ryan Gregory, who proposed the 'onion test' in 2007",
+       "view": "An onion's cell holds about five times as much DNA as a human's. Anyone who says nearly all DNA is needed should explain why an onion needs five times as much as a person."
+      },
+      {
+       "who": "Where things stand",
+       "view": "Less than 2 per cent of human DNA holds recipes for proteins. Some of the rest holds switches that turn genes on and off, which matter a great deal. How much of the remainder has a job is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 3. Draw your glass with its two layers and the white threads, and write what each ingredient did: the mashing, the soap, the salt, the cold spirit. Then draw a piece of DNA ladder ten rungs long. Choose the letters on one side yourself, and fill in the other side by the pairing rule."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "n": 4,
+   "title": "From four letters to a living body",
+   "question": "DNA has only four letters. How can four letters hold the recipe for blood, hair, a mango or a tiger?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of a family recipe book that is too precious to take near the stove. When someone wants to make one dish, they copy that one recipe onto a slip of paper and carry the slip to the kitchen. A cell does the same. The DNA stay safe in the nucleus. When the cell needs something made, one stretch of DNA is copied into a short-lived partner molecule, RNA. The RNA travel out of the nucleus to a ribosome, the cell's cook, who reads the message three letters at a time and joins small pieces into a chain. The chain is a protein. A stretch of DNA that holds one such recipe is called a gene.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 40A18 22 0 1 0 42 40A18 22 0 1 0 6 40Z"
+       ],
+       [
+        "cut",
+        "M14 34Q19 28 24 34T34 34"
+       ],
+       [
+        "red",
+        "M14 44Q19 50 24 44T34 44"
+       ],
+       [
+        "red",
+        "M46 40Q52 34 58 40T70 40"
+       ],
+       [
+        "cut",
+        "M40 30L50 30M47.4 28.6L50 30L47.4 31.4"
+       ],
+       [
+        "dark",
+        "M75 44A9 6 0 1 0 93 44A9 6 0 1 0 75 44Z"
+       ],
+       [
+        "fill",
+        "M87.8 34A2.2 2.2 0 1 0 92.2 34A2.2 2.2 0 1 0 87.8 34ZM92.8 29A2.2 2.2 0 1 0 97.2 29A2.2 2.2 0 1 0 92.8 29ZM97.8 25A2.2 2.2 0 1 0 102.2 25A2.2 2.2 0 1 0 97.8 25ZM103.8 23A2.2 2.2 0 1 0 108.2 23A2.2 2.2 0 1 0 103.8 23ZM109.8 23A2.2 2.2 0 1 0 114.2 23A2.2 2.2 0 1 0 109.8 23Z"
+       ],
+       [
+        "thin",
+        "M74 40L100 40"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        10,
+        "nucleus: DNA"
+       ],
+       [
+        58,
+        54,
+        "RNA copy"
+       ],
+       [
+        84,
+        60,
+        "ribosome"
+       ],
+       [
+        100,
+        14,
+        "protein chain"
+       ]
+      ],
+      "caption": "Inside a nucleus, DNA. An RNA copy leaves the nucleus and passes through a ribosome, and a chain of beads, the protein, grows out of the ribosome."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Be a ribosome",
+     "need": "Paper and pencil. Eight kinds of small things, about four of each: rajma, white chana, black chana, green moong, groundnuts, buttons, beads, pasta pieces or bits of coloured paper. A needle and thread if the things can be threaded (a grown-up threads the needle), or glue and a strip of paper.",
+     "steps": [
+      {
+       "t": "Copy this code table onto a card. It is part of the real table that every one of your cells uses. AUG = Met, and also means START. GUG = Val. CAU = His. CUG = Leu. ACU = Thr. CCU = Pro. GAG = Glu. AAG = Lys. UAA = STOP. The short names stand for amino acids, the small pieces that proteins are built from."
+      },
+      {
+       "t": "Choose one kind of thing for each amino acid and draw it next to the name on your card: perhaps rajma for Met, white chana for Val, and so on. You need eight kinds."
+      },
+      {
+       "t": "Here is a real piece of human DNA, the start of a gene on chromosome 11: ATG GTG CAT CTG ACT CCT GAG GAG AAG. Make the RNA copy. RNA use the letter U where DNA use T, so write the same letters again with every T changed to U."
+      },
+      {
+       "t": "Now be the ribosome. Start at AUG. Read three letters, find them in your table, and add that amino acid to your chain. Move along three letters and do it again, until the message ends. Add UAA at the end of your RNA to tell yourself to stop."
+      },
+      {
+       "t": "Count the pieces in your chain. You have built the first nine amino acids of beta-globin, a part of haemoglobin, the red protein that carries oxygen in your blood. Keep the chain and the card: you need them again in session 7."
+      }
+     ],
+     "record": [
+      {
+       "k": "chainLength",
+       "label": "Amino acids in your chain",
+       "unit": ""
+      },
+      {
+       "k": "rnaLetters",
+       "label": "RNA letters you read, not counting STOP",
+       "unit": "letters"
+      }
+     ],
+     "safety": "A grown-up threads and handles the needle. Small beads and dals are not for babies' mouths: keep them away from little brothers and sisters."
+    },
+    {
+     "type": "predict",
+     "q": "There are 4 letters and 20 different amino acids. What is the smallest number of letters a code word needs, so that every amino acid can have a word of its own?",
+     "options": [
+      "1 letter",
+      "2 letters",
+      "3 letters"
+     ],
+     "answer": 2,
+     "why": "Three. One-letter words give only 4 different words. Two-letter words give 4 × 4 = 16, which is still fewer than 20. Three-letter words give 4 × 4 × 4 = 64, more than enough. The physicist George Gamow reasoned this way in 1954, before anyone had read a single word of the code. He was right about three, and wrong about most other details."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 4,
+      "depth": [
+       1,
+       4,
+       1
+      ],
+      "what": "Letters in one code word"
+     },
+     "do": "Each branch point is a choice of one letter: A, U, G or C. Slide from one letter to two, then three, then four. Read the number of endings each time.",
+     "see": "Each ending is one possible word. One letter gives 4 words, two give 16, three give 64, four give 256. Life uses three: the smallest size that covers 20 amino acids. Because 64 is more than 20, most amino acids have several words that mean the same thing.",
+     "wish": "A codon reader: a strip of RNA letters the child can edit, a ribosome that slides along three letters at a time when 'read' is pressed, a small table that lights up the matching word, and a chain of coloured beads that grows by one bead per word until a STOP word is reached. Changing one letter and reading again shows whether the chain changes."
+    },
+    {
+     "type": "know",
+     "title": "DNA to RNA to protein",
+     "text": "You have just done, by hand, the two steps that every living cell does all day. In the first, the cell copies a gene from DNA into RNA. In the second, a ribosome reads the RNA three letters at a time and joins amino acids into a chain. Each three-letter word is called a codon. The finished chain folds up into a shape, and the shape decides what the protein can do.\n\nOne simplification in your game should be named. The cell does not rewrite the letters as you did. The two sides of the DNA ladder are opened, and the RNA are built against one side by the pairing rule. The result is what you wrote: the message with U in place of T.\n\nRNA are not only messengers. The ribosome is built mostly of RNA, and the part that joins the amino acids together is RNA, not protein. Other small RNA, called transfer RNA, carry the amino acids to the ribosome and match each one to the right word. RNA are workers, and they may be the oldest workers of all: many biologists think that early life ran on RNA before DNA and proteins took over most jobs. That is a strong idea, not a settled one.\n\nProteins do most of the visible work of a body. Haemoglobin carries oxygen. Keratin makes hair, nails, feathers and a rhino's horn. Amylase in your saliva cuts starch into sugar, which is why rice chewed for a long time starts to taste sweet. Proteins that speed up chemical changes are called enzymes.\n\nNearly every living being uses the same code table. The word GAG means the same amino acid in you, in a banana, in a crow and in the bacteria in curd. This is among the strongest signs we have that all life on Earth is one family. A few beings, and the mitochondria in your own cells, use a table with one or two words changed.\n\nThe word 'gene' is less tidy than it sounds. Some genes make an RNA that does a job without ever becoming a protein. One stretch of DNA can give several different proteins by being cut and joined in different ways. Biologists still argue about the best definition.",
+     "unit": "sci.genetics.dna-and-rna"
+    },
+    {
+     "type": "know",
+     "title": "One book, many readers",
+     "text": "A skin cell, a nerve cell and a muscle cell of yours hold the same DNA. They are different because each one reads different genes. A cell that will become a red blood cell reads the globin genes very busily. A nerve cell never reads them.\n\nWhat decides which genes are read? Switches: short stretches of DNA near a gene, and proteins and RNA that sit on them. Signals from neighbouring cells, food, light, heat and stress can all flip switches. So genes are not a fixed plan that runs by itself. They are read by a living cell who is answering the world around them. Keep this in mind for the rest of the journey: the same gene can do different things in different lives.",
+     "unit": "sci.genetics.genes-switch"
+    },
+    {
+     "type": "math",
+     "title": "Counting words and chains",
+     "text": "Counting how many ways something can be arranged is a kind of maths called combinatorics. The rule you need: when you make several choices in a row, multiply the number of ways for each choice.",
+     "worked": [
+      {
+       "t": "Three letters, 4 choices for each.",
+       "eq": "4 × 4 × 4 = 64 words"
+      },
+      {
+       "t": "Three of the 64 mean STOP. The rest name amino acids.",
+       "eq": "64 − 3 = 61 words for 20 amino acids"
+      },
+      {
+       "t": "The full beta-globin chain has 147 words before its STOP. How many RNA letters is that?",
+       "eq": "147 × 3 = 441 letters"
+      },
+      {
+       "t": "How many different chains of just 3 amino acids are possible, with 20 choices for each place?",
+       "eq": "20 × 20 × 20 = 8,000"
+      },
+      {
+       "t": "And chains of 9, like yours?",
+       "eq": "20 multiplied by itself 9 times = 512,000,000,000"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your chain has {chainLength} amino acids. How many RNA letters did the ribosome read to build that chain?",
+       "a": "Three letters for each amino acid: multiply by 3. For a chain of 9, that is 27 letters.",
+       "hint": "Each word has 3 letters."
+      },
+      {
+       "q": "If life used only 2 letters, say A and G, how long would the words need to be to cover 20 amino acids?",
+       "a": "Five letters: 2 × 2 × 2 × 2 = 16 is too few, and 2 × 2 × 2 × 2 × 2 = 32 is enough.",
+       "hint": "Keep doubling until you pass 20."
+      },
+      {
+       "q": "Leucine (Leu) has 6 different words and tryptophan has only 1. If one letter in a word is changed by accident, which amino acid is more likely to stay the same?",
+       "a": "Leucine. With six words, a changed letter often lands on another word that still means leucine.",
+       "hint": "More words that mean the same thing gives more safe mistakes."
+      }
+     ],
+     "unit": "sci.order-chaos.counting-ways"
+    },
+    {
+     "type": "people",
+     "who": "Marianne Grunberg-Manago; Heinrich Matthaei and Marshall Nirenberg; Har Gobind Khorana",
+     "when": "1955; 1961; the early 1960s",
+     "where": "New York and Bethesda, USA; Madison, Wisconsin, USA",
+     "text": "How was the code read? In 1955 Marianne Grunberg-Manago, a biochemist working in New York, discovered an enzyme that joins RNA letters into chains. That made it possible to build RNA in a test tube. In May 1961 Heinrich Matthaei, working with Marshall Nirenberg, made an RNA of only the letter U, UUUUUU…, and added these RNA to the insides of burst bacteria. Out came a chain of a single amino acid, phenylalanine. The first word was read: UUU. Har Gobind Khorana, born in 1922 in Raipur, a village in Punjab that is now in Pakistan, then worked out how to build RNA with any chosen repeating order of letters, such as UCUCUC. With these, his laboratory and Nirenberg's read the rest of the table by 1966. Khorana later built the first artificial gene.",
+     "credit": "The 1968 Nobel Prize went to Nirenberg, Khorana and Robert Holley. Matthaei, who carried out the 1961 experiment with his own hands, was left out. The 1959 prize for making RNA in a test tube went to Severo Ochoa, the head of the laboratory where Grunberg-Manago made the discovery, and not to her. Khorana, by most accounts, returned to India around 1949 after his studies and could not find a suitable post, and so did his life's work abroad."
+    },
+    {
+     "type": "open",
+     "q": "Why this code and not another? There are a vast number of other tables that could have worked.",
+     "views": [
+      {
+       "who": "Francis Crick, in 1968",
+       "view": "A frozen accident. Some early table happened to work, and once all proteins depended on it, any change would have ruined every protein at once. So the table stayed, though nothing made it special."
+      },
+      {
+       "who": "Carl Woese and others",
+       "view": "Chemistry chose. Some amino acids may stick naturally to certain RNA letters, so some of the pairings were not accidents."
+      },
+      {
+       "who": "Stephen Freeland and Laurence Hurst, in 1998",
+       "view": "The table is unusually good at hiding mistakes. They compared it with a million randomly made tables and found almost none that did better at making a one-letter error give the same or a similar amino acid. So the code may have been improved by natural selection early in life's history."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 4. Stick or draw your chain, with the RNA letters written underneath in threes. Copy your code card beside it. Then write a secret message for someone at home: choose five or six amino acids from your card, write only the RNA letters, and let them build the chain."
+    }
+   ]
+  },
+  {
+   "id": "peas",
+   "n": 5,
+   "title": "Counting peas with Mendel",
+   "question": "How can two tall pea plants have a short child? And why did it take counting to find out?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Something can be missing in the parents and turn up in a child. Two brown rabbits can have a white kit. A calf can have a mark that neither cow nor bull shows, and that a grandparent had. Farmers and gardeners had seen this for thousands of years and bred their plants and animals with skill. What nobody had was a rule. The rule was found with dried peas, the same vatana or pattani that may be in your kitchen, and with patient counting.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70L114 70"
+       ],
+       [
+        "cut",
+        "M22 70L22 22M22 40L14 34M22 50L30 44M22 30L30 24"
+       ],
+       [
+        "cut",
+        "M52 70L52 22M52 40L44 34M52 50L60 44M52 30L60 24"
+       ],
+       [
+        "red",
+        "M96 70L96 52M96 60L90 56M96 56L102 52"
+       ],
+       [
+        "thin",
+        "M64 46L84 56M82.3 53.5L84 56L81.0 56.1"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        14,
+        "tall"
+       ],
+       [
+        52,
+        14,
+        "tall"
+       ],
+       [
+        96,
+        44,
+        "short child"
+       ],
+       [
+        60,
+        78,
+        "how?"
+       ]
+      ],
+      "caption": "Two tall pea plants and, beside them, their short child. The question is how this can happen."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Grow forty pea plants with two coins",
+     "need": "Two coins, paper and pencil. A helper makes it quicker.",
+     "steps": [
+      {
+       "t": "Each pea plant carries two copies of the instruction for height: one came from the egg cell and one from the pollen that made the seed. Write T for the 'tall' version and t for the 'short' version. Both parent plants in this game are Tt. Both parents are tall."
+      },
+      {
+       "t": "The first coin is what the egg cell passes on. The second coin is what the pollen passes on. Heads means T. Tails means t. Each parent passes on only one of their two copies, and chance decides which."
+      },
+      {
+       "t": "Toss both coins. Write down the pair, such as TT, Tt or tt. That is one seed."
+      },
+      {
+       "t": "Rule: a plant with at least one T grows tall. Only tt grows short. Write TALL or SHORT next to each seed."
+      },
+      {
+       "t": "Do this 40 times. Keep a tally of tall plants and short plants as you go."
+      }
+     ],
+     "record": [
+      {
+       "k": "tall",
+       "label": "Tall plants out of 40",
+       "unit": ""
+      },
+      {
+       "k": "short",
+       "label": "Short plants out of 40",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Before you count your tally: out of 40 seeds from two Tt parents, about how many will grow short?",
+     "options": [
+      "About 20, half of them",
+      "About 10, a quarter of them",
+      "None, because both parents are tall"
+     ],
+     "answer": 1,
+     "why": "About 10. Two coins can land in four equally likely ways: heads-heads, heads-tails, tails-heads, tails-tails. Only one of the four, tails-tails, gives tt. One in four of 40 is 10. Your own count is probably not exactly 10, and that is normal. Chance wobbles. If you guessed none, you reasoned as nearly everyone did before 1865: tall parents, tall children."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "scoop",
+      "share": 0.25,
+      "sizes": [
+       8,
+       24,
+       80
+      ]
+     },
+     "do": "The bowl holds 100 seeds. The 25 coloured ones will grow short and the other 75 will grow tall. Press 'Scoop 8' ten times and watch where the scoops land on the line. Clear. Do the same with 'Scoop 24' and then 'Scoop 80'.",
+     "see": "Small scoops jump about: sometimes no short plants at all, sometimes half. Big scoops stay close to a quarter. This is why counting a few plants could never show the rule, and why Mendel grew and counted thousands.",
+     "wish": "A pea-cross machine: the child picks each parent (TT, Tt or tt) with two buttons; 'grow 10 seeds' adds ten small plants, tall or short, each made by a fair random draw of one copy from each parent; a running tally shows tall, short and the ratio, so the child can watch the ratio settle towards 3 to 1 as the count grows."
+    },
+    {
+     "type": "know",
+     "title": "Two copies, one from each parent",
+     "text": "Here is the rule Gregor Mendel worked out, in today's words. For each gene, a pea plant, like you, carries two copies: one from each parent. The copies may be the same version or two different versions. When a plant makes egg cells or pollen, each one receives only one of the two copies, and which one is a matter of chance, like your coin.\n\nIf the two versions differ, sometimes one shows and the other stays hidden. The one that shows is called dominant and the hidden one recessive. A hidden version is not lost or weakened. The hidden version is passed on unchanged, and shows again in a child who receives two of them. That is how two tall plants have a short child.\n\n'Dominant' does not mean stronger, better or more common. We now know what the tall and short versions are. The gene holds the recipe for an enzyme that makes a growth hormone. The short version has one changed letter, and the enzyme made from that recipe works very poorly. One working copy makes enough hormone, so Tt is as tall as TT. Mendel's wrinkled peas have a similar story: an extra piece of DNA has landed inside a gene for an enzyme that builds starch. Madan Bhattacharyya and colleagues in Norwich, England, found this in 1990. In session 4 you saw how a gene makes a protein. Here you see what happens when one does not.\n\nNow the honest part, which matters for everything that follows. Mendel chose seven traits of peas that each come in two clear kinds. Most traits of most living beings are not like that. Your height, your skin colour, the yield of a rice plant, the milk a buffalo gives: each depends on hundreds or thousands of genes, each adding a little, together with food, illness, weather and care. Mendel's rule still works for every single gene. But very few traits you can see in a person are the work of a single gene.",
+     "unit": "sci.evolution.inheritance"
+    },
+    {
+     "type": "math",
+     "title": "Mendel's counts, and yours",
+     "text": "A ratio compares two counts by dividing one by the other. Mendel's counts are printed in his 1866 paper. They are never exactly 3 to 1, and they should not be.",
+     "worked": [
+      {
+       "t": "Height: 787 tall plants and 277 short ones.",
+       "eq": "787 ÷ 277 ≈ 2.84"
+      },
+      {
+       "t": "Seed shape: 5,474 round seeds and 1,850 wrinkled.",
+       "eq": "5,474 ÷ 1,850 ≈ 2.96"
+      },
+      {
+       "t": "Seed colour: 6,022 yellow and 2,001 green.",
+       "eq": "6,022 ÷ 2,001 ≈ 3.01"
+      },
+      {
+       "t": "The four equally likely pairs from two Tt parents: TT, Tt, tT, tt. Three are tall and one is short.",
+       "eq": "3 to 1"
+      },
+      {
+       "t": "Kavya tossed 40 times and got 29 tall and 11 short.",
+       "eq": "29 ÷ 11 ≈ 2.6"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You got {tall} tall and {short} short. What is your ratio?",
+       "a": "Divide the tall count by the short count. Anything from about 2 to about 5 is quite usual for only 40 seeds.",
+       "hint": "Tall ÷ short."
+      },
+      {
+       "q": "Mendel's three ratios are 2.84, 2.96 and 3.01. Which came from the largest count, and which is closest to 3?",
+       "a": "Seed colour, with 8,023 seeds, is the largest count and the closest to 3. Bigger counts wobble less.",
+       "hint": "Add the two numbers in each count."
+      },
+      {
+       "q": "Of the tall plants from two Tt parents, what fraction secretly carry a hidden t?",
+       "a": "Two out of three: of TT, Tt and tT, two carry a t.",
+       "hint": "List the three tall pairs."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Theresia Mendel and her brother Gregor Mendel; Abbot Cyrill Napp and the community of St Thomas's Abbey",
+     "when": "Gregor Mendel lived 1822 to 1884; the pea experiments ran from 1856 to 1863",
+     "where": "Brünn, now Brno, in the Czech Republic",
+     "text": "Johann Mendel was a farmer's son who learned grafting in his father's orchard. The family could not pay for his schooling. His younger sister Theresia gave up her share of the family property, meant for her dowry, so that he could go on studying. He joined the Augustinian abbey at Brünn, taking the name Gregor, partly because the abbey would let him study. Abbot Cyrill Napp, who was himself keen to understand heredity because the region lived by sheep and fruit breeding, sent Mendel to university in Vienna and gave him the garden and a greenhouse. There, over eight years, Mendel grew about 28,000 plants, most of them peas, crossing them by hand with a brush and counting every seed. He read his results to the local natural history society in 1865 and printed them in 1866.",
+     "credit": "The usual story is of one monk alone in a garden. Mendel's work rested on Theresia's sacrifice, on Napp's support and questions, on the friars and garden workers of the abbey whose names were not recorded, and on the breeders of Moravia, whose skill posed the problem. He later repaid Theresia by paying for her sons' education."
+    },
+    {
+     "type": "history",
+     "title": "Before Mendel, and the thirty-four years of silence",
+     "when": "About 10,000 years ago to 1905",
+     "text": "Selective breeding is far older than writing. Farmers, a great many of them women, chose which seeds to keep and which animals to mate, and over thousands of years turned wild grasses into rice, wheat, ragi and maize. They knew that traits run in families and can skip a generation.\n\nIn 1799 Thomas Andrew Knight in England crossed pea varieties and reported that some traits hide in the first generation and return in the next. He did not count. Mendel's new step was to count large numbers and to ask what the numbers meant. He had studied physics and mathematics in Vienna, and it shows.\n\nHis paper was sent to libraries across Europe and was almost entirely ignored for thirty-four years. In 1900 three botanists, Hugo de Vries, Carl Correns and Erich von Tschermak, found the same ratios and then found Mendel's paper. In England, Edith Rebecca Saunders at Newnham College, Cambridge, with William Bateson, tested the rule on many more plants and on animals. Bateson gave the new science its name, genetics, in 1905."
+    },
+    {
+     "type": "open",
+     "q": "Were Mendel's numbers too good to be true?",
+     "views": [
+      {
+       "who": "Ronald Fisher, statistician, in 1936",
+       "view": "Yes. Taken all together, Mendel's counts sit closer to the expected ratios than chance should allow. Fisher did not accuse Mendel himself. He suggested that an assistant who knew what was expected may have tidied the counts."
+      },
+      {
+       "who": "Daniel Hartl and Daniel Fairbanks, geneticists, in 2007, and the authors of the 2008 book 'Ending the Mendel-Fisher Controversy'",
+       "view": "There is no good reason to think anyone cheated. Fisher's sums rest on guesses about how Mendel ran his experiments, and with other reasonable guesses the results are not suspicious. Mendel may also have stopped counting when a result looked clear, as many careful people did then."
+      },
+      {
+       "who": "What everyone agrees on",
+       "view": "Mendel's rule is right. It has been tested countless times since 1900, and you tested it today with two coins."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 5. Copy your tally of tall and short and write your ratio. Draw the square of four boxes that shows TT, Tt, tT and tt, and colour the one short box. Then write two traits of living beings you know that could not be explained by one gene with two versions, and say why."
+    }
+   ]
+  },
+  {
+   "id": "siblings",
+   "n": 6,
+   "title": "Why brothers and sisters differ",
+   "question": "My sister and I have the same mother and father. Why are we not copies of each other?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at any litter of street puppies: one black, one brown, one patched, one with a curled tail, all from one mother. Look at the children of one family you know. They often look alike, and never the same. In session 5 each pea parent passed on one of two copies of a gene, chosen by chance. A pea, or a puppy, or you, has thousands of genes. Today you find out what chance does with all of them at once.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "fill",
+        "M14 10H19V26H14Z"
+       ],
+       [
+        "soft",
+        "M22 10H27V26H22Z"
+       ],
+       [
+        "fill",
+        "M30 10H35V26H30Z"
+       ],
+       [
+        "soft",
+        "M38 10H43V26H38Z"
+       ],
+       [
+        "dark",
+        "M76 10H81V26H76Z"
+       ],
+       [
+        "paper",
+        "M84 10H89V26H84Z"
+       ],
+       [
+        "dark",
+        "M92 10H97V26H92Z"
+       ],
+       [
+        "paper",
+        "M100 10H105V26H100Z"
+       ],
+       [
+        "fill",
+        "M20 54H25V70H20Z"
+       ],
+       [
+        "dark",
+        "M28 54H33V70H28Z"
+       ],
+       [
+        "soft",
+        "M56 54H61V70H56Z"
+       ],
+       [
+        "dark",
+        "M64 54H69V70H64Z"
+       ],
+       [
+        "soft",
+        "M92 54H97V70H92Z"
+       ],
+       [
+        "paper",
+        "M100 54H105V70H100Z"
+       ],
+       [
+        "thin",
+        "M30 30L26 50M27.9 47.7L26 50L25.1 47.1M90 30L34 50M37.0 50.5L34 50L36.0 47.8M34 30L60 50M58.8 47.3L60 50L57.0 49.5M88 30L66 50M68.9 49.3L66 50L67.0 47.2M40 30L94 50M92.0 47.7L94 50L91.0 50.4M94 30L102 50M102.4 47.0L102 50L99.7 48.1"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        6,
+        "mother"
+       ],
+       [
+        90,
+        6,
+        "father"
+       ],
+       [
+        60,
+        78,
+        "three children, three mixes"
+       ]
+      ],
+      "caption": "A mother's pair of coloured strips and a father's pair. Below, three children, each with one strip from the mother and one from the father, in three different mixes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Shuffle a family",
+     "need": "Paper, scissors (a grown-up helps), four colour pencils, a coin.",
+     "steps": [
+      {
+       "t": "Cut 20 paper strips. For the mother, colour 5 strips red and 5 blue. The red ones came from her mother and the blue ones from her father. Number each colour 1 to 5. Red 1 and blue 1 are a pair, red 2 and blue 2 are a pair, and so on."
+      },
+      {
+       "t": "For the father, colour 5 strips green (from his mother) and 5 yellow (from his father), and number them 1 to 5 in the same way."
+      },
+      {
+       "t": "Make an egg cell. For pair 1 of the mother's strips, toss the coin: heads, the red one goes in; tails, the blue one. Do the same for pairs 2, 3, 4 and 5. Write down the five colours in order, such as R B B R B."
+      },
+      {
+       "t": "Make a sperm cell from the father's strips in the same way, and write the colours down, such as G G Y G Y. Egg and sperm together make the first child."
+      },
+      {
+       "t": "Make four children. Compare them. Are any two exactly the same in all ten strips?"
+      }
+     ],
+     "record": [
+      {
+       "k": "sameKids",
+       "label": "Pairs of children who came out exactly the same",
+       "unit": ""
+      },
+      {
+       "k": "mostShared",
+       "label": "Most strips shared by any two children, out of 10",
+       "unit": "strips"
+      }
+     ],
+     "safety": "A grown-up helps with the scissors."
+    },
+    {
+     "type": "predict",
+     "q": "With 5 pairs of strips, how many different egg cells could the mother make?",
+     "options": [
+      "10",
+      "25",
+      "32"
+     ],
+     "answer": 2,
+     "why": "32. There are 2 choices for pair 1, and for each of those, 2 choices for pair 2, and so on: 2 × 2 × 2 × 2 × 2 = 32. Ten is what you get by adding the strips, and 25 by multiplying 5 by 5. Both are natural guesses. Choices made in a row multiply, as they did for the code words in session 4."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Pairs of chromosomes",
+      "steps": [
+       0,
+       23,
+       5
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "pairs",
+      "unit": "different egg cells (or sperm cells)"
+     },
+     "do": "Start at 5 pairs, your paper family. Slide up one pair at a time to 23, the number of pairs in a human cell.",
+     "see": "Five pairs give 32. Ten give 1,024. Twenty-three give 83,88,608: more than eight million different egg cells from one mother, and as many different sperm cells from one father, from shuffling whole chromosomes alone."
+    },
+    {
+     "type": "know",
+     "title": "Twenty-three pairs, shuffled twice",
+     "text": "Your strips stand for chromosomes, the bundles of DNA from session 3. A human body cell has 46 of them, in 23 pairs. One of each pair came from your mother and one from your father. When your body makes egg cells or sperm cells, each one receives 23: one from every pair, chosen by chance, as your coin chose.\n\nThere is a second shuffle that your strips left out. Before a pair separates, the two partners lie side by side and swap matching stretches with each other. This is called crossing over. So the chromosome a mother passes on is not simply her mother's or her father's. Each one is a new patchwork of both. With crossing over, the number of possible egg cells is far beyond counting.\n\nSo brothers and sisters share, on average, about half of the versions that vary between people. Some pairs share a little more and some a little less. Identical twins are the exception: they grow from one fertilised egg cell that split in two, so they begin with nearly the same DNA. Even they are not copies. Their fingerprints differ, and they differ more as their lives differ, because genes are read by living cells who answer the world, as you saw in session 4.\n\nOne pair of chromosomes is different in women and men. Most women have two X chromosomes and most men have an X and a Y. Every egg cell carries an X. A sperm cell carries either an X or a Y, by chance. So in humans the chance of X or Y comes from the father's cell. In many families a mother has been blamed for having daughters. That is wrong twice over: the biology says otherwise, and a daughter is nothing to be blamed for. Bodies also vary more than two tidy kinds: some people are born with other combinations, such as a single X, or XXY, and many of them never know. Other animals do it differently again. In birds the mother's egg cell decides. In crocodiles and many turtles the warmth of the nest decides.\n\nOne old story needs correcting. For a long time books described sperm cells as racing heroes and the egg cell as a prize who waits. In 1991 the anthropologist Emily Martin showed how this copied ideas about men and women into biology. The egg cell is active: chemical signals from the egg and the fluid around them guide sperm cells, and the egg's surface takes part in drawing one in and then shutting the others out.",
+     "unit": "sci.body.how-babies-grow"
+    },
+    {
+     "type": "math",
+     "title": "How many different children?",
+     "text": "Multiply the choices. A mother's shuffles and a father's shuffles are separate, so the number of different children is the number of egg cells times the number of sperm cells.",
+     "worked": [
+      {
+       "t": "Your paper family: 32 kinds of egg cell and 32 kinds of sperm cell.",
+       "eq": "32 × 32 = 1,024 different children"
+      },
+      {
+       "t": "A human mother: 2 multiplied by itself 23 times.",
+       "eq": "8,388,608 kinds of egg cell"
+      },
+      {
+       "t": "A human couple, before crossing over is even counted.",
+       "eq": "8,388,608 × 8,388,608 ≈ 70,000,000,000,000"
+      },
+      {
+       "t": "That is about 70 trillion, or 70 lakh crore. By one widely used estimate, about 100 billion humans have ever been born.",
+       "eq": "70 trillion ÷ 100 billion = 700"
+      },
+      {
+       "t": "So one couple could, in principle, have 700 times more different children than all the people who have ever lived."
+      }
+     ],
+     "ask": [
+      {
+       "q": "With your 5 pairs, what is the chance that two children get exactly the same egg cell from their mother?",
+       "a": "1 in 32. The second child's egg has to match the first on all five tosses.",
+       "hint": "How many kinds of egg cell are there?"
+      },
+      {
+       "q": "A mosquito has 3 pairs of chromosomes. How many kinds of egg cell can she make by shuffling whole chromosomes?",
+       "a": "2 × 2 × 2 = 8.",
+       "hint": "Two choices for each pair."
+      },
+      {
+       "q": "Among your four paper children, the most strips any two shared was {mostShared} out of 10. What would you expect on average?",
+       "a": "About 5 out of 10, which is half. Real brothers and sisters also share about half, on average, of what varies.",
+       "hint": "For each strip, the chance that two children received the same one is 1 in 2."
+      }
+     ],
+     "unit": "sci.order-chaos.counting-ways"
+    },
+    {
+     "type": "people",
+     "who": "Nettie Stevens; Harriet Creighton and Barbara McClintock",
+     "when": "Stevens lived 1861 to 1912 and made her discovery in 1905; Creighton and McClintock published in 1931",
+     "where": "Bryn Mawr College, Pennsylvania, and Cornell University, New York, USA",
+     "text": "Nettie Stevens worked as a teacher and librarian for years to save money for university, and began research in her late thirties. In 1905, studying mealworm beetles under the microscope, she saw that the males make two kinds of sperm cells, one with a large chromosome and one with a small one, while every egg cell has the large one. She concluded that chromosomes decide whether a beetle becomes female or male. It was the first clear evidence that a visible trait is tied to a particular chromosome. In 1931 Harriet Creighton, a young student, and her teacher Barbara McClintock used maize plants with oddly shaped chromosomes to prove that when traits are reshuffled, chromosomes have physically swapped pieces: crossing over is real.",
+     "credit": "Edmund Wilson found the same thing as Stevens in the same year, and for decades the discovery was credited mainly to him and to Thomas Hunt Morgan. Stevens never held a full university post and died seven years later. McClintock was later honoured with a Nobel Prize, in 1983, for a different discovery. Creighton's name is rarely mentioned."
+    },
+    {
+     "type": "open",
+     "q": "How much of who I am comes from my genes, and how much from the life I live?",
+     "views": [
+      {
+       "who": "Researchers who study twins, such as Thomas Bouchard's group in Minnesota from 1979",
+       "view": "Identical twins brought up in different homes are often surprisingly alike, in height and also in habits and interests. So genes have a real influence on many traits."
+      },
+      {
+       "who": "Critics such as Richard Lewontin and the psychologist Jay Joseph",
+       "view": "Twin studies overstate the part of genes. Separated twins were often raised in similar homes, and people treat look-alike children alike. And the numbers such studies give describe differences within one group living in one kind of world. They say nothing about what any one person could become."
+      },
+      {
+       "who": "Most geneticists today",
+       "view": "The question 'how much is genes and how much is life' has no single answer, because genes and surroundings do not simply add up. A rice plant's genes for tallness do nothing without water. The same is true of us."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 6. Draw your four paper children as rows of coloured strips. Write 32 × 32 = 1,024 and the big number for humans. Then write three ways you differ from a brother, sister or cousin, and for each one make a guess: mostly genes, mostly the life you have lived, or both tangled together?"
+    }
+   ]
+  },
+  {
+   "id": "mutation",
+   "n": 7,
+   "title": "When one letter changes",
+   "question": "What happens when DNA is copied with a mistake? Is a mutation always a bad thing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take out the bead chain and the code card you made in session 4. That chain is the start of beta-globin, built from the words AUG GUG CAU CUG ACU CCU GAG GAG AAG. Look at the seventh word, GAG. In some people, one letter of that word is different: GUG in place of GAG. One letter, out of more than three billion. Today you find out what one letter can do, and why most changed letters do nothing at all.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 18H112V32H8Z"
+       ],
+       [
+        "paper",
+        "M8 48H112V62H8Z"
+       ],
+       [
+        "red",
+        "M53 48H62V62H53Z"
+       ],
+       [
+        "thin",
+        "M57 34L57 46M58.4 43.4L57 46L55.6 43.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        27,
+        "CCU GAG GAG AAG"
+       ],
+       [
+        60,
+        57,
+        "CCU GUG GAG AAG"
+       ],
+       [
+        60,
+        12,
+        "usual"
+       ],
+       [
+        60,
+        72,
+        "one letter changed: A to U"
+       ]
+      ],
+      "caption": "Two rows of RNA letters. The top row reads CCU GAG GAG AAG. In the bottom row the middle letter of the first GAG has changed from A to U, giving GUG."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The copying chain",
+     "need": "Paper, pencil, a watch or phone timer, your bead chain and code card from session 4. One or more helpers if possible.",
+     "steps": [
+      {
+       "t": "Write this sentence clearly at the top of a page. Every word has three letters, like a code word: THE BIG RED ANT ATE ONE FIG AND RAN."
+      },
+      {
+       "t": "Copy the sentence as fast as you can with the hand you do not usually write with, in 20 seconds. Fold the page so only your copy shows. Copy your copy. Do this five times, each from the copy before (or pass the page round the family). Then compare the last copy with the first and count the letters that changed."
+      },
+      {
+       "t": "Now make changes on purpose. Change one letter so that a word becomes another real word: BIG to BUG. The sentence still reads, and means something new. Change one letter so that a word becomes nonsense: ANT to AMT."
+      },
+      {
+       "t": "Rub out one letter, the I of BIG, and keep the groups of three: THE BGR EDA NTA TEO NEF IGA NDR AN. One missing letter has scrambled every word after it."
+      },
+      {
+       "t": "Go to your bead chain. Find the seventh bead, the first Glu. Your card says GUG means Val. Swap that one bead for a Val bead. You are now holding the start of the beta-globin of a person with sickle haemoglobin."
+      }
+     ],
+     "record": [
+      {
+       "k": "copyErrors",
+       "label": "Letters changed after five copies (out of 27)",
+       "unit": "letters"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A baby is born with a few dozen new changes in their DNA that neither parent had. What do most of those changes do?",
+     "options": [
+      "Most of them cause illness",
+      "Most of them make no difference that anyone can find",
+      "Most of them make the child stronger"
+     ],
+     "answer": 1,
+     "why": "Most make no difference that anyone can find. Many land in stretches of DNA that are not recipes or switches. Many others change a code word into another word for the same amino acid: GAG and GAA both mean Glu. A few do harm, and a very few help. If you chose illness, that is the meaning the word 'mutation' has in films, and it is not what the counts show."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 4
+     },
+     "do": "Switch on the lamps worth 4 and 2 to make the number 6. Now flip just one lamp, look at the new number, and flip it back. Do this for each of the four lamps in turn.",
+     "see": "Each time you changed one switch, the same size of change in the code. But the number moved by 1, by 2, by 4 or by 8, depending on which switch. A mutation is like this. A one-letter change can mean nothing, a little or a great deal. What matters is where the letter sits and what that stretch of DNA is used for."
+    },
+    {
+     "type": "know",
+     "title": "Mutations: mostly quiet, sometimes harmful, sometimes helpful",
+     "text": "A mutation is a change in the order of letters in DNA. Mutations happen when DNA are copied, because copying three billion letters without one slip is too much to ask of anyone. They also happen when DNA are damaged, for example by the ultraviolet part of sunlight or by some chemicals in smoke. Cells have repair enzymes who travel along the DNA, find mismatched letters and mend them. They catch nearly all the mistakes, and a few slip through. Studies of families, in Iceland and elsewhere, find that each child has very roughly 40 to 80 new one-letter changes that neither parent carries.\n\nYour sentence showed the main kinds. One letter swapped for another may change nothing, change one amino acid, or turn a word into STOP. One letter lost or added shifts every word after it, as your BGR EDA NTA did, and that usually wrecks the protein.\n\nHarmful and helpful are not fixed labels. Take the change you made in your bead chain. A person with one changed copy and one usual copy of the beta-globin gene is generally healthy, and is partly protected from dying of malaria. A person with two changed copies has sickle cell disease: their haemoglobin sticks together into rods, their red blood cells bend into curved shapes and block small blood vessels, and they live with pain and serious illness. So the same letter protects in one copy and harms in two, and where malaria is common the changed copy has stayed in the population for that reason.\n\nIn India this change is found most among Adivasi communities and some other communities of central, western and southern India, in lands where malaria was long a great danger. Sickle cell disease is nobody's fault and no mark against any community. It is a matter for testing, care and medicine. In 2023 India began a national mission to screen people and provide treatment.\n\nSome changes help in a certain way of life. Every baby mammal can digest lactose, the sugar in milk, and in most adults of most species the gene for the enzyme switches off. In peoples with a long history of herding, changes near that gene that keep the gene switched on have become common. In India the commonest such change is found more in the north and west than in the south and east, according to a 2012 study. Being able or unable to digest milk as an adult are both ordinary.\n\nWithout mutations there would be no differences between living beings for evolution to work with: no banyans, no bulbuls, no people. Every version of every gene you carry began, at some time, as a mutation in someone.",
+     "unit": "sci.genetics.mutations"
+    },
+    {
+     "type": "math",
+     "title": "How good is the copying?",
+     "text": "A rate tells you how often something happens out of how many chances. To find it, divide the chances by the mistakes: the answer is 'one mistake in every so many letters'.",
+     "worked": [
+      {
+       "t": "Meenakshi's family copied the 27-letter sentence 5 times.",
+       "eq": "27 × 5 = 135 letters copied"
+      },
+      {
+       "t": "They found 9 changed letters at the end.",
+       "eq": "135 ÷ 9 = 15, so about 1 mistake in every 15 letters"
+      },
+      {
+       "t": "A child receives about 3 billion letters from each parent.",
+       "eq": "3,000,000,000 × 2 = 6,000,000,000 letters"
+      },
+      {
+       "t": "Take about 60 new changes in a child.",
+       "eq": "6,000,000,000 ÷ 60 = 100,000,000"
+      },
+      {
+       "t": "That is about 1 mistake in every 100 million letters, or 1 in 10 crore."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {copyErrors} changed letters after copying 135 letters. What is your rate: one mistake in every how many letters?",
+       "a": "Divide 135 by your number of mistakes. If you found none, your rate is 'fewer than 1 in 135', and you would need to copy much more to measure it.",
+       "hint": "Letters copied ÷ mistakes."
+      },
+      {
+       "q": "At 1 mistake in 100 million letters, how many mistakes would there be in copying 1 billion letters?",
+       "a": "About 10.",
+       "hint": "How many times does 100 million go into 1 billion?"
+      },
+      {
+       "q": "The word GAG means Glu. So does GAA. If the last letter of GAG changes from G to A, what happens to the protein?",
+       "a": "Nothing. The amino acid stays the same. This is called a silent change.",
+       "hint": "Look up both words."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Tomoko Ohta and Motoo Kimura",
+     "when": "Kimura's proposal was in 1968; Ohta's in 1973",
+     "where": "National Institute of Genetics, Mishima, Japan",
+     "text": "In the 1960s most biologists assumed that nearly every difference in DNA between species was there because it had helped someone survive. Motoo Kimura did the sums and argued in 1968 that most changes that spread are neither helpful nor harmful. They are neutral, and they spread or vanish by chance alone, like a run of heads in coin tossing. Tomoko Ohta, working beside him, saw a gap: many mutations are not exactly neutral but very slightly harmful. In 1973 she showed mathematically that in a small population chance can still carry such changes along, while in a huge population they are weeded out. Her 'nearly neutral' theory explained patterns in real DNA that neither older view could. Ohta, born in 1933, had started out working for a publishing company because few science jobs were open to women in Japan then.",
+     "credit": "The idea is often called simply 'Kimura's neutral theory'. Ohta's 1973 step, which is the version best supported by DNA data today, was slow to be recognised."
+    },
+    {
+     "type": "history",
+     "title": "One letter, traced across a century",
+     "when": "1910 to 1956",
+     "text": "Families in West and Central Africa knew this illness for generations and had their own names for it. Medical journals first described it in 1910, when Ernest Irons, a young doctor in Chicago working under James Herrick, saw long curved cells in the blood of Walter Clement Noel, a dental student from Grenada.\n\nIn 1949 Linus Pauling, Harvey Itano, Seymour Jonathan Singer and Ibert Wells showed that the haemoglobin of people with the disease carries a different electric charge from usual. It was the first illness traced to a changed molecule.\n\nIn 1952 Hermann Lehmann and Marie Cutbush reported sickle haemoglobin among Adivasi communities of the Nilgiri hills in Tamil Nadu, the first report from India. In 1954 Anthony Allison, who had grown up in Kenya, showed that carrying one copy protects children against malaria. In 1956 Vernon Ingram found the exact difference: a single amino acid out of 146, the one you swapped in your chain."
+    },
+    {
+     "type": "open",
+     "q": "Do mutations fall anywhere by pure chance?",
+     "views": [
+      {
+       "who": "Salvador Luria and Max Delbrück in 1943, and Esther Lederberg with Joshua Lederberg in 1952",
+       "view": "Mutations arise whether or not they would be useful. Esther Lederberg invented a way to press a velvet pad on a dish of bacteria and stamp exact copies onto new dishes. With it the Lederbergs showed that bacteria able to survive a medicine were already present before the medicine was added."
+      },
+      {
+       "who": "Grey Monroe, Detlef Weigel and colleagues, in a 2022 study of thale cress plants",
+       "view": "Mutations are not spread evenly. In these plants, the most essential genes gathered fewer mutations than other stretches of DNA, perhaps because repair enzymes attend to them more closely."
+      },
+      {
+       "who": "Other geneticists who examined that study",
+       "view": "Some of that pattern may come from errors in how the mutations were detected. More data are needed, from more species."
+      },
+      {
+       "who": "What is agreed",
+       "view": "A mutation does not arise because a living being needs it. But how often mutations arise does vary along the DNA. How much, and why, is being worked out now."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 7. Stick in your chain of copies and circle every changed letter. Write the three kinds of change you made on purpose, with the sentence each one gave. Draw the first nine beads of beta-globin twice, the usual chain and the chain with Val at bead seven, and write one sentence about what that one bead can mean for a person."
+    }
+   ]
+  },
+  {
+   "id": "blood",
+   "n": 8,
+   "title": "Blood groups and family traits",
+   "question": "What is a blood group? And what can the traits in a family tell us, and not tell us?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Somewhere in your home there may be a card or a paper with a letter and a sign on it: B+, O+, A−, AB+. It may be on a school identity card, a hospital paper or a blood donor's card. That is a blood group. It is a trait you cannot see in a mirror, written in your genes, and one of the few human traits that follows Mendel's rule from session 5 closely. It is also a place where genetics touches something tender, the family, so today has a rule of its own: we count, and we are kind.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M10 40A12 12 0 1 0 34 40A12 12 0 1 0 10 40Z"
+       ],
+       [
+        "red",
+        "M48 40A12 12 0 1 0 72 40A12 12 0 1 0 48 40Z"
+       ],
+       [
+        "red",
+        "M86 40A12 12 0 1 0 110 40A12 12 0 1 0 86 40Z"
+       ],
+       [
+        "cut",
+        "M22 28L22 20M14 31L9 25M30 31L35 25"
+       ],
+       [
+        "dark",
+        "M20 19A2 2 0 1 0 24 19A2 2 0 1 0 20 19ZM6 24A2 2 0 1 0 10 24A2 2 0 1 0 6 24ZM34 24A2 2 0 1 0 38 24A2 2 0 1 0 34 24Z"
+       ],
+       [
+        "cut",
+        "M60 28L60 20M52 31L47 25M68 31L73 25"
+       ],
+       [
+        "fill",
+        "M58 16H62V20H58ZM44 21H48V25H44ZM72 21H76V25H72Z"
+       ],
+       [
+        "cut",
+        "M98 28L98 20M90 31L85 25M106 31L111 25"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        64,
+        "group A"
+       ],
+       [
+        60,
+        64,
+        "group B"
+       ],
+       [
+        98,
+        64,
+        "group O"
+       ],
+       [
+        60,
+        76,
+        "flags on red blood cells"
+       ]
+      ],
+      "caption": "Three red blood cells. The first carries round flags, group A. The second carries square flags, group B. The third has bare stalks with no flag, group O."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A family and friends survey",
+     "need": "Paper, pencil, and at least eight people: family at home, grandparents or cousins on the phone, neighbours, friends. More people make a better survey.",
+     "steps": [
+      {
+       "t": "Rule a table with a row for each person and these columns: blood group (only if they know it), can roll the tongue into a tube, which thumb lies on top when they fold their hands together without thinking, ear lobes hanging free or joined to the cheek, which way the hair turns at the crown."
+      },
+      {
+       "t": "Before you ask anyone, tell them what the survey is for: counting how traits are spread among people you know. Anyone may leave any box empty, and that is their right."
+      },
+      {
+       "t": "Never test blood at home. A blood group is found only by a trained person with clean equipment. Write down only what people already know from a card or paper."
+      },
+      {
+       "t": "Fill in the table. Include yourself. Then count each column and write the totals at the bottom."
+      },
+      {
+       "t": "The kindness rule: this survey must never be used to say who does or does not belong to a family. You will see below why the science cannot do that from a table like this. And families are made by birth, by adoption, by marriage and by care. No trait measures that."
+      }
+     ],
+     "record": [
+      {
+       "k": "people",
+       "label": "People in your survey",
+       "unit": "people"
+      },
+      {
+       "k": "rollers",
+       "label": "People who can roll their tongue",
+       "unit": "people"
+      },
+      {
+       "k": "leftThumb",
+       "label": "People whose left thumb lies on top",
+       "unit": "people"
+      }
+     ],
+     "safety": "No blood tests, no pricking fingers. Use only what people already know."
+    },
+    {
+     "type": "predict",
+     "q": "School books used to say that tongue rolling is decided by one gene, and that rolling is dominant. If that were true, two parents who cannot roll could never have a child who can. What do family studies find?",
+     "options": [
+      "It never happens, as the books said",
+      "It happens quite often",
+      "Only when the child practises for years"
+     ],
+     "answer": 1,
+     "why": "It happens quite often. And identical twins, who share nearly all their DNA, often differ: one rolls and the other cannot. Philip Matlock showed this with twins in 1952. Alfred Sturtevant, who had suggested the one-gene idea in 1940, accepted that he had been wrong and said he was embarrassed to see it still printed in books. Some children do learn to roll with practice. Genes play some part, and it is not the tidy rule the books gave."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🙂",
+      "total": 20,
+      "pick": "the people in your survey who can roll their tongue (use the first faces for your survey, and stop when everyone is counted)"
+     },
+     "do": "Use one face for each person you asked. Tap a face for each person who can roll their tongue. Leave the others untapped.",
+     "see": "Compare your tapped faces with the size of your survey. In larger surveys in several countries, between about six and eight people in every ten can roll their tongue. A survey of eight or ten people can easily land outside that range. Remember the small scoops in session 5."
+    },
+    {
+     "type": "know",
+     "title": "How blood groups work",
+     "text": "Your red blood cells are coated with chains of sugars that stick out from the surface like tiny flags. One gene, on chromosome 9, holds the recipe for an enzyme that adds the last sugar to each chain. The gene comes in three main versions. The A version makes an enzyme that adds one kind of sugar. The B version adds a slightly different sugar. The O version has a letter missing, like your scrambled sentence in session 7, so the enzyme does not work and the chain is left without the last sugar.\n\nYou have two copies of the gene, one from each parent. A and A, or A and O, give blood group A. B and B, or B and O, give group B. A and B together give group AB, because each enzyme does its work and neither hides the other. O and O give group O. So a mother of group A and a father of group B can have a child of group O, if each carries a hidden O and passes that O on.\n\nThe plus or minus sign comes from a different gene, for a protein called RhD. Plus means the protein is present.\n\nBlood groups matter when blood is given to someone. The body's defence system learns early which flags are its own, and attacks red cells that carry a flag never seen before. That is why a hospital always matches blood before a transfusion. Giving blood is one of the most direct ways one person can help another: most healthy adults can donate, and the body replaces the blood within weeks.\n\nThe simple table of A, B and O is true and not the whole truth. In 1952 doctors in Bombay found people whose blood tests as group O although they carry A or B genes, because a different gene, the one that builds the base of the chain, is not working. This is the Bombay blood group. There are other rare exceptions too, and laboratory mistakes happen. This is one reason the kindness rule is also a rule of good science: a home table of blood groups or looks cannot prove or disprove who anyone's parents are.",
+     "unit": "sci.body.immune-system"
+    },
+    {
+     "type": "know",
+     "title": "Traits the school books got wrong, and a few they got right",
+     "text": "For about a century, school lessons have used tongue rolling, ear lobes, hand folding, dimples and a pointed hairline as examples of single genes following Mendel's rule. John McDonald, a biologist at the University of Delaware, checked the original studies for each one and published the results as 'Myths of Human Genetics' in 2011. Almost none of them holds up. Ear lobes do not come in two kinds: they range smoothly from fully free to fully joined. Which thumb goes on top shows almost no pattern in families. These traits are real and fun to count. They are shaped by many genes, by how a body happened to grow, and sometimes by habit.\n\nA few human traits do follow the one-gene rule closely. ABO blood group is one. Albinism is another: a person who receives two non-working copies of one of the genes needed to make the pigment melanin has very pale skin, hair and eyes, wherever in the world their family is from. Two parents with usual colouring can each carry one hidden copy, like the tall pea plants with a short child. People with albinism need protection from strong sun and often have weak eyesight. In many places they are also stared at or treated cruelly. There is no reason in biology for that, and none anywhere else.",
+     "unit": "sci.genetics.albinism"
+    },
+    {
+     "type": "math",
+     "title": "Tallies, fractions and a blood group square",
+     "text": "A tally turns a list of people into numbers. A fraction says what part of the whole group has a trait. The square is the same four-box square you drew for peas in session 5.",
+     "worked": [
+      {
+       "t": "Fathima asked 12 people. 9 could roll their tongue.",
+       "eq": "9 out of 12 = 9/12 = 3/4"
+      },
+      {
+       "t": "Her left-thumb-on-top count was 7 out of 12.",
+       "eq": "7/12, a little more than half"
+      },
+      {
+       "t": "A mother with A and a hidden O, a father with B and a hidden O. She passes on A or O. He passes on B or O. Four equally likely pairs.",
+       "eq": "AB, AO, OB, OO"
+      },
+      {
+       "t": "So their children's groups could be AB, A, B or O.",
+       "eq": "each has a chance of 1 in 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In your survey, {rollers} people out of {people} can roll their tongue. Is that more than half, about half, or less than half?",
+       "a": "Halve the number of people and compare. If you asked 10 and 7 can roll, that is more than half: 7 out of 10.",
+       "hint": "Half of your total is the number to beat."
+      },
+      {
+       "q": "Both parents are group O. What blood groups can their children have, by the simple table?",
+       "a": "Only O, because each parent has only O versions to pass on. (The rare Bombay blood group is one reason even this is not a certain rule.)",
+       "hint": "What are the two copies in a person of group O?"
+      },
+      {
+       "q": "Draw a bar graph of your survey with one bar for each trait. Which bar is tallest?",
+       "a": "Your own data decide. Give the graph a title and label both lines, so that a stranger could read it.",
+       "hint": "The height of each bar is the number of people with that trait."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Winifred Watkins; Y. M. Bhende, C. K. Deshpande and H. M. Bhatia; Karl Landsteiner",
+     "when": "Landsteiner: 1901. The Bombay blood group: 1952. Watkins's main work: the 1950s and 1960s",
+     "where": "Vienna; Seth G. S. Medical College and K.E.M. Hospital, Bombay (now Mumbai); the Lister Institute, London",
+     "text": "In 1901 Karl Landsteiner in Vienna mixed blood samples from himself and his colleagues and saw that some pairs clumped and others did not. From this he worked out the groups A, B and O, and blood transfusion became far safer. In 1952 Dr Y. M. Bhende and his colleagues in Bombay met patients whose blood matched no ordinary donor. They had found a new group, and reported it with scientists in London, among them the biochemist Winifred Watkins. Watkins, with Walter Morgan, went on to show that the A and B flags are sugars, and worked out the order in which enzymes build them, which explained the Bombay group as a missing earlier step. About 1 person in 10,000 in India has this blood group, and far fewer in most other countries. They can receive blood only from one another, so volunteers keep lists of donors across India and travel long distances when someone needs blood.",
+     "credit": "Landsteiner received a Nobel Prize in 1930. The Bombay doctors and Winifred Watkins are far less known. Some accounts give the main credit for the Bombay discovery to H. M. Bhatia. The patients whose blood showed the new group are not named."
+    },
+    {
+     "type": "open",
+     "q": "Why do blood groups exist at all?",
+     "views": [
+      {
+       "who": "Researchers who study infections",
+       "view": "Germs may be the reason. People of group O appear to be less likely to die of severe malaria, according to studies in Africa published in 2007, and more likely to fall very ill with cholera, according to studies in Bangladesh from the 1980s. If each group is better against some diseases and worse against others, all of them would be kept."
+      },
+      {
+       "who": "Laure Ségurel and colleagues, in 2012",
+       "view": "The A and B versions are very old. Chimpanzees, gibbons and some monkeys have them too, inherited from shared ancestors millions of years ago. Something has kept both versions going all that time."
+      },
+      {
+       "who": "What is not known",
+       "view": "Nobody has shown what job the A and B flags do for the red blood cells themselves. People of group O, and of the Bombay group, are healthy without them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 8. Copy the totals from your survey and draw your bar graph. Draw the blood group square for a mother with A and a hidden O and a father with B and a hidden O. At the bottom write the kindness rule in your own words. Keep the survey table: you will use it in the last session."
+    }
+   ]
+  },
+  {
+   "id": "helix",
+   "n": 9,
+   "title": "Who found the shape of DNA?",
+   "question": "DNA are far too small to see. How did anyone work out the twisted ladder, and who should get the credit?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 3 you drew DNA as a twisted ladder. Nobody has ever looked at a ladder that small with their eyes. The shape was worked out in the early 1950s from a pattern of smudges on a piece of film. You can make a pattern of the same kind tonight with a handkerchief and a far-off light.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "paper",
+        "M26 40A34 34 0 1 0 94 40A34 34 0 1 0 26 40Z"
+       ],
+       [
+        "dark",
+        "M51.8 33A3.2 1.3 0 1 0 58.2 33A3.2 1.3 0 1 0 51.8 33ZM51.8 47A3.2 1.3 0 1 0 58.2 47A3.2 1.3 0 1 0 51.8 47ZM61.8 33A3.2 1.3 0 1 0 68.2 33A3.2 1.3 0 1 0 61.8 33ZM61.8 47A3.2 1.3 0 1 0 68.2 47A3.2 1.3 0 1 0 61.8 47ZM46.8 26A3.2 1.3 0 1 0 53.2 26A3.2 1.3 0 1 0 46.8 26ZM46.8 54A3.2 1.3 0 1 0 53.2 54A3.2 1.3 0 1 0 46.8 54ZM66.8 26A3.2 1.3 0 1 0 73.2 26A3.2 1.3 0 1 0 66.8 26ZM66.8 54A3.2 1.3 0 1 0 73.2 54A3.2 1.3 0 1 0 66.8 54ZM41.8 19A3.2 1.3 0 1 0 48.2 19A3.2 1.3 0 1 0 41.8 19ZM41.8 61A3.2 1.3 0 1 0 48.2 61A3.2 1.3 0 1 0 41.8 61ZM71.8 19A3.2 1.3 0 1 0 78.2 19A3.2 1.3 0 1 0 71.8 19ZM71.8 61A3.2 1.3 0 1 0 78.2 61A3.2 1.3 0 1 0 71.8 61Z"
+       ],
+       [
+        "dark",
+        "M51 10A9 2.4 0 1 0 69 10A9 2.4 0 1 0 51 10ZM51 70A9 2.4 0 1 0 69 70A9 2.4 0 1 0 51 70Z"
+       ],
+       [
+        "soft",
+        "M57 40A3 3 0 1 0 63 40A3 3 0 1 0 57 40Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        79,
+        "an X of smudges: the mark of a spiral"
+       ]
+      ],
+      "caption": "A round film with dark smudges arranged in an X, and a heavy dark smudge at the top and bottom. This is a drawing of the kind of pattern in Photo 51."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A hidden pattern from a handkerchief, and a paper spiral",
+     "need": "A thin, finely woven cloth (a cotton handkerchief, a dupatta or umbrella cloth), a small bright light far away (a torch at the other end of a dark room, or a distant street lamp at night). A strip of paper about 30 cm long and 4 cm wide, a ruler, two colour pencils.",
+     "steps": [
+      {
+       "t": "In the dark, hold the cloth stretched flat close to one eye and look through it at the small far light. Never look at the Sun. Look for a cross of light and a grid of faint dots around the lamp."
+      },
+      {
+       "t": "Turn the cloth slowly like a steering wheel. Watch the cross turn with it. Then pull the cloth so the threads stand further apart, and watch what the dots do."
+      },
+      {
+       "t": "You cannot see the single threads at that moment. But the pattern tells you which way they run and how far apart they are. Rosalind Franklin read the arrangement of atoms from a pattern in the same way."
+      },
+      {
+       "t": "Now the model. Rule the paper strip into a ladder: two long sides and 20 rungs, 1.5 cm apart. Colour each rung half and half in two colours, for a pair of bases."
+      },
+      {
+       "t": "Hold the two ends and twist until the ladder makes two full turns. Count the rungs in one full turn."
+      }
+     ],
+     "record": [
+      {
+       "k": "sawCross",
+       "label": "What you saw through the cloth (cross, dots, nothing)",
+       "unit": ""
+      },
+      {
+       "k": "rungsTurn",
+       "label": "Rungs in one full turn of your paper ladder",
+       "unit": "rungs"
+      }
+     ],
+     "safety": "Use a torch or a distant lamp only. Never look at the Sun or into a laser, with or without cloth."
+    },
+    {
+     "type": "predict",
+     "q": "When you stretch the cloth so that its threads are further apart, what happens to the dots of light?",
+     "options": [
+      "They move further apart too",
+      "They move closer together",
+      "Nothing changes"
+     ],
+     "answer": 1,
+     "why": "They move closer together. The pattern is the opposite way round from the thing that makes it: wide spacing in the cloth gives narrow spacing in the pattern, and fine spacing gives a wide pattern. It feels backwards, and nearly everyone guesses the other way at first. This rule let Franklin measure distances inside DNA: the widest-spaced smudges on her film came from the closest-packed parts of the molecule."
+    },
+    {
+     "type": "know",
+     "title": "Reading a shape from a pattern",
+     "text": "Light is a wave. When waves pass through a fine, regular grid, they spread out and overlap, and they add up in some directions and cancel in others. The result is a pattern of bright spots. This is called diffraction. Your cloth did it to visible light.\n\nAtoms in a molecule are far closer together than threads in cloth, so visible light is too coarse for them. X-rays are light of a much shorter wavelength, invisible to our eyes, and they are the right size. Shine X-rays through a crystal or a neat fibre, catch them on photographic film, and you get a pattern of smudges from which the spacing of the atoms can be calculated.\n\nDNA fibres pulled from a wet gel line up neatly enough for this. In May 1952 Rosalind Franklin and her student Raymond Gosling took an X-ray picture of such a fibre, with an exposure of about 62 hours. It is known as Photo 51. The smudges form a clear X, and an X is the mark of a spiral, a helix. From the spacing of the smudges came the numbers: one rung every 0.34 millionths of a millimetre, and one full turn every 3.4 millionths of a millimetre. So there are ten rungs to a turn.\n\nFranklin had also shown that the phosphate parts of DNA must be on the outside of the molecule, and that DNA takes two forms, a drier one and a wetter one, which earlier pictures had blurred together.",
+     "unit": "sci.light.invisible-light"
+    },
+    {
+     "type": "know",
+     "title": "A model that had to fit every fact",
+     "text": "A pattern on film does not hand you the shape. Someone has to propose a shape and check whether it would give that pattern, and whether it agrees with the chemistry. In Cambridge, James Watson and Francis Crick did this by building models from cut-out card and metal plates. Their first model, in 1951, was wrong, and Franklin told them why: they had put the phosphates in the middle.\n\nTheir second model, in early 1953, fitted everything: two strands on the outside running in opposite directions, and pairs of bases on the inside, A with T and G with C. The pairing explained a fact the chemist Erwin Chargaff had measured in 1950, that in any DNA the amount of A equals the amount of T and the amount of G equals the amount of C. And it showed at once how DNA could be copied: separate the strands, and each is the pattern for a new partner.\n\nA scientific model is a proposal that can be tested. This one has been tested for more than seventy years, and DNA can now be imaged directly with newer microscopes. The twisted ladder has held.",
+     "unit": "sci.how-we-know.models-and-diagrams"
+    },
+    {
+     "type": "math",
+     "title": "Ten rungs to a turn",
+     "text": "Very small lengths are measured in nanometres. A nanometre is a millionth of a millimetre. The numbers from Photo 51 let you work out the length of all your DNA from nothing more than the count of rungs.",
+     "worked": [
+      {
+       "t": "One rung every 0.34 nanometres. One full turn every 3.4 nanometres.",
+       "eq": "3.4 ÷ 0.34 = 10 rungs in a turn"
+      },
+      {
+       "t": "One set of human DNA has about 3 billion rungs.",
+       "eq": "3,000,000,000 × 0.34 nm = 1,020,000,000 nm"
+      },
+      {
+       "t": "A billion nanometres is one metre.",
+       "eq": "1,020,000,000 nm ≈ 1 m"
+      },
+      {
+       "t": "Each body cell has two sets, one from each parent.",
+       "eq": "2 × 1 m = 2 m"
+      },
+      {
+       "t": "That is the 2 metres per cell you met in session 3. Now you know where the number comes from."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many full turns are there in a piece of DNA 100 rungs long?",
+       "a": "100 ÷ 10 = 10 turns.",
+       "hint": "Ten rungs make one turn."
+      },
+      {
+       "q": "Your paper ladder had {rungsTurn} rungs in one turn. To match real DNA, should you twist tighter or looser?",
+       "a": "Real DNA has 10 rungs in a turn. If you counted more than 10, twist tighter. If fewer, loosen the twist.",
+       "hint": "Compare your number with 10."
+      },
+      {
+       "q": "The beta-globin recipe is 441 letters long. About how long is that stretch of DNA in nanometres?",
+       "a": "441 × 0.34 ≈ 150 nanometres. More than 600 such stretches laid end to end would cross the thickness of a sheet of paper.",
+       "hint": "Each rung adds 0.34 nm."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rosalind Franklin and Raymond Gosling; Maurice Wilkins; James Watson and Francis Crick",
+     "when": "1951 to 1953. Franklin lived 1920 to 1958; Gosling 1926 to 2015",
+     "where": "King's College London and the Cavendish Laboratory, Cambridge, England",
+     "text": "Franklin was already an expert in X-ray work when she came to King's College in 1951 and was given the DNA problem, with Gosling as her student. Maurice Wilkins, at the same college, had begun the DNA work there and believed she had been hired to assist him. Nobody had explained the arrangement properly to either of them, and they barely spoke. In January 1953 Wilkins showed Photo 51 to James Watson without asking Franklin. Soon after, Francis Crick was given a report containing her measurements, which she had written for a visiting committee. Those numbers were essential to the model Watson and Crick completed weeks later. On 25 April 1953 the journal Nature printed three papers together: Watson and Crick's model, a paper by Wilkins, Alexander Stokes and Herbert Wilson, and a paper by Franklin and Gosling with Photo 51. Franklin moved on to study viruses and did outstanding work. She died of cancer in 1958, at 37.",
+     "credit": "Watson and Crick's paper thanked Franklin and Wilkins in one general sentence and did not say that her data had been used to build the model. The 1962 Nobel Prize went to Watson, Crick and Wilkins. Franklin had died, and the prize is not given after death. Gosling, who took the photograph with her, is rarely named. Nor is Alexander Stokes, who worked out the mathematics of how a helix scatters X-rays."
+    },
+    {
+     "type": "history",
+     "title": "The many hands before and after",
+     "when": "1869 to 1962",
+     "text": "1869: Friedrich Miescher finds DNA in the nuclei of cells, as you read in session 3.\n\n1938: Florence Bell, a research student in Leeds, England, working with William Astbury, takes the first X-ray pictures of DNA and measures the 0.34 nanometre spacing between the bases. She describes them as stacked like a pile of coins. The Second World War ends her research.\n\n1944: Oswald Avery, Colin MacLeod and Maclyn McCarty in New York show that DNA, and not protein, carries an inherited trait from one bacterium to another. Many scientists are not convinced.\n\n1952: Martha Chase and Alfred Hershey use viruses that attack bacteria to show again that DNA carries the instructions. Chase does much of the bench work. Hershey receives a Nobel Prize in 1969, and Chase does not.\n\n1953: The double helix. 1954: in Madras, G. N. Ramachandran and Gopinath Kartha use X-ray patterns and model-building to work out a different spiral, the triple helix of collagen, the protein of skin, bone and tendon. It was among the first major discoveries in this field made in independent India. 1958: Matthew Meselson and Franklin Stahl show that DNA is copied by separating the two strands, as the model predicted. 1962: the Nobel Prize."
+    },
+    {
+     "type": "open",
+     "q": "How should the story of Rosalind Franklin be told?",
+     "views": [
+      {
+       "who": "James Watson, in his 1968 book 'The Double Helix'",
+       "view": "He described Franklin as difficult and as someone who did not understand her own pictures. Many scientists who knew her, including Crick and Wilkins, objected to the book. In an afterword Watson admitted that his first impressions of her were often wrong."
+      },
+      {
+       "who": "Anne Sayre, Franklin's friend, in 1975, and Brenda Maddox, her biographer, in 2002",
+       "view": "Franklin was a first-rate scientist working in a place that made women unwelcome. Her data were used without her knowledge, and she did not receive the credit she had earned."
+      },
+      {
+       "who": "Matthew Cobb and Nathaniel Comfort, historians of science, writing in Nature in 2023",
+       "view": "Franklin should be remembered as an equal contributor to solving the structure, not mainly as a victim. Papers from 1953 suggest she understood the helix well and expected the two groups' work to be published together. The lasting wrong is how her part was told afterwards."
+      },
+      {
+       "who": "A question nobody can answer",
+       "view": "Had she lived, would the Nobel committee have honoured her in 1962? The prize can be shared by three people at most. There were four."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 9. Draw what you saw through the cloth and what changed when you stretched it. Stick in your paper ladder, twisted. Then write a fair acknowledgement in three or four sentences, the kind that should have been printed in 1953: who did what to find the shape of DNA? Include one person from before 1950."
+    }
+   ]
+  },
+  {
+   "id": "genome",
+   "n": 10,
+   "title": "Three billion letters",
+   "question": "How long is the whole message inside one of my cells, and how did people manage to read all of it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find the thickest book in your home. In session 4 you read 27 letters of one gene. All of the DNA in one set of your chromosomes, every gene and everything between the genes, is called your genome. Written out in ordinary print, one human genome would fill a whole wall of books like the one in your hand. Today you work out how many, from your own count.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 20H18V64H10Z"
+       ],
+       [
+        "paper",
+        "M19 20H27V64H19Z"
+       ],
+       [
+        "paper",
+        "M28 20H36V64H28Z"
+       ],
+       [
+        "paper",
+        "M37 20H45V64H37Z"
+       ],
+       [
+        "paper",
+        "M46 20H54V64H46Z"
+       ],
+       [
+        "paper",
+        "M55 20H63V64H55Z"
+       ],
+       [
+        "paper",
+        "M64 20H72V64H64Z"
+       ],
+       [
+        "paper",
+        "M73 20H81V64H73Z"
+       ],
+       [
+        "paper",
+        "M82 20H90V64H82Z"
+       ],
+       [
+        "paper",
+        "M91 20H99V64H91Z"
+       ],
+       [
+        "paper",
+        "M100 20H108V64H100Z"
+       ],
+       [
+        "thin",
+        "M6 64L114 64"
+       ],
+       [
+        "red",
+        "M55 20H63V64H55Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "one genome, as a shelf of books"
+       ],
+       [
+        60,
+        74,
+        "and so on, for thousands of books"
+       ]
+      ],
+      "caption": "A shelf of books standing side by side, one of them coloured. One human genome written out would fill thousands of such books."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure a book in letters",
+     "need": "A thick book with plain pages of text, paper and pencil. A calculator or a phone for the long sums.",
+     "steps": [
+      {
+       "t": "Open the book at a full page of text. Count the letters in one whole line. Count three different lines and keep the middle number of the three."
+      },
+      {
+       "t": "Count the lines on the page."
+      },
+      {
+       "t": "Look up the number of pages in the book."
+      },
+      {
+       "t": "Work out letters per page: letters in a line × lines on a page. Then letters in the book: letters per page × pages."
+      },
+      {
+       "t": "Keep the three numbers. The maths below turns them into the number of such books needed for one human genome."
+      }
+     ],
+     "record": [
+      {
+       "k": "lettersLine",
+       "label": "Letters in one line",
+       "unit": "letters"
+      },
+      {
+       "k": "linesPage",
+       "label": "Lines on one page",
+       "unit": "lines"
+      },
+      {
+       "k": "pagesBook",
+       "label": "Pages in the book",
+       "unit": "pages"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Who has the most DNA letters in one set of chromosomes: a human, a rice plant or an onion?",
+     "options": [
+      "The human",
+      "The rice plant",
+      "The onion"
+     ],
+     "answer": 2,
+     "why": "The onion, by a long way: about 16 billion letters, five times a human's 3.1 billion. Rice has about 400 million. Most people guess the human, because we expect the longest message to belong to us. The length of a genome has little to do with how much a living being can do. Much of the difference is in stretches of DNA that have been copied over and over. This is the onion test you met in session 3."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Digits in the number of letters",
+      "min": 4,
+      "max": 11,
+      "start": 4,
+      "unit": "digits",
+      "show": [
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "5,386 letters: a virus called phi X 174, who infects bacteria. In 1977 this became the first DNA genome ever read in full, by Fred Sanger's group in Cambridge."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "About 30,000 letters: the coronavirus behind COVID-19. Their genome is RNA, not DNA. Scientists in China read and shared the full sequence in January 2020."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "About 580,000 letters: Mycoplasma genitalium, a bacterium with one of the smallest genomes of any free-living cell."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "About 4,600,000 letters: Escherichia coli, a bacterium of your gut and the best-studied cell on Earth."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "About 12,000,000 letters: baker's yeast, a fungus. In 1996 theirs was the first genome read from a being whose cells have a nucleus."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "About 400,000,000 letters: rice. Laboratories in ten countries and regions, India among them, finished reading the rice genome in 2005."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "About 3,100,000,000 letters: a human. A dog and a mouse have roughly as many."
+       },
+       {
+        "at": [
+         11,
+         11
+        ],
+        "say": "About 16,000,000,000 letters: an onion. Bread wheat has about as many. Some lilies, ferns and lungfish have far more."
+       }
+      ]
+     },
+     "do": "Slide from 4 digits up to 11. Each step to the right makes the number about ten times as big. Read whose genome has that many letters.",
+     "see": "Each place to the left in a number is worth ten times more, so a 10-digit genome is a million times longer than a 4-digit one. And the order is not a ladder of importance: the onion and the wheat plant are above us, and a coronavirus with 30,000 letters stopped the whole world."
+    },
+    {
+     "type": "know",
+     "title": "How a genome was read",
+     "text": "No machine can read a chromosome from one end to the other in a single go. The method worked out by Fred Sanger in 1977 reads a stretch of a few hundred letters at a time. So to read a genome, the DNA from many cells are broken into millions of overlapping pieces. Each piece is read, and then the pieces are joined in the right order by finding where their ends overlap, like joining torn strips of a page by matching the words at the edges. Computers do the joining.\n\nThe Human Genome Project began in 1990. Twenty centres in six countries, the USA, Britain, Japan, France, Germany and China, shared the work. A first draft was published in February 2001 and the project was declared complete in April 2003. It cost close to three billion US dollars. Even then about 8 per cent of the genome was left unread: long stretches of repeats that the method could not put in order. Those were finished only in 2022, by a group called the Telomere-to-Telomere consortium, led by Karen Miga and Adam Phillippy.\n\nWhat did the reading show? Humans have about 20,000 genes that hold recipes for proteins. Before the project many scientists guessed 100,000. Rice has more, by most counts over 35,000. The protein recipes take up less than 2 per cent of our genome.\n\nAny two people are the same at about 999 letters in every 1,000. Hold on to that number. It comes back in the last session.\n\nThe machines have changed completely. Reading a person's genome now takes a day or two and costs a tiny fraction of what the first one did. In India, a project by the CSIR laboratories read the genomes of 1,008 people in 2019, and the GenomeIndia project, in which twenty institutes took part, read 10,000 genomes from people of many communities across the country and announced its database in January 2025. One aim is medicine that fits Indian patients better, since most genome data so far have come from people of European ancestry.",
+     "unit": "sci.genetics.reading-genomes"
+    },
+    {
+     "type": "math",
+     "title": "Big numbers you can feel",
+     "text": "A number like 3,100,000,000 means little until you turn it into something you know: books, or years. In the Indian system it is 310 crore.",
+     "worked": [
+      {
+       "t": "Sahana's book has 50 letters in a line and 30 lines on a page.",
+       "eq": "50 × 30 = 1,500 letters on a page"
+      },
+      {
+       "t": "The book has 200 pages.",
+       "eq": "1,500 × 200 = 300,000 letters in the book"
+      },
+      {
+       "t": "Books needed for one genome.",
+       "eq": "3,100,000,000 ÷ 300,000 ≈ 10,333 books"
+      },
+      {
+       "t": "Reading aloud, one letter every second, with no sleep. A year has about 31,500,000 seconds.",
+       "eq": "3,100,000,000 ÷ 31,500,000 ≈ 98 years"
+      },
+      {
+       "t": "Two people differ at about 1 letter in 1,000.",
+       "eq": "3,100,000,000 ÷ 1,000 = 3,100,000 letters"
+      },
+      {
+       "t": "So two people differ at roughly 3 million single letters, and by some longer stretches as well, and are the same at all the rest."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your book has {lettersLine} letters in a line and {linesPage} lines on a page. How many letters on a page? And with {pagesBook} pages, how many in the book?",
+       "a": "Multiply the first two numbers for a page, then multiply by the pages for the book.",
+       "hint": "Line × lines × pages."
+      },
+      {
+       "q": "How many books like yours would hold one human genome?",
+       "a": "Divide 3,100,000,000 by the letters in your book. Most ordinary books give an answer in the thousands.",
+       "hint": "Use a calculator, and round your book to the nearest ten thousand first."
+      },
+      {
+       "q": "The first human genome took 13 years to read. A machine today can do it in about a day. About how many times faster is that?",
+       "a": "13 years is about 13 × 365 = 4,745 days, so nearly five thousand times faster.",
+       "hint": "Change years into days."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Karen Miga and Adam Phillippy; Fred Sanger; and the volunteers whose DNA was read",
+     "when": "Sanger lived 1918 to 2013; the complete genome was published in 2022",
+     "where": "Santa Cruz and Bethesda, USA; Cambridge, England; Buffalo, New York",
+     "text": "Fred Sanger of Cambridge is one of very few people with two Nobel Prizes. The first, in 1958, was for working out the order of amino acids in a protein, insulin. The second, in 1980, was for his method of reading DNA. He described himself as someone who was simply good at doing experiments. Karen Miga had spent years studying the long repeated stretches of DNA that the genome project had set aside as too hard. In 2018 she and Adam Phillippy gathered scientists from many countries to finish the job with new machines that read very long pieces, and in 2022 they published the first human genome with no gaps.",
+     "credit": "The DNA for the first human genome came from volunteers in Buffalo, New York, who answered a newspaper advertisement in 1997. Their names were deliberately never recorded. About 70 per cent of that first 'human genome' came from one of them. Thousands of technicians, students and programmers did the daily work of the project, and only a few leaders are remembered."
+    },
+    {
+     "type": "history",
+     "title": "Should a genome be owned?",
+     "when": "1996 to 2000",
+     "text": "In 1996 the leaders of the public project met in Bermuda and agreed a rule that John Sulston of Britain and others had pressed for: every stretch of human DNA that was read would be placed on the internet within 24 hours, free for anyone to use.\n\nIn 1998 a company called Celera, led by Craig Venter, announced that it would read the human genome faster, using a quicker method, and sell access to the results. A race followed. The public project sped up. In mid-2000 it was a graduate student in California, Jim Kent, who wrote in about a month the computer program that joined the public project's pieces together.\n\nIn June 2000 both sides announced their drafts on the same day. The public data stayed free. In 2013 the Supreme Court of the United States ruled that a gene as found in nature cannot be patented. Many scientists hold that the free release of the genome is why the whole field has moved so fast since."
+    },
+    {
+     "type": "open",
+     "q": "Whose genome is 'the human genome', and who decides how genomes are used?",
+     "views": [
+      {
+       "who": "The Human Pangenome Reference Consortium, in 2023",
+       "view": "One reference genome cannot stand for everyone. They published a first 'pangenome' built from 47 people from different parts of the world, and plan several hundred more, so that DNA differences common in any people are not treated as errors."
+      },
+      {
+       "who": "Scientists in GenomeIndia, in the H3Africa programme and in similar projects",
+       "view": "Most genome studies have used people of European ancestry, so tests and medicines built on them work less well for everyone else. Each region needs its own data, held and studied by its own scientists."
+      },
+      {
+       "who": "The Navajo Nation, which stopped genetic research on its people in 2002, and the San people of southern Africa, who published a code for researchers in 2017",
+       "view": "Communities have been studied without proper consent, and results have been used in ways that harmed or insulted them. A community should decide whether and how its members' DNA is studied, and should share in any benefit."
+      },
+      {
+       "who": "People concerned with privacy",
+       "view": "A genome can identify a person and reveals things about their relatives, who never agreed to anything. Rules about who may see genome data, such as insurers or employers, are still being written in most countries, including India."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 10. Write your three book numbers and your answer: 'One human genome would fill … books like mine.' Write 3,100,000,000 in words, in the Indian way and the international way. Then draw a line of beings in order of genome length, from the phi X 174 virus to the onion, and mark where the human stands."
+    }
+   ]
+  },
+  {
+   "id": "seeds",
+   "n": 11,
+   "title": "Seed keepers, curd makers and gene editors",
+   "question": "People have been changing the genes of plants, animals and microbes for ten thousand years. Who did it, how, and what should we do with the newest tools?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the rice in your kitchen and the rice in a shop: long basmati, short fat matta with red streaks, fine sona masuri or ponni, tiny scented gobindobhog or jeeraga samba, black rice from Manipur. All of them are one species. Every one of those differences is written in genes, and every one was chosen by farmers, season after season. Now look at the curd. Curd is milk that has been changed by living bacteria, handed from yesterday's bowl to today's. Your kitchen is full of genetics that people have done with their hands.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 40A14 3 0 1 0 34 40A14 3 0 1 0 6 40Z"
+       ],
+       [
+        "soft",
+        "M44 40A8 5 0 1 0 60 40A8 5 0 1 0 44 40Z"
+       ],
+       [
+        "paper",
+        "M69 40A9 3 0 1 0 87 40A9 3 0 1 0 69 40Z"
+       ],
+       [
+        "dark",
+        "M95 40A7 4 0 1 0 109 40A7 4 0 1 0 95 40Z"
+       ],
+       [
+        "red",
+        "M46 38L58 42"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        54,
+        "basmati"
+       ],
+       [
+        52,
+        54,
+        "matta"
+       ],
+       [
+        78,
+        54,
+        "ponni"
+       ],
+       [
+        102,
+        54,
+        "black rice"
+       ],
+       [
+        60,
+        16,
+        "one species, many grains"
+       ]
+      ],
+      "caption": "Four grains of rice of different shapes and colours: long basmati, short fat matta with a red streak, fine ponni and black rice. All are one species."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Put microbes to work, and choose seeds like a breeder",
+     "need": "Milk, three small steel or glass bowls with lids, a teaspoon of fresh curd, a warm corner of the kitchen and a fridge. About 60 rajma or other large beans, a ruler. A grown-up warms the milk.",
+     "steps": [
+      {
+       "t": "A grown-up warms a glass of milk until it is just warm to a clean finger, not hot, and pours it into the three bowls."
+      },
+      {
+       "t": "Bowl A: stir in half a teaspoon of curd, cover, and keep in a warm place. Bowl B: add nothing, cover, and keep beside bowl A. Bowl C: stir in half a teaspoon of curd, cover, and put in the fridge."
+      },
+      {
+       "t": "After six to eight hours, tilt each bowl gently and look. Which has set? Smell each one. Taste only bowl A, and only if it looks and smells like good curd."
+      },
+      {
+       "t": "While you wait, be a breeder. Count out 60 beans. Pick any 10 without choosing and lay them end to end against the ruler. Write the length of the line."
+      },
+      {
+       "t": "Now pick the 10 largest beans of the 60 and measure that line. If you were a farmer saving seed for a larger bean, these are the ten you would plant. A farmer does this every year, with the children of the chosen plants."
+      }
+     ],
+     "record": [
+      {
+       "k": "curdA",
+       "label": "Bowl A, curd and warmth (set, half set, not set)",
+       "unit": ""
+      },
+      {
+       "k": "curdB",
+       "label": "Bowl B, no curd added",
+       "unit": ""
+      },
+      {
+       "k": "curdC",
+       "label": "Bowl C, curd in the fridge",
+       "unit": ""
+      },
+      {
+       "k": "lineAny",
+       "label": "Line of 10 beans picked without choosing",
+       "unit": "cm"
+      },
+      {
+       "k": "lineBig",
+       "label": "Line of the 10 largest beans",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up heats the milk. Throw away bowl B and anything that smells bad or strange without tasting."
+    },
+    {
+     "type": "predict",
+     "q": "Where did the bacteria in your teaspoon of curd come from?",
+     "options": [
+      "Warm milk makes new bacteria by itself each time",
+      "From the curd before, and the curd before that, in an unbroken line",
+      "From the steel of the bowl"
+     ],
+     "answer": 1,
+     "why": "From the curd before. Bacteria come only from bacteria, as every cell comes from a cell. The spoonful you added held millions of living cells, and in warm milk each one divided again and again. Bowl B shows the difference: with no starter, milk sets late or badly, or spoils, with whichever microbes happened to drift in. Some homes have kept the same line of curd going for many years by never letting it run out."
+    },
+    {
+     "type": "know",
+     "title": "Choosing parents: the oldest genetics",
+     "text": "In bowl A, bacteria fed on lactose, the sugar in milk, and gave out lactic acid. The acid made the milk proteins clump, and the milk set. The bacteria can do this because their genes hold the recipes for the right enzymes. The cold in bowl C did not kill them. It slowed their work almost to a stop.\n\nYour line of the ten largest beans was longer than the line of ten picked without choosing. If bean size is partly inherited, the plants grown from those ten will give slightly larger beans on average, and choosing again each year moves the whole crop. This is selection. It needs no knowledge of DNA, only a sharp eye, patience and a good memory.\n\nBy choosing in this way, farmers made every crop we eat. Rice was bred from a wild marsh grass, beginning about nine thousand years ago in the valley of the Yangtze river in China, and people of the Ganga plain were gathering and growing rice very early too. Archaeologists still debate how the two stories join. Maize was bred in Mexico from a thin wild grass called teosinte, whose ear has about a dozen hard seeds. In most farming communities the keeping and choosing of seed has been women's work and women's knowledge. India's farmers created and kept many thousands of different local rices, each fitted to a soil, a flood, a drought or a taste.\n\nThe next step was crossing: putting the pollen of one chosen plant onto the flower of another, as Mendel did, to bring good traits together in one plant. Scientific plant breeders did this through the twentieth century, and farmers do it too.",
+     "unit": "sci.microorganisms.helpful-microbes"
+    },
+    {
+     "type": "know",
+     "title": "Moving genes, and editing them",
+     "text": "Since all life uses the same code, a gene from one being can be read by another. In 1973 Stanley Cohen and Herbert Boyer in California moved a gene from one bacterium into another, and the gene worked in the new cell. In 1978 scientists put the human gene for insulin into bacteria, who then made human insulin. Until then, people with diabetes had depended on insulin taken from the pancreas of pigs and cattle at slaughterhouses. Today nearly all insulin is made by bacteria or yeast. So is the hepatitis B vaccine: in 1997 Shantha Biotechnics in Hyderabad began making one in yeast, and the price in India fell steeply.\n\nCrops with a gene moved in from another species are called genetically modified, or GM. Bt cotton, which carries a gene from a soil bacterium that makes a protein poisonous to certain caterpillars, was approved in India in 2002 and now covers most of India's cotton fields. Bt brinjal was stopped by the government in 2010 after public hearings. A GM mustard bred at Delhi University was cleared by regulators in 2022, and the matter is before the Supreme Court at the time of writing.\n\nThe newest tool comes from bacteria themselves, and from curd. Bacteria are attacked by viruses. In the 1990s and early 2000s Francisco Mojica in Spain studied strange repeated stretches in the DNA of microbes and proposed that they were a memory of past virus attacks. His paper was turned down by several journals. In 2007 Rodolphe Barrangou and Philippe Horvath, working for a company that makes yoghurt starters, proved it in Streptococcus thermophilus, one of the bacteria of curd and yoghurt. The bacteria keep snippets of a virus's DNA, and use them to guide a cutting enzyme to that exact sequence if the virus returns. The system is called CRISPR.\n\nIn 2012 Emmanuelle Charpentier and Jennifer Doudna, with Martin Jinek and Krzysztof Chylinski, showed that this cutter can be given a guide for any DNA sequence one chooses. That turns the cutter into a tool for editing genes: cutting at one chosen place among billions of letters so that the cell changes or mends the DNA there. In 2023 the first medicine made with CRISPR was approved, for sickle cell disease, the one-letter change from session 7. A patient's own blood-forming cells are taken out, edited and returned. It works for most patients treated so far, and it costs more than almost anyone can pay. In May 2025 India announced its first two gene-edited rice varieties, in which the plant's own genes were changed and no gene from another species was added.\n\nGenes also lie behind many plant medicines. A plant's genes hold recipes for enzymes, and the enzymes build the plant's own chemicals. The chemist Asima Chatterjee of Calcutta (1917 to 2006) spent her life working out the structures of such chemicals from Indian medicinal plants. Her field was chemistry, not genetics. The two meet in the plant.",
+     "unit": "sci.frontiers.gene-editing"
+    },
+    {
+     "type": "people",
+     "who": "E. K. Janaki Ammal",
+     "when": "1897 to 1984",
+     "where": "Born in Tellicherry (Thalassery), Kerala; worked in Coimbatore, in England, and across India",
+     "text": "Janaki Ammal studied botany in Madras and earned a doctorate at the University of Michigan in the USA, at a time when very few Indian women went to college at all. In 1934 she joined the Sugarcane Breeding Institute at Coimbatore. India's own sugarcanes were hardy but not very sweet, and the sweet canes from abroad did poorly here. The Institute was crossing them, and Janaki Ammal's skill was in chromosomes: she counted them in cane after cane and in their wild relatives, which showed which plants could be crossed and what their children would be like. She made crosses between sugarcane and other grasses that few thought possible. Later, in England, she wrote with C. D. Darlington the 'Chromosome Atlas of Cultivated Plants' (1945), a reference book used around the world. She returned to India in the 1950s to reorganise the Botanical Survey of India. In her eighties she spoke out to save the rainforest of Silent Valley in Kerala from a dam. The valley was declared a national park in 1984, the year she died.",
+     "credit": "By most accounts she faced hostility at Coimbatore as an unmarried woman from a community considered low in caste, and it is one reason she left for England. The first successful Coimbatore canes were bred before her time, by T. S. Venkataraman and C. A. Barber. Her part was the chromosome science that guided later crosses. She received the Padma Shri in 1977, and wider recognition mostly after her death."
+    },
+    {
+     "type": "history",
+     "title": "The Green Revolution and the farmers' own breeding",
+     "when": "1935 to today",
+     "text": "In 1935 Gonjiro Inazuka in Japan bred a short, stiff-stemmed wheat, Norin 10, from older Japanese dwarf wheats. Tall wheat falls over when given a lot of fertiliser. Short wheat stands and puts the food into grain. Norman Borlaug and his colleagues in Mexico crossed Norin 10's dwarf genes into wheats that resisted disease.\n\nIn the mid-1960s India was short of food and depended on shipped grain. The geneticist M. S. Swaminathan, born in Kumbakonam in 1925, pressed for trying the dwarf wheats, and in 1966 India imported 18,000 tonnes of the seed from Mexico. Indian breeders then crossed them with local wheats to give the golden grain that people here wanted for roti, in varieties such as Kalyan Sona and Sonalika. For rice, the International Rice Research Institute in the Philippines crossed a dwarf rice from Taiwan with a tall one from Indonesia to make IR8, released in 1966, and Indian breeders followed with their own. Harvests of wheat and rice rose sharply within a few years, and India stopped depending on food shipments.\n\nThe same change brought troubles that are still with us: groundwater pumped faster than rain refills it, soils worn by heavy fertiliser, more pesticide, fields of one variety where there had been hundreds, and less land for millets and pulses. Swaminathan himself warned of some of these dangers as early as 1968.\n\nFarmers never stopped breeding. In the 1980s Dadaji Khobragade, a farmer with a very small holding in Nanded village in Chandrapur district of Maharashtra, noticed a few unusual plants in his rice field, saved their seed, and over several seasons bred HMT, a fine-grained rice now grown across central India. An agricultural university later released a variety from his seed under its own name, and he died in 2018 without much money. In Ahmednagar district, Rahibai Popere has collected and multiplied more than a hundred local varieties of grains, pulses and vegetables with other women farmers, and received the Padma Shri in 2020."
+    },
+    {
+     "type": "open",
+     "q": "Should we move and edit genes? In crops? In people?",
+     "views": [
+      {
+       "who": "Many medical scientists, and patients' groups for illnesses such as sickle cell disease",
+       "view": "Editing the cells of a sick person's own body, in a way that is not passed to their children, is medicine like any other and should be made safe and affordable as fast as possible."
+      },
+      {
+       "who": "A World Health Organization expert committee in 2021, and most national science academies",
+       "view": "Editing embryos, so that the change passes to all future generations, should not be done now. In 2018 He Jiankui in China announced that he had done it in twin girls. Scientists around the world condemned the experiment, and a Chinese court sentenced him to three years in prison."
+      },
+      {
+       "who": "Disability scholars such as Tom Shakespeare and Rosemarie Garland-Thomson",
+       "view": "Ask who decides which bodies and minds need 'fixing'. A world that edits out difference may become less welcoming to disabled people who are living good lives, and families may be pushed towards choices they did not want."
+      },
+      {
+       "who": "Some philosophers, such as Julian Savulescu",
+       "view": "If editing an embryo could safely prevent serious suffering, parents may have good reason, even a duty, to use it. The task is to make it safe and fairly shared, not to ban it for ever."
+      },
+      {
+       "who": "The US National Academies of Sciences, Engineering and Medicine, in a 2016 review, and many crop scientists",
+       "view": "The GM foods approved so far have been found as safe to eat as other foods. New crops can cut pesticide use or survive drought and salt, and each should be judged on its own evidence."
+      },
+      {
+       "who": "Farmers' groups and campaigners such as the Coalition for a GM-Free India and Vandana Shiva",
+       "view": "The danger is less in the gene than in who owns the seed. Patented seed must be bought every year, costs can trap small farmers, and engineered genes may spread to wild relatives and to the local varieties that farmers bred. Farmers and eaters should have the right to know and to choose."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 11. Draw your three bowls and write what happened in each, and why. Write your two bean lines and the difference between them. Then choose one question from today, about crops or about people, and write what you think now, what would change your mind, and whom you would want to ask."
+    }
+   ]
+  },
+  {
+   "id": "tree",
+   "n": 12,
+   "title": "My family tree, and what genes can never tell",
+   "question": "What can genes say about my family and my people, and what can they never say?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of what has come down to you. Some of it came in two cells: the DNA in every part of you. Much more came another way: the language you dream in, the way your family makes sambar or dal, a song, a way of laughing, a name, a skill of the hands, a story about a village. None of that is in any gene. Today you draw both kinds of inheritance on one tree. Then you look at how far genes can be trusted when people use them to talk about families and whole peoples.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "cut",
+        "M60 74L60 52M60 52L36 38M60 52L84 38M36 38L24 22M36 38L48 22M84 38L72 22M84 38L96 22"
+       ],
+       [
+        "fill",
+        "M56 74A4 4 0 1 0 64 74A4 4 0 1 0 56 74Z"
+       ],
+       [
+        "soft",
+        "M32 38A4 4 0 1 0 40 38A4 4 0 1 0 32 38ZM80 38A4 4 0 1 0 88 38A4 4 0 1 0 80 38Z"
+       ],
+       [
+        "paper",
+        "M20 20A4 4 0 1 0 28 20A4 4 0 1 0 20 20ZM44 20A4 4 0 1 0 52 20A4 4 0 1 0 44 20ZM68 20A4 4 0 1 0 76 20A4 4 0 1 0 68 20ZM92 20A4 4 0 1 0 100 20A4 4 0 1 0 92 20Z"
+       ]
+      ],
+      "text": [
+       [
+        74,
+        76,
+        "me"
+       ],
+       [
+        108,
+        40,
+        "2"
+       ],
+       [
+        110,
+        20,
+        "4"
+       ],
+       [
+        60,
+        8,
+        "and 8, 16, 32…"
+       ]
+      ],
+      "caption": "A family tree drawn upwards: one child at the bottom, two people above, four above them, and the numbers go on doubling."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A family tree of traits, made kindly",
+     "need": "The largest sheet of paper you can find (the back of a calendar is ideal), pencil, colour pencils, your survey table from session 8, and time to talk with the oldest people in your family, in person or on the phone.",
+     "steps": [
+      {
+       "t": "Write your own name at the bottom. Above it, write the people who raised you, and above them the people who raised them, as far back as anyone can tell you. Your tree includes everyone who is family to you: by birth, by adoption, by marriage, by care. If part of the tree is unknown, draw an empty circle. Empty circles are true and belong on the tree."
+      },
+      {
+       "t": "Add brothers, sisters, cousins, aunts and uncles at the sides where you can."
+      },
+      {
+       "t": "Beside each person write up to three things, each in a different colour. Colour one: a trait of the body, from your session 8 survey or anything they are happy to share (curly hair, left-handed, blood group, tall, a dimple). Colour two: something they learned and can teach (a language, a recipe, a craft, a song, a way of farming or mending). Colour three: something they love."
+      },
+      {
+       "t": "Ask each person before you write anything about them, and leave out anything they would rather not have written. Do not write illnesses unless the person asks you to."
+      },
+      {
+       "t": "Look for patterns, gently. Does a body trait seem to run down one side, or skip a generation as in session 5? Does a skill run in the family too? Body traits on your tree are for wondering about, never for proving who belongs. You know from sessions 5 to 8 why they cannot do that."
+      }
+     ],
+     "record": [
+      {
+       "k": "treePeople",
+       "label": "People on your tree",
+       "unit": "people"
+      },
+      {
+       "k": "generations",
+       "label": "Generations you could fill in, counting yourself as 1",
+       "unit": ""
+      },
+      {
+       "k": "emptyCircles",
+       "label": "Empty circles",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Go back ten generations on your tree, to about 250 or 300 years ago. How many ancestor places are there in that one row?",
+     "options": [
+      "20",
+      "100",
+      "1,024"
+     ],
+     "answer": 2,
+     "why": "1,024. Each person has two birth parents, so each row is double the row below: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024. Twenty is what you get by adding two each time. Doubling grows much faster than adding, as you saw with cells in session 2."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       10,
+       2
+      ],
+      "what": "Generations back"
+     },
+     "do": "Slide back one generation at a time: parents, grandparents, great-grandparents. Read the number of places in the top row each time, up to ten generations.",
+     "see": "Ten generations back the top row has 1,024 places. Your own family tree could name only a few of them. Every one of those people had to live, and meet, for you to be here."
+    },
+    {
+     "type": "know",
+     "title": "India's peoples: what the studies say, and what they cannot say",
+     "text": "Since 2009, scientists have compared the genomes of people from hundreds of communities across India, and a small number of genomes from ancient bones. A team including Kumarasamy Thangaraj and Lalji Singh in Hyderabad and David Reich in the USA published the first large study in 2009. Priya Moorjani led a study in 2013, and larger ones followed in 2019.\n\nWhat these studies say, so far. Nearly every community in India today carries a mixture of ancestry from several ancient groups. One is the people who have lived in South Asia for tens of thousands of years. Another is related to early farmers of what is now Iran. Another is related to herders of the grasslands of Central Asia, and arrived later. In the Northeast, the Himalaya and among some communities of central and eastern India there is also ancestry related to East and Southeast Asia. The proportions differ from group to group, in smooth gradients and not in sharp steps. Moorjani's study estimated that much of this mixing took place between about 4,000 and 2,000 years ago, and that afterwards many communities began to marry mostly within themselves. That long habit means that some communities carry particular hidden gene versions more often, which doctors can use to find and treat inherited illnesses early.\n\nWhat they cannot say. They cannot say that any community is 'pure' or 'original': everyone is mixed, and everyone's ancestors came from somewhere, all of them from Africa in the end. They cannot rank anyone. They cannot tell you a person's language, religion, caste or worth, or where anyone belongs. They rest on small samples: thousands of living people out of 140 crore, and very few ancient genomes, because DNA breaks down quickly in a hot, wet climate. The one ancient genome from a Harappan city, from Rakhigarhi in Haryana, published in 2019, is from a single woman. Names like 'ancestral north' and 'ancestral south' are labels invented by researchers for patterns in data. They are not peoples who ever called themselves that.\n\nHow the findings fit with languages and with archaeology is argued about, sometimes fiercely, among geneticists, archaeologists, linguists and historians in India and abroad. When you read a headline that says DNA has 'proved' something about a people's past, ask how many people were sampled, who chose the labels, and what else could explain the same pattern.",
+     "unit": "sci.india.unity-in-diversity"
+    },
+    {
+     "type": "know",
+     "title": "Race is not a genetic category",
+     "text": "For about three hundred years, people were sorted into a handful of 'races' by skin colour and the shape of the face, and the sorting was used to justify slavery, colonial rule and cruelty. In India, the British census officer Herbert Risley measured noses in 1901 and claimed that they showed a ranking of castes. Scientists of the time lent their names to such ideas. Genetics has since tested them, and they are false.\n\nHere is what the DNA shows. Humans are a young species and unusually alike: any two of us are the same at about 999 letters in 1,000. In 1972 Richard Lewontin measured how the small differences are shared out, and found that about 85 per cent of all human genetic variety is found inside any one local population. Two neighbours from the same village can differ more from each other than either does from someone on another continent. Later studies with far more data agree. There is more genetic variety among the peoples of Africa than in the rest of the world together, because humans lived only there for most of our history.\n\nSkin colour, the trait most used to sort people, is controlled by a small number of genes among twenty thousand, and it follows sunlight. The anthropologist Nina Jablonski showed that peoples who have lived for long under strong sun are dark, wherever they are, and peoples of weak sun are pale, because skin colour balances protection from ultraviolet rays against the making of vitamin D. People of South India, East Africa and Melanesia are dark for the same reason, and that likeness says nothing about how closely they are related.\n\nTo be exact about what is true: ancestry is real. People whose ancestors lived in the same region share some gene versions more often, and that can matter for medicine, as with sickle cell and malaria. But the differences shade into one another across the map. Nature drew no lines. The lines of 'race' were drawn by societies, in different places in different countries and centuries. The American Society of Human Genetics said so plainly in 2018, and the American Association of Biological Anthropologists in 2019.\n\nSo there is no gene for being Tamil or Punjabi, Naga or Gond, Hindu or Muslim or Christian, of any caste or of none. There is no gene for being clever, honest, brave or musical either. Traits like height depend on thousands of gene versions, each with a tiny effect, working together with food, health and chance. What a person believes, loves and makes of their life is not written in any letter of their DNA.\n\nOne warning from history. In 1883 Francis Galton in England proposed 'improving' humans by controlling who may have children, and called it eugenics. In the United States, Germany, Sweden and elsewhere, hundreds of thousands of people were sterilised by force in its name, and in Nazi Germany it led to mass murder. The science behind it was bad, and the harm was real. This is why claims about genes and human worth deserve your hardest questions.",
+     "unit": "sci.evolution.human-origins"
+    },
+    {
+     "type": "math",
+     "title": "Too many ancestors",
+     "text": "Go back to the tree you slid to ten generations, and keep doubling. Something odd happens, and it leads to one of the most important facts about human beings: the cousinhood that the DNA studies also found.",
+     "worked": [
+      {
+       "t": "Ten generations back.",
+       "eq": "2 multiplied by itself 10 times = 1,024"
+      },
+      {
+       "t": "Twenty generations back, about 500 to 600 years.",
+       "eq": "1,024 × 1,024 = 1,048,576"
+      },
+      {
+       "t": "Thirty generations back, about 800 to 900 years.",
+       "eq": "1,048,576 × 1,024 = 1,073,741,824"
+      },
+      {
+       "t": "That is more than a billion places in one row. But the whole world then held only a few hundred million people."
+      },
+      {
+       "t": "So the same people must fill many places in your tree, and the trees of different families must run into each other. Everyone alive is a cousin of everyone else."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many great-great-grandparent places do you have? That is four generations back.",
+       "a": "2 × 2 × 2 × 2 = 16.",
+       "hint": "Double four times."
+      },
+      {
+       "q": "Your tree has {treePeople} people. Ten generations back there are 1,024 places in one row alone. What does that tell you about how much of any family's past is written down?",
+       "a": "Almost none of it. Every family, however proud of its line, knows only a thin thread of its real ancestry.",
+       "hint": "Compare the two numbers."
+      },
+      {
+       "q": "You get half your DNA from each parent and about a quarter from each grandparent. About what fraction comes from each great-grandparent?",
+       "a": "About one eighth. It is only 'about', because of the shuffling you did in session 6. Far enough back, some true ancestors have passed no DNA to you at all, and they are still your ancestors.",
+       "hint": "Halve it again."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Priya Moorjani; Kumarasamy Thangaraj and Lalji Singh; Nina Jablonski",
+     "when": "From the 1990s to today. Lalji Singh lived 1947 to 2017",
+     "where": "Centre for Cellular and Molecular Biology (CCMB), Hyderabad; and universities in the USA",
+     "text": "Lalji Singh grew up in a village in Jaunpur district of Uttar Pradesh. At CCMB in Hyderabad in the late 1980s he developed India's own method of DNA fingerprinting, which is now used in courts to identify people and to protect wildlife from poachers. With Kumarasamy Thangaraj, who spent years travelling to meet communities across India, including the Andaman Islands, he built the collection of samples on which most studies of India's peoples rest. Priya Moorjani worked out a mathematical way to tell from present-day genomes how long ago two ancestral groups mixed, and used it in 2013 to date the mixing in India. Nina Jablonski, with George Chaplin, gathered measurements of sunlight from satellites and of skin colour from peoples all over the world and showed in 2000 how closely the two match.",
+     "credit": "Every one of these studies depends on thousands of people, many from Adivasi and other marginalised communities, who gave their blood or saliva. They are thanked in a line at the end of a paper, if at all, and they seldom hear what was found. Many researchers and communities now say that must change."
+    },
+    {
+     "type": "open",
+     "q": "What can a DNA ancestry test tell a person?",
+     "views": [
+      {
+       "who": "Companies that sell ancestry tests",
+       "view": "By comparing your DNA with their collections from around the world, they can estimate what share of your ancestors lived in which regions, and find relatives you did not know."
+      },
+      {
+       "who": "Deborah Bolnick and other geneticists, writing in the journal Science in 2007",
+       "view": "The percentages are estimates. They depend on which people the company happens to have in its collection, and they change when the collection changes. They say little about most of your thousands of ancestors, and they are easily mistaken for statements about race or identity."
+      },
+      {
+       "who": "Kim TallBear, a scholar from the Sisseton Wahpeton Oyate, in her 2013 book 'Native American DNA'",
+       "view": "Belonging to a people is a matter of kinship, shared life and responsibility to one another. A laboratory cannot grant it or take it away."
+      },
+      {
+       "who": "People who are adopted, or who have used such tests to find birth relatives",
+       "view": "For some, a test has answered a question that mattered deeply. For others it has brought a painful surprise. A test taken by one person reveals things about relatives who did not choose to know. This is a decision for grown-ups to make with care."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "The last page, and your tree. Finish the tree as a poster. In one corner write three lists: three things my genes gave me, three things my people taught me, three things I chose myself. Along the bottom write one sentence about what genes can never tell. Show the poster to your family and explain one idea from your book to someone older than you. Then number your twelve pages, make a cover, and write on the back the questions you still have."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Genes and Life",
+  "closing": "By the end your child has a book of twelve pages in their own hand: their own definition of 'alive' and the case that troubles it, a drawing of onion cells and an estimate made by sampling, the DNA they pulled from a banana, a bead chain that is the real start of a human protein with its code written underneath, a tally of forty coin-toss pea plants set beside Mendel's own counts, a paper family shuffled by chance, a chain of copying mistakes and the one changed bead of sickle haemoglobin, a survey and bar graph of traits among people they know, a fair acknowledgement for the discovery of the double helix, the number of books their own genome would fill, a curd experiment and a breeder's bean lines, and one real thing made at the end: a poster-sized family tree that shows what came through genes, what was taught, and what was chosen. They also have a list of questions that science has not settled, and a clear understanding that no gene measures a person's worth or decides where anyone belongs."
+ }
+}

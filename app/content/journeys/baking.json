@@ -2,7 +2,8 @@
  "id": "baking",
  "name": "Baking",
  "for": [
-  "Cooking & Food"
+  "Cooking",
+  "Food & Nutrition"
  ],
  "match": [
   "baking",
