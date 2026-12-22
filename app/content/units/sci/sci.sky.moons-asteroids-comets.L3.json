@@ -496,7 +496,8 @@
        "b": "Io, Europa, Ganymede or Callisto",
        "img": {
         "src": "media/cards/moons-asteroids-comets-L3-g1-2-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -627,7 +628,8 @@
        "b": "Meteoroid",
        "img": {
         "src": "media/cards/moons-asteroids-comets-L3-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -639,7 +641,8 @@
        "b": "Meteor",
        "img": {
         "src": "media/cards/moons-asteroids-comets-L3-g2-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -655,7 +658,8 @@
        "b": "Meteor",
        "img": {
         "src": "media/cards/moons-asteroids-comets-L3-g2-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -671,7 +675,8 @@
        "b": "Meteor",
        "img": {
         "src": "media/cards/moons-asteroids-comets-L3-g2-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -679,7 +684,14 @@
        "b": "Meteorite",
        "img": {
         "src": "media/cards/moons-asteroids-comets-L3-g2-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.721,
+        "crop": [
+         0.0,
+         0.51,
+         1.0,
+         0.49
+        ]
        }
       },
       {

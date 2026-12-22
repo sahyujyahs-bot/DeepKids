@@ -468,7 +468,8 @@
        "b": "POND. Lotus grow in still, muddy water, and their leaves stand above it.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-00.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       {
@@ -476,7 +477,8 @@
        "b": "POND. Frogs lay their eggs in still fresh water.",
        "img": {
         "src": "media/cards/water-habitats-L3-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -484,7 +486,8 @@
        "b": "POND. Paasi grows in still, sunny water.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-02.jpg",
-        "credit": "Cristian Riquelme, CC BY, via iNaturalist"
+        "credit": "Cristian Riquelme, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -492,7 +495,8 @@
        "b": "POND. Murrel live in ponds, even when the water is short of oxygen, because they can breathe air at the surface.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-03.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.38
        }
       },
       {
@@ -500,7 +504,8 @@
        "b": "POND. Tadpoles live in still fresh water until they become frogs.",
        "img": {
         "src": "media/cards/water-habitats-L3-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -508,7 +513,8 @@
        "b": "POND. Water lilies float their leaves on still water.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-05.jpg",
-        "credit": "Srivatsan Ramkumar, CC BY, via iNaturalist"
+        "credit": "Srivatsan Ramkumar, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -520,7 +526,8 @@
        "b": "RIVER. A flat body hugs the rocks, so fast water slides over it.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-07.jpg",
-        "credit": "Vijay Karthick, CC0, via iNaturalist"
+        "credit": "Vijay Karthick, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -528,7 +535,8 @@
        "b": "RIVER. Mahseer swim in cool, fast rivers, such as the Kaveri.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-08.jpg",
-        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
+        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
+        "ar": 1.485
        }
       },
       {
@@ -536,7 +544,8 @@
        "b": "RIVER. The Ganga river dolphin lives in the fresh water of the Ganga and the rivers that join it.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-09.jpg",
-        "credit": "Fábio Olmos, CC BY, via iNaturalist"
+        "credit": "Fábio Olmos, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -544,7 +553,8 @@
        "b": "RIVER, SEA or MIXED is right if you say why. Hilsa live in the sea and swim up rivers, such as the Hooghly and the Godavari, to lay their eggs.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-10.jpg",
-        "credit": "Sabarni Sarker, CC BY, via iNaturalist"
+        "credit": "Sabarni Sarker, CC BY, via iNaturalist",
+        "ar": 1.625
        }
       },
       {
@@ -552,7 +562,8 @@
        "b": "SEA. Both live in salt water.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-11.jpg",
-        "credit": "Светлана Царахова, CC0, via iNaturalist"
+        "credit": "Светлана Царахова, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -560,7 +571,8 @@
        "b": "SEA. Coral reefs grow in warm, clear sea water.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-12.jpg",
-        "credit": "Gregor Bailar, CC BY, via iNaturalist"
+        "credit": "Gregor Bailar, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -568,7 +580,8 @@
        "b": "SEA. Sea turtles swim in the sea and come up to breathe air. The mothers lay their eggs on beaches.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-13.jpg",
-        "credit": "Sundar Lakshmanan, CC BY, via iNaturalist"
+        "credit": "Sundar Lakshmanan, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -580,7 +593,8 @@
        "b": "MIXED. Mangroves grow in brackish water, where a river meets the sea.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-15.jpg",
-        "credit": "Donald Davesne, CC BY, via iNaturalist"
+        "credit": "Donald Davesne, CC BY, via iNaturalist",
+        "ar": 1.505
        }
       },
       {
@@ -588,7 +602,8 @@
        "b": "MIXED. Pulicat is a brackish lagoon, partly fresh and partly salty.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-16.jpg",
-        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist",
+        "ar": 0.863
        }
       },
       {
@@ -596,7 +611,8 @@
        "b": "MIXED. Chilika lake is brackish: rivers feed it and the sea flows in.",
        "img": {
         "src": "media/cards/water-habitats-g1-1-17.jpg",
-        "credit": "Ian Dugdale, CC BY, via iNaturalist"
+        "credit": "Ian Dugdale, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {

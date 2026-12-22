@@ -2690,7 +2690,14 @@
        "b": "Warmth. A hotter tawa gives more particles enough energy to react.",
        "img": {
         "src": "media/cards/reaction-speed-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.85,
+        "crop": [
+         0.07,
+         0.1583,
+         0.9225,
+         0.665
+        ]
        }
       },
       {

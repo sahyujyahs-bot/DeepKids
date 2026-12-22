@@ -465,7 +465,8 @@
        "b": "Problem: losing water in hot, dry air. A spine has very little surface, so little water escapes. Spines also keep thirsty animals away.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -477,7 +478,8 @@
        "b": "Problem: weeks with little food in the desert. The hump is a food store. It holds fat, not water.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -485,7 +487,14 @@
        "b": "Problem: sinking into soft sand. A wide foot spreads the camel's weight over more sand.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.639,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8133
+        ]
        }
       },
       {
@@ -497,7 +506,8 @@
        "b": "Problem: getting sunlight when you grow in a pond. Floating leaves lie on top of the water, in full light.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -505,7 +515,14 @@
        "b": "Problem: no air in pond mud. The channels carry air down to the roots.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -513,7 +530,14 @@
        "b": "Problem: breathing under water. Gills take in the oxygen that is dissolved in water.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.907,
+        "crop": [
+         0.075,
+         0.2,
+         0.8675,
+         0.6067
+        ]
        }
       },
       {
@@ -521,7 +545,8 @@
        "b": "Problem: pushing against water. A webbed foot is a wide paddle.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -533,7 +558,8 @@
        "b": "Problem: heavy snow that breaks branches. Snow slides off the slope.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -541,7 +567,8 @@
        "b": "Problem: frozen ground gives no water in winter. Thin, waxy needles lose very little water.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -549,7 +576,8 @@
        "b": "Problem: cold, and deep snow. The fur keeps heat in. Wide paws spread her weight on snow.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -557,7 +585,14 @@
        "b": "Problem: cold and thin air high in Ladakh. The coat holds heat, and large lungs take in more air.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.314,
+        "crop": [
+         0.0,
+         0.0,
+         0.9309,
+         0.9437
+        ]
        }
       },
       {
@@ -565,7 +600,14 @@
        "b": "Problem: no food under the snow. Hibernating uses very little energy until spring.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.0672,
+         0.0,
+         0.9328,
+         0.9514
+        ]
        }
       },
       {
@@ -573,7 +615,14 @@
        "b": "Problem: judging the distance to prey. Two eyes facing the same way let a predator judge distance well.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.977,
+        "crop": [
+         0.2075,
+         0.0917,
+         0.585,
+         0.7983
+        ]
        }
       },
       {
@@ -581,7 +630,14 @@
        "b": "Problem: getting close without being seen. Stripes break up the tiger's outline in tall grass and shade.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.914,
+        "crop": [
+         0.0,
+         0.2767,
+         1.0,
+         0.6967
+        ]
        }
       },
       {
@@ -589,7 +645,14 @@
        "b": "Problem: prey that fights back or runs. Venom stops prey quickly.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.688,
+        "crop": [
+         0.0,
+         0.21,
+         1.0,
+         0.79
+        ]
        }
       },
       {
@@ -597,7 +660,14 @@
        "b": "Problem: catching insects who fly. The web traps them, so the spider need not chase.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.155,
+        "crop": [
+         0.0525,
+         0.045,
+         0.79,
+         0.9117
+        ]
        }
       },
       {
@@ -613,7 +683,14 @@
        "b": "Problem: teeth and claws. The tortoise pulls head and legs inside the shell.",
        "img": {
         "src": "media/cards/natural-selection-L5-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.914,
+        "crop": [
+         0.0,
+         0.3033,
+         1.0,
+         0.6967
+        ]
        }
       },
       {

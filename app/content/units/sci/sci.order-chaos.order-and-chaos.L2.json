@@ -911,7 +911,14 @@
        "b": "Same again. It lands near the same spot every time.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.541,
+        "crop": [
+         0.0,
+         0.135,
+         1.0,
+         0.865
+        ]
        }
       },
       {
@@ -919,7 +926,14 @@
        "b": "Never twice. The air pushes it somewhere new.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.691,
+        "crop": [
+         0.3113,
+         0.0417,
+         0.48,
+         0.9267
+        ]
        }
       },
       {
@@ -927,7 +941,8 @@
        "b": "Same again. Follow the rule and draw it again.",
        "img": {
         "src": "media/cards/order-and-chaos-g1-0-02.jpg",
-        "credit": "Balaji.B, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Balaji.B, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.406
        }
       },
       {
@@ -935,7 +950,14 @@
        "b": "Never twice. Each splash breaks into different dots.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.488,
+        "crop": [
+         0.0562,
+         0.18,
+         0.8875,
+         0.795
+        ]
        }
       },
       {
@@ -943,7 +965,14 @@
        "b": "Same again. The rule tells you where each pencil goes.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.761,
+        "crop": [
+         0.1188,
+         0.1233,
+         0.4738,
+         0.83
+        ]
        }
       },
       {
@@ -951,7 +980,14 @@
        "b": "Never twice. They land in a new heap each time.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.157,
+        "crop": [
+         0.12,
+         0.05,
+         0.785,
+         0.905
+        ]
        }
       },
       {
@@ -959,7 +995,14 @@
        "b": "Same again. It rises in the east every morning.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.388,
+        "crop": [
+         0.0,
+         0.4417,
+         1.0,
+         0.5583
+        ]
        }
       },
       {
@@ -967,7 +1010,14 @@
        "b": "Never twice. Clouds keep changing shape.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.496,
+        "crop": [
+         0.0988,
+         0.0483,
+         0.845,
+         0.7533
+        ]
        }
       },
       {
@@ -975,7 +1025,14 @@
        "b": "Same again. Anyone who knows the pattern can copy it.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.692,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.7877
+        ]
        }
       },
       {
@@ -983,7 +1040,14 @@
        "b": "Never twice. The smoke swirls a new way each moment.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.412,
+        "crop": [
+         0.3562,
+         0.0467,
+         0.2862,
+         0.9267
+        ]
        }
       },
       {
@@ -991,7 +1055,8 @@
        "b": "Same again. Each one fits inside the next.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -999,7 +1064,14 @@
        "b": "Never twice. Every splash is different.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.031,
+        "crop": [
+         0.125,
+         0.015,
+         0.7038,
+         0.91
+        ]
        }
       },
       {
@@ -1007,7 +1079,14 @@
        "b": "Same again. The pattern repeats.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.639,
+        "crop": [
+         0.0,
+         0.1767,
+         1.0,
+         0.8133
+        ]
        }
       },
       {
@@ -1015,7 +1094,14 @@
        "b": "Never twice. The air pushes the light feather about.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.36,
+        "crop": [
+         0.0096,
+         0.0,
+         0.8637,
+         0.8465
+        ]
        }
       },
       {
@@ -1023,7 +1109,14 @@
        "b": "Same again. It ticks at the same beat.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.22,
+         0.1267,
+         0.56,
+         0.7467
+        ]
        }
       },
       {
@@ -1031,7 +1124,8 @@
        "b": "Never twice. No two waves are exactly the same.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -1132,7 +1226,8 @@
        "b": "A pattern of 3 beats. Repeat it 4 times.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1140,7 +1235,8 @@
        "b": "A pattern of 2 beats. Repeat it 4 times.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1148,7 +1244,14 @@
        "b": "A pattern of 4 beats. Repeat it 3 times.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.721,
+        "crop": [
+         0.0058,
+         0.2302,
+         0.9942,
+         0.7698
+        ]
        }
       },
       {
@@ -1156,7 +1259,8 @@
        "b": "A pattern of 3 beats. Repeat it 4 times.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1164,7 +1268,8 @@
        "b": "No pattern. Drum on your knees any way you like for 5 seconds.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1172,7 +1277,8 @@
        "b": "No pattern. Drum on the floor any way you like for 5 seconds.",
        "img": {
         "src": "media/cards/order-and-chaos-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

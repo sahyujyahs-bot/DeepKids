@@ -1680,168 +1680,282 @@
        "f": "Konark Sun Temple",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-konark-sun-temple.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Odisha",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-odisha.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Hampi's ruined city",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-hampi-s-ruined-city.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.133,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.625
+        ]
        }
       },
       {
        "f": "Karnataka",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-karnataka.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Rani-ki-Vav stepwell",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-rani-ki-vav-stepwell.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.919,
+        "crop": [
+         0.0562,
+         0.275,
+         0.8875,
+         0.6167
+        ]
        }
       },
       {
        "f": "Gujarat",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-gujarat.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Sanchi stupa",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-sanchi-stupa.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.579,
+        "crop": [
+         0.0,
+         0.1556,
+         1.0,
+         0.8444
+        ]
        }
       },
       {
        "f": "Madhya Pradesh",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-madhya-pradesh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.714,
+        "crop": [
+         0.0,
+         0.2222,
+         1.0,
+         0.7778
+        ]
        }
       },
       {
        "f": "Shore Temple at Mamallapuram",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-shore-temple-at-mamallap.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Tamil Nadu",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-tamil-nadu.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Qutb Minar",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-qutb-minar.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Delhi",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-delhi.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.505,
+        "crop": [
+         0.0,
+         0.1139,
+         1.0,
+         0.8861
+        ]
        }
       },
       {
        "f": "Kutiyattam theatre",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-kutiyattam-theatre.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.1062,
+         0.175,
+         0.7875,
+         0.7833
+        ]
        }
       },
       {
        "f": "Sanskrit theatre of Kerala, acted with eyes and hands",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-sanskrit-theatre-of-kera.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.823,
+        "crop": [
+         0.1188,
+         0.325,
+         0.7062,
+         0.5167
+        ]
        }
       },
       {
        "f": "Garba",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-garba.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.295,
+        "crop": [
+         0.1979,
+         0.2167,
+         0.6042,
+         0.6222
+        ]
        }
       },
       {
        "f": "A circle dance of Gujarat",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-a-circle-dance-of-gujara.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.465,
+        "crop": [
+         0.1062,
+         0.1417,
+         0.7875,
+         0.7167
+        ]
        }
       },
       {
        "f": "Sundarbans mangroves",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-sundarbans-mangroves.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.078,
+        "crop": [
+         0.0,
+         0.3583,
+         1.0,
+         0.6417
+        ]
        }
       },
       {
        "f": "A delta forest of salt-loving trees in West Bengal",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-a-delta-forest-of-salt-l.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.577,
+        "crop": [
+         0.0646,
+         0.2528,
+         0.8708,
+         0.7361
+        ]
        }
       },
       {
        "f": "Kaziranga",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-kaziranga.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Home of the one-horned rhinoceros, in Assam",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-home-of-the-one-horned-r.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.192,
+        "crop": [
+         0.0,
+         0.3917,
+         1.0,
+         0.6083
+        ]
        }
       },
       {
        "f": "Brahmaputra",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-brahmaputra.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.649,
+        "crop": [
+         0.0,
+         0.1917,
+         1.0,
+         0.8083
+        ]
        }
       },
       {
        "f": "A great river that flows through Assam",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-a-great-river-that-flows.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Iron ore",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-iron-ore.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.429,
+        "crop": [
+         0.1688,
+         0.3417,
+         0.625,
+         0.5833
+        ]
        }
       },
       {
        "f": "A mineral dug from the plateau, gone for ever once taken",
        "img": {
         "src": "media/cards/L5-heritage-g1-0-a-mineral-dug-from-the-p.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.927,
+        "crop": [
+         0.0,
+         0.5028,
+         1.0,
+         0.4556
+        ]
        }
       }
      ]

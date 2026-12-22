@@ -524,7 +524,14 @@
        "b": "Lights add. Tiny red, green and blue dots shine together, and your eye sees white.",
        "img": {
         "src": "media/cards/colour-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.112,
+        "crop": [
+         0.0825,
+         0.1267,
+         0.6225,
+         0.7467
+        ]
        }
       },
       {
@@ -532,7 +539,14 @@
        "b": "Lights add. Only the red and green dots are lit. Your eye cannot tell this from real yellow light.",
        "img": {
         "src": "media/cards/colour-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.357,
+        "crop": [
+         0.0825,
+         0.1267,
+         0.76,
+         0.7467
+        ]
        }
       },
       {
@@ -576,7 +590,14 @@
        "b": "Taken away. Each paint takes colours away. The mix looks green, and darker than either paint.",
        "img": {
         "src": "media/cards/colour-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.157,
+        "crop": [
+         0.145,
+         0.1433,
+         0.69,
+         0.795
+        ]
        }
       },
       {

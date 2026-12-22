@@ -504,42 +504,48 @@
        "f": "An elephant: VERY LOW and the lower part of MIDDLE",
        "img": {
         "src": "media/cards/hearing-g1-0-02.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "A pigeon: VERY LOW and the lower part of MIDDLE",
        "img": {
         "src": "media/cards/hearing-g1-0-03.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.848
        }
       },
       {
        "f": "A dog: MIDDLE and HIGH",
        "img": {
         "src": "media/cards/hearing-g1-0-04.jpg",
-        "credit": "Ankit Shakya, CC BY, via iNaturalist"
+        "credit": "Ankit Shakya, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "A cat: MIDDLE, HIGH and VERY HIGH",
        "img": {
         "src": "media/cards/hearing-g1-0-05.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "A mouse: MIDDLE, HIGH and VERY HIGH",
        "img": {
         "src": "media/cards/hearing-g1-0-06.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "A moth: HIGH only, the band where bats call",
        "img": {
         "src": "media/cards/hearing-g1-0-07.jpg",
-        "credit": "Ramnarayan K, CC BY, via iNaturalist"
+        "credit": "Ramnarayan K, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       }
      ]
@@ -553,7 +559,14 @@
        "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0838,
+         0.2767,
+         0.7925,
+         0.56
+        ]
        }
       },
       {
@@ -561,7 +574,8 @@
        "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
        "img": {
         "src": "media/cards/hearing-g1-1-01.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.495
        }
       },
       {
@@ -569,7 +583,14 @@
        "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.147,
+        "crop": [
+         0.12,
+         0.0233,
+         0.76,
+         0.8833
+        ]
        }
       },
       {
@@ -577,7 +598,14 @@
        "b": "MIDDLE. Heard by: child, grandparent, elephant, pigeon, dog, cat, mouse. Not heard by: moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.826,
+        "crop": [
+         0.2562,
+         0.0933,
+         0.4875,
+         0.7867
+        ]
        }
       },
       {
@@ -585,7 +613,14 @@
        "b": "The very top of MIDDLE. Heard by: child, dog, cat, mouse. Not heard by: grandparent, elephant, pigeon, moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.378,
+        "crop": [
+         0.1401,
+         0.0,
+         0.8599,
+         0.8312
+        ]
        }
       },
       {
@@ -593,7 +628,14 @@
        "b": "VERY LOW. Heard by: elephant, pigeon. Not heard by: child, grandparent, dog, cat, mouse, moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.286,
+        "crop": [
+         0.0775,
+         0.1267,
+         0.7525,
+         0.78
+        ]
        }
       },
       {
@@ -601,7 +643,8 @@
        "b": "VERY LOW. Heard by: elephant, pigeon. Not heard by: child, grandparent, dog, cat, mouse, moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -609,7 +652,14 @@
        "b": "HIGH. Heard by: dog, cat, mouse, moth. Not heard by: child, grandparent, elephant, pigeon.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.62,
+        "crop": [
+         0.0269,
+         0.0,
+         0.9731,
+         0.8005
+        ]
        }
       },
       {
@@ -617,7 +667,8 @@
        "b": "HIGH. Heard by: dog, cat, mouse, moth. Not heard by: child, grandparent, elephant, pigeon.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -625,7 +676,14 @@
        "b": "VERY HIGH. Heard by: cat, mouse. Not heard by: child, grandparent, elephant, pigeon, dog, moth.",
        "img": {
         "src": "media/cards/hearing-L3-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.806,
+        "crop": [
+         0.1025,
+         0.3017,
+         0.7562,
+         0.5583
+        ]
        }
       }
      ]

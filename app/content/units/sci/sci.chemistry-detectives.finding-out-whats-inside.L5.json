@@ -2427,140 +2427,280 @@
        "f": "FOOLED: A gold bar and a tungsten bar of the same size, tested by weighing. They weigh almost the same.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.351,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8583,
+         0.8472
+        ]
        }
       },
       {
        "f": "CAUGHT: Colour and melting point. Gold is yellow and melts at about 1,064 degrees Celsius. Tungsten is grey and melts at about 3,400.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.264,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8583,
+         0.9056
+        ]
        }
       },
       {
        "f": "FOOLED: A bar with a gold skin over a tungsten core, tested by weighing and by rubbing on a touchstone.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.697,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9333,
+         0.7333
+        ]
        }
       },
       {
        "f": "CAUGHT: A fire assay. A tiny piece is cut from deep inside, so the core shows. The test uses up a piece.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.347,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8812,
+         0.8722
+        ]
        }
       },
       {
        "f": "FOOLED: Salt water and sugar water that float a straw at the same mark.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.558,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8896,
+         0.7611
+        ]
        }
       },
       {
        "f": "CAUGHT: A dried drop. Salt is expected to leave a dry white crust and sugar a sticky film.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.6,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9333,
+         0.7778
+        ]
        }
       },
       {
        "f": "FOOLED: Clear water and clear salt water, tested by looking.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.489,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.85,
+         0.7611
+        ]
        }
       },
       {
        "f": "CAUGHT: The floating straw. It rides higher in the denser salt water.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.553,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9188,
+         0.7889
+        ]
        }
       },
       {
        "f": "FOOLED: Ice from pure water and ice from salt water, tested by looking at them.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.051,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.6833,
+         0.8667
+        ]
        }
       },
       {
        "f": "CAUGHT: Melting. Pure ice melts sharply at 0 degrees Celsius. Salty ice starts lower and melts slowly.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.162,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8083,
+         0.9278
+        ]
        }
       },
       {
        "f": "FOOLED: Rice syrup in honey, tested by the older carbon test for cane sugar.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.179,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.7958,
+         0.9
+        ]
        }
       },
       {
        "f": "CAUGHT: The NMR test in a laboratory, which was used in the honey report of 2020.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.228,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8292,
+         0.9
+        ]
        }
       },
       {
        "f": "FOOLED: Neon gas, tested by chemical reactions. All its atoms react the same way.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.064,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.6625,
+         0.8306
+        ]
        }
       },
       {
        "f": "CAUGHT: A mass spectrometer. It showed two landing places, atoms of mass 20 and atoms of mass 22.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.49,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9125,
+         0.8167
+        ]
        }
       },
       {
        "f": "FOOLED: Moon soil, tested by looking at a photograph. It looks like grey dust.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.49,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9125,
+         0.8167
+        ]
        }
       },
       {
        "f": "CAUGHT: A laser spark. Its colours showed sulphur, aluminium, calcium and iron, as reported from Chandrayaan-3.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.47,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9312,
+         0.8444
+        ]
        }
       },
       {
        "f": "FOOLED: A water signal in a tube that was said to be a new thick form of water.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.447,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9167,
+         0.8444
+        ]
        }
       },
       {
        "f": "CAUGHT: A blank tube with no sample. It gave the same signal, so the signal came from the glass and the hands.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.447,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.9167,
+         0.8444
+        ]
        }
       },
       {
        "f": "FOOLED: A light microscope, asked to show single atoms.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.344,
+        "crop": [
+         0.0229,
+         0.0139,
+         0.8146,
+         0.8083
+        ]
        }
       },
       {
        "f": "CAUGHT: An electron microscope, whose waves are thousands of times shorter than light's.",
        "img": {
         "src": "media/cards/L5-finding-out-whats-inside-g1-0-c19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.42,
+        "crop": [
+         0.0208,
+         0.0139,
+         0.9583,
+         0.9
+        ]
        }
       }
      ]

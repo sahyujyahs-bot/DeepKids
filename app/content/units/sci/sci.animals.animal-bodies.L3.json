@@ -549,7 +549,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-00.jpg",
-        "credit": "wilderbombyx, CC0, via iNaturalist"
+        "credit": "wilderbombyx, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -557,7 +558,8 @@
        "b": "GILLS",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-01.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -565,7 +567,8 @@
        "b": "SKIN",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-02.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -573,7 +576,8 @@
        "b": "LUNGS and SKIN",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-03.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -581,7 +585,14 @@
        "b": "GILLS",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.644,
+        "crop": [
+         0.13,
+         0.1633,
+         0.7725,
+         0.6267
+        ]
        }
       },
       {
@@ -589,7 +600,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-05.jpg",
-        "credit": "Fábio Olmos, CC BY, via iNaturalist"
+        "credit": "Fábio Olmos, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -597,7 +609,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-06.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -605,7 +618,8 @@
        "b": "GILLS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-07.jpg",
-        "credit": "Name, CC BY, via iNaturalist"
+        "credit": "Name, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -613,7 +627,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-08.jpg",
-        "credit": "Subhasish Arandhara, CC BY, via iNaturalist"
+        "credit": "Subhasish Arandhara, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -621,7 +636,8 @@
        "b": "AIR PIPES",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-09.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
@@ -629,7 +645,8 @@
        "b": "GILLS and SKIN",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-10.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -637,7 +654,8 @@
        "b": "AIR PIPES",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-11.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.495
        }
       },
       {
@@ -645,7 +663,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-12.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -653,7 +672,8 @@
        "b": "GILLS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-13.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.376
        }
       },
       {
@@ -661,7 +681,8 @@
        "b": "AIR PIPES",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-14.jpg",
-        "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+        "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -669,7 +690,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-15.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -677,7 +699,8 @@
        "b": "SKIN",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-16.jpg",
-        "credit": "evangrimes, CC BY, via iNaturalist"
+        "credit": "evangrimes, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -685,7 +708,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-17.jpg",
-        "credit": "Aryan K, CC BY, via iNaturalist"
+        "credit": "Aryan K, CC BY, via iNaturalist",
+        "ar": 1.364
        }
       },
       {
@@ -693,7 +717,8 @@
        "b": "GILLS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-18.jpg",
-        "credit": "Dirk Froebel, CC BY, via iNaturalist"
+        "credit": "Dirk Froebel, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -701,7 +726,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-19.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -709,7 +735,8 @@
        "b": "AIR PIPES",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-20.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 1.42
        }
       },
       {
@@ -717,7 +744,8 @@
        "b": "GILLS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-21.jpg",
-        "credit": "Mohammad Amin Ghaffari, CC BY, via iNaturalist"
+        "credit": "Mohammad Amin Ghaffari, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -725,7 +753,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-L3-g1-0-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -733,7 +762,8 @@
        "b": "LUNGS",
        "img": {
         "src": "media/cards/animal-bodies-g1-0-23.jpg",
-        "credit": "Lawrence Hylton, CC BY, via iNaturalist"
+        "credit": "Lawrence Hylton, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]
@@ -761,7 +791,8 @@
        "b": "Smell",
        "img": {
         "src": "media/cards/animal-bodies-g1-2-01.jpg",
-        "credit": "M. B., CC0, via iNaturalist"
+        "credit": "M. B., CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -769,7 +800,8 @@
        "b": "Sight",
        "img": {
         "src": "media/cards/animal-bodies-g1-2-02.jpg",
-        "credit": "Naman Kaji, CC BY, via iNaturalist"
+        "credit": "Naman Kaji, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -777,7 +809,8 @@
        "b": "Hearing",
        "img": {
         "src": "media/cards/animal-bodies-g1-2-03.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.801
        }
       },
       {
@@ -789,7 +822,8 @@
        "b": "Sensing heat",
        "img": {
         "src": "media/cards/animal-bodies-g1-2-05.jpg",
-        "credit": "Prathamesh Khedwan, CC BY, via iNaturalist"
+        "credit": "Prathamesh Khedwan, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -797,7 +831,8 @@
        "b": "Smell trails",
        "img": {
         "src": "media/cards/animal-bodies-g1-2-06.jpg",
-        "credit": "🪶🐾🍀Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist"
+        "credit": "🪶🐾🍀Nandan Sreejith🦌🍄🌍, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -805,7 +840,8 @@
        "b": "Sieving water",
        "img": {
         "src": "media/cards/animal-bodies-g1-2-07.jpg",
-        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist",
+        "ar": 0.863
        }
       }
      ]

@@ -412,14 +412,16 @@
        "f": "WALLS: Bamboo walls",
        "img": {
         "src": "media/cards/houses-and-shelter-g1-1-12.jpg",
-        "credit": "Jyotsna Nag, CC BY, via iNaturalist"
+        "credit": "Jyotsna Nag, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "WALLS: Bamboo walls",
        "img": {
         "src": "media/cards/houses-and-shelter-g1-1-13.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "EXTRA: Bamboo stilts",
@@ -589,7 +591,14 @@
        "b": "LEAN. Its corners can turn.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.995,
+        "crop": [
+         0.2412,
+         0.1533,
+         0.5175,
+         0.6933
+        ]
        }
       },
       {
@@ -597,7 +606,14 @@
        "b": "STAND. Three fixed sides make only one shape.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.024,
+        "crop": [
+         0.2288,
+         0.1383,
+         0.5425,
+         0.7067
+        ]
        }
       },
       {
@@ -605,7 +621,14 @@
        "b": "STAND. The strip splits it into two triangles.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.995,
+        "crop": [
+         0.2412,
+         0.1533,
+         0.5175,
+         0.6933
+        ]
        }
       },
       {
@@ -613,7 +636,14 @@
        "b": "LEAN. Its corners can turn.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.1275,
+         0.2717,
+         0.745,
+         0.4917
+        ]
        }
       },
       {
@@ -625,7 +655,14 @@
        "b": "LEAN. Every square can turn into a diamond.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.051,
+        "crop": [
+         0.09,
+         0.3217,
+         0.82,
+         0.3583
+        ]
        }
       },
       {
@@ -633,7 +670,14 @@
        "b": "STAND. Every part is a triangle.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.565,
+        "crop": [
+         0.0912,
+         0.2883,
+         0.8175,
+         0.425
+        ]
        }
       },
       {
@@ -645,7 +689,14 @@
        "b": "LEAN. It is only a rectangle.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.403,
+        "crop": [
+         0.1538,
+         0.17,
+         0.6925,
+         0.6583
+        ]
        }
       },
       {
@@ -653,7 +704,14 @@
        "b": "STAND. The plank is a brace.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.403,
+        "crop": [
+         0.1538,
+         0.17,
+         0.6925,
+         0.6583
+        ]
        }
       },
       {
@@ -661,7 +719,14 @@
        "b": "LEAN. A tall rectangle still has turning corners.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.526,
+        "crop": [
+         0.3275,
+         0.0367,
+         0.345,
+         0.875
+        ]
        }
       },
       {
@@ -669,7 +734,14 @@
        "b": "LEAN. It has no strips inside.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.049,
+        "crop": [
+         0.2037,
+         0.1217,
+         0.5925,
+         0.7533
+        ]
        }
       },
       {
@@ -681,7 +753,14 @@
        "b": "LEAN. It has no strips inside.",
        "img": {
         "src": "media/cards/houses-and-shelter-L3-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.883,
+        "crop": [
+         0.2275,
+         0.105,
+         0.545,
+         0.8233
+        ]
        }
       }
      ]

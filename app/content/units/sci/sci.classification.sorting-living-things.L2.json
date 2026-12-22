@@ -344,7 +344,8 @@
        "b": "Feathers. 2 legs. Eats both: rice, fruit, insects and scraps.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -352,7 +353,8 @@
        "b": "Feathers. 2 legs. Eats both: grain, worms and insects.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-01.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -360,7 +362,8 @@
        "b": "Feathers. 2 legs. Plant-eater: fruit, seeds and buds.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-02.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -368,7 +371,8 @@
        "b": "Hair. 4 legs. Plant-eater: grass and hay.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-03.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
@@ -376,7 +380,8 @@
        "b": "Hair. 4 legs. Plant-eater: leaves and grass.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-04.jpg",
-        "credit": "Ashwin A, CC BY, via iNaturalist"
+        "credit": "Ashwin A, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -384,7 +389,8 @@
        "b": "Fur. 4 legs. Meat-eater: deer and wild pigs.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-05.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -392,7 +398,8 @@
        "b": "Fur. 2 legs and 2 wings. Plant-eater: fruit and flower nectar.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-06.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -400,7 +407,8 @@
        "b": "Hair on skin. 2 legs. A human body can eat both. Each person chooses.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -408,7 +416,8 @@
        "b": "Tiny scales. 4 legs. Meat-eater: moths, flies and other insects.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-08.jpg",
-        "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+        "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -416,7 +425,8 @@
        "b": "Scales. No legs. Meat-eater: rats, frogs and birds' eggs.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-09.jpg",
-        "credit": "Christopher, CC BY, via iNaturalist"
+        "credit": "Christopher, CC BY, via iNaturalist",
+        "ar": 1.38
        }
       },
       {
@@ -424,7 +434,8 @@
        "b": "Bare, wet skin. 4 legs. Meat-eater: insects and worms.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-10.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -432,7 +443,8 @@
        "b": "A hard outer case. 6 legs. Eats both: sweet plant juice and dead insects.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-11.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 1.42
        }
       },
       {
@@ -440,7 +452,8 @@
        "b": "A hard outer case, and tiny scales on the wings. 6 legs. Plant-eater: flower nectar.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-12.jpg",
-        "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+        "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -448,7 +461,8 @@
        "b": "A hard outer case. 8 legs. Meat-eater: insects.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-13.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -456,7 +470,8 @@
        "b": "Soft, wet skin and a hard shell. No legs, one wide foot. Plant-eater: mostly leaves.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-14.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -464,7 +479,8 @@
        "b": "A hard shell and scaly skin. 4 legs. Plant-eater: grass, fruit and flowers.",
        "img": {
         "src": "media/cards/sorting-living-things-L2-g1-0-15.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       }
      ]

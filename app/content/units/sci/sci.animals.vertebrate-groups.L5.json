@@ -544,7 +544,14 @@
        "b": "FALSE. Birds are a branch of the dinosaurs. The crow outside is a living dinosaur.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.597,
+        "crop": [
+         0.0557,
+         0.0997,
+         0.9443,
+         0.7877
+        ]
        }
       },
       {
@@ -552,7 +559,14 @@
        "b": "FALSE. The platypus and the four echidnas are mammals, and they lay eggs.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.908,
+        "crop": [
+         0.0,
+         0.1816,
+         1.0,
+         0.6982
+        ]
        }
       },
       {
@@ -560,7 +574,14 @@
        "b": "TRUE. A murrel or a climbing perch must gulp air. Held under water with no way up, she can drown.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -568,7 +589,14 @@
        "b": "TRUE. The Russell's viper, the saw-scaled viper and the sand boa do. Cobras and rat snakes lay eggs.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.63,
+        "crop": [
+         0.0,
+         0.1662,
+         0.9635,
+         0.7877
+        ]
        }
       },
       {
@@ -580,7 +608,14 @@
        "b": "TRUE. Indohyus, a fox-sized hoofed animal from Kashmir, was a close relative of the first whales.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.516,
+        "crop": [
+         0.0,
+         0.1176,
+         0.975,
+         0.8568
+        ]
        }
       },
       {
@@ -596,7 +631,14 @@
        "b": "TRUE. Her milk comes out through openings in the skin, and the babies take it from her fur.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.228,
+        "crop": [
+         0.0,
+         0.4017,
+         1.0,
+         0.5983
+        ]
        }
       },
       {
@@ -612,7 +654,14 @@
        "b": "TRUE. The egg-laying platypus makes milk, and the milk genes are shared by all mammals.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.692,
+        "crop": [
+         0.0,
+         0.1355,
+         1.0,
+         0.7877
+        ]
        }
       },
       {
@@ -620,7 +669,14 @@
        "b": "FALSE. Her branch gained new features, such as a bill that senses electric signals.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.228,
+        "crop": [
+         0.0,
+         0.4017,
+         1.0,
+         0.5983
+        ]
        }
       },
       {
@@ -628,7 +684,14 @@
        "b": "TRUE. Her ancestors were lizards with four legs. The group is named for the ancestors.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.77,
+        "crop": [
+         0.0,
+         0.2467,
+         1.0,
+         0.7533
+        ]
        }
       },
       {
@@ -640,7 +703,14 @@
        "b": "TRUE. Before birth, at about five to eight weeks, you had a small tail. Your tailbone is what is left.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.301,
+        "crop": [
+         0.0211,
+         0.0102,
+         0.9117,
+         0.9335
+        ]
        }
       },
       {
@@ -648,7 +718,8 @@
        "b": "FALSE. About half of all kinds of vertebrate are fish.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -656,7 +727,14 @@
        "b": "TRUE. Most scientists think the first bony fish had lungs, and the swim bladder came from them.",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.541,
+        "crop": [
+         0.0537,
+         0.1535,
+         0.9463,
+         0.8184
+        ]
        }
       },
       {
@@ -761,7 +839,14 @@
        "b": "Backbone > skeleton of cartilage",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -769,7 +854,14 @@
        "b": "Backbone > bony skeleton > thin fan fins",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -777,7 +869,14 @@
        "b": "Backbone > bony skeleton > thin fan fins",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -785,7 +884,14 @@
        "b": "Backbone > bony skeleton > thin fan fins",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -793,7 +899,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -801,7 +914,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.942,
+        "crop": [
+         0.0,
+         0.3133,
+         1.0,
+         0.6867
+        ]
        }
       },
       {
@@ -809,7 +929,8 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -817,7 +938,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.802,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.74
+        ]
        }
       },
       {
@@ -825,7 +953,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.77,
+        "crop": [
+         0.0,
+         0.2467,
+         1.0,
+         0.7533
+        ]
        }
       },
       {
@@ -833,7 +968,8 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > crocodiles",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -841,7 +977,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.067,
+        "crop": [
+         0.0,
+         0.355,
+         1.0,
+         0.645
+        ]
        }
       },
       {
@@ -849,7 +992,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.613,
+        "crop": [
+         0.0,
+         0.1733,
+         1.0,
+         0.8267
+        ]
        }
       },
       {
@@ -857,7 +1007,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.228,
+        "crop": [
+         0.0,
+         0.4017,
+         1.0,
+         0.5983
+        ]
        }
       },
       {
@@ -865,7 +1022,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.794,
+        "crop": [
+         0.0,
+         0.2567,
+         1.0,
+         0.7433
+        ]
        }
       },
       {
@@ -873,7 +1037,8 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > pouched mammals",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -881,7 +1046,8 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -889,7 +1055,14 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.415,
+        "crop": [
+         0.0325,
+         0.115,
+         0.835,
+         0.7867
+        ]
        }
       },
       {
@@ -897,7 +1070,8 @@
        "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
        "img": {
         "src": "media/cards/vertebrate-groups-L5-g2-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

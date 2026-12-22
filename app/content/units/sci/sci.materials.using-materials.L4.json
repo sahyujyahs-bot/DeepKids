@@ -846,7 +846,14 @@
        "b": "Rots. It breaks down in a few weeks in damp soil.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.815,
+        "crop": [
+         0.1088,
+         0.315,
+         0.7812,
+         0.37
+        ]
        }
       },
       {
@@ -854,7 +861,14 @@
        "b": "Remade. Steel can be melted and made into new things again and again. A katori can also be used for decades.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.326,
+        "crop": [
+         0.0,
+         0.4267,
+         1.0,
+         0.5733
+        ]
        }
       },
       {
@@ -862,7 +876,14 @@
        "b": "Remade. Glass can be melted and made into new bottles with little loss. It can also be washed and refilled.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.0,
+         0.3067,
+         1.0,
+         0.6933
+        ]
        }
       },
       {
@@ -870,7 +891,14 @@
        "b": "It can rot or be remade. In damp soil it rots in weeks to months. It can also be pulped and made into paper a few times, getting weaker each time.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       },
       {
@@ -878,7 +906,14 @@
        "b": "Stays a very long time. It breaks into tiny pieces but does not rot. In some places it can be recycled.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.844,
+        "crop": [
+         0.27,
+         0.1083,
+         0.46,
+         0.7267
+        ]
        }
       },
       {
@@ -886,7 +921,14 @@
        "b": "Rots, but slowly. In warm damp soil it can take months to years. Old cotton can also be shredded and made into new paper or cloth.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.109,
+        "crop": [
+         0.1825,
+         0.1033,
+         0.635,
+         0.7633
+        ]
        }
       },
       {
@@ -894,7 +936,14 @@
        "b": "Stays a very long time. It is a plastic, and it also sheds tiny threads called microplastics each time it is washed.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.109,
+        "crop": [
+         0.1825,
+         0.1033,
+         0.635,
+         0.7633
+        ]
        }
       },
       {
@@ -902,7 +951,14 @@
        "b": "Remade. Aluminium can be melted and made into new things again and again. Clean foil is easier to recycle.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.083,
+        "crop": [
+         0.0,
+         0.36,
+         1.0,
+         0.64
+        ]
        }
       },
       {
@@ -910,7 +966,14 @@
        "b": "Rots, slowly. It is hard, so it can take many months to years. It can also be reused as a ladle or a bowl, or burned as fuel.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.367,
+        "crop": [
+         0.0,
+         0.4367,
+         1.0,
+         0.5633
+        ]
        }
       },
       {
@@ -918,7 +981,14 @@
        "b": "It can be remade, or it stays. In many places PET bottles are melted and made into new things. If nobody collects the bottle, experts say it stays for hundreds of years. Nobody has watched one for long enough to see it break down fully.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
@@ -926,7 +996,14 @@
        "b": "Stays, but harmlessly. Fired clay does not rot, and it breaks into clay pieces that join the soil. Archaeologists still dig up clay pieces from thousands of years ago.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.128,
+        "crop": [
+         0.0,
+         0.3733,
+         1.0,
+         0.6267
+        ]
        }
       },
       {
@@ -934,7 +1011,14 @@
        "b": "Rots. It breaks down in days to weeks, and feeds the soil.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {
@@ -942,7 +1026,14 @@
        "b": "Rusts. In damp air it slowly turns to rust. It can also be collected as scrap and melted.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.632,
+        "crop": [
+         0.18,
+         0.325,
+         0.6488,
+         0.53
+        ]
        }
       },
       {
@@ -950,7 +1041,14 @@
        "b": "Rots, slowly. Wool is made by sheep, so living things can break it down. It can take months to years.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.222,
+        "crop": [
+         0.1838,
+         0.1483,
+         0.6325,
+         0.69
+        ]
        }
       },
       {
@@ -958,7 +1056,14 @@
        "b": "Stays a very long time. It is a plastic foam, and it breaks into tiny pieces but does not rot.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.798,
+        "crop": [
+         0.0,
+         0.2583,
+         1.0,
+         0.7417
+        ]
        }
       },
       {
@@ -966,7 +1071,14 @@
        "b": "Rots, slowly. It can take years in damp soil. A wooden spoon can also be reused for years in the kitchen.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.774,
+        "crop": [
+         0.2938,
+         0.1233,
+         0.3988,
+         0.6867
+        ]
        }
       },
       {
@@ -974,7 +1086,14 @@
        "b": "Rusts and is remade. A steel can will rust in damp soil, and it can also be collected and melted into new steel.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.151,
+        "crop": [
+         0.0,
+         0.38,
+         1.0,
+         0.62
+        ]
        }
       },
       {
@@ -982,7 +1101,14 @@
        "b": "Tricky. The paper rots, but the thin plastic lining stays. It is hard to recycle because the two layers are stuck together.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.758,
+        "crop": [
+         0.0,
+         0.2417,
+         1.0,
+         0.7583
+        ]
        }
       },
       {
@@ -990,7 +1116,8 @@
        "b": "Rots, slowly. Leather is made from animal skin. It can take years, and any rubber or plastic sole will stay.",
        "img": {
         "src": "media/cards/using-materials-L4-g2-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

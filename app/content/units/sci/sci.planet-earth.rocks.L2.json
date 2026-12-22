@@ -421,7 +421,8 @@
        "b": "You need granite to build 200 new flats and a school. Without stone, families have nowhere to live.",
        "img": {
         "src": "media/cards/rocks-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -429,7 +430,14 @@
        "b": "Your goats eat the grass on the hill every day. Where will they eat if the hill becomes a pit?",
        "img": {
         "src": "media/cards/rocks-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.882,
+        "crop": [
+         0.0,
+         0.2917,
+         1.0,
+         0.7083
+        ]
        }
       },
       {
@@ -437,7 +445,8 @@
        "b": "You lay your eggs in the bushes on the hill. The noise and the digging will scare you away.",
        "img": {
         "src": "media/cards/rocks-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -445,7 +454,14 @@
        "b": "Your school is old and the roof leaks. A new school would need stone. But you love climbing the hill.",
        "img": {
         "src": "media/cards/rocks-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.37,
+        "crop": [
+         0.0192,
+         0.0818,
+         0.9443,
+         0.9182
+        ]
        }
       },
       {
@@ -453,7 +469,8 @@
        "b": "You know the rain soaks into the hill and fills the village wells. A deep pit could change where the water goes.",
        "img": {
         "src": "media/cards/rocks-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -467,7 +484,14 @@
        "b": "This gives the most stone, the fastest. The hill is gone.",
        "img": {
         "src": "media/cards/rocks-L2-g2-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.008,
+        "crop": [
+         0.0,
+         0.5567,
+         1.0,
+         0.4433
+        ]
        }
       },
       {
@@ -475,7 +499,8 @@
        "b": "The hill stays. The builder must bring stone from far away, which costs more.",
        "img": {
         "src": "media/cards/rocks-L2-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

@@ -244,7 +244,8 @@
        "b": "FAST. It falls straight down, clang.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -252,7 +253,8 @@
        "b": "SLOW. It rocks from side to side, then lands.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -260,7 +262,8 @@
        "b": "FAST. It falls straight down to the ground.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -268,7 +271,8 @@
        "b": "SLOW. The air slows it, but it lands.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -276,7 +280,8 @@
        "b": "FAST. Rain falls all the way down to the ground.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -284,7 +289,8 @@
        "b": "SLOW. It drifts down and bumps on the floor.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -292,7 +298,14 @@
        "b": "SLOW. It swings about, then lands.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.518,
+        "crop": [
+         0.0,
+         0.1217,
+         1.0,
+         0.8783
+        ]
        }
       },
       {
@@ -300,7 +313,14 @@
        "b": "FAST. It falls straight down.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -308,7 +328,8 @@
        "b": "SLOW. It sinks slowly, or pops on the way.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -316,7 +337,8 @@
        "b": "UP. The hot smoky air is lighter than the air around it, and the heavier air pushes it up.",
        "img": {
         "src": "media/cards/falling-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -328,7 +350,8 @@
        "b": "FAST. When her wings are not spread out on the air, she swoops down.",
        "img": {
         "src": "media/cards/falling-g1-0-11.jpg",
-        "credit": "Harsha Jayaramaiah, CC BY, via iNaturalist"
+        "credit": "Harsha Jayaramaiah, CC BY, via iNaturalist",
+        "ar": 0.777
        }
       }
      ]

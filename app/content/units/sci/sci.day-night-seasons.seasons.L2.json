@@ -360,7 +360,8 @@
        "b": "Monsoon. Heavy rain most days. Pack an umbrella, a raincoat and chappals that can get wet.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -368,7 +369,8 @@
        "b": "Winter. Freezing cold, with snow on the mountains. Pack a thick jacket, a woollen cap, gloves and warm socks.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -376,7 +378,8 @@
        "b": "Rainy. The northeast monsoon brings heavy rain. Pack an umbrella.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -384,7 +387,8 @@
        "b": "Summer. Very hot and sticky. Pack loose cotton clothes, a cap and a water bottle.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -392,7 +396,8 @@
        "b": "Summer. Very hot and dry. Pack a cap, loose cotton clothes and a big water bottle.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -400,7 +405,8 @@
        "b": "Monsoon. Heavy rain, and the streets can flood. Pack an umbrella and a raincoat.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -408,7 +414,8 @@
        "b": "Winter. Cold, foggy mornings. Pack a sweater, a shawl and socks.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -416,7 +423,8 @@
        "b": "Monsoon. Very wet and cool. Pack a raincoat and a light sweater.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -424,7 +432,8 @@
        "b": "Summer. Hot and humid, with sudden evening storms. Pack cotton clothes and an umbrella.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -432,7 +441,8 @@
        "b": "Winter. Cool mornings and nights, pleasant days. Pack a light sweater.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -440,7 +450,8 @@
        "b": "Summer. Very hot and dry. Pack a cap, cotton clothes and a water bottle.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -448,7 +459,8 @@
        "b": "Summer is starting. Warm, with the first showers. Pack cotton clothes and a small umbrella.",
        "img": {
         "src": "media/cards/seasons-L2-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -542,7 +554,14 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.709,
+        "crop": [
+         0.1325,
+         0.3583,
+         0.735,
+         0.5733
+        ]
        }
       },
       {
@@ -550,7 +569,8 @@
        "b": "Monsoon",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-01.jpg",
-        "credit": "Viral joshi, CC BY, via iNaturalist"
+        "credit": "Viral joshi, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
@@ -562,7 +582,8 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-03.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -570,7 +591,14 @@
        "b": "Monsoon",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.375,
+        "crop": [
+         0.0312,
+         0.0383,
+         0.9162,
+         0.8883
+        ]
        }
       },
       {
@@ -578,7 +606,14 @@
        "b": "Winter",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.819,
+        "crop": [
+         0.2388,
+         0.1433,
+         0.51,
+         0.83
+        ]
        }
       },
       {
@@ -586,7 +621,14 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.532,
+        "crop": [
+         0.3325,
+         0.0333,
+         0.335,
+         0.84
+        ]
        }
       },
       {
@@ -594,7 +636,8 @@
        "b": "Monsoon",
        "img": {
         "src": "media/cards/seasons-g2-0-07.jpg",
-        "credit": "akshaymurthy76, CC0, via iNaturalist"
+        "credit": "akshaymurthy76, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -606,7 +649,14 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.044,
+        "crop": [
+         0.1288,
+         0.0433,
+         0.7425,
+         0.9483
+        ]
        }
       },
       {
@@ -614,7 +664,14 @@
        "b": "Monsoon",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.411,
+        "crop": [
+         0.105,
+         0.1433,
+         0.79,
+         0.7467
+        ]
        }
       },
       {
@@ -622,7 +679,14 @@
        "b": "Winter",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.921,
+        "crop": [
+         0.2075,
+         0.0767,
+         0.585,
+         0.8467
+        ]
        }
       },
       {
@@ -630,7 +694,14 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.796,
+        "crop": [
+         0.2162,
+         0.0683,
+         0.535,
+         0.8967
+        ]
        }
       },
       {
@@ -638,7 +709,14 @@
        "b": "Monsoon",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.918,
+        "crop": [
+         0.21,
+         0.0833,
+         0.5588,
+         0.8117
+        ]
        }
       },
       {
@@ -646,7 +724,14 @@
        "b": "Winter",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.187,
+        "crop": [
+         0.1825,
+         0.16,
+         0.635,
+         0.7133
+        ]
        }
       },
       {
@@ -654,7 +739,8 @@
        "b": "Summer",
        "img": {
         "src": "media/cards/seasons-g2-0-15.jpg",
-        "credit": "egorbirder, CC BY, via iNaturalist"
+        "credit": "egorbirder, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -662,7 +748,14 @@
        "b": "Monsoon",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.921,
+        "crop": [
+         0.0325,
+         0.4067,
+         0.9675,
+         0.4417
+        ]
        }
       },
       {
@@ -670,7 +763,14 @@
        "b": "Winter",
        "img": {
         "src": "media/cards/seasons-L2-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.714,
+        "crop": [
+         0.11,
+         0.3733,
+         0.78,
+         0.6067
+        ]
        }
       }
      ]

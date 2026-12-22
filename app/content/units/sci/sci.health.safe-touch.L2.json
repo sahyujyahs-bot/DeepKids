@@ -751,7 +751,8 @@
        "b": "Safe touch. A kind touch that nobody needs to hide.",
        "img": {
         "src": "media/cards/safe-touch-L2-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

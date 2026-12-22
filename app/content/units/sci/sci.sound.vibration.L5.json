@@ -547,7 +547,14 @@
        "b": "FASTER. Tighter folds are pulled back harder.",
        "img": {
         "src": "media/cards/vibration-L5-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.137,
+        "crop": [
+         0.0499,
+         0.0,
+         0.8445,
+         0.9898
+        ]
        }
       },
       {
@@ -563,7 +570,14 @@
        "b": "THE SAME. The amplitude is bigger and the sound is louder, but the frequency does not change.",
        "img": {
         "src": "media/cards/vibration-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.045,
+         0.0783,
+         0.91,
+         0.7617
+        ]
        }
       },
       {
@@ -571,7 +585,14 @@
        "b": "THE SAME. The amplitude is smaller and the sound is softer, but the frequency does not change.",
        "img": {
         "src": "media/cards/vibration-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0,
+         0.2183,
+         1.0,
+         0.7817
+        ]
        }
       },
       {
@@ -686,7 +707,14 @@
        "b": "Chain A (Veena), link 1 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.228,
+        "crop": [
+         0.02,
+         0.2533,
+         0.905,
+         0.5417
+        ]
        }
       },
       {
@@ -694,7 +722,14 @@
        "b": "Chain A (Veena), link 2 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.549,
+        "crop": [
+         0.02,
+         0.3217,
+         0.905,
+         0.4733
+        ]
        }
       },
       {
@@ -718,7 +753,14 @@
        "b": "Chain B (Bansuri), link 2 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.619,
+        "crop": [
+         0.0825,
+         0.2383,
+         0.8838,
+         0.45
+        ]
        }
       },
       {
@@ -738,7 +780,14 @@
        "b": "Chain C (Spoon on a string), link 1 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.166,
+        "crop": [
+         0.17,
+         0.06,
+         0.66,
+         0.755
+        ]
        }
       },
       {
@@ -746,7 +795,14 @@
        "b": "Chain C (Spoon on a string), link 2 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.168,
+        "crop": [
+         0.17,
+         0.06,
+         0.66,
+         0.7533
+        ]
        }
       },
       {
@@ -770,7 +826,8 @@
        "b": "Chain D (Whale), link 2 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -790,7 +847,14 @@
        "b": "Chain E (Thali), link 1 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.814,
+        "crop": [
+         0.0,
+         0.265,
+         1.0,
+         0.735
+        ]
        }
       },
       {
@@ -798,7 +862,14 @@
        "b": "Chain E (Thali), link 2 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.508,
+        "crop": [
+         0.0,
+         0.4683,
+         1.0,
+         0.5317
+        ]
        }
       },
       {
@@ -810,7 +881,14 @@
        "b": "Chain E (Thali), link 4 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.469,
+        "crop": [
+         0.0,
+         0.46,
+         1.0,
+         0.54
+        ]
        }
       },
       {
@@ -818,7 +896,14 @@
        "b": "Chain E (Thali), link 5 of 5",
        "img": {
         "src": "media/cards/vibration-L5-g2-0-24.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.86,
+        "crop": [
+         0.0,
+         0.2833,
+         1.0,
+         0.7167
+        ]
        }
       }
      ]

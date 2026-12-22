@@ -569,7 +569,14 @@
        "b": "CHANGE. Steam or boil the sprouts first. Sprouting is warm and wet, so bacteria multiply on sprouts too.",
        "img": {
         "src": "media/cards/food-safety-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.424,
+        "crop": [
+         0.0,
+         0.4233,
+         1.0,
+         0.55
+        ]
        }
       },
       {
@@ -601,7 +608,14 @@
        "b": "STOP. The gas inside was made by living microbes. Do not open the tin and do not taste the food.",
        "img": {
         "src": "media/cards/food-safety-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.484,
+        "crop": [
+         0.0,
+         0.075,
+         1.0,
+         0.8983
+        ]
        }
       },
       {
@@ -740,7 +754,14 @@
        "b": "About 2 hours. Warm, wet food that is not sour is where bacteria multiply fastest.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.61,
+        "crop": [
+         0.0,
+         0.145,
+         1.0,
+         0.8283
+        ]
        }
       },
       {
@@ -748,7 +769,14 @@
        "b": "About 6 hours. Boiling kills most microbes, but spores survive and the milk stays warm.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.228,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.5983
+        ]
        }
       },
       {
@@ -756,7 +784,14 @@
        "b": "About 12 hours. The leaves are alive and lose water fast, so they wilt and turn yellow.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.116,
+        "crop": [
+         0.0,
+         0.36,
+         1.0,
+         0.63
+        ]
        }
       },
       {
@@ -764,7 +799,14 @@
        "b": "About 1 day. Some bacteria on sea fish can multiply even in the cold.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       },
       {
@@ -772,7 +814,14 @@
        "b": "About 2 days. Pasteurising leaves some microbes alive, and cold only slows them.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.649,
+        "crop": [
+         0.0,
+         0.1917,
+         1.0,
+         0.8083
+        ]
        }
       },
       {
@@ -780,7 +829,14 @@
        "b": "About 3 days. The fruit is alive and goes on ripening until the skin is black.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.656,
+        "crop": [
+         0.0,
+         0.195,
+         1.0,
+         0.805
+        ]
        }
       },
       {
@@ -788,7 +844,14 @@
        "b": "About 5 days. Bread is too dry for most bacteria, so moulds spoil it slowly.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       },
       {
@@ -796,7 +859,14 @@
        "b": "About 1 week. Curd is sour, which holds back most bacteria, but yeasts and moulds grow in time.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.367,
+        "crop": [
+         0.0,
+         0.41,
+         1.0,
+         0.5633
+        ]
        }
       },
       {
@@ -804,7 +874,14 @@
        "b": "About 2 weeks. Cold slows the tomato's own ripening and the moulds on the skin.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.739,
+        "crop": [
+         0.0,
+         0.2333,
+         1.0,
+         0.7667
+        ]
        }
       },
       {
@@ -812,7 +889,14 @@
        "b": "About 3 weeks in a warm kitchen. After that they sprout, because they are alive.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.802,
+        "crop": [
+         0.0,
+         0.26,
+         1.0,
+         0.74
+        ]
        }
       },
       {
@@ -820,7 +904,14 @@
        "b": "About 5 weeks. The shell and the cold keep most bacteria out.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.041,
+        "crop": [
+         0.0,
+         0.3467,
+         1.0,
+         0.6533
+        ]
        }
       },
       {
@@ -828,7 +919,14 @@
        "b": "About 2 months. Their dry outer skins keep water in and microbes out.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.03,
+        "crop": [
+         0.0,
+         0.3433,
+         1.0,
+         0.6567
+        ]
        }
       },
       {
@@ -836,7 +934,14 @@
        "b": "About 3 months. The little oil in the wheat germ slowly turns rancid.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.0,
+         0.16,
+         1.0,
+         0.84
+        ]
        }
       },
       {
@@ -848,7 +953,14 @@
        "b": "About 9 months. Ghee has almost no water, so microbes cannot grow. Air slowly turns it rancid.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.0,
+         0.16,
+         1.0,
+         0.84
+        ]
        }
       },
       {
@@ -856,7 +968,14 @@
        "b": "About 1 year. Salt, sourness and the oil cover each hold microbes back.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.0,
+         0.16,
+         1.0,
+         0.84
+        ]
        }
       },
       {
@@ -864,7 +983,14 @@
        "b": "About 2 years. Dry grain gives microbes no free water, and the bin keeps pests out.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.67,
+        "crop": [
+         0.0,
+         0.2017,
+         1.0,
+         0.7983
+        ]
        }
       },
       {
@@ -872,7 +998,14 @@
        "b": "About 3 years. The tin was heated after sealing, so nothing alive is inside.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.905,
+        "crop": [
+         0.0,
+         0.3,
+         1.0,
+         0.7
+        ]
        }
       },
       {
@@ -880,7 +1013,14 @@
        "b": "More than 10 years. The sugar holds the water so tightly that microbes cannot use it.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.619,
+        "crop": [
+         0.0,
+         0.1767,
+         1.0,
+         0.8233
+        ]
        }
       },
       {
@@ -888,7 +1028,14 @@
        "b": "For ever. Salt is a mineral, and no microbe can live on dry salt.",
        "img": {
         "src": "media/cards/food-safety-L5-g2-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.0,
+         0.16,
+         1.0,
+         0.84
+        ]
        }
       }
      ]

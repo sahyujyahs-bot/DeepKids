@@ -456,7 +456,8 @@
        "b": "Flower group. Tulsi makes seeds inside tiny fruits.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-00.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -464,7 +465,8 @@
        "b": "Flower group. The coconut is a fruit with one huge seed inside.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-01.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -472,7 +474,8 @@
        "b": "Flower group. Each grain of rice is a fruit with one seed.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-02.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.498
        }
       },
       {
@@ -480,7 +483,8 @@
        "b": "Flower group. Lotus seeds form in a flat seed head.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-03.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       {
@@ -488,7 +492,8 @@
        "b": "Flower group. Neem has small white flowers and makes yellow fruits.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-04.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -496,7 +501,8 @@
        "b": "Flower group. Their tiny flowers are hidden inside the figs.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-05.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -504,7 +510,8 @@
        "b": "Flower group. Leave grass uncut, and the grass grows small flower heads.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-06.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 0.45
        }
       },
       {
@@ -512,7 +519,8 @@
        "b": "Flower group. You can tell jasmine by her flowers. The kinds grown in gardens seldom make seeds.",
        "img": {
         "src": "media/cards/plant-variety-g1-0-07.jpg",
-        "credit": "Nathasha K V, CC BY, via iNaturalist"
+        "credit": "Nathasha K V, CC BY, via iNaturalist",
+        "ar": 1.541
        }
       },
       {
@@ -520,7 +528,8 @@
        "b": "Cone group. Deodar seeds sit on the scales of upright cones.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-08.jpg",
-        "credit": "Xthnob, CC BY, via iNaturalist"
+        "credit": "Xthnob, CC BY, via iNaturalist",
+        "ar": 0.462
        }
       },
       {
@@ -528,7 +537,8 @@
        "b": "Cone group. Their winged seeds fly out of open cones.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-09.jpg",
-        "credit": "Ramnarayan K, CC BY, via iNaturalist"
+        "credit": "Ramnarayan K, CC BY, via iNaturalist",
+        "ar": 0.667
        }
       },
       {
@@ -536,7 +546,8 @@
        "b": "Cone group. The pine nuts sold in dry fruit shops are their naked seeds.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-10.jpg",
-        "credit": "Siddarth Machado, CC BY, via iNaturalist"
+        "credit": "Siddarth Machado, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -544,7 +555,8 @@
        "b": "Cone group. A conifer with needles in bunches of three.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-11.jpg",
-        "credit": "呂一起(Lyu yi-chi), CC BY, via iNaturalist"
+        "credit": "呂一起(Lyu yi-chi), CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -552,7 +564,8 @@
        "b": "Cone group. A conifer, though the tree comes from islands far away.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-12.jpg",
-        "credit": "Donna Belder, CC BY, via iNaturalist"
+        "credit": "Donna Belder, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -560,7 +573,8 @@
        "b": "Cone group. A conifer with small cones.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-13.jpg",
-        "credit": "Patrick Hacker, CC BY, via iNaturalist"
+        "credit": "Patrick Hacker, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -568,7 +582,8 @@
        "b": "Cone group. Not a palm and not a conifer, but a cycad, with big cones.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-14.jpg",
-        "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+        "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -576,7 +591,8 @@
        "b": "Spore group. A fern. The spores form under the folded edges of the leaflets.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-15.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -584,7 +600,8 @@
        "b": "Spore group. A fern with brown spore lines along the edges of the leaflets.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-16.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -592,7 +609,8 @@
        "b": "Spore group. A fern. Look for brown dots under older fronds.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-17.jpg",
-        "credit": "Daniel Estabrooks, CC0, via iNaturalist"
+        "credit": "Daniel Estabrooks, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -600,7 +618,8 @@
        "b": "Spore group. A water fern. Farmers in many states grow Azolla to feed the rice and the cattle.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-18.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -608,7 +627,8 @@
        "b": "Spore group. A fern. The curled tops are young fronds, not flowers.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-19.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
@@ -616,7 +636,8 @@
        "b": "Spore group. A fern with a woody trunk and no seeds.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-20.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -624,7 +645,8 @@
        "b": "Spore group. A moss. Their spores form in capsules on thin stalks.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-21.jpg",
-        "credit": "Alexis Tinker-Tsavalas, CC BY, via iNaturalist"
+        "credit": "Alexis Tinker-Tsavalas, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -632,7 +654,8 @@
        "b": "Spore group. A moss that soaks up many times their dry weight of water.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-22.jpg",
-        "credit": "Bartosz Czołczyński, CC BY, via iNaturalist"
+        "credit": "Bartosz Czołczyński, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -640,7 +663,8 @@
        "b": "Spore group. A liverwort, a close relative of the mosses.",
        "img": {
         "src": "media/cards/plant-variety-L5-g1-0-23.jpg",
-        "credit": "Katja Schulz, CC BY, via iNaturalist"
+        "credit": "Katja Schulz, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       }
      ]
@@ -742,84 +766,96 @@
        "f": "Wall moss: no flowers, no seeds, no cones, no veins. Small and soft. Lives on damp walls.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-00.jpg",
-        "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Sphagnum moss: no flowers, no seeds, no cones, no veins. Holds lots of water. Lives in hill bogs.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-01.jpg",
-        "credit": "Andrew Melton, CC BY, via iNaturalist"
+        "credit": "Andrew Melton, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Marchantia: no flowers, no seeds, no cones, no veins. Flat and shiny. Lives on wet soil.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-02.jpg",
-        "credit": "Ajit Ampalakkad, CC0, via iNaturalist"
+        "credit": "Ajit Ampalakkad, CC0, via iNaturalist",
+        "ar": 1.525
        }
       },
       {
        "f": "Maidenhair fern: no flowers, no seeds, no cones. Has veins and fronds. Makes spores.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-03.jpg",
-        "credit": "Christopher, CC BY, via iNaturalist"
+        "credit": "Christopher, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
        "f": "Azolla: no flowers, no seeds, no cones. Has veins. Floats on water. Makes spores.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-04.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.852
        }
       },
       {
        "f": "Tree fern: no flowers, no seeds, no cones. Has veins and a trunk. Makes spores.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-05.jpg",
-        "credit": "Neptalí Ramírez Marcial, CC BY, via iNaturalist"
+        "credit": "Neptalí Ramírez Marcial, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Dhekia fern: no flowers, no seeds, no cones. Has veins and curled young fronds. Makes spores.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-06.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
        "f": "Deodar: no flowers. Has cones, seeds and veins. Needle leaves. Grows on hills.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-07.jpg",
-        "credit": "T R Shankar Raman, CC BY, via iNaturalist"
+        "credit": "T R Shankar Raman, CC BY, via iNaturalist",
+        "ar": 0.458
        }
       },
       {
        "f": "Chir pine: no flowers. Has cones, seeds and veins. Long needles. Grows on hills.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-08.jpg",
-        "credit": "Ramnarayan K, CC BY, via iNaturalist"
+        "credit": "Ramnarayan K, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Cycas: no flowers. Has big cones, seeds and veins. Looks like a short palm.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-09.jpg",
-        "credit": "Ansil B.R., CC BY, via iNaturalist"
+        "credit": "Ansil B.R., CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Morpankhi: no flowers. Has small cones, seeds and veins. Flat sprays of scale leaves.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-10.jpg",
-        "credit": "mks334, CC BY, via iNaturalist"
+        "credit": "mks334, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Coconut palm: has flowers, fruits, seeds and veins. Grows by the sea.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-11.jpg",
-        "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
+        "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Rice: has flowers, fruits, seeds and veins. Grows in wet fields.",
@@ -827,21 +863,24 @@
        "f": "Lotus: has flowers, fruits, seeds and veins. Grows in ponds.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-13.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Banyan: has flowers hidden inside figs, seeds and veins. Huge tree.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-14.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Tulsi: has flowers, fruits, seeds and veins. Small herb in a pot.",
        "img": {
         "src": "media/cards/plant-variety-g2-0-15.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.937
        }
       }
      ]

@@ -469,7 +469,8 @@
        "b": "FAIR. Only the ball is different, so the ball is the only thing that can explain a higher bounce.",
        "img": {
         "src": "media/cards/fair-tests-g1-0-01.jpg",
-        "credit": "Mitch Bennett from Columbia, MO, USA, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Mitch Bennett from Columbia, MO, USA, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -477,7 +478,8 @@
        "b": "UNFAIR. The soil, the pot size and the light are all different. Fix: use two pots of the same size, in the same place, with the same water and the same kind of bean.",
        "img": {
         "src": "media/cards/fair-tests-g1-0-02.jpg",
-        "credit": "Katrin Simon, CC BY, via iNaturalist"
+        "credit": "Katrin Simon, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -485,7 +487,8 @@
        "b": "FAIR. Only the wrapping is different. The open piece is the control.",
        "img": {
         "src": "media/cards/fair-tests-g1-0-03.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -533,7 +536,8 @@
        "b": "UNFAIR. The plane and the thrower are both different. Fix: the same person throws both planes, several times each.",
        "img": {
         "src": "media/cards/fair-tests-g1-0-14.jpg",
-        "credit": "RegiegeigeR at German Wikipedia, Public domain, via Wikimedia Commons"
+        "credit": "RegiegeigeR at German Wikipedia, Public domain, via Wikimedia Commons",
+        "ar": 1.643
        }
       },
       {
@@ -541,7 +545,8 @@
        "b": "FAIR. Only the cloth is different. The ice cubes and the checking times are the same.",
        "img": {
         "src": "media/cards/fair-tests-g1-0-15.jpg",
-        "credit": "liz west, CC BY 2.0, via Wikimedia Commons"
+        "credit": "liz west, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.505
        }
       }
      ]

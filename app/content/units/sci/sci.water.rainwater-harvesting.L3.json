@@ -1177,14 +1177,16 @@
        "f": "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
        "img": {
         "src": "media/cards/rainwater-harvesting-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
        "img": {
         "src": "media/cards/rainwater-harvesting-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       "Mulch and trees. Leaves, straw and roots cover the soil, slow the rain and let it soak in.",

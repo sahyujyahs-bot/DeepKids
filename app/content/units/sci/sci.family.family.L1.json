@@ -296,7 +296,8 @@
        "b": "Ask each person how old they are, if you do not know.",
        "img": {
         "src": "media/cards/family-L1-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -304,7 +305,8 @@
        "b": "Stand back to back to check.",
        "img": {
         "src": "media/cards/family-L1-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -320,7 +322,8 @@
        "b": "Shortest hair at the front, longest at the back.",
        "img": {
         "src": "media/cards/family-L1-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

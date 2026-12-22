@@ -1791,7 +1791,14 @@
        "b": "2 H and 1 O. 3 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.356,
+        "crop": [
+         0.2762,
+         0.3067,
+         0.4475,
+         0.44
+        ]
        }
       },
       {
@@ -1799,7 +1806,14 @@
        "b": "2 H. 2 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.083,
+        "crop": [
+         0.315,
+         0.42,
+         0.37,
+         0.16
+        ]
        }
       },
       {
@@ -1807,7 +1821,14 @@
        "b": "2 O, holding each other with both hands. 2 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.667,
+        "crop": [
+         0.28,
+         0.39,
+         0.44,
+         0.22
+        ]
        }
       },
       {
@@ -1815,7 +1836,14 @@
        "b": "1 C and 2 O. Carbon holds each O with two hands. 3 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.206,
+        "crop": [
+         0.1425,
+         0.3867,
+         0.715,
+         0.2267
+        ]
        }
       },
       {
@@ -1823,7 +1851,14 @@
        "b": "1 C and 4 H. 5 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.998,
+        "crop": [
+         0.2275,
+         0.1367,
+         0.545,
+         0.7283
+        ]
        }
       },
       {
@@ -1831,7 +1866,14 @@
        "b": "1 N and 3 H. 4 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.232,
+        "crop": [
+         0.2275,
+         0.29,
+         0.545,
+         0.59
+        ]
        }
       },
       {
@@ -1839,7 +1881,14 @@
        "b": "2 N, holding each other with all three hands. 2 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.667,
+        "crop": [
+         0.28,
+         0.39,
+         0.44,
+         0.22
+        ]
        }
       },
       {
@@ -1847,7 +1896,14 @@
        "b": "2 H and 2 O, in a chain H, O, O, H. 4 points.",
        "img": {
         "src": "media/cards/bonds-L3-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.689,
+        "crop": [
+         0.09,
+         0.34,
+         0.82,
+         0.4067
+        ]
        }
       }
      ]
@@ -1956,7 +2012,8 @@
        "b": "Same stuff. Water molecules move apart a little.",
        "img": {
         "src": "media/cards/bonds-g2-0-00.jpg",
-        "credit": "Cleiton Andrade Andrade from Alfenas, Brasil, CC0, via Wikimedia Commons"
+        "credit": "Cleiton Andrade Andrade from Alfenas, Brasil, CC0, via Wikimedia Commons",
+        "ar": 0.667
        }
       },
       {
@@ -1964,7 +2021,8 @@
        "b": "Same stuff. Water molecules fly apart as steam.",
        "img": {
         "src": "media/cards/bonds-g2-0-01.jpg",
-        "credit": "Federico Cardoner, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Federico Cardoner, CC BY 2.0, via Wikimedia Commons",
+        "ar": 0.668
        }
       },
       {
@@ -1972,7 +2030,14 @@
        "b": "Same stuff. Sugar molecules spread among water molecules.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.263,
+        "crop": [
+         0.1325,
+         0.125,
+         0.7562,
+         0.7983
+        ]
        }
       },
       {
@@ -1980,7 +2045,14 @@
        "b": "Same stuff. It turns solid again when cool.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.842,
+        "crop": [
+         0.12,
+         0.2583,
+         0.8725,
+         0.6317
+        ]
        }
       },
       {
@@ -1988,7 +2060,14 @@
        "b": "Same stuff. Water molecules come close again.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.776,
+        "crop": [
+         0.1325,
+         0.3717,
+         0.735,
+         0.5517
+        ]
        }
       },
       {
@@ -1996,7 +2075,8 @@
        "b": "Same stuff. The drips harden into wax again.",
        "img": {
         "src": "media/cards/bonds-g2-0-05.jpg",
-        "credit": "Kansieelina, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Kansieelina, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.474
        }
       },
       {
@@ -2004,7 +2084,14 @@
        "b": "Same stuff. Water molecules leave into the air.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.192,
+        "crop": [
+         0.0575,
+         0.0,
+         0.8938,
+         1.0
+        ]
        }
       },
       {
@@ -2012,7 +2099,8 @@
        "b": "Same stuff. Its molecules move more freely.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2020,7 +2108,14 @@
        "b": "New stuff. Sugar breaks down and makes caramel.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.73,
+        "crop": [
+         0.2425,
+         0.1433,
+         0.4688,
+         0.8567
+        ]
        }
       },
       {
@@ -2028,7 +2123,14 @@
        "b": "New stuff. Its atoms bond with oxygen and make smoke, gases and ash.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.616,
+        "crop": [
+         0.2825,
+         0.0583,
+         0.435,
+         0.9417
+        ]
        }
       },
       {
@@ -2036,7 +2138,8 @@
        "b": "New stuff. Iron bonds with oxygen and makes rust.",
        "img": {
         "src": "media/cards/bonds-g2-0-10.jpg",
-        "credit": "G Wayne Dwornik, CC BY 2.0, via Wikimedia Commons"
+        "credit": "G Wayne Dwornik, CC BY 2.0, via Wikimedia Commons",
+        "ar": 0.686
        }
       },
       {
@@ -2044,7 +2147,8 @@
        "b": "New stuff. Bacteria change milk sugar into a new acid, and milk proteins clump.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2052,7 +2156,14 @@
        "b": "New stuff. Molecules in the batter break and join in new ways.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.658,
+        "crop": [
+         0.12,
+         0.2317,
+         0.86,
+         0.6917
+        ]
        }
       },
       {
@@ -2060,7 +2171,8 @@
        "b": "New stuff. The gas bonds with oxygen and makes carbon dioxide and water.",
        "img": {
         "src": "media/cards/bonds-g2-0-13.jpg",
-        "credit": "ben britten from Melbourne, Australia, CC BY 2.0, via Wikimedia Commons"
+        "credit": "ben britten from Melbourne, Australia, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.531
        }
       },
       {
@@ -2068,7 +2180,14 @@
        "b": "New stuff. The battery makes hydrogen gas and oxygen gas from the water.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.925,
+        "crop": [
+         0.0562,
+         0.3267,
+         0.8612,
+         0.5967
+        ]
        }
       },
       {
@@ -2076,7 +2195,14 @@
        "b": "New stuff. The banana changes starch into sugar.",
        "img": {
         "src": "media/cards/bonds-L3-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.882,
+        "crop": [
+         0.0438,
+         0.4467,
+         0.9275,
+         0.2533
+        ]
        }
       }
      ]

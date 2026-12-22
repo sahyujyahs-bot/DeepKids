@@ -447,7 +447,8 @@
        "b": "1, 1, 1. One knock, wait, one knock, wait, one knock.",
        "img": {
         "src": "media/cards/courtship-and-mates-L4-g1-0-00.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
@@ -455,7 +456,8 @@
        "b": "3, 3. Three quick knocks, wait, three quick knocks.",
        "img": {
         "src": "media/cards/courtship-and-mates-L4-g1-0-01.jpg",
-        "credit": "Hopeland, CC BY, via iNaturalist"
+        "credit": "Hopeland, CC BY, via iNaturalist",
+        "ar": 1.32
        }
       },
       {
@@ -463,7 +465,8 @@
        "b": "2, 2, 2. Two quick knocks, wait, two quick knocks, wait, two quick knocks.",
        "img": {
         "src": "media/cards/courtship-and-mates-L4-g1-0-02.jpg",
-        "credit": "haemanthus, CC BY, via iNaturalist"
+        "credit": "haemanthus, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -471,7 +474,8 @@
        "b": "5. Five quick knocks with no wait.",
        "img": {
         "src": "media/cards/courtship-and-mates-L4-g1-0-03.jpg",
-        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+        "credit": "Sunny Joseph, CC BY, via iNaturalist",
+        "ar": 1.509
        }
       },
       {
@@ -479,7 +483,8 @@
        "b": "1, 2, 3. One knock, wait, two quick knocks, wait, three quick knocks.",
        "img": {
         "src": "media/cards/courtship-and-mates-L4-g1-0-04.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.518
        }
       },
       {
@@ -487,7 +492,8 @@
        "b": "4, 1. Four quick knocks, wait, one knock.",
        "img": {
         "src": "media/cards/courtship-and-mates-L4-g1-0-05.jpg",
-        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+        "credit": "Sunny Joseph, CC BY, via iNaturalist",
+        "ar": 1.572
        }
       }
      ]

@@ -990,7 +990,14 @@
        "b": "It does not squash when you press it. A tumbler, a wall, a table.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.385,
+        "crop": [
+         0.1132,
+         0.0,
+         0.8292,
+         0.798
+        ]
        }
       },
       {
@@ -998,7 +1005,14 @@
        "b": "It squashes when you press it. A pillow, a towel, your cheek.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.386,
+        "crop": [
+         0.0019,
+         0.046,
+         0.9578,
+         0.9207
+        ]
        }
       },
       {
@@ -1006,7 +1020,14 @@
        "b": "You can feel bumps. A doormat, a coconut shell, a brick wall.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332,
+        "crop": [
+         0.1075,
+         0.1074,
+         0.8925,
+         0.8926
+        ]
        }
       },
       {
@@ -1014,7 +1035,14 @@
        "b": "It feels flat and even. A mirror, a tile, a steel plate.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.476,
+        "crop": [
+         0.0365,
+         0.1049,
+         0.9578,
+         0.8645
+        ]
        }
       },
       {
@@ -1022,7 +1050,14 @@
        "b": "It bends easily. A dupatta, a chappal, a sheet of paper.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.447,
+        "crop": [
+         0.0192,
+         0.1023,
+         0.975,
+         0.8977
+        ]
        }
       },
       {
@@ -1030,7 +1065,14 @@
        "b": "It keeps its shape. A pencil, a spoon, a door.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.155,
+        "crop": [
+         0.1977,
+         0.0742,
+         0.8023,
+         0.9258
+        ]
        }
       },
       {
@@ -1038,7 +1080,14 @@
        "b": "It reflects light back in one direction. A steel tumbler, a mirror, a phone screen.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.261,
+        "crop": [
+         0.0633,
+         0.0281,
+         0.9002,
+         0.9514
+        ]
        }
       },
       {
@@ -1046,7 +1095,14 @@
        "b": "It does not shine. A towel, a newspaper, a clay pot.",
        "img": {
         "src": "media/cards/properties-L1-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.42,
+        "crop": [
+         0.0326,
+         0.0256,
+         0.9674,
+         0.9079
+        ]
        }
       }
      ]
@@ -1130,7 +1186,14 @@
        "b": "Clues: hard, smooth, shiny, stiff.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.685,
+        "crop": [
+         0.295,
+         0.1033,
+         0.41,
+         0.7983
+        ]
        }
       },
       {
@@ -1138,7 +1201,14 @@
        "b": "Clues: soft, smooth, dull, bendy.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.707,
+        "crop": [
+         0.1075,
+         0.1933,
+         0.785,
+         0.6133
+        ]
        }
       },
       {
@@ -1146,7 +1216,14 @@
        "b": "Clues: hard, rough, dull, stiff.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.598,
+        "crop": [
+         0.1325,
+         0.2767,
+         0.735,
+         0.6133
+        ]
        }
       },
       {
@@ -1154,7 +1231,8 @@
        "b": "Clues: bendy, smooth, shiny.",
        "img": {
         "src": "media/cards/properties-g2-0-03.jpg",
-        "credit": "Lucas Christofides, CC BY, via iNaturalist"
+        "credit": "Lucas Christofides, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -1162,7 +1240,14 @@
        "b": "Clues: rough, hard, dull, a little stiff.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.974,
+        "crop": [
+         0.12,
+         0.2683,
+         0.76,
+         0.5133
+        ]
        }
       },
       {
@@ -1170,7 +1255,14 @@
        "b": "Clues: hard, very smooth, very shiny, stiff.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.039,
+        "crop": [
+         0.17,
+         0.0767,
+         0.66,
+         0.8467
+        ]
        }
       },
       {
@@ -1178,7 +1270,14 @@
        "b": "Clues: bendy, a little soft, dull.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.615,
+        "crop": [
+         0.28,
+         0.0533,
+         0.405,
+         0.8783
+        ]
        }
       },
       {
@@ -1186,7 +1285,14 @@
        "b": "Clues: hard, a little rough, dull, stiff.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.902,
+        "crop": [
+         0.2225,
+         0.1033,
+         0.555,
+         0.82
+        ]
        }
       },
       {
@@ -1194,7 +1300,14 @@
        "b": "Clues: soft, a little rough, bendy, dull.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.293,
+        "crop": [
+         0.1688,
+         0.21,
+         0.6625,
+         0.6833
+        ]
        }
       },
       {
@@ -1202,7 +1315,14 @@
        "b": "Clues: very bendy, smooth, shiny.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.621,
+        "crop": [
+         0.0962,
+         0.2267,
+         0.8062,
+         0.6633
+        ]
        }
       },
       {
@@ -1210,7 +1330,14 @@
        "b": "Clues: hard, stiff, dull, a little rough.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.566,
+        "crop": [
+         0.2037,
+         0.2233,
+         0.5188,
+         0.4417
+        ]
        }
       },
       {
@@ -1218,7 +1345,14 @@
        "b": "Clues: soft, smooth, shiny when still.",
        "img": {
         "src": "media/cards/properties-L1-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.879,
+        "crop": [
+         0.2325,
+         0.0783,
+         0.535,
+         0.8117
+        ]
        }
       }
      ]

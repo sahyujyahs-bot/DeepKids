@@ -2036,7 +2036,14 @@
        "b": "All three mats. It is soft enough for a baby, a child and an elder with few teeth.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.062,
+        "crop": [
+         0.1412,
+         0.1667,
+         0.6637,
+         0.8333
+        ]
        }
       },
       {
@@ -2044,7 +2051,14 @@
        "b": "All three mats. It is soft, and ragi has iron and calcium.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.347,
+        "crop": [
+         0.195,
+         0.3,
+         0.655,
+         0.6483
+        ]
        }
       },
       {
@@ -2052,7 +2066,14 @@
        "b": "All three mats. Rice and dal cooked soft need no teeth.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.7,
+        "crop": [
+         0.195,
+         0.47,
+         0.61,
+         0.4783
+        ]
        }
       },
       {
@@ -2060,7 +2081,14 @@
        "b": "All three mats. Soaking and mashing make it paste.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -2068,7 +2096,14 @@
        "b": "All three mats. It is soft and gentle on the tummy.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -2076,7 +2111,14 @@
        "b": "All three mats. It is soft and has body-building food in it.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -2084,7 +2126,14 @@
        "b": "All three mats. It is soft and easy to swallow.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.085,
+         0.2217,
+         0.7212,
+         0.7267
+        ]
        }
       },
       {
@@ -2092,7 +2141,14 @@
        "b": "All three mats. Cooking makes it soft.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.069,
+        "crop": [
+         0.1488,
+         0.1817,
+         0.6562,
+         0.8183
+        ]
        }
       },
       {
@@ -2100,7 +2156,14 @@
        "b": "All three mats, for people who eat eggs. It is soft and full of body-building food.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.94,
+        "crop": [
+         0.195,
+         0.135,
+         0.61,
+         0.865
+        ]
        }
       },
       {
@@ -2108,7 +2171,14 @@
        "b": "Child and elder. A baby gets this fruit mashed, not in pieces.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.524,
+        "crop": [
+         0.145,
+         0.4483,
+         0.71,
+         0.375
+        ]
        }
       },
       {
@@ -2116,7 +2186,14 @@
        "b": "Child mat only. A baby has no teeth, and an elder with few teeth cannot crush a raw carrot.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.091,
+        "crop": [
+         0.2775,
+         0.2467,
+         0.4062,
+         0.4967
+        ]
        }
       },
       {
@@ -2124,7 +2201,14 @@
        "b": "Child mat. An elder with strong teeth can have it too. Both answers are worth defending.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.829,
+        "crop": [
+         0.2612,
+         0.1533,
+         0.4775,
+         0.7683
+        ]
        }
       },
       {
@@ -2132,7 +2216,14 @@
        "b": "Child mat. Some elders with strong teeth enjoy it. Both answers are worth defending.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.1612,
+         0.2133,
+         0.6775,
+         0.6917
+        ]
        }
       },
       {
@@ -2140,7 +2231,14 @@
        "b": "Child mat. An elder may soften it in dal, and then it goes on more mats.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.353,
+        "crop": [
+         0.1362,
+         0.1917,
+         0.7275,
+         0.7167
+        ]
        }
       },
       {
@@ -2148,7 +2246,14 @@
        "b": "Child mat. Soaked in dal or curd, it can go on the other mats too.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.621,
+        "crop": [
+         0.1362,
+         0.31,
+         0.7275,
+         0.5983
+        ]
        }
       },
       {
@@ -2156,7 +2261,14 @@
        "b": "All three mats once it is mashed. Soaking makes it soft.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -2164,7 +2276,14 @@
        "b": "Child mat only. Sugarcane is hard and stringy, so a baby and an elder with few teeth cannot chew the stick.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.1625,
+         0.0733,
+         0.7788,
+         0.775
+        ]
        }
       },
       {
@@ -2172,7 +2291,14 @@
        "b": "Child and elder mats. Never for a baby under one year, because honey can carry a germ a baby's gut cannot stop.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.877,
+        "crop": [
+         0.295,
+         0.26,
+         0.41,
+         0.6233
+        ]
        }
       },
       {
@@ -2180,7 +2306,14 @@
        "b": "Child and elder mats. A young baby gets milk only.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.249,
+        "crop": [
+         0.215,
+         0.185,
+         0.6762,
+         0.7217
+        ]
        }
       },
       {
@@ -2188,7 +2321,14 @@
        "b": "Child and elder mats. It is full of body-building food. A baby of seven months does not start with this drink.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.718,
+        "crop": [
+         0.3425,
+         0.2767,
+         0.315,
+         0.585
+        ]
        }
       },
       {
@@ -2196,7 +2336,14 @@
        "b": "Child and elder mats. It is a good drink, but too thin to be a baby's first food.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.718,
+        "crop": [
+         0.3425,
+         0.2767,
+         0.315,
+         0.585
+        ]
        }
       },
       {
@@ -2204,7 +2351,14 @@
        "b": "All three mats. A sick person of any age needs sips of ORS. A baby gets ORS only as a doctor or health worker advises, and milk feeds go on.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.255,
+         0.275,
+         0.6125,
+         0.5867
+        ]
        }
       },
       {
@@ -2212,7 +2366,14 @@
        "b": "All three mats. It is soft and has body-building food.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.712,
+        "crop": [
+         0.195,
+         0.4733,
+         0.61,
+         0.475
+        ]
        }
       },
       {
@@ -2220,7 +2381,14 @@
        "b": "All three mats. It is soft and sweet.",
        "img": {
         "src": "media/cards/food-through-life-L1-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.032,
+        "crop": [
+         0.195,
+         0.2117,
+         0.61,
+         0.7883
+        ]
        }
       }
      ]

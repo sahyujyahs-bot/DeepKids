@@ -3190,7 +3190,14 @@
        "b": "Electromagnetic. The wind's push is air molecules hitting the kite, and each hit is an electric push.",
        "img": {
         "src": "media/cards/four-forces-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.796,
+        "crop": [
+         0.1325,
+         0.06,
+         0.535,
+         0.8967
+        ]
        }
       },
       {
@@ -3202,7 +3209,8 @@
        "b": "Electromagnetic. The tiny hairs on her toes attract the ceiling by electric attraction between molecules.",
        "img": {
         "src": "media/cards/four-forces-L4-g1-0-10.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -3222,7 +3230,8 @@
        "b": "Electromagnetic. Light is a wave of electric and magnetic force and is carried by photons.",
        "img": {
         "src": "media/cards/four-forces-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -3250,7 +3259,14 @@
        "b": "Electromagnetic. The batter's molecules attract the metal's molecules.",
        "img": {
         "src": "media/cards/four-forces-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.645,
+        "crop": [
+         0.1575,
+         0.355,
+         0.6975,
+         0.3517
+        ]
        }
       },
       {
@@ -3262,7 +3278,14 @@
        "b": "Gravity. The Earth attracts every drop. The air pushes up on each drop, and that push is electromagnetic, but the question asks about the fall.",
        "img": {
         "src": "media/cards/four-forces-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.784,
+        "crop": [
+         0.2325,
+         0.015,
+         0.535,
+         0.91
+        ]
        }
       },
       {

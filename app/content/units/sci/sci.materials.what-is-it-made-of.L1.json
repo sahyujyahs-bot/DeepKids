@@ -312,7 +312,14 @@
        "b": "Metal",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.782,
+        "crop": [
+         0.295,
+         0.1567,
+         0.3912,
+         0.6667
+        ]
        }
       },
       {
@@ -320,7 +327,14 @@
        "b": "Wood",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.226,
+        "crop": [
+         0.0562,
+         0.36,
+         0.8875,
+         0.28
+        ]
        }
       },
       {
@@ -328,7 +342,14 @@
        "b": "Plastic",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.464,
+        "crop": [
+         0.145,
+         0.1933,
+         0.71,
+         0.6467
+        ]
        }
       },
       {
@@ -336,7 +357,14 @@
        "b": "Glass",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.197,
+        "crop": [
+         0.12,
+         0.0767,
+         0.76,
+         0.8467
+        ]
        }
       },
       {
@@ -344,7 +372,14 @@
        "b": "Fabric",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.464,
+        "crop": [
+         0.145,
+         0.1767,
+         0.71,
+         0.6467
+        ]
        }
       },
       {
@@ -356,7 +391,14 @@
        "b": "Metal",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.84,
+        "crop": [
+         0.17,
+         0.295,
+         0.6625,
+         0.48
+        ]
        }
       },
       {
@@ -364,7 +406,14 @@
        "b": "Wood",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.652,
+        "crop": [
+         0.12,
+         0.1933,
+         0.76,
+         0.6133
+        ]
        }
       },
       {
@@ -372,7 +421,14 @@
        "b": "Plastic",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.082,
+        "crop": [
+         0.06,
+         0.2067,
+         0.8588,
+         0.55
+        ]
        }
       },
       {
@@ -380,7 +436,14 @@
        "b": "Glass",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.903,
+        "crop": [
+         0.2075,
+         0.0933,
+         0.585,
+         0.8633
+        ]
        }
       },
       {
@@ -388,7 +451,8 @@
        "b": "Fabric",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -396,7 +460,14 @@
        "b": "Paper",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.085,
+        "crop": [
+         0.17,
+         0.1267,
+         0.635,
+         0.78
+        ]
        }
       },
       {
@@ -404,7 +475,14 @@
        "b": "Metal",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.22,
+         0.1267,
+         0.56,
+         0.7467
+        ]
        }
       },
       {
@@ -412,7 +490,14 @@
        "b": "Wood",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.655,
+        "crop": [
+         0.065,
+         0.1183,
+         0.8088,
+         0.6517
+        ]
        }
       },
       {
@@ -420,7 +505,14 @@
        "b": "Plastic",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.907,
+        "crop": [
+         0.2575,
+         0.1517,
+         0.485,
+         0.7133
+        ]
        }
       },
       {
@@ -428,7 +520,14 @@
        "b": "Glass",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.872,
+        "crop": [
+         0.245,
+         0.1433,
+         0.51,
+         0.78
+        ]
        }
       },
       {
@@ -436,7 +535,14 @@
        "b": "Fabric",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.13,
+        "crop": [
+         0.1662,
+         0.11,
+         0.665,
+         0.785
+        ]
        }
       },
       {
@@ -444,7 +550,14 @@
        "b": "Paper",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.061,
+        "crop": [
+         0.0775,
+         0.2267,
+         0.845,
+         0.5467
+        ]
        }
       },
       {
@@ -452,7 +565,14 @@
        "b": "Metal (with a plastic handle and a rubber ring)",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.607,
+        "crop": [
+         0.07,
+         0.16,
+         0.86,
+         0.7133
+        ]
        }
       },
       {
@@ -460,7 +580,14 @@
        "b": "Wood, with a metal tip",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.831,
+        "crop": [
+         0.1962,
+         0.0,
+         0.6075,
+         0.975
+        ]
        }
       },
       {
@@ -468,7 +595,14 @@
        "b": "Plastic",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.921,
+        "crop": [
+         0.2075,
+         0.0767,
+         0.585,
+         0.8467
+        ]
        }
       },
       {
@@ -476,7 +610,14 @@
        "b": "Glass",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.262,
+        "crop": [
+         0.1688,
+         0.125,
+         0.6625,
+         0.7
+        ]
        }
       },
       {
@@ -484,7 +625,14 @@
        "b": "Fabric",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.017,
+        "crop": [
+         0.17,
+         0.06,
+         0.66,
+         0.865
+        ]
        }
       },
       {
@@ -492,7 +640,14 @@
        "b": "Paper, with thin sticks of bamboo",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g1-1-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.617,
+        "crop": [
+         0.2825,
+         0.06,
+         0.435,
+         0.94
+        ]
        }
       }
      ]
@@ -581,7 +736,8 @@
        "b": "Ideas: a pencil, a wooden spoon, a chair leg, a door",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -589,7 +745,8 @@
        "b": "Ideas: a steel spoon, a key, a coin, a tumbler",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -597,7 +754,8 @@
        "b": "Ideas: a comb, a bucket, a pen, a toy",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -605,7 +763,8 @@
        "b": "Point to it, do not carry it. Ideas: a window, a mirror, a jar",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -613,7 +772,8 @@
        "b": "Ideas: a sock, a towel, a cushion cover, a dupatta",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -621,7 +781,8 @@
        "b": "Ideas: a book, a newspaper, a paper bag, a calendar",
        "img": {
         "src": "media/cards/what-is-it-made-of-L1-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

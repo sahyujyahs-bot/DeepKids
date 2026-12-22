@@ -408,7 +408,8 @@
        "f": "A crow",
        "img": {
         "src": "media/cards/asking-questions-g2-1-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       "Rain",
@@ -417,14 +418,16 @@
        "f": "The Moon",
        "img": {
         "src": "media/cards/asking-questions-g2-1-03.jpg",
-        "credit": "NASA/Kim Shiflett, public domain"
+        "credit": "NASA/Kim Shiflett, public domain",
+        "ar": 1.5
        }
       },
       {
        "f": "An ant",
        "img": {
         "src": "media/cards/asking-questions-g2-1-04.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "A banana",
@@ -433,7 +436,8 @@
        "f": "A coconut",
        "img": {
         "src": "media/cards/asking-questions-g2-1-07.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Your shadow",

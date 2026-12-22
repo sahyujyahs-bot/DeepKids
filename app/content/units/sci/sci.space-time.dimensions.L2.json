@@ -292,7 +292,14 @@
        "f": "Solid: a dice",
        "img": {
         "src": "media/cards/dimensions-g1-0-00.jpg",
-        "credit": "PierreSelim, CC BY 3.0, via Wikimedia Commons"
+        "credit": "PierreSelim, CC BY 3.0, via Wikimedia Commons",
+        "ar": 1.761,
+        "crop": [
+         0.0611,
+         0.197,
+         0.8767,
+         0.7417
+        ]
        }
       },
       "Solid: a matchbox",

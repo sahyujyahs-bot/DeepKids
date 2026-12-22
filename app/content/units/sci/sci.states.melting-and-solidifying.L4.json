@@ -1342,7 +1342,14 @@
        "b": "About minus 272, and only when squeezed hard. In the open it stays liquid down to the coldest temperature there is.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.72,
+        "crop": [
+         0.26,
+         0.0683,
+         0.48,
+         0.8883
+        ]
        }
       },
       {
@@ -1350,7 +1357,14 @@
        "b": "Minus 219",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.34,
+        "crop": [
+         0.0557,
+         0.046,
+         0.9155,
+         0.9105
+        ]
        }
       },
       {
@@ -1358,7 +1372,14 @@
        "b": "Minus 210",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.268,
+        "crop": [
+         0.1785,
+         0.0486,
+         0.7908,
+         0.8312
+        ]
        }
       },
       {
@@ -1366,7 +1387,14 @@
        "b": "Minus 114",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.546,
+        "crop": [
+         0.3575,
+         0.1267,
+         0.3125,
+         0.7633
+        ]
        }
       },
       {
@@ -1374,7 +1402,14 @@
        "b": "Minus 39",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.305,
+        "crop": [
+         0.3825,
+         0.1267,
+         0.1862,
+         0.8133
+        ]
        }
       },
       {
@@ -1382,7 +1417,8 @@
        "b": "About minus 2. The salt lowers it.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1390,7 +1426,14 @@
        "b": "0",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.896,
+        "crop": [
+         0.3162,
+         0.16,
+         0.3675,
+         0.5467
+        ]
        }
       },
       {
@@ -1398,7 +1441,14 @@
        "b": "About 24",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.151,
+        "crop": [
+         0.345,
+         0.1933,
+         0.5725,
+         0.6633
+        ]
        }
       },
       {
@@ -1406,7 +1456,14 @@
        "b": "About 30. It melts in a warm hand.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.806,
+        "crop": [
+         0.0537,
+         0.1279,
+         0.9463,
+         0.6982
+        ]
        }
       },
       {
@@ -1414,7 +1471,14 @@
        "b": "From about 28 to about 40. Ghee is a mixture, so it melts bit by bit. Any place between coconut oil and candle wax is right.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.674,
+        "crop": [
+         0.345,
+         0.1933,
+         0.31,
+         0.6133
+        ]
        }
       },
       {
@@ -1422,7 +1486,14 @@
        "b": "About 60",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.491,
+        "crop": [
+         0.3562,
+         0.1433,
+         0.2875,
+         0.78
+        ]
        }
       },
       {
@@ -1430,7 +1501,14 @@
        "b": "115",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.324,
+        "crop": [
+         0.2575,
+         0.3267,
+         0.46,
+         0.4633
+        ]
        }
       },
       {
@@ -1438,7 +1516,14 @@
        "b": "232",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.501,
+        "crop": [
+         0.0,
+         0.1023,
+         0.9827,
+         0.8721
+        ]
        }
       },
       {
@@ -1446,7 +1531,14 @@
        "b": "327",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.431,
+        "crop": [
+         0.2075,
+         0.295,
+         0.585,
+         0.545
+        ]
        }
       },
       {
@@ -1454,7 +1546,14 @@
        "b": "420",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.845,
+        "crop": [
+         0.2688,
+         0.16,
+         0.4625,
+         0.73
+        ]
        }
       },
       {
@@ -1462,7 +1561,14 @@
        "b": "660",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.37,
+        "crop": [
+         0.195,
+         0.225,
+         0.685,
+         0.6667
+        ]
        }
       },
       {
@@ -1470,7 +1576,14 @@
        "b": "No exact melting point. It softens from about 600 to 1,000. Any place between zinc and gold is right. Say why it has no single place.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.915,
+        "crop": [
+         0.2325,
+         0.11,
+         0.535,
+         0.78
+        ]
        }
       },
       {
@@ -1478,7 +1591,14 @@
        "b": "801",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.1767,
+         0.585,
+         0.78
+        ]
        }
       },
       {
@@ -1486,7 +1606,14 @@
        "b": "962",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.156,
+        "crop": [
+         0.0173,
+         0.0,
+         0.8676,
+         1.0
+        ]
        }
       },
       {
@@ -1494,7 +1621,14 @@
        "b": "1,064",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.494,
+        "crop": [
+         0.1412,
+         0.3533,
+         0.6162,
+         0.55
+        ]
        }
       },
       {
@@ -1502,7 +1636,14 @@
        "b": "1,085",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.126,
+        "crop": [
+         0.2262,
+         0.155,
+         0.5475,
+         0.6483
+        ]
        }
       },
       {
@@ -1510,7 +1651,14 @@
        "b": "1,538",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.683,
+        "crop": [
+         0.2075,
+         0.36,
+         0.585,
+         0.4633
+        ]
        }
       },
       {
@@ -1518,7 +1666,14 @@
        "b": "About 1,700",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.642,
+        "crop": [
+         0.0575,
+         0.4433,
+         0.885,
+         0.4467
+        ]
        }
       },
       {
@@ -1526,7 +1681,14 @@
        "b": "3,422, the highest of any metal",
        "img": {
         "src": "media/cards/melting-and-solidifying-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.804,
+        "crop": [
+         0.32,
+         0.1433,
+         0.36,
+         0.5967
+        ]
        }
       }
      ]

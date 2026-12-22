@@ -505,7 +505,8 @@
        "f": "Thermometer",
        "img": {
         "src": "media/cards/weather-g1-0-00.jpg",
-        "credit": "User:Nino Barbieri, CC BY 2.5, via Wikimedia Commons"
+        "credit": "User:Nino Barbieri, CC BY 2.5, via Wikimedia Commons",
+        "ar": 0.667
        }
       },
       "Rain gauge",

@@ -319,7 +319,8 @@
        "b": "A fish breathes with gills, which work only in water. Rescue: the pond.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -327,7 +328,8 @@
        "b": "A camel lives on dry land. Wide, padded feet help a camel walk on sand. Rescue: the desert.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -335,7 +337,8 @@
        "b": "A lotus needs mud under water for the roots, and water for the leaves to float on. Rescue: the pond.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -343,7 +346,8 @@
        "b": "A hornbill eats forest fruit and nests in a hole in a tall tree. Rescue: the forest.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -355,7 +359,14 @@
        "b": "A cactus stores water in a thick stem, and the roots rot if they stay wet. Rescue: the desert.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.493,
+        "crop": [
+         0.0,
+         0.1067,
+         1.0,
+         0.8933
+        ]
        }
       },
       {
@@ -363,7 +374,8 @@
        "b": "A frog's skin must stay damp, and frog eggs need water. Rescue: the pond.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -371,7 +383,8 @@
        "b": "This monkey lives high in the trees of the Western Ghats and eats forest fruit. Rescue: the forest.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -379,7 +392,8 @@
        "b": "A coconut palm needs bright sun and grows well in sandy soil near the sea. Rescue: the seashore.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -387,7 +401,8 @@
        "b": "Moss drinks water through their leaves, so they need a damp place. Rescue: the forest, on a wet stone.",
        "img": {
         "src": "media/cards/habitats-L2-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -481,7 +496,8 @@
        "b": "Habitat: the desert. Hot and dry, with sand and thorny plants.",
        "img": {
         "src": "media/cards/habitats-g2-0-00.jpg",
-        "credit": "Subash Jeyan, CC0, via iNaturalist"
+        "credit": "Subash Jeyan, CC0, via iNaturalist",
+        "ar": 1.495
        }
       },
       {
@@ -489,7 +505,8 @@
        "b": "Habitat: a pond. Wet, with mud, water plants and insects to eat.",
        "img": {
         "src": "media/cards/habitats-g2-0-01.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -497,7 +514,8 @@
        "b": "Habitat: a forest. Tall trees with fruit, and holes in trunks for nests.",
        "img": {
         "src": "media/cards/habitats-g2-0-02.jpg",
-        "credit": "Rohit Naniwadekar, CC BY, via iNaturalist"
+        "credit": "Rohit Naniwadekar, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -505,7 +523,8 @@
        "b": "Habitat: the seashore. Wet sand, salty water and waves.",
        "img": {
         "src": "media/cards/habitats-g2-0-03.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -513,7 +532,8 @@
        "b": "Habitat: rocky hills. Warm rocks to lie on and cracks to hide in.",
        "img": {
         "src": "media/cards/habitats-g2-0-04.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -521,7 +541,8 @@
        "b": "Habitat: a pond, a river or the sea. Always in water.",
        "img": {
         "src": "media/cards/habitats-g2-0-05.jpg",
-        "credit": "Ben Costamagna, CC BY, via iNaturalist"
+        "credit": "Ben Costamagna, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -529,7 +550,8 @@
        "b": "Habitat: damp places, like wet walls, shady plants and old leaves.",
        "img": {
         "src": "media/cards/habitats-g2-0-06.jpg",
-        "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
@@ -537,7 +559,8 @@
        "b": "Habitat: trees, in towns and forests. High branches for a safe nest.",
        "img": {
         "src": "media/cards/habitats-g2-0-07.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       }
      ]

@@ -826,7 +826,8 @@
        "b": "LIGHT SOURCE. The Sun is a star. It makes its own light.",
        "img": {
         "src": "media/cards/light-sources-g1-0-00.jpg",
-        "credit": "NASA/JPL-Caltech/JAXA, public domain"
+        "credit": "NASA/JPL-Caltech/JAXA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -834,7 +835,8 @@
        "b": "LIGHT SOURCE. The flame makes light as it burns oil.",
        "img": {
         "src": "media/cards/light-sources-g1-0-01.jpg",
-        "credit": "siddarth varanasi, CC BY 2.0, via Wikimedia Commons"
+        "credit": "siddarth varanasi, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -842,7 +844,14 @@
        "b": "LIGHT SOURCE. It makes light while its cells send electricity.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.843,
+        "crop": [
+         0.1062,
+         0.1767,
+         0.8938,
+         0.6467
+        ]
        }
       },
       {
@@ -850,7 +859,14 @@
        "b": "NOT NOW. A switched-off torch makes no light.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.543,
+        "crop": [
+         0.1062,
+         0.36,
+         0.5975,
+         0.3133
+        ]
        }
       },
       {
@@ -858,7 +874,14 @@
        "b": "LIGHT SOURCE. It makes light while electricity flows.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.384,
+        "crop": [
+         0.0575,
+         0.3333,
+         0.885,
+         0.495
+        ]
        }
       },
       {
@@ -866,7 +889,8 @@
        "b": "LIGHT SOURCE. A firefly makes their own light inside their body.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-05.jpg",
-        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist",
+        "ar": 1.461
        }
       },
       {
@@ -874,7 +898,14 @@
        "b": "LIGHT SOURCE. Lightning is a giant spark that makes light.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.794,
+        "crop": [
+         0.235,
+         0.0017,
+         0.5438,
+         0.9133
+        ]
        }
       },
       {
@@ -882,7 +913,14 @@
        "b": "LIGHT SOURCE. The screen makes its own light.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.898,
+        "crop": [
+         0.1925,
+         0.0433,
+         0.615,
+         0.9133
+        ]
        }
       },
       {
@@ -890,7 +928,14 @@
        "b": "LIGHT SOURCE. Burning wood makes light and heat.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.0,
+         0.3067,
+         1.0,
+         0.6933
+        ]
        }
       },
       {
@@ -898,7 +943,14 @@
        "b": "NOT A LIGHT SOURCE. It only shines when light falls on it.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.549,
+        "crop": [
+         0.2712,
+         0.1433,
+         0.4125,
+         0.355
+        ]
        }
       },
       {
@@ -906,7 +958,14 @@
        "b": "NOT A LIGHT SOURCE. It only sends back light from somewhere else.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.039,
+        "crop": [
+         0.17,
+         0.0767,
+         0.66,
+         0.8467
+        ]
        }
       },
       {
@@ -914,7 +973,14 @@
        "b": "NOT A LIGHT SOURCE. In the dark, you cannot see it.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.045,
+        "crop": [
+         0.1975,
+         0.1167,
+         0.6038,
+         0.77
+        ]
        }
       },
       {
@@ -922,7 +988,14 @@
        "b": "NOT A LIGHT SOURCE. You need a light to read it.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.772,
+        "crop": [
+         0.0812,
+         0.2767,
+         0.8375,
+         0.63
+        ]
        }
       },
       {
@@ -930,7 +1003,14 @@
        "b": "NOT NOW. It will make light only when it is lit.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.711,
+        "crop": [
+         0.3312,
+         0.29,
+         0.3375,
+         0.6333
+        ]
        }
       },
       {
@@ -938,7 +1018,14 @@
        "b": "NOT A LIGHT SOURCE. Light can pass through it, but it makes none.",
        "img": {
         "src": "media/cards/light-sources-L1-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.673,
+        "crop": [
+         0.32,
+         0.1767,
+         0.36,
+         0.7133
+        ]
        }
       },
       {
@@ -946,7 +1033,8 @@
        "b": "LIGHT SOURCE. Every star makes its own light, like our Sun.",
        "img": {
         "src": "media/cards/light-sources-g1-0-15.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 0.991
        }
       }
      ]
@@ -1023,7 +1111,14 @@
        "b": "Light is coming out.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.843,
+        "crop": [
+         0.1062,
+         0.1767,
+         0.8938,
+         0.6467
+        ]
        }
       },
       {
@@ -1031,7 +1126,14 @@
        "b": "The light stops at once.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.543,
+        "crop": [
+         0.1062,
+         0.36,
+         0.5975,
+         0.3133
+        ]
        }
       },
       {
@@ -1043,7 +1145,8 @@
        "b": "The light is gone.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1055,7 +1158,14 @@
        "b": "The Sun still shines on the other side of the Earth.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.664,
+        "crop": [
+         0.1512,
+         0.16,
+         0.8488,
+         0.68
+        ]
        }
       },
       {
@@ -1067,7 +1177,14 @@
        "b": "Every tube light goes dark.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 5.619,
+        "crop": [
+         0.0575,
+         0.3333,
+         0.885,
+         0.21
+        ]
        }
       },
       {
@@ -1075,7 +1192,14 @@
        "b": "The tube lights make new light again.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.384,
+        "crop": [
+         0.0575,
+         0.3333,
+         0.885,
+         0.495
+        ]
        }
       },
       {
@@ -1083,7 +1207,14 @@
        "b": "A spoon makes no light. You can see it only when light from somewhere else falls on it.",
        "img": {
         "src": "media/cards/light-sources-L1-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.549,
+        "crop": [
+         0.2712,
+         0.1433,
+         0.4125,
+         0.355
+        ]
        }
       }
      ]

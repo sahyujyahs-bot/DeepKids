@@ -653,7 +653,14 @@
        "b": "Iron, steel, nickel or cobalt",
        "img": {
         "src": "media/cards/magnets-and-materials-L3-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.894,
+        "crop": [
+         0.1988,
+         0.0667,
+         0.6025,
+         0.8983
+        ]
        }
       },
       {

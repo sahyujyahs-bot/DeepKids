@@ -523,7 +523,8 @@
        "b": "OTHER WAY ROUND. A farmer puts up scarecrows because crows are coming. The crows came first.",
        "img": {
         "src": "media/cards/questioning-evidence-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -535,7 +536,8 @@
        "b": "OTHER WAY ROUND. Being ill is why they take the medicine.",
        "img": {
         "src": "media/cards/questioning-evidence-L4-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -789,7 +791,14 @@
        "b": "SOUNDS SCIENTIFIC. Everything, including water and the packet itself, is made of chemicals. Ask: what does it really mean?",
        "img": {
         "src": "media/cards/questioning-evidence-L4-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.723,
+        "crop": [
+         0.2712,
+         0.0783,
+         0.4575,
+         0.8433
+        ]
        }
       }
      ]

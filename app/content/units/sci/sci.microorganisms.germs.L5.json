@@ -653,7 +653,14 @@
        "b": "AIR. Also TOUCH, from hands and tissues. Cover coughs, wash hands, open a window.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.285,
+        "crop": [
+         0.18,
+         0.2,
+         0.665,
+         0.69
+        ]
        }
       },
       {
@@ -665,7 +672,14 @@
        "b": "AIR. A virus causes flu, so antibiotics do nothing. Rest, drinks and fresh air help.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.834,
+        "crop": [
+         0.205,
+         0.0767,
+         0.54,
+         0.8633
+        ]
        }
       },
       {
@@ -677,7 +691,8 @@
        "b": "WATER AND FOOD. Boiled or filtered water, and ORS in sips to replace lost water.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -689,7 +704,8 @@
        "b": "WATER AND FOOD. Safe water and washed hands. A vaccine protects.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -697,7 +713,8 @@
        "b": "WATER AND FOOD. A vaccine protects babies. ORS replaces the lost water.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -713,7 +730,14 @@
        "b": "INSECTS AND TICKS. Aedes mosquitoes carry the virus. Empty standing water every week.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.64,
+        "crop": [
+         0.085,
+         0.18,
+         0.7338,
+         0.5967
+        ]
        }
       },
       {
@@ -725,7 +749,8 @@
        "b": "INSECTS AND TICKS. Culex mosquitoes carry thread-like worms. Nets and clean drains help.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -733,7 +758,14 @@
        "b": "TOUCH. Use your own towel and comb. A fungus causes it, not a worm.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.363,
+        "crop": [
+         0.0422,
+         0.0,
+         0.9578,
+         0.9361
+        ]
        }
       },
       {
@@ -741,7 +773,8 @@
        "b": "TOUCH. Tiny mites pass by skin and shared bedding. The whole family is treated together.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -749,7 +782,8 @@
        "b": "TOUCH. Hands, towels and rubbed eyes carry the germ. Wash hands and use your own towel.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -773,7 +807,14 @@
        "b": "NO GERM. The airways react to smoke, dust or pollen. Clean air and an inhaler help.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.172,
+        "crop": [
+         0.3575,
+         0.21,
+         0.5975,
+         0.68
+        ]
        }
       },
       {
@@ -781,7 +822,14 @@
        "b": "NO GERM. Too little iron in the food. Greens, dal and jaggery help.",
        "img": {
         "src": "media/cards/germs-L5-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.418,
+        "crop": [
+         0.0422,
+         0.0,
+         0.9578,
+         0.9003
+        ]
        }
       },
       {
@@ -931,7 +979,8 @@
        "b": "CHANGE THE CAUSE. Stop tobacco. Mouth cancer begins with damage that adds up over the years.",
        "img": {
         "src": "media/cards/germs-L5-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -971,7 +1020,14 @@
        "b": "CHANGE THE CAUSE. Eat iron-rich food, such as greens, dal, jaggery and, for some, meat or eggs.",
        "img": {
         "src": "media/cards/germs-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.541,
+        "crop": [
+         0.0,
+         0.135,
+         1.0,
+         0.865
+        ]
        }
       },
       {
@@ -979,7 +1035,8 @@
        "b": "NET, COVERED SKIN, NO STANDING WATER. Long sleeves, trousers tucked into socks, and a skin check at the end of the day.",
        "img": {
         "src": "media/cards/germs-L5-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -987,7 +1044,14 @@
        "b": "CLEAN WATER AND FOOD. Fix the pipes and clean the water. This is work for a whole town, not one family.",
        "img": {
         "src": "media/cards/germs-L5-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.0,
+         0.16,
+         1.0,
+         0.84
+        ]
        }
       },
       {

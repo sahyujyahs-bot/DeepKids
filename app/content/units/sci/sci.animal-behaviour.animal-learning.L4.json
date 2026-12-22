@@ -446,7 +446,14 @@
        "b": "Blue pays. Yellow and red give nothing.",
        "img": {
         "src": "media/cards/animal-learning-L4-g1-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.893,
+        "crop": [
+         0.1862,
+         0.2251,
+         0.7774,
+         0.5473
+        ]
        }
       },
       {
@@ -454,7 +461,14 @@
        "b": "Yellow pays. Blue and red give nothing.",
        "img": {
         "src": "media/cards/animal-learning-L4-g1-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.893,
+        "crop": [
+         0.1862,
+         0.2251,
+         0.7774,
+         0.5473
+        ]
        }
       },
       {
@@ -462,7 +476,14 @@
        "b": "Red pays. Blue and yellow give nothing.",
        "img": {
         "src": "media/cards/animal-learning-L4-g1-1-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.893,
+        "crop": [
+         0.1862,
+         0.2251,
+         0.7774,
+         0.5473
+        ]
        }
       }
      ]

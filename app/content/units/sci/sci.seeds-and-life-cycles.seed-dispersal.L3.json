@@ -986,7 +986,14 @@
        "b": "Wind. The wings catch the air when the dry pod splits.",
        "img": {
         "src": "media/cards/seed-dispersal-L3-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.113,
+        "crop": [
+         0.2288,
+         0.11,
+         0.5425,
+         0.65
+        ]
        }
       },
       {
@@ -994,7 +1001,14 @@
        "b": "Wind. The silk tuft is a parachute that slows the fall.",
        "img": {
         "src": "media/cards/seed-dispersal-L3-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.355,
+        "crop": [
+         0.1425,
+         0.215,
+         0.7062,
+         0.695
+        ]
        }
       },
       {
@@ -1018,7 +1032,14 @@
        "b": "Animals. The hooks catch in fur or socks, and the burr falls off somewhere else.",
        "img": {
         "src": "media/cards/seed-dispersal-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.007,
+        "crop": [
+         0.2362,
+         0.1283,
+         0.55,
+         0.7283
+        ]
        }
       },
       {
@@ -1026,7 +1047,14 @@
        "b": "Animals. A bird eats the fig, and the seeds fall in her droppings, even in a crack in a wall.",
        "img": {
         "src": "media/cards/seed-dispersal-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.856,
+        "crop": [
+         0.125,
+         0.1333,
+         0.775,
+         0.5567
+        ]
        }
       },
       {
@@ -1034,7 +1062,14 @@
        "b": "Bursting. At a touch the pod walls curl in and throw the seeds.",
        "img": {
         "src": "media/cards/seed-dispersal-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.158,
+        "crop": [
+         0.165,
+         0.1867,
+         0.67,
+         0.7717
+        ]
        }
       },
       {
@@ -1046,7 +1081,14 @@
        "b": "People. People have carried seeds of food plants across oceans.",
        "img": {
         "src": "media/cards/seed-dispersal-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.194,
+        "crop": [
+         0.1888,
+         0.375,
+         0.7288,
+         0.2317
+        ]
        }
       },
       {

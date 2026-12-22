@@ -561,7 +561,8 @@
        "b": "Build up. Cells join amino acids into new proteins and make new cells.",
        "img": {
         "src": "media/cards/energy-from-food-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -569,7 +570,14 @@
        "b": "Break down. This is fermentation. The yeast get a little energy from each sugar molecule.",
        "img": {
         "src": "media/cards/energy-from-food-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.841,
+        "crop": [
+         0.245,
+         0.1433,
+         0.4825,
+         0.765
+        ]
        }
       },
       {
@@ -585,7 +593,8 @@
        "b": "Build up. New bone material is added at the growing ends. Growth is anabolism.",
        "img": {
         "src": "media/cards/energy-from-food-L5-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -597,7 +606,14 @@
        "b": "Build up. The seedling joins small molecules into the walls and proteins of new cells.",
        "img": {
         "src": "media/cards/energy-from-food-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.0,
+         0.3067,
+         1.0,
+         0.6933
+        ]
        }
       },
       {
@@ -625,7 +641,8 @@
        "b": "Build up. Silk is a protein. The spider joins amino acids to make it.",
        "img": {
         "src": "media/cards/energy-from-food-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

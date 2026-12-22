@@ -1148,7 +1148,14 @@
        "b": "Turning effect: 1 × 8 = 8",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.513,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.3317
+        ]
        }
       },
       {
@@ -1156,7 +1163,14 @@
        "b": "Turning effect: 2 × 4 = 8",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.478,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.335
+        ]
        }
       },
       {
@@ -1164,7 +1178,14 @@
        "b": "Turning effect: 4 × 2 = 8",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1172,7 +1193,14 @@
        "b": "Turning effect: 1 × 12 = 12",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.513,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.3317
+        ]
        }
       },
       {
@@ -1180,7 +1208,14 @@
        "b": "Turning effect: 2 × 6 = 12",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.478,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.335
+        ]
        }
       },
       {
@@ -1188,7 +1223,14 @@
        "b": "Turning effect: 3 × 4 = 12",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.877,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.405
+        ]
        }
       },
       {
@@ -1196,7 +1238,14 @@
        "b": "Turning effect: 1 × 16 = 16",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.513,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.3317
+        ]
        }
       },
       {
@@ -1204,7 +1253,14 @@
        "b": "Turning effect: 2 × 8 = 16",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.478,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.335
+        ]
        }
       },
       {
@@ -1212,7 +1268,14 @@
        "b": "Turning effect: 4 × 4 = 16",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1220,7 +1283,14 @@
        "b": "Turning effect: 1 × 18 = 18",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.513,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.3317
+        ]
        }
       },
       {
@@ -1228,7 +1298,14 @@
        "b": "Turning effect: 2 × 9 = 18",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.478,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.335
+        ]
        }
       },
       {
@@ -1236,7 +1313,14 @@
        "b": "Turning effect: 3 × 6 = 18",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.877,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.405
+        ]
        }
       },
       {
@@ -1244,7 +1328,14 @@
        "b": "Turning effect: 2 × 10 = 20",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.478,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.335
+        ]
        }
       },
       {
@@ -1252,7 +1343,14 @@
        "b": "Turning effect: 4 × 5 = 20",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1260,7 +1358,14 @@
        "b": "Turning effect: 5 × 4 = 20",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.131,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.5467
+        ]
        }
       },
       {
@@ -1268,7 +1373,14 @@
        "b": "Turning effect: 2 × 12 = 24",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.478,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.335
+        ]
        }
       },
       {
@@ -1276,7 +1388,14 @@
        "b": "Turning effect: 3 × 8 = 24",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.877,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.405
+        ]
        }
       },
       {
@@ -1284,7 +1403,14 @@
        "b": "Turning effect: 4 × 6 = 24",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1292,7 +1418,14 @@
        "b": "Turning effect: 3 × 10 = 30",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.877,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.405
+        ]
        }
       },
       {
@@ -1300,7 +1433,14 @@
        "b": "Turning effect: 5 × 6 = 30",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.138,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.545
+        ]
        }
       },
       {
@@ -1308,7 +1448,14 @@
        "b": "Turning effect: 6 × 5 = 30",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.894,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.615
+        ]
        }
       },
       {
@@ -1316,7 +1463,14 @@
        "b": "Turning effect: 3 × 12 = 36",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.877,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.405
+        ]
        }
       },
       {
@@ -1324,7 +1478,14 @@
        "b": "Turning effect: 4 × 9 = 36",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1332,7 +1493,14 @@
        "b": "Turning effect: 6 × 6 = 36",
        "img": {
         "src": "media/cards/spinning-L5-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.894,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.615
+        ]
        }
       }
      ]
@@ -1346,7 +1514,14 @@
        "b": "Turning effect: 8 × 1 = 8",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1354,7 +1529,14 @@
        "b": "Turning effect: 6 × 2 = 12",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.894,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.615
+        ]
        }
       },
       {
@@ -1362,7 +1544,14 @@
        "b": "Turning effect: 8 × 2 = 16",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1370,7 +1559,14 @@
        "b": "Turning effect: 6 × 3 = 18",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.894,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.615
+        ]
        }
       },
       {
@@ -1378,7 +1574,14 @@
        "b": "Turning effect: 10 × 2 = 20",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.131,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.5467
+        ]
        }
       },
       {
@@ -1386,7 +1589,14 @@
        "b": "Turning effect: 8 × 3 = 24",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.453,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.475
+        ]
        }
       },
       {
@@ -1394,7 +1604,14 @@
        "b": "Turning effect: 10 × 3 = 30",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.131,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.5467
+        ]
        }
       },
       {
@@ -1402,7 +1619,14 @@
        "b": "Turning effect: 9 × 4 = 36",
        "img": {
         "src": "media/cards/spinning-L5-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.138,
+        "crop": [
+         0.0812,
+         0.2183,
+         0.8738,
+         0.545
+        ]
        }
       }
      ]

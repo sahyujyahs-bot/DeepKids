@@ -665,7 +665,8 @@
        "b": "0.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 18 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -673,7 +674,8 @@
        "b": "1.4 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 42 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -681,7 +683,8 @@
        "b": "1.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 48 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -689,7 +692,8 @@
        "b": "1.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 54 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -697,7 +701,8 @@
        "b": "3.7 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 111 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -705,7 +710,8 @@
        "b": "8.9 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 267 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -713,7 +719,8 @@
        "b": "9.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 290 newtons.",
        "img": {
         "src": "media/cards/weight-and-mass-L5-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

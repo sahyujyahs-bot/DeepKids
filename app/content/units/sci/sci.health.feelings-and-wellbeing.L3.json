@@ -1046,7 +1046,8 @@
        "f": "You find a puppy under the stairs of your building.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-g1-0-01.jpg",
-        "credit": "Ankit Shakya, CC BY, via iNaturalist"
+        "credit": "Ankit Shakya, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Your friend wins the drawing prize, and you hoped to win.",
@@ -1054,7 +1055,8 @@
        "f": "A cockroach runs over your foot.",
        "img": {
         "src": "media/cards/feelings-and-wellbeing-g1-0-03.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 0.623
        }
       },
       "A relative you love gives you a surprise gift.",

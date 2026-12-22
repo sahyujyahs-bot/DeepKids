@@ -567,7 +567,14 @@
        "b": "STRING",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0838,
+         0.2767,
+         0.7925,
+         0.56
+        ]
        }
       },
       {
@@ -575,7 +582,14 @@
        "b": "SKIN",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.205,
+        "crop": [
+         0.145,
+         0.36,
+         0.6725,
+         0.4067
+        ]
        }
       },
       {
@@ -583,7 +597,14 @@
        "b": "AIR",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 7.591,
+        "crop": [
+         0.0825,
+         0.4267,
+         0.835,
+         0.1467
+        ]
        }
       },
       {
@@ -591,7 +612,14 @@
        "b": "SOLID",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.826,
+        "crop": [
+         0.2562,
+         0.0933,
+         0.4875,
+         0.7867
+        ]
        }
       },
       {
@@ -599,7 +627,8 @@
        "b": "BODY, your vocal folds",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -607,7 +636,14 @@
        "b": "SKIN",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.784,
+        "crop": [
+         0.16,
+         0.1817,
+         0.68,
+         0.5083
+        ]
        }
       },
       {
@@ -615,7 +651,14 @@
        "b": "AIR",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.147,
+        "crop": [
+         0.12,
+         0.0233,
+         0.76,
+         0.8833
+        ]
        }
       },
       {
@@ -623,7 +666,8 @@
        "b": "AIR",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -631,7 +675,8 @@
        "b": "BODY, his wings rubbing",
        "img": {
         "src": "media/cards/sources-of-sound-g1-0-08.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.515
        }
       },
       {
@@ -639,7 +684,8 @@
        "b": "BODY, vocal folds and throat pouch",
        "img": {
         "src": "media/cards/sources-of-sound-g1-0-09.jpg",
-        "credit": "Subash Jeyan, CC0, via iNaturalist"
+        "credit": "Subash Jeyan, CC0, via iNaturalist",
+        "ar": 1.495
        }
       },
       {
@@ -647,7 +693,14 @@
        "b": "SOLID",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.2,
+        "crop": [
+         0.2838,
+         0.1067,
+         0.615,
+         0.6833
+        ]
        }
       },
       {
@@ -655,7 +708,8 @@
        "b": "STRING",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -663,7 +717,14 @@
        "b": "SOLID, and the air inside",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.919,
+        "crop": [
+         0.245,
+         0.1,
+         0.51,
+         0.74
+        ]
        }
       },
       {
@@ -671,7 +732,8 @@
        "b": "BODY, wings beating",
        "img": {
         "src": "media/cards/sources-of-sound-g1-0-13.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.495
        }
       },
       {
@@ -679,7 +741,14 @@
        "b": "AIR, made to vibrate by a reed",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.619,
+        "crop": [
+         0.125,
+         0.2883,
+         0.73,
+         0.3717
+        ]
        }
       },
       {
@@ -687,7 +756,8 @@
        "b": "STRING",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -695,7 +765,14 @@
        "b": "SKIN",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.129,
+        "crop": [
+         0.2325,
+         0.2067,
+         0.5362,
+         0.6333
+        ]
        }
       },
       {
@@ -703,7 +780,8 @@
        "b": "BODY, vocal folds",
        "img": {
         "src": "media/cards/sources-of-sound-g1-0-17.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.25
        }
       },
       {
@@ -711,7 +789,14 @@
        "b": "SOLID",
        "img": {
         "src": "media/cards/sources-of-sound-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.709,
+        "crop": [
+         0.17,
+         0.175,
+         0.66,
+         0.515
+        ]
        }
       },
       {
@@ -719,7 +804,8 @@
        "b": "BODY, vocal folds",
        "img": {
         "src": "media/cards/sources-of-sound-g1-0-19.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {

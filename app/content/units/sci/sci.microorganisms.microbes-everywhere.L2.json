@@ -1066,7 +1066,14 @@
        "b": "Lots. Millions of curd bacteria in one spoon.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.869,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.7133
+        ]
        }
       },
       {
@@ -1074,7 +1081,14 @@
        "b": "Lots. One teaspoon of rich soil can hold about as many bacteria as there are people in India.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.652,
+        "crop": [
+         0.31,
+         0.1483,
+         0.38,
+         0.7767
+        ]
        }
       },
       {
@@ -1082,7 +1096,14 @@
        "b": "Lots. Thousands of microbes, even when your hands look clean.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.476,
+        "crop": [
+         0.0058,
+         0.1023,
+         0.9942,
+         0.8977
+        ]
        }
       },
       {
@@ -1090,7 +1111,8 @@
        "b": "Lots. More microbes live in your gut than anywhere else on your body.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1098,7 +1120,14 @@
        "b": "Lots. One small spoon of sea water can hold millions of bacteria.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.409,
+        "crop": [
+         0.0,
+         0.0997,
+         0.952,
+         0.9003
+        ]
        }
       },
       {
@@ -1106,7 +1135,14 @@
        "b": "Lots. Microbes made the batter rise and turn sour.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.39,
+        "crop": [
+         0.245,
+         0.26,
+         0.535,
+         0.5133
+        ]
        }
       },
       {
@@ -1114,7 +1150,14 @@
        "b": "Lots. Microbes from your mouth stay on the bristles.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.808,
+        "crop": [
+         0.0475,
+         0.1667,
+         0.8588,
+         0.6333
+        ]
        }
       },
       {
@@ -1122,7 +1165,8 @@
        "b": "A few. Microbes float on tiny bits of dust.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1130,7 +1174,14 @@
        "b": "A few. Scientists have found living bacteria in clouds.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.367,
+        "crop": [
+         0.0925,
+         0.025,
+         0.8562,
+         0.835
+        ]
        }
       },
       {
@@ -1138,7 +1189,14 @@
        "b": "Lots. Thick mats of microbes grow in hot springs, in water too hot to touch.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.794,
+        "crop": [
+         0.0,
+         0.2567,
+         1.0,
+         0.7433
+        ]
        }
       },
       {
@@ -1146,7 +1204,14 @@
        "b": "Almost none. Boiling kills almost all microbes.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.188,
+        "crop": [
+         0.1325,
+         0.0317,
+         0.735,
+         0.825
+        ]
        }
       },
       {
@@ -1154,7 +1219,14 @@
        "b": "Almost none. The food was heated after the tin was sealed, and nothing can get in.",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.863,
+        "crop": [
+         0.295,
+         0.2067,
+         0.41,
+         0.6333
+        ]
        }
       }
      ]
@@ -1268,7 +1340,14 @@
        "b": "Helper",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.869,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.7133
+        ]
        }
       },
       {
@@ -1276,7 +1355,14 @@
        "b": "Helper",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.39,
+        "crop": [
+         0.245,
+         0.26,
+         0.535,
+         0.5133
+        ]
        }
       },
       {
@@ -1284,7 +1370,14 @@
        "b": "Helper",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.133,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.625
+        ]
        }
       },
       {
@@ -1292,7 +1385,14 @@
        "b": "Helper",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.158,
+        "crop": [
+         0.0562,
+         0.375,
+         0.8875,
+         0.5483
+        ]
        }
       },
       {
@@ -1300,7 +1400,8 @@
        "b": "Helper",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1312,7 +1413,8 @@
        "b": "Helper",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1320,7 +1422,8 @@
        "b": "Harmless, and some keep germs away",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1328,7 +1431,8 @@
        "b": "Germ",
        "img": {
         "src": "media/cards/microbes-everywhere-L2-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

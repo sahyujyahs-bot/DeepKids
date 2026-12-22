@@ -625,7 +625,8 @@
        "b": "1. About 1.4 million kilometres across",
        "img": {
         "src": "media/cards/atoms-g1-0-00.jpg",
-        "credit": "NASA/SDO/AIA, public domain"
+        "credit": "NASA/SDO/AIA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -633,7 +634,8 @@
        "b": "2. About 12,700 kilometres across",
        "img": {
         "src": "media/cards/atoms-g1-0-01.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -641,7 +643,8 @@
        "b": "3. About 3,200 kilometres",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -649,7 +652,14 @@
        "b": "4. Nearly 9 kilometres high",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.691,
+        "crop": [
+         0.0,
+         0.1017,
+         1.0,
+         0.7883
+        ]
        }
       },
       {
@@ -657,7 +667,8 @@
        "b": "5. About 20 metres long",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -665,7 +676,8 @@
        "b": "6. About 3 metres tall",
        "img": {
         "src": "media/cards/atoms-g1-0-05.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -673,7 +685,8 @@
        "b": "7. About 1 and a quarter metres tall",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -681,7 +694,14 @@
        "b": "8. Just under 1 metre long",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.775,
+        "crop": [
+         0.175,
+         0.275,
+         0.6412,
+         0.4817
+        ]
        }
       },
       {
@@ -689,7 +709,8 @@
        "b": "9. About 15 centimetres long",
        "img": {
         "src": "media/cards/atoms-g1-0-08.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -697,7 +718,14 @@
        "b": "10. 2 centimetres across",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2325,
+         0.1433,
+         0.535,
+         0.7133
+        ]
        }
       },
       {
@@ -705,7 +733,8 @@
        "b": "11. About 4 millimetres long",
        "img": {
         "src": "media/cards/atoms-g1-0-10.jpg",
-        "credit": "Joss Carr, CC BY, via iNaturalist"
+        "credit": "Joss Carr, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -713,7 +742,14 @@
        "b": "12. About 1 millimetre across",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.232,
+        "crop": [
+         0.22,
+         0.2933,
+         0.6175,
+         0.6683
+        ]
        }
       },
       {
@@ -721,7 +757,14 @@
        "b": "13. About one third of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.162,
+        "crop": [
+         0.295,
+         0.31,
+         0.4475,
+         0.5133
+        ]
        }
       },
       {
@@ -729,7 +772,14 @@
        "b": "14. About one tenth of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.32,
+        "crop": [
+         0.0,
+         0.3117,
+         1.0,
+         0.4017
+        ]
        }
       },
       {
@@ -737,7 +787,14 @@
        "b": "15. A little less than one hundredth of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.467,
+        "crop": [
+         0.1075,
+         0.1433,
+         0.785,
+         0.7133
+        ]
        }
       },
       {
@@ -745,7 +802,14 @@
        "b": "16. About 2 thousandths of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.14,
+        "crop": [
+         0.0425,
+         0.2567,
+         0.7812,
+         0.4867
+        ]
        }
       },
       {
@@ -753,7 +817,14 @@
        "b": "17. About one ten-thousandth of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2188,
+         0.125,
+         0.5625,
+         0.75
+        ]
        }
       },
       {
@@ -761,7 +832,14 @@
        "b": "18. About 3 ten-millionths of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.399,
+        "crop": [
+         0.2,
+         0.185,
+         0.6,
+         0.5717
+        ]
        }
       },
       {
@@ -769,7 +847,14 @@
        "b": "19. About one ten-millionth of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.047,
+        "crop": [
+         0.1575,
+         0.0433,
+         0.7175,
+         0.9133
+        ]
        }
       },
       {
@@ -777,7 +862,14 @@
        "b": "20. Tens of thousands of times smaller than its atom",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.899,
+        "crop": [
+         0.2662,
+         0.175,
+         0.4562,
+         0.6767
+        ]
        }
       },
       {
@@ -785,7 +877,14 @@
        "b": "21. Smaller still, about a third of a carbon nucleus",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.245,
+         0.16,
+         0.51,
+         0.68
+        ]
        }
       },
       {
@@ -793,7 +892,8 @@
        "b": "22. Nobody has found any size at all. It may have none.",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -807,7 +907,8 @@
        "f": "How many cards",
        "img": {
         "src": "media/cards/atoms-g1-1-01.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       "Time taken",

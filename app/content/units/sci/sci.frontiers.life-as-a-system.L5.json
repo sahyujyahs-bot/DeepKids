@@ -1767,7 +1767,14 @@
        "b": "Balancing. A rise in temperature sets off a push back down.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.426,
+        "crop": [
+         0.1896,
+         0.2444,
+         0.5792,
+         0.5417
+        ]
        }
       },
       {
@@ -1775,7 +1782,14 @@
        "b": "Reinforcing. Each ripe banana makes more ripening, until all the bananas are ripe.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.423,
+        "crop": [
+         0.1208,
+         0.1444,
+         0.6167,
+         0.5778
+        ]
        }
       },
       {
@@ -1783,7 +1797,14 @@
        "b": "Balancing. The rise is pushed back towards a level.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.621,
+        "crop": [
+         0.0833,
+         0.1139,
+         0.7396,
+         0.6083
+        ]
        }
       },
       {
@@ -1791,7 +1812,14 @@
        "b": "Balancing. A rising level closes the tap that fills it.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.49,
+        "crop": [
+         0.2583,
+         0.2778,
+         0.6458,
+         0.5778
+        ]
        }
       },
       {
@@ -1799,7 +1827,14 @@
        "b": "Reinforcing. The change drives on to a full clot.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.247,
+        "crop": [
+         0.1292,
+         0.3389,
+         0.7771,
+         0.4611
+        ]
        }
       },
       {
@@ -1807,7 +1842,14 @@
        "b": "Neither. A chain of events with no loop, because nothing comes back to change the first step.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.679,
+        "crop": [
+         0.3583,
+         0.0778,
+         0.3875,
+         0.7611
+        ]
        }
       },
       {
@@ -1815,7 +1857,14 @@
        "b": "Balancing, with a delay. The delay turns steadiness into a swing.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.672,
+        "crop": [
+         0.0333,
+         0.1944,
+         0.8708,
+         0.6944
+        ]
        }
       },
       {
@@ -1823,7 +1872,14 @@
        "b": "Reinforcing. The rule keeps the grove, the grove keeps the water and the water keeps the rule.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.824,
+        "crop": [
+         0.0,
+         0.2306,
+         0.9917,
+         0.725
+        ]
        }
       },
       {
@@ -1831,7 +1887,14 @@
        "b": "Balancing, with a delay. It swings with a period of about a day.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.25,
+        "crop": [
+         0.1042,
+         0.15,
+         0.7917,
+         0.8444
+        ]
        }
       },
       {
@@ -1839,7 +1902,14 @@
        "b": "Reinforcing. It grows until people stop caring or the news is old.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.462,
+        "crop": [
+         0.0979,
+         0.1694,
+         0.7583,
+         0.6917
+        ]
        }
       },
       {
@@ -1847,7 +1917,14 @@
        "b": "Balancing. Each lean is pushed back towards upright.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.005,
+        "crop": [
+         0.2708,
+         0.2889,
+         0.4333,
+         0.575
+        ]
        }
       },
       {
@@ -1855,7 +1932,14 @@
        "b": "Neither. A chain of events, with nothing coming back.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 5.432,
+        "crop": [
+         0.1125,
+         0.3139,
+         0.8375,
+         0.2056
+        ]
        }
       },
       {
@@ -1863,7 +1947,14 @@
        "b": "Argue. It reinforces while the pleasure lasts, but tiredness and a full timetable balance it. Both answers can be defended.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.025,
+        "crop": [
+         0.1083,
+         0.2889,
+         0.7625,
+         0.3361
+        ]
        }
       },
       {
@@ -1871,7 +1962,14 @@
        "b": "Argue. It balances around a new level, so it is balancing, and the level itself was changed ahead of need, which is allostasis. Both answers can be defended.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.092,
+        "crop": [
+         0.2771,
+         0.1,
+         0.6167,
+         0.7528
+        ]
        }
       },
       {
@@ -1879,7 +1977,14 @@
        "b": "Argue. It reinforces at first, and boredom or tiredness balances it later. Both answers can be defended.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.797,
+        "crop": [
+         0.0938,
+         0.1944,
+         0.8125,
+         0.6028
+        ]
        }
       },
       {
@@ -1887,7 +1992,14 @@
        "b": "Argue. The beat comes from a loop that both pushes and pulls back. It can be sorted as balancing with a delay, or called its own kind of loop.",
        "img": {
         "src": "media/cards/L5-life-as-a-system-g1-0-s15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.08,
+        "crop": [
+         0.25,
+         0.2611,
+         0.5083,
+         0.6278
+        ]
        }
       }
      ]

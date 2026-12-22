@@ -699,7 +699,14 @@
        "b": "PASS. The molecules are small, so the alcohol leaves the yeast cell through the membrane.",
        "img": {
         "src": "media/cards/cells-L4-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.456,
+        "crop": [
+         0.025,
+         0.0,
+         0.975,
+         0.8926
+        ]
        }
       },
       {
@@ -707,7 +714,8 @@
        "b": "HELPER. Glucose cannot slip between the fat molecules of the membrane. So a carrier protein in the membrane passes it across.",
        "img": {
         "src": "media/cards/cells-L4-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -731,7 +739,14 @@
        "b": "BLOCK. Starch is far too big. Digestion first cuts it into sugar, and sugar can then be carried in.",
        "img": {
         "src": "media/cards/cells-L4-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.314,
+        "crop": [
+         0.0,
+         0.0,
+         0.9405,
+         0.954
+        ]
        }
       },
       {

@@ -286,7 +286,14 @@
        "b": "House crows live in almost every Indian town. They eat almost anything.",
        "img": {
         "src": "media/cards/city-nature-g1-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 2.182,
+        "crop": [
+         0.0189,
+         0.1577,
+         0.9744,
+         0.6341
+        ]
        }
       },
       {
@@ -294,7 +301,8 @@
        "b": "The male koel calls loudly in the hot months, from mango, neem and peepal trees.",
        "img": {
         "src": "media/cards/city-nature-g1-0-01.jpg",
-        "credit": "Tom Heijnen, CC BY, via iNaturalist"
+        "credit": "Tom Heijnen, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -302,7 +310,14 @@
        "b": "Pigeons coo softly on window ledges. They nest there, just as their wild relatives nest on cliffs.",
        "img": {
         "src": "media/cards/city-nature-g1-0-02.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.777,
+        "crop": [
+         0.0,
+         0.4241,
+         1.0,
+         0.5759
+        ]
        }
       },
       {
@@ -310,7 +325,8 @@
        "b": "Green parakeets fly over towns in noisy flocks and roost together in big trees.",
        "img": {
         "src": "media/cards/city-nature-g1-0-03.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -318,7 +334,8 @@
        "b": "This small green bird sounds like a coppersmith tapping on metal. Barbets eat figs from peepal and banyan trees.",
        "img": {
         "src": "media/cards/city-nature-g1-0-04.jpg",
-        "credit": "Anirban Datta-Roy, CC BY, via iNaturalist"
+        "credit": "Anirban Datta-Roy, CC BY, via iNaturalist",
+        "ar": 0.729
        }
       },
       {
@@ -326,7 +343,8 @@
        "b": "Mynas chatter in pairs and groups. They nest in holes in walls and pipes.",
        "img": {
         "src": "media/cards/city-nature-g1-0-05.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.264
        }
       },
       {
@@ -334,7 +352,8 @@
        "b": "This small owl is nocturnal. Spotted owlets chatter at dusk from old buildings and trees.",
        "img": {
         "src": "media/cards/city-nature-g1-0-06.jpg",
-        "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
+        "credit": "white_cheeked_barbet, CC BY, via iNaturalist",
+        "ar": 1.48
        }
       },
       {
@@ -342,7 +361,8 @@
        "b": "Squirrels call like this when they see a cat or a crow. They are animals, not birds, but they call to each other too.",
        "img": {
         "src": "media/cards/city-nature-g1-0-07.jpg",
-        "credit": "Daniel S. Katz, CC BY, via iNaturalist"
+        "credit": "Daniel S. Katz, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       }
      ]
@@ -356,7 +376,14 @@
        "b": "Nightingales in the city of Berlin sang louder in noisier places.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.38,
+        "crop": [
+         0.0537,
+         0.0307,
+         0.9405,
+         0.9079
+        ]
        }
       },
       {
@@ -364,7 +391,8 @@
        "b": "Great tits in noisy city places sing higher songs, above the low rumble of traffic.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -372,7 +400,14 @@
        "b": "Some city birds sing in the gaps between cars, or early before the traffic starts.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-1-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.432,
+        "crop": [
+         0.0,
+         0.0307,
+         0.9731,
+         0.9054
+        ]
        }
       },
       {
@@ -380,7 +415,14 @@
        "b": "A call close by is easier to hear. But a bird who moves too close may enter another bird's home.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-1-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.368,
+        "crop": [
+         0.0,
+         0.0205,
+         0.9424,
+         0.9182
+        ]
        }
       }
      ]
@@ -394,7 +436,14 @@
        "b": "Make loud noise for 5 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.088,
+        "crop": [
+         0.0562,
+         0.2767,
+         0.8875,
+         0.5667
+        ]
        }
       },
       {
@@ -402,7 +451,14 @@
        "b": "Make loud noise for 2 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.598,
+        "crop": [
+         0.1325,
+         0.2183,
+         0.675,
+         0.5633
+        ]
        }
       },
       {
@@ -414,7 +470,14 @@
        "b": "Make loud noise for 8 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.247,
+        "crop": [
+         0.0,
+         0.4067,
+         1.0,
+         0.5933
+        ]
        }
       },
       {
@@ -422,7 +485,14 @@
        "b": "Make no noise for 5 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.481,
+        "crop": [
+         0.0,
+         0.1,
+         1.0,
+         0.9
+        ]
        }
       },
       {
@@ -430,7 +500,14 @@
        "b": "Make loud, low noise for 6 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.219,
+        "crop": [
+         0.0438,
+         0.26,
+         0.9125,
+         0.5483
+        ]
        }
       },
       {
@@ -438,7 +515,14 @@
        "b": "Make loud noise for 3 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.427,
+        "crop": [
+         0.17,
+         0.2517,
+         0.6475,
+         0.605
+        ]
        }
       },
       {
@@ -446,7 +530,14 @@
        "b": "Make loud noise for 6 seconds.",
        "img": {
         "src": "media/cards/city-nature-L2-g1-2-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.856,
+        "crop": [
+         0.295,
+         0.1517,
+         0.41,
+         0.6383
+        ]
        }
       }
      ]
@@ -533,7 +624,8 @@
        "f": "A crow",
        "img": {
         "src": "media/cards/city-nature-g2-0-00.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       "A street dog",
@@ -541,21 +633,24 @@
        "f": "A honeybee",
        "img": {
         "src": "media/cards/city-nature-g2-0-02.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.98
        }
       },
       {
        "f": "A fruit bat",
        "img": {
         "src": "media/cards/city-nature-g2-0-03.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
        "f": "A palm squirrel",
        "img": {
         "src": "media/cards/city-nature-g2-0-04.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       "A caterpillar",
@@ -564,7 +659,8 @@
        "f": "A koel",
        "img": {
         "src": "media/cards/city-nature-g2-0-07.jpg",
-        "credit": "egorbirder, CC BY, via iNaturalist"
+        "credit": "egorbirder, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]

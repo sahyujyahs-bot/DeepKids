@@ -704,14 +704,16 @@
        "f": "STEEL: strong, rigid, shiny, carries heat well, waterproof, durable",
        "img": {
         "src": "media/cards/using-materials-g1-1-00.jpg",
-        "credit": "Abraham, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Abraham, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       {
        "f": "WOOD: strong, rigid, does not carry heat well, floats, can rot when wet",
        "img": {
         "src": "media/cards/using-materials-g1-1-01.jpg",
-        "credit": "Edukatori, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Edukatori, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       "PLASTIC: waterproof, light, can be bendy or stiff, does not carry heat or electricity, lasts a very long time",
@@ -720,14 +722,16 @@
        "f": "COTTON: soft, flexible, absorbent, breathes",
        "img": {
         "src": "media/cards/using-materials-g1-1-04.jpg",
-        "credit": "Robert Taylor, CC BY, via iNaturalist"
+        "credit": "Robert Taylor, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "WOOL: soft, warm, traps air, flexible",
        "img": {
         "src": "media/cards/using-materials-g1-1-05.jpg",
-        "credit": "Barney M, CC BY, via iNaturalist"
+        "credit": "Barney M, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "RUBBER: stretchy, bouncy, waterproof, grips well",
@@ -735,7 +739,8 @@
        "f": "CLAY (baked): porous, rigid, brittle, does not carry heat well",
        "img": {
         "src": "media/cards/using-materials-g1-1-07.jpg",
-        "credit": "McKay Savage from London, UK, CC BY 2.0, via Wikimedia Commons"
+        "credit": "McKay Savage from London, UK, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.601
        }
       },
       "PAPER: light, absorbent, easy to cut, weak when wet",
@@ -744,7 +749,8 @@
        "f": "BANANA LEAF: waterproof on top, flexible, rots away after use",
        "img": {
         "src": "media/cards/using-materials-g1-1-10.jpg",
-        "credit": "Cheongweei Gan, CC BY, via iNaturalist"
+        "credit": "Cheongweei Gan, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "JUTE: strong when twisted into rope, rough, rots away after use",
@@ -753,7 +759,8 @@
        "f": "BAMBOO: strong, light, flexible, grows fast",
        "img": {
         "src": "media/cards/using-materials-g1-1-13.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       "SPONGE: soft, squashy, absorbent, light",

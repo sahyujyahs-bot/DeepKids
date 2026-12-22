@@ -642,7 +642,8 @@
        "f": "Rubber band",
        "img": {
         "src": "media/cards/stretching-springs-g1-0-00.jpg",
-        "credit": "Fructibus, CC0, via Wikimedia Commons"
+        "credit": "Fructibus, CC0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "Playdough",
@@ -660,7 +661,8 @@
        "f": "Green bamboo stick",
        "img": {
         "src": "media/cards/stretching-springs-g1-0-12.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       "Wet clay",

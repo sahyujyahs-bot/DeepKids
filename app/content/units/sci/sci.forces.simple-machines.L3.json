@@ -857,14 +857,16 @@
        "f": "See-saw",
        "img": {
         "src": "media/cards/simple-machines-g2-0-00.jpg",
-        "credit": "Retired electrician, CC0, via Wikimedia Commons"
+        "credit": "Retired electrician, CC0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
        "f": "Scissors",
        "img": {
         "src": "media/cards/simple-machines-g2-0-01.jpg",
-        "credit": "BGN-WMCO, CC BY 2.5, via Wikimedia Commons"
+        "credit": "BGN-WMCO, CC BY 2.5, via Wikimedia Commons",
+        "ar": 1.271
        }
       },
       "Hand pump",
@@ -873,7 +875,8 @@
        "f": "Wheelbarrow",
        "img": {
         "src": "media/cards/simple-machines-g2-0-04.jpg",
-        "credit": "Oto Zapletal, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Oto Zapletal, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.711
        }
       },
       "Bottle opener",
@@ -881,7 +884,8 @@
        "f": "Sarota, the supari cutter",
        "img": {
         "src": "media/cards/simple-machines-g2-0-06.jpg",
-        "credit": "Mx. Granger, CC0, via Wikimedia Commons"
+        "credit": "Mx. Granger, CC0, via Wikimedia Commons",
+        "ar": 1.661
        }
       },
       "Chimta or idukki tongs",

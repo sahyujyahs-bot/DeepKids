@@ -1510,91 +1510,110 @@
        "f": "Honeybee",
        "img": {
         "src": "media/cards/interdependence-g1-0-00.jpg",
-        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+        "credit": "Subhadra Devi, CC BY, via iNaturalist",
+        "ar": 1.011
        }
       },
       {
        "f": "Mustard flower (she gives nectar; the bee carries her pollen)",
        "img": {
         "src": "media/cards/interdependence-g1-0-01.jpg",
-        "credit": "Ankit Shakya, CC BY, via iNaturalist"
+        "credit": "Ankit Shakya, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Fig wasp",
        "img": {
         "src": "media/cards/interdependence-g1-0-02.jpg",
-        "credit": "Alan Manson, CC BY, via iNaturalist"
+        "credit": "Alan Manson, CC BY, via iNaturalist",
+        "ar": 0.757
        }
       },
       {
        "f": "Peepal fig (her flowers are inside, and the fig wasp's young grow up there)",
        "img": {
         "src": "media/cards/interdependence-g1-0-03.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Crow",
        "img": {
         "src": "media/cards/interdependence-g1-0-04.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "Neem fruit (the crow eats the fruit and drops the neem seed far away)",
        "img": {
         "src": "media/cards/interdependence-g1-0-05.jpg",
-        "credit": "P Jeganathan, CC BY, via iNaturalist"
+        "credit": "P Jeganathan, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Fruit bat",
        "img": {
         "src": "media/cards/interdependence-g1-0-06.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
        "f": "Kapok flower (she gives nectar at night; the bat carries her pollen)",
        "img": {
         "src": "media/cards/interdependence-L3-g1-0-07.jpg",
-        "credit": "Siddarth Machado, CC BY, via iNaturalist"
+        "credit": "Siddarth Machado, CC BY, via iNaturalist",
+        "ar": 1.333
        }
       },
       {
        "f": "Bulbul",
        "img": {
         "src": "media/cards/interdependence-g1-0-08.jpg",
-        "credit": "Aparna Shyam, CC BY, via iNaturalist"
+        "credit": "Aparna Shyam, CC BY, via iNaturalist",
+        "ar": 1.073
        }
       },
       {
        "f": "Red chilli (the burn does not bother the bulbul, and the bulbul carries the chilli seeds away)",
        "img": {
         "src": "media/cards/interdependence-g1-0-09.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.066
        }
       },
       {
        "f": "Monkey",
        "img": {
         "src": "media/cards/interdependence-g1-0-10.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.092
        }
       },
       {
        "f": "Mango (the monkey eats the mango flesh and drops the stone)",
        "img": {
         "src": "media/cards/interdependence-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.166,
+        "crop": [
+         0.2762,
+         0.1583,
+         0.5275,
+         0.6033
+        ]
        }
       },
       {
        "f": "Earthworm",
        "img": {
         "src": "media/cards/interdependence-g1-0-12.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       "Plant roots (worm tunnels let air and water reach the roots, and fallen leaves feed the worm)",
@@ -1602,35 +1621,40 @@
        "f": "Cow",
        "img": {
         "src": "media/cards/interdependence-g1-0-14.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
        "f": "Grass (the cow eats the grass, and the cow's dung feeds the soil where grass grows)",
        "img": {
         "src": "media/cards/interdependence-g1-0-15.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 0.45
        }
       },
       {
        "f": "Sunbird",
        "img": {
         "src": "media/cards/interdependence-g1-0-16.jpg",
-        "credit": "Shiva Shenoy, CC BY, via iNaturalist"
+        "credit": "Shiva Shenoy, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
        "f": "Palash flower (she gives nectar; the sunbird carries her pollen)",
        "img": {
         "src": "media/cards/interdependence-g1-0-17.jpg",
-        "credit": "Vijay Barve, CC0, via iNaturalist"
+        "credit": "Vijay Barve, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Tailorbird",
        "img": {
         "src": "media/cards/interdependence-g1-0-18.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.573
        }
       },
       "Big leaves (the leaves shelter the tailorbird's nest, and the tailorbird eats insects on the plant)",
@@ -1638,14 +1662,16 @@
        "f": "Hawk moth in Madagascar",
        "img": {
         "src": "media/cards/interdependence-g1-0-20.jpg",
-        "credit": "Annika Lindqvist, CC BY, via iNaturalist"
+        "credit": "Annika Lindqvist, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "Darwin's orchid (only the moth's long tongue reaches her nectar)",
        "img": {
         "src": "media/cards/interdependence-g1-0-21.jpg",
-        "credit": "Jean-Paul Boerekamps, CC0, via iNaturalist"
+        "credit": "Jean-Paul Boerekamps, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       "You",
@@ -1653,7 +1679,8 @@
        "f": "Tulsi plant (you water her; she gives leaves and oxygen)",
        "img": {
         "src": "media/cards/interdependence-g1-0-23.jpg",
-        "credit": "Sandipan Das, CC BY, via iNaturalist"
+        "credit": "Sandipan Das, CC BY, via iNaturalist",
+        "ar": 0.473
        }
       }
      ]

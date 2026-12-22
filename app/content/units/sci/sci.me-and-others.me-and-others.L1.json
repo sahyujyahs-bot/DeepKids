@@ -274,7 +274,14 @@
        "b": "Everyone stands: we are all similar here.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.156,
+        "crop": [
+         0.0768,
+         0.0,
+         0.8369,
+         0.9642
+        ]
        }
       },
       {
@@ -282,7 +289,14 @@
        "b": "Count who stands. People like different things.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.841,
+        "crop": [
+         0.2475,
+         0.1067,
+         0.4975,
+         0.7883
+        ]
        }
       },
       {
@@ -290,7 +304,14 @@
        "b": "Everyone stands: every person needs water.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.653,
+        "crop": [
+         0.32,
+         0.1567,
+         0.3438,
+         0.7017
+        ]
        }
       },
       {
@@ -298,7 +319,14 @@
        "b": "Count who stands. Hair is different.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.2054,
+         0.1049,
+         0.7946,
+         0.8951
+        ]
        }
       },
       {
@@ -306,7 +334,14 @@
        "b": "Everyone stands: every person needs sleep.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.319,
+        "crop": [
+         0.0,
+         0.0614,
+         0.929,
+         0.9386
+        ]
        }
       },
       {
@@ -314,7 +349,14 @@
        "b": "Count who stands. Tastes are different.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.18,
+        "crop": [
+         0.005,
+         0.32,
+         0.9262,
+         0.3883
+        ]
        }
       },
       {
@@ -326,7 +368,14 @@
        "b": "Count who stands. People have different favourites.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.374,
+        "crop": [
+         0.0557,
+         0.0844,
+         0.9443,
+         0.9156
+        ]
        }
       },
       {
@@ -334,7 +383,14 @@
        "b": "Everyone stands: every person was a baby once.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.104,
+        "crop": [
+         0.2457,
+         0.0895,
+         0.7543,
+         0.9105
+        ]
        }
       },
       {
@@ -342,7 +398,14 @@
        "b": "Count who stands. Not everyone can.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.515,
+        "crop": [
+         0.0,
+         0.0767,
+         1.0,
+         0.8798
+        ]
        }
       },
       {
@@ -350,7 +413,14 @@
        "b": "Everyone stands: every person has a mouth.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.182,
+        "crop": [
+         0.142,
+         0.0,
+         0.8369,
+         0.9437
+        ]
        }
       },
       {
@@ -358,7 +428,14 @@
        "b": "Count who stands. People like different things.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.969,
+        "crop": [
+         0.1688,
+         0.0433,
+         0.6625,
+         0.9117
+        ]
        }
       },
       {
@@ -374,7 +451,14 @@
        "b": "Everyone stands: every person feels sad sometimes.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332,
+        "crop": [
+         0.0576,
+         0.0256,
+         0.8925,
+         0.8926
+        ]
        }
       },
       {
@@ -382,7 +466,14 @@
        "b": "Count who stands. People like different things.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.024,
+        "crop": [
+         0.1286,
+         0.0,
+         0.7274,
+         0.9463
+        ]
        }
       },
       {
@@ -394,7 +485,14 @@
        "b": "Everyone stands: every person needs food.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.376,
+        "crop": [
+         0.0595,
+         0.0895,
+         0.9405,
+         0.9105
+        ]
        }
       },
       {
@@ -406,7 +504,14 @@
        "b": "Count who stands. Some people like hugs, some do not.",
        "img": {
         "src": "media/cards/me-and-others-L1-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.309,
+        "crop": [
+         0.0864,
+         0.1816,
+         0.8042,
+         0.8184
+        ]
        }
       }
      ]
@@ -499,7 +604,8 @@
        "b": "You could sit with her and ask her name.",
        "img": {
         "src": "media/cards/me-and-others-L1-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -507,7 +613,14 @@
        "b": "You could share yours, or give a hug.",
        "img": {
         "src": "media/cards/me-and-others-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.299,
+        "crop": [
+         0.0,
+         0.42,
+         1.0,
+         0.58
+        ]
        }
       },
       {
@@ -519,7 +632,14 @@
        "b": "You could help them up and ask, 'Are you hurt?'",
        "img": {
         "src": "media/cards/me-and-others-L1-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.596,
+        "crop": [
+         0.0384,
+         0.1279,
+         0.9616,
+         0.8031
+        ]
        }
       },
       {
@@ -539,7 +659,8 @@
        "b": "You could bring them a glass of water.",
        "img": {
         "src": "media/cards/me-and-others-L1-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -547,7 +668,14 @@
        "b": "You could lend them one of yours.",
        "img": {
         "src": "media/cards/me-and-others-L1-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0775,
+         0.275,
+         0.7075,
+         0.5
+        ]
        }
       },
       {

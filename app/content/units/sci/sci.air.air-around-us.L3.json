@@ -526,7 +526,8 @@
        "b": "Air is in its many small holes.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-00.jpg",
-        "credit": "Robert Fotograf, CC0, via Wikimedia Commons"
+        "credit": "Robert Fotograf, CC0, via Wikimedia Commons",
+        "ar": 1.51
        }
       },
       {
@@ -534,7 +535,8 @@
        "b": "Air is in the many small holes of the bread.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-01.jpg",
-        "credit": "Angel Ganev, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Angel Ganev, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
@@ -542,7 +544,8 @@
        "b": "Compressed air is inside, which is why it bounces.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-02.jpg",
-        "credit": "Kevin Gong from Berkeley, United States, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Kevin Gong from Berkeley, United States, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       {
@@ -550,7 +553,8 @@
        "b": "Air is between the grains of soil.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-03.jpg",
-        "credit": "M Tullottes, Public domain, via Wikimedia Commons"
+        "credit": "M Tullottes, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
@@ -558,7 +562,14 @@
        "b": "Air is between the grains of rice.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-04.jpg",
-        "credit": "USDAgov, Public domain, via Wikimedia Commons"
+        "credit": "USDAgov, Public domain, via Wikimedia Commons",
+        "ar": 1.095,
+        "crop": [
+         0.0678,
+         0.0409,
+         0.8589,
+         0.8759
+        ]
        }
       },
       {
@@ -566,7 +577,8 @@
        "b": "It is full of air. Only air, not water, is inside.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-05.jpg",
-        "credit": "Jiafei Slay Queen, CC0, via Wikimedia Commons"
+        "credit": "Jiafei Slay Queen, CC0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       {
@@ -574,7 +586,14 @@
        "b": "Air is in the tiny air bags of the lungs.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-06.jpg",
-        "credit": "Pearson Scott Foresman, Public domain, via Wikimedia Commons"
+        "credit": "Pearson Scott Foresman, Public domain, via Wikimedia Commons",
+        "ar": 1.065,
+        "crop": [
+         0.0,
+         0.088,
+         1.0,
+         0.897
+        ]
        }
       },
       {
@@ -582,7 +601,8 @@
        "b": "Air is in its long hollow canals.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-07.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       {
@@ -590,7 +610,14 @@
        "b": "Air is trapped between the woollen fibres.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.126,
+        "crop": [
+         0.22,
+         0.1567,
+         0.56,
+         0.6633
+        ]
        }
       },
       {
@@ -598,7 +625,8 @@
        "b": "Air is in each bubble.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-09.jpg",
-        "credit": "Juliancolton, Public domain, via Wikimedia Commons"
+        "credit": "Juliancolton, Public domain, via Wikimedia Commons",
+        "ar": 1.495
        }
       },
       {
@@ -606,7 +634,14 @@
        "b": "Gas is in its many holes. That is why it is fluffy.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.891,
+        "crop": [
+         0.1325,
+         0.3683,
+         0.735,
+         0.5183
+        ]
        }
       },
       {
@@ -614,7 +649,14 @@
        "b": "A little air is dissolved in the water. Fish take oxygen from that air.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.691,
+        "crop": [
+         0.3325,
+         0.2433,
+         0.335,
+         0.6467
+        ]
        }
       },
       {
@@ -622,7 +664,14 @@
        "b": "No air inside. Air is only around it.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.512,
+        "crop": [
+         0.0,
+         0.1183,
+         1.0,
+         0.8817
+        ]
        }
       },
       {
@@ -630,7 +679,14 @@
        "b": "No air inside. Air is only around it.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.245,
+         0.16,
+         0.51,
+         0.68
+        ]
        }
       },
       {
@@ -638,7 +694,14 @@
        "b": "Air is in its tiny holes.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.903,
+        "crop": [
+         0.17,
+         0.2933,
+         0.6612,
+         0.4633
+        ]
        }
       },
       {
@@ -646,7 +709,14 @@
        "b": "Air is between the cotton fibres.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.528,
+        "crop": [
+         0.1725,
+         0.2183,
+         0.655,
+         0.5717
+        ]
        }
       },
       {
@@ -654,7 +724,14 @@
        "b": "Compressed air is inside.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.984,
+        "crop": [
+         0.195,
+         0.08,
+         0.61,
+         0.8267
+        ]
        }
       },
       {
@@ -662,7 +739,14 @@
        "b": "Air goes down the breathing root to the roots in the mud.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.909,
+        "crop": [
+         0.0,
+         0.3017,
+         1.0,
+         0.6983
+        ]
        }
       },
       {
@@ -670,7 +754,8 @@
        "b": "Air is inside the leaf and comes in through the stomata.",
        "img": {
         "src": "media/cards/air-around-us-g1-0-18.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -678,7 +763,14 @@
        "b": "Air is inside.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.597,
+        "crop": [
+         0.295,
+         0.085,
+         0.41,
+         0.915
+        ]
        }
       },
       {
@@ -686,7 +778,14 @@
        "b": "Gas is inside, so the chips do not break.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.088,
+        "crop": [
+         0.2288,
+         0.1667,
+         0.5425,
+         0.665
+        ]
        }
       },
       {
@@ -694,7 +793,14 @@
        "b": "Air is in the foam or coir.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.218,
+        "crop": [
+         0.17,
+         0.2933,
+         0.66,
+         0.3967
+        ]
        }
       },
       {
@@ -702,7 +808,14 @@
        "b": "Air is above the water inside, which is why it sloshes when you shake it.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.085,
+         0.6225,
+         0.83
+        ]
        }
       },
       {
@@ -710,7 +823,14 @@
        "b": "Very little or no air inside.",
        "img": {
         "src": "media/cards/air-around-us-L3-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.44,
+        "crop": [
+         0.22,
+         0.26,
+         0.5725,
+         0.53
+        ]
        }
       }
      ]

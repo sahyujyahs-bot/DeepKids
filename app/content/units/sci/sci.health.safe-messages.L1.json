@@ -733,7 +733,14 @@
        "b": "Fine. A kind message that asks for nothing. Enjoy it.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.205,
+        "crop": [
+         0.12,
+         0.0933,
+         0.735,
+         0.8133
+        ]
        }
       },
       {
@@ -745,7 +752,8 @@
        "b": "Stop, breathe, tell. It asks you to go somewhere. A trusted grown-up decides.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -753,7 +761,8 @@
        "b": "Stop, breathe, tell. A message that asks you to keep a secret is always told.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -765,7 +774,14 @@
        "b": "Stop, breathe, tell. It is an advertisement. Ask a grown-up before you click.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.1775,
+         0.1833,
+         0.6762,
+         0.7267
+        ]
        }
       },
       {
@@ -773,7 +789,14 @@
        "b": "Fine. A kind message that asks for nothing.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.831,
+        "crop": [
+         0.2325,
+         0.0317,
+         0.535,
+         0.8583
+        ]
        }
       },
       {
@@ -781,7 +804,14 @@
        "b": "Stop, breathe, tell. It asks you to give something.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.361,
+        "crop": [
+         0.17,
+         0.21,
+         0.66,
+         0.6467
+        ]
        }
       },
       {
@@ -789,7 +819,8 @@
        "b": "Stop, breathe, tell. It is unkind. It tells you about the writer's mood and not about you.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -797,7 +828,14 @@
        "b": "Fine. Someone is calling you to eat, and asks for nothing hidden.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.1433,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -805,7 +843,8 @@
        "b": "Stop, breathe, tell. Anyone can say this. A trusted grown-up checks first.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -813,7 +852,8 @@
        "b": "Stop, breathe, tell. It asks you to hide the message, so you show it to a trusted grown-up.",
        "img": {
         "src": "media/cards/safe-messages-L1-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

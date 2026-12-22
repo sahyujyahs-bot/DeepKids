@@ -3018,7 +3018,14 @@
        "b": "Best possible score 4. Number of folds that reach it: 1. The best fold in rows is . 5 6 . / 3 4 7 8 / 2 1 10 9.",
        "img": {
         "src": "media/cards/L5-computers-and-chemistry-g1-0-ch1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0688,
+         0.2306,
+         0.8708,
+         0.6806
+        ]
        }
       },
       {
@@ -3026,7 +3033,14 @@
        "b": "Best possible score 4. Number of folds that reach it: 3. One best fold in rows is . 7 8 / 5 6 9 / 4 3 10 / . 2 1.",
        "img": {
         "src": "media/cards/L5-computers-and-chemistry-g1-0-ch2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0688,
+         0.2306,
+         0.8708,
+         0.6806
+        ]
        }
       },
       {
@@ -3034,7 +3048,14 @@
        "b": "Best possible score 3. Number of folds that reach it: 9. One best fold in rows is 7 8 9 . . / 6 5 10 . . / . 4 3 2 1.",
        "img": {
         "src": "media/cards/L5-computers-and-chemistry-g1-0-ch3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0688,
+         0.2306,
+         0.8708,
+         0.6806
+        ]
        }
       },
       {
@@ -3042,7 +3063,14 @@
        "b": "Best possible score 4. Number of folds that reach it: 3. One best fold in rows is 6 7 8 . / 5 4 9 10 / . 3 2 1.",
        "img": {
         "src": "media/cards/L5-computers-and-chemistry-g1-0-ch4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0688,
+         0.2306,
+         0.8708,
+         0.6806
+        ]
        }
       },
       {
@@ -3050,7 +3078,14 @@
        "b": "Best possible score 2. Number of folds that reach it: 25. One best fold in rows is 6 7 10 . / 5 8 9 . / 4 3 2 1.",
        "img": {
         "src": "media/cards/L5-computers-and-chemistry-g1-0-ch5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0688,
+         0.2306,
+         0.8708,
+         0.6806
+        ]
        }
       },
       {
@@ -3058,7 +3093,14 @@
        "b": "Best possible score 4. Number of folds that reach it: 1. The best fold in rows is . 6 7 . / 4 5 8 9 / 3 2 1 10.",
        "img": {
         "src": "media/cards/L5-computers-and-chemistry-g1-0-ch6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0688,
+         0.2306,
+         0.8708,
+         0.6806
+        ]
        }
       }
      ]

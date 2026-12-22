@@ -808,7 +808,14 @@
        "b": "KEEP. It must stay a magnet for years, so it is made of a hard magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.795,
+        "crop": [
+         0.2575,
+         0.0933,
+         0.485,
+         0.8133
+        ]
        }
       },
       {
@@ -816,7 +823,14 @@
        "b": "DROP. The core must stop being a magnet when the electricity stops, so it is made of a soft magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.618,
+        "crop": [
+         0.145,
+         0.3067,
+         0.71,
+         0.585
+        ]
        }
       },
       {
@@ -824,7 +838,14 @@
        "b": "KEEP. The needle must stay a magnet to turn to north, so it is hard steel.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.22,
+         0.1267,
+         0.56,
+         0.7467
+        ]
        }
       },
       {
@@ -836,7 +857,14 @@
        "b": "KEEP. It is a permanent magnet made of ferrite, a hard magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.395,
+        "crop": [
+         0.0562,
+         0.075,
+         0.8875,
+         0.8483
+        ]
        }
       },
       {
@@ -844,7 +872,14 @@
        "b": "DROP. The electric current in a transformer keeps changing direction many times a second. The core must gain and lose its magnetism just as fast, so it is made of thin sheets of soft iron.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.537,
+        "crop": [
+         0.0,
+         0.0716,
+         0.9885,
+         0.8568
+        ]
        }
       },
       {
@@ -852,7 +887,14 @@
        "b": "KEEP. The tiny regions must stay turned for years, so the coating is a hard magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.256,
+        "crop": [
+         0.1325,
+         0.11,
+         0.735,
+         0.78
+        ]
        }
       },
       {
@@ -860,7 +902,14 @@
        "b": "KEEP. The stripe holds information as long as the card lasts, so it is a hard magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.406,
+        "crop": [
+         0.1538,
+         0.1717,
+         0.6925,
+         0.6567
+        ]
        }
       },
       {
@@ -868,7 +917,14 @@
        "b": "DROP. A plain nail is a soft magnetic material and loses most of its magnetism when the magnet goes.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.831,
+        "crop": [
+         0.1238,
+         0.2583,
+         0.7438,
+         0.5417
+        ]
        }
       },
       {
@@ -876,7 +932,14 @@
        "b": "KEEP. A needle is made of hard steel and keeps its magnetism for days or weeks.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.249,
+        "crop": [
+         0.1288,
+         0.27,
+         0.8125,
+         0.4817
+        ]
        }
       },
       {
@@ -884,7 +947,8 @@
        "b": "KEEP. The magnet must go on pulling the door shut every day, so it is a hard magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -896,7 +960,14 @@
        "b": "KEEP. A small strong magnet works with a coil to make sound, so it is a hard magnetic material.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.948,
+        "crop": [
+         0.2262,
+         0.1933,
+         0.5475,
+         0.77
+        ]
        }
       },
       {
@@ -908,7 +979,14 @@
        "b": "KEEP. The tape is coated with a hard magnetic powder so the recorded sound lasts.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.543,
+        "crop": [
+         0.145,
+         0.2267,
+         0.71,
+         0.6133
+        ]
        }
       },
       {
@@ -920,7 +998,14 @@
        "b": "KEEP. It is a permanent magnet made of a hard material such as steel or alnico.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.783,
+        "crop": [
+         0.2975,
+         0.1967,
+         0.4025,
+         0.685
+        ]
        }
       },
       {
@@ -932,7 +1017,8 @@
        "b": "KEEP. The strip must stay magnetised for years to keep pulling the door shut.",
        "img": {
         "src": "media/cards/magnets-and-materials-L4-g2-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

@@ -1014,7 +1014,14 @@
        "b": "Set 1: Cell wall. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.369,
+        "crop": [
+         0.02,
+         0.0433,
+         0.835,
+         0.8133
+        ]
        }
       },
       {
@@ -1026,7 +1033,14 @@
        "b": "Set 1: Cell wall. This card gives the place.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.369,
+        "crop": [
+         0.02,
+         0.0433,
+         0.835,
+         0.8133
+        ]
        }
       },
       {
@@ -1034,7 +1048,14 @@
        "b": "Set 2: Vacuole. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.164,
+        "crop": [
+         0.145,
+         0.1433,
+         0.71,
+         0.8133
+        ]
        }
       },
       {
@@ -1050,7 +1071,14 @@
        "b": "Set 3: Chloroplast. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.225,
+        "crop": [
+         0.145,
+         0.1433,
+         0.7475,
+         0.8133
+        ]
        }
       },
       {
@@ -1058,7 +1086,14 @@
        "b": "Set 3: Chloroplast. This card gives the job.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.225,
+        "crop": [
+         0.145,
+         0.1433,
+         0.7475,
+         0.8133
+        ]
        }
       },
       {
@@ -1066,7 +1101,14 @@
        "b": "Set 3: Chloroplast. This card gives the place.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.225,
+        "crop": [
+         0.145,
+         0.1433,
+         0.7475,
+         0.8133
+        ]
        }
       },
       {
@@ -1074,7 +1116,14 @@
        "b": "Set 4: Nucleus. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.251,
+        "crop": [
+         0.145,
+         0.06,
+         0.7475,
+         0.7967
+        ]
        }
       },
       {
@@ -1082,7 +1131,14 @@
        "b": "Set 4: Nucleus. This card gives the job.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.251,
+        "crop": [
+         0.145,
+         0.06,
+         0.7475,
+         0.7967
+        ]
        }
       },
       {
@@ -1090,7 +1146,14 @@
        "b": "Set 4: Nucleus. This card gives the place.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.251,
+        "crop": [
+         0.145,
+         0.06,
+         0.7475,
+         0.7967
+        ]
        }
       },
       {
@@ -1098,7 +1161,14 @@
        "b": "Set 5: Guard cells. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.451,
+        "crop": [
+         0.0575,
+         0.0933,
+         0.885,
+         0.8133
+        ]
        }
       },
       {
@@ -1114,7 +1184,14 @@
        "b": "Set 6: Xylem. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.701,
+        "crop": [
+         0.26,
+         0.0433,
+         0.48,
+         0.9133
+        ]
        }
       },
       {
@@ -1130,7 +1207,14 @@
        "b": "Set 7: Phloem. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.655,
+        "crop": [
+         0.3575,
+         0.0433,
+         0.4325,
+         0.88
+        ]
        }
       },
       {
@@ -1146,7 +1230,14 @@
        "b": "Set 8: Cuticle. This card names the part.",
        "img": {
         "src": "media/cards/inside-plants-L4-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.394,
+        "crop": [
+         0.0575,
+         0.1267,
+         0.885,
+         0.8467
+        ]
        }
       },
       {

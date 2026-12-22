@@ -844,7 +844,8 @@
        "b": "Open. There is light to make food and plenty of water.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -852,7 +853,8 @@
        "b": "Close. There is no light to make food, so the leaf does not need air.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -860,7 +862,8 @@
        "b": "Close, to save water.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -868,7 +871,8 @@
        "b": "Open. There is light, and the soil is wet.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -876,7 +880,14 @@
        "b": "Close, to save water. The plant may still wilt.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.342,
+        "crop": [
+         0.0576,
+         0.0,
+         0.9424,
+         0.9361
+        ]
        }
       },
       {
@@ -884,7 +895,14 @@
        "b": "Open. There is some light, and damp air takes little water from the leaf.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.38,
+        "crop": [
+         0.0384,
+         0.0,
+         0.9616,
+         0.9284
+        ]
        }
       },
       {
@@ -892,7 +910,8 @@
        "b": "Open. A cactus opens at night, when it is cool and little water escapes.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -900,7 +919,8 @@
        "b": "Close, to save water in the heat.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -908,7 +928,14 @@
        "b": "Open. There is light, water in the soil and cool air.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.1344,
+         0.0665,
+         0.8656,
+         0.9335
+        ]
        }
       },
       {
@@ -916,7 +943,8 @@
        "b": "Close. Dry wind pulls water out of a leaf fast.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -924,7 +952,8 @@
        "b": "Close. The light is fading, so there is less food to make.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -932,7 +961,8 @@
        "b": "Open. There is light and water, and the air is damp.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -940,7 +970,8 @@
        "b": "Close. The plant cannot replace the water they lose.",
        "img": {
         "src": "media/cards/water-transport-L3-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

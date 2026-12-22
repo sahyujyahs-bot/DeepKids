@@ -542,7 +542,8 @@
        "b": "More than one. The Sun's radiation warmed the sand, and then conduction passes the heat into your feet.",
        "img": {
         "src": "media/cards/heat-moves-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

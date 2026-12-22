@@ -366,7 +366,8 @@
        "b": "Crystal",
        "img": {
         "src": "media/cards/crystals-g1-0-00.jpg",
-        "credit": "Nate Steiner, CC0, via Wikimedia Commons"
+        "credit": "Nate Steiner, CC0, via Wikimedia Commons",
+        "ar": 1.335
        }
       },
       {
@@ -374,7 +375,8 @@
        "b": "Crystal",
        "img": {
         "src": "media/cards/crystals-g1-0-01.jpg",
-        "credit": "Gustamons, CC0, via Wikimedia Commons"
+        "credit": "Gustamons, CC0, via Wikimedia Commons",
+        "ar": 0.938
        }
       },
       {
@@ -382,7 +384,8 @@
        "b": "Crystal",
        "img": {
         "src": "media/cards/crystals-g1-0-02.jpg",
-        "credit": "Fumikas Sagisavas, CC0, via Wikimedia Commons"
+        "credit": "Fumikas Sagisavas, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
@@ -390,7 +393,14 @@
        "b": "Crystal: made of many ice crystals",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.286,
+        "crop": [
+         0.2688,
+         0.2767,
+         0.5112,
+         0.53
+        ]
        }
       },
       {
@@ -398,7 +408,8 @@
        "b": "Crystal",
        "img": {
         "src": "media/cards/crystals-g1-0-04.jpg",
-        "credit": "Wilson Bentley, Public domain, via Wikimedia Commons"
+        "credit": "Wilson Bentley, Public domain, via Wikimedia Commons",
+        "ar": 1.324
        }
       },
       {
@@ -406,7 +417,14 @@
        "b": "Not a crystal",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.22,
+         0.1267,
+         0.56,
+         0.7467
+        ]
        }
       },
       {
@@ -414,7 +432,14 @@
        "b": "Not a crystal",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.642,
+        "crop": [
+         0.1325,
+         0.2017,
+         0.735,
+         0.5967
+        ]
        }
       },
       {
@@ -422,7 +447,8 @@
        "b": "Crystal",
        "img": {
         "src": "media/cards/crystals-g1-0-07.jpg",
-        "credit": "Alessandro e Damiano, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Alessandro e Damiano, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
@@ -430,7 +456,8 @@
        "b": "Crystal",
        "img": {
         "src": "media/cards/crystals-g1-0-08.jpg",
-        "credit": "Tõnu Pani, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Tõnu Pani, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.335
        }
       },
       {
@@ -438,7 +465,14 @@
        "b": "Crystal: a broken piece of a quartz crystal",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.915,
+        "crop": [
+         0.1075,
+         0.31,
+         0.785,
+         0.5467
+        ]
        }
       },
       {
@@ -446,7 +480,14 @@
        "b": "Crystal: made of many tiny metal crystals packed together",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.009,
+        "crop": [
+         0.1425,
+         0.3017,
+         0.54,
+         0.3583
+        ]
        }
       },
       {
@@ -454,7 +495,14 @@
        "b": "Not a crystal",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.592,
+        "crop": [
+         0.1338,
+         0.1933,
+         0.7325,
+         0.6133
+        ]
        }
       },
       {
@@ -462,7 +510,14 @@
        "b": "Not a crystal",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.986,
+        "crop": [
+         0.245,
+         0.155,
+         0.51,
+         0.69
+        ]
        }
       },
       {
@@ -470,7 +525,14 @@
        "b": "Crystal: tiny crystals have formed in it",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.881,
+        "crop": [
+         0.31,
+         0.28,
+         0.38,
+         0.575
+        ]
        }
       },
       {
@@ -478,7 +540,14 @@
        "b": "Crystal: made of tiny crystals",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.873,
+        "crop": [
+         0.2725,
+         0.2017,
+         0.455,
+         0.695
+        ]
        }
       },
       {
@@ -486,7 +555,14 @@
        "b": "Not a crystal",
        "img": {
         "src": "media/cards/crystals-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.128,
+        "crop": [
+         0.17,
+         0.11,
+         0.66,
+         0.78
+        ]
        }
       }
      ]

@@ -537,7 +537,8 @@
        "b": "STOP. Way out: the elbow keeps the germs off her hands.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -553,7 +554,8 @@
        "b": "SPREAD. First link: an ill person among many children.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -561,7 +563,8 @@
        "b": "STOP. Ride: the plate keeps flies off the food.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -569,7 +572,8 @@
        "b": "SPREAD. Way out and ride: germs go from his hand to the other hand.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -585,7 +589,8 @@
        "b": "STOP. Ride: boiling or filtering takes the germs out of the water.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -597,7 +602,8 @@
        "b": "SPREAD. Ride: the towel carries the germs from one skin to the other.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -605,7 +611,8 @@
        "b": "STOP. First link: she keeps her germs away from other people.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -625,7 +632,8 @@
        "b": "STOP. Ride: a clean handle has no germs to pass on.",
        "img": {
         "src": "media/cards/germs-L3-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

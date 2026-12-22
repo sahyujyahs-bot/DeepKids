@@ -441,7 +441,8 @@
        "b": "Fine weather",
        "img": {
         "src": "media/cards/forecasting-g1-0-00.jpg",
-        "credit": "Nana Hemaa N.A, CC0, via Wikimedia Commons"
+        "credit": "Nana Hemaa N.A, CC0, via Wikimedia Commons",
+        "ar": 2.217
        }
       },
       {
@@ -449,7 +450,8 @@
        "b": "Thunderstorm soon",
        "img": {
         "src": "media/cards/forecasting-g1-0-01.jpg",
-        "credit": "Juan Emilio Prades Bel, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Juan Emilio Prades Bel, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
@@ -457,7 +459,8 @@
        "b": "Thunderstorm soon",
        "img": {
         "src": "media/cards/forecasting-g1-0-02.jpg",
-        "credit": "NASA/ISS 16, Public domain, via Wikimedia Commons"
+        "credit": "NASA/ISS 16, Public domain, via Wikimedia Commons",
+        "ar": 1.51
        }
       },
       {
@@ -465,7 +468,8 @@
        "b": "Rain in a day or two",
        "img": {
         "src": "media/cards/forecasting-g1-0-03.jpg",
-        "credit": "John Robert McPherson, CC0, via Wikimedia Commons"
+        "credit": "John Robert McPherson, CC0, via Wikimedia Commons",
+        "ar": 1.505
        }
       },
       {
@@ -473,7 +477,8 @@
        "b": "Rain in a day or two (not certain)",
        "img": {
         "src": "media/cards/forecasting-g1-0-04.jpg",
-        "credit": "David Wipf, CC BY 2.0, via Wikimedia Commons"
+        "credit": "David Wipf, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.398
        }
       },
       {
@@ -481,7 +486,8 @@
        "b": "Steady rain",
        "img": {
         "src": "media/cards/forecasting-g1-0-05.jpg",
-        "credit": "Rollcloud, CC BY 3.0, via Wikimedia Commons"
+        "credit": "Rollcloud, CC BY 3.0, via Wikimedia Commons",
+        "ar": 0.875
        }
       },
       {
@@ -497,7 +503,8 @@
        "b": "Rain in a day or two (not certain)",
        "img": {
         "src": "media/cards/forecasting-L3-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -509,7 +516,14 @@
        "b": "Thunderstorm soon",
        "img": {
         "src": "media/cards/forecasting-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2575,
+         0.1767,
+         0.4975,
+         0.7467
+        ]
        }
       },
       {
@@ -517,7 +531,8 @@
        "b": "Rain in a day or two",
        "img": {
         "src": "media/cards/forecasting-g1-0-11.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.5
        }
       },
       {
@@ -533,7 +548,14 @@
        "b": "Rain in a day or two (not certain). Peacocks call every monsoon, so this sign tells you the season more than tomorrow's weather.",
        "img": {
         "src": "media/cards/forecasting-g1-0-14.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.869,
+        "crop": [
+         0.0208,
+         0.0986,
+         0.9792,
+         0.9014
+        ]
        }
       },
       {

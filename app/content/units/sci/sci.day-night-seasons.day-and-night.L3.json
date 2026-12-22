@@ -845,7 +845,8 @@
        "f": "DAY: a sunbird sipping from a flower",
        "img": {
         "src": "media/cards/day-and-night-g2-0-01.jpg",
-        "credit": "Shiva Shenoy, CC BY, via iNaturalist"
+        "credit": "Shiva Shenoy, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       "DAY: children playing cricket",
@@ -853,7 +854,8 @@
        "f": "DAY: a lotus flower opening in the morning",
        "img": {
         "src": "media/cards/day-and-night-g2-0-03.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.814
        }
       },
       "DAY: a vendor selling vegetables",
@@ -861,14 +863,16 @@
        "f": "DAY: a butterfly visiting flowers",
        "img": {
         "src": "media/cards/day-and-night-g2-0-05.jpg",
-        "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+        "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "DAY: a squirrel running along a wall",
        "img": {
         "src": "media/cards/day-and-night-g2-0-06.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       "DAY: drying clothes on a line",
@@ -876,14 +880,16 @@
        "f": "NIGHT: an owl hunting",
        "img": {
         "src": "media/cards/day-and-night-g2-0-08.jpg",
-        "credit": "Kishore, CC BY, via iNaturalist"
+        "credit": "Kishore, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "NIGHT: a bat catching moths",
        "img": {
         "src": "media/cards/day-and-night-g2-0-09.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       "NIGHT: a baker making bread for morning",
@@ -892,7 +898,8 @@
        "f": "NIGHT: a gecko catching insects by a lamp",
        "img": {
         "src": "media/cards/day-and-night-g2-0-12.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "NIGHT: a firefly flashing",

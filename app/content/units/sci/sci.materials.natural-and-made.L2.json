@@ -1008,7 +1008,8 @@
        "f": "A glass bottle",
        "img": {
         "src": "media/cards/natural-and-made-g1-0-00.jpg",
-        "credit": "Cindy Shebley, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Cindy Shebley, CC BY 2.0, via Wikimedia Commons",
+        "ar": 0.667
        }
       },
       "A notebook",
@@ -1031,7 +1032,8 @@
        "f": "A tree",
        "img": {
         "src": "media/cards/natural-and-made-g1-1-01.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Oil from under the ground",
@@ -1039,7 +1041,8 @@
        "f": "A cotton plant",
        "img": {
         "src": "media/cards/natural-and-made-g1-1-03.jpg",
-        "credit": "Daniel Cahen, CC BY, via iNaturalist"
+        "credit": "Daniel Cahen, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Rock with iron in it",
@@ -1049,14 +1052,16 @@
        "f": "A sheep's wool",
        "img": {
         "src": "media/cards/natural-and-made-g1-1-07.jpg",
-        "credit": "Barney M, CC BY, via iNaturalist"
+        "credit": "Barney M, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "A coconut's husk",
        "img": {
         "src": "media/cards/natural-and-made-g1-1-08.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Jute plant stems"
@@ -1141,7 +1146,14 @@
        "b": "Natural: stand up",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.877,
+        "crop": [
+         0.2,
+         0.0,
+         0.6175,
+         0.9383
+        ]
        }
       },
       {
@@ -1149,7 +1161,14 @@
        "b": "Made: sit down",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.155,
+        "crop": [
+         0.1325,
+         0.0767,
+         0.735,
+         0.8483
+        ]
        }
       },
       {
@@ -1157,7 +1176,14 @@
        "b": "Natural: stand up",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.777,
+        "crop": [
+         0.1112,
+         0.2567,
+         0.7775,
+         0.5833
+        ]
        }
       },
       {
@@ -1165,7 +1191,14 @@
        "b": "Made: sit down",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.854,
+        "crop": [
+         0.12,
+         0.2933,
+         0.76,
+         0.5467
+        ]
        }
       },
       {
@@ -1173,7 +1206,8 @@
        "b": "Natural: stand up",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1181,7 +1215,14 @@
        "b": "Made: sit down",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.08,
+        "crop": [
+         0.1375,
+         0.0933,
+         0.725,
+         0.895
+        ]
        }
       },
       {
@@ -1189,7 +1230,14 @@
        "b": "Natural: stand up",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.657,
+        "crop": [
+         0.1375,
+         0.2883,
+         0.725,
+         0.5833
+        ]
        }
       },
       {
@@ -1197,7 +1245,14 @@
        "b": "Made: sit down",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.023,
+        "crop": [
+         0.0588,
+         0.3267,
+         0.8825,
+         0.5817
+        ]
        }
       },
       {
@@ -1205,7 +1260,8 @@
        "b": "Natural: stand up",
        "img": {
         "src": "media/cards/natural-and-made-g2-0-08.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -1213,7 +1269,14 @@
        "b": "Made: sit down",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.915,
+        "crop": [
+         0.1075,
+         0.2933,
+         0.785,
+         0.5467
+        ]
        }
       },
       {
@@ -1221,7 +1284,8 @@
        "b": "Natural: stand up",
        "img": {
         "src": "media/cards/natural-and-made-g2-0-10.jpg",
-        "credit": "Dan Fitzgerald (Fitz), CC0, via iNaturalist"
+        "credit": "Dan Fitzgerald (Fitz), CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1229,7 +1293,14 @@
        "b": "Made: sit down",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.963,
+        "crop": [
+         0.2075,
+         0.1283,
+         0.585,
+         0.81
+        ]
        }
       },
       {
@@ -1237,7 +1308,14 @@
        "b": "Tricky: stop and talk",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.191,
+        "crop": [
+         0.1125,
+         0.45,
+         0.775,
+         0.4717
+        ]
        }
       },
       {
@@ -1245,7 +1323,14 @@
        "b": "Tricky: stop and talk",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.107,
+        "crop": [
+         0.145,
+         0.1083,
+         0.71,
+         0.855
+        ]
        }
       },
       {
@@ -1253,7 +1338,14 @@
        "b": "Tricky: stop and talk",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.619,
+        "crop": [
+         0.2938,
+         0.035,
+         0.4125,
+         0.8883
+        ]
        }
       },
       {
@@ -1261,7 +1353,14 @@
        "b": "Tricky: stop and talk",
        "img": {
         "src": "media/cards/natural-and-made-L2-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.86,
+        "crop": [
+         0.2112,
+         0.0933,
+         0.5775,
+         0.895
+        ]
        }
       }
      ]

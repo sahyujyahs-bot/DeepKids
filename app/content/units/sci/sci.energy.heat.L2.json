@@ -878,7 +878,14 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.119,
+        "crop": [
+         0.0,
+         0.0,
+         0.7188,
+         0.8567
+        ]
        }
       },
       {
@@ -886,7 +893,14 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.312,
+        "crop": [
+         0.1075,
+         0.0933,
+         0.8925,
+         0.9067
+        ]
        }
       },
       {
@@ -894,7 +908,14 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.318,
+        "crop": [
+         0.12,
+         0.19,
+         0.7725,
+         0.7817
+        ]
        }
       },
       {
@@ -902,7 +923,14 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.33,
+        "crop": [
+         0.145,
+         0.2633,
+         0.735,
+         0.7367
+        ]
        }
       },
       {
@@ -910,7 +938,14 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.993,
+        "crop": [
+         0.1612,
+         0.05,
+         0.7075,
+         0.95
+        ]
        }
       },
       {
@@ -918,7 +953,8 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -926,7 +962,8 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -934,7 +971,14 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.346,
+        "crop": [
+         0.0925,
+         0.19,
+         0.7975,
+         0.79
+        ]
        }
       },
       {
@@ -942,7 +986,14 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.253,
+        "crop": [
+         0.07,
+         0.0767,
+         0.86,
+         0.915
+        ]
        }
       },
       {
@@ -950,7 +1001,14 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.12,
+        "crop": [
+         0.0575,
+         0.3333,
+         0.885,
+         0.5567
+        ]
        }
       },
       {
@@ -958,7 +1016,14 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.004,
+        "crop": [
+         0.17,
+         0.0933,
+         0.66,
+         0.8767
+        ]
        }
       },
       {
@@ -966,7 +1031,8 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -974,7 +1040,14 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.364,
+        "crop": [
+         0.0575,
+         0.115,
+         0.885,
+         0.865
+        ]
        }
       },
       {
@@ -982,7 +1055,8 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -990,7 +1064,14 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-L2-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.042,
+        "crop": [
+         0.1612,
+         0.1333,
+         0.6775,
+         0.8667
+        ]
        }
       },
       {
@@ -998,7 +1079,8 @@
        "b": "Keeps warmth in",
        "img": {
         "src": "media/cards/heat-g1-0-15.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -1006,7 +1088,14 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-L2-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.978,
+        "crop": [
+         0.1612,
+         0.0767,
+         0.6775,
+         0.9233
+        ]
        }
       },
       {
@@ -1014,7 +1103,8 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-g1-0-17.jpg",
-        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -1022,7 +1112,8 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-L2-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1030,7 +1121,8 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-L2-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1038,7 +1130,8 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-L2-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1046,7 +1139,14 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-L2-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.785,
+        "crop": [
+         0.235,
+         0.0933,
+         0.53,
+         0.9
+        ]
        }
       },
       {
@@ -1054,7 +1154,8 @@
        "b": "Makes warmth",
        "img": {
         "src": "media/cards/heat-L2-g1-0-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1062,7 +1163,8 @@
        "b": "Cools you down",
        "img": {
         "src": "media/cards/heat-g1-0-23.jpg",
-        "credit": "Meghaa, CC BY, via iNaturalist"
+        "credit": "Meghaa, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       }
      ]

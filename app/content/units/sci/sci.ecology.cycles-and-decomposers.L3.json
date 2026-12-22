@@ -506,7 +506,8 @@
        "f": "A millipede chews your leaf into small pieces. Move forward 2 squares.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-1-01.jpg",
-        "credit": "Firos AK, CC BY, via iNaturalist"
+        "credit": "Firos AK, CC BY, via iNaturalist",
+        "ar": 1.335
        }
       },
       "Fungus threads spread through your leaf. Move forward 3 squares.",
@@ -515,7 +516,8 @@
        "f": "An earthworm pulls your leaf into her burrow. Move forward 4 squares.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-1-04.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.393
        }
       },
       "A warm, damp night. Decomposers feed well. Move forward 2 squares.",
@@ -523,14 +525,16 @@
        "f": "A termite takes a bite of your leaf. Move forward 1 square.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-1-06.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Mushrooms pop up after rain. Move forward 2 squares.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-1-07.jpg",
-        "credit": "Surya, CC0, via iNaturalist"
+        "credit": "Surya, CC0, via iNaturalist",
+        "ar": 1.0
        }
       },
       "DRY SPELL. The decomposers wait for water. Miss your next turn.",
@@ -560,28 +564,32 @@
        "f": "a red badam leaf",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-2-00.jpg",
-        "credit": "Ashwin A, CC BY, via iNaturalist"
+        "credit": "Ashwin A, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "a neem leaf",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-2-01.jpg",
-        "credit": "sowjan, CC0, via iNaturalist"
+        "credit": "sowjan, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "a mango leaf",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-2-02.jpg",
-        "credit": "Prasanta Hembram, CC0, via iNaturalist"
+        "credit": "Prasanta Hembram, CC0, via iNaturalist",
+        "ar": 0.462
        }
       },
       {
        "f": "a banana leaf",
        "img": {
         "src": "media/cards/cycles-and-decomposers-g1-2-03.jpg",
-        "credit": "Cheongweei Gan, CC BY, via iNaturalist"
+        "credit": "Cheongweei Gan, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       }
      ]
@@ -678,7 +686,14 @@
        "b": "KEEP. It has almost no water.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.776,
+        "crop": [
+         0.1325,
+         0.3717,
+         0.735,
+         0.5517
+        ]
        }
       },
       {
@@ -686,7 +701,14 @@
        "b": "ROT. It is wet and soft, with food, water and warmth.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.414,
+        "crop": [
+         0.0812,
+         0.1167,
+         0.8375,
+         0.79
+        ]
        }
       },
       {
@@ -694,7 +716,14 @@
        "b": "KEEP. The salt holds the water, so decomposers cannot use it.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.934,
+        "crop": [
+         0.2438,
+         0.1267,
+         0.5125,
+         0.7317
+        ]
        }
       },
       {
@@ -706,7 +735,14 @@
        "b": "KEEP. They are dry, so they have almost no water.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.163,
+        "crop": [
+         0.2188,
+         0.1467,
+         0.5988,
+         0.6867
+        ]
        }
       },
       {
@@ -714,7 +750,14 @@
        "b": "ROT. It is wet, sweet and soft, and the box keeps it warm and damp.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.875,
+        "crop": [
+         0.1062,
+         0.3133,
+         0.7875,
+         0.56
+        ]
        }
       },
       {
@@ -722,7 +765,14 @@
        "b": "KEEP. It is dry, so decomposers have no water.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.1825,
+         0.2417,
+         0.635,
+         0.6483
+        ]
        }
       },
       {
@@ -738,7 +788,8 @@
        "b": "ROT. It has food and water, and the sun makes it warm.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

@@ -1580,7 +1580,14 @@
        "b": "Step 1. A signal is detected, and the check for contamination from the Earth has not been made.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.373,
+        "crop": [
+         0.1167,
+         0.1833,
+         0.7521,
+         0.7306
+        ]
        }
       },
       {
@@ -1588,7 +1595,14 @@
        "b": "Step 1. Contamination is not yet ruled out.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.909,
+        "crop": [
+         0.1271,
+         0.0889,
+         0.7833,
+         0.5472
+        ]
        }
       },
       {
@@ -1596,7 +1610,14 @@
        "b": "Step 2. Contamination is ruled out. The next step, whether life could make it there, is not shown.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.619,
+        "crop": [
+         0.1062,
+         0.3167,
+         0.8458,
+         0.4306
+        ]
        }
       },
       {
@@ -1604,7 +1625,14 @@
        "b": "Step 3. Life could make it there, but a non-living source is not ruled out, so step 4 fails.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.989,
+        "crop": [
+         0.1271,
+         0.1278,
+         0.7292,
+         0.4889
+        ]
        }
       },
       {
@@ -1612,7 +1640,14 @@
        "b": "Step 4. Every non-living source is ruled out, and step 5 needs a second, separate kind of signal.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.485,
+        "crop": [
+         0.0854,
+         0.2056,
+         0.8354,
+         0.75
+        ]
        }
       },
       {
@@ -1620,7 +1655,14 @@
        "b": "Step 5. A second, separate signal is found, and step 6 needs other teams to fail to explain it away.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508,
+        "crop": [
+         0.1375,
+         0.2028,
+         0.7979,
+         0.7056
+        ]
        }
       },
       {
@@ -1628,7 +1670,14 @@
        "b": "Step 6. Other teams fail to explain it away. Step 7 needs follow-up that confirms the predicted behaviour of living things.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.466,
+        "crop": [
+         0.0438,
+         0.1417,
+         0.9042,
+         0.8222
+        ]
        }
       },
       {
@@ -1636,7 +1685,14 @@
        "b": "Step 7. Follow-up confirms the predicted behaviour of living things. The whole ladder is climbed.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.536,
+        "crop": [
+         0.0812,
+         0.125,
+         0.8958,
+         0.7778
+        ]
        }
       },
       {
@@ -1644,7 +1700,14 @@
        "b": "Step 0. No signal has been found. And since oxygen builds up late, no oxygen does not show the planet is lifeless.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2875,
+         0.2167,
+         0.425,
+         0.5667
+        ]
        }
       },
       {
@@ -1652,7 +1715,14 @@
        "b": "Step 0. The first step is not cleared, because other teams do not agree the gas is detected.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.152,
+        "crop": [
+         0.1458,
+         0.0722,
+         0.775,
+         0.8972
+        ]
        }
       },
       {
@@ -1660,7 +1730,14 @@
        "b": "Step 0. A blip that nobody can find again cannot be checked, so it is not shown to be a sign that life makes. Not even step 1 is cleared.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0417,
+         0.0972,
+         0.9167,
+         0.7056
+        ]
        }
       },
       {
@@ -1668,7 +1745,14 @@
        "b": "Step 2. Contamination is ruled out, but it is not shown that life could make the signal there, so step 3 fails.",
        "img": {
         "src": "media/cards/L5-life-beyond-earth-g1-0-l11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.132,
+        "crop": [
+         0.3062,
+         0.2472,
+         0.5729,
+         0.675
+        ]
        }
       }
      ]

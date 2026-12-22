@@ -1949,7 +1949,14 @@
        "b": "High blood pressure. More sodium keeps more water in the blood, so the pressure in the arteries tends to rise.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.073,
+        "crop": [
+         0.0,
+         0.3567,
+         1.0,
+         0.6433
+        ]
        }
       },
       {
@@ -1957,7 +1964,14 @@
        "b": "Anaemia from low iron. Tea holds a substance, tannin, that grips iron so that less is taken in.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.758,
+        "crop": [
+         0.0,
+         0.2417,
+         1.0,
+         0.7583
+        ]
        }
       },
       {
@@ -1965,7 +1979,8 @@
        "b": "Anaemia from low iron. Hookworms drink blood, so the body loses iron.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1973,7 +1988,14 @@
        "b": "Type 2 diabetes. Short breaks make the rise in blood sugar after a sweet drink smaller. This is a helper.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.485,
+        "crop": [
+         0.0422,
+         0.0,
+         0.9578,
+         0.8593
+        ]
        }
       },
       {
@@ -1985,7 +2007,14 @@
        "b": "Anaemia from low iron. The food picks up some iron from the pan. This is a helper.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.524,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.875
+        ]
        }
       },
       {
@@ -1993,7 +2022,14 @@
        "b": "High blood pressure. A diet rich in these has lowered blood pressure within weeks. This is a helper.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.1575,
+         0.0433,
+         0.685,
+         0.9133
+        ]
        }
       },
       {
@@ -2005,7 +2041,8 @@
        "b": "Type 2 diabetes. Short sleep raises hunger hormones and blood sugar the next day.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2013,7 +2050,8 @@
        "b": "Type 2 diabetes, through sleep. Evening screens delay sleep, and a tired body feels hungrier and carries more sugar in the blood.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2021,7 +2059,14 @@
        "b": "Anaemia from low iron. Girls and women need the most iron, and may get the least food.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.249,
+        "crop": [
+         0.1056,
+         0.0,
+         0.8944,
+         0.954
+        ]
        }
       },
       {
@@ -2029,7 +2074,14 @@
        "b": "Anaemia from low iron. Soaking and sprouting break down phytate, which grips iron. This is a helper.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.353,
+        "crop": [
+         0.0,
+         0.4333,
+         1.0,
+         0.5667
+        ]
        }
       },
       {
@@ -2041,7 +2093,8 @@
        "b": "Type 2 diabetes. Fat held deep in the belly, around the organs, is the kind most tied to diabetes, and it can hide in a slim body.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2049,7 +2102,8 @@
        "b": "High blood pressure. A study in Delhi and Chennai linked dirtier air with higher blood pressure.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2065,7 +2119,8 @@
        "b": "High blood pressure. Taste adjusts within a month or two, and the old food starts to taste too salty. This is a helper.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2077,7 +2132,8 @@
        "b": "More than one. A neighbourhood that makes walking and good food easy helps sugar, pressure and iron.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2085,7 +2141,14 @@
        "b": "Debated. Scientists still disagree about how big a part polished rice plays, so put it in the tricky pile.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.822,
+        "crop": [
+         0.0,
+         0.2683,
+         1.0,
+         0.7317
+        ]
        }
       },
       {
@@ -2097,7 +2160,14 @@
        "b": "Type 2 diabetes. Muscles are the largest store of glucose after a meal, and working muscles take sugar out of the blood.",
        "img": {
         "src": "media/cards/diseases-of-modern-living-L5-g1-0-23.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.296,
+        "crop": [
+         0.0,
+         0.0,
+         0.9232,
+         0.9488
+        ]
        }
       }
      ]

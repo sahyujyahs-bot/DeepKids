@@ -618,7 +618,8 @@
        "b": "COMPOST. Microbes in the soil turn it into soil.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -626,7 +627,14 @@
        "b": "REUSE. It can store rava, dal or pencils.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.742,
+        "crop": [
+         0.32,
+         0.1933,
+         0.36,
+         0.6467
+        ]
        }
       },
       {
@@ -634,7 +642,14 @@
        "b": "KABADIWALA. It is sold and made into new paper.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.326,
+        "crop": [
+         0.195,
+         0.1933,
+         0.61,
+         0.6133
+        ]
        }
       },
       {
@@ -642,7 +657,14 @@
        "b": "REDUCE. Say 'No straw, please', so it is never used.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.756,
+        "crop": [
+         0.295,
+         0.13,
+         0.4025,
+         0.71
+        ]
        }
       },
       {
@@ -650,7 +672,14 @@
        "b": "REPAIR. Five minutes with a needle and thread, and the shirt works again.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.354,
+        "crop": [
+         0.17,
+         0.19,
+         0.66,
+         0.65
+        ]
        }
       },
       {
@@ -658,7 +687,14 @@
        "b": "KABADIWALA. Clean, dry plastic can be sold and recycled.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.057,
+        "crop": [
+         0.245,
+         0.1933,
+         0.51,
+         0.6433
+        ]
        }
       },
       {
@@ -666,7 +702,14 @@
        "b": "DUMP. Its layers of plastic and metal are stuck together, so almost nobody recycles it. The real answer comes earlier: REDUCE, by not buying it.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.02,
+        "crop": [
+         0.245,
+         0.1767,
+         0.51,
+         0.6667
+        ]
        }
       },
       {
@@ -674,7 +717,8 @@
        "b": "REPAIR. A dent can be hammered out. Steel lasts a lifetime.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -682,7 +726,14 @@
        "b": "REUSE. It can keep toys or school things.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.584,
+        "crop": [
+         0.195,
+         0.3267,
+         0.61,
+         0.5133
+        ]
        }
       },
       {
@@ -690,7 +741,14 @@
        "b": "COMPOST. Microbes feed on them and make soil.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.327,
+        "crop": [
+         0.2013,
+         0.31,
+         0.5988,
+         0.6017
+        ]
        }
       },
       {
@@ -698,7 +756,14 @@
        "b": "HAZARD. It holds harmful chemicals. It must go to a special collection point, never in the dustbin.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.519,
+        "crop": [
+         0.3562,
+         0.1183,
+         0.2875,
+         0.7383
+        ]
        }
       },
       {
@@ -706,7 +771,14 @@
        "b": "REUSE. Press the pieces into a mosaic, as Nek Chand did. If you cannot, wrap them in paper so nobody is cut.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.037,
+        "crop": [
+         0.29,
+         0.2067,
+         0.5225,
+         0.6717
+        ]
        }
       },
       {
@@ -714,7 +786,14 @@
        "b": "REUSE. Give it to a younger child, or use it as a duster.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.355,
+        "crop": [
+         0.1688,
+         0.19,
+         0.6625,
+         0.6517
+        ]
        }
       },
       {
@@ -722,7 +801,14 @@
        "b": "KABADIWALA. Hard plastic is sold on to be recycled.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.511,
+        "crop": [
+         0.3575,
+         0.1267,
+         0.2862,
+         0.7467
+        ]
        }
       },
       {
@@ -730,7 +816,14 @@
        "b": "KABADIWALA. Metal can be melted and made into new cans again and again.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.608,
+        "crop": [
+         0.345,
+         0.1617,
+         0.31,
+         0.68
+        ]
        }
       },
       {
@@ -738,7 +831,14 @@
        "b": "REPAIR. A puncture shop finds the hole with bubbles in water and patches it.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.955,
+        "crop": [
+         0.2188,
+         0.09,
+         0.5625,
+         0.785
+        ]
        }
       },
       {
@@ -750,7 +850,14 @@
        "b": "COMPOST. They rot into soil.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.282,
+        "crop": [
+         0.1925,
+         0.1833,
+         0.6362,
+         0.6617
+        ]
        }
       },
       {
@@ -758,7 +865,8 @@
        "b": "REPAIR. A cobbler can stitch it.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -766,7 +874,14 @@
        "b": "COMPOST. Flowers rot into soil.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.009,
+        "crop": [
+         0.225,
+         0.1367,
+         0.55,
+         0.7267
+        ]
        }
       },
       {
@@ -774,7 +889,14 @@
        "b": "HAZARD. An old tube light holds a little mercury, a harmful metal. It needs a special collection point.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.393,
+        "crop": [
+         0.095,
+         0.41,
+         0.81,
+         0.3183
+        ]
        }
       },
       {
@@ -782,7 +904,14 @@
        "b": "KABADIWALA for the clean lid, COMPOST for the cheesy part. Either answer scores 2.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.506,
+        "crop": [
+         0.0,
+         0.1151,
+         1.0,
+         0.8849
+        ]
        }
       },
       {
@@ -790,7 +919,14 @@
        "b": "REPAIR. Make or glue on a new wheel, for example from a bottle cap.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.967,
+        "crop": [
+         0.17,
+         0.3333,
+         0.6738,
+         0.4567
+        ]
        }
       },
       {
@@ -798,7 +934,14 @@
        "b": "REDUCE. Shiny paper cannot be recycled. Wrap gifts in cloth or newspaper instead.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.224,
+        "crop": [
+         0.22,
+         0.2467,
+         0.56,
+         0.61
+        ]
        }
       },
       {
@@ -806,7 +949,14 @@
        "b": "REDUCE. Carry a cloth bag, so you never need it.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-24.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.808,
+        "crop": [
+         0.2638,
+         0.0767,
+         0.4725,
+         0.78
+        ]
        }
       },
       {
@@ -814,7 +964,14 @@
        "b": "COMPOST. They rot into soil.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L3-g1-0-25.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.224,
+        "crop": [
+         0.205,
+         0.2683,
+         0.5675,
+         0.6183
+        ]
        }
       },
       {

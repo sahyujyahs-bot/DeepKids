@@ -276,14 +276,16 @@
        "f": "A tree",
        "img": {
         "src": "media/cards/local-environments-g1-0-01.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "A pond",
        "img": {
         "src": "media/cards/local-environments-g1-0-02.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Grass in the park",
@@ -291,7 +293,8 @@
        "f": "A flower",
        "img": {
         "src": "media/cards/local-environments-g1-0-04.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       "A crack in a wall",
@@ -299,14 +302,16 @@
        "f": "Earthworm",
        "img": {
         "src": "media/cards/local-environments-g1-0-06.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.393
        }
       },
       {
        "f": "Squirrel",
        "img": {
         "src": "media/cards/local-environments-g1-0-07.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       "Tadpole",
@@ -314,14 +319,16 @@
        "f": "Grasshopper",
        "img": {
         "src": "media/cards/local-environments-g1-0-09.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.163
        }
       },
       {
        "f": "Honeybee",
        "img": {
         "src": "media/cards/local-environments-g1-0-10.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.98
        }
       },
       "Peepal seedling"
@@ -415,7 +422,8 @@
        "b": "Dry and bright: crawl fast!",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -423,7 +431,14 @@
        "b": "Damp and dark: slow down and rest.",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.498,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.89
+        ]
        }
       },
       {
@@ -431,7 +446,8 @@
        "b": "Dry and bright: crawl fast!",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -439,7 +455,14 @@
        "b": "Damp and dark: slow down and rest.",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.168,
+        "crop": [
+         0.0,
+         0.385,
+         1.0,
+         0.615
+        ]
        }
       },
       {
@@ -447,7 +470,14 @@
        "b": "Dry and bright: crawl fast!",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.294,
+        "crop": [
+         0.12,
+         0.09,
+         0.76,
+         0.7833
+        ]
        }
       },
       {
@@ -455,7 +485,14 @@
        "b": "Damp and dark: slow down and rest.",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.145,
+        "crop": [
+         0.0,
+         0.3783,
+         1.0,
+         0.6217
+        ]
        }
       },
       {
@@ -463,7 +500,8 @@
        "b": "Dry and bright: crawl fast!",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -471,7 +509,8 @@
        "b": "Roll up into a tight ball. Count to five, then uncurl.",
        "img": {
         "src": "media/cards/local-environments-L1-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

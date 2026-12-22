@@ -766,7 +766,14 @@
        "b": "KEEPS RIPENING. A banana picked green turns yellow and sweet in a few days.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.59,
+        "crop": [
+         0.22,
+         0.13,
+         0.6975,
+         0.585
+        ]
        }
       },
       {
@@ -774,7 +781,14 @@
        "b": "KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.101,
+        "crop": [
+         0.2325,
+         0.135,
+         0.5875,
+         0.7117
+        ]
        }
       },
       {
@@ -782,7 +796,14 @@
        "b": "KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.698,
+        "crop": [
+         0.2688,
+         0.065,
+         0.4625,
+         0.8833
+        ]
        }
       },
       {
@@ -790,7 +811,14 @@
        "b": "KEEPS RIPENING. A tomato picked pale ripens to red on a warm shelf.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.787,
+        "crop": [
+         0.2325,
+         0.0,
+         0.535,
+         0.9067
+        ]
        }
       },
       {
@@ -798,7 +826,14 @@
        "b": "KEEPS RIPENING. A hard green guava softens and gets sweeter after picking.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.922,
+        "crop": [
+         0.2325,
+         0.1167,
+         0.535,
+         0.7733
+        ]
        }
       },
       {
@@ -806,7 +841,14 @@
        "b": "KEEPS RIPENING. An apple gives off a lot of ethylene and ripens fruit around it.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.992,
+        "crop": [
+         0.205,
+         0.1133,
+         0.59,
+         0.7933
+        ]
        }
       },
       {
@@ -814,7 +856,14 @@
        "b": "KEEPS RIPENING. A hard sapota must be left to soften before it is sweet.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.009,
+        "crop": [
+         0.22,
+         0.1333,
+         0.56,
+         0.74
+        ]
        }
       },
       {
@@ -822,7 +871,14 @@
        "b": "KEEPS RIPENING. A jackfruit cut early softens and sweetens as it sits.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.248,
+        "crop": [
+         0.1662,
+         0.1767,
+         0.6675,
+         0.7133
+        ]
        }
       },
       {
@@ -830,7 +886,14 @@
        "b": "KEEPS RIPENING. An avocado stays hard on the tree and ripens only after it is picked.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.791,
+        "crop": [
+         0.2638,
+         0.1267,
+         0.4725,
+         0.7967
+        ]
        }
       },
       {
@@ -838,7 +901,14 @@
        "b": "KEEPS RIPENING. A pear picked hard ripens on the shelf.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.656,
+        "crop": [
+         0.2725,
+         0.0317,
+         0.455,
+         0.925
+        ]
        }
       },
       {
@@ -846,7 +916,14 @@
        "b": "DOES NOT. Grapes are picked ripe. A sour grape stays sour.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.672,
+        "crop": [
+         0.3,
+         0.09,
+         0.4,
+         0.7933
+        ]
        }
       },
       {
@@ -854,7 +931,14 @@
        "b": "DOES NOT. Oranges are picked ripe and do not get sweeter off the tree.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.949,
+        "crop": [
+         0.22,
+         0.12,
+         0.56,
+         0.7867
+        ]
        }
       },
       {
@@ -862,7 +946,14 @@
        "b": "DOES NOT. A mosambi is picked when it is ready and will not sweeten later.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.937,
+        "crop": [
+         0.22,
+         0.11,
+         0.56,
+         0.7967
+        ]
        }
       },
       {
@@ -870,7 +961,14 @@
        "b": "DOES NOT. A picked lemon can turn yellow, but it does not get less sour.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.844,
+        "crop": [
+         0.145,
+         0.2767,
+         0.71,
+         0.5133
+        ]
        }
       },
       {
@@ -878,7 +976,14 @@
        "b": "DOES NOT. A pineapple is picked ripe. Its sugar does not rise after picking.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.595,
+        "crop": [
+         0.3075,
+         0.11,
+         0.385,
+         0.8633
+        ]
        }
       },
       {
@@ -886,7 +991,14 @@
        "b": "DOES NOT. Strawberries are picked fully red and do not get sweeter later.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.027,
+        "crop": [
+         0.2138,
+         0.18,
+         0.5725,
+         0.7433
+        ]
        }
       },
       {
@@ -894,7 +1006,14 @@
        "b": "DOES NOT. A watermelon is picked ripe and does not ripen more on a shelf.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.268,
+        "crop": [
+         0.145,
+         0.16,
+         0.71,
+         0.7467
+        ]
        }
       },
       {
@@ -902,7 +1021,14 @@
        "b": "DOES NOT. A cucumber does not ripen on the shelf. It only ages.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.02,
+        "crop": [
+         0.1275,
+         0.2717,
+         0.745,
+         0.4917
+        ]
        }
       },
       {
@@ -910,7 +1036,14 @@
        "b": "DOES NOT. A pomegranate is picked ripe and does not ripen more later.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.895,
+        "crop": [
+         0.2325,
+         0.1267,
+         0.535,
+         0.7967
+        ]
        }
       },
       {
@@ -918,7 +1051,14 @@
        "b": "DOES NOT. Lychees are picked ripe and do not get sweeter after picking.",
        "img": {
         "src": "media/cards/plant-life-cycle-L4-g2-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.3,
+        "crop": [
+         0.2075,
+         0.2183,
+         0.6225,
+         0.6383
+        ]
        }
       }
      ]

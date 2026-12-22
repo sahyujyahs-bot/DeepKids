@@ -512,7 +512,14 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.923,
+        "crop": [
+         0.0,
+         0.3069,
+         1.0,
+         0.6931
+        ]
        }
       },
       {
@@ -520,7 +527,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -528,7 +536,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -536,7 +545,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -544,7 +554,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -552,7 +563,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -560,7 +572,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -568,7 +581,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -576,7 +590,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -584,7 +599,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -592,7 +608,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -600,7 +617,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -608,7 +626,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -616,7 +635,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -624,7 +644,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -632,7 +653,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -640,7 +662,8 @@
        "b": "Safe",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -648,7 +671,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -656,7 +680,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -664,7 +689,8 @@
        "b": "Thief",
        "img": {
         "src": "media/cards/animal-minds-L4-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

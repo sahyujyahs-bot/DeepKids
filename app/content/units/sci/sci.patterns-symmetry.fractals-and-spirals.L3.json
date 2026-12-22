@@ -406,7 +406,8 @@
        "f": "Whole: a fern frond",
        "img": {
         "src": "media/cards/fractals-and-spirals-g1-0-02.jpg",
-        "credit": "Timothy McNitt, CC BY, via iNaturalist"
+        "credit": "Timothy McNitt, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       "Part: one leaflet of a fern frond",

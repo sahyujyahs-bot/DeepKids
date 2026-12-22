@@ -711,7 +711,14 @@
        "b": "Pay 1 tax coin into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.054,
+        "crop": [
+         0.195,
+         0.1933,
+         0.61,
+         0.7717
+        ]
        }
       },
       {
@@ -719,7 +726,14 @@
        "b": "Pay 1 tax coin into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.1988,
+         0.06,
+         0.6025,
+         0.905
+        ]
        }
       },
       {
@@ -731,7 +745,14 @@
        "b": "Pay 3 tax coins into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.562,
+        "crop": [
+         0.3075,
+         0.0433,
+         0.385,
+         0.9133
+        ]
        }
       },
       {
@@ -739,7 +760,14 @@
        "b": "Pay nothing. Fresh vegetables carry no GST.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.414,
+        "crop": [
+         0.1075,
+         0.225,
+         0.785,
+         0.74
+        ]
        }
       },
       {
@@ -747,7 +775,14 @@
        "b": "Pay 1 tax coin into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.54,
+        "crop": [
+         0.1325,
+         0.305,
+         0.7625,
+         0.66
+        ]
        }
       },
       {
@@ -755,7 +790,14 @@
        "b": "Pay 2 tax coins into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0738,
+         0.295,
+         0.8525,
+         0.645
+        ]
        }
       },
       {
@@ -763,7 +805,14 @@
        "b": "Pay 1 tax coin into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.883,
+        "crop": [
+         0.1988,
+         0.055,
+         0.6025,
+         0.91
+        ]
        }
       },
       {
@@ -771,7 +820,14 @@
        "b": "Pay 3 tax coins into the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.249,
+        "crop": [
+         0.1075,
+         0.1267,
+         0.785,
+         0.8383
+        ]
        }
       },
       {
@@ -783,7 +839,8 @@
        "b": "Costs 6 coins from the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -791,7 +848,8 @@
        "b": "Costs 5 coins from the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -799,7 +857,8 @@
        "b": "Costs 4 coins from the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -807,7 +866,8 @@
        "b": "Costs 6 coins from the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -815,7 +875,8 @@
        "b": "Costs 5 coins from the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -823,7 +884,14 @@
        "b": "Costs 4 coins from the pot.",
        "img": {
         "src": "media/cards/government-and-rights-L3-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.253,
+        "crop": [
+         0.1688,
+         0.26,
+         0.6625,
+         0.705
+        ]
        }
       }
      ]

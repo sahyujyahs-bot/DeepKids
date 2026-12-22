@@ -376,14 +376,16 @@
        "f": "crow",
        "img": {
         "src": "media/cards/caring-g1-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "neem tree",
        "img": {
         "src": "media/cards/caring-g1-0-01.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "stone",
@@ -394,7 +396,8 @@
        "f": "ant",
        "img": {
         "src": "media/cards/caring-g1-0-06.jpg",
-        "credit": "Devin, CC BY, via iNaturalist"
+        "credit": "Devin, CC BY, via iNaturalist",
+        "ar": 1.42
        }
       },
       "sand",
@@ -403,7 +406,8 @@
        "f": "coconut",
        "img": {
         "src": "media/cards/caring-g1-0-09.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "river",
@@ -414,7 +418,8 @@
        "f": "potted tulsi",
        "img": {
         "src": "media/cards/caring-g1-0-14.jpg",
-        "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+        "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "dry moong seed",
@@ -426,14 +431,16 @@
        "f": "a pet dog",
        "img": {
         "src": "media/cards/caring-g1-0-20.jpg",
-        "credit": "Ankit Shakya, CC BY, via iNaturalist"
+        "credit": "Ankit Shakya, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "a mango tree planted in a park",
        "img": {
         "src": "media/cards/caring-g1-0-21.jpg",
-        "credit": "S.MORE, CC0, via iNaturalist"
+        "credit": "S.MORE, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       "honey",

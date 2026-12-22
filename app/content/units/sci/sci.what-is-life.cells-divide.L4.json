@@ -563,7 +563,8 @@
        "b": "DAYS. A taste cell lasts about 10 days, and then a new one takes her place.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -571,7 +572,8 @@
        "b": "DAYS. Cheek-lining cells are replaced in about one to two weeks.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -587,7 +589,8 @@
        "b": "WEEKS TO MONTHS. Skin cells take about a month to rise from the bottom of the top layer to the surface, where they flake off.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -595,7 +598,14 @@
        "b": "WEEKS TO MONTHS. A red blood cell lasts about 4 months. Marrow makes about two million new ones every second.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.451,
+        "crop": [
+         0.0462,
+         0.1117,
+         0.8962,
+         0.8233
+        ]
        }
       },
       {
@@ -611,7 +621,14 @@
        "b": "A YEAR OR MORE. Fat cells live about 10 years on average. A body can make them swell or shrink without changing their number much.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.027,
+        "crop": [
+         0.195,
+         0.0933,
+         0.6262,
+         0.8133
+        ]
        }
       },
       {
@@ -619,7 +636,14 @@
        "b": "A YEAR OR MORE. Bone is taken apart and rebuilt in small patches, so a grown-up's skeleton is renewed about every 10 years.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.318,
+        "crop": [
+         0.0825,
+         0.0533,
+         0.7975,
+         0.8067
+        ]
        }
       },
       {
@@ -627,7 +651,14 @@
        "b": "A YEAR OR MORE. A liver cell lasts about a year. A damaged liver can also regrow much of itself.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.921,
+        "crop": [
+         0.12,
+         0.2083,
+         0.7612,
+         0.5283
+        ]
        }
       },
       {
@@ -635,7 +666,14 @@
        "b": "A YEAR OR MORE. Most heart muscle cells last a whole life. About 1 in 100 are replaced each year in a young adult, and fewer later.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.249,
+        "crop": [
+         0.1525,
+         0.1483,
+         0.695,
+         0.7417
+        ]
        }
       },
       {
@@ -651,7 +689,8 @@
        "b": "A YEAR OR MORE. In people they are not replaced if they are lost, which is why loud noise can harm hearing for life. Birds regrow theirs, and scientists study how.",
        "img": {
         "src": "media/cards/cells-divide-L4-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

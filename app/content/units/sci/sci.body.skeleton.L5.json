@@ -708,7 +708,8 @@
        "b": "Pivot joint, at the top of the neck. One bone turns round a peg on the bone below.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -716,7 +717,14 @@
        "b": "Pivot joint, near the elbow. One forearm bone rolls over the other to turn the palm.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.988,
+        "crop": [
+         0.1662,
+         0.34,
+         0.6262,
+         0.42
+        ]
        }
       },
       {
@@ -724,7 +732,8 @@
        "b": "Hinge joint, the elbow. It bends one way and back.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -736,7 +745,8 @@
        "b": "Hinge joints, in the finger. Each one bends one way and back.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -764,7 +774,8 @@
        "b": "Ellipsoid joints, the knuckles. They bend two ways.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -780,7 +791,8 @@
        "b": "Gliding joints, between the small ankle bones. Flat surfaces slide a little.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -788,7 +800,8 @@
        "b": "Ellipsoid joint, between the skull and the top neck bone. It rocks forward and back.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -796,7 +809,14 @@
        "b": "The jaw joint. It works as a hinge, and it can also slide forward and sideways.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.653,
+        "crop": [
+         0.0,
+         0.1933,
+         1.0,
+         0.8067
+        ]
        }
       },
       {
@@ -804,7 +824,14 @@
        "b": "No movement. The skull bones meet at fixed joints called sutures.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.839,
+        "crop": [
+         0.2325,
+         0.0733,
+         0.535,
+         0.85
+        ]
        }
       },
       {
@@ -812,7 +839,14 @@
        "b": "Pivot joint near the elbow, helped by the shoulder. The forearm bones roll to turn the hand.",
        "img": {
         "src": "media/cards/skeleton-L5-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.86,
+        "crop": [
+         0.245,
+         0.1433,
+         0.4825,
+         0.7483
+        ]
        }
       }
      ]

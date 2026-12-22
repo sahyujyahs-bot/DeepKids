@@ -978,7 +978,8 @@
        "b": "Nearest of all. It is on your own face.",
        "img": {
         "src": "media/cards/space-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -986,7 +987,14 @@
        "b": "A few steps away.",
        "img": {
         "src": "media/cards/space-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.823,
+        "crop": [
+         0.2325,
+         0.0767,
+         0.535,
+         0.8667
+        ]
        }
       },
       {
@@ -994,7 +1002,14 @@
        "b": "Usually a short walk, a few minutes away.",
        "img": {
         "src": "media/cards/space-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.37,
+        "crop": [
+         0.1062,
+         0.14,
+         0.7875,
+         0.7667
+        ]
        }
       },
       {
@@ -1002,7 +1017,14 @@
        "b": "About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up.",
        "img": {
         "src": "media/cards/space-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.554,
+        "crop": [
+         0.0312,
+         0.085,
+         0.9612,
+         0.825
+        ]
        }
       },
       {
@@ -1010,7 +1032,8 @@
        "b": "About 400 kilometres up, in outer space. People live and work on board.",
        "img": {
         "src": "media/cards/space-g2-0-04.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.355
        }
       },
       {
@@ -1022,7 +1045,8 @@
        "b": "About 384,000 kilometres away. Light from the Moon takes just over 1 second to reach you.",
        "img": {
         "src": "media/cards/space-g2-0-06.jpg",
-        "credit": "NASA/Kim Shiflett, public domain"
+        "credit": "NASA/Kim Shiflett, public domain",
+        "ar": 1.5
        }
       },
       {
@@ -1030,7 +1054,8 @@
        "b": "About 150 million kilometres away. Its light takes about 8 minutes to reach you.",
        "img": {
         "src": "media/cards/space-g2-0-07.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -1038,7 +1063,8 @@
        "b": "So far that its light takes more than 4 years to reach us.",
        "img": {
         "src": "media/cards/space-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1046,7 +1072,8 @@
        "b": "A galaxy is a huge group of stars. This one is one of the farthest things you can see without a telescope, on a very dark night. Its light takes about 2.5 million years to reach us.",
        "img": {
         "src": "media/cards/space-g2-0-09.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.562
        }
       }
      ]

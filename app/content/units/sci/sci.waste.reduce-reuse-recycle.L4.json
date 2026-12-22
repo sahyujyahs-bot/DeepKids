@@ -1796,7 +1796,14 @@
        "b": "REFUSE. The wrapping is never made for you.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.149,
+        "crop": [
+         0.1825,
+         0.155,
+         0.635,
+         0.7367
+        ]
        }
       },
       {
@@ -1808,7 +1815,14 @@
        "b": "REDUCE. You use half as much paper for the same writing.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.375,
+        "crop": [
+         0.105,
+         0.125,
+         0.7887,
+         0.765
+        ]
        }
       },
       {
@@ -1836,7 +1850,14 @@
        "b": "REUSE. The book keeps its job.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.354,
+        "crop": [
+         0.195,
+         0.26,
+         0.555,
+         0.5467
+        ]
        }
       },
       {
@@ -1852,7 +1873,14 @@
        "b": "REUSE. It is the same bottle with the same job.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.467,
+        "crop": [
+         0.3575,
+         0.0933,
+         0.285,
+         0.8133
+        ]
        }
       },
       {
@@ -1864,7 +1892,14 @@
        "b": "REPURPOSE. The bucket is still whole, with a new job.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.795,
+        "crop": [
+         0.27,
+         0.1533,
+         0.46,
+         0.7717
+        ]
        }
       },
       {
@@ -1872,7 +1907,14 @@
        "b": "REPURPOSE. The cloth is kept whole, with a new job.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.315,
+        "crop": [
+         0.1325,
+         0.1267,
+         0.7362,
+         0.7467
+        ]
        }
       },
       {
@@ -1880,7 +1922,14 @@
        "b": "REPURPOSE. The sheet is not broken down. It does a new job.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.515,
+        "crop": [
+         0.1325,
+         0.2767,
+         0.735,
+         0.6467
+        ]
        }
       },
       {
@@ -1888,7 +1937,8 @@
        "b": "REPURPOSE. The paper is given a new shape and a new job.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1896,7 +1946,14 @@
        "b": "RECYCLE. The paper will be broken down into fibres and made into new paper.",
        "img": {
         "src": "media/cards/reduce-reuse-recycle-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.282,
+        "crop": [
+         0.2075,
+         0.2083,
+         0.625,
+         0.65
+        ]
        }
       },
       {

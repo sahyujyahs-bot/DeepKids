@@ -609,7 +609,8 @@
        "b": "This card belongs to the Water in the blood loop.",
        "img": {
         "src": "media/cards/keeping-balance-L5-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -645,7 +646,14 @@
        "b": "This card belongs to the Fridge loop.",
        "img": {
         "src": "media/cards/keeping-balance-L5-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.839,
+        "crop": [
+         0.2938,
+         0.0433,
+         0.575,
+         0.9133
+        ]
        }
       },
       {
@@ -669,7 +677,14 @@
        "b": "This card belongs to the Flush tank loop.",
        "img": {
         "src": "media/cards/keeping-balance-L5-g1-0-25.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.38,
+        "crop": [
+         0.1825,
+         0.1767,
+         0.635,
+         0.6133
+        ]
        }
       },
       {
@@ -685,7 +700,14 @@
        "b": "This card belongs to the Electric iron loop.",
        "img": {
         "src": "media/cards/keeping-balance-L5-g1-0-28.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.79,
+        "crop": [
+         0.0,
+         0.255,
+         1.0,
+         0.745
+        ]
        }
       },
       {
@@ -701,7 +723,14 @@
        "b": "This card belongs to the Electric iron loop.",
        "img": {
         "src": "media/cards/keeping-balance-L5-g1-0-31.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.79,
+        "crop": [
+         0.0,
+         0.255,
+         1.0,
+         0.745
+        ]
        }
       }
      ]

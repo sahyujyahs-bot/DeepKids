@@ -505,7 +505,14 @@
        "b": "The nurse at the government health centre. Children's vaccines there are free.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.484,
+        "crop": [
+         0.0173,
+         0.0,
+         0.9827,
+         0.8824
+        ]
        }
       },
       {
@@ -513,7 +520,8 @@
        "b": "The fire service. Call 112 or 101.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -525,7 +533,14 @@
        "b": "The municipality, which looks after street lights.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.521,
+        "crop": [
+         0.0,
+         0.1233,
+         1.0,
+         0.8767
+        ]
        }
       },
       {
@@ -533,7 +548,14 @@
        "b": "The municipal garbage collectors. Tell the ward office if they have not come.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.279,
+        "crop": [
+         0.0,
+         0.415,
+         1.0,
+         0.585
+        ]
        }
       },
       {
@@ -541,7 +563,8 @@
        "b": "The cobbler, who mends shoes and chappals.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -553,7 +576,8 @@
        "b": "The tailor, who can let out the hem or stitch a new uniform.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -565,7 +589,8 @@
        "b": "Childline. Call 1098.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -577,7 +602,14 @@
        "b": "The police. A complaint can be made at the police station.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.688,
+        "crop": [
+         0.0,
+         0.21,
+         1.0,
+         0.79
+        ]
        }
       },
       {
@@ -589,7 +621,14 @@
        "b": "The gram panchayat, with the villagers working together.",
        "img": {
         "src": "media/cards/community-and-helpers-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {

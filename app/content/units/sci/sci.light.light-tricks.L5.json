@@ -1778,168 +1778,336 @@
        "f": "50 threads in each centimetre. A loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth50.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "50 threads in each centimetre. A loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth50.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "50 threads in each centimetre. A loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth50.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "50 threads in each centimetre. A loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth50.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "80 threads in each centimetre. A fairly loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth80.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "80 threads in each centimetre. A fairly loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth80.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "80 threads in each centimetre. A fairly loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth80.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "80 threads in each centimetre. A fairly loose weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth80.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "100 threads in each centimetre. A medium weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "100 threads in each centimetre. A medium weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "100 threads in each centimetre. A medium weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "100 threads in each centimetre. A medium weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth100.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "125 threads in each centimetre. A fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth125.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "125 threads in each centimetre. A fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth125.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "125 threads in each centimetre. A fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth125.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "125 threads in each centimetre. A fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth125.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "160 threads in each centimetre. A very fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth160.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "160 threads in each centimetre. A very fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth160.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "160 threads in each centimetre. A very fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth160.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "160 threads in each centimetre. A very fine weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth160.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "200 threads in each centimetre. The finest weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth200.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "200 threads in each centimetre. The finest weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth200.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "200 threads in each centimetre. The finest weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth200.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       },
       {
        "f": "200 threads in each centimetre. The finest weave.",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-0-cloth200.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.888,
+        "crop": [
+         0.2104,
+         0.1139,
+         0.5792,
+         0.8694
+        ]
        }
       }
      ]
@@ -1952,168 +2120,336 @@
        "f": "Red light. Wave number 7 (about 700 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-red.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Red light. Wave number 7 (about 700 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-red.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Red light. Wave number 7 (about 700 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-red.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Red light. Wave number 7 (about 700 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-red.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Red light. Wave number 7 (about 700 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-red.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Red light. Wave number 7 (about 700 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-red.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Yellow light. Wave number 6 (about 600 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-yellow.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
+        "crop": [
+         0.1,
+         0.0861,
+         0.7979,
+         0.8972
+        ]
        }
       },
       {
        "f": "Yellow light. Wave number 6 (about 600 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-yellow.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
+        "crop": [
+         0.1,
+         0.0861,
+         0.7979,
+         0.8972
+        ]
        }
       },
       {
        "f": "Yellow light. Wave number 6 (about 600 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-yellow.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
+        "crop": [
+         0.1,
+         0.0861,
+         0.7979,
+         0.8972
+        ]
        }
       },
       {
        "f": "Yellow light. Wave number 6 (about 600 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-yellow.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
+        "crop": [
+         0.1,
+         0.0861,
+         0.7979,
+         0.8972
+        ]
        }
       },
       {
        "f": "Yellow light. Wave number 6 (about 600 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-yellow.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
+        "crop": [
+         0.1,
+         0.0861,
+         0.7979,
+         0.8972
+        ]
        }
       },
       {
        "f": "Yellow light. Wave number 6 (about 600 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-yellow.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.186,
+        "crop": [
+         0.1,
+         0.0861,
+         0.7979,
+         0.8972
+        ]
        }
       },
       {
        "f": "Green light. Wave number 5 (about 500 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-green.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Green light. Wave number 5 (about 500 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-green.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Green light. Wave number 5 (about 500 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-green.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Green light. Wave number 5 (about 500 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-green.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Green light. Wave number 5 (about 500 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-green.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Green light. Wave number 5 (about 500 nanometres).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-green.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1021,
+         0.0861,
+         0.7958,
+         0.8972
+        ]
        }
       },
       {
        "f": "Blue light. Wave number 4 (about 400 to 450 nanometres, rounded down for the game).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-blue.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.1,
+         0.0861,
+         0.8,
+         0.8972
+        ]
        }
       },
       {
        "f": "Blue light. Wave number 4 (about 400 to 450 nanometres, rounded down for the game).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-blue.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.1,
+         0.0861,
+         0.8,
+         0.8972
+        ]
        }
       },
       {
        "f": "Blue light. Wave number 4 (about 400 to 450 nanometres, rounded down for the game).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-blue.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.1,
+         0.0861,
+         0.8,
+         0.8972
+        ]
        }
       },
       {
        "f": "Blue light. Wave number 4 (about 400 to 450 nanometres, rounded down for the game).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-blue.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.1,
+         0.0861,
+         0.8,
+         0.8972
+        ]
        }
       },
       {
        "f": "Blue light. Wave number 4 (about 400 to 450 nanometres, rounded down for the game).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-blue.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.1,
+         0.0861,
+         0.8,
+         0.8972
+        ]
        }
       },
       {
        "f": "Blue light. Wave number 4 (about 400 to 450 nanometres, rounded down for the game).",
        "img": {
         "src": "media/cards/L5-light-tricks-g1-1-col-blue.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.1,
+         0.0861,
+         0.8,
+         0.8972
+        ]
        }
       }
      ]

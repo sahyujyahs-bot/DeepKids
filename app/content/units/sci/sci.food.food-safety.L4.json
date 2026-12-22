@@ -786,7 +786,14 @@
        "b": "PHYSICAL. A hard object that can break a tooth. Pick and wash the rice before cooking.",
        "img": {
         "src": "media/cards/food-safety-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.644,
+        "crop": [
+         0.0688,
+         0.4217,
+         0.8625,
+         0.435
+        ]
        }
       },
       {
@@ -798,7 +805,14 @@
        "b": "CHEMICAL. A mould has made a toxin called aflatoxin, and cooking does not remove it. Throw them away.",
        "img": {
         "src": "media/cards/food-safety-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.676,
+        "crop": [
+         0.0,
+         0.5017,
+         1.0,
+         0.4983
+        ]
        }
       },
       {
@@ -822,7 +836,14 @@
        "b": "PHYSICAL. It is rarely harmful, but it shows the cook's hair was not tied back or covered. Tie back or cover the hair.",
        "img": {
         "src": "media/cards/food-safety-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.395,
+        "crop": [
+         0.0,
+         0.4433,
+         1.0,
+         0.5567
+        ]
        }
       },
       {
@@ -858,7 +879,14 @@
        "b": "CHEMICAL. The green parts hold a natural poison called solanine. Cut away the green parts and the sprouts, or throw the potato away.",
        "img": {
         "src": "media/cards/food-safety-L4-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.782,
+        "crop": [
+         0.0,
+         0.2517,
+         1.0,
+         0.7483
+        ]
        }
       },
       {

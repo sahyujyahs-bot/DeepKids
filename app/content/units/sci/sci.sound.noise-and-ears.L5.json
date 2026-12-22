@@ -2528,7 +2528,14 @@
        "b": "Roughly 20 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.463,
+        "crop": [
+         0.0825,
+         0.1267,
+         0.9162,
+         0.835
+        ]
        }
       },
       {
@@ -2536,7 +2543,14 @@
        "b": "Roughly 30 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.189,
+        "crop": [
+         0.0365,
+         0.0,
+         0.8676,
+         0.9719
+        ]
        }
       },
       {
@@ -2544,7 +2558,8 @@
        "b": "Roughly 35 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2552,7 +2567,14 @@
        "b": "Roughly 40 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.969,
+        "crop": [
+         0.1925,
+         0.0767,
+         0.615,
+         0.8467
+        ]
        }
       },
       {
@@ -2560,7 +2582,14 @@
        "b": "Roughly 50 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.553,
+        "crop": [
+         0.0,
+         0.0417,
+         1.0,
+         0.8583
+        ]
        }
       },
       {
@@ -2568,7 +2597,8 @@
        "b": "Roughly 60 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2576,7 +2606,14 @@
        "b": "Roughly 75 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.141,
+        "crop": [
+         0.1575,
+         0.0933,
+         0.6962,
+         0.8133
+        ]
        }
       },
       {
@@ -2584,7 +2621,8 @@
        "b": "Roughly 80 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2592,7 +2630,8 @@
        "b": "Roughly 80 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2600,7 +2639,14 @@
        "b": "Roughly 90 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.744,
+        "crop": [
+         0.0538,
+         0.2583,
+         0.765,
+         0.585
+        ]
        }
       },
       {
@@ -2608,7 +2654,14 @@
        "b": "Roughly 90 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.701,
+        "crop": [
+         0.295,
+         0.1267,
+         0.41,
+         0.78
+        ]
        }
       },
       {
@@ -2616,7 +2669,8 @@
        "b": "Roughly 100 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2628,7 +2682,8 @@
        "b": "Roughly 137 decibels.",
        "img": {
         "src": "media/cards/noise-and-ears-L5-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

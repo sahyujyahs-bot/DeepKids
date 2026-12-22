@@ -588,7 +588,14 @@
        "b": "BOUNCES. A mirror sends back most of the light in one tidy direction, so you see a picture of yourself.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.12,
+         0.11,
+         0.76,
+         0.82
+        ]
        }
       },
       {
@@ -596,7 +603,14 @@
        "b": "SOAKED UP. Black velvet takes in nearly all the light, and its energy warms the cloth a little.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.502,
+        "crop": [
+         0.1075,
+         0.165,
+         0.785,
+         0.6967
+        ]
        }
       },
       {
@@ -616,7 +630,8 @@
        "b": "SCATTERED. Snow is made of clear ice crystals. Light bounces about among them and comes back out in all directions, so snow looks white.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -644,7 +659,14 @@
        "b": "SCATTERED. Tiny drops of fat and clumps of protein bounce the light in all directions. Milk looks white, and you cannot see through it.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.72,
+        "crop": [
+         0.3075,
+         0.1933,
+         0.385,
+         0.7133
+        ]
        }
       },
       {
@@ -652,7 +674,14 @@
        "b": "SOAKED UP. A dark lens takes in more than half of the light and lets the rest through.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.307,
+        "crop": [
+         0.0288,
+         0.31,
+         0.9425,
+         0.38
+        ]
        }
       },
       {
@@ -660,7 +689,14 @@
        "b": "SOAKED UP. A green leaf soaks up red light and uses its energy to make food. It sends back much of the green light, which is why it looks green.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.988,
+        "crop": [
+         0.0288,
+         0.2217,
+         0.8175,
+         0.5483
+        ]
        }
       },
       {
@@ -668,7 +704,14 @@
        "b": "SCATTERED. The paint's tiny white grains bounce light in all directions, so the wall looks white from every side of the room.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.498,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.89
+        ]
        }
       },
       {
@@ -680,7 +723,8 @@
        "b": "PASSES ON. Most X-rays go through skin and muscle. Bones soak up many of them, which is why they show as shadows.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -688,7 +732,14 @@
        "b": "PASSES ON. Much of the signal goes through, but weaker. A thick metal sheet would bounce it back or soak it up.",
        "img": {
         "src": "media/cards/transparent-opaque-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.35,
+        "crop": [
+         0.0825,
+         0.1433,
+         0.7225,
+         0.7133
+        ]
        }
       },
       {

@@ -453,7 +453,8 @@
        "f": "A plastic bottle",
        "img": {
         "src": "media/cards/sorting-waste-g1-0-13.jpg",
-        "credit": "Jiafei Slay Queen, CC0, via Wikimedia Commons"
+        "credit": "Jiafei Slay Queen, CC0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       "An old cotton T-shirt",
@@ -463,7 +464,14 @@
        "f": "A drinks can",
        "img": {
         "src": "media/cards/sorting-waste-g1-0-17.jpg",
-        "credit": "Hstoops, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Hstoops, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.467,
+        "crop": [
+         0.2489,
+         0.0739,
+         0.6,
+         0.8463
+        ]
        }
       },
       "An old battery",
@@ -473,7 +481,8 @@
        "f": "A fused tube light",
        "img": {
         "src": "media/cards/sorting-waste-g1-0-21.jpg",
-        "credit": "Chetvorno, CC0, via Wikimedia Commons"
+        "credit": "Chetvorno, CC0, via Wikimedia Commons",
+        "ar": 3.6
        }
       },
       "Expired tablets",

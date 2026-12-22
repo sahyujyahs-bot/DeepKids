@@ -945,7 +945,8 @@
        "b": "The light starts at the Sun. It bounces off the Moon. Then it lands on the floor.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -953,7 +954,14 @@
        "b": "The light starts at the tube light or the Sun. It lands on the plate, and the plate sends it on.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.867,
+        "crop": [
+         0.095,
+         0.2767,
+         0.81,
+         0.5783
+        ]
        }
       },
       {
@@ -961,7 +969,8 @@
        "b": "The light starts at the Sun. It lands on the wall, and the wall sends it on.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -969,7 +978,8 @@
        "b": "LIGHT SOURCE. The screen makes its own light.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -977,7 +987,8 @@
        "b": "The light starts at the Sun. It bounces off the Moon and comes to us.",
        "img": {
         "src": "media/cards/light-sources-g1-0-04.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.0
        }
       },
       {
@@ -985,7 +996,8 @@
        "b": "LIGHT SOURCE. The flame makes its own light.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-05.jpg",
-        "credit": "Richa Yadav, CC BY 2.0, via Wikimedia Commons"
+        "credit": "Richa Yadav, CC BY 2.0, via Wikimedia Commons",
+        "ar": 1.461
        }
       },
       {
@@ -993,7 +1005,8 @@
        "b": "The light starts at a lamp or the Sun. It bounces off your face, and then off the mirror, into your eyes.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1001,7 +1014,8 @@
        "b": "The light starts at a car's headlights. It lands on the sign, and the sign sends it back.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1009,7 +1023,8 @@
        "b": "LIGHT SOURCE. Fireflies make their own light.",
        "img": {
         "src": "media/cards/light-sources-g1-0-08.jpg",
-        "credit": "Ken-ichi Ueda, CC BY, via iNaturalist"
+        "credit": "Ken-ichi Ueda, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -1017,7 +1032,14 @@
        "b": "DARK. No light is getting in, so there is nothing to trace.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.893,
+        "crop": [
+         0.25,
+         0.16,
+         0.5325,
+         0.795
+        ]
        }
       },
       {
@@ -1025,7 +1047,8 @@
        "b": "The light starts at the Sun, and the evening sky sends it on. It lands on the kolam, and the kolam sends it on to your eyes.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1033,7 +1056,8 @@
        "b": "The light starts at the street light. It lands on the wet road, and the road sends it on.",
        "img": {
         "src": "media/cards/light-sources-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -1108,7 +1132,8 @@
        "b": "That Moon dances. Any other Moon freezes. Light reaches only that Moon.",
        "img": {
         "src": "media/cards/light-sources-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1116,7 +1141,8 @@
        "b": "All Moons freeze. No light is reaching them.",
        "img": {
         "src": "media/cards/light-sources-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1124,7 +1150,8 @@
        "b": "All Moons dance. It is a full Moon night!",
        "img": {
         "src": "media/cards/light-sources-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1140,7 +1167,8 @@
        "b": "The Moons dance, then freeze at once. A Moon goes dark the moment light stops reaching it.",
        "img": {
         "src": "media/cards/light-sources-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

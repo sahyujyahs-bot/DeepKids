@@ -433,7 +433,8 @@
        "b": "Scavenger. Vultures clean up carcasses in a few hours.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L4-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -445,7 +446,14 @@
        "b": "Shredder (detritivore). Termites chew dead wood, and microbes in their guts help to digest it.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.214,
+        "crop": [
+         0.145,
+         0.1433,
+         0.71,
+         0.78
+        ]
        }
       },
       {
@@ -457,7 +465,14 @@
        "b": "Nobody yet. Glass can last for thousands of years.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.444,
+        "crop": [
+         0.0325,
+         0.4467,
+         0.935,
+         0.51
+        ]
        }
       },
       {
@@ -481,7 +496,14 @@
        "b": "Nobody yet. Foam breaks into tiny pieces but few microbes digest it.",
        "img": {
         "src": "media/cards/cycles-and-decomposers-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.246,
+        "crop": [
+         0.0325,
+         0.4017,
+         0.935,
+         0.555
+        ]
        }
       },
       {

@@ -1883,7 +1883,8 @@
        "b": "Stretch M to J, just before J. The usual date is about 1 June.",
        "img": {
         "src": "media/cards/seasons-L5-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1891,7 +1892,8 @@
        "b": "Stretch S to D. It blows from October to December.",
        "img": {
         "src": "media/cards/seasons-L5-g1-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1915,7 +1917,8 @@
        "b": "Place J, and the stretches on either side of it, from about 24 April to 18 August. The noon Sun is then north of overhead.",
        "img": {
         "src": "media/cards/seasons-L5-g1-1-19.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -2007,7 +2010,14 @@
        "b": "Sanskrit calendar of six ritus. Spring, about mid-March to mid-May.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.041,
+        "crop": [
+         0.0,
+         0.2117,
+         1.0,
+         0.6533
+        ]
        }
       },
       {
@@ -2015,7 +2025,8 @@
        "b": "Sanskrit calendar of six ritus. The rains, about mid-July to mid-September.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2027,7 +2038,14 @@
        "b": "Sanskrit calendar of six ritus. Late winter, about mid-January to mid-March.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.497,
+        "crop": [
+         0.0,
+         0.0933,
+         0.9788,
+         0.8717
+        ]
        }
       },
       {
@@ -2051,7 +2069,8 @@
        "b": "Noongar calendar of south-western Australia. About December and January, the southern summer.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -2067,7 +2086,8 @@
        "b": "Noongar calendar of south-western Australia. About October and November.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2075,7 +2095,8 @@
        "b": "Calendar of ancient Egypt. The flood of the Nile, from about mid-July to mid-November.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2099,7 +2120,8 @@
        "b": "Traditional Chinese calendar of 24 solar terms. It begins about 23 July.",
        "img": {
         "src": "media/cards/seasons-L5-g2-1-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

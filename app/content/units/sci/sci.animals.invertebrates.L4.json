@@ -690,7 +690,8 @@
        "b": "Skin. Her thin, wet skin lets oxygen drift in.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -698,7 +699,14 @@
        "b": "Skin. She is so thin that oxygen reaches every cell.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.812,
+        "crop": [
+         0.1188,
+         0.3667,
+         0.7625,
+         0.2667
+        ]
        }
       },
       {
@@ -706,7 +714,8 @@
        "b": "Skin. Her body is almost all water, with only thin layers of living cells, so oxygen drifts in all over.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -714,7 +723,14 @@
        "b": "Air tubes. Air goes in through holes in her sides and along tubes to every part.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.839,
+        "crop": [
+         0.1588,
+         0.24,
+         0.715,
+         0.5183
+        ]
        }
       },
       {
@@ -722,7 +738,14 @@
        "b": "Air tubes. She pumps her belly to push air along her tubes while she flies.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.363,
+        "crop": [
+         0.135,
+         0.165,
+         0.695,
+         0.68
+        ]
        }
       },
       {
@@ -730,7 +753,14 @@
        "b": "Air tubes. A row of holes down each side leads to branching tubes.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.083,
+        "crop": [
+         0.0,
+         0.36,
+         1.0,
+         0.64
+        ]
        }
       },
       {
@@ -738,7 +768,14 @@
        "b": "Air tubes. Each body ring has holes that lead into tubes.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.822,
+        "crop": [
+         0.0,
+         0.2683,
+         1.0,
+         0.7317
+        ]
        }
       },
       {
@@ -746,7 +783,8 @@
        "b": "Air tubes. She carries a bubble of air under her wing covers, and her tubes open into it.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -758,7 +796,8 @@
        "b": "Gills. Feathery gills under her shell take oxygen from the water.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -766,7 +805,14 @@
        "b": "Gills. She beats a small flap near her mouth to pull water over her gills.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.793,
+        "crop": [
+         0.0312,
+         0.2283,
+         0.825,
+         0.6133
+        ]
        }
       },
       {
@@ -774,7 +820,14 @@
        "b": "Gills. She draws water through her body to breathe and to feed.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.728,
+        "crop": [
+         0.0,
+         0.2283,
+         1.0,
+         0.7717
+        ]
        }
       },
       {
@@ -782,7 +835,14 @@
        "b": "Gills. They are inside her tail end, and she squirts water in and out.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.823,
+        "crop": [
+         0.2675,
+         0.26,
+         0.6562,
+         0.48
+        ]
        }
       },
       {
@@ -790,7 +850,8 @@
        "b": "Gills. She pumps water over them, and pushes it out through a tube.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -798,7 +859,14 @@
        "b": "Gills. She has gill-like plates under her tail that must stay damp.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.798,
+        "crop": [
+         0.0,
+         0.2583,
+         1.0,
+         0.7417
+        ]
        }
       },
       {
@@ -806,7 +874,14 @@
        "b": "Book lungs. Thin plates inside her belly, like the pages of a book.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.006,
+        "crop": [
+         0.1762,
+         0.0,
+         0.6475,
+         0.8583
+        ]
        }
       },
       {
@@ -814,7 +889,14 @@
        "b": "Book lungs. She has four pairs of them under her body.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.319,
+        "crop": [
+         0.2,
+         0.1517,
+         0.6612,
+         0.6683
+        ]
        }
       },
       {
@@ -822,7 +904,14 @@
        "b": "Lung. She has a pocket under her shell with a small opening, the breathing pore.",
        "img": {
         "src": "media/cards/invertebrates-L4-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.674,
+        "crop": [
+         0.0,
+         0.2033,
+         1.0,
+         0.7967
+        ]
        }
       },
       {

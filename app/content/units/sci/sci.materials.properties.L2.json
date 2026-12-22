@@ -818,7 +818,14 @@
        "b": "See-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.672,
+        "crop": [
+         0.3075,
+         0.1583,
+         0.385,
+         0.7633
+        ]
        }
       },
       {
@@ -826,7 +833,14 @@
        "b": "See-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.841,
+        "crop": [
+         0.2362,
+         0.1017,
+         0.5275,
+         0.8367
+        ]
        }
       },
       {
@@ -834,7 +848,14 @@
        "b": "See-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.821,
+        "crop": [
+         0.25,
+         0.1433,
+         0.5,
+         0.8117
+        ]
        }
       },
       {
@@ -842,7 +863,14 @@
        "b": "See-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.404,
+        "crop": [
+         0.0538,
+         0.31,
+         0.8925,
+         0.495
+        ]
        }
       },
       {
@@ -850,7 +878,14 @@
        "b": "See-through, lets water through. Its holes let both through.",
        "img": {
         "src": "media/cards/properties-L2-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.48,
+        "crop": [
+         0.12,
+         0.2683,
+         0.7438,
+         0.67
+        ]
        }
       },
       {
@@ -858,7 +893,14 @@
        "b": "See-through, lets water through. Its holes let both through.",
        "img": {
         "src": "media/cards/properties-L2-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.286,
+        "crop": [
+         0.1062,
+         0.075,
+         0.7875,
+         0.8167
+        ]
        }
       },
       {
@@ -866,7 +908,14 @@
        "b": "See-through, lets water through. Its holes let both through.",
        "img": {
         "src": "media/cards/properties-L2-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.979,
+        "crop": [
+         0.1825,
+         0.135,
+         0.635,
+         0.865
+        ]
        }
       },
       {
@@ -874,7 +923,14 @@
        "b": "See-through, lets water through. Its holes let both through.",
        "img": {
         "src": "media/cards/properties-L2-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.116,
+        "crop": [
+         0.2112,
+         0.1933,
+         0.5775,
+         0.69
+        ]
        }
       },
       {
@@ -882,7 +938,14 @@
        "b": "Not see-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.915,
+        "crop": [
+         0.1075,
+         0.2933,
+         0.785,
+         0.5467
+        ]
        }
       },
       {
@@ -890,7 +953,14 @@
        "b": "Not see-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.312,
+        "crop": [
+         0.095,
+         0.1767,
+         0.81,
+         0.8233
+        ]
        }
       },
       {
@@ -898,7 +968,14 @@
        "b": "Not see-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.1075,
+         0.0917,
+         0.785,
+         0.8433
+        ]
        }
       },
       {
@@ -906,7 +983,14 @@
        "b": "Not see-through, keeps water out",
        "img": {
         "src": "media/cards/properties-L2-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.897,
+        "crop": [
+         0.2037,
+         0.095,
+         0.6088,
+         0.905
+        ]
        }
       },
       {
@@ -914,7 +998,14 @@
        "b": "Not see-through, lets water through",
        "img": {
         "src": "media/cards/properties-L2-g1-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.08,
+        "crop": [
+         0.1375,
+         0.0933,
+         0.725,
+         0.895
+        ]
        }
       },
       {
@@ -922,7 +1013,14 @@
        "b": "Not see-through, lets water through",
        "img": {
         "src": "media/cards/properties-L2-g1-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.317,
+        "crop": [
+         0.1238,
+         0.1933,
+         0.7525,
+         0.7617
+        ]
        }
       },
       {
@@ -930,7 +1028,14 @@
        "b": "Not see-through, lets water through",
        "img": {
         "src": "media/cards/properties-L2-g1-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.682,
+        "crop": [
+         0.1238,
+         0.2433,
+         0.7525,
+         0.5967
+        ]
        }
       },
       {
@@ -938,7 +1043,14 @@
        "b": "Not see-through, lets water through, very slowly. That is how a matka keeps water cool.",
        "img": {
         "src": "media/cards/properties-L2-g1-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.107,
+        "crop": [
+         0.1625,
+         0.1867,
+         0.675,
+         0.8133
+        ]
        }
       }
      ]
@@ -1019,7 +1131,8 @@
        "b": "Goes through. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1027,7 +1140,14 @@
        "b": "Stopped. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.254,
+        "crop": [
+         0.0,
+         0.023,
+         0.9194,
+         0.977
+        ]
        }
       },
       {
@@ -1035,7 +1155,8 @@
        "b": "Stopped. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1043,7 +1164,14 @@
        "b": "Stopped. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.0,
+         0.0,
+         0.9443,
+         0.9514
+        ]
        }
       },
       {
@@ -1051,7 +1179,8 @@
        "b": "Goes through the holes. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1059,7 +1188,8 @@
        "b": "Goes through the holes. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1067,7 +1197,8 @@
        "b": "Goes through the gaps. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1075,7 +1206,8 @@
        "b": "Goes through. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1083,7 +1215,8 @@
        "b": "Stopped. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1091,7 +1224,8 @@
        "b": "Stopped. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1099,7 +1233,14 @@
        "b": "Soaks in and gets through. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.195,
+        "crop": [
+         0.1056,
+         0.0,
+         0.8944,
+         0.9974
+        ]
        }
       },
       {
@@ -1107,7 +1248,8 @@
        "b": "Stopped. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1115,7 +1257,8 @@
        "b": "Goes through the holes. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1123,7 +1266,8 @@
        "b": "Stopped. The holes are too small. Freeze.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1131,7 +1275,14 @@
        "b": "A little gets through, as a glow. Take one tiny step.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.283,
+        "crop": [
+         0.1036,
+         0.0,
+         0.8964,
+         0.9309
+        ]
        }
       },
       {
@@ -1139,7 +1290,14 @@
        "b": "Goes through. Neutrinos are tiny particles from the Sun. Almost all of them pass right through the Earth. Jump forward.",
        "img": {
         "src": "media/cards/properties-L2-g2-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.421,
+        "crop": [
+         0.0288,
+         0.023,
+         0.9712,
+         0.9105
+        ]
        }
       }
      ]

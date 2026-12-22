@@ -312,7 +312,14 @@
        "b": "Grow. Dal is rich in protein, which builds muscle and skin.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -320,7 +327,14 @@
        "b": "Grow, and energy too. Milk also has calcium for bones.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.581,
+        "crop": [
+         0.3438,
+         0.175,
+         0.3125,
+         0.7167
+        ]
        }
       },
       {
@@ -328,7 +342,14 @@
        "b": "Grow. Curd is milk thickened by helpful bacteria.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.006,
+        "crop": [
+         0.1075,
+         0.3517,
+         0.785,
+         0.5217
+        ]
        }
       },
       {
@@ -336,7 +357,14 @@
        "b": "Grow. An egg is full of protein.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.843,
+        "crop": [
+         0.0,
+         0.2767,
+         1.0,
+         0.7233
+        ]
        }
       },
       {
@@ -344,7 +372,14 @@
        "b": "Grow. Fish is full of protein.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.62,
+        "crop": [
+         0.1325,
+         0.1783,
+         0.7612,
+         0.6267
+        ]
        }
       },
       {
@@ -352,7 +387,14 @@
        "b": "Grow. Paneer is the protein and fat of milk, pressed together.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.284,
+        "crop": [
+         0.1075,
+         0.415,
+         0.785,
+         0.4583
+        ]
        }
       },
       {
@@ -360,7 +402,14 @@
        "b": "Grow, and lots of energy from their oil.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.326,
+        "crop": [
+         0.1862,
+         0.2533,
+         0.59,
+         0.5933
+        ]
        }
       },
       {
@@ -368,7 +417,14 @@
        "b": "Go. Rice is mostly starch, which becomes sugar for energy.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.684,
+        "crop": [
+         0.1075,
+         0.2517,
+         0.785,
+         0.6217
+        ]
        }
       },
       {
@@ -376,7 +432,14 @@
        "b": "Go. Ragi is mostly starch. It also has lots of calcium.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.006,
+        "crop": [
+         0.1075,
+         0.3517,
+         0.785,
+         0.5217
+        ]
        }
       },
       {
@@ -384,7 +447,14 @@
        "b": "Go. Wheat flour is mostly starch.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -392,7 +462,14 @@
        "b": "Go. Idli is made from rice and urad dal, so it gives some grow food too.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.275,
+        "crop": [
+         0.1075,
+         0.4133,
+         0.785,
+         0.46
+        ]
        }
       },
       {
@@ -400,7 +477,14 @@
        "b": "Go. A potato is a store of starch.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.174,
+        "crop": [
+         0.0,
+         0.3867,
+         1.0,
+         0.6133
+        ]
        }
       },
       {
@@ -408,7 +492,8 @@
        "b": "Protect. Green leaves give iron and folate, which your blood needs.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-12.jpg",
-        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist"
+        "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -416,7 +501,14 @@
        "b": "Protect. Carrots help your body make vitamin A, for your eyes.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.769,
+        "crop": [
+         0.3312,
+         0.045,
+         0.4875,
+         0.845
+        ]
        }
       },
       {
@@ -424,7 +516,8 @@
        "b": "Protect. Guava has lots of vitamin C.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-14.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -432,7 +525,8 @@
        "b": "Protect. Amla has lots of vitamin C.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-15.jpg",
-        "credit": "rajesh rocky, CC BY, via iNaturalist"
+        "credit": "rajesh rocky, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -440,7 +534,14 @@
        "b": "Protect. Tomatoes give vitamins and water.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.881,
+        "crop": [
+         0.245,
+         0.1183,
+         0.51,
+         0.7717
+        ]
        }
       },
       {
@@ -448,7 +549,8 @@
        "b": "Protect, and energy too. Bananas have sugar and minerals.",
        "img": {
         "src": "media/cards/healthy-food-g1-0-17.jpg",
-        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist"
+        "credit": "Sagnik Dutta Roy, CC BY, via iNaturalist",
+        "ar": 0.753
        }
       },
       {
@@ -456,7 +558,14 @@
        "b": "Treat. Jalebi is fried and soaked in sugar syrup.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.259,
+        "crop": [
+         0.1075,
+         0.41,
+         0.785,
+         0.4633
+        ]
        }
       },
       {
@@ -464,7 +573,14 @@
        "b": "Treat. Chips are fried, with lots of salt and oil.",
        "img": {
         "src": "media/cards/healthy-food-L2-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2562,
+         0.175,
+         0.4875,
+         0.65
+        ]
        }
       }
      ]
@@ -560,7 +676,14 @@
        "b": "Grow",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.026,
+        "crop": [
+         0.1075,
+         0.3567,
+         0.785,
+         0.5167
+        ]
        }
       },
       {
@@ -568,7 +691,14 @@
        "b": "Grow",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -576,7 +706,14 @@
        "b": "Grow",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -584,7 +721,14 @@
        "b": "Grow",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -592,7 +736,14 @@
        "b": "Grow",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.173,
+        "crop": [
+         0.1075,
+         0.3917,
+         0.785,
+         0.4817
+        ]
        }
       },
       {
@@ -600,7 +751,14 @@
        "b": "Grow",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.613,
+        "crop": [
+         0.1075,
+         0.46,
+         0.81,
+         0.4133
+        ]
        }
       },
       {
@@ -608,7 +766,14 @@
        "b": "Go",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.684,
+        "crop": [
+         0.1075,
+         0.2517,
+         0.785,
+         0.6217
+        ]
        }
       },
       {
@@ -616,7 +781,14 @@
        "b": "Go",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.432,
+        "crop": [
+         0.1075,
+         0.4217,
+         0.8238,
+         0.4517
+        ]
        }
       },
       {
@@ -624,7 +796,14 @@
        "b": "Go",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.259,
+        "crop": [
+         0.1075,
+         0.41,
+         0.785,
+         0.4633
+        ]
        }
       },
       {
@@ -632,7 +811,14 @@
        "b": "Go",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.003,
+        "crop": [
+         0.1075,
+         0.3367,
+         0.8062,
+         0.5367
+        ]
        }
       },
       {
@@ -640,7 +826,14 @@
        "b": "Go",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -648,7 +841,14 @@
        "b": "Go",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {
@@ -656,7 +856,14 @@
        "b": "Protect",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.039,
+        "crop": [
+         0.1075,
+         0.36,
+         0.785,
+         0.5133
+        ]
        }
       },
       {
@@ -664,7 +871,14 @@
        "b": "Protect",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.418,
+        "crop": [
+         0.1862,
+         0.31,
+         0.6525,
+         0.6133
+        ]
        }
       },
       {
@@ -672,7 +886,8 @@
        "b": "Protect",
        "img": {
         "src": "media/cards/healthy-food-g2-0-14.jpg",
-        "credit": "B Jaeger-Stanley, CC BY, via iNaturalist"
+        "credit": "B Jaeger-Stanley, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -680,7 +895,14 @@
        "b": "Protect",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.343,
+        "crop": [
+         0.145,
+         0.06,
+         0.7288,
+         0.7233
+        ]
        }
       },
       {
@@ -688,7 +910,8 @@
        "b": "Protect",
        "img": {
         "src": "media/cards/healthy-food-g2-0-16.jpg",
-        "credit": "Sham dattatray chavhan, CC0, via iNaturalist"
+        "credit": "Sham dattatray chavhan, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -696,7 +919,14 @@
        "b": "Protect",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.495,
+        "crop": [
+         0.1825,
+         0.2067,
+         0.7475,
+         0.6667
+        ]
        }
       },
       {
@@ -704,7 +934,14 @@
        "b": "Treat",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.938,
+        "crop": [
+         0.1075,
+         0.3333,
+         0.785,
+         0.54
+        ]
        }
       },
       {
@@ -712,7 +949,14 @@
        "b": "Treat",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.92,
+        "crop": [
+         0.1075,
+         0.3283,
+         0.785,
+         0.545
+        ]
        }
       },
       {
@@ -720,7 +964,14 @@
        "b": "Treat",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.92,
+        "crop": [
+         0.1075,
+         0.3283,
+         0.785,
+         0.545
+        ]
        }
       },
       {
@@ -728,7 +979,14 @@
        "b": "Treat",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.107,
+        "crop": [
+         0.1075,
+         0.3767,
+         0.785,
+         0.4967
+        ]
        }
       },
       {
@@ -736,7 +994,14 @@
        "b": "Treat",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.529,
+        "crop": [
+         0.3438,
+         0.1033,
+         0.3125,
+         0.7883
+        ]
        }
       },
       {
@@ -744,7 +1009,14 @@
        "b": "Treat",
        "img": {
         "src": "media/cards/healthy-food-L2-g2-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.424,
+        "crop": [
+         0.145,
+         0.1417,
+         0.71,
+         0.665
+        ]
        }
       }
      ]

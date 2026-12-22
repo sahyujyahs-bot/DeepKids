@@ -795,7 +795,14 @@
        "b": "Grip. Rubber stops you slipping on the road.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.897,
+        "crop": [
+         0.2037,
+         0.095,
+         0.6088,
+         0.905
+        ]
        }
       },
       {
@@ -803,7 +810,8 @@
        "b": "Slip. Smooth steel or plastic lets you slide down.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -811,7 +819,14 @@
        "b": "Grip. Rubber stops the tumblers sliding.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.912,
+        "crop": [
+         0.12,
+         0.2933,
+         0.76,
+         0.53
+        ]
        }
       },
       {
@@ -819,7 +834,8 @@
        "b": "Grip. It stops wet feet slipping on the tiles.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -827,7 +843,14 @@
        "b": "Slip. It must slide open easily.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.153,
+        "crop": [
+         0.1312,
+         0.0883,
+         0.7362,
+         0.8517
+        ]
        }
       },
       {
@@ -835,7 +858,14 @@
        "b": "Grip. Rubber or foam stops your hands sliding.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.787,
+        "crop": [
+         0.07,
+         0.2317,
+         0.86,
+         0.6417
+        ]
        }
       },
       {
@@ -847,7 +877,14 @@
        "b": "Grip. Rubber feet stop the mixie moving.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.006,
+        "crop": [
+         0.1625,
+         0.0933,
+         0.675,
+         0.895
+        ]
        }
       },
       {
@@ -855,7 +892,14 @@
        "b": "Grip. A rough rope is easier to hold.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 4.863,
+        "crop": [
+         0.035,
+         0.36,
+         0.93,
+         0.255
+        ]
        }
       },
       {
@@ -863,7 +907,14 @@
        "b": "Slip. Smooth wood and powder let the coins glide.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.197,
+        "crop": [
+         0.12,
+         0.0767,
+         0.76,
+         0.8467
+        ]
        }
       },
       {
@@ -871,7 +922,14 @@
        "b": "Slip. Smooth metal glides over the clothes.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.576,
+        "crop": [
+         0.0988,
+         0.275,
+         0.8038,
+         0.68
+        ]
        }
       },
       {
@@ -879,7 +937,14 @@
        "b": "Grip. Its sole stops the player slipping.",
        "img": {
         "src": "media/cards/using-materials-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.591,
+        "crop": [
+         0.1075,
+         0.2533,
+         0.7975,
+         0.6683
+        ]
        }
       }
      ]
@@ -960,7 +1025,14 @@
        "b": "Needs: see-through, rigid, waterproof. Good material: glass.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.155,
+        "crop": [
+         0.1325,
+         0.0767,
+         0.735,
+         0.8483
+        ]
        }
       },
       {
@@ -968,7 +1040,14 @@
        "b": "Needs: soaks up water, flexible. Good material: cotton.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.317,
+        "crop": [
+         0.1238,
+         0.1933,
+         0.7525,
+         0.7617
+        ]
        }
       },
       {
@@ -976,7 +1055,14 @@
        "b": "Needs: waterproof, flexible. Good material: plastic.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.223,
+        "crop": [
+         0.0838,
+         0.04,
+         0.81,
+         0.8833
+        ]
        }
       },
       {
@@ -984,7 +1070,14 @@
        "b": "Needs: grip. Good material: rubber.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.912,
+        "crop": [
+         0.12,
+         0.2933,
+         0.76,
+         0.53
+        ]
        }
       },
       {
@@ -992,7 +1085,8 @@
        "b": "Needs: slippery, strong, rigid. Good material: steel or plastic.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1000,7 +1094,14 @@
        "b": "Needs: waterproof, strong. Good material: plastic or steel.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.963,
+        "crop": [
+         0.2075,
+         0.1283,
+         0.585,
+         0.81
+        ]
        }
       },
       {
@@ -1008,7 +1109,14 @@
        "b": "Needs: waterproof, flexible, strong. Good material: nylon or polyester umbrella cloth.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.221,
+        "crop": [
+         0.1075,
+         0.0767,
+         0.7862,
+         0.8583
+        ]
        }
       },
       {
@@ -1016,7 +1124,8 @@
        "b": "Needs: grip, waterproof. Good material: rubber or rough plastic.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1024,7 +1133,14 @@
        "b": "Needs: strong, flexible. Good material: canvas or nylon cloth.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.879,
+        "crop": [
+         0.2325,
+         0.11,
+         0.535,
+         0.8117
+        ]
        }
       },
       {
@@ -1032,7 +1148,14 @@
        "b": "Needs: strong, flexible. Good material: nylon or coir rope.",
        "img": {
         "src": "media/cards/using-materials-L2-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.473,
+        "crop": [
+         0.0312,
+         0.1433,
+         0.9375,
+         0.8483
+        ]
        }
       }
      ]

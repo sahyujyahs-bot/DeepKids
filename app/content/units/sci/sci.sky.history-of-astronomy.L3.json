@@ -484,7 +484,8 @@
        "f": "BABYLON: clay tablets from what is now Iraq",
        "img": {
         "src": "media/cards/history-of-astronomy-g1-0-00.jpg",
-        "credit": "Shaunnol, Public domain, via Wikimedia Commons"
+        "credit": "Shaunnol, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       "FOUND OUT: wrote down the sky every night for hundreds of years, and counted in sixties",
@@ -500,7 +501,8 @@
        "f": "CHINA: astronomers of the Song emperors, 1054",
        "img": {
         "src": "media/cards/history-of-astronomy-g1-0-10.jpg",
-        "credit": "NASA/ESA/JPL/Arizona State Univ., public domain"
+        "credit": "NASA/ESA/JPL/Arizona State Univ., public domain",
+        "ar": 1.0
        }
       },
       "FOUND OUT: recorded a 'guest star', an exploding star",
@@ -514,7 +516,8 @@
        "f": "JAIPUR: Jai Singh II, about 1730",
        "img": {
         "src": "media/cards/history-of-astronomy-g1-0-18.jpg",
-        "credit": "Mustang Joe, CC0, via Wikimedia Commons"
+        "credit": "Mustang Joe, CC0, via Wikimedia Commons",
+        "ar": 1.5
        }
       },
       "FOUND OUT: built stone observatories called Jantar Mantar"
@@ -606,7 +609,14 @@
        "b": "About 1 second",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.623,
+        "crop": [
+         0.1288,
+         0.1583,
+         0.7425,
+         0.61
+        ]
        }
       },
       {
@@ -614,7 +624,14 @@
        "b": "About 4 seconds",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.057,
+        "crop": [
+         0.1888,
+         0.1,
+         0.6225,
+         0.785
+        ]
        }
       },
       {
@@ -622,7 +639,14 @@
        "b": "24 minutes",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.231,
+        "crop": [
+         0.17,
+         0.25,
+         0.66,
+         0.715
+        ]
        }
       },
       {
@@ -630,7 +654,8 @@
        "b": "24 hours",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -646,7 +671,8 @@
        "b": "About 29 and a half days",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -654,7 +680,8 @@
        "b": "About 365 days",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -662,7 +689,8 @@
        "b": "About 584 days",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -670,7 +698,8 @@
        "b": "About every 2 and a half to 3 years",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -678,7 +707,8 @@
        "b": "About 18 years",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -686,7 +716,8 @@
        "b": "About 76 years",
        "img": {
         "src": "media/cards/history-of-astronomy-L3-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

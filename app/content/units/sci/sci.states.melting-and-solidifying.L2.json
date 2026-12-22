@@ -1174,7 +1174,14 @@
        "b": "Melt. Solid butter turns into a liquid.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.379,
+        "crop": [
+         0.17,
+         0.1433,
+         0.7725,
+         0.7467
+        ]
        }
       },
       {
@@ -1190,7 +1197,14 @@
        "b": "Melt. Your body warms the chocolate.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.253,
+        "crop": [
+         0.2188,
+         0.2267,
+         0.5625,
+         0.5983
+        ]
        }
       },
       {
@@ -1198,7 +1212,14 @@
        "b": "Set. Coconut oil solidifies in the cold.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.774,
+        "crop": [
+         0.3075,
+         0.2267,
+         0.385,
+         0.6633
+        ]
        }
       },
       {
@@ -1210,7 +1231,14 @@
        "b": "Set. The chocolate cools and solidifies.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.708,
+        "crop": [
+         0.2575,
+         0.0433,
+         0.485,
+         0.9133
+        ]
        }
       },
       {
@@ -1218,7 +1246,8 @@
        "b": "Melt. Hailstones are ice, and the warm road melts them.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1234,7 +1263,8 @@
        "b": "Set. Lava is melted rock. It solidifies as it cools.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1242,7 +1272,14 @@
        "b": "Set. The hot syrup cools and goes hard.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.194,
+        "crop": [
+         0.145,
+         0.31,
+         0.735,
+         0.4467
+        ]
        }
       },
       {
@@ -1338,7 +1375,14 @@
        "b": "A warm room. Ice melts at 0 degrees Celsius.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.877,
+        "crop": [
+         0.2762,
+         0.1767,
+         0.4475,
+         0.68
+        ]
        }
       },
       {
@@ -1346,7 +1390,14 @@
        "b": "A warm room. It is mostly frozen milk and water.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.483,
+        "crop": [
+         0.3512,
+         0.1017,
+         0.2975,
+         0.8217
+        ]
        }
       },
       {
@@ -1354,7 +1405,8 @@
        "b": "A warm room. A hailstone is a ball of ice.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1362,7 +1414,14 @@
        "b": "A warm room. It melts at about 24 degrees Celsius.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.774,
+        "crop": [
+         0.3075,
+         0.2267,
+         0.385,
+         0.6633
+        ]
        }
       },
       {
@@ -1370,7 +1429,14 @@
        "b": "A warm room. Kulfi is frozen milk.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.44,
+        "crop": [
+         0.3575,
+         0.11,
+         0.285,
+         0.8633
+        ]
        }
       },
       {
@@ -1378,7 +1444,14 @@
        "b": "Your warm hand. Chocolate melts a little below the warmth of your body.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.253,
+        "crop": [
+         0.2188,
+         0.2267,
+         0.5625,
+         0.5983
+        ]
        }
       },
       {
@@ -1386,7 +1459,14 @@
        "b": "Your warm hand. Butter melts a little below the warmth of your body.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.831,
+        "crop": [
+         0.0614,
+         0.2864,
+         0.9386,
+         0.6829
+        ]
        }
       },
       {
@@ -1394,7 +1474,14 @@
        "b": "Your warm hand. Ghee softens and melts as it warms.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.82,
+        "crop": [
+         0.3012,
+         0.2433,
+         0.3975,
+         0.6467
+        ]
        }
       },
       {
@@ -1402,7 +1489,8 @@
        "b": "Near a flame. Most candle wax melts at around 45 to 70 degrees Celsius.",
        "img": {
         "src": "media/cards/melting-and-solidifying-g2-1-08.jpg",
-        "credit": "Kansieelina, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Kansieelina, CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.474
        }
       },
       {
@@ -1410,7 +1498,14 @@
        "b": "Near a flame. Crayons are made of wax and colour.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.447,
+        "crop": [
+         0.2125,
+         0.1683,
+         0.575,
+         0.53
+        ]
        }
       },
       {
@@ -1418,7 +1513,8 @@
        "b": "Near a flame. Honeybees make this wax for their honeycomb.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1426,7 +1522,14 @@
        "b": "A furnace. Iron melts at about 1,500 degrees Celsius.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.124,
+        "crop": [
+         0.17,
+         0.3117,
+         0.7275,
+         0.4567
+        ]
        }
       },
       {
@@ -1434,7 +1537,14 @@
        "b": "A furnace. Steel is mostly iron.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.773,
+        "crop": [
+         0.2888,
+         0.1117,
+         0.4738,
+         0.8167
+        ]
        }
       },
       {
@@ -1442,7 +1552,14 @@
        "b": "A furnace. Goldsmiths melt gold at about 1,060 degrees Celsius.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.397,
+        "crop": [
+         0.195,
+         0.21,
+         0.6075,
+         0.58
+        ]
        }
       },
       {
@@ -1450,7 +1567,14 @@
        "b": "A furnace. Glass is made by melting sand in a furnace.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.728,
+        "crop": [
+         0.2825,
+         0.1267,
+         0.435,
+         0.7967
+        ]
        }
       },
       {
@@ -1458,7 +1582,14 @@
        "b": "A furnace, or deep inside the Earth. Melted rock is called lava when it comes out of a volcano.",
        "img": {
         "src": "media/cards/melting-and-solidifying-L2-g2-1-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.145,
+         0.26,
+         0.6975,
+         0.58
+        ]
        }
       }
      ]

@@ -1520,7 +1520,8 @@
        "b": "Pair J. Sound makes a signal, and a loud clap makes a big one.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1552,7 +1553,14 @@
        "b": "Pair E, the sensor half.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       },
       {
@@ -1560,7 +1568,14 @@
        "b": "Pair F, the sensor half.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.236,
+        "crop": [
+         0.1075,
+         0.0433,
+         0.785,
+         0.8467
+        ]
        }
       },
       {
@@ -1568,7 +1583,8 @@
        "b": "Pair G, the sensor half.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1580,7 +1596,14 @@
        "b": "Pair I, the sensor half.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.675,
+        "crop": [
+         0.2688,
+         0.0433,
+         0.4625,
+         0.9133
+        ]
        }
       },
       {
@@ -1588,7 +1611,14 @@
        "b": "Pair J, the sensor half.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.706,
+        "crop": [
+         0.0,
+         0.2183,
+         1.0,
+         0.7817
+        ]
        }
       },
       {
@@ -1596,7 +1626,8 @@
        "b": "Pair K, the sensor half.",
        "img": {
         "src": "media/cards/microcontrollers-L5-g1-0-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

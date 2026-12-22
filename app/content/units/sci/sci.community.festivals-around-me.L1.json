@@ -1399,35 +1399,64 @@
        "f": "Light",
        "img": {
         "src": "media/cards/festivals-around-me-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Colour and pattern",
        "img": {
         "src": "media/cards/festivals-around-me-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.037,
+        "crop": [
+         0.0078,
+         0.1692,
+         0.9867,
+         0.7303
+        ]
        }
       },
       {
        "f": "Food",
        "img": {
         "src": "media/cards/festivals-around-me-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.392,
+        "crop": [
+         0.1,
+         0.0653,
+         0.82,
+         0.8878
+        ]
        }
       },
       {
        "f": "Music",
        "img": {
         "src": "media/cards/festivals-around-me-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.511,
+        "crop": [
+         0.1,
+         0.1357,
+         0.7167,
+         0.7152
+        ]
        }
       },
       {
        "f": "Giving",
        "img": {
         "src": "media/cards/festivals-around-me-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.604,
+        "crop": [
+         0.0878,
+         0.3183,
+         0.8244,
+         0.4774
+        ]
        }
       }
      ]
@@ -1441,7 +1470,8 @@
        "b": "Light",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1449,7 +1479,8 @@
        "b": "Light",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1457,7 +1488,8 @@
        "b": "Light",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1465,7 +1497,8 @@
        "b": "Colour and pattern",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1473,7 +1506,14 @@
        "b": "Colour and pattern",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.488,
+        "crop": [
+         0.0733,
+         0.0787,
+         0.9078,
+         0.9196
+        ]
        }
       },
       {
@@ -1481,7 +1521,14 @@
        "b": "Food",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.0,
+        "crop": [
+         0.0,
+         0.2094,
+         1.0,
+         0.7538
+        ]
        }
       },
       {
@@ -1489,7 +1536,14 @@
        "b": "Food",
        "img": {
         "src": "media/cards/festivals-around-me-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.027,
+        "crop": [
+         0.0,
+         0.2194,
+         1.0,
+         0.7437
+        ]
        }
       },
       {
@@ -1501,7 +1555,8 @@
        "b": "Music",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g1-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1509,7 +1564,8 @@
        "b": "Music",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g1-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1612,7 +1668,14 @@
        "b": "Shrinks. Each guest's piece is smaller than if there were only two guests.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.703,
+        "crop": [
+         0.07,
+         0.2583,
+         0.86,
+         0.6733
+        ]
        }
       },
       {
@@ -1620,7 +1683,8 @@
        "b": "Stays whole. Each listener hears all of it.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1628,7 +1692,14 @@
        "b": "Shrinks. The more bowls, the less in each.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.092,
+        "crop": [
+         0.1737,
+         0.1683,
+         0.6525,
+         0.7967
+        ]
        }
       },
       {
@@ -1636,7 +1707,8 @@
        "b": "Stays whole. More people looking does not make the light less.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1644,7 +1716,8 @@
        "b": "Stays whole. Looking does not use up any of it.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1652,7 +1725,8 @@
        "b": "Shrinks. Each handful is smaller when there are more hands.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1660,7 +1734,8 @@
        "b": "Stays whole. Every child hears the whole story.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1672,7 +1747,14 @@
        "b": "Shrinks. Each handful is used up.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.388,
+        "crop": [
+         0.07,
+         0.1133,
+         0.8725,
+         0.8383
+        ]
        }
       },
       {
@@ -1680,7 +1762,8 @@
        "b": "Stays whole. You still know it after you teach it.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1692,7 +1775,14 @@
        "b": "Shrinks. The more glasses, the less in each.",
        "img": {
         "src": "media/cards/festivals-around-me-L1-g2-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.965,
+        "crop": [
+         0.0738,
+         0.265,
+         0.8525,
+         0.5783
+        ]
        }
       }
      ]

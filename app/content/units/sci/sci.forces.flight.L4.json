@@ -747,7 +747,14 @@
        "b": "Pitch down. The elevator goes down, the tail is pushed up and the nose dips.",
        "img": {
         "src": "media/cards/flight-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.439,
+        "crop": [
+         0.0725,
+         0.0917,
+         0.8938,
+         0.8283
+        ]
        }
       },
       {
@@ -783,7 +790,14 @@
        "b": "In a dive, the plane speeds up fast and the drag rises with the speed.",
        "img": {
         "src": "media/cards/flight-L4-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.002,
+        "crop": [
+         0.1312,
+         0.075,
+         0.585,
+         0.7783
+        ]
        }
       },
       {

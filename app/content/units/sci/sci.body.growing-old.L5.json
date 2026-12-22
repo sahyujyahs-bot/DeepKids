@@ -1131,7 +1131,14 @@
        "b": "About 1 day. Her young live for a year or more in the water, but the adult lives only a short time.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.639,
+        "crop": [
+         0.0,
+         0.1867,
+         1.0,
+         0.8133
+        ]
        }
       },
       {
@@ -1139,7 +1146,14 @@
        "b": "About 2 months.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.41,
+        "crop": [
+         0.2188,
+         0.2617,
+         0.49,
+         0.4633
+        ]
        }
       },
       {
@@ -1147,7 +1161,14 @@
        "b": "About 4 to 5 months. She grows, makes seed and then dies.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.594,
+        "crop": [
+         0.0,
+         0.1633,
+         1.0,
+         0.8367
+        ]
        }
       },
       {
@@ -1155,7 +1176,14 @@
        "b": "About 2 years.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.005,
+        "crop": [
+         0.0,
+         0.335,
+         1.0,
+         0.665
+        ]
        }
       },
       {
@@ -1163,7 +1191,14 @@
        "b": "About 10 to 15 years.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.985,
+        "crop": [
+         0.0,
+         0.3283,
+         1.0,
+         0.6717
+        ]
        }
       },
       {
@@ -1171,7 +1206,8 @@
        "b": "More than 30 years. Scientists are still arguing about whether they age at all.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1179,7 +1215,8 @@
        "b": "41 years has been recorded. He weighs only a few grams.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1187,7 +1224,14 @@
        "b": "60 years or more.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.794,
+        "crop": [
+         0.0,
+         0.2567,
+         1.0,
+         0.7433
+        ]
        }
       },
       {
@@ -1195,7 +1239,14 @@
        "b": "At least 70 years. She was ringed in 1956 and was still raising a chick.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.015,
+        "crop": [
+         0.0,
+         0.3383,
+         1.0,
+         0.6617
+        ]
        }
       },
       {
@@ -1203,7 +1254,8 @@
        "b": "About 80 years in a long life. For this game use 80. The longest known human life was about 122 years.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1211,7 +1263,8 @@
        "b": "Well over 100 years. For this game use 120.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1219,7 +1272,14 @@
        "b": "More than 150 years.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.852,
+        "crop": [
+         0.0,
+         0.28,
+         1.0,
+         0.72
+        ]
        }
       },
       {
@@ -1227,7 +1287,14 @@
        "b": "More than 200 years, say scientists, who read the age from chemistry and old harpoon points.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.882,
+        "crop": [
+         0.09,
+         0.2567,
+         0.7388,
+         0.5233
+        ]
        }
       },
       {
@@ -1235,7 +1302,8 @@
        "b": "About 270 years or more, estimated by scientists.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1243,7 +1311,8 @@
        "b": "More than 2,300 years. Old chronicles say she was planted in 288 BCE.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1251,7 +1320,8 @@
        "b": "More than 4,800 years.",
        "img": {
         "src": "media/cards/growing-old-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

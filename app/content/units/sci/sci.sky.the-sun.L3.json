@@ -443,7 +443,14 @@
        "b": "SAFE. You look at the picture the pinhole makes, with your back to the Sun.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.319,
+        "crop": [
+         0.0864,
+         0.0,
+         0.9136,
+         0.9233
+        ]
        }
       },
       {
@@ -455,7 +462,14 @@
        "b": "SAFE. They are made for looking at the Sun.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.977,
+        "crop": [
+         0.07,
+         0.06,
+         0.86,
+         0.58
+        ]
        }
       },
       {
@@ -475,7 +489,14 @@
        "b": "SAFE. It is dark enough to block almost all of the Sun's light.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.549,
+        "crop": [
+         0.1825,
+         0.2267,
+         0.635,
+         0.5467
+        ]
        }
       },
       {
@@ -483,7 +504,14 @@
        "b": "NOT SAFE. They still let through far too much light.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.657,
+        "crop": [
+         0.0462,
+         0.0267,
+         0.8325,
+         0.67
+        ]
        }
       },
       {
@@ -491,7 +519,14 @@
        "b": "NOT SAFE. Even many pairs let through far too much light.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.54,
+        "crop": [
+         0.1162,
+         0.1683,
+         0.7662,
+         0.6633
+        ]
        }
       },
       {
@@ -499,7 +534,14 @@
        "b": "NOT SAFE. Binoculars gather even more light into the eye.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.834,
+        "crop": [
+         0.2862,
+         0.1067,
+         0.4275,
+         0.6833
+        ]
        }
       },
       {
@@ -511,7 +553,8 @@
        "b": "NOT SAFE. Even one second can harm the retina.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -519,7 +562,14 @@
        "b": "NOT SAFE. It lets through far too much light, and some harmful light we cannot see.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.047,
+        "crop": [
+         0.2062,
+         0.1267,
+         0.5863,
+         0.7467
+        ]
        }
       },
       {
@@ -531,7 +581,8 @@
        "b": "NOT SAFE. The lens would gather the Sun's light into your eye.",
        "img": {
         "src": "media/cards/the-sun-g1-0-15.jpg",
-        "credit": "Tomomarusan, CC BY 2.5, via Wikimedia Commons"
+        "credit": "Tomomarusan, CC BY 2.5, via Wikimedia Commons",
+        "ar": 0.631
        }
       },
       {
@@ -539,7 +590,14 @@
        "b": "NOT SAFE. Sunlight comes straight through the scratch or hole.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.16,
+        "crop": [
+         0.12,
+         0.0217,
+         0.76,
+         0.8733
+        ]
        }
       },
       {
@@ -551,7 +609,14 @@
        "b": "NOT SAFE. The camera's lens gathers the Sun's light into your eye.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.266,
+        "crop": [
+         0.145,
+         0.0333,
+         0.7675,
+         0.8083
+        ]
        }
       },
       {
@@ -559,7 +624,14 @@
        "b": "NOT SAFE. A CD lets through far too much light.",
        "img": {
         "src": "media/cards/the-sun-L3-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2075,
+         0.11,
+         0.585,
+         0.78
+        ]
        }
       }
      ]

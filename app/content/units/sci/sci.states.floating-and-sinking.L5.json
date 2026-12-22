@@ -1218,7 +1218,14 @@
        "b": "Density: about 0.2 grams per cubic centimetre. Floats in water, very high.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.702,
+        "crop": [
+         0.0,
+         0.2167,
+         1.0,
+         0.7833
+        ]
        }
       },
       {
@@ -1226,7 +1233,14 @@
        "b": "Density: about 0.5 grams per cubic centimetre. Floats in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.26,
+        "crop": [
+         0.0,
+         0.41,
+         1.0,
+         0.59
+        ]
        }
       },
       {
@@ -1234,7 +1248,14 @@
        "b": "Density: about 0.91 grams per cubic centimetre. Floats on water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.717,
+        "crop": [
+         0.0,
+         0.2233,
+         1.0,
+         0.7767
+        ]
        }
       },
       {
@@ -1242,7 +1263,14 @@
        "b": "Density: about 0.92 grams per cubic centimetre. Floats in water, with most of it under.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.401,
+        "crop": [
+         0.16,
+         0.1667,
+         0.69,
+         0.6567
+        ]
        }
       },
       {
@@ -1250,7 +1278,14 @@
        "b": "Density: about 0.95 grams per cubic centimetre. Floats in water, just.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.795,
+        "crop": [
+         0.2812,
+         0.1233,
+         0.4375,
+         0.7333
+        ]
        }
       },
       {
@@ -1258,7 +1293,14 @@
        "b": "Density: about 1.03 grams per cubic centimetre. A little denser than water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -1266,7 +1308,8 @@
        "b": "Density: about 1.03 grams per cubic centimetre. A little denser than fresh water, so ships float higher in it.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1274,7 +1317,14 @@
        "b": "Density: about 1.1 grams per cubic centimetre. Sinks in water, slowly.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.145,
+        "crop": [
+         0.0,
+         0.3783,
+         1.0,
+         0.6217
+        ]
        }
       },
       {
@@ -1282,7 +1332,14 @@
        "b": "Density: about 1.4 grams per cubic centimetre. Much denser than water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -1290,7 +1347,14 @@
        "b": "Density: about 1.9 grams per cubic centimetre. Sinks in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.909,
+        "crop": [
+         0.0,
+         0.5417,
+         1.0,
+         0.4583
+        ]
        }
       },
       {
@@ -1298,7 +1362,14 @@
        "b": "Density: about 2.5 grams per cubic centimetre. Sinks in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.98,
+        "crop": [
+         0.0,
+         0.3267,
+         1.0,
+         0.6733
+        ]
        }
       },
       {
@@ -1306,7 +1377,14 @@
        "b": "Density: about 2.7 grams per cubic centimetre. Sinks in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.26,
+        "crop": [
+         0.0,
+         0.41,
+         1.0,
+         0.59
+        ]
        }
       },
       {
@@ -1314,7 +1392,14 @@
        "b": "Density: about 7.8 grams per cubic centimetre. Sinks in water as a solid block. A steel ship floats, because its hull holds so much air.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.856,
+        "crop": [
+         0.0,
+         0.2817,
+         1.0,
+         0.7183
+        ]
        }
       },
       {
@@ -1322,7 +1407,14 @@
        "b": "Density: about 7.9 grams per cubic centimetre. Sinks in water as a solid block.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.241,
+        "crop": [
+         0.0,
+         0.405,
+         1.0,
+         0.595
+        ]
        }
       },
       {
@@ -1330,7 +1422,14 @@
        "b": "Density: about 8.9 grams per cubic centimetre. Sinks in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.133,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.625
+        ]
        }
       },
       {
@@ -1338,7 +1437,14 @@
        "b": "Density: about 10.5 grams per cubic centimetre. Sinks in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.105,
+        "crop": [
+         0.0,
+         0.3667,
+         1.0,
+         0.6333
+        ]
        }
       },
       {
@@ -1346,7 +1452,14 @@
        "b": "Density: about 11.3 grams per cubic centimetre. Sinks in water.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.699,
+        "crop": [
+         0.0,
+         0.215,
+         1.0,
+         0.785
+        ]
        }
       },
       {
@@ -1354,7 +1467,14 @@
        "b": "Density: about 19.3 grams per cubic centimetre. Sinks in water. It is one of the densest everyday metals.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.105,
+        "crop": [
+         0.0,
+         0.3667,
+         1.0,
+         0.6333
+        ]
        }
       }
      ]
@@ -1368,7 +1488,14 @@
        "b": "Density: 1.0 gram per cubic centimetre. Cards above it float in water. Cards below it sink.",
        "img": {
         "src": "media/cards/floating-and-sinking-L5-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       }
      ]

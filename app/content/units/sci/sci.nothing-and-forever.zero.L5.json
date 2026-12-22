@@ -1309,140 +1309,280 @@
        "f": "Wall: 0",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 0",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 0",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 0",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 1",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 1",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 1",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 1",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 2",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 2",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 2",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 2",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 3",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 3",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 3",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 3",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 4",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 4",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 6",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       },
       {
        "f": "Wall: 6",
        "img": {
         "src": "media/cards/L5-zero-g1-0-wall6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0562,
+         0.175,
+         0.8875,
+         0.6833
+        ]
        }
       }
      ]

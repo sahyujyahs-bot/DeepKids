@@ -915,7 +915,14 @@
        "b": "Keys. The keys hit each other.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.714,
+        "crop": [
+         0.2888,
+         0.15,
+         0.415,
+         0.775
+        ]
        }
       },
       {
@@ -923,7 +930,14 @@
        "b": "Paper. The paper rips apart.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.197,
+        "crop": [
+         0.12,
+         0.11,
+         0.76,
+         0.8467
+        ]
        }
       },
       {
@@ -935,7 +949,8 @@
        "b": "Hands. Your hands hit each other.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -943,7 +958,14 @@
        "b": "A door. The door hits its frame.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.984,
+        "crop": [
+         0.2312,
+         0.0417,
+         0.675,
+         0.915
+        ]
        }
       },
       {
@@ -951,7 +973,14 @@
        "b": "A pencil. The pencil hits the table.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.5,
+        "crop": [
+         0.0,
+         0.4667,
+         1.0,
+         0.5333
+        ]
        }
       },
       {
@@ -959,7 +988,14 @@
        "b": "A zip. Its little teeth click together.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.545,
+        "crop": [
+         0.07,
+         0.1267,
+         0.865,
+         0.7467
+        ]
        }
       },
       {
@@ -967,7 +1003,8 @@
        "b": "Hands. Your hands rub against each other.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -975,7 +1012,14 @@
        "b": "A plastic bag. It crinkles as it folds.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.922,
+        "crop": [
+         0.2412,
+         0.1633,
+         0.535,
+         0.7733
+        ]
        }
       },
       {
@@ -983,7 +1027,8 @@
        "b": "Breath. Air rushes out of your mouth.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -991,7 +1036,14 @@
        "b": "A coin. It hits the floor and bounces.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.495,
+        "crop": [
+         0.0,
+         0.1083,
+         1.0,
+         0.8917
+        ]
        }
       },
       {
@@ -999,7 +1051,14 @@
        "b": "A bottle of chana. The chana hits the inside of the bottle.",
        "img": {
         "src": "media/cards/sources-of-sound-L1-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.479,
+        "crop": [
+         0.3325,
+         0.0233,
+         0.335,
+         0.9333
+        ]
        }
       }
      ]

@@ -486,7 +486,8 @@
        "b": "Conductor. Copper has free electrons, and very little holds them back.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -494,7 +495,14 @@
        "b": "Conductor. Steel is a metal, with electrons free to move through the whole spoon.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.531,
+        "crop": [
+         0.3875,
+         0.04,
+         0.2975,
+         0.7467
+        ]
        }
       },
       {
@@ -502,7 +510,8 @@
        "b": "Conductor. The foil is aluminium, the same metal as the big power lines across the country.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -510,7 +519,14 @@
        "b": "Conductor. Coins are made of metal.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.245,
+         0.16,
+         0.51,
+         0.68
+        ]
        }
       },
       {
@@ -522,7 +538,14 @@
        "b": "Conductor. Sea water is full of ions from dissolved salt.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.947,
+        "crop": [
+         0.2438,
+         0.1683,
+         0.5125,
+         0.7217
+        ]
        }
       },
       {
@@ -530,7 +553,14 @@
        "b": "Conductor. Gold is one of the best. The tiny contacts inside a phone are coated with it.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.079,
+        "crop": [
+         0.2275,
+         0.1967,
+         0.545,
+         0.6733
+        ]
        }
       },
       {
@@ -538,7 +568,14 @@
        "b": "Conductor. The pins must carry the current from the socket into the cord.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.731,
+        "crop": [
+         0.295,
+         0.2083,
+         0.41,
+         0.7483
+        ]
        }
       },
       {
@@ -546,7 +583,14 @@
        "b": "Conductor. Iron is a metal.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.517,
+        "crop": [
+         0.2112,
+         0.2033,
+         0.6012,
+         0.5283
+        ]
        }
       },
       {
@@ -558,7 +602,14 @@
        "b": "Insulator. Every electron in the plastic is held in place. The coat keeps the current in the copper.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.036,
+        "crop": [
+         0.08,
+         0.2417,
+         0.84,
+         0.55
+        ]
        }
       },
       {
@@ -570,7 +621,14 @@
        "b": "Insulator. Dry wood has almost no free charges.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.531,
+        "crop": [
+         0.3875,
+         0.04,
+         0.2975,
+         0.7467
+        ]
        }
       },
       {
@@ -578,7 +636,14 @@
        "b": "Insulator. Cold glass holds its charges in place.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.245,
+         0.16,
+         0.51,
+         0.68
+        ]
        }
       },
       {
@@ -586,7 +651,14 @@
        "b": "Insulator. Dry cotton has no free charges.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.068,
+        "crop": [
+         0.2075,
+         0.135,
+         0.585,
+         0.73
+        ]
        }
       },
       {
@@ -594,7 +666,14 @@
        "b": "Insulator. The discs hold the bare live wire away from the steel tower.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.313,
+        "crop": [
+         0.0338,
+         0.0267,
+         0.9325,
+         0.9467
+        ]
        }
       },
       {
@@ -602,7 +681,14 @@
        "b": "Insulator. The cover stands between your finger and the live metal behind.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.804,
+        "crop": [
+         0.295,
+         0.16,
+         0.41,
+         0.68
+        ]
        }
       },
       {
@@ -610,7 +696,8 @@
        "b": "Insulator. Wax was one of the first insulators people found.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -618,7 +705,14 @@
        "b": "It depends on the push and on the minerals in the water. A 3 volt bulb tester stays dark. An LED glows faintly. At 230 volts, tap water carries a deadly current.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.634,
+        "crop": [
+         0.3062,
+         0.0433,
+         0.3875,
+         0.815
+        ]
        }
       },
       {
@@ -630,7 +724,14 @@
        "b": "It depends on water. A dead dry branch insulates. A living branch full of sap, or any wet branch, conducts.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.397,
+        "crop": [
+         0.0825,
+         0.1433,
+         0.835,
+         0.7967
+        ]
        }
       },
       {
@@ -638,7 +739,8 @@
        "b": "It depends on the push and on wetness. At 3 volts, dry skin lets almost nothing through. Wet skin at 230 volts lets through enough to kill.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-21.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -646,7 +748,14 @@
        "b": "It depends on what the string is made of and whether it is wet. Dry cotton insulates. Wet string or string coated with metal conducts. Never fly a kite near power lines.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-22.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.384,
+        "crop": [
+         0.0461,
+         0.0818,
+         0.9539,
+         0.9182
+        ]
        }
       },
       {
@@ -654,7 +763,14 @@
        "b": "It depends on what the engineers ask of it. Silicon is a semiconductor. A tiny push from a neighbouring part switches it between conducting and not conducting.",
        "img": {
         "src": "media/cards/conductors-and-insulators-L4-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.276,
+        "crop": [
+         0.22,
+         0.2083,
+         0.56,
+         0.585
+        ]
        }
       }
      ]

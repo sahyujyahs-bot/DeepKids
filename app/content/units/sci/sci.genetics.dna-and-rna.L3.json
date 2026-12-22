@@ -461,168 +461,222 @@
        "f": "SEED: a tiny round mustard seed",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-00.jpg",
-        "credit": "Miansari66, Public domain, via Wikimedia Commons"
+        "credit": "Miansari66, Public domain, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
        "f": "PLANT: mustard, with yellow flowers and thin pods",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-01.jpg",
-        "credit": "WATANABE Hitoshi 渡辺仁, CC BY, via iNaturalist"
+        "credit": "WATANABE Hitoshi 渡辺仁, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "SEED: a yellow-brown methi seed",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-02.jpg",
-        "credit": "Miansari66, Public domain, via Wikimedia Commons"
+        "credit": "Miansari66, Public domain, via Wikimedia Commons",
+        "ar": 1.333
        }
       },
       {
        "f": "PLANT: methi, with small leaves in threes",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-03.jpg",
-        "credit": "Prof. Dr. Otto Wilhelm Thomé derivative work: Ninjatacoshell (talk), Public domain, via Wikimedia Commons"
+        "credit": "Prof. Dr. Otto Wilhelm Thomé derivative work: Ninjatacoshell (talk), Public domain, via Wikimedia Commons",
+        "ar": 0.606
        }
       },
       {
        "f": "SEED: a green moong bean",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-04.jpg",
-        "credit": "David E Mead, CC0, via Wikimedia Commons"
+        "credit": "David E Mead, CC0, via Wikimedia Commons",
+        "ar": 1.333
        }
       },
       {
        "f": "PLANT: moong, with long thin hairy pods",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-05.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.364
        }
       },
       {
        "f": "SEED: a brown, shiny tamarind seed",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-06.jpg",
-        "credit": "Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons"
+        "credit": "Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
        "f": "PLANT: a tall tamarind tree, with tiny leaflets and curved brown pods",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-07.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "SEED: a coconut",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-08.jpg",
-        "credit": "phiroza, CC BY, via iNaturalist"
+        "credit": "phiroza, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "PLANT: a coconut palm, with long feathery leaves",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-09.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "SEED: a big flat mango stone",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.575,
+        "crop": [
+         0.25,
+         0.2883,
+         0.5,
+         0.4233
+        ]
        }
       },
       {
        "f": "PLANT: a mango tree, with long dark green leaves",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-11.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "SEED: a jackfruit seed",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.915,
+        "crop": [
+         0.2612,
+         0.3433,
+         0.505,
+         0.3517
+        ]
        }
       },
       {
        "f": "PLANT: a jackfruit tree, with huge spiky fruits on the trunk",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-13.jpg",
-        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 0.993
        }
       },
       {
        "f": "SEED: a tiny flat tomato seed",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.141,
+        "crop": [
+         0.2525,
+         0.2483,
+         0.5275,
+         0.6167
+        ]
        }
       },
       {
        "f": "PLANT: a tomato plant, with yellow flowers and red fruits",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-15.jpg",
-        "credit": "Aryan K, CC BY, via iNaturalist"
+        "credit": "Aryan K, CC BY, via iNaturalist",
+        "ar": 0.749
        }
       },
       {
        "f": "SEED: a grain of paddy, rice still in the husk",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-16.jpg",
-        "credit": "Utain Pummarin, CC BY, via iNaturalist"
+        "credit": "Utain Pummarin, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "PLANT: a rice plant, with long thin leaves, standing in water",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-17.jpg",
-        "credit": "Nihal Mahesh, CC BY, via iNaturalist"
+        "credit": "Nihal Mahesh, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "SEED: a striped sunflower seed",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-18.jpg",
-        "credit": "Mx. Granger, CC0, via Wikimedia Commons"
+        "credit": "Mx. Granger, CC0, via Wikimedia Commons",
+        "ar": 1.331
        }
       },
       {
        "f": "PLANT: a sunflower, with a big yellow flower head",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-19.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 2.206
        }
       },
       {
        "f": "SEED: a small oval neem seed",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-20.jpg",
-        "credit": "P Jeganathan, CC BY, via iNaturalist"
+        "credit": "P Jeganathan, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "PLANT: a neem tree, with leaves like small toothed blades along a stalk",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-21.jpg",
-        "credit": "Santhosh T, CC BY, via iNaturalist"
+        "credit": "Santhosh T, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "SEED: a hard lotus seed",
        "img": {
         "src": "media/cards/dna-and-rna-L3-g2-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.066,
+        "crop": [
+         0.2388,
+         0.3517,
+         0.545,
+         0.3517
+        ]
        }
       },
       {
        "f": "PLANT: a lotus, with round leaves floating on a pond",
        "img": {
         "src": "media/cards/dna-and-rna-g2-0-23.jpg",
-        "credit": "Tom Field, CC BY, via iNaturalist"
+        "credit": "Tom Field, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       }
      ]

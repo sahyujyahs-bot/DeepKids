@@ -1068,7 +1068,14 @@
        "b": "Danger. Freeze and shout: Never poke anything into a socket.",
        "img": {
         "src": "media/cards/electrical-safety-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.164,
+        "crop": [
+         0.08,
+         0.0917,
+         0.79,
+         0.905
+        ]
        }
       },
       {
@@ -1084,7 +1091,14 @@
        "b": "Safe. Keep moving. Cells are weak and safe to hold.",
        "img": {
         "src": "media/cards/electrical-safety-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.082,
+        "crop": [
+         0.2112,
+         0.11,
+         0.6925,
+         0.8533
+        ]
        }
       },
       {
@@ -1092,7 +1106,14 @@
        "b": "Danger. Freeze and shout: Move away. Call a grown-up.",
        "img": {
         "src": "media/cards/electrical-safety-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.313,
+        "crop": [
+         0.085,
+         0.1267,
+         0.86,
+         0.8733
+        ]
        }
       },
       {
@@ -1104,7 +1125,14 @@
        "b": "Danger. Freeze and shout: Do not touch. Tell a grown-up.",
        "img": {
         "src": "media/cards/electrical-safety-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.36,
+        "crop": [
+         0.0499,
+         0.0,
+         0.9501,
+         0.9309
+        ]
        }
       },
       {
@@ -1112,7 +1140,14 @@
        "b": "Safe for the crows. Keep moving. They touch only one wire.",
        "img": {
         "src": "media/cards/electrical-safety-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.133,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.625
+        ]
        }
       },
       {

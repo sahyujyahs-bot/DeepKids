@@ -1068,7 +1068,14 @@
        "b": "Weight, down. Support force, up. Equal and opposite, so the forces on the book are balanced.",
        "img": {
         "src": "media/cards/everyday-forces-L4-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.871,
+        "crop": [
+         0.1812,
+         0.5267,
+         0.6362,
+         0.4533
+        ]
        }
       },
       {
@@ -1088,7 +1095,14 @@
        "b": "Weight, down. Air resistance, up. They are equal, so the raindrop stops speeding up.",
        "img": {
         "src": "media/cards/everyday-forces-L4-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.573,
+        "crop": [
+         0.3012,
+         0.0,
+         0.3975,
+         0.925
+        ]
        }
       },
       {
@@ -1108,7 +1122,8 @@
        "b": "Weight, down. Support force from the floor, up. They are equal.",
        "img": {
         "src": "media/cards/everyday-forces-L4-g1-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1120,7 +1135,14 @@
        "b": "Weight, down. Upthrust, up. They are equal.",
        "img": {
         "src": "media/cards/everyday-forces-L4-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       },
       {

@@ -799,7 +799,8 @@
        "b": "Hot. The flame is very hot, and the heat makes the glow.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -807,7 +808,8 @@
        "b": "Made by chemistry. Living light needs no light shining on it.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -823,7 +825,8 @@
        "b": "Only bounced. The Moon sends back sunlight and makes no light.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -839,7 +842,14 @@
        "b": "Hot. A thin wire is heated until it glows.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.89,
+        "crop": [
+         0.2225,
+         0.025,
+         0.5375,
+         0.805
+        ]
        }
       },
       {
@@ -855,7 +865,8 @@
        "b": "Sent back at once. Their hard outer skin sends out blue-green light under UV. It stops when the torch is off.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -871,7 +882,8 @@
        "b": "Hot. The burning chemicals glow because they are extremely hot.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -895,7 +907,8 @@
        "b": "Hot. Very hot iron glows red.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -923,7 +936,14 @@
        "b": "Sent back at once. Inside the tube, UV light makes a white powder glow. That is why it is called a fluorescent tube.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-24.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.92,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.4567
+        ]
        }
       },
       {
@@ -931,7 +951,8 @@
        "b": "Hot. The Sun's surface is extremely hot, and the heat makes the light.",
        "img": {
         "src": "media/cards/living-light-L4-g2-0-25.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]

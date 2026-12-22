@@ -2876,7 +2876,14 @@
        "b": "Main answer: The first minutes of the universe. Why: It formed in the first minutes of the universe.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.106,
+        "crop": [
+         0.3146,
+         0.0472,
+         0.6083,
+         0.7333
+        ]
        }
       },
       {
@@ -2884,7 +2891,8 @@
        "b": "Main answer: The first minutes of the universe. Why: A little lithium formed in the first minutes.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2892,7 +2900,8 @@
        "b": "Main answer: The first minutes of the universe. Also fair: Inside stars, or when a big star explodes. Why: Most formed in the first minutes. Stars make some more.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2900,7 +2909,8 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: The Sun joins hydrogen into helium.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2908,7 +2918,14 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: Older hotter stars join helium into carbon.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.915,
+        "crop": [
+         0.3625,
+         0.0472,
+         0.5604,
+         0.8167
+        ]
        }
       },
       {
@@ -2916,7 +2933,14 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: Stars build oxygen from helium.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.217,
+        "crop": [
+         0.1062,
+         0.0472,
+         0.8167,
+         0.8944
+        ]
        }
       },
       {
@@ -2924,7 +2948,14 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: Calcium was made in stars.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e7.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.294,
+        "crop": [
+         0.2354,
+         0.0472,
+         0.6875,
+         0.7083
+        ]
        }
       },
       {
@@ -2932,7 +2963,14 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: Big stars build elements up to iron and then explode.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e8.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.95,
+        "crop": [
+         0.3271,
+         0.0472,
+         0.5958,
+         0.8361
+        ]
        }
       },
       {
@@ -2940,7 +2978,8 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: It cannot be older than a few million years, so stars made it recently.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e9.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2948,7 +2987,8 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: Red giant stars add neutrons slowly to iron to make barium.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2956,7 +2996,14 @@
        "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: Colliding neutron stars make gold, but where most is made is still argued. Exploding stars were the older guess.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.098,
+        "crop": [
+         0.3146,
+         0.0472,
+         0.6083,
+         0.7389
+        ]
        }
       },
       {
@@ -2964,7 +3011,14 @@
        "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It is made in a flood of neutrons, probably in neutron star collisions.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.778,
+        "crop": [
+         0.0042,
+         0.0472,
+         0.9188,
+         0.6889
+        ]
        }
       },
       {
@@ -2972,7 +3026,14 @@
        "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It was made in a flood of neutrons before the Sun formed.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.968,
+        "crop": [
+         0.2312,
+         0.0472,
+         0.6917,
+         0.9528
+        ]
        }
       },
       {
@@ -2980,7 +3041,8 @@
        "b": "Main answer: Colliding neutron stars. Why: It was picked out of the light in 2019.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2988,7 +3050,8 @@
        "b": "Main answer: Cosmic rays smashing bigger atoms. Why: It is thought to form when fast particles smash carbon and oxygen nuclei.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2996,7 +3059,14 @@
        "b": "Main answer: Cosmic rays smashing bigger atoms. Why: Cosmic rays hitting the air and rock make it.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.146,
+        "crop": [
+         0.1062,
+         0.0472,
+         0.8167,
+         0.95
+        ]
        }
       },
       {
@@ -3004,7 +3074,14 @@
        "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It formed underground from the slow breaking up of uranium and thorium.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.239,
+        "crop": [
+         0.1354,
+         0.0472,
+         0.7875,
+         0.8472
+        ]
        }
       },
       {
@@ -3012,7 +3089,14 @@
        "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made in rocks by radioactive potassium and leaked out.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.283,
+        "crop": [
+         0.1104,
+         0.0472,
+         0.8125,
+         0.8444
+        ]
        }
       },
       {
@@ -3020,7 +3104,14 @@
        "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made there by uranium breaking down over a long time.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.88,
+        "crop": [
+         0.2938,
+         0.0472,
+         0.6292,
+         0.9528
+        ]
        }
       },
       {
@@ -3028,7 +3119,14 @@
        "b": "Main answer: Inside stars, or when a big star explodes. Why: Heavy stars build silicon on the way to iron.",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.422,
+        "crop": [
+         0.0229,
+         0.0472,
+         0.9542,
+         0.8944
+        ]
        }
       }
      ]
@@ -3041,35 +3139,46 @@
        "f": "The first minutes of the universe",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o0.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Inside stars, or when a big star explodes",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Colliding neutron stars",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Cosmic rays smashing bigger atoms",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Slow breakdown of radioactive atoms in rock",
        "img": {
         "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.707,
+        "crop": [
+         0.1479,
+         0.3083,
+         0.7042,
+         0.55
+        ]
        }
       }
      ]

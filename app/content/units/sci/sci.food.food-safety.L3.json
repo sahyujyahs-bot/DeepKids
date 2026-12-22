@@ -702,7 +702,14 @@
        "b": "KEEP. Dry flour has no water for microbes. It stays good while it stays dry.",
        "img": {
         "src": "media/cards/food-safety-L3-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.006,
+        "crop": [
+         0.1988,
+         0.1667,
+         0.6025,
+         0.7983
+        ]
        }
       }
      ]

@@ -1717,14 +1717,28 @@
        "f": "MAKER: Carved about 2,250 years ago for the emperor Ashoka, at Sarnath.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-pillar.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.967,
+        "crop": [
+         0.325,
+         0.1889,
+         0.5479,
+         0.7556
+        ]
        }
       },
       {
        "f": "SYMBOL: The committee that drafted the Constitution.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-committee.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.817,
+        "crop": [
+         0.0854,
+         0.25,
+         0.8292,
+         0.6083
+        ]
        }
       },
       "MAKER: Chaired by B. R. Ambedkar, born into a Dalit family.",
@@ -1732,14 +1746,28 @@
        "f": "SYMBOL: The first working draft of the Constitution.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-first-draft.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.941,
+        "crop": [
+         0.275,
+         0.1222,
+         0.5312,
+         0.7528
+        ]
        }
       },
       {
        "f": "MAKER: B. N. Rau, a civil servant whose part is seldom told.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-rau-draft.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.467,
+        "crop": [
+         0.1271,
+         0.2528,
+         0.7458,
+         0.6778
+        ]
        }
       },
       "SYMBOL: The only Dalit woman in the Constituent Assembly.",
@@ -1748,56 +1776,112 @@
        "f": "SYMBOL: An adivasi voice in the Assembly and a hockey captain who won gold in 1928.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-hockey.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.04,
+        "crop": [
+         0.2,
+         0.0722,
+         0.6521,
+         0.8361
+        ]
        }
       },
       {
        "f": "MAKER: Jaipal Singh Munda.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-hockey.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.04,
+        "crop": [
+         0.2,
+         0.0722,
+         0.6521,
+         0.8361
+        ]
        }
       },
       {
        "f": "SYMBOL: The national anthem 'Jana Gana Mana', first sung in 1911.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-song-notes.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.326,
+        "crop": [
+         0.1062,
+         0.1111,
+         0.7875,
+         0.7917
+        ]
        }
       },
       {
        "f": "MAKER: Words by Rabindranath Tagore.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-writer-pen.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.523,
+        "crop": [
+         0.1604,
+         0.225,
+         0.6917,
+         0.6056
+        ]
        }
       },
       {
        "f": "SYMBOL: The national song 'Vande Mataram', printed in a novel in 1882.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-song-book.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.461,
+        "crop": [
+         0.1271,
+         0.2056,
+         0.7458,
+         0.6806
+        ]
        }
       },
       {
        "f": "MAKER: Bankim Chandra Chattopadhyay.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-writer-book.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.693,
+        "crop": [
+         0.1396,
+         0.2972,
+         0.7125,
+         0.5611
+        ]
        }
       },
       {
        "f": "SYMBOL: The national calendar, in use on official papers since 1957.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-calendar.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.0229,
+         0.0861,
+         0.9042,
+         0.9111
+        ]
        }
       },
       {
        "f": "MAKER: A committee led by the astrophysicist Meghnad Saha.",
        "img": {
         "src": "media/cards/national-identity-L5-g1-0-calendar.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.0229,
+         0.0861,
+         0.9042,
+         0.9111
+        ]
        }
       }
      ]
@@ -1810,28 +1894,56 @@
        "f": "QUESTION: Who made this, and who was left out of the story?",
        "img": {
         "src": "media/cards/national-identity-L5-g1-1-q-who.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.719,
+        "crop": [
+         0.1479,
+         0.2694,
+         0.7521,
+         0.5833
+        ]
        }
       },
       {
        "f": "QUESTION: What does this show?",
        "img": {
         "src": "media/cards/national-identity-L5-g1-1-q-show.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2062,
+         0.1361,
+         0.5771,
+         0.7694
+        ]
        }
       },
       {
        "f": "QUESTION: What does this leave out?",
        "img": {
         "src": "media/cards/national-identity-L5-g1-1-q-leaves-out.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.31,
+        "crop": [
+         0.1479,
+         0.1417,
+         0.7042,
+         0.7167
+        ]
        }
       },
       {
        "f": "QUESTION: What might people disagree about?",
        "img": {
         "src": "media/cards/national-identity-L5-g1-1-q-disagree.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.62,
+        "crop": [
+         0.0646,
+         0.1694,
+         0.8708,
+         0.7167
+        ]
        }
       }
      ]

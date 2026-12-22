@@ -1019,7 +1019,14 @@
        "b": "They pollinate the flowers, so the crops make fruit and seed.",
        "img": {
         "src": "media/cards/conservation-L3-g1-2-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.938,
+        "crop": [
+         0.1875,
+         0.05,
+         0.6562,
+         0.9333
+        ]
        }
       },
       {
@@ -1130,14 +1137,16 @@
        "f": "Buffalo (gives milk)",
        "img": {
         "src": "media/cards/conservation-g2-0-00.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Hen (gives eggs)",
        "img": {
         "src": "media/cards/conservation-g2-0-01.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Silkworm (gives silk)",
@@ -1145,35 +1154,40 @@
        "f": "Honeybee (gives honey and pollinates crops)",
        "img": {
         "src": "media/cards/conservation-g2-0-03.jpg",
-        "credit": "Suhel Quader, CC BY, via iNaturalist"
+        "credit": "Suhel Quader, CC BY, via iNaturalist",
+        "ar": 0.98
        }
       },
       {
        "f": "Bullock (pulls a cart or plough)",
        "img": {
         "src": "media/cards/conservation-g2-0-04.jpg",
-        "credit": "Piyush Marwadi, CC BY, via iNaturalist"
+        "credit": "Piyush Marwadi, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "Dog (guards the home)",
        "img": {
         "src": "media/cards/conservation-g2-0-05.jpg",
-        "credit": "M. B., CC0, via iNaturalist"
+        "credit": "M. B., CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Cow (gives milk)",
        "img": {
         "src": "media/cards/conservation-g2-0-06.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
        "f": "Sheep (gives wool)",
        "img": {
         "src": "media/cards/conservation-g2-0-07.jpg",
-        "credit": "Barney M, CC BY, via iNaturalist"
+        "credit": "Barney M, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       "Needs a pond, a shower or a wet floor on hot days, because she heats up fast",

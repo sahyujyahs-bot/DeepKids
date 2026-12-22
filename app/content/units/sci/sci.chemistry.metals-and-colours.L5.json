@@ -3077,7 +3077,14 @@
        "b": "Chromium, held strongly among six oxygen atoms in corundum.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.13,
+        "crop": [
+         0.245,
+         0.2233,
+         0.51,
+         0.6017
+        ]
        }
       },
       {
@@ -3085,7 +3092,14 @@
        "b": "Chromium again, held more loosely in beryl. Same metal as the ruby.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.13,
+        "crop": [
+         0.245,
+         0.2233,
+         0.51,
+         0.6017
+        ]
        }
       },
       {
@@ -3093,7 +3107,14 @@
        "b": "Iron, at the middle of a flat ring held by four nitrogen atoms.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.687,
+        "crop": [
+         0.2888,
+         0.1117,
+         0.4225,
+         0.82
+        ]
        }
       },
       {
@@ -3101,7 +3122,14 @@
        "b": "Magnesium, at the middle of the same kind of ring.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.977,
+        "crop": [
+         0.0,
+         0.275,
+         0.96,
+         0.43
+        ]
        }
       },
       {
@@ -3117,7 +3145,14 @@
        "b": "Iron, joined to oxygen and water.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.379,
+        "crop": [
+         0.1062,
+         0.1417,
+         0.7875,
+         0.7617
+        ]
        }
       },
       {
@@ -3133,7 +3168,14 @@
        "b": "Iron and titanium together, in the same corundum that makes a ruby.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.13,
+        "crop": [
+         0.245,
+         0.2233,
+         0.51,
+         0.6017
+        ]
        }
       },
       {
@@ -3141,7 +3183,14 @@
        "b": "No metal. A carbon based substance does this one.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.388,
+        "crop": [
+         0.0,
+         0.4417,
+         1.0,
+         0.5583
+        ]
        }
       },
       {
@@ -3149,7 +3198,14 @@
        "b": "No metal. Another carbon based substance.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.129,
+        "crop": [
+         0.2075,
+         0.1933,
+         0.6475,
+         0.765
+        ]
        }
       },
       {
@@ -3157,7 +3213,14 @@
        "b": "No metal. Indigo is a carbon based dye.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.998,
+        "crop": [
+         0.22,
+         0.1433,
+         0.56,
+         0.7483
+        ]
        }
       },
       {
@@ -3169,7 +3232,14 @@
        "b": "A zinc alloy whose surface took new neighbours from a paste made with soil from the walls of Bidar fort. The silver in it stays silver.",
        "img": {
         "src": "media/cards/metals-and-colours-L5-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.018,
+        "crop": [
+         0.2092,
+         0.0,
+         0.7639,
+         1.0
+        ]
        }
       },
       {

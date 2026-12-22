@@ -545,7 +545,8 @@
        "f": "A parade in New Delhi with a decorated float from each state",
        "img": {
         "src": "media/cards/festivals-g1-0-23.jpg",
-        "credit": "Pete Souza, Public domain, via Wikimedia Commons"
+        "credit": "Pete Souza, Public domain, via Wikimedia Commons",
+        "ar": 1.5
        }
       }
      ]
@@ -644,7 +645,14 @@
        "b": "Sun: 14 or 15 January every year",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.858,
+        "crop": [
+         0.2688,
+         0.2817,
+         0.4625,
+         0.7183
+        ]
        }
       },
       {
@@ -652,7 +660,14 @@
        "b": "Sun: 14 or 15 January every year",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.628,
+        "crop": [
+         0.2825,
+         0.0767,
+         0.435,
+         0.9233
+        ]
        }
       },
       {
@@ -660,7 +675,8 @@
        "b": "Sun: about 14 or 15 April every year",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -668,7 +684,14 @@
        "b": "Sun: always 25 December",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.054,
+        "crop": [
+         0.145,
+         0.025,
+         0.71,
+         0.8983
+        ]
        }
       },
       {
@@ -676,7 +699,14 @@
        "b": "Sun: always 15 August",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.871,
+        "crop": [
+         0.1362,
+         0.05,
+         0.5925,
+         0.9067
+        ]
        }
       },
       {
@@ -684,7 +714,8 @@
        "b": "Sun: always 26 January",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -696,7 +727,14 @@
        "b": "Moon: a new moon night in October or November",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.488,
+        "crop": [
+         0.2312,
+         0.2867,
+         0.6362,
+         0.57
+        ]
        }
       },
       {
@@ -704,7 +742,8 @@
        "b": "Moon: about 11 days earlier each year",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -712,7 +751,14 @@
        "b": "Moon: a full moon day in February or March",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.255,
+        "crop": [
+         0.095,
+         0.095,
+         0.7862,
+         0.835
+        ]
        }
       },
       {
@@ -720,7 +766,8 @@
        "b": "Moon: a full moon day in April or May",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -728,7 +775,8 @@
        "b": "Moon: the fourth day after a new moon, in August or September",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -736,7 +784,8 @@
        "b": "Moon: a full moon day in October or November",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -744,7 +793,8 @@
        "b": "Moon: nine nights after a new moon, in September or October",
        "img": {
         "src": "media/cards/festivals-L3-g2-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

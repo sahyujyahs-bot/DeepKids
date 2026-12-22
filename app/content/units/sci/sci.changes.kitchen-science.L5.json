@@ -1317,7 +1317,8 @@
        "b": "A: The water is taken away. Dry food leaves no water for microbes.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1325,7 +1326,8 @@
        "b": "A: The water is taken away, with the help of salt.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1333,7 +1335,14 @@
        "b": "A: Sugar holds the water so tightly that microbes cannot use it.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.743,
+        "crop": [
+         0.0,
+         0.235,
+         1.0,
+         0.765
+        ]
        }
       },
       {
@@ -1341,7 +1350,14 @@
        "b": "A: Very little free water is left for microbes to use.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.743,
+        "crop": [
+         0.0,
+         0.235,
+         1.0,
+         0.765
+        ]
        }
       },
       {
@@ -1349,7 +1365,14 @@
        "b": "A: The water is taken away by drying.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.015,
+        "crop": [
+         0.0,
+         0.3383,
+         1.0,
+         0.6617
+        ]
        }
       },
       {
@@ -1357,7 +1380,8 @@
        "b": "A: The water is taken away by the Sun.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1365,7 +1389,14 @@
        "b": "A: Dry grains give microbes no water.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.905,
+        "crop": [
+         0.0,
+         0.3,
+         1.0,
+         0.7
+        ]
        }
       },
       {
@@ -1373,7 +1404,14 @@
        "b": "A: Jaggery is mostly sugar with very little water.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.254,
+        "crop": [
+         0.0,
+         0.4083,
+         1.0,
+         0.5917
+        ]
        }
       },
       {
@@ -1381,7 +1419,8 @@
        "b": "A: Salt draws the water out, so microbes cannot grow.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1389,7 +1428,14 @@
        "b": "B: The food is made sour, and most harmful bacteria cannot grow in sour food.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.674,
+        "crop": [
+         0.0,
+         0.2033,
+         1.0,
+         0.7967
+        ]
        }
       },
       {
@@ -1397,7 +1443,14 @@
        "b": "B: Sourness stops most harmful microbes.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.674,
+        "crop": [
+         0.0,
+         0.2033,
+         1.0,
+         0.7967
+        ]
        }
       },
       {
@@ -1409,7 +1462,14 @@
        "b": "A or B. Either answer counts. Salt takes water out, and the lime is very sour.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.674,
+        "crop": [
+         0.0,
+         0.2033,
+         1.0,
+         0.7967
+        ]
        }
       },
       {
@@ -1425,7 +1485,14 @@
        "b": "C: Helpful microbes feed on the sugar and make acid and a sour taste.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.21,
+        "crop": [
+         0.1708,
+         0.1355,
+         0.785,
+         0.8645
+        ]
        }
       },
       {
@@ -1433,7 +1500,14 @@
        "b": "C: Yeasts and bacteria move in and make acid and gas. Even so, the batter is best kept only a few days.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.66,
+        "crop": [
+         0.0,
+         0.1967,
+         1.0,
+         0.8033
+        ]
        }
       },
       {
@@ -1441,7 +1515,14 @@
        "b": "D: The cold slows microbes.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.603,
+        "crop": [
+         0.0,
+         0.1683,
+         1.0,
+         0.8317
+        ]
        }
       },
       {
@@ -1449,7 +1530,14 @@
        "b": "D: The freezing cold stops growth.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.434,
+        "crop": [
+         0.1338,
+         0.1517,
+         0.7312,
+         0.68
+        ]
        }
       },
       {
@@ -1461,7 +1549,14 @@
        "b": "D: The tin is sealed and heated so that microbes are killed and no new ones can get in.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.887,
+        "crop": [
+         0.0,
+         0.2933,
+         1.0,
+         0.7067
+        ]
        }
       },
       {
@@ -1469,7 +1564,14 @@
        "b": "D: The cold slows the microbes.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.314,
+        "crop": [
+         0.0575,
+         0.1183,
+         0.8688,
+         0.8817
+        ]
        }
       },
       {
@@ -1477,7 +1579,14 @@
        "b": "D: The cold slows microbes, so the sambar keeps for a few days.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.619,
+        "crop": [
+         0.0,
+         0.1767,
+         1.0,
+         0.8233
+        ]
        }
       },
       {
@@ -1485,7 +1594,14 @@
        "b": "D: The cold slows microbes in the cooked egg.",
        "img": {
         "src": "media/cards/kitchen-science-L5-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.932,
+        "crop": [
+         0.0,
+         0.31,
+         1.0,
+         0.69
+        ]
        }
       }
      ]

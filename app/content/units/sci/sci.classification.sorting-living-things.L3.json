@@ -515,63 +515,72 @@
        "f": "Rice (Grass family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-00.jpg",
-        "credit": "Aditya Rao, CC BY, via iNaturalist"
+        "credit": "Aditya Rao, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "Wheat (Grass family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-01.jpg",
-        "credit": "Sandy Wolkenberg, CC BY, via iNaturalist"
+        "credit": "Sandy Wolkenberg, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "Ragi (Grass family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-02.jpg",
-        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist"
+        "credit": "Karthik Thrikkadeeri, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Maize (Grass family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-03.jpg",
-        "credit": "zebedeugalinha, CC BY, via iNaturalist"
+        "credit": "zebedeugalinha, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
        "f": "Sugarcane (Grass family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-04.jpg",
-        "credit": "Diogo Luiz, CC BY, via iNaturalist"
+        "credit": "Diogo Luiz, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "Moong (Bean family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-05.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Chana (Bean family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-06.jpg",
-        "credit": "Nico Hernandez, CC BY, via iNaturalist"
+        "credit": "Nico Hernandez, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
        "f": "Peanut (Bean family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-07.jpg",
-        "credit": "Agnes, CC BY, via iNaturalist"
+        "credit": "Agnes, CC BY, via iNaturalist",
+        "ar": 1.466
        }
       },
       {
        "f": "Toor dal (Bean family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-08.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       "Methi (Bean family)",
@@ -579,28 +588,32 @@
        "f": "Tomato (Tomato family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-10.jpg",
-        "credit": "Aryan K, CC BY, via iNaturalist"
+        "credit": "Aryan K, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Brinjal (Tomato family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-11.jpg",
-        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
+        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
+        "ar": 1.42
        }
       },
       {
        "f": "Chilli (Tomato family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-12.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "Potato (Tomato family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-13.jpg",
-        "credit": "Maya Lodhiyal, CC BY, via iNaturalist"
+        "credit": "Maya Lodhiyal, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "Capsicum (Tomato family)",
@@ -608,35 +621,40 @@
        "f": "Cucumber (Gourd family)",
        "img": {
         "src": "media/cards/sorting-living-things-L3-g1-0-15.jpg",
-        "credit": "Patricia Rose, CC BY, via iNaturalist"
+        "credit": "Patricia Rose, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "Pumpkin (Gourd family)",
        "img": {
         "src": "media/cards/sorting-living-things-g1-0-16.jpg",
-        "credit": "Shami Narayanan, CC BY, via iNaturalist"
+        "credit": "Shami Narayanan, CC BY, via iNaturalist",
+        "ar": 1.456
        }
       },
       {
        "f": "Watermelon (Gourd family)",
        "img": {
         "src": "media/cards/sorting-living-things-g1-0-17.jpg",
-        "credit": "Sindhu Haridas, CC BY, via iNaturalist"
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
        "f": "Bitter gourd (Gourd family)",
        "img": {
         "src": "media/cards/sorting-living-things-g1-0-18.jpg",
-        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
+        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
+        "ar": 1.385
        }
       },
       {
        "f": "Bottle gourd (Gourd family)",
        "img": {
         "src": "media/cards/sorting-living-things-g1-0-19.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.197
        }
       }
      ]
@@ -754,77 +772,88 @@
        "f": "crow",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
        "f": "cat",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-01.jpg",
-        "credit": "Devika M B, CC BY, via iNaturalist"
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "bat",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-02.jpg",
-        "credit": "sunnyjosef, CC BY, via iNaturalist"
+        "credit": "sunnyjosef, CC BY, via iNaturalist",
+        "ar": 1.368
        }
       },
       {
        "f": "butterfly",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-03.jpg",
-        "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+        "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "ant",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-04.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "earthworm",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-05.jpg",
-        "credit": "renjus box, CC BY, via iNaturalist"
+        "credit": "renjus box, CC BY, via iNaturalist",
+        "ar": 1.393
        }
       },
       {
        "f": "snail",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-06.jpg",
-        "credit": "Swarochi Tathagath, CC BY, via iNaturalist"
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 1.779
        }
       },
       {
        "f": "fish",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-07.jpg",
-        "credit": "vaazhaikumar, CC BY, via iNaturalist"
+        "credit": "vaazhaikumar, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "frog",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-08.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "house lizard",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-09.jpg",
-        "credit": "Suhas Saya, CC BY, via iNaturalist"
+        "credit": "Suhas Saya, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "cow",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-10.jpg",
-        "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
+        "credit": "Анна Митрошенкова, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "child",
@@ -832,35 +861,40 @@
        "f": "neem tree",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-12.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
        "f": "tulsi plant",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-13.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "coconut tree",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-14.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "grass",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-15.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 0.45
        }
       },
       {
        "f": "mushroom",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-16.jpg",
-        "credit": "Lucian Clanet, CC BY, via iNaturalist"
+        "credit": "Lucian Clanet, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       "curd bacteria",
@@ -868,42 +902,48 @@
        "f": "spider",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-18.jpg",
-        "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+        "credit": "Ramesh Shenai, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "pigeon",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-19.jpg",
-        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
+        "ar": 1.079
        }
       },
       {
        "f": "mosquito",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-20.jpg",
-        "credit": "Rodolfo Salinas Villarreal, CC BY, via iNaturalist"
+        "credit": "Rodolfo Salinas Villarreal, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
        "f": "dolphin",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-21.jpg",
-        "credit": "Sydney Dragon, CC BY, via iNaturalist"
+        "credit": "Sydney Dragon, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
        "f": "tortoise",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-22.jpg",
-        "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+        "credit": "Paulmathi Vinod, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
        "f": "banana plant",
        "img": {
         "src": "media/cards/sorting-living-things-g2-0-23.jpg",
-        "credit": "Cheongweei Gan, CC BY, via iNaturalist"
+        "credit": "Cheongweei Gan, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       }
      ]

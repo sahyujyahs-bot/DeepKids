@@ -1767,7 +1767,14 @@
        "b": "Partner: The book pushes the table down.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.871,
+        "crop": [
+         0.1812,
+         0.5267,
+         0.6362,
+         0.4533
+        ]
        }
       },
       {
@@ -1775,7 +1782,8 @@
        "b": "Partner: The ground pushes your foot forward.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1783,7 +1791,8 @@
        "b": "Partner: The water pushes the swimmer's hand forward.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1795,7 +1804,8 @@
        "b": "Partner: The apple pulls the Earth up.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1803,7 +1813,14 @@
        "b": "Partner: The pin pulls the magnet.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.713,
+        "crop": [
+         0.2675,
+         0.0067,
+         0.465,
+         0.87
+        ]
        }
       },
       {
@@ -1815,7 +1832,14 @@
        "b": "Partner: The branch pushes the crow's feet up.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.527,
+        "crop": [
+         0.095,
+         0.3617,
+         0.8088,
+         0.4267
+        ]
        }
       },
       {
@@ -1823,7 +1847,8 @@
        "b": "Partner: Your hands push the wall.",
        "img": {
         "src": "media/cards/normal-force-L4-g1-0-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

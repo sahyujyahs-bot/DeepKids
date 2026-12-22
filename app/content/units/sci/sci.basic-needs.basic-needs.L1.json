@@ -329,7 +329,14 @@
        "b": "We breathe air in every few seconds.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.715,
+        "crop": [
+         0.0275,
+         0.1833,
+         0.8725,
+         0.6783
+        ]
        }
       },
       {
@@ -337,7 +344,8 @@
        "b": "We drink water every day.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -345,7 +353,14 @@
        "b": "Food gives us energy to move, grow and stay warm.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.451,
+        "crop": [
+         0.0575,
+         0.1433,
+         0.885,
+         0.8133
+        ]
        }
       },
       {
@@ -353,7 +368,14 @@
        "b": "Clothes keep our skin safe from sun, cold and insects.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.269,
+        "crop": [
+         0.12,
+         0.0917,
+         0.76,
+         0.7983
+        ]
        }
       },
       {
@@ -361,7 +383,14 @@
        "b": "A home keeps us safe from rain, sun, cold and wind.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       }
      ]
@@ -375,7 +404,8 @@
        "b": "Air. It lets fresh air into the room.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -383,7 +413,14 @@
        "b": "Air. You breathe in through your nose.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.159,
+        "crop": [
+         0.2975,
+         0.1253,
+         0.6564,
+         0.7545
+        ]
        }
       },
       {
@@ -391,7 +428,14 @@
        "b": "Water. You drink it.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.03,
+        "crop": [
+         0.1988,
+         0.1567,
+         0.6025,
+         0.78
+        ]
        }
       },
       {
@@ -399,7 +443,14 @@
        "b": "Water. It keeps drinking water cool and covered.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.993,
+        "crop": [
+         0.1525,
+         0.0533,
+         0.695,
+         0.9333
+        ]
        }
       },
       {
@@ -407,7 +458,8 @@
        "b": "Food. It gives you energy.",
        "img": {
         "src": "media/cards/basic-needs-g1-1-04.jpg",
-        "credit": "Chainwit., CC BY 4.0, via Wikimedia Commons"
+        "credit": "Chainwit., CC BY 4.0, via Wikimedia Commons",
+        "ar": 0.75
        }
       },
       {
@@ -415,7 +467,8 @@
        "b": "Food. Fruit gives you energy, and some water too.",
        "img": {
         "src": "media/cards/basic-needs-g1-1-05.jpg",
-        "credit": "Nautilus 211, CC0, via iNaturalist"
+        "credit": "Nautilus 211, CC0, via iNaturalist",
+        "ar": 0.562
        }
       },
       {
@@ -423,7 +476,14 @@
        "b": "Clothes. It keeps the rain off your body.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.294,
+        "crop": [
+         0.045,
+         0.0,
+         0.8975,
+         0.925
+        ]
        }
       },
       {
@@ -431,7 +491,14 @@
        "b": "Clothes. It keeps you warm on a cold night.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.675,
+        "crop": [
+         0.0,
+         0.1688,
+         1.0,
+         0.7954
+        ]
        }
       },
       {
@@ -439,7 +506,14 @@
        "b": "A home. It keeps off the rain and the hot sun.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.323,
+        "crop": [
+         0.07,
+         0.0,
+         0.86,
+         0.8667
+        ]
        }
       },
       {
@@ -447,7 +521,14 @@
        "b": "A home. It is the pigeon's shelter.",
        "img": {
         "src": "media/cards/basic-needs-L1-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.547,
+        "crop": [
+         0.0575,
+         0.4267,
+         0.885,
+         0.4633
+        ]
        }
       }
      ]
@@ -522,7 +603,14 @@
        "b": "Get under a roof. Crawl under the table.",
        "img": {
         "src": "media/cards/basic-needs-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.242,
+        "crop": [
+         0.115,
+         0.0,
+         0.82,
+         0.88
+        ]
        }
       },
       {
@@ -530,7 +618,14 @@
        "b": "Get behind a wall. Crouch behind the sofa, on the side away from the fan.",
        "img": {
         "src": "media/cards/basic-needs-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.715,
+        "crop": [
+         0.0275,
+         0.1833,
+         0.8725,
+         0.6783
+        ]
        }
       },
       {
@@ -538,7 +633,14 @@
        "b": "Get into the shade. Put a cap or a towel on your head.",
        "img": {
         "src": "media/cards/basic-needs-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.623,
+        "crop": [
+         0.0,
+         0.1783,
+         1.0,
+         0.8217
+        ]
        }
       },
       {
@@ -546,7 +648,8 @@
        "b": "Wrap up in a shawl or a bedsheet.",
        "img": {
         "src": "media/cards/basic-needs-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -554,7 +657,14 @@
        "b": "Pull your sleeves down to your wrists.",
        "img": {
         "src": "media/cards/basic-needs-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.191,
+        "crop": [
+         0.1575,
+         0.1233,
+         0.7088,
+         0.7933
+        ]
        }
       },
       {
@@ -562,7 +672,14 @@
        "b": "Pretend to drink a tumbler of water.",
        "img": {
         "src": "media/cards/basic-needs-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.03,
+        "crop": [
+         0.1988,
+         0.1567,
+         0.6025,
+         0.78
+        ]
        }
       }
      ]

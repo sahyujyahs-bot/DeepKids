@@ -538,7 +538,14 @@
        "b": "DRY. Also SALT. Keep the tin closed, or the papad takes water from the air.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -546,7 +553,14 @@
        "b": "SALT. Also SOUR mango and NO AIR under the oil.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -554,7 +568,14 @@
        "b": "SUGAR. Also HEAT AND SEAL. Jam is about two-thirds sugar.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -562,7 +583,14 @@
        "b": "SUGAR. Honey is about one-sixth water, and the sugar holds almost all of it.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -570,7 +598,14 @@
        "b": "DRY. Also SALT.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.521,
+        "crop": [
+         0.0,
+         0.1233,
+         1.0,
+         0.8767
+        ]
        }
       },
       {
@@ -578,7 +613,14 @@
        "b": "SOUR. Also COLD. Curd bacteria made the acid.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.587,
+        "crop": [
+         0.0,
+         0.16,
+         1.0,
+         0.84
+        ]
        }
       },
       {
@@ -586,7 +628,8 @@
        "b": "HEAT AND SEAL. Heated to about 140 degrees and packed with no microbes.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -594,7 +637,14 @@
        "b": "COLD. The milk was also heated, but a few microbes are left.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.747,
+        "crop": [
+         0.0,
+         0.2367,
+         1.0,
+         0.7633
+        ]
        }
       },
       {
@@ -602,7 +652,14 @@
        "b": "DRY. The water in the butter was boiled away, so almost none is left.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -610,7 +667,14 @@
        "b": "DRY. Also SUGAR. A raisin is a grape with most of the water gone.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -618,7 +682,14 @@
        "b": "SUGAR. The amla sits in thick sugar syrup.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.051,
+        "crop": [
+         0.0,
+         0.35,
+         1.0,
+         0.65
+        ]
        }
       },
       {
@@ -626,7 +697,14 @@
        "b": "SALT. Also SOUR lemon.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -634,7 +712,14 @@
        "b": "COLD. In a freezer there is no liquid water, so microbes stop.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.586,
+        "crop": [
+         0.0862,
+         0.1933,
+         0.8288,
+         0.6967
+        ]
        }
       },
       {
@@ -642,7 +727,14 @@
        "b": "DRY. Cook the rice, which adds water, and it spoils in a day.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.98,
+        "crop": [
+         0.0,
+         0.3267,
+         1.0,
+         0.6733
+        ]
        }
       },
       {
@@ -650,7 +742,8 @@
        "b": "HEAT AND SEAL. Also SUGAR syrup.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -658,7 +751,14 @@
        "b": "SOUR vinegar. Also SUGAR, SALT, and HEAT AND SEAL.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.681,
+        "crop": [
+         0.0,
+         0.2067,
+         1.0,
+         0.7933
+        ]
        }
       },
       {
@@ -666,7 +766,8 @@
        "b": "SOUR, from fermenting. Then DRY, in the sun.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-16.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -674,7 +775,8 @@
        "b": "DRY. Also SALT.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-17.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -682,7 +784,14 @@
        "b": "DRY. Add water, and it must be used like fresh milk.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.97,
+        "crop": [
+         0.0,
+         0.3233,
+         1.0,
+         0.6767
+        ]
        }
       },
       {
@@ -690,7 +799,14 @@
        "b": "DRY. Also SALT and SOUR.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.556,
+        "crop": [
+         0.0,
+         0.1433,
+         1.0,
+         0.8567
+        ]
        }
       },
       {
@@ -698,7 +814,14 @@
        "b": "DRY. So hard and dry that it keeps for years.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-20.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.519,
+        "crop": [
+         0.0,
+         0.1074,
+         1.0,
+         0.8772
+        ]
        }
       },
       {
@@ -706,7 +829,8 @@
        "b": "COLD. Also SOUR, from the bacteria in the batter.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -714,7 +838,14 @@
        "b": "SOUR. Also SALT.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.762,
+        "crop": [
+         0.0,
+         0.2433,
+         1.0,
+         0.7567
+        ]
        }
       },
       {
@@ -722,7 +853,14 @@
        "b": "DRY. The packet is airtight, so no water gets in from the air.",
        "img": {
         "src": "media/cards/helpful-microbes-L5-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.724,
+        "crop": [
+         0.0,
+         0.2267,
+         1.0,
+         0.7733
+        ]
        }
       }
      ]

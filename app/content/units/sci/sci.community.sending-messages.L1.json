@@ -879,70 +879,104 @@
        "f": "Voice",
        "img": {
         "src": "media/cards/sending-messages-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Sign or gesture",
        "img": {
         "src": "media/cards/sending-messages-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Drum",
        "img": {
         "src": "media/cards/sending-messages-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.826,
+        "crop": [
+         0.0,
+         0.1742,
+         1.0,
+         0.8258
+        ]
        }
       },
       {
        "f": "Flag or light",
        "img": {
         "src": "media/cards/sending-messages-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Writing: a note, a card or a book",
        "img": {
         "src": "media/cards/sending-messages-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.737,
+        "crop": [
+         0.0,
+         0.1323,
+         1.0,
+         0.8677
+        ]
        }
       },
       {
        "f": "Letter by post",
        "img": {
         "src": "media/cards/sending-messages-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.701,
+        "crop": [
+         0.0,
+         0.1139,
+         1.0,
+         0.8861
+        ]
        }
       },
       {
        "f": "Newspaper",
        "img": {
         "src": "media/cards/sending-messages-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Radio",
        "img": {
         "src": "media/cards/sending-messages-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
        "f": "Television",
        "img": {
         "src": "media/cards/sending-messages-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.29,
+        "crop": [
+         0.0,
+         0.3417,
+         1.0,
+         0.6583
+        ]
        }
       },
       {
        "f": "Phone",
        "img": {
         "src": "media/cards/sending-messages-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       }
      ]
@@ -956,7 +990,14 @@
        "b": "Works well: a parai drum announcement, a loudspeaker, a radio or a notice board. Not so good: a letter to each house, because it is too slow.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.338,
+        "crop": [
+         0.0,
+         0.3551,
+         1.0,
+         0.6449
+        ]
        }
       },
       {
@@ -964,7 +1005,14 @@
        "b": "Works well: a phone call or a video call. Could work: a text message. Not so good: a letter, because it takes days.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.079,
+        "crop": [
+         0.0,
+         0.2747,
+         1.0,
+         0.7253
+        ]
        }
       },
       {
@@ -972,7 +1020,14 @@
        "b": "Works well: signing, a gesture or a written note. A drum can be felt through the floor, but it is not a good way to say 'dinner'. Not so good: a radio or a call from another room.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.452,
+        "crop": [
+         0.0733,
+         0.1139,
+         0.8533,
+         0.8861
+        ]
        }
       },
       {
@@ -980,7 +1035,14 @@
        "b": "Works well: writing it in a notebook or a book. Not so good: a spoken message, which is gone once it is said.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.041,
+        "crop": [
+         0.0,
+         0.2613,
+         1.0,
+         0.7387
+        ]
        }
       },
       {
@@ -988,7 +1050,8 @@
        "b": "Works well: a radio broadcast. Could work: a flag or light signal near the shore. Not so good: a letter.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -996,7 +1059,14 @@
        "b": "Works well: a card or a letter. Could work: a text message. Not so good: a drum beat.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.747,
+        "crop": [
+         0.0833,
+         0.2328,
+         0.8889,
+         0.7672
+        ]
        }
       },
       {
@@ -1004,7 +1074,14 @@
        "b": "Works well: a newspaper or a television news programme. Could work: a radio programme, which has no pictures.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.863,
+        "crop": [
+         0.0,
+         0.191,
+         1.0,
+         0.809
+        ]
        }
       },
       {
@@ -1012,7 +1089,14 @@
        "b": "Works well: speaking. Could work: a note passed over the wall. Not so good: a loudspeaker.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.758,
+        "crop": [
+         0.0,
+         0.1424,
+         1.0,
+         0.8576
+        ]
        }
       },
       {
@@ -1020,7 +1104,8 @@
        "b": "Works well: a flag or a whistle. Could work: a light. Not so good: a letter.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1028,7 +1113,8 @@
        "b": "Works well: a whisper or a sealed letter. Not so good: a radio or a loudspeaker, because everyone would hear.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1036,7 +1122,8 @@
        "b": "Works well: radio or television. Could work: a live show for a big crowd. Not so good: a letter to each home.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.508
        }
       },
       {
@@ -1044,7 +1131,14 @@
        "b": "Works well: a letter by post. Could work: a message carried by someone who is travelling there. Not so good: a phone call.",
        "img": {
         "src": "media/cards/sending-messages-g1-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.793,
+        "crop": [
+         0.0,
+         0.1591,
+         1.0,
+         0.8409
+        ]
        }
       }
      ]

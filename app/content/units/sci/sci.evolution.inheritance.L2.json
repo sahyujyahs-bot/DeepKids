@@ -266,7 +266,8 @@
        "b": "Born with it. Eye colour comes from the genes you got from your parents.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -274,7 +275,14 @@
        "b": "Learned it. A baby learns the language spoken around them.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.435,
+        "crop": [
+         0.0,
+         0.0997,
+         0.9693,
+         0.9003
+        ]
        }
       },
       {
@@ -282,7 +290,8 @@
        "b": "Learned it. Everyone wobbles at first, and gets better with practice.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -290,7 +299,8 @@
        "b": "Born with it. Curly hair comes from genes. Straightened hair still grows out curly.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -298,7 +308,8 @@
        "b": "Learned it. It takes many mornings of practice.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -306,7 +317,8 @@
        "b": "Both. Genes set roughly how tall you can grow. Good food and health help you get there.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -314,7 +326,8 @@
        "b": "Learned it. People learn to swim with practice, often with a teacher.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -322,7 +335,14 @@
        "b": "Born with it. A dimple comes from the genes you got from your parents.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.418,
+        "crop": [
+         0.0365,
+         0.0,
+         0.9635,
+         0.9054
+        ]
        }
       },
       {
@@ -330,7 +350,14 @@
        "b": "Learned it. Someone shows you, and you try it many times.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.277,
+        "crop": [
+         0.1575,
+         0.1767,
+         0.685,
+         0.715
+        ]
        }
       },
       {
@@ -338,7 +365,14 @@
        "b": "Born with it. Babies can grip a finger tightly from the day they are born.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.484,
+        "crop": [
+         0.0,
+         0.0,
+         1.0,
+         0.8977
+        ]
        }
       },
       {
@@ -346,7 +380,14 @@
        "b": "Born with it. Ducklings can swim almost as soon as they hatch.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.835,
+        "crop": [
+         0.0,
+         0.2733,
+         1.0,
+         0.7267
+        ]
        }
       },
       {
@@ -354,7 +395,8 @@
        "b": "Learned it. He learns the song by listening to an older male finch.",
        "img": {
         "src": "media/cards/inheritance-g1-0-11.jpg",
-        "credit": "pimelea, CC BY, via iNaturalist"
+        "credit": "pimelea, CC BY, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -362,7 +404,14 @@
        "b": "Both. It runs partly in families. But even identical twins can use different hands.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.401,
+        "crop": [
+         0.0,
+         0.0946,
+         0.952,
+         0.9054
+        ]
        }
       },
       {
@@ -370,7 +419,8 @@
        "b": "Born with it. Ear shape comes from genes.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -378,7 +428,8 @@
        "b": "Learned it. Children in Assam learn Bihu songs from the people around them.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -386,7 +437,8 @@
        "b": "Both. Genes help shape your legs and muscles. Training makes you faster.",
        "img": {
         "src": "media/cards/inheritance-L2-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]

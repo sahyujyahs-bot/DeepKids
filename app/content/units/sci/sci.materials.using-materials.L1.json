@@ -371,7 +371,14 @@
        "b": "Steel: it stays stiff in hot food.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.07,
+         0.0,
+         0.7975,
+         0.8567
+        ]
        }
       },
       {
@@ -379,7 +386,8 @@
        "b": "Plastic: it is waterproof.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -387,7 +395,14 @@
        "b": "Cloth: it absorbs the milk.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.695,
+        "crop": [
+         0.1325,
+         0.3217,
+         0.735,
+         0.5783
+        ]
        }
       },
       {
@@ -395,7 +410,14 @@
        "b": "Paper: you can fold it and draw on it.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.385,
+        "crop": [
+         0.12,
+         0.16,
+         0.76,
+         0.7317
+        ]
        }
       },
       {
@@ -403,7 +425,14 @@
        "b": "Steel: a knife must be stiff and sharp.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.976,
+        "crop": [
+         0.095,
+         0.31,
+         0.81,
+         0.5467
+        ]
        }
       },
       {
@@ -411,7 +440,14 @@
        "b": "Plastic or steel: both keep water in.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.098,
+        "crop": [
+         0.16,
+         0.3517,
+         0.8288,
+         0.5267
+        ]
        }
       },
       {
@@ -419,7 +455,8 @@
        "b": "Cloth: a towel soaks up water.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -427,7 +464,14 @@
        "b": "Paper: you can write on it.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.862,
+        "crop": [
+         0.22,
+         0.0917,
+         0.5875,
+         0.9083
+        ]
        }
       },
       {
@@ -435,7 +479,8 @@
        "b": "Plastic: rain runs off it.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -443,7 +488,8 @@
        "b": "Cloth: it is soft and flexible, so your fingers can move it.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -451,7 +497,14 @@
        "b": "Paper: it folds well and you can draw on it.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.341,
+        "crop": [
+         0.2075,
+         0.2917,
+         0.585,
+         0.5817
+        ]
        }
       },
       {
@@ -459,7 +512,14 @@
        "b": "Steel: it does not melt or burn on the flame.",
        "img": {
         "src": "media/cards/using-materials-L1-g2-1-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.66,
+        "crop": [
+         0.17,
+         0.3933,
+         0.66,
+         0.53
+        ]
        }
       }
      ]

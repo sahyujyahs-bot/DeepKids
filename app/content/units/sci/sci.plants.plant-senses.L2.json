@@ -1136,7 +1136,8 @@
        "b": "Lean slowly to the left, counting to five.",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1144,7 +1145,8 @@
        "b": "Lean slowly to the right, counting to five.",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1152,7 +1154,14 @@
        "b": "Slowly turn back to face the window.",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.369,
+        "crop": [
+         0.0,
+         0.0793,
+         0.9463,
+         0.9207
+        ]
        }
       },
       {
@@ -1160,7 +1169,8 @@
        "b": "Your feet are your roots. Slowly curve them round to point at the floor.",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1168,7 +1178,8 @@
        "b": "Touch-me-not: fold your arms in fast!",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1176,7 +1187,8 @@
        "b": "Touch-me-not: fold your arms and keep still.",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1188,7 +1200,14 @@
        "b": "Young sunflower: turn your face to the east wall.",
        "img": {
         "src": "media/cards/plant-senses-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.388,
+        "crop": [
+         0.0,
+         0.4417,
+         1.0,
+         0.5583
+        ]
        }
       }
      ]

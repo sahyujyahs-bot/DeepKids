@@ -276,7 +276,8 @@
        "b": "2 legs, 2 wings, feathers and a beak.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-00.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -284,7 +285,8 @@
        "b": "2 legs, 2 wings, feathers and a beak. She can fly a short way, up onto a wall.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-01.jpg",
-        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -292,7 +294,8 @@
        "b": "2 legs, 2 wings, feathers and a beak. He has a long tail of bright feathers.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-02.jpg",
-        "credit": "Parth Kansara, CC BY, via iNaturalist"
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -300,7 +303,8 @@
        "b": "2 wings, 2 legs and fur. No feathers and no beak. A bat mother feeds her baby milk.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-03.jpg",
-        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+        "credit": "sam-rajnikant, CC BY, via iNaturalist",
+        "ar": 1.114
        }
       },
       {
@@ -308,7 +312,8 @@
        "b": "6 legs and 4 wings. No feathers.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-04.jpg",
-        "credit": "Christopher, CC BY, via iNaturalist"
+        "credit": "Christopher, CC BY, via iNaturalist",
+        "ar": 0.751
        }
       },
       {
@@ -316,7 +321,8 @@
        "b": "6 legs. The ants we see in the kitchen have no wings.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-05.jpg",
-        "credit": "Joss Carr, CC BY, via iNaturalist"
+        "credit": "Joss Carr, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -324,7 +330,8 @@
        "b": "8 legs and no wings.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-06.jpg",
-        "credit": "Lucas Schrader, CC BY, via iNaturalist"
+        "credit": "Lucas Schrader, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -332,7 +339,8 @@
        "b": "10 legs. The front two end in big claws. A hard shell.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-07.jpg",
-        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.466
        }
       },
       {
@@ -340,7 +348,8 @@
        "b": "No legs. Dry skin covered in scales.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-08.jpg",
-        "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+        "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -348,7 +357,8 @@
        "b": "No legs. Soft, wet skin.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-09.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 1.38
        }
       },
       {
@@ -356,7 +366,8 @@
        "b": "No legs. Fins for swimming, and most fish have scales.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-10.jpg",
-        "credit": "Amar Bharathy, CC BY, via iNaturalist"
+        "credit": "Amar Bharathy, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -364,7 +375,8 @@
        "b": "4 legs. Smooth, wet skin.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-11.jpg",
-        "credit": "Haneesh K M, CC0, via iNaturalist"
+        "credit": "Haneesh K M, CC0, via iNaturalist",
+        "ar": 1.42
        }
       },
       {
@@ -372,7 +384,8 @@
        "b": "4 legs. Dry skin with tiny scales.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-12.jpg",
-        "credit": "R K, CC BY, via iNaturalist"
+        "credit": "R K, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -380,7 +393,8 @@
        "b": "4 legs and hair. A cow mother feeds her calf milk.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-13.jpg",
-        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
+        "credit": "Ashwin Srinivasan, CC BY, via iNaturalist",
+        "ar": 1.331
        }
       },
       {
@@ -388,7 +402,8 @@
        "b": "4 legs, a trunk and a little hair.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-14.jpg",
-        "credit": "Morten Ross, CC BY, via iNaturalist"
+        "credit": "Morten Ross, CC BY, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -396,7 +411,8 @@
        "b": "2 legs, 2 arms and hair. A human mother feeds her baby milk.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-0-15.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       }
      ]
@@ -410,7 +426,14 @@
        "b": "Put the cards that fit the rule here.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.022,
+        "crop": [
+         0.1689,
+         0.0614,
+         0.6334,
+         0.8261
+        ]
        }
       },
       {
@@ -418,7 +441,14 @@
        "b": "Put the cards that do not fit the rule here.",
        "img": {
         "src": "media/cards/sorting-living-things-L1-g1-1-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.281,
+        "crop": [
+         0.0134,
+         0.0639,
+         0.8829,
+         0.9182
+        ]
        }
       }
      ]

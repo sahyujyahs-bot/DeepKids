@@ -1609,42 +1609,84 @@
        "f": "Rung 1 space on the team ladder, with a space beside it for a check marker.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-0-sp1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.094,
+        "crop": [
+         0.1479,
+         0.0583,
+         0.725,
+         0.8833
+        ]
        }
       },
       {
        "f": "Rung 2 space on the team ladder, with a space beside it for a check marker.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-0-sp2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.094,
+        "crop": [
+         0.1479,
+         0.0583,
+         0.725,
+         0.8833
+        ]
        }
       },
       {
        "f": "Rung 3 space on the team ladder, with a space beside it for a check marker.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-0-sp3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.094,
+        "crop": [
+         0.1479,
+         0.0583,
+         0.725,
+         0.8833
+        ]
        }
       },
       {
        "f": "Rung 4 space on the team ladder, with a space beside it for a check marker.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-0-sp4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.094,
+        "crop": [
+         0.1479,
+         0.0583,
+         0.725,
+         0.8833
+        ]
        }
       },
       {
        "f": "Rung 5 space on the team ladder, with a space beside it for a check marker.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-0-sp5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.094,
+        "crop": [
+         0.1479,
+         0.0583,
+         0.725,
+         0.8833
+        ]
        }
       },
       {
        "f": "Rung 6 space on the team ladder, with a space beside it for a check marker.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-0-sp6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.094,
+        "crop": [
+         0.1479,
+         0.0583,
+         0.725,
+         0.8833
+        ]
        }
       }
      ]
@@ -1657,280 +1699,560 @@
        "f": "Rung 1: A radar echo off Venus gives the distance of the Earth from the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.974,
+        "crop": [
+         0.0167,
+         0.325,
+         0.7896,
+         0.5333
+        ]
        }
       },
       {
        "f": "Rung 1: A radar echo off Venus gives the distance of the Earth from the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.974,
+        "crop": [
+         0.0167,
+         0.325,
+         0.7896,
+         0.5333
+        ]
        }
       },
       {
        "f": "Rung 1: A radar echo off Venus gives the distance of the Earth from the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.974,
+        "crop": [
+         0.0167,
+         0.325,
+         0.7896,
+         0.5333
+        ]
        }
       },
       {
        "f": "Rung 1: A radar echo off Venus gives the distance of the Earth from the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.974,
+        "crop": [
+         0.0167,
+         0.325,
+         0.7896,
+         0.5333
+        ]
        }
       },
       {
        "f": "Rung 2: Parallax gives the distance of near stars from the shift as the Earth moves round the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.207,
+        "crop": [
+         0.0792,
+         0.0667,
+         0.8271,
+         0.9139
+        ]
        }
       },
       {
        "f": "Rung 2: Parallax gives the distance of near stars from the shift as the Earth moves round the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.207,
+        "crop": [
+         0.0792,
+         0.0667,
+         0.8271,
+         0.9139
+        ]
        }
       },
       {
        "f": "Rung 2: Parallax gives the distance of near stars from the shift as the Earth moves round the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.207,
+        "crop": [
+         0.0792,
+         0.0667,
+         0.8271,
+         0.9139
+        ]
        }
       },
       {
        "f": "Rung 2: Parallax gives the distance of near stars from the shift as the Earth moves round the Sun.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.207,
+        "crop": [
+         0.0792,
+         0.0667,
+         0.8271,
+         0.9139
+        ]
        }
       },
       {
        "f": "Rung 3: Pulsing stars in other galaxies give their true brightness from how slowly they pulse.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.685,
+        "crop": [
+         0.0792,
+         0.2806,
+         0.8354,
+         0.6611
+        ]
        }
       },
       {
        "f": "Rung 3: Pulsing stars in other galaxies give their true brightness from how slowly they pulse.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.685,
+        "crop": [
+         0.0792,
+         0.2806,
+         0.8354,
+         0.6611
+        ]
        }
       },
       {
        "f": "Rung 3: Pulsing stars in other galaxies give their true brightness from how slowly they pulse.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.685,
+        "crop": [
+         0.0792,
+         0.2806,
+         0.8354,
+         0.6611
+        ]
        }
       },
       {
        "f": "Rung 3: Pulsing stars in other galaxies give their true brightness from how slowly they pulse.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.685,
+        "crop": [
+         0.0792,
+         0.2806,
+         0.8354,
+         0.6611
+        ]
        }
       },
       {
        "f": "Rung 4: Exploding stars of one kind reach the same true brightness, so they mark far galaxies.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.0771,
+         0.025,
+         0.8167,
+         0.8778
+        ]
        }
       },
       {
        "f": "Rung 4: Exploding stars of one kind reach the same true brightness, so they mark far galaxies.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.0771,
+         0.025,
+         0.8167,
+         0.8778
+        ]
        }
       },
       {
        "f": "Rung 4: Exploding stars of one kind reach the same true brightness, so they mark far galaxies.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.0771,
+         0.025,
+         0.8167,
+         0.8778
+        ]
        }
       },
       {
        "f": "Rung 4: Exploding stars of one kind reach the same true brightness, so they mark far galaxies.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.241,
+        "crop": [
+         0.0771,
+         0.025,
+         0.8167,
+         0.8778
+        ]
        }
       },
       {
        "f": "Rung 5: Red shift and distance together show that farther galaxies move away faster.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.356,
+        "crop": [
+         0.0792,
+         0.0694,
+         0.8333,
+         0.8194
+        ]
        }
       },
       {
        "f": "Rung 5: Red shift and distance together show that farther galaxies move away faster.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.356,
+        "crop": [
+         0.0792,
+         0.0694,
+         0.8333,
+         0.8194
+        ]
        }
       },
       {
        "f": "Rung 5: Red shift and distance together show that farther galaxies move away faster.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.356,
+        "crop": [
+         0.0792,
+         0.0694,
+         0.8333,
+         0.8194
+        ]
        }
       },
       {
        "f": "Rung 5: Red shift and distance together show that farther galaxies move away faster.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.356,
+        "crop": [
+         0.0792,
+         0.0694,
+         0.8333,
+         0.8194
+        ]
        }
       },
       {
        "f": "Rung 6: The rate of expansion and the oldest light together give the age and size of the universe.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.26,
+        "crop": [
+         0.0792,
+         0.0417,
+         0.8479,
+         0.8972
+        ]
        }
       },
       {
        "f": "Rung 6: The rate of expansion and the oldest light together give the age and size of the universe.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.26,
+        "crop": [
+         0.0792,
+         0.0417,
+         0.8479,
+         0.8972
+        ]
        }
       },
       {
        "f": "Rung 6: The rate of expansion and the oldest light together give the age and size of the universe.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.26,
+        "crop": [
+         0.0792,
+         0.0417,
+         0.8479,
+         0.8972
+        ]
        }
       },
       {
        "f": "Rung 6: The rate of expansion and the oldest light together give the age and size of the universe.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-r6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.26,
+        "crop": [
+         0.0792,
+         0.0417,
+         0.8479,
+         0.8972
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Check: put a check marker on one rung of your ladder that has no marker. It survives the next Doubt roll that hits it.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-chk.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.809,
+        "crop": [
+         0.2104,
+         0.0583,
+         0.5375,
+         0.8861
+        ]
        }
       },
       {
        "f": "Better telescope: play this as the next rung you need, whichever it is.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-tel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.072,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7104,
+         0.8833
+        ]
        }
       },
       {
        "f": "Better telescope: play this as the next rung you need, whichever it is.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-tel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.072,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7104,
+         0.8833
+        ]
        }
       },
       {
        "f": "Better telescope: play this as the next rung you need, whichever it is.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-tel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.072,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7104,
+         0.8833
+        ]
        }
       },
       {
        "f": "Better telescope: play this as the next rung you need, whichever it is.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-tel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.072,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7104,
+         0.8833
+        ]
        }
       },
       {
        "f": "Better telescope: play this as the next rung you need, whichever it is.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-tel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.072,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7104,
+         0.8833
+        ]
        }
       },
       {
        "f": "Better telescope: play this as the next rung you need, whichever it is.",
        "img": {
         "src": "media/cards/L5-galaxies-and-big-bang-g1-1-tel.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.072,
+        "crop": [
+         0.1271,
+         0.0583,
+         0.7104,
+         0.8833
+        ]
        }
       }
      ]

@@ -453,7 +453,14 @@
        "b": "STOPPED. A red blood cell is far too big for the holes in the filter. It stays in the blood.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.27,
+         0.1933,
+         0.46,
+         0.6133
+        ]
        }
       },
       {
@@ -461,7 +468,14 @@
        "b": "STOPPED. A white blood cell is even bigger than a red one. It stays in the blood.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.2625,
+         0.1833,
+         0.475,
+         0.6333
+        ]
        }
       },
       {
@@ -481,7 +495,14 @@
        "b": "BACK. Sugar passes the filter. Then the tube takes all of it back, because cells need sugar for energy.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.096,
+        "crop": [
+         0.2888,
+         0.2417,
+         0.4862,
+         0.5917
+        ]
        }
       },
       {
@@ -493,7 +514,14 @@
        "b": "BACK. Amino acids pass the filter. The tube takes them back, because the body builds with them.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.515,
+        "crop": [
+         0.2841,
+         0.2941,
+         0.5816,
+         0.5115
+        ]
        }
       },
       {
@@ -517,7 +545,14 @@
        "b": "BACK. On an ordinary day about 99 of every 100 parts of the water return to the blood.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.707,
+        "crop": [
+         0.31,
+         0.21,
+         0.38,
+         0.7167
+        ]
        }
       },
       {
@@ -525,7 +560,8 @@
        "b": "OUT. Urea passes the filter, and much of it stays in the tube. It leaves in the urine.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -533,7 +569,8 @@
        "b": "OUT. Creatinine passes the filter, and the tube does not take it back. All of it leaves.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-14.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -549,7 +586,14 @@
        "b": "OUT. Tender coconut water is rich in potassium. The tube sends the extra out.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.96,
+        "crop": [
+         0.2775,
+         0.21,
+         0.445,
+         0.6183
+        ]
        }
       },
       {
@@ -714,7 +758,14 @@
        "b": "KIDNEYS. The kidneys take back less water, and you pass more urine.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g2-1-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.758,
+        "crop": [
+         0.2888,
+         0.1433,
+         0.4225,
+         0.7433
+        ]
        }
       },
       {
@@ -730,7 +781,14 @@
        "b": "KIDNEYS. It is urobilin, made from old red blood cells.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g2-1-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.59,
+        "crop": [
+         0.0173,
+         0.0102,
+         0.9827,
+         0.8235
+        ]
        }
       },
       {
@@ -738,7 +796,14 @@
        "b": "GUT. The liver makes it from old red blood cells and sends it into the gut.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g2-1-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 2.038,
+        "crop": [
+         0.1958,
+         0.3095,
+         0.6257,
+         0.4092
+        ]
        }
       },
       {
@@ -758,7 +823,14 @@
        "b": "GUT. A large part of every stool is gut bacteria.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g2-1-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.517,
+        "crop": [
+         0.071,
+         0.2711,
+         0.7774,
+         0.6829
+        ]
        }
       },
       {
@@ -766,7 +838,14 @@
        "b": "KIDNEYS. It passes the filter and is never taken back.",
        "img": {
         "src": "media/cards/kidneys-and-waste-L4-g2-1-13.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.067,
+        "crop": [
+         0.1708,
+         0.0614,
+         0.643,
+         0.8031
+        ]
        }
       },
       {

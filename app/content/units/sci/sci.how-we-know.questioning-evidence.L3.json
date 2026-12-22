@@ -365,7 +365,8 @@
        "b": "Only sounds true. Scientists have trained goldfish to come to a sound at feeding time, and they remembered it for months.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-00.jpg",
-        "credit": "Mohammad Amin Ghaffari, CC BY, via iNaturalist"
+        "credit": "Mohammad Amin Ghaffari, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -373,7 +374,8 @@
        "b": "Checked. Scientists have looked inside octopuses: two hearts pump blood to the gills and one to the rest of the body.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-01.jpg",
-        "credit": "Justin Philbois, CC0, via iNaturalist"
+        "credit": "Justin Philbois, CC0, via iNaturalist",
+        "ar": 1.51
        }
       },
       {
@@ -381,7 +383,8 @@
        "b": "Only sounds true. Very tall buildings are struck by lightning many times every year.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-02.jpg",
-        "credit": "NASA, public domain"
+        "credit": "NASA, public domain",
+        "ar": 1.25
        }
       },
       {
@@ -389,7 +392,8 @@
        "b": "Only sounds true. The hump is mostly fat. A camel uses the fat when food is short.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-03.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -397,7 +401,14 @@
        "b": "Checked. Count your pulse for 15 seconds before and after running on the spot, and see.",
        "img": {
         "src": "media/cards/questioning-evidence-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.118,
+        "crop": [
+         0.18,
+         0.2017,
+         0.64,
+         0.7633
+        ]
        }
       },
       {
@@ -405,7 +416,8 @@
        "b": "Only sounds true. Bulls cannot tell red from green well. In tests, they charged at a moving cloth whatever its colour.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-05.jpg",
-        "credit": "wilderbombyx, CC0, via iNaturalist"
+        "credit": "wilderbombyx, CC0, via iNaturalist",
+        "ar": 1.0
        }
       },
       {
@@ -413,7 +425,8 @@
        "b": "Only sounds true. Ostriches lower their heads to turn their eggs in a nest in the ground. From far away, it can look like they are hiding.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-06.jpg",
-        "credit": "Andrew Allen, CC BY, via iNaturalist"
+        "credit": "Andrew Allen, CC BY, via iNaturalist",
+        "ar": 1.5
        }
       },
       {
@@ -421,7 +434,8 @@
        "b": "Only sounds true. Brain scans show that every part of the brain is busy at some time during a day.",
        "img": {
         "src": "media/cards/questioning-evidence-L3-g1-0-07.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -429,7 +443,8 @@
        "b": "Only sounds true. The Moon shines with sunlight bouncing off it. That is why we see only the lit part.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-08.jpg",
-        "credit": "NASA/Kim Shiflett, public domain"
+        "credit": "NASA/Kim Shiflett, public domain",
+        "ar": 1.5
        }
       },
       {
@@ -437,7 +452,8 @@
        "b": "Checked. In the USA, scientists wore a mask while they caught and ringed crows. For years after, crows scolded anyone wearing that mask.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-09.jpg",
-        "credit": "avocat, CC BY, via iNaturalist"
+        "credit": "avocat, CC BY, via iNaturalist",
+        "ar": 1.22
        }
       },
       {
@@ -445,7 +461,14 @@
        "b": "Checked. Put a potted plant by a window for a week. The shoots lean towards the window.",
        "img": {
         "src": "media/cards/questioning-evidence-L3-g1-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.187,
+        "crop": [
+         0.1825,
+         0.075,
+         0.7862,
+         0.8833
+        ]
        }
       },
       {
@@ -457,7 +480,8 @@
        "b": "Only sounds true. Bats can see. Many kinds also find their way in the dark by listening to echoes.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-12.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -469,7 +493,8 @@
        "b": "Only sounds true. Wild snakes eat animals such as rats, frogs and eggs, and drink water.",
        "img": {
         "src": "media/cards/questioning-evidence-g1-0-14.jpg",
-        "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+        "credit": "Chayant Gonsalves, CC BY, via iNaturalist",
+        "ar": 0.749
        }
       },
       {
@@ -477,7 +502,14 @@
        "b": "Checked. A bell ringing inside a jar goes quiet when the air is pumped out of the jar.",
        "img": {
         "src": "media/cards/questioning-evidence-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.127,
+        "crop": [
+         0.17,
+         0.125,
+         0.71,
+         0.84
+        ]
        }
       }
      ]

@@ -464,7 +464,14 @@
        "b": "Back easily. Warm the ice and it melts. It is water before and after.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.607,
+        "crop": [
+         0.0762,
+         0.2017,
+         0.86,
+         0.7133
+        ]
        }
       },
       {
@@ -480,7 +487,14 @@
        "b": "Back easily. Wet it again. The water went into the air as vapour.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.511,
+        "crop": [
+         0.0525,
+         0.1717,
+         0.895,
+         0.79
+        ]
        }
       },
       {
@@ -500,7 +514,14 @@
        "b": "Back with work. Let the sand settle and pour off the water, or strain it through a cloth.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.597,
+        "crop": [
+         0.0,
+         0.165,
+         1.0,
+         0.835
+        ]
        }
       },
       {
@@ -512,7 +533,8 @@
        "b": "Back with work. A magnet lifts the pins out and leaves the sawdust.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -524,7 +546,14 @@
        "b": "Back with work. Charging pushes the chemical change in the battery backwards.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.659,
+        "crop": [
+         0.2825,
+         0.06,
+         0.435,
+         0.88
+        ]
        }
       },
       {
@@ -532,7 +561,14 @@
        "b": "No way back. Heat changed the starch and the protein, and browning made new substances.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.057,
+        "crop": [
+         0.0,
+         0.3517,
+         1.0,
+         0.6483
+        ]
        }
       },
       {
@@ -540,7 +576,14 @@
        "b": "No way back in a kitchen. Heat unfolded the proteins, and they joined into a solid net.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.932,
+        "crop": [
+         0.0,
+         0.31,
+         1.0,
+         0.69
+        ]
        }
       },
       {
@@ -548,7 +591,14 @@
        "b": "No way back. The Maillard reaction made new brown substances with a new smell.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.527,
+        "crop": [
+         0.0,
+         0.1267,
+         1.0,
+         0.8733
+        ]
        }
       },
       {
@@ -556,7 +606,14 @@
        "b": "No way back. Bacteria turned milk sugar into acid, and the acid set the milk.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.835,
+        "crop": [
+         0.0,
+         0.2733,
+         1.0,
+         0.7267
+        ]
        }
       },
       {
@@ -564,7 +621,14 @@
        "b": "No way back. The wood and oxygen became ash, smoke and gases.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.023,
+        "crop": [
+         0.1688,
+         0.135,
+         0.62,
+         0.8083
+        ]
        }
       },
       {
@@ -572,7 +636,14 @@
        "b": "No way back at home. Iron joined with oxygen and water and made rust, a new substance.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.379,
+        "crop": [
+         0.1062,
+         0.1417,
+         0.7875,
+         0.7617
+        ]
        }
       },
       {
@@ -580,7 +651,8 @@
        "b": "No way back. The cement reacted with the water. It did not only dry.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-18.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -592,7 +664,14 @@
        "b": "No way back, though it is still wheat. Nobody can join the powder into grains again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.422,
+        "crop": [
+         0.0462,
+         0.1217,
+         0.8588,
+         0.805
+        ]
        }
       },
       {
@@ -604,7 +683,14 @@
        "b": "No way back. The seedling built their root from the food stored in the seed.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.083,
+        "crop": [
+         0.0,
+         0.36,
+         1.0,
+         0.64
+        ]
        }
       },
       {
@@ -723,7 +809,14 @@
        "b": "IDLI, card 1 of 4. The next step is grinding. No way back, though nothing new is made: it is the same rice and dal in tiny bits.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.942,
+        "crop": [
+         0.0,
+         0.3133,
+         1.0,
+         0.6867
+        ]
        }
       },
       {
@@ -731,7 +824,14 @@
        "b": "IDLI, card 2 of 4. The next step is standing overnight. No way back: bacteria and yeasts make acid and gas, which are new substances.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.538,
+        "crop": [
+         0.0,
+         0.1333,
+         1.0,
+         0.8667
+        ]
        }
       },
       {
@@ -739,7 +839,14 @@
        "b": "IDLI, card 3 of 4. The next step is steaming. No way back: heat swells the starch and sets the protein.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.66,
+        "crop": [
+         0.0,
+         0.1967,
+         1.0,
+         0.8033
+        ]
        }
       },
       {
@@ -747,7 +854,14 @@
        "b": "IDLI, card 4 of 4. This is the end of the line.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -755,7 +869,14 @@
        "b": "PANEER, card 1 of 4. The next step is heating. It goes back: hot milk cools into cold milk again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.629,
+        "crop": [
+         0.0,
+         0.1817,
+         1.0,
+         0.8183
+        ]
        }
       },
       {
@@ -763,7 +884,14 @@
        "b": "PANEER, card 2 of 4. The next step is adding lemon juice. No way back: acid makes the milk protein lose its shape and clump.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.133,
+        "crop": [
+         0.0,
+         0.375,
+         1.0,
+         0.625
+        ]
        }
       },
       {
@@ -771,7 +899,14 @@
        "b": "PANEER, card 3 of 4. The next step is straining and pressing. Nothing new is made: the curds are only separated and squeezed.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.008,
+        "crop": [
+         0.0,
+         0.5567,
+         1.0,
+         0.4433
+        ]
        }
       },
       {
@@ -779,7 +914,14 @@
        "b": "PANEER, card 4 of 4. This is the end of the line.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.03,
+        "crop": [
+         0.0,
+         0.3433,
+         1.0,
+         0.6567
+        ]
        }
       },
       {
@@ -787,7 +929,14 @@
        "b": "GHEE, card 1 of 4. The next step is churning. No way back, though nothing new is made: the drops of fat join into lumps of butter.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.524,
+        "crop": [
+         0.0,
+         0.125,
+         1.0,
+         0.875
+        ]
        }
       },
       {
@@ -795,7 +944,14 @@
        "b": "GHEE, card 2 of 4. The next step is gentle melting. It goes back: cool the melted butter and it sets.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.932,
+        "crop": [
+         0.0,
+         0.31,
+         1.0,
+         0.69
+        ]
        }
       },
       {
@@ -803,7 +959,14 @@
        "b": "GHEE, card 3 of 4. The next step is strong heating. No way back: the water boils away and the milk solids brown.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.065,
+        "crop": [
+         0.0,
+         0.565,
+         1.0,
+         0.435
+        ]
        }
       },
       {
@@ -811,7 +974,14 @@
        "b": "GHEE, card 4 of 4. This is the end of the line.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -819,7 +989,14 @@
        "b": "BRITTLE, card 1 of 4. The next step is dissolving in water. It goes back with work: evaporate the water and crystals return.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {
@@ -827,7 +1004,14 @@
        "b": "BRITTLE, card 2 of 4. The next step is boiling until the sugar browns. No way back: caramel is made of new substances.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.062,
+        "crop": [
+         0.0,
+         0.3533,
+         1.0,
+         0.6467
+        ]
        }
       },
       {
@@ -835,7 +1019,14 @@
        "b": "BRITTLE, card 3 of 4. The next step is cooling. It goes back: set caramel can be melted again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.025,
+        "crop": [
+         0.0,
+         0.3417,
+         1.0,
+         0.6583
+        ]
        }
       },
       {
@@ -843,7 +1034,14 @@
        "b": "BRITTLE, card 4 of 4. This is the end of the line.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.469,
+        "crop": [
+         0.0,
+         0.46,
+         1.0,
+         0.54
+        ]
        }
       },
       {
@@ -851,7 +1049,14 @@
        "b": "PAPAD, card 1 of 4. The next step is mixing with water and salt, and rolling. It goes back with work: dried dough can be powdered again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.688,
+        "crop": [
+         0.0,
+         0.21,
+         1.0,
+         0.79
+        ]
        }
       },
       {
@@ -859,7 +1064,14 @@
        "b": "PAPAD, card 2 of 4. The next step is drying in the sun. It goes back: wet a dried papad and it turns soft again.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.198,
+        "crop": [
+         0.0,
+         0.3933,
+         1.0,
+         0.6067
+        ]
        }
       },
       {
@@ -867,7 +1079,8 @@
        "b": "PAPAD, card 3 of 4. The next step is roasting. No way back: heat cooks the starch and protein and browns them.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -875,7 +1088,14 @@
        "b": "PAPAD, card 4 of 4. This is the end of the line.",
        "img": {
         "src": "media/cards/reversible-and-irreversible-L4-g2-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.395,
+        "crop": [
+         0.0,
+         0.4433,
+         1.0,
+         0.5567
+        ]
        }
       }
      ]

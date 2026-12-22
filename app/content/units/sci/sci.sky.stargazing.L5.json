@@ -1940,7 +1940,8 @@
        "b": "Answer: Venus, as the evening star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m1c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1948,7 +1949,8 @@
        "b": "Answer: Venus, as the evening star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m1c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1956,7 +1958,8 @@
        "b": "Answer: Venus, as the evening star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m1c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1964,7 +1967,8 @@
        "b": "Answer: Venus, as the evening star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m1c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1972,7 +1976,8 @@
        "b": "Answer: Venus, as the evening star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m1c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1980,7 +1985,8 @@
        "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m2c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1988,7 +1994,8 @@
        "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m2c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1996,7 +2003,8 @@
        "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m2c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2004,7 +2012,8 @@
        "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m2c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2012,7 +2021,8 @@
        "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m2c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2020,7 +2030,8 @@
        "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m3c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2028,7 +2039,8 @@
        "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m3c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2036,7 +2048,8 @@
        "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m3c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2044,7 +2057,8 @@
        "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m3c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2052,7 +2066,8 @@
        "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m3c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2060,7 +2075,8 @@
        "b": "Answer: A meteor, or shooting star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m4c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2068,7 +2084,8 @@
        "b": "Answer: A meteor, or shooting star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m4c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2076,7 +2093,8 @@
        "b": "Answer: A meteor, or shooting star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m4c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2084,7 +2102,8 @@
        "b": "Answer: A meteor, or shooting star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m4c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2092,7 +2111,8 @@
        "b": "Answer: A meteor, or shooting star. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m4c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2100,7 +2120,8 @@
        "b": "Answer: A satellite, such as the space station. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m5c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2108,7 +2129,8 @@
        "b": "Answer: A satellite, such as the space station. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m5c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2116,7 +2138,8 @@
        "b": "Answer: A satellite, such as the space station. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m5c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2124,7 +2147,8 @@
        "b": "Answer: A satellite, such as the space station. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m5c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2132,7 +2156,8 @@
        "b": "Answer: A satellite, such as the space station. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m5c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2140,7 +2165,8 @@
        "b": "Answer: An aircraft. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m6c1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2148,7 +2174,8 @@
        "b": "Answer: An aircraft. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m6c2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2156,7 +2183,8 @@
        "b": "Answer: An aircraft. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m6c3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2164,7 +2192,8 @@
        "b": "Answer: An aircraft. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m6c4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -2172,7 +2201,8 @@
        "b": "Answer: An aircraft. Read the clues in order.",
        "img": {
         "src": "media/cards/L5-stargazing-g1-0-m6c5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       }
      ]
@@ -2185,49 +2215,98 @@
        "f": "Round 1: reader, guesser, clue number, points",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-round1.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.1083,
+         0.2528,
+         0.7833,
+         0.6556
+        ]
        }
       },
       {
        "f": "Round 2: reader, guesser, clue number, points",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-round2.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.1083,
+         0.2528,
+         0.7833,
+         0.6556
+        ]
        }
       },
       {
        "f": "Round 3: reader, guesser, clue number, points",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-round3.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.1083,
+         0.2528,
+         0.7833,
+         0.6556
+        ]
        }
       },
       {
        "f": "Round 4: reader, guesser, clue number, points",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-round4.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.1083,
+         0.2528,
+         0.7833,
+         0.6556
+        ]
        }
       },
       {
        "f": "Round 5: reader, guesser, clue number, points",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-round5.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.1083,
+         0.2528,
+         0.7833,
+         0.6556
+        ]
        }
       },
       {
        "f": "Round 6: reader, guesser, clue number, points",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-round6.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.593,
+        "crop": [
+         0.1083,
+         0.2528,
+         0.7833,
+         0.6556
+        ]
        }
       },
       {
        "f": "Total points for each player",
        "img": {
         "src": "media/cards/L5-stargazing-g1-1-total.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.643,
+        "crop": [
+         0.0812,
+         0.1694,
+         0.825,
+         0.6694
+        ]
        }
       }
      ]

@@ -494,7 +494,14 @@
        "b": "Your swim bladder fills up. Rise up tall on your toes.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.644,
+        "crop": [
+         0.0,
+         0.1893,
+         1.0,
+         0.8107
+        ]
        }
       },
       {
@@ -502,7 +509,14 @@
        "b": "Your swim bladder gets smaller. Sink down into a crouch.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.223,
+        "crop": [
+         0.0921,
+         0.0921,
+         0.833,
+         0.9079
+        ]
        }
       },
       {
@@ -510,7 +524,8 @@
        "b": "Wiggle your bottom from side to side and move two steps forward.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-02.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -518,7 +533,14 @@
        "b": "Hold your arms out like side fins and turn round slowly.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.944,
+        "crop": [
+         0.0,
+         0.2634,
+         1.0,
+         0.6854
+        ]
        }
       },
       {
@@ -526,7 +548,14 @@
        "b": "Stand still with one hand on top of your head. Do not wobble.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-04.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.489,
+        "crop": [
+         0.0,
+         0.1023,
+         1.0,
+         0.8951
+        ]
        }
       },
       {
@@ -534,7 +563,8 @@
        "b": "A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -542,7 +572,14 @@
        "b": "Your swim bladder is just right. Stay perfectly still, halfway down.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.951,
+        "crop": [
+         0.0,
+         0.2123,
+         1.0,
+         0.6829
+        ]
        }
       },
       {
@@ -550,7 +587,14 @@
        "b": "You are a camel now. Shut your eyes and pinch your nose for a count of three.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.575,
+        "crop": [
+         0.0,
+         0.1533,
+         1.0,
+         0.8467
+        ]
        }
       },
       {
@@ -558,7 +602,14 @@
        "b": "You are a camel. Kneel down on your knee pads.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.575,
+        "crop": [
+         0.0,
+         0.1533,
+         1.0,
+         0.8467
+        ]
        }
       },
       {
@@ -566,7 +617,8 @@
        "b": "Your gills stick together. Freeze, then flop on the floor like a fish.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-09.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -574,7 +626,8 @@
        "b": "Hop like a mudskipper on the mud, three hops.",
        "img": {
         "src": "media/cards/adaptations-g2-0-10.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -582,7 +635,14 @@
        "b": "Stand up and swim with your arms. You can breathe again.",
        "img": {
         "src": "media/cards/adaptations-L2-g2-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.93,
+        "crop": [
+         0.0,
+         0.2788,
+         1.0,
+         0.6905
+        ]
        }
       }
      ]

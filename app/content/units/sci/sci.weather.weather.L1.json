@@ -337,7 +337,14 @@
        "b": "Put on a cap. Wipe your forehead. Walk to the shade.",
        "img": {
         "src": "media/cards/weather-L1-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.005,
+        "crop": [
+         0.245,
+         0.1617,
+         0.51,
+         0.6767
+        ]
        }
       },
       {
@@ -345,7 +352,8 @@
        "b": "Open an umbrella. Jump over a puddle.",
        "img": {
         "src": "media/cards/weather-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -353,7 +361,14 @@
        "b": "Hold on to your cap. Lean into the wind.",
        "img": {
         "src": "media/cards/weather-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.67,
+        "crop": [
+         0.0,
+         0.2017,
+         1.0,
+         0.7983
+        ]
        }
       },
       {
@@ -361,7 +376,8 @@
        "b": "Look up at the grey sky. Look for your soft shadow.",
        "img": {
         "src": "media/cards/weather-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -369,7 +385,14 @@
        "b": "Pull on a sweater. Rub your hands together.",
        "img": {
         "src": "media/cards/weather-L1-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.102,
+        "crop": [
+         0.15,
+         0.0933,
+         0.7,
+         0.8467
+        ]
        }
       },
       {
@@ -377,7 +400,14 @@
        "b": "Pull on a sweater. Then zip a jacket over the top.",
        "img": {
         "src": "media/cards/weather-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.294,
+        "crop": [
+         0.1075,
+         0.0667,
+         0.8088,
+         0.8333
+        ]
        }
       }
      ]

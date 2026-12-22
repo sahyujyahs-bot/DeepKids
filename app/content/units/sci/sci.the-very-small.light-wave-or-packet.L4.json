@@ -1437,7 +1437,8 @@
        "b": "Wave. Waves bend round obstacles, and long waves bend most.",
        "img": {
         "src": "media/cards/light-wave-or-packet-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

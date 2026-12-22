@@ -3898,7 +3898,14 @@
        "b": "Halogens, group 17. Seven outer electrons.",
        "img": {
         "src": "media/cards/elements-L5-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.94,
+        "crop": [
+         0.225,
+         0.11,
+         0.55,
+         0.78
+        ]
        }
       },
       {
@@ -3926,7 +3933,14 @@
        "b": "Alkaline earth metals, group 2. Two outer electrons.",
        "img": {
         "src": "media/cards/elements-L5-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.304,
+        "crop": [
+         0.0,
+         0.0588,
+         0.9213,
+         0.9412
+        ]
        }
       },
       {
@@ -3974,7 +3988,8 @@
        "b": "Oxygen family, group 16. Six outer electrons.",
        "img": {
         "src": "media/cards/elements-L5-g1-0-23.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -3990,7 +4005,8 @@
        "b": "Nitrogen family, group 15. Five outer electrons.",
        "img": {
         "src": "media/cards/elements-L5-g1-0-26.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

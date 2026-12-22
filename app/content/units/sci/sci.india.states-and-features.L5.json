@@ -1670,7 +1670,14 @@
        "b": "Capital: Amaravati (Hyderabad was shared with Telangana until June 2024). Clue 1: coast is the Bay of Bengal. Clue 2: neighbours are Telangana and Tamil Nadu.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-andhra-pradesh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.2938,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       },
       {
@@ -1678,7 +1685,14 @@
        "b": "Capital: Itanagar. Clue 1: it has no coast. Clue 2: neighbours are Assam and Nagaland.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-arunachal-pradesh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1686,7 +1700,14 @@
        "b": "Capital: Dispur. Clue 1: it has no coast. Clue 2: neighbours are Meghalaya and West Bengal.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-assam.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1694,7 +1715,14 @@
        "b": "Capital: Patna. Clue 1: it has no coast. Clue 2: neighbours are Uttar Pradesh and Jharkhand.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-bihar.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1702,7 +1730,14 @@
        "b": "Capital: Raipur. Clue 1: it has no coast. Clue 2: neighbours are Madhya Pradesh and Odisha.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-chhattisgarh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1710,7 +1745,14 @@
        "b": "Capital: Panaji. Clue 1: coast is the Arabian Sea. Clue 2: neighbours are Maharashtra and Karnataka.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-goa.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0,
+         0.0,
+         0.8562,
+         1.0
+        ]
        }
       },
       {
@@ -1718,7 +1760,14 @@
        "b": "Capital: Gandhinagar. Clue 1: coast is the Arabian Sea. Clue 2: neighbours are Rajasthan and Maharashtra.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-gujarat.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0,
+         0.0,
+         0.8562,
+         1.0
+        ]
        }
       },
       {
@@ -1726,7 +1775,14 @@
        "b": "Capital: Chandigarh. Clue 1: it has no coast. Clue 2: neighbours are Punjab and Rajasthan.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-haryana.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1734,7 +1790,14 @@
        "b": "Capital: Shimla. Clue 1: it has no coast. Clue 2: neighbours are Punjab and Uttarakhand.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-himachal-pradesh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1742,7 +1805,14 @@
        "b": "Capital: Ranchi. Clue 1: it has no coast. Clue 2: neighbours are Bihar and Odisha.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-jharkhand.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1750,7 +1820,14 @@
        "b": "Capital: Bengaluru. Clue 1: coast is the Arabian Sea. Clue 2: neighbours are Kerala and Maharashtra.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-karnataka.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0,
+         0.0,
+         0.8562,
+         1.0
+        ]
        }
       },
       {
@@ -1758,7 +1835,14 @@
        "b": "Capital: Thiruvananthapuram. Clue 1: coast is the Arabian Sea. Clue 2: neighbours are Karnataka and Tamil Nadu.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-kerala.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0,
+         0.0,
+         0.8562,
+         1.0
+        ]
        }
       },
       {
@@ -1766,7 +1850,14 @@
        "b": "Capital: Bhopal. Clue 1: it has no coast. Clue 2: neighbours are Rajasthan and Chhattisgarh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-madhya-pradesh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1774,7 +1865,14 @@
        "b": "Capital: Mumbai. Clue 1: coast is the Arabian Sea. Clue 2: neighbours are Gujarat and Karnataka.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-maharashtra.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0,
+         0.0,
+         0.8562,
+         1.0
+        ]
        }
       },
       {
@@ -1782,7 +1880,14 @@
        "b": "Capital: Imphal. Clue 1: it has no coast. Clue 2: neighbours are Nagaland and Mizoram.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-manipur.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1790,7 +1895,14 @@
        "b": "Capital: Shillong. Clue 1: it has no coast. Clue 2: neighbours are Assam, its only Indian neighbour.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-meghalaya.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1798,7 +1910,14 @@
        "b": "Capital: Aizawl. Clue 1: it has no coast. Clue 2: neighbours are Tripura and Manipur.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-mizoram.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1806,7 +1925,14 @@
        "b": "Capital: Kohima. Clue 1: it has no coast. Clue 2: neighbours are Assam and Manipur.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-nagaland.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1814,7 +1940,14 @@
        "b": "Capital: Bhubaneswar. Clue 1: coast is the Bay of Bengal. Clue 2: neighbours are West Bengal and Chhattisgarh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-odisha.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.2938,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       },
       {
@@ -1822,7 +1955,14 @@
        "b": "Capital: Chandigarh. Clue 1: it has no coast. Clue 2: neighbours are Haryana and Himachal Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-punjab.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1830,7 +1970,14 @@
        "b": "Capital: Jaipur. Clue 1: it has no coast. Clue 2: neighbours are Gujarat and Madhya Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-rajasthan.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1838,7 +1985,14 @@
        "b": "Capital: Gangtok. Clue 1: it has no coast. Clue 2: neighbours are West Bengal, its only Indian neighbour.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-sikkim.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1846,7 +2000,14 @@
        "b": "Capital: Chennai. Clue 1: coast is the Bay of Bengal. Clue 2: neighbours are Kerala and Andhra Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-tamil-nadu.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.2938,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       },
       {
@@ -1854,7 +2015,14 @@
        "b": "Capital: Hyderabad. Clue 1: it has no coast. Clue 2: neighbours are Maharashtra and Karnataka.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-telangana.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1862,7 +2030,14 @@
        "b": "Capital: Agartala. Clue 1: it has no coast. Clue 2: neighbours are Assam and Mizoram.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-tripura.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1870,7 +2045,14 @@
        "b": "Capital: Lucknow. Clue 1: it has no coast. Clue 2: neighbours are Bihar and Madhya Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-uttar-pradesh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1878,7 +2060,14 @@
        "b": "Capital: Dehradun, with Gairsain named a summer capital in 2020. Clue 1: it has no coast. Clue 2: neighbours are Himachal Pradesh and Uttar Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-uttarakhand.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1886,7 +2075,14 @@
        "b": "Capital: Kolkata. Clue 1: coast is the Bay of Bengal. Clue 2: neighbours are Odisha and Jharkhand.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-west-bengal.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.2938,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       },
       {
@@ -1894,7 +2090,14 @@
        "b": "Capital: Sri Vijaya Puram, called Port Blair until September 2024. Clue 1: coast is the the Bay of Bengal, and it is a group of islands. Clue 2: it has no land neighbour in India.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-andaman-and-nicobar-isla.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.2938,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       },
       {
@@ -1902,7 +2105,14 @@
        "b": "Capital: Chandigarh. Clue 1: it has no coast. Clue 2: neighbours are Punjab and Haryana, which share it as their capital.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-chandigarh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1910,7 +2120,14 @@
        "b": "Capital: Daman. Clue 1: coast is the Arabian Sea. Clue 2: neighbours are Gujarat and Maharashtra.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-dadra-and-nagar-haveli-a.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.142,
+        "crop": [
+         0.0,
+         0.0,
+         0.8562,
+         1.0
+        ]
        }
       },
       {
@@ -1918,7 +2135,14 @@
        "b": "Capital: New Delhi. Clue 1: it has no coast. Clue 2: neighbours are Haryana and Uttar Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-delhi.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1926,7 +2150,14 @@
        "b": "Capital: Srinagar and Jammu. Clue 1: it has no coast. Clue 2: neighbours are Ladakh and Himachal Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-jammu-and-kashmir.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1934,7 +2165,14 @@
        "b": "Capital: Leh. Clue 1: it has no coast. Clue 2: neighbours are Jammu and Kashmir and Himachal Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-ladakh.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.616,
+        "crop": [
+         0.0,
+         0.175,
+         1.0,
+         0.825
+        ]
        }
       },
       {
@@ -1942,7 +2180,14 @@
        "b": "Capital: Kavaratti. Clue 1: coast is the the Arabian Sea, and it is a group of islands. Clue 2: it has no land neighbour in India.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-lakshadweep.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.0,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       },
       {
@@ -1950,7 +2195,14 @@
        "b": "Capital: Puducherry. Clue 1: coast is the Bay of Bengal. Clue 2: neighbours are Tamil Nadu, with other parts inside Kerala and Andhra Pradesh.",
        "img": {
         "src": "media/cards/L5-states-and-features-g1-0-puducherry.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.942,
+        "crop": [
+         0.2938,
+         0.0,
+         0.7062,
+         1.0
+        ]
        }
       }
      ]

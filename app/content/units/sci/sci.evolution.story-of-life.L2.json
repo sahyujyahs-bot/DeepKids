@@ -939,7 +939,14 @@
        "b": "1 January on the Year of Life. About 4.5 billion years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -947,7 +954,14 @@
        "b": "About 9 January. About 4.4 billion years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.195,
+         0.0933,
+         0.61,
+         0.8133
+        ]
        }
       },
       {
@@ -955,7 +969,8 @@
        "b": "End of March. About 3.5 billion years ago.",
        "img": {
         "src": "media/cards/story-of-life-g1-0-02.jpg",
-        "credit": "Ed Landing &amp; Markes E. Johnson (in: Journal of Marine Science and Engineerin, CC BY 4.0, via Wikimedia Commons"
+        "credit": "Ed Landing &amp; Markes E. Johnson (in: Journal of Marine Science and Engineerin, CC BY 4.0, via Wikimedia Commons",
+        "ar": 1.271
        }
       },
       {
@@ -971,7 +986,14 @@
        "b": "About 18 November. About 540 million years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.402,
+        "crop": [
+         0.195,
+         0.21,
+         0.61,
+         0.58
+        ]
        }
       },
       {
@@ -979,7 +1001,14 @@
        "b": "About 24 November. About 470 million years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.774,
+        "crop": [
+         0.0,
+         0.2483,
+         1.0,
+         0.7517
+        ]
        }
       },
       {
@@ -991,7 +1020,14 @@
        "b": "About 13 December. About 230 million years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.961,
+        "crop": [
+         0.0,
+         0.32,
+         1.0,
+         0.68
+        ]
        }
       },
       {
@@ -999,7 +1035,14 @@
        "b": "About 21 December. About 130 million years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.717,
+        "crop": [
+         0.2762,
+         0.1683,
+         0.4475,
+         0.8317
+        ]
        }
       },
       {
@@ -1011,7 +1054,14 @@
        "b": "31 December, half an hour before midnight. About 300,000 years ago.",
        "img": {
         "src": "media/cards/story-of-life-L2-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.35,
+        "crop": [
+         0.0,
+         0.0,
+         0.9482,
+         0.9361
+        ]
        }
       }
      ]

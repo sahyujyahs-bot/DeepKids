@@ -1403,7 +1403,8 @@
        "b": "Dissolves. The water stays clear.",
        "img": {
         "src": "media/cards/dissolving-g1-0-00.jpg",
-        "credit": "Nate Steiner, CC0, via Wikimedia Commons"
+        "credit": "Nate Steiner, CC0, via Wikimedia Commons",
+        "ar": 1.335
        }
       },
       {
@@ -1411,7 +1412,8 @@
        "b": "Dissolves. The water stays clear.",
        "img": {
         "src": "media/cards/dissolving-g1-0-01.jpg",
-        "credit": "Fumikas Sagisavas, CC0, via Wikimedia Commons"
+        "credit": "Fumikas Sagisavas, CC0, via Wikimedia Commons",
+        "ar": 1.0
        }
       },
       {
@@ -1419,7 +1421,8 @@
        "b": "Dissolves. The water turns brown, and a few bits may stay.",
        "img": {
         "src": "media/cards/dissolving-g1-0-02.jpg",
-        "credit": "Sushant Medhe Pawar of Kolhapur Agricultural Produce Market (Kolhapur Sheti Utpa, CC0, via Wikimedia Commons"
+        "credit": "Sushant Medhe Pawar of Kolhapur Agricultural Produce Market (Kolhapur Sheti Utpa, CC0, via Wikimedia Commons",
+        "ar": 0.798
        }
       },
       {
@@ -1427,7 +1430,14 @@
        "b": "Dissolves. The water stays clear but turns brown.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.88,
+        "crop": [
+         0.2975,
+         0.2617,
+         0.405,
+         0.6133
+        ]
        }
       },
       {
@@ -1435,7 +1445,14 @@
        "b": "Dissolves. It mixes in completely.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.601,
+        "crop": [
+         0.1988,
+         0.2183,
+         0.6262,
+         0.5217
+        ]
        }
       },
       {
@@ -1443,7 +1460,14 @@
        "b": "Dissolves. It mixes in completely.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.209,
+        "crop": [
+         0.2712,
+         0.195,
+         0.5938,
+         0.655
+        ]
        }
       },
       {
@@ -1451,7 +1475,14 @@
        "b": "Dissolves. It sinks at first, then mixes in when you stir.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.612,
+        "crop": [
+         0.2975,
+         0.01,
+         0.405,
+         0.8817
+        ]
        }
       },
       {
@@ -1459,7 +1490,14 @@
        "b": "Dissolves. The water stays clear.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.76,
+        "crop": [
+         0.2825,
+         0.1267,
+         0.435,
+         0.7633
+        ]
        }
       },
       {
@@ -1467,7 +1505,14 @@
        "b": "Dissolves. The water stays clear.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.865,
+        "crop": [
+         0.2388,
+         0.1517,
+         0.5225,
+         0.805
+        ]
        }
       },
       {
@@ -1475,7 +1520,14 @@
        "b": "Dissolves. It mixes in completely.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.74,
+        "crop": [
+         0.385,
+         0.13,
+         0.41,
+         0.7383
+        ]
        }
       },
       {
@@ -1483,7 +1535,14 @@
        "b": "The sour taste dissolves. The stringy bits do not, and they sink.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.638,
+        "crop": [
+         0.0,
+         0.1841,
+         1.0,
+         0.8133
+        ]
        }
       },
       {
@@ -1491,7 +1550,14 @@
        "b": "Dissolves. The water stays clear but takes the colour.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.112,
+        "crop": [
+         0.2325,
+         0.1917,
+         0.6475,
+         0.7767
+        ]
        }
       },
       {
@@ -1499,7 +1565,14 @@
        "b": "Does not dissolve. It sinks.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.695,
+        "crop": [
+         0.0,
+         0.2133,
+         1.0,
+         0.7867
+        ]
        }
       },
       {
@@ -1507,7 +1580,14 @@
        "b": "Does not dissolve. It sinks.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.439,
+        "crop": [
+         0.295,
+         0.385,
+         0.41,
+         0.38
+        ]
        }
       },
       {
@@ -1515,7 +1595,14 @@
        "b": "Does not dissolve. The water turns cloudy, then the atta settles.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-14.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.439,
+        "crop": [
+         0.295,
+         0.385,
+         0.41,
+         0.38
+        ]
        }
       },
       {
@@ -1523,7 +1610,14 @@
        "b": "Does not dissolve. It sinks.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.445,
+        "crop": [
+         0.295,
+         0.3867,
+         0.41,
+         0.3783
+        ]
        }
       },
       {
@@ -1531,7 +1625,14 @@
        "b": "Does not dissolve. It floats.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-16.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.306,
+        "crop": [
+         0.2775,
+         0.21,
+         0.6025,
+         0.615
+        ]
        }
       },
       {
@@ -1539,7 +1640,14 @@
        "b": "Does not dissolve. It floats as a layer.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.228,
+        "crop": [
+         0.2975,
+         0.1367,
+         0.68,
+         0.7383
+        ]
        }
       },
       {
@@ -1547,7 +1655,14 @@
        "b": "Does not dissolve. The water turns cloudy, then the chalk settles.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.135,
+        "crop": [
+         0.2062,
+         0.2683,
+         0.5875,
+         0.69
+        ]
        }
       },
       {
@@ -1555,7 +1670,14 @@
        "b": "Does not dissolve. It colours the water yellow, then most of it settles.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-19.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.932,
+        "crop": [
+         0.15,
+         0.3867,
+         0.705,
+         0.4867
+        ]
        }
       },
       {
@@ -1563,7 +1685,14 @@
        "b": "Does not dissolve. It sinks.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-20.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.009,
+        "crop": [
+         0.1425,
+         0.3017,
+         0.54,
+         0.3583
+        ]
        }
       },
       {
@@ -1571,7 +1700,14 @@
        "b": "Does not dissolve. It may float or sink.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-21.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.287,
+        "crop": [
+         0.2325,
+         0.31,
+         0.56,
+         0.58
+        ]
        }
       },
       {
@@ -1579,7 +1715,14 @@
        "b": "Do not dissolve. They stay in the filter or sink.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-22.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.08,
+        "crop": [
+         0.2312,
+         0.2733,
+         0.54,
+         0.6667
+        ]
        }
       },
       {
@@ -1587,7 +1730,14 @@
        "b": "Does not dissolve. The water turns cloudy, then the mud settles.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-0-23.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 3.239,
+        "crop": [
+         0.0,
+         0.5883,
+         1.0,
+         0.4117
+        ]
        }
       }
      ]
@@ -1601,7 +1751,8 @@
        "b": "Salt, sugar, jaggery or instant coffee are all soluble.",
        "img": {
         "src": "media/cards/dissolving-L3-g1-1-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

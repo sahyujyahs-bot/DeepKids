@@ -1583,175 +1583,332 @@
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Kink: the plasma bends. Add 1 to the Leak.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-kink.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-drift.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-drift.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-drift.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-drift.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-drift.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-wall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-wall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-wall.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Calm spell: nothing goes wrong. Raise the lowest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-calm.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Calm spell: nothing goes wrong. Raise the lowest of Heat, Density and Time by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-calm.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.183,
+        "crop": [
+         0.1062,
+         0.075,
+         0.8208,
+         0.925
+        ]
        }
       },
       {
        "f": "Magnet boost: stronger magnets. Lower the Leak by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-boost.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.331,
+        "crop": [
+         0.0438,
+         0.0861,
+         0.9125,
+         0.9139
+        ]
        }
       },
       {
        "f": "Magnet boost: stronger magnets. Lower the Leak by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-boost.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.331,
+        "crop": [
+         0.0438,
+         0.0861,
+         0.9125,
+         0.9139
+        ]
        }
       },
       {
        "f": "Magnet boost: stronger magnets. Lower the Leak by 1.",
        "img": {
         "src": "media/cards/L5-plasma-g1-0-boost.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.331,
+        "crop": [
+         0.0438,
+         0.0861,
+         0.9125,
+         0.9139
+        ]
        }
       }
      ]
@@ -1764,28 +1921,56 @@
        "f": "Heat: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
        "img": {
         "src": "media/cards/L5-plasma-g1-1-dial-heat.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.452,
+        "crop": [
+         0.0104,
+         0.0778,
+         0.9375,
+         0.8611
+        ]
        }
       },
       {
        "f": "Density: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
        "img": {
         "src": "media/cards/L5-plasma-g1-1-dial-den.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.502,
+        "crop": [
+         0.0104,
+         0.075,
+         0.9729,
+         0.8639
+        ]
        }
       },
       {
        "f": "Time: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
        "img": {
         "src": "media/cards/L5-plasma-g1-1-dial-time.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.502,
+        "crop": [
+         0.0104,
+         0.075,
+         0.9729,
+         0.8639
+        ]
        }
       },
       {
        "f": "Leak: 0 1 2 3 4 5 6. You lose if the marker reaches 6.",
        "img": {
         "src": "media/cards/L5-plasma-g1-1-dial-leak.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.444,
+        "crop": [
+         0.0104,
+         0.075,
+         0.9354,
+         0.8639
+        ]
        }
       }
      ]

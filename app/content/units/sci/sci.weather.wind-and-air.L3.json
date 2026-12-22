@@ -456,7 +456,8 @@
        "b": "Towards the land. The land is hotter than the sea, so its air rises and cool sea air slides in.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-00.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -464,7 +465,8 @@
        "b": "Towards the sea. At night the land has cooled more than the sea, so the warmer sea air rises and land air slides out.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-01.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -476,7 +478,8 @@
        "b": "Towards the sea. The land has cooled all night and the sea is the warmer one now.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-03.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -488,7 +491,8 @@
        "b": "Towards the sea. The land has cooled faster than the sea.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-05.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -496,7 +500,14 @@
        "b": "The middle: hardly any wind. Clouds keep the Sun off the land, so the land and sea stay almost equally warm.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-06.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.442,
+        "crop": [
+         0.0173,
+         0.0,
+         0.9827,
+         0.9079
+        ]
        }
       },
       {
@@ -508,7 +519,8 @@
        "b": "Towards the land. The land is warmer by now, so the sea breeze carries the boat home.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-08.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -520,7 +532,8 @@
        "b": "Towards the sea. At night the land is cooler than the sea, so a land breeze blows.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -528,7 +541,8 @@
        "b": "Towards the land. The Sun has warmed the land more than the sea.",
        "img": {
         "src": "media/cards/wind-and-air-L3-g1-2-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {

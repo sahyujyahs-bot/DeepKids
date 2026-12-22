@@ -861,7 +861,8 @@
        "b": "Two halves. Her left wings match her right wings.",
        "img": {
         "src": "media/cards/symmetry-in-nature-g2-0-00.jpg",
-        "credit": "Tejas M, CC BY, via iNaturalist"
+        "credit": "Tejas M, CC BY, via iNaturalist",
+        "ar": 1.447
        }
       },
       {
@@ -869,7 +870,14 @@
        "b": "No. Each chappal is shaped for one foot.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.556,
+        "crop": [
+         0.3375,
+         0.0867,
+         0.3688,
+         0.885
+        ]
        }
       },
       {
@@ -877,7 +885,14 @@
        "b": "Two halves, along its length.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 2.122,
+        "crop": [
+         0.0325,
+         0.3317,
+         0.6288,
+         0.395
+        ]
        }
       },
       {
@@ -885,7 +900,14 @@
        "b": "No. Your thumb is on one side only.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.043,
+        "crop": [
+         0.1062,
+         0.0633,
+         0.66,
+         0.8433
+        ]
        }
       },
       {
@@ -893,7 +915,8 @@
        "b": "Two halves. Several lines work.",
        "img": {
         "src": "media/cards/symmetry-in-nature-g2-0-04.jpg",
-        "credit": "Jean-Paul Boerekamps, CC0, via iNaturalist"
+        "credit": "Jean-Paul Boerekamps, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -901,7 +924,14 @@
        "b": "Two halves, down the middle.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.977,
+        "crop": [
+         0.2625,
+         0.1783,
+         0.4738,
+         0.6467
+        ]
        }
       },
       {
@@ -909,7 +939,14 @@
        "b": "No. No line works.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.756,
+        "crop": [
+         0.3262,
+         0.1783,
+         0.3675,
+         0.6483
+        ]
        }
       },
       {
@@ -917,7 +954,14 @@
        "b": "Two halves, down the middle.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.0,
+        "crop": [
+         0.17,
+         0.06,
+         0.66,
+         0.88
+        ]
        }
       },
       {
@@ -925,7 +969,8 @@
        "b": "Nearly two halves, one on each side of the middle vein.",
        "img": {
         "src": "media/cards/symmetry-in-nature-g2-0-08.jpg",
-        "credit": "Aruna Gamuz, CC0, via iNaturalist"
+        "credit": "Aruna Gamuz, CC0, via iNaturalist",
+        "ar": 0.75
        }
       },
       {
@@ -933,7 +978,14 @@
        "b": "No, for most keys.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.84,
+        "crop": [
+         0.17,
+         0.295,
+         0.6625,
+         0.48
+        ]
        }
       },
       {
@@ -941,7 +993,8 @@
        "b": "Nearly two halves, never exactly.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-10.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -949,7 +1002,14 @@
        "b": "No. No line works.",
        "img": {
         "src": "media/cards/symmetry-in-nature-L1-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.746,
+        "crop": [
+         0.3,
+         0.1567,
+         0.3925,
+         0.7017
+        ]
        }
       }
      ]

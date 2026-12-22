@@ -609,7 +609,8 @@
        "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
        "img": {
         "src": "media/cards/what-plants-need-L4-g1-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -617,7 +618,8 @@
        "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
        "img": {
         "src": "media/cards/what-plants-need-L4-g1-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -625,7 +627,8 @@
        "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
        "img": {
         "src": "media/cards/what-plants-need-L4-g1-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -633,7 +636,8 @@
        "b": "Dim light means slow photosynthesis, so only a little sugar is made.",
        "img": {
         "src": "media/cards/what-plants-need-L4-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -641,7 +645,8 @@
        "b": "Dim light means slow photosynthesis, so only a little sugar is made.",
        "img": {
         "src": "media/cards/what-plants-need-L4-g1-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -649,7 +654,8 @@
        "b": "Water is no longer short, and there is enough light, so the leaves make a fair amount of sugar.",
        "img": {
         "src": "media/cards/what-plants-need-L4-g1-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {

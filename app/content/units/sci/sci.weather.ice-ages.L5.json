@@ -1108,7 +1108,8 @@
        "b": "About 34 million years ago",
        "img": {
         "src": "media/cards/ice-ages-L5-g1-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1144,7 +1145,8 @@
        "b": "About 12,900 years ago",
        "img": {
         "src": "media/cards/ice-ages-L5-g1-0-11.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1152,7 +1154,8 @@
        "b": "About 11,700 years ago",
        "img": {
         "src": "media/cards/ice-ages-L5-g1-0-12.jpg",
-        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+        "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+        "ar": 1.332
        }
       },
       {
@@ -1168,7 +1171,8 @@
        "b": "About 5,000 years ago",
        "img": {
         "src": "media/cards/ice-ages-L5-g1-0-15.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
@@ -1180,7 +1184,8 @@
        "b": "About 2,150 years ago",
        "img": {
         "src": "media/cards/ice-ages-L5-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
