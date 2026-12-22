@@ -58,8 +58,8 @@ const PIC =
     openSheet({ mode: "uploads" });
   });
   await p.waitForTimeout(200);
-  check("Photos and files offers Showcase once there is a photo", !!(await p.$('#sheetBody [data-act="showopen"]')));
-  await p.click('#sheetBody [data-act="showopen"]');
+  check("the gallery offers to send photos to family once there is one", !!(await p.$('#main [data-act="showopen"]')));
+  await p.click('#main [data-act="showopen"]');
   await p.waitForTimeout(200);
   check(
     "the showcase lists the three photos, and the button waits for a choice",

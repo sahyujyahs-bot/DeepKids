@@ -2127,7 +2127,7 @@ function fxDaySteps(u, n) {
       icon: ic,
       title: p[1],
       mins: p[3] / 60,
-      html: `<p class="xs"><button class="link" data-act="fxopen" data-u="${esc(id)}">📚 Open the whole unit: every part, games, worksheets and more</button></p><p class="xs muted">Part ${i + 1} of ${P.length} · ${p[3]} min · ${{ done: "✔ done", pending: "⏳ pending: questions left", going: "▶ started", none: "not started" }[fxStates(id)[i]]}</p><button class="btn sm" data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}">${ic} Open this part</button>`,
+      html: `<p class="xs"><button class="link" data-act="fxopen" data-u="${esc(id)}">📚 Open the whole unit: every part, games, worksheets and more</button></p><p class="xs muted">Part ${i + 1} of ${P.length} · ${p[3]} min · ${{ done: "✔ done", pending: "⏳ not finished yet", going: "▶ started", none: "not started" }[fxStates(id)[i]]}</p><button class="btn sm" data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}">${ic} Open this part</button>`,
     };
   });
 }
@@ -2314,8 +2314,7 @@ function fxUnitStOf(k) {
   const P = I.parts || [],
     X = fxStates(id),
     sp = new Set(fxCoreOf(P).map((p) => p[0]));
-  if (X.length && X.every((x) => x === "done")) return "mastered";
-  // done: marked by the family, or every main part finished (the extras are optional). Answers never finish a unit: a wrong
+  // finished: marked by the family, or every main part finished (the extras are optional). Answers never finish a unit: a wrong
   // one goes to the refresher
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
   if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done"))) return "completed";
@@ -2576,7 +2575,7 @@ function fxPractiseAll() {
       : "";
   return w || d
     ? `<section class="card">${w}${d}<p class="xs muted">The daily plan takes about ${RFS().mins} minutes from this list, most due first.</p></section>`
-    : Object.values(masteryLists()).some((L) => L.length)
+    : learnedUnits().length
       ? ""
       : `<section class="card"><b>Nothing to practise yet</b><p class="sm muted">When your child gets a question wrong anywhere, or finishes a unit or chapter, it comes here to practise and review.</p></section>`;
 }

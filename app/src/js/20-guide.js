@@ -109,7 +109,7 @@ const GUIDE = {
       "Learning from life",
       "Write down something your child did, made or asked. Cooking, a trip, a big question: it all counts.",
     ],
-    ["label.drop", "Photos and files", "Keep pictures, videos and files of what your child made."],
+    [".galtop", "Gallery", "Every photo and drawing of what your child made, private to your family."],
   ],
   "journey:school": [
     [

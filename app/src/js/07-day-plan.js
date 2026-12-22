@@ -89,7 +89,7 @@ function daySteps(u, n, tot) {
               0.3,
               "Your child explains the chapter to you, as if you were the student.",
             ],
-            ["ws", "Mark", "✅", "Mark it done", 0.2, "If it feels solid, mark the chapter Completed in Topics."],
+            ["ws", "Mark", "✅", "Mark it done", 0.2, "If it feels solid, mark the chapter finished in Topics."],
           ]
         : [
             ["read", "Continue", "📖", "Continue the chapter", 0.6, `Carry on in <b>${w}</b> from where you stopped.`],

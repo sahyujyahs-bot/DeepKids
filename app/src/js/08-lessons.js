@@ -1210,7 +1210,7 @@ Object.assign(ACT, {
     p.status = b.dataset.s;
     p.updated = today;
     S.progress[k] = p;
-    sfx(b.dataset.s === "mastered" ? "win" : "tick");
+    sfx("tick");
     toast(`Marked: ${b.textContent.trim()}`);
     commit();
   },

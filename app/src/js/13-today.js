@@ -581,7 +581,7 @@ const EXPLORE = [
   [
     "photo",
     "Save a photo of your child's work",
-    "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.",
+    "A drawing, a model, a worksheet. It goes into the gallery in Progress.",
     'data-act="uploads"',
   ],
   [
@@ -1074,10 +1074,6 @@ Object.assign(ACT, {
     // today's refresher is built first (a DeepKids unit's questions are loaded), then it opens with its first question
     if (date === today) rfBuild(date).then(() => openSheet({ mode: "refresh", date }));
     else openSheet({ mode: "refresh", date });
-  },
-  uploads(b, e, a, k) {
-    sfx("flip");
-    openSheet({ mode: "uploads" });
   },
   iopts(b, e, a, k) {
     sfx("flip");

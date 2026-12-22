@@ -104,13 +104,13 @@ const QREP = {
   we: ["Weekends", [0, 6]],
   pick: ["Pick days", null],
 };
-/* Queued is a flag on top of an item's own state, so an item can be Pending + Queued, Not started + Queued, Ongoing + Queued */
+/* Queued is a flag on top of an item's own state, so an item can be Not started + Queued or Started + Queued */
 const isQ = (u, id) => {
   const w = weekSt()[u.k + "|" + id];
   return !!(w && (w.q || w.st === "planned"));
 };
 const stPills = (x) =>
-  `<span class="pill st-${x.st === "going" ? "going" : x.pend ? "new" : "none"}" style="font-size:var(--fs-small)">${x.st === "going" ? "Started" : x.pend ? "Not tried yet" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued</span>` : ""}`;
+  `<span class="pill ${x.st === "going" ? "learning" : ""}" style="font-size:var(--fs-small)">${x.st === "going" ? "Started" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued</span>` : ""}`;
 function unQueue(ty, key) {
   const W = weekSt(),
     w = W[key];
@@ -135,8 +135,14 @@ const qTag = (ty, u, id, st) => {
   return ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued${n ? " · no. " + n : ""}</span>`;
 };
 /* Every worksheet, experiment, activity, project and quiz has its own state, whatever state its lesson is in:
-   none (not started) · queued · going (ongoing) · done (completed) · skip (not doing) */
-const ISTATE = { none: "Not started", queued: "Queued", going: "Ongoing", done: "Completed", skip: "Not doing" };
+   none (not started) · queued · going (started) · done (finished) · skip (not doing) */
+const ISTATE = {
+  none: STATUS.none,
+  queued: "Queued",
+  going: STATUS.learning,
+  done: STATUS.completed,
+  skip: "Not doing",
+};
 function itemState(ty, u, id) {
   const W = weekSt(),
     w = W[u.k + "|" + id],
@@ -171,18 +177,9 @@ function itemState(ty, u, id) {
 function stateCtl(ty, u, id) {
   const s = itemState(ty, u, id),
     cls = { going: "started", done: "done", skip: "skip" }[s] || "",
-    reached = (() => {
-      const P = u.c?.p;
-      if (!P) return false;
-      const dn = rank[statusOf(u.k)] >= 2 ? P.days.length : done(u.k);
-      if (ty === "qz") return +id.slice(1) <= dn;
-      const w = (P.worksheets || []).find((z) => z.id === id);
-      return (w?.day || 99) <= dn;
-    })();
-  const lab = s === "none" && reached ? "Pending" : ISTATE[s],
     b = (to, l) =>
       `<button class="link xs" data-act="ist" data-ty="${ty}" data-k="${u.k}" data-id="${id}" data-to="${to}">${l}</button>`;
-  return `<div class="wkctl ${cls}"><span class="xs"><b>${lab}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
+  return `<div class="wkctl ${cls}"><span class="xs"><b>${ISTATE[s]}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
 }
 // a settings block that stays closed until it is opened: a card with a line on what is inside, and an arrow
 // a fold stays as the family left it: opened, it stays open through every tap inside it (the page is drawn again each time)
@@ -759,7 +756,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill learning" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -838,7 +835,7 @@ function startedItems() {
 }
 const startedRow = (x) =>
   x.stream
-    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
   // only what was started and left: see startedItems
@@ -948,7 +945,7 @@ function finishView() {
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;
   if (Q)
-    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
+    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
   h += L.length
     ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, x.state === "going" ? "" : queueExtra(x))).join("")}</div>`
     : Q

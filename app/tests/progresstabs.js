@@ -69,7 +69,7 @@ const { chromium } = require("playwright");
       w = await see("life");
     if (o.tabs.join() !== "Overview,Time,Skills,History") bad.push(name + ": the tabs are " + o.tabs);
     if (!t.text.includes("studied in all")) bad.push(name + ": Time should hold the hours");
-    if (!w.text.includes("Add photos, videos and files")) bad.push(name + ": Skills should hold photos and files");
+    if (!w.text.includes("Only your family can see this page")) bad.push(name + ": Skills should hold the gallery");
     if (w.text.includes("Learning from life") === un) bad.push(name + ": Skills and life is in the wrong place");
     if (!c.text.includes("Download transcript")) bad.push(name + ": School should hold the school report");
     if (o.text.includes("Lists and settings")) bad.push(name + ": Lists and settings is still in the overview");

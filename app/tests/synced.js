@@ -66,11 +66,11 @@ const DO = {
         k = "unit|" + id,
         u = await fxLoad(id),
         it = u.quiz[0],
-        not = () => masteryLists().not.some((x) => x.k === k) && fxSt().ref[id].length === 1;
+        not = () => answersBy().wrong.has(k) && fxSt().ref[id].length === 1;
       fxRecordAnswer(u, "quiz.0", false, it.p);
       const a = not();
       qRecord({ id: qid(k, it.p), k, q: it.p, a: "", fx: "quiz.0" }, 1);
-      return [a, !masteryLists().not.some((x) => x.k === k) && !fxSt().ref[id].length];
+      return [a, !answersBy().wrong.has(k) && !fxSt().ref[id].length];
     });
     say(wrong, "a unit's wrong answer counts everywhere");
     say(right, "got right in a quiz, it is cleared everywhere");

@@ -211,7 +211,7 @@ function delGrp() {
     "Delete this profile",
     "Start again from the welcome screens",
     ui.delAsk
-      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes and notes from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
+      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes, notes, photos and drawings from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
   )}`;
@@ -241,6 +241,8 @@ const PAGE_MODES = new Set([
   "prep",
   "night",
   "showcase",
+  "uploads",
+  "post",
   "exam",
   "track",
   "school",
@@ -309,7 +311,8 @@ const sheetViews = () => ({
   exam: examView,
   told: toldView,
   reminders: remView,
-  uploads: uploadsView,
+  uploads: galleryView,
+  post: postView,
   paper: paperView,
   qgame: qgameView,
   puzzle: puzzleView,
@@ -410,6 +413,7 @@ function drawAll() {
   motionStart(main);
   codeFitText(main);
   editBtn();
+  requestAnimationFrame(initPads);
   try {
     if (ACC) fxFab();
   } catch (e) {}

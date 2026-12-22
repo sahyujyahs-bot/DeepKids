@@ -111,6 +111,7 @@ function fillOk(typed, answers) {
 // the one place an answer is kept, wherever the question was asked. A unit's question got right leaves its "Questions to try
 // again" list; got wrong it joins it
 function qRecord(o, r) {
+  _answersBy = null;
   S.qa = S.qa || {};
   const p = S.qa[o.id];
   S.qa[o.id] = { k: o.k, q: o.q, a: o.a, r: r ? 1 : 0, d: today, n: (p?.n || 0) + 1, w: (p?.w || 0) + (r ? 0 : 1) };
@@ -125,28 +126,31 @@ function qRecord(o, r) {
       { k: o.fx, q: o.q, sec: o.sec || "", at: Date.now(), ans: o.a, why: o.why || "" },
     ];
 }
-/* Not grasped: a question's latest answer is wrong. Mastered: chapter done, all its work done, nothing wrong. Grasped: the rest */
-function masteryOf(u, M) {
-  if (Object.values(M).some((x) => x.k === u.k && x.r === 0)) return "not";
-  const P = u.c?.p;
-  let all = rank[statusOf(u.k)] >= 2;
-  if (all && P) {
-    const its = [
-      ...(P.worksheets || []).map((w) => ["ws", w.id]),
-      ...[...(P.experiments || []), ...(P.activities || [])].map((e) => [wType(u, e.id), e.id]),
-      ...P.days.filter((d) => quizQ(u, d.n).length).map((d) => ["qz", "q" + d.n]),
-    ];
-    all = its.every(([t, id]) => ["done", "skip"].includes(itemState(t, u, id)));
-  }
-  return all ? "mastered" : "grasped";
+// for each lesson, whether the latest answer to any of its questions is wrong, and how many refresher questions were right.
+// Worked out once and kept until something is saved, because every lesson's state asks for it
+let _answersBy = null;
+function answersBy() {
+  if (_answersBy?.of === S && _answersBy.rfq === S.rfq) return _answersBy;
+  const right = {};
+  Object.values(S.rfq || {}).forEach((x) => x.r === 1 && (right[x.k] = (right[x.k] || 0) + 1));
+  const wrong = new Set(
+    Object.values(lastAnswers())
+      .filter((x) => x.r === 0)
+      .map((x) => x.k),
+  );
+  return (_answersBy = { of: S, rfq: S.rfq, wrong, right });
 }
-function masteryLists() {
-  const M = lastAnswers(),
-    L = { not: [], grasped: [], mastered: [] };
-  learnedUnits().forEach((u) => L[masteryOf(u, M)].push(u));
+// the lessons begun, by state
+const BEGUN = ["learning", "completed", "refresh", "mastered"];
+function stateLists() {
+  const L = Object.fromEntries(BEGUN.map((s) => [s, []]));
+  learnedUnits().forEach((u) => (L[statusOf(u.k)] || L.learning).push(u));
   return L;
 }
-const MGN = { not: "Not grasped yet", grasped: "Grasped", mastered: "Mastered" };
+const statePills = () => {
+  const L = stateLists();
+  return `<div class="row">${BEGUN.map((s) => `<span class="pill ${s}">${STATUS[s]} · ${L[s].length}</span>`).join("")}</div>`;
+};
 const RFDEF = { mastered: { every: 10 }, mins: 45, days: [0, 1, 2, 3, 4, 5, 6] };
 function RFS() {
   const s = S.rfs || {};
@@ -161,43 +165,42 @@ const hsh = (s) => {
   for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
   return h;
 };
-/* The refresher. Every unit a child has completed comes back until they have answered 5 of its questions right: then it is
-   mastered, and only returns every few days to keep fresh. A unit whose refresher was started and not finished comes first
-   the next day, then the completed ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
+/* The refresher. Every unit a child has finished comes back until they have answered 5 of its questions right and none wrong:
+   then it is mastered, and only returns every few days to keep fresh. A unit whose refresher was started and not finished
+   comes first the next day, then the finished ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
   RF_MAX = 20;
 const rfIsDk = (k) => k.startsWith("unit|");
-const rfRight = (k) => Object.values(S.rfq || {}).filter((x) => x.k === k && x.r === 1).length;
+const rfRight = (k) => answersBy().right[k] || 0;
 const rfTitle = (k) => {
   const u = unitByK(k);
   return u ? chT(u) : k;
 };
 // can this lesson be asked about? A DeepKids unit always can; a book chapter only when it has questions on its ideas
 const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
-// the units with a refresher to do: g is open (started, not finished), learn (completed, not mastered) or keep (mastered,
+// the units with a refresher to do: g is open (started, not finished), learn (finished, not mastered) or keep (mastered,
 // due to keep fresh)
 function rfQueue(date) {
   const M = S.rfm || {},
     gap = RFS().mastered.every,
     seen = new Set(),
     out = [];
-  const add = (k, subj, completed) => {
+  const add = (k, subj) => {
     if (seen.has(k) || !S.subjects.includes(subj)) return;
     seen.add(k);
     const m = M[k] || {},
       right = rfRight(k),
-      g = m.open ? "open" : right >= RF_PER ? "keep" : completed ? "learn" : null;
-    if (!g) return;
+      g = m.open ? "open" : statusOf(k) === "mastered" ? "keep" : "learn";
     if (g === "keep" && m.last && Math.round((parse(date) - parse(m.last)) / 864e5) < gap) return;
     if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
   };
   Object.keys(DATA.units || {}).forEach(
-    (id) => rank[fxUnitSt("unit|" + id)] >= 2 && add("unit|" + id, id.split(".")[0], true),
+    (id) => rank[fxUnitSt("unit|" + id)] >= 2 && add("unit|" + id, id.split(".")[0]),
   );
-  learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj, true));
-  Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj, false));
+  learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj));
+  Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj));
   const ord = { open: 0, learn: 1, keep: 2 };
   return out.sort(
     (a, b) =>
@@ -239,12 +242,18 @@ function rfDkQuestions(u, k, date) {
     else if (it.t === "truefalse") o = { opts: ["True", "False"], ans: it.a ? 0 : 1, a: it.a ? "True" : "False" };
     if (o) out.push({ id: qid(k, it.p), k, q: it.p, ...o, why: it.why, kind: "mcq", fx: kk });
   }
-  return rfOrder(out, date);
+  return rfOrder(out, k, date);
 }
-// which questions a refresher asks first: the ones got wrong, then the ones never asked, then those asked longest ago
-function rfOrder(L, date) {
+// which questions a refresher asks first: the ones got wrong, then the ones never asked, then those asked longest ago. A
+// question got wrong always comes back, whatever its kind: one that can't be answered by choosing shows its answer to check
+function rfOrder(L, k, date) {
   const M = lastAnswers(),
+    have = new Set(L.map((x) => x.id)),
     pri = (x) => (M[x.id]?.r === 0 ? 0 : M[x.id] ? 2 : 1);
+  Object.entries(M).forEach(([id, x]) => {
+    if (x.k === k && x.r === 0 && !have.has(id))
+      L.push({ id, k, q: x.q, a: String(x.a || "Look it up together in the lesson."), kind: "open" });
+  });
   return L.sort(
     (a, b) =>
       pri(a) - pri(b) || (M[a.id]?.d || "").localeCompare(M[b.id]?.d || "") || hsh(date + a.id) - hsh(date + b.id),
@@ -253,6 +262,7 @@ function rfOrder(L, date) {
 const rfBookQuestions = (u, date) =>
   rfOrder(
     qBank(u).filter((x) => !x.rote),
+    u.k,
     date,
   );
 // a day's refresher is done when every one of its questions was answered (older days may hold a tick made by hand)
@@ -323,7 +333,7 @@ function rfPlan(date) {
   };
 }
 // a refresher answer: kept for each question. A unit's refresher is finished when all its questions are answered, and the unit
-// is mastered at 5 right
+// is mastered at 5 right, with none left wrong
 function rfRecord(q, ok) {
   S.rfq = { ...(S.rfq || {}), [q.id]: { k: q.k, r: ok ? 1 : 0, d: today } };
   const m = (S.rfm || {})[q.k];
@@ -350,10 +360,10 @@ function quizPool(s, focus) {
   const M = lastAnswers(),
     U = learnedUnits().filter((u) => s === "all" || u.subj === s),
     B = U.flatMap(qBankOf),
-    g = Object.fromEntries(U.map((u) => [u.k, masteryOf(u, M)]));
-  if (focus === "not") return B.filter((q) => g[q.k] === "not");
+    { wrong } = answersBy();
+  if (focus === "not") return B.filter((q) => wrong.has(q.k));
   if (focus === "even") return B;
-  const w = (q) => (M[q.id]?.r === 0 ? 0 : g[q.k] === "not" ? 1 : !M[q.id] ? 2 : 3);
+  const w = (q) => (M[q.id]?.r === 0 ? 0 : wrong.has(q.k) ? 1 : !M[q.id] ? 2 : 3);
   return B.slice().sort((a, b) => w(a) - w(b));
 }
 // before any lesson is done: the level quiz, to check each subject's class (the same one as in set-up)
@@ -401,18 +411,17 @@ function quizzView() {
   const Z = (ui.qz = ui.qz || { s: "all", by: "n", n: 10, m: 10, focus: "mix" }),
     U = learnedUnits(),
     cnt = (s) => U.filter((u) => s === "all" || u.subj === s).flatMap(qBankOf).length,
-    L = masteryLists(),
     seg = (key, vals, lab) =>
       `<div class="seg">${vals.map((v) => `<button aria-pressed="${Z[key] === v}" data-act="qzset" data-key="${key}" data-v="${v}">${lab(v)}</button>`).join("")}</div>`;
   const noBank = S.subjects.filter((s) => U.some((u) => u.subj === s) && !cnt(s));
-  return `<p class="sm muted">Questions from every lesson you've done. Ask aloud; your child answers, then you check. Results are saved for the transcript, and anything not yet grasped goes into the refresher.</p>
+  return `<p class="sm muted">Questions from every lesson you've done. Ask aloud; your child answers, then you check. Results are saved for the transcript, and anything your child got wrong comes back in the refresher.</p>
    <section class="card"><span class="eyebrow">Subjects</span><div class="row chips">${["all", ...S.subjects].map((s) => `<button class="chip" aria-pressed="${Z.s === s}" data-act="qzset" data-key="s" data-v="${s}">${s === "all" ? "All subjects" : SUBJ[s]} <small>${cnt(s)}</small></button>`).join("")}</div>
     <span class="eyebrow">How long</span>${seg("by", ["n", "m"], (v) => (v === "n" ? "Number of questions" : "Minutes"))}${Z.by === "n" ? seg("n", [5, 10, 15, 20], (v) => v + " questions") : seg("m", [5, 10, 15, 20], (v) => v + " min")}
-    <span class="eyebrow">Which questions</span>${seg("focus", ["mix", "not", "even"], (v) => ({ mix: "Weak spots first", not: "Only not grasped", even: "Everything" })[v])}
+    <span class="eyebrow">Which questions</span>${seg("focus", ["mix", "not", "even"], (v) => ({ mix: "Weak spots first", not: "Got wrong", even: "Everything" })[v])}
     <button class="btn accent" data-act="qzstart" ${cnt(Z.s) ? "" : "disabled"}>Start the quiz</button>
     ${!U.length ? `<p class="xs muted">Do a lesson or two first. Questions come from lessons you've done.</p>` : !cnt(Z.s) ? `<p class="xs muted">No questions yet for this choice.</p>` : ""}</section>${!U.length ? lvqOffer() : ""}
    ${noBank.length ? `<section class="card"><b>${noBank.map((s) => SUBJ[s]).join(", ")}: no questions yet</b><p class="xs muted">These chapters don't have quiz questions in DeepKids yet.</p>${SAMPLE ? `<button class="btn soft sm" data-act="qgen" ${ui.qgen ? "disabled" : ""}>${ui.qgen ? "Writing questions…" : "Write questions with Claude"}</button>` : `<p class="xs muted">With AI credits, Claude writes questions for them.</p>`}</section>` : ""}
-   <section class="card"><div class="sech"><b class="heading">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div></section>
+   <section class="card"><div class="sech"><b class="heading">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div>${statePills()}</section>
    ${
      (S.qzr || []).length
        ? `<section class="sec"><div class="sech"><h3 class="heading">Past quizzes</h3></div>${(S.qzr || [])
@@ -465,7 +474,7 @@ function quizRunView() {
     }
     const wrong = R.res.filter((x) => !x.r);
     return `<section class="card center"><h2 style="font-size:var(--fs-title)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
-     ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These chapters move to “Not grasped yet” and come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
+     ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These questions come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
      <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   const st = R.cur?.id === q.id ? R.cur : null,
@@ -487,31 +496,30 @@ function rfsetView() {
   setSheetTitle("Refresher");
   return rfsetBody() + quizBtn + rfTiming();
 }
-// the refresher: what is unfinished, what is completed but not mastered, and what is mastered
+// the refresher: what is unfinished, what needs one, what is finished but not mastered, and what is mastered
 function rfsetBody() {
   const Q = rfQueue(today),
     row = (k, subj, right) =>
       `<div class="sm">• <b>${esc(rfTitle(k))}</b> <span class="xs muted">${esc(SUBJ[subj] || "")} · ${right} of ${RF_PER} right</span></div>`,
     box = (title, note, L) =>
       `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
-    mastered = [...new Set(Object.values(S.rfq || {}).map((x) => x.k))].filter((k) => rfRight(k) >= RF_PER);
+    learn = (needs) =>
+      Q.filter((x) => x.g === "learn" && (statusOf(x.k) === "refresh") === needs).map((x) => row(x.k, x.subj, x.right)),
+    mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)
     return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right.</p>`;
-  return `<p class="sm">Every unit your child completes comes back until they answer ${RF_PER} of its questions right. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
+  return `<p class="sm">Every unit your child finishes comes back until they answer ${RF_PER} of its questions right. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
    ${box(
-     "Not finished",
-     "Started in a refresher and not finished. These come first tomorrow.",
+     "Refresher not finished",
+     "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
+   ${box(STATUS.refresh, "A question was answered wrong. It comes back first, until it is right.", learn(true))}
+   ${box(STATUS.completed, `These come back until ${RF_PER} questions are answered right.`, learn(false))}
    ${box(
-     "Completed, not mastered yet",
-     "These come back until 5 questions are answered right.",
-     Q.filter((x) => x.g === "learn").map((x) => row(x.k, x.subj, x.right)),
-   )}
-   ${box(
-     "Mastered",
-     `5 questions answered right. They come back every ${RFS().mastered.every} days to keep fresh.`,
-     mastered.map((k) => row(k, (rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj) || "", rfRight(k))),
+     STATUS.mastered,
+     `${RF_PER} questions answered right. They come back every ${RFS().mastered.every} days to keep fresh.`,
+     mastered.map((u) => row(u.k, u.subj, rfRight(u.k))),
    )}
 `;
 }
@@ -525,13 +533,19 @@ function rfTiming() {
 }
 function quizTranscript() {
   const R = S.qzr || [],
-    L = masteryLists(),
+    L = stateLists(),
     M = Object.values(lastAnswers());
   if (!R.length && !M.length) return "";
   const tot = R.reduce((a, r) => a + r.items.length, 0),
     ok = R.reduce((a, r) => a + r.score, 0);
   return `<h2>Quizzes and refreshers</h2><p class="sm">Quick quizzes taken: ${R.length} · Questions: ${tot} · Right: ${ok}${tot ? ` (${Math.round((ok / tot) * 100)}%)` : ""} · Different questions answered in all quizzes and refreshers: ${M.length}, latest answer right for ${M.filter((x) => x.r).length}</p>
-   <table><tr><th>How it's sticking</th><th>Chapters</th></tr>${["mastered", "grasped", "not"].map((g) => `<tr><td>${MGN[g]}</td><td>${L[g].map((u) => esc(chT(u)) + " (" + esc(SUBJ[u.subj]) + ")").join(", ") || "—"}</td></tr>`).join("")}</table>
+   <table><tr><th>State</th><th>Chapters</th></tr>${BEGUN.slice()
+     .reverse()
+     .map(
+       (g) =>
+         `<tr><td>${STATUS[g]}</td><td>${L[g].map((u) => esc(chT(u)) + " (" + esc(SUBJ[u.subj]) + ")").join(", ") || "—"}</td></tr>`,
+     )
+     .join("")}</table>
    ${
      R.length
        ? `<h3>Quick quizzes</h3><table><tr><th>Date</th><th>Subjects</th><th>Score</th></tr>${R.map((r) => `<tr><td>${esc(fmt(r.date))}</td><td>${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</td><td>${r.score} / ${r.items.length}</td></tr>`).join("")}</table>
@@ -576,9 +590,8 @@ async function qGen() {
   renderSheet();
 }
 function rfCard() {
-  const L = masteryLists(),
-    it = dayPlan(today).find((i) => i.id === "refresh");
-  return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card"><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div>
+  const it = dayPlan(today).find((i) => i.id === "refresh");
+  return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card">${statePills()}
   <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}</div></div></section>`;
 }
 /* More for today: more jokes, and real games from the chapters */
@@ -609,13 +622,13 @@ function moreJG() {
      .join("")}
    <button class="btn soft sm self-start" data-act="morejg">${icon("spark")}Two more of each</button></section>`;
 }
-const RFSTAT = { open: "not finished last time", learn: "not mastered yet", keep: "keeping fresh" };
+const RFSTAT = { open: "not finished last time", learn: "finished, still to master", keep: "keeping fresh" };
 function refreshAnswersView() {
   const date = ui.sheet.date || today,
     it = dayPlan(date).find((i) => i.id === "refresh");
   setSheetTitle("Refresher");
   if (!it)
-    return `<p class="note">No refresher today. Units your child completes come into the refresher.</p><button class="link" data-act="rfset">Refresher settings and lists →</button>`;
+    return `<p class="note">No refresher today. Units your child finishes come into the refresher.</p><button class="link" data-act="rfset">Refresher settings and lists →</button>`;
   const r = it.rf;
   if (r.lazy) {
     rfBuild(date).then(() => renderSheet());

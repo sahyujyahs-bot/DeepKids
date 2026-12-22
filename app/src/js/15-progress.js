@@ -329,7 +329,7 @@ function doneHistory() {
          (L.length > n
            ? `<button class="btn soft sm self-start" data-act="hmore">Show ${Math.min(25, L.length - n)} more</button>`
            : "")
-       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Lessons → To finish.</p>`
+       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's started is under Plan → Lessons → To finish.</p>`
    }</section>`;
 }
 /* The school year as schools in India count it: from 1 April */
@@ -406,7 +406,8 @@ function viewJourneyTabs() {
   else if (k === "life")
     h +=
       (S.unschool ? "" : lifeTab()) +
-      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--forest)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
+      galleryBody() +
+      `<section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--forest)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
   else
     h +=
       (onTrackView() ||
@@ -810,7 +811,7 @@ async function zipBuild() {
     const F = folderData()
       .map((c) => ({ ...c, ws: c.ws.filter((w) => Z.ws.has(w.k)), qz: c.qz, pj: D.has("work") ? c.pj : [] }))
       .filter((c) => c.ws.length || c.qz.length || c.pj.length);
-    if (F.length) files.push({ name: "06 Worksheets and answers.html", data: folderDoc(F) });
+    if (F.length) files.push({ name: "06 Worksheets and answers.html", data: await docWithPics(folderDoc(F)) });
   } else if (D.has("work")) {
     const F = folderData()
       .map((c) => ({ ...c, ws: [], qz: [] }))
@@ -1079,38 +1080,6 @@ async function upFiles(files) {
     );
   commit();
 }
-const isImg = (w) => !w.type || w.type.startsWith("image/");
-function upCard(w, i) {
-  const u = w.k && unitByK(w.k),
-    C = upCands(w.date);
-  return `<div class="upc">${isImg(w) ? `<img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Upload")}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'Photo'}))">` : `<a class="ph" href="/_blob/${esc(w.id)}" target="_blank" rel="noopener">${esc((w.name || "file").split(".").pop().toUpperCase())}</a>`}
-    <div class="col" style="gap:4px;min-width:0"><b class="sm">${esc(w.title || w.name || "Upload")}</b><span class="xs muted">${esc(fmt(w.date))}${w.kind ? " · " + esc(w.kind) : ""}${(w.tags || []).length ? " · " + w.tags.map(esc).join(", ") : ""}</span>
-    <select class="inp" style="height:36px;font-size:var(--fs-body)" data-upk="${esc(w.id)}" aria-label="Chapter"><option value="">${u ? "" : "Which chapter? "}Not linked to a chapter</option>${[...new Map([...(u ? [[u.k, u]] : []), ...C.map((c) => [c.u.k, c.u])]).values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div></div>`;
-}
-// one square in the uploads grid: the photo or video itself, or the file's type; tap to open it full size
-function upTile(w) {
-  const u = unitByK(w.k),
-    src = `/_blob/${esc(w.id)}`,
-    vid = /^video\//.test(w.type || "") || /\.(mp4|mov|webm|m4v)$/i.test(w.name || "");
-  return `<a class="uptile" href="${src}" target="_blank" rel="noopener" title="${esc((w.title || w.name || "Upload") + (u ? " · " + chT(u) : "") + " · " + fmt(w.date))}">${isImg(w) ? `<img src="${src}" alt="${esc(w.title || "Upload")}" loading="lazy">` : vid ? `<video src="${src}" muted preload="metadata"></video><span class="upplay">▶</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</a>`;
-}
-function uploadsView() {
-  setSheetTitle("Uploads");
-  const U = (S.work || []).slice().sort((a, b) => ((b.date || "") < (a.date || "") ? -1 : 1)),
-    P = ui.up;
-  let h = `<label class="drop ${P ? "busy" : ""}">${blob("var(--forest)", 5, "wow", "", 'width="48" height="48"')}<b>${P ? (P.step === "tag" ? "Reading and filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos, videos and files"}</b><span class="xs muted">${P ? "Keep this open for a moment." : "Pick as many as you like: worksheets, drawings, notebook pages, experiments, outings. DeepKids matches each to the day and chapter. Nothing to fill in."}</span><input type="file" id="upFiles" multiple accept="image/*,application/pdf,video/*,.doc,.docx,.ppt,.pptx" hidden ${P ? "disabled" : ""}></label>
-  ${ASSETS ? "" : `<p class="xs muted">${NOFILES}</p>`}`;
-  if (U.some(isImg) || showSt().length)
-    h += `<button class="menurow" data-act="showopen"><span><b>Showcase</b><br><span class="xs muted">Pick photos and send family a private link</span></span></button>`;
-  const need = U.filter((w) => !w.k);
-  if (need.length)
-    h += `<section class="sec"><div class="sech"><h3 class="heading">Need a chapter</h3><span class="pill">${need.length}</span></div><p class="xs muted">Pick one, or leave it as a general memory.</p><div class="col" style="gap:8px">${need.map(upCard).join("")}</div></section>`;
-  const done = U.filter((w) => w.k);
-  if (done.length)
-    h += `<section class="sec"><div class="sech"><h3 class="heading">Everything so far</h3><span class="pill">${done.length}</span></div><div class="upgrid">${done.map(upTile).join("")}</div></section>`;
-  if (!U.length) h += `<p class="note">Nothing uploaded yet.</p>`;
-  return h;
-}
 const CHC = {
   math: "#2A8FB0",
   eng: "#C24F8A",
@@ -1283,9 +1252,8 @@ function trackView() {
     wk = study.filter((d) => d > addDays(today, -7)).reduce((a, d) => a + dTot(T[d]), 0),
     F = fxSt(),
     fin =
-      Object.keys(S.progress || {}).filter((k) => statusOf(k) === "completed").length +
-      Object.keys({ ...F.done, ...F.time }).filter((id) => ["completed", "mastered"].includes(statusOf("unit|" + id)))
-        .length;
+      Object.keys(S.progress || {}).filter((k) => rank[statusOf(k)] >= 2).length +
+      Object.keys({ ...F.done, ...F.time }).filter((id) => rank[statusOf("unit|" + id)] >= 2).length;
   let h = `<div class="tiles"><div class="tile"><b>${hmin(all)}</b><span>studied in all</span></div><div class="tile"><b>${study.length}</b><span>study days</span></div><div class="tile"><b>${hmin(study.length ? all / study.length : 0)}</b><span>a study day, on average</span></div><div class="tile"><b>${hmin(wk)}</b><span>in the last 7 days</span></div><div class="tile"><b>${fin}</b><span>topics finished</span></div></div>`;
   h += trackPeriod(T);
   return h;
@@ -1606,13 +1574,13 @@ function schoolView() {
   <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="tsave">Download transcript</button><button class="btn soft sm" data-act="tprint">Print or save as PDF</button></div>
   <details class="card"><summary><b>Details for the school</b> <span class="xs muted">· optional</span></summary><div class="fgrid" style="margin-top:10px">${f("dob", "Date of birth", "date")}${f("to", "School applying to", "text", "e.g. Kendriya Vidyalaya, Indiranagar")}${f("cls", "Class applying for", "text", "e.g. Class 4")}${f("contact", "Parent phone or email")}</div><div class="field"><label for="sch-note">A note for the school</label><textarea class="inp" id="sch-note" data-sch="note" rows="3" placeholder="How you homeschool, strengths, anything they should know">${esc(I.note || "")}</textarea></div></details>`;
   h += testSection();
-  h += `<div class="tiles"><div class="tile"><b>${D.ds.length}</b><span>study days${D.from ? ` since ${esc(fmt(D.from))}` : ""}</span></div><div class="tile"><b>${hmin(D.mins)}</b><span>of study</span></div><div class="tile"><b>${D.subs.reduce((a, x) => a + x.L.filter((c) => c.fin).length, 0)}</b><span>chapters completed</span></div><div class="tile"><b>${D.ws}</b><span>worksheets finished</span></div></div>`;
+  h += `<div class="tiles"><div class="tile"><b>${D.ds.length}</b><span>study days${D.from ? ` since ${esc(fmt(D.from))}` : ""}</span></div><div class="tile"><b>${hmin(D.mins)}</b><span>of study</span></div><div class="tile"><b>${D.subs.reduce((a, x) => a + x.L.filter((c) => c.fin).length, 0)}</b><span>chapters finished</span></div><div class="tile"><b>${D.ws}</b><span>worksheets finished</span></div></div>`;
   const idle = D.subs.filter((x) => !x.L.length);
   D.subs
     .filter((x) => x.L.length)
     .forEach((x) => {
       h += `<section class="card ${subjClass(x.s)}"><div class="sech"><h3 class="heading">${esc(SUBJ[x.s])}</h3>${x.score != null ? `<span class="grade" title="Score ${x.score}">${x.grade} · ${x.score}</span>` : `<span class="xs muted">no checked work yet</span>`}</div>
-    <p class="xs muted">${hmin(x.mins)} · ${x.L.filter((c) => c.fin).length} chapters completed, ${x.L.filter((c) => !c.fin).length} in progress${x.level ? ` · working at Level ${x.level}` : ""}</p>
+    <p class="xs muted">${hmin(x.mins)} · ${x.L.filter((c) => c.fin).length} chapters finished, ${x.L.filter((c) => !c.fin).length} started${x.level ? ` · working at Level ${x.level}` : ""}</p>
     <div class="grid"><table class="rtab"><tr><th>Board</th><th>Where the child is</th>${[1, 2, 3, 4, 5].map((l) => `<th>L${l}</th>`).join("")}</tr>${x.boards.map((B) => `<tr><td><b>${esc(BOARDN[B.b])}</b></td><td class="xs">${B.reached ? `Covers ${esc(lvN(B.b, B.reached))}` : B.working ? `Working on ${esc(lvN(B.b, B.working))}` : "Not begun"}</td>${[1, 2, 3, 4, 5].map((l) => `<td class="xs">${B.lv[l] ? Math.round(((B.lv[l].done + B.lv[l].eq) / B.lv[l].tot) * 100) + "%" : "·"}</td>`).join("")}</tr>`).join("")}</table></div>
     ${
       x.L.length
@@ -1648,7 +1616,7 @@ function transcriptDoc() {
         .join(", ") || "DeepKids",
     ),
   )}${row("Period of home learning", D.from ? esc(fmt(D.from) + " to " + fmt(D.to)) : "")}</table>
-  <h2>Summary</h2><table><tr><th>Subject</th><th>Level working at</th><th>Chapters completed</th><th>In progress</th><th>Study time</th><th>Score</th><th>Grade</th></tr>${D.subs.map((x) => `<tr><td>${esc(SUBJ[x.s])}</td><td>${x.level ? "Level " + x.level + " (≈ Class " + x.level + ")" : "—"}</td><td>${x.L.filter((c) => c.fin).length}</td><td>${x.L.filter((c) => !c.fin).length}</td><td>${hmin(x.mins)}</td><td>${x.score ?? "—"}</td><td>${x.grade || "—"}</td></tr>`).join("")}</table>
+  <h2>Summary</h2><table><tr><th>Subject</th><th>Level working at</th><th>Chapters finished</th><th>Chapters started</th><th>Study time</th><th>Score</th><th>Grade</th></tr>${D.subs.map((x) => `<tr><td>${esc(SUBJ[x.s])}</td><td>${x.level ? "Level " + x.level + " (≈ Class " + x.level + ")" : "—"}</td><td>${x.L.filter((c) => c.fin).length}</td><td>${x.L.filter((c) => !c.fin).length}</td><td>${hmin(x.mins)}</td><td>${x.score ?? "—"}</td><td>${x.grade || "—"}</td></tr>`).join("")}</table>
   <p class="sm">Study days: ${D.ds.length} · Total study time: ${hmin(D.mins)} · Worksheets finished: ${D.ws} · Quiz questions answered: ${D.qz} · Projects and experiments finished: ${D.proj} · Work samples kept: ${D.ups}</p>
   <h2>Coverage by board and level</h2><p class="sm muted">Share of each board's chapters covered at each level. "By equivalent" counts Science chapters of a board whose ideas were all covered through another board's chapters.</p>${D.subs.map((x) => `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Board</th><th>Level reached</th><th>Level 1</th><th>Level 2</th><th>Level 3</th><th>Level 4</th><th>Level 5</th></tr>${x.boards.map((B) => `<tr><td>${esc(BOARDN[B.b])}</td><td>${B.reached ? esc(lvN(B.b, B.reached)) : B.working ? "Working on " + esc(lvN(B.b, B.working)) : "Not begun"}</td>${[1, 2, 3, 4, 5].map((l) => `<td>${covCell(B.lv[l])}</td>`).join("")}</tr>`).join("")}</table>`).join("")}
   <h2>Chapters studied</h2>${
@@ -1656,7 +1624,7 @@ function transcriptDoc() {
       .filter((x) => x.L.length)
       .map(
         (x) =>
-          `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Chapter</th><th>Board · level</th><th>Dates</th><th>Completed</th><th>Accuracy</th><th>Score</th><th>Grade</th></tr>${x.L.map((c) => `<tr><td>${esc(chT(c.u))}</td><td>${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</td><td>${c.from ? esc(fmt(c.from)) + (c.to && c.to !== c.from ? " – " + esc(fmt(c.to)) : "") : ""}</td><td>${c.done}</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "% (" + c.r + "/" + c.n + ")"}</td><td>${c.score ?? "—"}</td><td>${c.grade || "—"}</td></tr>`).join("")}</table>`,
+          `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Chapter</th><th>Board · level</th><th>Dates</th><th>Parts done</th><th>Accuracy</th><th>Score</th><th>Grade</th></tr>${x.L.map((c) => `<tr><td>${esc(chT(c.u))}</td><td>${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</td><td>${c.from ? esc(fmt(c.from)) + (c.to && c.to !== c.from ? " – " + esc(fmt(c.to)) : "") : ""}</td><td>${c.done}</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "% (" + c.r + "/" + c.n + ")"}</td><td>${c.score ?? "—"}</td><td>${c.grade || "—"}</td></tr>`).join("")}</table>`,
       )
       .join("") || `<p>No chapters recorded yet.</p>`
   }
@@ -1781,7 +1749,7 @@ function folderBody(F, flat) {
   if (!F.length)
     return `<p class="note">Nothing here yet. Finished worksheets, quiz answers and projects collect here as you go.</p>`;
   return F.map(({ u, ws, qz, pj }, ci) => {
-    const inner = `${ws.map((w) => `<div class="fws"><h4>${esc(w.title)}${w.tier ? ` <span class="xs muted">(${esc(TIER[w.tier] || "")})</span>` : ""}</h4><p class="xs muted">${w.fin ? "Finished " + fmt(w.fin) : "In progress"} · ${w.ans} of ${w.tot} answered</p>${w.W.map(([sn, its], si) => `<p class="xs eyebrow">${esc(sn)}</p><ol class="fq">${its.map((it, ii) => `<li><p class="sm">${esc(it.p)}</p>${ansHtml(it, answerOf(w.k, si + "-" + ii), w.k + "|" + si + "-" + ii)}</li>`).join("")}</ol>`).join("")}</div>`).join("")}
+    const inner = `${ws.map((w) => `<div class="fws"><h4>${esc(w.title)}${w.tier ? ` <span class="xs muted">(${esc(TIER[w.tier] || "")})</span>` : ""}</h4><p class="xs muted">${w.fin ? "Finished " + fmt(w.fin) : "Started"} · ${w.ans} of ${w.tot} answered</p>${S.checks?.[w.k] ? `<p class="xs">Checked by AI from a photo, ${fmt(S.checks[w.k].d)}: ${esc(S.checks[w.k].res.summary || "")}</p>` : ""}${w.W.map(([sn, its], si) => `<p class="xs eyebrow">${esc(sn)}</p><ol class="fq">${its.map((it, ii) => `<li><p class="sm">${esc(it.p)}</p>${ansHtml(it, answerOf(w.k, si + "-" + ii), w.k + "|" + si + "-" + ii)}</li>`).join("")}</ol>`).join("")}</div>`).join("")}
     ${qz.map((q) => `<div class="fws"><h4>Quiz · Part ${q.n}</h4><p class="xs muted">${q.d ? fmt(q.d) + " · " : ""}${q.its.filter((x) => x.r).length} of ${q.its.length} got it</p><ol class="fq">${q.its.map((x) => `<li><p class="sm"><b>${esc(x.q)}</b> ${x.r ? `<span class="fok">Got it</span>` : `<span class="fno">Not yet</span>`}</p><p class="xs muted">${esc(x.a)}</p></li>`).join("")}</ol></div>`).join("")}
     ${pj.length ? `<div class="fws"><h4>Activities, experiments and projects</h4><ul class="sm">${pj.map((p) => `<li><b>${esc(p.title)}</b> · ${p.st === "done" ? `finished ${fmt(p.done)}${p.started && p.started !== p.done ? `, started ${fmt(p.started)}` : ""}` : p.st === "started" ? `started ${fmt(p.started)}, not finished` : `in the pipeline since ${fmt(p.planned)}`}</li>`).join("")}</ul></div>` : ""}`;
     const head = esc(chT(u)),
@@ -1794,15 +1762,30 @@ function folderBody(F, flat) {
 function folderView() {
   setSheetTitle("Work folder");
   const F = folderData();
-  return `<p class="sm muted">Every worksheet with your child's answers, every quiz, and every project with its dates. Read it here any time, or save a copy.</p><div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="fsave" ${F.length ? "" : "disabled"}>Save a copy (.html)</button><button class="btn soft sm" data-act="fprint" ${F.length ? "" : "disabled"}>Print or save as PDF</button></div><p class="xs muted">Drawings made on screen are kept on this device.</p>${folderBody(F, false)}`;
+  return `<p class="sm muted">Every worksheet with your child's answers, every quiz, and every project with its dates. Read it here any time, or save a copy.</p><div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="fsave" ${F.length ? "" : "disabled"}>Save a copy (.html)</button><button class="btn soft sm" data-act="fprint" ${F.length ? "" : "disabled"}>Print or save as PDF</button></div>${folderBody(F, false)}`;
 }
 function folderDoc(F0) {
   const F = F0 || folderData(),
     who = S.child || "My child";
   return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(who)} · DeepKids work folder</title><style>${FSVARS}body{font:15px/1.5 system-ui,sans-serif;color:#2b2340;max-width:760px;margin:24px auto;padding:0 16px}h1{font-size:24px}h3{margin:28px 0 2px;font-size:19px;border-top:2px solid #eee;padding-top:16px}h4{margin:14px 0 2px}.xs{font-size:12px}.sm{font-size:14px}.muted{color:#776f8a}.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 2px}ol,ul{padding-left:22px}li{margin:6px 0}p{margin:2px 0}.fok{color:#2e6b45;font-weight:700}.fno{color:#a0522d;font-weight:700}.fimg{max-width:320px;border:1px solid #ddd;border-radius:8px}table{border-collapse:collapse;font-size:13px}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left}.fans{background:#f6f3ee;padding:6px 10px;border-radius:8px}</style></head><body><h1>${esc(who)}'s work folder</h1><p class="muted">DeepKids · saved ${esc(fmt(today))}</p>${folderBody(F, true)}</body></html>`;
 }
+// a copy that opens anywhere carries its drawings inside it, not as links into the account
+async function docWithPics(html) {
+  for (const src of new Set(html.match(/\/_blob\/[^"]+/g)))
+    try {
+      const r = await fetch(src);
+      if (r.ok) html = html.replaceAll(src, await blobUrl(await r.blob()));
+    } catch (e) {}
+  return html;
+}
+const blobUrl = (b) =>
+  new Promise((ok) => {
+    const f = new FileReader();
+    f.onload = () => ok(f.result);
+    f.readAsDataURL(b);
+  });
 async function folderSave() {
-  return saveDoc(folderDoc(), `DeepKids work folder ${today}.html`);
+  return saveDoc(await docWithPics(folderDoc()), `DeepKids work folder ${today}.html`);
 }
 function folderPrint() {
   printDoc(folderDoc());
@@ -1822,7 +1805,7 @@ function jPart(p) {
     const Qs = quotes().slice(-3).reverse(),
       W = workOf().slice(-6).reverse();
     if (Qs.length || W.length)
-      h += `<section class="sec"><div class="sech"><h3>Highlights</h3></div>${Qs.map((q) => `<div class="quote ${subjClass(q.u.subj)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`).join("")}${thumbs(W)}</section>`;
+      h += `<section class="sec"><div class="sech"><h3>Highlights</h3></div>${Qs.map((q) => `<div class="quote ${subjClass(q.u.subj)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`).join("")}${upGrid(W)}</section>`;
   }
   if (p === "beyond") {
     const beyond = S.log.filter((l) => l.kind === "free"),
@@ -1923,10 +1906,6 @@ function photoBtn(k, label) {
 function workOf(k) {
   return (S.work || []).filter((w) => !k || w.k === k);
 }
-const thumbs = (list) =>
-  list.length
-    ? `<div class="thumbs">${list.map((w) => `<figure><img src="/_blob/${esc(w.id)}" alt="Work from ${esc(w.title || "")}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'Photo'}))"><figcaption class="xs muted">${fmt(w.date)}</figcaption></figure>`).join("")}</div>`
-    : "";
 // parts done and parts in all, for a chapter or unit; a DeepKids-track unit counts every part done, in any order
 function unitParts(u) {
   if (u.k.startsWith("unit|")) {
@@ -1987,7 +1966,7 @@ function jsubView() {
   const logs = S.log.filter((l) => l.subj === s),
     Qs = quotes((u) => u.subj === s),
     W = workOf().filter((w) => unitBy(w.k)?.subj === s);
-  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${lvlLabel(S.levels[s])}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters done · ${x.learning} in progress · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
+  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${lvlLabel(S.levels[s])}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters finished · ${x.learning} started · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
   h += `<section class="card"><h3 class="heading">How well</h3>${(() => {
     let ans = 0,
       tot = 0,
@@ -2025,7 +2004,7 @@ function jsubView() {
         (q) =>
           `<div class="quote ${subjClass(s)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`,
       )
-      .join("")}${thumbs(W)}</section>`;
+      .join("")}${upGrid(W)}</section>`;
   const fr = [...new Set(logs.filter((l) => l.kind === "free").map((l) => l.title))];
   if (fr.length)
     h += `<section class="card"><h3 class="heading">Learned beyond the syllabus</h3><div class="row">${fr.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></section>`;
@@ -2036,7 +2015,7 @@ function jsubView() {
         w = wsStats(u),
         ts = u.c?.x ? chapterTasks(u) : null,
         open = ui.jopen === u.k;
-      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · Class ${DATA.levels[u.level].cls} · L${u.level}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${thumbs(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
+      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · Class ${DATA.levels[u.level].cls} · L${u.level}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
     })
     .join("")}</div></section>`;
   const c = collate(s);
@@ -2120,10 +2099,10 @@ function overviewView() {
     days = Object.keys(T).filter((d) => d <= today && (dTot(T[d]) > 0 || T[d].did.length)),
     week = days.filter((d) => d > addDays(today, -7)).reduce((n, d) => n + dTot(T[d]), 0),
     made = doneItems().filter((x) => ["make", "proj", "exp", "act"].includes(x.ty)).length,
-    // known well: answered right enough times in the refresher. To look at again: a question whose last answer was wrong
-    known = learnedUnits().filter((u) => rfRight(u.k) >= RF_PER),
+    // to look at again: a question whose last answer was wrong
+    L5 = stateLists(),
     wrong = Object.fromEntries(fxRefs().map((x) => ["unit|" + x.id, x.n])),
-    again = [...new Map([...Object.keys(wrong).map(unitByK), ...masteryLists().not].map((u) => [u.k, u])).values()],
+    again = [...new Map([...Object.keys(wrong).map(unitByK), ...L5.refresh].map((u) => [u.k, u])).values()],
     fig = (n, name) => `<div><b>${n}</b><span class="xs muted">${name}</span></div>`,
     list = (title, L, row) =>
       L.length
@@ -2132,12 +2111,11 @@ function overviewView() {
     menu = (attrs, art, name, line) =>
       `<button class="menurow" ${attrs}>${art}<span><b>${name}</b><br><span class="xs muted">${line}</span></span>${icon("next")}</button>`,
     face = (...a) => blob(...a, "", 'width="40" height="40"'),
-    Qn = quotes().length,
-    W = workOf().length;
+    Qn = quotes().length;
   return `<section class="sec"><div class="skybox"><h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a cluster to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
    <section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div></section>
    ${startedSec()}${S.unschool ? lifeTab() : ""}
-   ${list("Know it well", known, (u) => lessonRow(u, `${RF_PER} questions right when they came back`, ""))}
+   ${list(STATUS.mastered, L5.mastered, (u) => lessonRow(u, `${RF_PER} questions right when they came back`, ""))}
    ${list("Worth another look", again, (u) => {
      const n = wrong[u.k];
      return lessonRow(
@@ -2151,7 +2129,7 @@ function overviewView() {
    ${rfCard()}
    <section class="sec"><h2>More about each subject</h2>${S.subjects.map((s) => menu(`data-act="jsub" data-s="${s}"`, face("var(--forest)", hsh(s) % 14, "happy"), SUBJ[s], "Every topic, the time spent and the learning path")).join("")}</section>
    <section class="sec"><h2>How we compare with school</h2>${menu('data-act="seg" data-k="journey" data-v="school"', face("var(--peri)", 9, "calm"), "See the comparison", "Only if you want it. Also the school report and tests")}</section>
-   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn || W ? `${Qn} answers in ${kid}'s words · ${W} photos` : "Answers and photos of work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
+   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="uploads"', face("var(--aqua)", 5, "wow"), `${kid}'s gallery`, `${galleryItems().length} drawings and photos, private to your family`)}${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn ? `${Qn} answers in ${kid}'s words` : "Answers in their own words, and the newest work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */

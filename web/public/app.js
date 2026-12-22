@@ -87,7 +87,13 @@ const BOARDS = {
   nios: "NIOS (Open Basic Education)",
   waldorf: "Waldorf",
 };
-const STATUS = { none: "Not started", learning: "Learning", completed: "Completed", mastered: "Mastered" };
+const STATUS = {
+  none: "Not started",
+  learning: "Started",
+  completed: "Finished",
+  refresh: "Needs refresher",
+  mastered: "Mastered",
+};
 const DAYN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const DAYFULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const DEF_DAYS = {
@@ -883,6 +889,7 @@ async function openAccount(acct, name) {
         local = JSON.parse(gs);
         lsSet(LSK_GUEST + "-kept", gs);
         lsDel(LSK_GUEST);
+        padsAdopt(acct);
       } catch (e) {}
     }
   }
@@ -949,6 +956,7 @@ async function openAccount(acct, name) {
       syncMode = "device";
     }
     ui.acctLoading = false;
+    padsLater();
   } else {
     if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
     S.acct = acct;
@@ -974,6 +982,8 @@ async function olderFamilies(acct) {
 async function deleteProfile() {
   const acct = ACC;
   clearTimeout(saveTimer);
+  padsHere().forEach((pad) => lsDel(padKey(pad)));
+  (S.work || []).forEach((w) => ASSETS?.delete(w.id).catch(() => {}));
   S = fresh();
   S.acct = acct;
   S.updatedAt = Date.now();
@@ -1022,6 +1032,7 @@ function baseGet() {
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
 function keepHere() {
+  _answersBy = null;
   const body = JSON.stringify(keptS());
   if (lsSet(LSK(), body)) return;
   lsDel(LSK_BASE()); // the family itself comes before the copy it is compared with
@@ -1453,9 +1464,17 @@ function unitBy(k) {
   }
   return _unitIdx.get(k);
 }
-const statusOf = (k) => (k.startsWith("unit|") ? fxUnitSt(k) : S.progress[k]?.status || "none");
+/* The five states of a lesson. How far it got is kept as none, learning (started) or completed (finished). A finished one
+   needs a refresher while the latest answer to any of its questions is wrong, and is mastered once RF_PER different
+   refresher questions were answered right. */
+function statusOf(k) {
+  const got = k.startsWith("unit|") ? fxUnitSt(k) : S.progress[k]?.status || "none";
+  if (rank[got] < 2) return got;
+  const A = answersBy();
+  return A.wrong.has(k) ? "refresh" : A.right[k] >= RF_PER ? "mastered" : "completed";
+}
 const done = (k) => (k.startsWith("unit|") ? fxLogged(k.slice(5)) : S.progress[k]?.sessions || 0);
-const rank = { none: 0, learning: 1, completed: 2, mastered: 3 };
+const rank = { none: 0, learning: 1, completed: 2, refresh: 2, mastered: 3 };
 const daysOf = (s) => S.days[s] || DEF_DAYS[s];
 const hpdOf = (s) => (S.hpd && S.hpd[s]) || DEF_HPD[s];
 const DEF_UNIT_H = {
@@ -1775,7 +1794,7 @@ function daySteps(u, n, tot) {
               0.3,
               "Your child explains the chapter to you, as if you were the student.",
             ],
-            ["ws", "Mark", "✅", "Mark it done", 0.2, "If it feels solid, mark the chapter Completed in Topics."],
+            ["ws", "Mark", "✅", "Mark it done", 0.2, "If it feels solid, mark the chapter finished in Topics."],
           ]
         : [
             ["read", "Continue", "📖", "Continue the chapter", 0.6, `Carry on in <b>${w}</b> from where you stopped.`],
@@ -5083,7 +5102,7 @@ Object.assign(ACT, {
     p.status = b.dataset.s;
     p.updated = today;
     S.progress[k] = p;
-    sfx(b.dataset.s === "mastered" ? "win" : "tick");
+    sfx("tick");
     toast(`Marked: ${b.textContent.trim()}`);
     commit();
   },
@@ -6447,9 +6466,9 @@ function workCtl(u, id, text) {
   const s = st === "done" ? "done" : st === "started" ? "going" : st === "skip" ? "skip" : "none",
     line =
       st === "done"
-        ? `Completed ${fmt(w.done)}${w.started && w.started !== w.done ? ` · started ${fmt(w.started)}` : ""} ✓`
+        ? `Finished ${fmt(w.done)}${w.started && w.started !== w.done ? ` · started ${fmt(w.started)}` : ""} ✓`
         : st === "started"
-          ? `Ongoing · started ${fmt(w.started)}`
+          ? `Started ${fmt(w.started)}`
           : st === "skip"
             ? "Not doing this"
             : "Not started";
@@ -6461,8 +6480,6 @@ function quizBtns(k, n, i, q) {
       `<button class="btn xs ${r === v ? (v ? "accent" : "soft") : ""}" aria-pressed="${r === v}" data-act="qz" data-k="${k}" data-n="${n}" data-i="${i}" data-r="${v}" data-q="${esc(q.q)}" data-a="${esc(q.a)}">${l}</button>`;
   return `<div class="row" style="gap:6px;margin:4px 0 8px">${b(1, "Got it")}${b(0, "Not yet")}</div>`;
 }
-const padKey = (p) => "dk-pad-" + (ACC || "guest") + "-" + p;
-const padOf = (p) => p.split(/\|(?=[^|]*$)/); // a drawing box's worksheet and question
 function ansHtml(it, v, pad) {
   try {
     return ansHtml_(it, v, pad);
@@ -6474,7 +6491,7 @@ function ansHtml_(it, v, pad) {
   const no = `<p class="xs muted">Not answered</p>`,
     ok = (b) => (b ? ` <span class="fok">✓</span>` : ` <span class="fno">✗</span>`);
   if (it.t === "draw") {
-    const im = pad && lsGet(padKey(pad));
+    const im = pad && padSrc(pad);
     return im ? `<img class="fimg" src="${im}" alt="Drawing">` : v ? `<p class="sm">Drawn on paper ✓</p>` : no;
   }
   if (v === undefined || v === "" || (typeof v === "object" && !Object.keys(v).length)) return no;
@@ -6562,10 +6579,11 @@ function wsQuestion(k, id, it, qn) {
 function wsItem(k, id, it, qn) {
   if (it.t !== "forces") {
     let h = wsQuestion(k, id, it, qn);
+    const said = ui.aires?.[k + id] || S.checks?.[k + "|" + id]?.note;
     if (it.t === "draw" && SAMPLE)
       h = h.replace(
         /<\/div>\s*$/,
-        `<button class="link sm" data-act="aidraw" data-k="${k}" data-id="${id}">✦ Check my drawing (uses AI)</button>${ui.aires?.[k + id] ? `<p class="sm note">${esc(ui.aires[k + id])}</p>` : ""}</div>`,
+        `<button class="link sm" data-act="aidraw" data-k="${k}" data-id="${id}">✦ Check my drawing (uses AI)</button>${said ? `<p class="sm note">${esc(said)}</p>` : ""}</div>`,
       );
     return h;
   }
@@ -6605,11 +6623,19 @@ function wsView() {
   let h = wsSheet();
   const k = ui.sheet.w ? ui.sheet.k + "#" + ui.sheet.w : "";
   if (!k) return h;
-  const st = ui.aiws?.k === k ? ui.aiws : null;
+  const st = ui.aiws?.k === k ? ui.aiws : S.checks?.[k];
   const box = `<section class="card"><span class="eyebrow">Did it on paper?</span><p class="sm">Take a photo of the printed sheet and DeepKids AI will check it against our answers, question by question. ${SAMPLE ? "" : "(Needs AI credits.)"}</p>${SAMPLE ? `<label class="btn sm soft self-start">📷 Check a photo of the paper sheet (uses AI)<input type="file" accept="image/*" capture="environment" multiple id="wsPhoto" data-k="${k}" hidden></label>` : ""}
    ${st?.busy ? `<p class="sm">Checking…</p>` : ""}${st?.err ? `<p class="sm note">${esc(st.err)}</p>` : ""}
    ${st?.res ? `<div class="col" style="gap:4px">${(st.res.results || []).map((r) => `<div class="sm">${r.verdict === "right" ? "✓" : r.verdict === "partly" ? "◐" : r.verdict === "not yet" ? "✕" : "?"} <b>Q${r.n}</b> ${esc(r.note || "")}</div>`).join("")}<p class="sm"><b>${esc(st.res.summary || "")}</b></p><p class="xs muted">Checked by AI: it can misread handwriting, so look over anything surprising.</p></div>` : ""}</section>`;
   return h + box;
+}
+// the question behind an answer: k is a chapter, or "chapter#sheet" for a worksheet of a lesson pack; id is "section-question"
+function wsAsked(k, id) {
+  const [uk, w] = k.split("#"),
+    [si, ii] = id.split("-").map(Number),
+    u = unitByK(uk),
+    W = w ? u?.c?.p?.worksheets?.find((x) => x.id === w)?.sections : u?.c?.x?.wsd;
+  return W?.[si]?.[1]?.[ii];
 }
 function initPads() {
   document.querySelectorAll("canvas.pad").forEach((c) => {
@@ -6627,11 +6653,16 @@ function initPads() {
     x.strokeStyle = getComputedStyle(document.body).color;
     let d = false,
       drew = false;
+    // the drawing so far comes back first: nothing can be drawn before it, or it would be written over
     const key = padKey(c.dataset.pad),
-      old = lsGet(key);
+      old = padSrc(c.dataset.pad);
+    let wait = !!old;
     if (old) {
       const im = new Image();
-      im.onload = () => x.drawImage(im, 0, 0, r.width, r.height);
+      im.onload = () => {
+        x.drawImage(im, 0, 0, r.width, r.height);
+        wait = false;
+      };
       im.src = old;
     }
     const pt = (e) => {
@@ -6639,6 +6670,7 @@ function initPads() {
       return [e.clientX - b.left, e.clientY - b.top];
     };
     c.onpointerdown = (e) => {
+      if (wait) return toast("Your drawing hasn't loaded yet. Check your connection, or tap Clear to start again.");
       d = true;
       drew = true;
       c.setPointerCapture(e.pointerId);
@@ -6656,14 +6688,15 @@ function initPads() {
       if (!drew) return;
       try {
         const s = document.createElement("canvas");
-        s.width = Math.min(480, c.width);
+        s.width = Math.min(ASSETS ? 1080 : 480, c.width); // smaller where the phone is the only place it is kept
         s.height = Math.round((s.width * c.height) / c.width);
         const g = s.getContext("2d");
         g.fillStyle = "#fff";
         g.fillRect(0, 0, s.width, s.height);
         g.drawImage(c, 0, 0, s.width, s.height);
-        lsSet(key, s.toDataURL("image/jpeg", 0.7));
+        lsSet(key, s.toDataURL("image/jpeg", 0.8));
       } catch (e) {}
+      padsLater();
       const [k, id] = padOf(c.dataset.pad);
       if (!answerOf(k, id)) {
         setA(k, id, today);
@@ -6867,11 +6900,7 @@ Object.assign(ACT, {
     v[l] = b.dataset.x;
     setA(k, b.dataset.id, v);
     ui.sel[k + b.dataset.id] = undefined;
-    const [si, ii] = b.dataset.id.split("-").map(Number),
-      [uk, w] = k.split("#"), // a worksheet of a lesson pack is "chapter#sheet"
-      u = unitByK(uk),
-      it = (w ? pkFind(u, w)[1].sections : u.c.x.wsd)[si][1][ii];
-    sfx(it.pairs.some((p) => p[0] === l && p[1] === b.dataset.x) ? "ok" : "tick");
+    sfx(wsAsked(k, b.dataset.id).pairs.some((p) => p[0] === l && p[1] === b.dataset.x) ? "ok" : "tick");
     commit();
   },
   mreset(b, e, a, k) {
@@ -6879,10 +6908,8 @@ Object.assign(ACT, {
     sfx("flip");
     commit();
   },
-  clearpad(b, e, a, k) {
-    const [key, id] = padOf(b.dataset.pad);
-    lsDel(padKey(b.dataset.pad)); // the kept picture goes too, or it comes back
-    if (S.ans[key]) delete S.ans[key][id];
+  clearpad(b) {
+    padClear(b.dataset.pad);
     sfx("flip");
     commit();
   },
@@ -7001,6 +7028,7 @@ function fillOk(typed, answers) {
 // the one place an answer is kept, wherever the question was asked. A unit's question got right leaves its "Questions to try
 // again" list; got wrong it joins it
 function qRecord(o, r) {
+  _answersBy = null;
   S.qa = S.qa || {};
   const p = S.qa[o.id];
   S.qa[o.id] = { k: o.k, q: o.q, a: o.a, r: r ? 1 : 0, d: today, n: (p?.n || 0) + 1, w: (p?.w || 0) + (r ? 0 : 1) };
@@ -7015,28 +7043,31 @@ function qRecord(o, r) {
       { k: o.fx, q: o.q, sec: o.sec || "", at: Date.now(), ans: o.a, why: o.why || "" },
     ];
 }
-/* Not grasped: a question's latest answer is wrong. Mastered: chapter done, all its work done, nothing wrong. Grasped: the rest */
-function masteryOf(u, M) {
-  if (Object.values(M).some((x) => x.k === u.k && x.r === 0)) return "not";
-  const P = u.c?.p;
-  let all = rank[statusOf(u.k)] >= 2;
-  if (all && P) {
-    const its = [
-      ...(P.worksheets || []).map((w) => ["ws", w.id]),
-      ...[...(P.experiments || []), ...(P.activities || [])].map((e) => [wType(u, e.id), e.id]),
-      ...P.days.filter((d) => quizQ(u, d.n).length).map((d) => ["qz", "q" + d.n]),
-    ];
-    all = its.every(([t, id]) => ["done", "skip"].includes(itemState(t, u, id)));
-  }
-  return all ? "mastered" : "grasped";
+// for each lesson, whether the latest answer to any of its questions is wrong, and how many refresher questions were right.
+// Worked out once and kept until something is saved, because every lesson's state asks for it
+let _answersBy = null;
+function answersBy() {
+  if (_answersBy?.of === S && _answersBy.rfq === S.rfq) return _answersBy;
+  const right = {};
+  Object.values(S.rfq || {}).forEach((x) => x.r === 1 && (right[x.k] = (right[x.k] || 0) + 1));
+  const wrong = new Set(
+    Object.values(lastAnswers())
+      .filter((x) => x.r === 0)
+      .map((x) => x.k),
+  );
+  return (_answersBy = { of: S, rfq: S.rfq, wrong, right });
 }
-function masteryLists() {
-  const M = lastAnswers(),
-    L = { not: [], grasped: [], mastered: [] };
-  learnedUnits().forEach((u) => L[masteryOf(u, M)].push(u));
+// the lessons begun, by state
+const BEGUN = ["learning", "completed", "refresh", "mastered"];
+function stateLists() {
+  const L = Object.fromEntries(BEGUN.map((s) => [s, []]));
+  learnedUnits().forEach((u) => (L[statusOf(u.k)] || L.learning).push(u));
   return L;
 }
-const MGN = { not: "Not grasped yet", grasped: "Grasped", mastered: "Mastered" };
+const statePills = () => {
+  const L = stateLists();
+  return `<div class="row">${BEGUN.map((s) => `<span class="pill ${s}">${STATUS[s]} · ${L[s].length}</span>`).join("")}</div>`;
+};
 const RFDEF = { mastered: { every: 10 }, mins: 45, days: [0, 1, 2, 3, 4, 5, 6] };
 function RFS() {
   const s = S.rfs || {};
@@ -7051,43 +7082,42 @@ const hsh = (s) => {
   for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
   return h;
 };
-/* The refresher. Every unit a child has completed comes back until they have answered 5 of its questions right: then it is
-   mastered, and only returns every few days to keep fresh. A unit whose refresher was started and not finished comes first
-   the next day, then the completed ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
+/* The refresher. Every unit a child has finished comes back until they have answered 5 of its questions right and none wrong:
+   then it is mastered, and only returns every few days to keep fresh. A unit whose refresher was started and not finished
+   comes first the next day, then the finished ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
   RF_MAX = 20;
 const rfIsDk = (k) => k.startsWith("unit|");
-const rfRight = (k) => Object.values(S.rfq || {}).filter((x) => x.k === k && x.r === 1).length;
+const rfRight = (k) => answersBy().right[k] || 0;
 const rfTitle = (k) => {
   const u = unitByK(k);
   return u ? chT(u) : k;
 };
 // can this lesson be asked about? A DeepKids unit always can; a book chapter only when it has questions on its ideas
 const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
-// the units with a refresher to do: g is open (started, not finished), learn (completed, not mastered) or keep (mastered,
+// the units with a refresher to do: g is open (started, not finished), learn (finished, not mastered) or keep (mastered,
 // due to keep fresh)
 function rfQueue(date) {
   const M = S.rfm || {},
     gap = RFS().mastered.every,
     seen = new Set(),
     out = [];
-  const add = (k, subj, completed) => {
+  const add = (k, subj) => {
     if (seen.has(k) || !S.subjects.includes(subj)) return;
     seen.add(k);
     const m = M[k] || {},
       right = rfRight(k),
-      g = m.open ? "open" : right >= RF_PER ? "keep" : completed ? "learn" : null;
-    if (!g) return;
+      g = m.open ? "open" : statusOf(k) === "mastered" ? "keep" : "learn";
     if (g === "keep" && m.last && Math.round((parse(date) - parse(m.last)) / 864e5) < gap) return;
     if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
   };
   Object.keys(DATA.units || {}).forEach(
-    (id) => rank[fxUnitSt("unit|" + id)] >= 2 && add("unit|" + id, id.split(".")[0], true),
+    (id) => rank[fxUnitSt("unit|" + id)] >= 2 && add("unit|" + id, id.split(".")[0]),
   );
-  learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj, true));
-  Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj, false));
+  learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj));
+  Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj));
   const ord = { open: 0, learn: 1, keep: 2 };
   return out.sort(
     (a, b) =>
@@ -7129,12 +7159,18 @@ function rfDkQuestions(u, k, date) {
     else if (it.t === "truefalse") o = { opts: ["True", "False"], ans: it.a ? 0 : 1, a: it.a ? "True" : "False" };
     if (o) out.push({ id: qid(k, it.p), k, q: it.p, ...o, why: it.why, kind: "mcq", fx: kk });
   }
-  return rfOrder(out, date);
+  return rfOrder(out, k, date);
 }
-// which questions a refresher asks first: the ones got wrong, then the ones never asked, then those asked longest ago
-function rfOrder(L, date) {
+// which questions a refresher asks first: the ones got wrong, then the ones never asked, then those asked longest ago. A
+// question got wrong always comes back, whatever its kind: one that can't be answered by choosing shows its answer to check
+function rfOrder(L, k, date) {
   const M = lastAnswers(),
+    have = new Set(L.map((x) => x.id)),
     pri = (x) => (M[x.id]?.r === 0 ? 0 : M[x.id] ? 2 : 1);
+  Object.entries(M).forEach(([id, x]) => {
+    if (x.k === k && x.r === 0 && !have.has(id))
+      L.push({ id, k, q: x.q, a: String(x.a || "Look it up together in the lesson."), kind: "open" });
+  });
   return L.sort(
     (a, b) =>
       pri(a) - pri(b) || (M[a.id]?.d || "").localeCompare(M[b.id]?.d || "") || hsh(date + a.id) - hsh(date + b.id),
@@ -7143,6 +7179,7 @@ function rfOrder(L, date) {
 const rfBookQuestions = (u, date) =>
   rfOrder(
     qBank(u).filter((x) => !x.rote),
+    u.k,
     date,
   );
 // a day's refresher is done when every one of its questions was answered (older days may hold a tick made by hand)
@@ -7213,7 +7250,7 @@ function rfPlan(date) {
   };
 }
 // a refresher answer: kept for each question. A unit's refresher is finished when all its questions are answered, and the unit
-// is mastered at 5 right
+// is mastered at 5 right, with none left wrong
 function rfRecord(q, ok) {
   S.rfq = { ...(S.rfq || {}), [q.id]: { k: q.k, r: ok ? 1 : 0, d: today } };
   const m = (S.rfm || {})[q.k];
@@ -7240,10 +7277,10 @@ function quizPool(s, focus) {
   const M = lastAnswers(),
     U = learnedUnits().filter((u) => s === "all" || u.subj === s),
     B = U.flatMap(qBankOf),
-    g = Object.fromEntries(U.map((u) => [u.k, masteryOf(u, M)]));
-  if (focus === "not") return B.filter((q) => g[q.k] === "not");
+    { wrong } = answersBy();
+  if (focus === "not") return B.filter((q) => wrong.has(q.k));
   if (focus === "even") return B;
-  const w = (q) => (M[q.id]?.r === 0 ? 0 : g[q.k] === "not" ? 1 : !M[q.id] ? 2 : 3);
+  const w = (q) => (M[q.id]?.r === 0 ? 0 : wrong.has(q.k) ? 1 : !M[q.id] ? 2 : 3);
   return B.slice().sort((a, b) => w(a) - w(b));
 }
 // before any lesson is done: the level quiz, to check each subject's class (the same one as in set-up)
@@ -7291,18 +7328,17 @@ function quizzView() {
   const Z = (ui.qz = ui.qz || { s: "all", by: "n", n: 10, m: 10, focus: "mix" }),
     U = learnedUnits(),
     cnt = (s) => U.filter((u) => s === "all" || u.subj === s).flatMap(qBankOf).length,
-    L = masteryLists(),
     seg = (key, vals, lab) =>
       `<div class="seg">${vals.map((v) => `<button aria-pressed="${Z[key] === v}" data-act="qzset" data-key="${key}" data-v="${v}">${lab(v)}</button>`).join("")}</div>`;
   const noBank = S.subjects.filter((s) => U.some((u) => u.subj === s) && !cnt(s));
-  return `<p class="sm muted">Questions from every lesson you've done. Ask aloud; your child answers, then you check. Results are saved for the transcript, and anything not yet grasped goes into the refresher.</p>
+  return `<p class="sm muted">Questions from every lesson you've done. Ask aloud; your child answers, then you check. Results are saved for the transcript, and anything your child got wrong comes back in the refresher.</p>
    <section class="card"><span class="eyebrow">Subjects</span><div class="row chips">${["all", ...S.subjects].map((s) => `<button class="chip" aria-pressed="${Z.s === s}" data-act="qzset" data-key="s" data-v="${s}">${s === "all" ? "All subjects" : SUBJ[s]} <small>${cnt(s)}</small></button>`).join("")}</div>
     <span class="eyebrow">How long</span>${seg("by", ["n", "m"], (v) => (v === "n" ? "Number of questions" : "Minutes"))}${Z.by === "n" ? seg("n", [5, 10, 15, 20], (v) => v + " questions") : seg("m", [5, 10, 15, 20], (v) => v + " min")}
-    <span class="eyebrow">Which questions</span>${seg("focus", ["mix", "not", "even"], (v) => ({ mix: "Weak spots first", not: "Only not grasped", even: "Everything" })[v])}
+    <span class="eyebrow">Which questions</span>${seg("focus", ["mix", "not", "even"], (v) => ({ mix: "Weak spots first", not: "Got wrong", even: "Everything" })[v])}
     <button class="btn accent" data-act="qzstart" ${cnt(Z.s) ? "" : "disabled"}>Start the quiz</button>
     ${!U.length ? `<p class="xs muted">Do a lesson or two first. Questions come from lessons you've done.</p>` : !cnt(Z.s) ? `<p class="xs muted">No questions yet for this choice.</p>` : ""}</section>${!U.length ? lvqOffer() : ""}
    ${noBank.length ? `<section class="card"><b>${noBank.map((s) => SUBJ[s]).join(", ")}: no questions yet</b><p class="xs muted">These chapters don't have quiz questions in DeepKids yet.</p>${SAMPLE ? `<button class="btn soft sm" data-act="qgen" ${ui.qgen ? "disabled" : ""}>${ui.qgen ? "Writing questions…" : "Write questions with Claude"}</button>` : `<p class="xs muted">With AI credits, Claude writes questions for them.</p>`}</section>` : ""}
-   <section class="card"><div class="sech"><b class="heading">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div></section>
+   <section class="card"><div class="sech"><b class="heading">How it's sticking</b><button class="link" data-act="rfset">Lists and refresher settings</button></div>${statePills()}</section>
    ${
      (S.qzr || []).length
        ? `<section class="sec"><div class="sech"><h3 class="heading">Past quizzes</h3></div>${(S.qzr || [])
@@ -7355,7 +7391,7 @@ function quizRunView() {
     }
     const wrong = R.res.filter((x) => !x.r);
     return `<section class="card center"><h2 style="font-size:var(--fs-title)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
-     ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These chapters move to “Not grasped yet” and come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
+     ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These questions come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
      <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   const st = R.cur?.id === q.id ? R.cur : null,
@@ -7377,31 +7413,30 @@ function rfsetView() {
   setSheetTitle("Refresher");
   return rfsetBody() + quizBtn + rfTiming();
 }
-// the refresher: what is unfinished, what is completed but not mastered, and what is mastered
+// the refresher: what is unfinished, what needs one, what is finished but not mastered, and what is mastered
 function rfsetBody() {
   const Q = rfQueue(today),
     row = (k, subj, right) =>
       `<div class="sm">• <b>${esc(rfTitle(k))}</b> <span class="xs muted">${esc(SUBJ[subj] || "")} · ${right} of ${RF_PER} right</span></div>`,
     box = (title, note, L) =>
       `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
-    mastered = [...new Set(Object.values(S.rfq || {}).map((x) => x.k))].filter((k) => rfRight(k) >= RF_PER);
+    learn = (needs) =>
+      Q.filter((x) => x.g === "learn" && (statusOf(x.k) === "refresh") === needs).map((x) => row(x.k, x.subj, x.right)),
+    mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)
     return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right.</p>`;
-  return `<p class="sm">Every unit your child completes comes back until they answer ${RF_PER} of its questions right. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
+  return `<p class="sm">Every unit your child finishes comes back until they answer ${RF_PER} of its questions right. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
    ${box(
-     "Not finished",
-     "Started in a refresher and not finished. These come first tomorrow.",
+     "Refresher not finished",
+     "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
+   ${box(STATUS.refresh, "A question was answered wrong. It comes back first, until it is right.", learn(true))}
+   ${box(STATUS.completed, `These come back until ${RF_PER} questions are answered right.`, learn(false))}
    ${box(
-     "Completed, not mastered yet",
-     "These come back until 5 questions are answered right.",
-     Q.filter((x) => x.g === "learn").map((x) => row(x.k, x.subj, x.right)),
-   )}
-   ${box(
-     "Mastered",
-     `5 questions answered right. They come back every ${RFS().mastered.every} days to keep fresh.`,
-     mastered.map((k) => row(k, (rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj) || "", rfRight(k))),
+     STATUS.mastered,
+     `${RF_PER} questions answered right. They come back every ${RFS().mastered.every} days to keep fresh.`,
+     mastered.map((u) => row(u.k, u.subj, rfRight(u.k))),
    )}
 `;
 }
@@ -7415,13 +7450,19 @@ function rfTiming() {
 }
 function quizTranscript() {
   const R = S.qzr || [],
-    L = masteryLists(),
+    L = stateLists(),
     M = Object.values(lastAnswers());
   if (!R.length && !M.length) return "";
   const tot = R.reduce((a, r) => a + r.items.length, 0),
     ok = R.reduce((a, r) => a + r.score, 0);
   return `<h2>Quizzes and refreshers</h2><p class="sm">Quick quizzes taken: ${R.length} · Questions: ${tot} · Right: ${ok}${tot ? ` (${Math.round((ok / tot) * 100)}%)` : ""} · Different questions answered in all quizzes and refreshers: ${M.length}, latest answer right for ${M.filter((x) => x.r).length}</p>
-   <table><tr><th>How it's sticking</th><th>Chapters</th></tr>${["mastered", "grasped", "not"].map((g) => `<tr><td>${MGN[g]}</td><td>${L[g].map((u) => esc(chT(u)) + " (" + esc(SUBJ[u.subj]) + ")").join(", ") || "—"}</td></tr>`).join("")}</table>
+   <table><tr><th>State</th><th>Chapters</th></tr>${BEGUN.slice()
+     .reverse()
+     .map(
+       (g) =>
+         `<tr><td>${STATUS[g]}</td><td>${L[g].map((u) => esc(chT(u)) + " (" + esc(SUBJ[u.subj]) + ")").join(", ") || "—"}</td></tr>`,
+     )
+     .join("")}</table>
    ${
      R.length
        ? `<h3>Quick quizzes</h3><table><tr><th>Date</th><th>Subjects</th><th>Score</th></tr>${R.map((r) => `<tr><td>${esc(fmt(r.date))}</td><td>${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</td><td>${r.score} / ${r.items.length}</td></tr>`).join("")}</table>
@@ -7466,9 +7507,8 @@ async function qGen() {
   renderSheet();
 }
 function rfCard() {
-  const L = masteryLists(),
-    it = dayPlan(today).find((i) => i.id === "refresh");
-  return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card"><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div>
+  const it = dayPlan(today).find((i) => i.id === "refresh");
+  return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card">${statePills()}
   <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}</div></div></section>`;
 }
 /* More for today: more jokes, and real games from the chapters */
@@ -7499,13 +7539,13 @@ function moreJG() {
      .join("")}
    <button class="btn soft sm self-start" data-act="morejg">${icon("spark")}Two more of each</button></section>`;
 }
-const RFSTAT = { open: "not finished last time", learn: "not mastered yet", keep: "keeping fresh" };
+const RFSTAT = { open: "not finished last time", learn: "finished, still to master", keep: "keeping fresh" };
 function refreshAnswersView() {
   const date = ui.sheet.date || today,
     it = dayPlan(date).find((i) => i.id === "refresh");
   setSheetTitle("Refresher");
   if (!it)
-    return `<p class="note">No refresher today. Units your child completes come into the refresher.</p><button class="link" data-act="rfset">Refresher settings and lists →</button>`;
+    return `<p class="note">No refresher today. Units your child finishes come into the refresher.</p><button class="link" data-act="rfset">Refresher settings and lists →</button>`;
   const r = it.rf;
   if (r.lazy) {
     rfBuild(date).then(() => renderSheet());
@@ -10106,7 +10146,7 @@ function fxDaySteps(u, n) {
       icon: ic,
       title: p[1],
       mins: p[3] / 60,
-      html: `<p class="xs"><button class="link" data-act="fxopen" data-u="${esc(id)}">📚 Open the whole unit: every part, games, worksheets and more</button></p><p class="xs muted">Part ${i + 1} of ${P.length} · ${p[3]} min · ${{ done: "✔ done", pending: "⏳ pending: questions left", going: "▶ started", none: "not started" }[fxStates(id)[i]]}</p><button class="btn sm" data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}">${ic} Open this part</button>`,
+      html: `<p class="xs"><button class="link" data-act="fxopen" data-u="${esc(id)}">📚 Open the whole unit: every part, games, worksheets and more</button></p><p class="xs muted">Part ${i + 1} of ${P.length} · ${p[3]} min · ${{ done: "✔ done", pending: "⏳ not finished yet", going: "▶ started", none: "not started" }[fxStates(id)[i]]}</p><button class="btn sm" data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}">${ic} Open this part</button>`,
     };
   });
 }
@@ -10293,8 +10333,7 @@ function fxUnitStOf(k) {
   const P = I.parts || [],
     X = fxStates(id),
     sp = new Set(fxCoreOf(P).map((p) => p[0]));
-  if (X.length && X.every((x) => x === "done")) return "mastered";
-  // done: marked by the family, or every main part finished (the extras are optional). Answers never finish a unit: a wrong
+  // finished: marked by the family, or every main part finished (the extras are optional). Answers never finish a unit: a wrong
   // one goes to the refresher
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
   if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done"))) return "completed";
@@ -10555,7 +10594,7 @@ function fxPractiseAll() {
       : "";
   return w || d
     ? `<section class="card">${w}${d}<p class="xs muted">The daily plan takes about ${RFS().mins} minutes from this list, most due first.</p></section>`
-    : Object.values(masteryLists()).some((L) => L.length)
+    : learnedUnits().length
       ? ""
       : `<section class="card"><b>Nothing to practise yet</b><p class="sm muted">When your child gets a question wrong anywhere, or finishes a unit or chapter, it comes here to practise and review.</p></section>`;
 }
@@ -12319,7 +12358,7 @@ function swapView() {
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
-       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="subtitle">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
+       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="subtitle">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `Started · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
          ok
            ? ""
            : ` · first: ${need
@@ -65789,7 +65828,7 @@ const EXPLORE = [
   [
     "photo",
     "Save a photo of your child's work",
-    "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.",
+    "A drawing, a model, a worksheet. It goes into the gallery in Progress.",
     'data-act="uploads"',
   ],
   [
@@ -66283,10 +66322,6 @@ Object.assign(ACT, {
     if (date === today) rfBuild(date).then(() => openSheet({ mode: "refresh", date }));
     else openSheet({ mode: "refresh", date });
   },
-  uploads(b, e, a, k) {
-    sfx("flip");
-    openSheet({ mode: "uploads" });
-  },
   iopts(b, e, a, k) {
     sfx("flip");
     openSheet({ mode: "iopts", date: b.dataset.date, id: b.dataset.id });
@@ -66476,13 +66511,13 @@ const QREP = {
   we: ["Weekends", [0, 6]],
   pick: ["Pick days", null],
 };
-/* Queued is a flag on top of an item's own state, so an item can be Pending + Queued, Not started + Queued, Ongoing + Queued */
+/* Queued is a flag on top of an item's own state, so an item can be Not started + Queued or Started + Queued */
 const isQ = (u, id) => {
   const w = weekSt()[u.k + "|" + id];
   return !!(w && (w.q || w.st === "planned"));
 };
 const stPills = (x) =>
-  `<span class="pill st-${x.st === "going" ? "going" : x.pend ? "new" : "none"}" style="font-size:var(--fs-small)">${x.st === "going" ? "Started" : x.pend ? "Not tried yet" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued</span>` : ""}`;
+  `<span class="pill ${x.st === "going" ? "learning" : ""}" style="font-size:var(--fs-small)">${x.st === "going" ? "Started" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued</span>` : ""}`;
 function unQueue(ty, key) {
   const W = weekSt(),
     w = W[key];
@@ -66507,8 +66542,14 @@ const qTag = (ty, u, id, st) => {
   return ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued${n ? " · no. " + n : ""}</span>`;
 };
 /* Every worksheet, experiment, activity, project and quiz has its own state, whatever state its lesson is in:
-   none (not started) · queued · going (ongoing) · done (completed) · skip (not doing) */
-const ISTATE = { none: "Not started", queued: "Queued", going: "Ongoing", done: "Completed", skip: "Not doing" };
+   none (not started) · queued · going (started) · done (finished) · skip (not doing) */
+const ISTATE = {
+  none: STATUS.none,
+  queued: "Queued",
+  going: STATUS.learning,
+  done: STATUS.completed,
+  skip: "Not doing",
+};
 function itemState(ty, u, id) {
   const W = weekSt(),
     w = W[u.k + "|" + id],
@@ -66543,18 +66584,9 @@ function itemState(ty, u, id) {
 function stateCtl(ty, u, id) {
   const s = itemState(ty, u, id),
     cls = { going: "started", done: "done", skip: "skip" }[s] || "",
-    reached = (() => {
-      const P = u.c?.p;
-      if (!P) return false;
-      const dn = rank[statusOf(u.k)] >= 2 ? P.days.length : done(u.k);
-      if (ty === "qz") return +id.slice(1) <= dn;
-      const w = (P.worksheets || []).find((z) => z.id === id);
-      return (w?.day || 99) <= dn;
-    })();
-  const lab = s === "none" && reached ? "Pending" : ISTATE[s],
     b = (to, l) =>
       `<button class="link xs" data-act="ist" data-ty="${ty}" data-k="${u.k}" data-id="${id}" data-to="${to}">${l}</button>`;
-  return `<div class="wkctl ${cls}"><span class="xs"><b>${lab}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
+  return `<div class="wkctl ${cls}"><span class="xs"><b>${ISTATE[s]}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
 }
 // a settings block that stays closed until it is opened: a card with a line on what is inside, and an arrow
 // a fold stays as the family left it: opened, it stays open through every tap inside it (the page is drawn again each time)
@@ -67131,7 +67163,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill learning" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -67210,7 +67242,7 @@ function startedItems() {
 }
 const startedRow = (x) =>
   x.stream
-    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
   // only what was started and left: see startedItems
@@ -67320,7 +67352,7 @@ function finishView() {
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;
   if (Q)
-    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
+    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
   h += L.length
     ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, x.state === "going" ? "" : queueExtra(x))).join("")}</div>`
     : Q
@@ -68808,6 +68840,213 @@ Object.assign(ACT, {
   },
 });
 
+/* The gallery: everything a child made, drew or photographed, three to a row like a photo feed, newest first. It is private
+   to the family. Each piece is an entry in S.work ({id, type, date, at, k: chapter, kind, title}); its picture is a file in the
+   family's own storage, served at /_blob/<id>. A drawing made in the app also has the box it was drawn in (pad, "sheet|question"):
+   it waits on the phone (dk-pad-…) until it has reached the account, and a family without a sign-in keeps it there. */
+const isImg = (w) => !w.type || w.type.startsWith("image/");
+const isVid = (w) => /^video\//.test(w.type || "") || /\.(mp4|mov|webm|m4v)$/i.test(w.name || "");
+// a file joins the child's work in the account
+async function workAdd(f, about) {
+  const r = await ASSETS.upload(f),
+    w = { id: r.id, type: r.contentType || f.type || "", date: today, at: Date.now(), k: "", ...about };
+  S.work = [...(S.work || []), w];
+  save();
+  return w;
+}
+
+/* Drawings made in the app */
+const padKey = (p) => "dk-pad-" + (ACC || "guest") + "-" + p;
+const padOf = (p) => p.split(/\|(?=[^|]*$)/); // a drawing box's worksheet and question
+const padWork = (pad) => (S.work || []).findLast((w) => w.pad === pad);
+// the drawings still only on this phone
+function padsHere() {
+  try {
+    const pre = padKey("");
+    return Object.keys(localStorage)
+      .filter((x) => x.startsWith(pre))
+      .map((x) => x.slice(pre.length));
+  } catch (e) {
+    return [];
+  }
+}
+// a drawing's picture: the phone's copy is the newer one while there is one
+const padSrc = (pad) => lsGet(padKey(pad)) || (padWork(pad) ? "/_blob/" + padWork(pad).id : "");
+function padAbout(pad) {
+  const [k, id] = padOf(pad),
+    v = answerOf(k, id);
+  return {
+    k: k.split("#")[0],
+    pad,
+    kind: "drawing",
+    type: "image/jpeg",
+    title: String(wsAsked(k, id)?.p || "Drawing").slice(0, 70),
+    date: /^\d{4}-\d\d-\d\d$/.test(v) ? v : today,
+  };
+}
+let padTimer,
+  padBusy = false;
+// sent a few seconds after the last stroke, so one drawing is one upload
+function padsLater() {
+  clearTimeout(padTimer);
+  padTimer = setTimeout(padsSend, 3000);
+}
+async function padsSend() {
+  if (!ASSETS || !store || ui.acctLoading) return;
+  if (padBusy) return padsLater();
+  padBusy = true;
+  const acct = ACC,
+    old = [];
+  try {
+    for (const pad of padsHere()) {
+      const key = padKey(pad),
+        pic = lsGet(key),
+        bytes = Uint8Array.from(atob(pic.split(",")[1]), (c) => c.charCodeAt(0)),
+        w = await workAdd(new Blob([bytes], { type: "image/jpeg" }), padAbout(pad));
+      if (ACC !== acct) return;
+      const now = lsGet(key);
+      // drawn on again while it was being sent: the newer one goes next. Cleared: the one just sent goes too
+      if (now === pic) lsDel(key);
+      const gone = S.work.filter((x) => x.pad === pad && (x !== w || !now));
+      S.work = S.work.filter((x) => !gone.includes(x));
+      old.push(...gone);
+    }
+  } catch (e) {
+    // no connection: it stays on the phone, and is sent when the app is next opened or drawn in
+  } finally {
+    padBusy = false;
+  }
+  if (old.length && (await saveNow())) old.forEach(workFileGone);
+}
+// the file of a drawing that was replaced or cleared is deleted, unless a showcase the family shared still shows it
+function workFileGone(w) {
+  if ((S.shows || []).some((s) => !s.ids || s.ids.includes(w.id))) return;
+  ASSETS?.delete(w.id).catch(() => {});
+}
+function padClear(pad) {
+  const [k, id] = padOf(pad),
+    w = padWork(pad);
+  lsDel(padKey(pad)); // the kept picture goes too, or it comes back
+  if (S.ans[k]) delete S.ans[k][id];
+  if (S.checks) delete S.checks[pad];
+  if (!w) return;
+  S.work = S.work.filter((x) => x.pad !== pad);
+  workFileGone(w);
+}
+// the drawings a family made before signing in come along to its account
+function padsAdopt(acct) {
+  try {
+    Object.keys(localStorage)
+      .filter((x) => x.startsWith("dk-pad-guest-"))
+      .forEach((x) => {
+        lsSet(x.replace("dk-pad-guest-", "dk-pad-" + acct + "-"), lsGet(x));
+        lsDel(x);
+      });
+  } catch (e) {}
+}
+
+/* The page */
+const GALTABS = {
+  all: "All",
+  drawing: "Drawings",
+  photo: "Photos",
+  video: "Videos",
+  file: "Files",
+  loose: "No chapter",
+};
+const workSort = (w) => (w.kind === "drawing" ? "drawing" : isImg(w) ? "photo" : isVid(w) ? "video" : "file");
+function galleryItems() {
+  const here = padsHere();
+  return [
+    ...(S.work || []).filter((w) => !w.pad || !here.includes(w.pad)),
+    ...here.map((pad) => ({ ...padAbout(pad), id: "pad:" + pad, here: true })),
+  ].sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.at || 0) - (a.at || 0));
+}
+const inTab = (w, t) => t === "all" || (t === "loose" ? !w.k : workSort(w) === t);
+const workSrc = (w) => (w.here ? lsGet(padKey(w.pad)) : "/_blob/" + esc(w.id));
+// one square: the photo, drawing or video itself, or the file's type; tap to open it
+function upTile(w) {
+  const name = esc(w.title || w.name || "Photo");
+  return `<button class="uptile" data-act="post" data-id="${esc(w.id)}" aria-label="${name}, ${esc(fmt(w.date))}">${isImg(w) ? `<img src="${workSrc(w)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'upfile',textContent:'Not loaded'}))">` : isVid(w) ? `<video src="${workSrc(w)}" muted preload="metadata"></video><span class="upplay">▶</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</button>`;
+}
+const upGrid = (L) => (L.length ? `<div class="upgrid">${L.map(upTile).join("")}</div>` : "");
+function galleryView() {
+  setSheetTitle(`${S.child || "Your child"}'s gallery`);
+  return galleryBody();
+}
+function galleryBody() {
+  const L = galleryItems(),
+    P = ui.up,
+    n = (t) => L.filter((w) => inTab(w, t)).length,
+    tabs = Object.keys(GALTABS).filter((t) => t === "all" || n(t)),
+    on = tabs.includes(ui.gal) ? ui.gal : "all",
+    fig = (x, one, many) => `<div><b>${x}</b><span class="xs muted">${x === 1 ? one : many}</span></div>`;
+  return `<section class="sec galtop"><div class="galhead"><span class="galface">${meAvatar()}</span><div class="galfigs">${fig(L.length, "post", "posts")}${fig(n("drawing"), "drawing", "drawings")}${fig(n("photo"), "photo", "photos")}</div></div>
+   <div><h2>${esc(S.child || "Your child")}</h2><p class="xs muted">🔒 Private. Only your family can see this page.</p></div>
+   <div class="row"><label class="btn sm pointer">${icon("plus")}${P ? (P.step === "tag" ? "Filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos"}<input type="file" id="upFiles" multiple accept="image/*,application/pdf" hidden ${P || !ASSETS ? "disabled" : ""}></label>${L.some((w) => isImg(w) && !w.here) || showSt().length ? `<button class="btn line sm" data-act="showopen">Send to family</button>` : ""}</div>${ASSETS ? "" : `<p class="xs muted">${NOFILES}</p>`}</section>
+   <section class="sec">${tabs.length > 2 ? `<div class="row chips">${tabs.map((t) => `<button class="chip" aria-pressed="${t === on}" data-act="galtab" data-v="${t}">${GALTABS[t]} <small>${n(t)}</small></button>`).join("")}</div>` : ""}${upGrid(L.filter((w) => inTab(w, on))) || `<p class="note">Nothing here yet. Photos you add, and drawings made in worksheets, collect here.</p>`}</section>`;
+}
+// one post, opened: the picture, its caption and chapter, and the ones before and after it
+function postView() {
+  const L = galleryItems(),
+    i = L.findIndex((w) => w.id === ui.sheet.id),
+    w = L[i];
+  setSheetTitle(w ? GALTABS[workSort(w)].replace(/s$/, "") : "Gallery");
+  if (!w) return `<p class="note">This one is no longer here.</p>`;
+  const u = w.k && unitByK(w.k),
+    near = new Map([...(u ? [[u.k, u]] : []), ...upCands(w.date).map((c) => [c.u.k, c.u])]),
+    go = (x, name) =>
+      `<button class="btn line sm" ${x ? `data-act="postgo" data-id="${esc(x.id)}"` : "disabled"}>${name}</button>`;
+  return `<section class="sec"><div class="postpic">${isImg(w) ? `<img src="${workSrc(w)}" alt="${esc(w.title || "Photo")}">` : isVid(w) ? `<video src="${workSrc(w)}" controls playsinline></video>` : `<a class="btn line" href="${workSrc(w)}" target="_blank" rel="noopener">Open the file</a>`}</div>
+   <div class="row postnav">${go(L[i - 1], "‹ Newer")}${go(L[i + 1], "Older ›")}</div></section>
+   <section class="sec"><div class="card">${
+     w.here
+       ? `<b class="heading">${esc(w.title)}</b>${u ? `<p class="sm">${esc(chT(u))}</p>` : ""}<p class="xs muted">${esc(fmt(w.date))} · ${ASSETS ? "Being saved to your account" : "On this phone only, until you sign in"}</p>`
+       : `<div class="field"><label for="postCap">Caption</label><input class="inp" id="postCap" maxlength="120" data-upt="${esc(w.id)}" value="${esc(w.title || w.name || "")}"></div>
+     <div class="field"><label for="postCh">Chapter</label><select class="inp" id="postCh" data-upk="${esc(w.id)}"><option value="">Not linked to a chapter</option>${[...near.values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div>
+     <p class="xs muted">${[fmt(w.date), w.kind, ...(w.tags || [])].filter(Boolean).map(esc).join(" · ")}</p>${isImg(w) ? `<button class="btn soft sm self-start" data-act="postsend" data-id="${esc(w.id)}">Send to family</button>` : ""}`
+   }<button class="link sm self-start" data-act="postdel" data-id="${esc(w.id)}">Delete</button></div></section>`;
+}
+Object.assign(ACT, {
+  uploads() {
+    sfx("flip");
+    openSheet({ mode: "uploads" });
+  },
+  galtab(b) {
+    ui.gal = b.dataset.v;
+    sfx("tap");
+    render();
+  },
+  post(b) {
+    sfx("flip");
+    openSheet({ mode: "post", id: b.dataset.id });
+  },
+  postgo(b) {
+    ui.sheet.id = b.dataset.id;
+    sfx("flip");
+    renderSheet(true);
+  },
+  postsend(b) {
+    ui.show = { ids: [b.dataset.id] };
+    ACT.showopen();
+  },
+  async postdel(b) {
+    const w = galleryItems().find((x) => x.id === b.dataset.id);
+    if (!w || !confirm("Delete this for good? It can't be brought back.")) return;
+    if (!w.here)
+      try {
+        await ASSETS.delete(w.id);
+      } catch (e) {
+        return toast("Couldn't delete it just now. Check your connection and try again.");
+      }
+    if (w.pad) padClear(w.pad);
+    S.work = (S.work || []).filter((x) => x.id !== w.id);
+    toast("Deleted");
+    commit();
+    goBack();
+  },
+});
+
 /* Learning from life: classes, outings, cooking, gardening, something the child said. Each one is kept as a moment,
    linked to the topics it teaches (badminton: forces and materials; music: sound and patterns), counted as hours,
    built up into skills, offered to the queue, and shown in Progress and on the transcript. */
@@ -69761,7 +70000,7 @@ function doneHistory() {
          (L.length > n
            ? `<button class="btn soft sm self-start" data-act="hmore">Show ${Math.min(25, L.length - n)} more</button>`
            : "")
-       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Lessons → To finish.</p>`
+       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's started is under Plan → Lessons → To finish.</p>`
    }</section>`;
 }
 /* The school year as schools in India count it: from 1 April */
@@ -69838,7 +70077,8 @@ function viewJourneyTabs() {
   else if (k === "life")
     h +=
       (S.unschool ? "" : lifeTab()) +
-      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--forest)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
+      galleryBody() +
+      `<section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--forest)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
   else
     h +=
       (onTrackView() ||
@@ -70242,7 +70482,7 @@ async function zipBuild() {
     const F = folderData()
       .map((c) => ({ ...c, ws: c.ws.filter((w) => Z.ws.has(w.k)), qz: c.qz, pj: D.has("work") ? c.pj : [] }))
       .filter((c) => c.ws.length || c.qz.length || c.pj.length);
-    if (F.length) files.push({ name: "06 Worksheets and answers.html", data: folderDoc(F) });
+    if (F.length) files.push({ name: "06 Worksheets and answers.html", data: await docWithPics(folderDoc(F)) });
   } else if (D.has("work")) {
     const F = folderData()
       .map((c) => ({ ...c, ws: [], qz: [] }))
@@ -70511,38 +70751,6 @@ async function upFiles(files) {
     );
   commit();
 }
-const isImg = (w) => !w.type || w.type.startsWith("image/");
-function upCard(w, i) {
-  const u = w.k && unitByK(w.k),
-    C = upCands(w.date);
-  return `<div class="upc">${isImg(w) ? `<img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Upload")}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'Photo'}))">` : `<a class="ph" href="/_blob/${esc(w.id)}" target="_blank" rel="noopener">${esc((w.name || "file").split(".").pop().toUpperCase())}</a>`}
-    <div class="col" style="gap:4px;min-width:0"><b class="sm">${esc(w.title || w.name || "Upload")}</b><span class="xs muted">${esc(fmt(w.date))}${w.kind ? " · " + esc(w.kind) : ""}${(w.tags || []).length ? " · " + w.tags.map(esc).join(", ") : ""}</span>
-    <select class="inp" style="height:36px;font-size:var(--fs-body)" data-upk="${esc(w.id)}" aria-label="Chapter"><option value="">${u ? "" : "Which chapter? "}Not linked to a chapter</option>${[...new Map([...(u ? [[u.k, u]] : []), ...C.map((c) => [c.u.k, c.u])]).values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div></div>`;
-}
-// one square in the uploads grid: the photo or video itself, or the file's type; tap to open it full size
-function upTile(w) {
-  const u = unitByK(w.k),
-    src = `/_blob/${esc(w.id)}`,
-    vid = /^video\//.test(w.type || "") || /\.(mp4|mov|webm|m4v)$/i.test(w.name || "");
-  return `<a class="uptile" href="${src}" target="_blank" rel="noopener" title="${esc((w.title || w.name || "Upload") + (u ? " · " + chT(u) : "") + " · " + fmt(w.date))}">${isImg(w) ? `<img src="${src}" alt="${esc(w.title || "Upload")}" loading="lazy">` : vid ? `<video src="${src}" muted preload="metadata"></video><span class="upplay">▶</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</a>`;
-}
-function uploadsView() {
-  setSheetTitle("Uploads");
-  const U = (S.work || []).slice().sort((a, b) => ((b.date || "") < (a.date || "") ? -1 : 1)),
-    P = ui.up;
-  let h = `<label class="drop ${P ? "busy" : ""}">${blob("var(--forest)", 5, "wow", "", 'width="48" height="48"')}<b>${P ? (P.step === "tag" ? "Reading and filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos, videos and files"}</b><span class="xs muted">${P ? "Keep this open for a moment." : "Pick as many as you like: worksheets, drawings, notebook pages, experiments, outings. DeepKids matches each to the day and chapter. Nothing to fill in."}</span><input type="file" id="upFiles" multiple accept="image/*,application/pdf,video/*,.doc,.docx,.ppt,.pptx" hidden ${P ? "disabled" : ""}></label>
-  ${ASSETS ? "" : `<p class="xs muted">${NOFILES}</p>`}`;
-  if (U.some(isImg) || showSt().length)
-    h += `<button class="menurow" data-act="showopen"><span><b>Showcase</b><br><span class="xs muted">Pick photos and send family a private link</span></span></button>`;
-  const need = U.filter((w) => !w.k);
-  if (need.length)
-    h += `<section class="sec"><div class="sech"><h3 class="heading">Need a chapter</h3><span class="pill">${need.length}</span></div><p class="xs muted">Pick one, or leave it as a general memory.</p><div class="col" style="gap:8px">${need.map(upCard).join("")}</div></section>`;
-  const done = U.filter((w) => w.k);
-  if (done.length)
-    h += `<section class="sec"><div class="sech"><h3 class="heading">Everything so far</h3><span class="pill">${done.length}</span></div><div class="upgrid">${done.map(upTile).join("")}</div></section>`;
-  if (!U.length) h += `<p class="note">Nothing uploaded yet.</p>`;
-  return h;
-}
 const CHC = {
   math: "#2A8FB0",
   eng: "#C24F8A",
@@ -70715,9 +70923,8 @@ function trackView() {
     wk = study.filter((d) => d > addDays(today, -7)).reduce((a, d) => a + dTot(T[d]), 0),
     F = fxSt(),
     fin =
-      Object.keys(S.progress || {}).filter((k) => statusOf(k) === "completed").length +
-      Object.keys({ ...F.done, ...F.time }).filter((id) => ["completed", "mastered"].includes(statusOf("unit|" + id)))
-        .length;
+      Object.keys(S.progress || {}).filter((k) => rank[statusOf(k)] >= 2).length +
+      Object.keys({ ...F.done, ...F.time }).filter((id) => rank[statusOf("unit|" + id)] >= 2).length;
   let h = `<div class="tiles"><div class="tile"><b>${hmin(all)}</b><span>studied in all</span></div><div class="tile"><b>${study.length}</b><span>study days</span></div><div class="tile"><b>${hmin(study.length ? all / study.length : 0)}</b><span>a study day, on average</span></div><div class="tile"><b>${hmin(wk)}</b><span>in the last 7 days</span></div><div class="tile"><b>${fin}</b><span>topics finished</span></div></div>`;
   h += trackPeriod(T);
   return h;
@@ -71038,13 +71245,13 @@ function schoolView() {
   <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="tsave">Download transcript</button><button class="btn soft sm" data-act="tprint">Print or save as PDF</button></div>
   <details class="card"><summary><b>Details for the school</b> <span class="xs muted">· optional</span></summary><div class="fgrid" style="margin-top:10px">${f("dob", "Date of birth", "date")}${f("to", "School applying to", "text", "e.g. Kendriya Vidyalaya, Indiranagar")}${f("cls", "Class applying for", "text", "e.g. Class 4")}${f("contact", "Parent phone or email")}</div><div class="field"><label for="sch-note">A note for the school</label><textarea class="inp" id="sch-note" data-sch="note" rows="3" placeholder="How you homeschool, strengths, anything they should know">${esc(I.note || "")}</textarea></div></details>`;
   h += testSection();
-  h += `<div class="tiles"><div class="tile"><b>${D.ds.length}</b><span>study days${D.from ? ` since ${esc(fmt(D.from))}` : ""}</span></div><div class="tile"><b>${hmin(D.mins)}</b><span>of study</span></div><div class="tile"><b>${D.subs.reduce((a, x) => a + x.L.filter((c) => c.fin).length, 0)}</b><span>chapters completed</span></div><div class="tile"><b>${D.ws}</b><span>worksheets finished</span></div></div>`;
+  h += `<div class="tiles"><div class="tile"><b>${D.ds.length}</b><span>study days${D.from ? ` since ${esc(fmt(D.from))}` : ""}</span></div><div class="tile"><b>${hmin(D.mins)}</b><span>of study</span></div><div class="tile"><b>${D.subs.reduce((a, x) => a + x.L.filter((c) => c.fin).length, 0)}</b><span>chapters finished</span></div><div class="tile"><b>${D.ws}</b><span>worksheets finished</span></div></div>`;
   const idle = D.subs.filter((x) => !x.L.length);
   D.subs
     .filter((x) => x.L.length)
     .forEach((x) => {
       h += `<section class="card ${subjClass(x.s)}"><div class="sech"><h3 class="heading">${esc(SUBJ[x.s])}</h3>${x.score != null ? `<span class="grade" title="Score ${x.score}">${x.grade} · ${x.score}</span>` : `<span class="xs muted">no checked work yet</span>`}</div>
-    <p class="xs muted">${hmin(x.mins)} · ${x.L.filter((c) => c.fin).length} chapters completed, ${x.L.filter((c) => !c.fin).length} in progress${x.level ? ` · working at Level ${x.level}` : ""}</p>
+    <p class="xs muted">${hmin(x.mins)} · ${x.L.filter((c) => c.fin).length} chapters finished, ${x.L.filter((c) => !c.fin).length} started${x.level ? ` · working at Level ${x.level}` : ""}</p>
     <div class="grid"><table class="rtab"><tr><th>Board</th><th>Where the child is</th>${[1, 2, 3, 4, 5].map((l) => `<th>L${l}</th>`).join("")}</tr>${x.boards.map((B) => `<tr><td><b>${esc(BOARDN[B.b])}</b></td><td class="xs">${B.reached ? `Covers ${esc(lvN(B.b, B.reached))}` : B.working ? `Working on ${esc(lvN(B.b, B.working))}` : "Not begun"}</td>${[1, 2, 3, 4, 5].map((l) => `<td class="xs">${B.lv[l] ? Math.round(((B.lv[l].done + B.lv[l].eq) / B.lv[l].tot) * 100) + "%" : "·"}</td>`).join("")}</tr>`).join("")}</table></div>
     ${
       x.L.length
@@ -71080,7 +71287,7 @@ function transcriptDoc() {
         .join(", ") || "DeepKids",
     ),
   )}${row("Period of home learning", D.from ? esc(fmt(D.from) + " to " + fmt(D.to)) : "")}</table>
-  <h2>Summary</h2><table><tr><th>Subject</th><th>Level working at</th><th>Chapters completed</th><th>In progress</th><th>Study time</th><th>Score</th><th>Grade</th></tr>${D.subs.map((x) => `<tr><td>${esc(SUBJ[x.s])}</td><td>${x.level ? "Level " + x.level + " (≈ Class " + x.level + ")" : "—"}</td><td>${x.L.filter((c) => c.fin).length}</td><td>${x.L.filter((c) => !c.fin).length}</td><td>${hmin(x.mins)}</td><td>${x.score ?? "—"}</td><td>${x.grade || "—"}</td></tr>`).join("")}</table>
+  <h2>Summary</h2><table><tr><th>Subject</th><th>Level working at</th><th>Chapters finished</th><th>Chapters started</th><th>Study time</th><th>Score</th><th>Grade</th></tr>${D.subs.map((x) => `<tr><td>${esc(SUBJ[x.s])}</td><td>${x.level ? "Level " + x.level + " (≈ Class " + x.level + ")" : "—"}</td><td>${x.L.filter((c) => c.fin).length}</td><td>${x.L.filter((c) => !c.fin).length}</td><td>${hmin(x.mins)}</td><td>${x.score ?? "—"}</td><td>${x.grade || "—"}</td></tr>`).join("")}</table>
   <p class="sm">Study days: ${D.ds.length} · Total study time: ${hmin(D.mins)} · Worksheets finished: ${D.ws} · Quiz questions answered: ${D.qz} · Projects and experiments finished: ${D.proj} · Work samples kept: ${D.ups}</p>
   <h2>Coverage by board and level</h2><p class="sm muted">Share of each board's chapters covered at each level. "By equivalent" counts Science chapters of a board whose ideas were all covered through another board's chapters.</p>${D.subs.map((x) => `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Board</th><th>Level reached</th><th>Level 1</th><th>Level 2</th><th>Level 3</th><th>Level 4</th><th>Level 5</th></tr>${x.boards.map((B) => `<tr><td>${esc(BOARDN[B.b])}</td><td>${B.reached ? esc(lvN(B.b, B.reached)) : B.working ? "Working on " + esc(lvN(B.b, B.working)) : "Not begun"}</td>${[1, 2, 3, 4, 5].map((l) => `<td>${covCell(B.lv[l])}</td>`).join("")}</tr>`).join("")}</table>`).join("")}
   <h2>Chapters studied</h2>${
@@ -71088,7 +71295,7 @@ function transcriptDoc() {
       .filter((x) => x.L.length)
       .map(
         (x) =>
-          `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Chapter</th><th>Board · level</th><th>Dates</th><th>Completed</th><th>Accuracy</th><th>Score</th><th>Grade</th></tr>${x.L.map((c) => `<tr><td>${esc(chT(c.u))}</td><td>${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</td><td>${c.from ? esc(fmt(c.from)) + (c.to && c.to !== c.from ? " – " + esc(fmt(c.to)) : "") : ""}</td><td>${c.done}</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "% (" + c.r + "/" + c.n + ")"}</td><td>${c.score ?? "—"}</td><td>${c.grade || "—"}</td></tr>`).join("")}</table>`,
+          `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Chapter</th><th>Board · level</th><th>Dates</th><th>Parts done</th><th>Accuracy</th><th>Score</th><th>Grade</th></tr>${x.L.map((c) => `<tr><td>${esc(chT(c.u))}</td><td>${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</td><td>${c.from ? esc(fmt(c.from)) + (c.to && c.to !== c.from ? " – " + esc(fmt(c.to)) : "") : ""}</td><td>${c.done}</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "% (" + c.r + "/" + c.n + ")"}</td><td>${c.score ?? "—"}</td><td>${c.grade || "—"}</td></tr>`).join("")}</table>`,
       )
       .join("") || `<p>No chapters recorded yet.</p>`
   }
@@ -71213,7 +71420,7 @@ function folderBody(F, flat) {
   if (!F.length)
     return `<p class="note">Nothing here yet. Finished worksheets, quiz answers and projects collect here as you go.</p>`;
   return F.map(({ u, ws, qz, pj }, ci) => {
-    const inner = `${ws.map((w) => `<div class="fws"><h4>${esc(w.title)}${w.tier ? ` <span class="xs muted">(${esc(TIER[w.tier] || "")})</span>` : ""}</h4><p class="xs muted">${w.fin ? "Finished " + fmt(w.fin) : "In progress"} · ${w.ans} of ${w.tot} answered</p>${w.W.map(([sn, its], si) => `<p class="xs eyebrow">${esc(sn)}</p><ol class="fq">${its.map((it, ii) => `<li><p class="sm">${esc(it.p)}</p>${ansHtml(it, answerOf(w.k, si + "-" + ii), w.k + "|" + si + "-" + ii)}</li>`).join("")}</ol>`).join("")}</div>`).join("")}
+    const inner = `${ws.map((w) => `<div class="fws"><h4>${esc(w.title)}${w.tier ? ` <span class="xs muted">(${esc(TIER[w.tier] || "")})</span>` : ""}</h4><p class="xs muted">${w.fin ? "Finished " + fmt(w.fin) : "Started"} · ${w.ans} of ${w.tot} answered</p>${S.checks?.[w.k] ? `<p class="xs">Checked by AI from a photo, ${fmt(S.checks[w.k].d)}: ${esc(S.checks[w.k].res.summary || "")}</p>` : ""}${w.W.map(([sn, its], si) => `<p class="xs eyebrow">${esc(sn)}</p><ol class="fq">${its.map((it, ii) => `<li><p class="sm">${esc(it.p)}</p>${ansHtml(it, answerOf(w.k, si + "-" + ii), w.k + "|" + si + "-" + ii)}</li>`).join("")}</ol>`).join("")}</div>`).join("")}
     ${qz.map((q) => `<div class="fws"><h4>Quiz · Part ${q.n}</h4><p class="xs muted">${q.d ? fmt(q.d) + " · " : ""}${q.its.filter((x) => x.r).length} of ${q.its.length} got it</p><ol class="fq">${q.its.map((x) => `<li><p class="sm"><b>${esc(x.q)}</b> ${x.r ? `<span class="fok">Got it</span>` : `<span class="fno">Not yet</span>`}</p><p class="xs muted">${esc(x.a)}</p></li>`).join("")}</ol></div>`).join("")}
     ${pj.length ? `<div class="fws"><h4>Activities, experiments and projects</h4><ul class="sm">${pj.map((p) => `<li><b>${esc(p.title)}</b> · ${p.st === "done" ? `finished ${fmt(p.done)}${p.started && p.started !== p.done ? `, started ${fmt(p.started)}` : ""}` : p.st === "started" ? `started ${fmt(p.started)}, not finished` : `in the pipeline since ${fmt(p.planned)}`}</li>`).join("")}</ul></div>` : ""}`;
     const head = esc(chT(u)),
@@ -71226,15 +71433,30 @@ function folderBody(F, flat) {
 function folderView() {
   setSheetTitle("Work folder");
   const F = folderData();
-  return `<p class="sm muted">Every worksheet with your child's answers, every quiz, and every project with its dates. Read it here any time, or save a copy.</p><div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="fsave" ${F.length ? "" : "disabled"}>Save a copy (.html)</button><button class="btn soft sm" data-act="fprint" ${F.length ? "" : "disabled"}>Print or save as PDF</button></div><p class="xs muted">Drawings made on screen are kept on this device.</p>${folderBody(F, false)}`;
+  return `<p class="sm muted">Every worksheet with your child's answers, every quiz, and every project with its dates. Read it here any time, or save a copy.</p><div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="fsave" ${F.length ? "" : "disabled"}>Save a copy (.html)</button><button class="btn soft sm" data-act="fprint" ${F.length ? "" : "disabled"}>Print or save as PDF</button></div>${folderBody(F, false)}`;
 }
 function folderDoc(F0) {
   const F = F0 || folderData(),
     who = S.child || "My child";
   return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(who)} · DeepKids work folder</title><style>${FSVARS}body{font:15px/1.5 system-ui,sans-serif;color:#2b2340;max-width:760px;margin:24px auto;padding:0 16px}h1{font-size:24px}h3{margin:28px 0 2px;font-size:19px;border-top:2px solid #eee;padding-top:16px}h4{margin:14px 0 2px}.xs{font-size:12px}.sm{font-size:14px}.muted{color:#776f8a}.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 2px}ol,ul{padding-left:22px}li{margin:6px 0}p{margin:2px 0}.fok{color:#2e6b45;font-weight:700}.fno{color:#a0522d;font-weight:700}.fimg{max-width:320px;border:1px solid #ddd;border-radius:8px}table{border-collapse:collapse;font-size:13px}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left}.fans{background:#f6f3ee;padding:6px 10px;border-radius:8px}</style></head><body><h1>${esc(who)}'s work folder</h1><p class="muted">DeepKids · saved ${esc(fmt(today))}</p>${folderBody(F, true)}</body></html>`;
 }
+// a copy that opens anywhere carries its drawings inside it, not as links into the account
+async function docWithPics(html) {
+  for (const src of new Set(html.match(/\/_blob\/[^"]+/g)))
+    try {
+      const r = await fetch(src);
+      if (r.ok) html = html.replaceAll(src, await blobUrl(await r.blob()));
+    } catch (e) {}
+  return html;
+}
+const blobUrl = (b) =>
+  new Promise((ok) => {
+    const f = new FileReader();
+    f.onload = () => ok(f.result);
+    f.readAsDataURL(b);
+  });
 async function folderSave() {
-  return saveDoc(folderDoc(), `DeepKids work folder ${today}.html`);
+  return saveDoc(await docWithPics(folderDoc()), `DeepKids work folder ${today}.html`);
 }
 function folderPrint() {
   printDoc(folderDoc());
@@ -71254,7 +71476,7 @@ function jPart(p) {
     const Qs = quotes().slice(-3).reverse(),
       W = workOf().slice(-6).reverse();
     if (Qs.length || W.length)
-      h += `<section class="sec"><div class="sech"><h3>Highlights</h3></div>${Qs.map((q) => `<div class="quote ${subjClass(q.u.subj)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`).join("")}${thumbs(W)}</section>`;
+      h += `<section class="sec"><div class="sech"><h3>Highlights</h3></div>${Qs.map((q) => `<div class="quote ${subjClass(q.u.subj)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`).join("")}${upGrid(W)}</section>`;
   }
   if (p === "beyond") {
     const beyond = S.log.filter((l) => l.kind === "free"),
@@ -71355,10 +71577,6 @@ function photoBtn(k, label) {
 function workOf(k) {
   return (S.work || []).filter((w) => !k || w.k === k);
 }
-const thumbs = (list) =>
-  list.length
-    ? `<div class="thumbs">${list.map((w) => `<figure><img src="/_blob/${esc(w.id)}" alt="Work from ${esc(w.title || "")}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'Photo'}))"><figcaption class="xs muted">${fmt(w.date)}</figcaption></figure>`).join("")}</div>`
-    : "";
 // parts done and parts in all, for a chapter or unit; a DeepKids-track unit counts every part done, in any order
 function unitParts(u) {
   if (u.k.startsWith("unit|")) {
@@ -71419,7 +71637,7 @@ function jsubView() {
   const logs = S.log.filter((l) => l.subj === s),
     Qs = quotes((u) => u.subj === s),
     W = workOf().filter((w) => unitBy(w.k)?.subj === s);
-  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${lvlLabel(S.levels[s])}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters done · ${x.learning} in progress · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
+  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${lvlLabel(S.levels[s])}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters finished · ${x.learning} started · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
   h += `<section class="card"><h3 class="heading">How well</h3>${(() => {
     let ans = 0,
       tot = 0,
@@ -71457,7 +71675,7 @@ function jsubView() {
         (q) =>
           `<div class="quote ${subjClass(s)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`,
       )
-      .join("")}${thumbs(W)}</section>`;
+      .join("")}${upGrid(W)}</section>`;
   const fr = [...new Set(logs.filter((l) => l.kind === "free").map((l) => l.title))];
   if (fr.length)
     h += `<section class="card"><h3 class="heading">Learned beyond the syllabus</h3><div class="row">${fr.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></section>`;
@@ -71468,7 +71686,7 @@ function jsubView() {
         w = wsStats(u),
         ts = u.c?.x ? chapterTasks(u) : null,
         open = ui.jopen === u.k;
-      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · Class ${DATA.levels[u.level].cls} · L${u.level}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${thumbs(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
+      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · Class ${DATA.levels[u.level].cls} · L${u.level}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
     })
     .join("")}</div></section>`;
   const c = collate(s);
@@ -71552,10 +71770,10 @@ function overviewView() {
     days = Object.keys(T).filter((d) => d <= today && (dTot(T[d]) > 0 || T[d].did.length)),
     week = days.filter((d) => d > addDays(today, -7)).reduce((n, d) => n + dTot(T[d]), 0),
     made = doneItems().filter((x) => ["make", "proj", "exp", "act"].includes(x.ty)).length,
-    // known well: answered right enough times in the refresher. To look at again: a question whose last answer was wrong
-    known = learnedUnits().filter((u) => rfRight(u.k) >= RF_PER),
+    // to look at again: a question whose last answer was wrong
+    L5 = stateLists(),
     wrong = Object.fromEntries(fxRefs().map((x) => ["unit|" + x.id, x.n])),
-    again = [...new Map([...Object.keys(wrong).map(unitByK), ...masteryLists().not].map((u) => [u.k, u])).values()],
+    again = [...new Map([...Object.keys(wrong).map(unitByK), ...L5.refresh].map((u) => [u.k, u])).values()],
     fig = (n, name) => `<div><b>${n}</b><span class="xs muted">${name}</span></div>`,
     list = (title, L, row) =>
       L.length
@@ -71564,12 +71782,11 @@ function overviewView() {
     menu = (attrs, art, name, line) =>
       `<button class="menurow" ${attrs}>${art}<span><b>${name}</b><br><span class="xs muted">${line}</span></span>${icon("next")}</button>`,
     face = (...a) => blob(...a, "", 'width="40" height="40"'),
-    Qn = quotes().length,
-    W = workOf().length;
+    Qn = quotes().length;
   return `<section class="sec"><div class="skybox"><h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a cluster to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
    <section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div></section>
    ${startedSec()}${S.unschool ? lifeTab() : ""}
-   ${list("Know it well", known, (u) => lessonRow(u, `${RF_PER} questions right when they came back`, ""))}
+   ${list(STATUS.mastered, L5.mastered, (u) => lessonRow(u, `${RF_PER} questions right when they came back`, ""))}
    ${list("Worth another look", again, (u) => {
      const n = wrong[u.k];
      return lessonRow(
@@ -71583,7 +71800,7 @@ function overviewView() {
    ${rfCard()}
    <section class="sec"><h2>More about each subject</h2>${S.subjects.map((s) => menu(`data-act="jsub" data-s="${s}"`, face("var(--forest)", hsh(s) % 14, "happy"), SUBJ[s], "Every topic, the time spent and the learning path")).join("")}</section>
    <section class="sec"><h2>How we compare with school</h2>${menu('data-act="seg" data-k="journey" data-v="school"', face("var(--peri)", 9, "calm"), "See the comparison", "Only if you want it. Also the school report and tests")}</section>
-   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn || W ? `${Qn} answers in ${kid}'s words · ${W} photos` : "Answers and photos of work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
+   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="uploads"', face("var(--aqua)", 5, "wow"), `${kid}'s gallery`, `${galleryItems().length} drawings and photos, private to your family`)}${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn ? `${Qn} answers in ${kid}'s words` : "Answers in their own words, and the newest work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -71872,7 +72089,7 @@ function showcaseView() {
    ${
      P.length
        ? `<p class="xs muted">Tap the photos to show. ${F.ids.length} chosen.</p><div class="upgrid">${P.map((w) => `<button class="uptile showtile" aria-pressed="${F.ids.includes(w.id)}" data-act="showpick" data-id="${esc(w.id)}"><img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Photo")}" loading="lazy"></button>`).join("")}</div><button class="btn" data-act="showmake" ${F.ids.length && SHOWCASE ? "" : "disabled"}>Create the link</button>`
-       : `<p class="note">No photos yet. Add some in Photos and files first.</p>`
+       : `<p class="note">No photos yet. Add some in the gallery first.</p>`
    }${SHOWCASE ? "" : `<p class="xs muted">${NOFILES}</p>`}</section>`;
 }
 Object.assign(ACT, {
@@ -71895,7 +72112,7 @@ Object.assign(ACT, {
     b.disabled = true;
     try {
       const { token } = await SHOWCASE.create({ title, child: S.child || "", items });
-      showSt().unshift({ token, title, n: items.length, date: today });
+      showSt().unshift({ token, title, n: items.length, ids: items.map((x) => x.id), date: today });
       ui.show = null;
       sfx("win");
       commit();
@@ -72690,6 +72907,7 @@ function usageBody() {
   if (!rows.length) return `<p class="sm muted">No AI used yet.</p>`;
   const by = {};
   for (const r of rows) {
+    if (r.kind === "refused") continue; // cost nothing
     const k = r.kind === "tutor" ? r.place : r.kind,
       g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
     g.credits += Number(r.credits);
@@ -72756,12 +72974,19 @@ async function aiCheckPhoto(k, files) {
     .join("\n");
   ui.aiws = { k, busy: true };
   renderSheet();
+  // the photos are the child's work: they are kept in the gallery, whatever the check says
+  const about = { k: uk, title: pw.title, kind: "worksheet" };
+  Promise.all(files.map((f) => ASSETS && workAdd(f, about))).catch(() =>
+    toast("Couldn't save the photo to the gallery."),
+  );
   try {
     const r = await SAMPLE.json(
       `You are checking a child's worksheet (age ${S.age || 8}, ${SUBJ[u.subj]}, "${pw.title}"). The photo shows the child's handwritten answers on the printed sheet. For each question below, read what the child wrote or drew and judge it kindly and honestly against the expected answer. Open questions have no single right answer: judge whether the reasoning makes sense. Return JSON {"results":[{"n":1,"verdict":"right"|"partly"|"not yet"|"can't read","note":"one short, warm sentence for the parent"}],"summary":"two sentences for the parent: what the child understands and one thing to talk about"}.\n\nQuestions:\n${qs}`,
       { images: files, purpose: "Check the photo of your child's worksheet against our answers." },
     );
-    ui.aiws = { k, res: r };
+    S.checks = { ...S.checks, [k]: { d: today, res: r } };
+    ui.aiws = null;
+    save();
   } catch (e) {
     ui.aiws = { k, err: e.code === "cancelled" ? "" : e.message || "Couldn't check just now." };
   }
@@ -72771,11 +72996,8 @@ async function aiCheckDraw(k, id) {
   if (!SAMPLE) return;
   const c = document.querySelector(`canvas[data-pad="${k}|${id}"]`);
   if (!c) return;
-  const [uk, wid] = k.split("#"),
-    u = unitBy(uk),
-    pw = u?.c?.p?.worksheets?.find((w) => w.id === wid),
-    [si, ii] = id.split("-").map(Number),
-    it = pw?.sections?.[si]?.[1]?.[ii];
+  const u = unitBy(k.split("#")[0]),
+    it = wsAsked(k, id);
   const blob = await new Promise((r) => c.toBlob(r, "image/png"));
   ui.aires = { ...(ui.aires || {}), [k + id]: "Checking…" };
   renderSheet();
@@ -72784,7 +73006,10 @@ async function aiCheckDraw(k, id) {
       `A child (age ${S.age || 8}) drew this for the task: "${it?.p || "a drawing"}" in a lesson on "${u?.title || ""}". Say kindly and honestly whether the drawing shows the idea, what is right in it, and one thing to add or fix. Return JSON {"verdict":"shows it"|"partly"|"not yet","note":"two short warm sentences"}.`,
       { images: [blob], purpose: "Check your child's drawing." },
     );
-    ui.aires[k + id] = `${r.verdict === "shows it" ? "✓" : r.verdict === "partly" ? "◐" : "…"} ${r.note || ""}`;
+    delete ui.aires[k + id];
+    const note = `${r.verdict === "shows it" ? "✓" : r.verdict === "partly" ? "◐" : "…"} ${r.note || ""}`;
+    S.checks = { ...S.checks, [k + "|" + id]: { d: today, note } };
+    save();
   } catch (e) {
     ui.aires[k + id] = e.code === "cancelled" ? "" : "Couldn't check just now.";
   }
@@ -73225,7 +73450,9 @@ async function fxSend() {
   box.scrollTop = 1e9;
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null,
     F = fxSt(),
-    age = S.age || 7;
+    about = { k: u ? "unit|" + u.id : "", title: q.slice(0, 70) || "Shown to IAm" };
+  if (pic && ASSETS) workAdd(pic, about).catch(() => toast("Couldn't save the photo to the gallery."));
+  const age = S.age || 7;
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
@@ -75337,7 +75564,7 @@ const GUIDE = {
       "Learning from life",
       "Write down something your child did, made or asked. Cooking, a trip, a big question: it all counts.",
     ],
-    ["label.drop", "Photos and files", "Keep pictures, videos and files of what your child made."],
+    [".galtop", "Gallery", "Every photo and drawing of what your child made, private to your family."],
   ],
   "journey:school": [
     [
@@ -75772,7 +75999,7 @@ function delGrp() {
     "Delete this profile",
     "Start again from the welcome screens",
     ui.delAsk
-      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes and notes from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
+      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes, notes, photos and drawings from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
   )}`;
@@ -75802,6 +76029,8 @@ const PAGE_MODES = new Set([
   "prep",
   "night",
   "showcase",
+  "uploads",
+  "post",
   "exam",
   "track",
   "school",
@@ -75870,7 +76099,8 @@ const sheetViews = () => ({
   exam: examView,
   told: toldView,
   reminders: remView,
-  uploads: uploadsView,
+  uploads: galleryView,
+  post: postView,
   paper: paperView,
   qgame: qgameView,
   puzzle: puzzleView,
@@ -75971,6 +76201,7 @@ function drawAll() {
   motionStart(main);
   codeFitText(main);
   editBtn();
+  requestAnimationFrame(initPads);
   try {
     if (ACC) fxFab();
   } catch (e) {}
@@ -76427,6 +76658,7 @@ document.addEventListener("error", unitPicFallback, true);
 ["pointerdown", "keydown", "scroll"].forEach((ev) =>
   document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),
 );
+window.addEventListener("online", padsLater);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -76715,6 +76947,14 @@ document.addEventListener("change", async (e) => {
     }
     return;
   }
+  if (t.dataset.upt) {
+    const w = (S.work || []).find((x) => x.id === t.dataset.upt);
+    if (w) {
+      w.title = t.value.trim();
+      save();
+    }
+    return;
+  }
   if (t.dataset.sch) {
     S.school = { ...(S.school || {}), [t.dataset.sch]: t.value };
     save();
@@ -76748,11 +76988,10 @@ document.addEventListener("change", async (e) => {
     toast("Saving photo…");
     try {
       for (const f of [...t.files].slice(0, 4)) {
-        const r = await ASSETS.upload(f);
-        S.work = [...(S.work || []), { id: r.id, k, date: today, title: u?.title || "" }];
+        await workAdd(f, { k, title: u?.title || "" });
       }
       sfx("ok");
-      toast("Photo saved to the journey");
+      toast("Photo saved to the gallery");
       commit();
     } catch (err) {
       toast(
@@ -76862,6 +77101,7 @@ document.getElementById("hello").onclick = () => {
     SAMPLE = (await window.claude?.use?.("sample")) || null;
     ASSETS = (await window.claude?.use?.("assets")) || null;
     SHOWCASE = (await window.claude?.use?.("showcase")) || null;
+    padsLater(); // drawings that never reached the account go now
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;

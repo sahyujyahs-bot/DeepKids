@@ -86,6 +86,7 @@ async function openAccount(acct, name) {
         local = JSON.parse(gs);
         lsSet(LSK_GUEST + "-kept", gs);
         lsDel(LSK_GUEST);
+        padsAdopt(acct);
       } catch (e) {}
     }
   }
@@ -152,6 +153,7 @@ async function openAccount(acct, name) {
       syncMode = "device";
     }
     ui.acctLoading = false;
+    padsLater();
   } else {
     if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
     S.acct = acct;
@@ -177,6 +179,8 @@ async function olderFamilies(acct) {
 async function deleteProfile() {
   const acct = ACC;
   clearTimeout(saveTimer);
+  padsHere().forEach((pad) => lsDel(padKey(pad)));
+  (S.work || []).forEach((w) => ASSETS?.delete(w.id).catch(() => {}));
   S = fresh();
   S.acct = acct;
   S.updatedAt = Date.now();
@@ -225,6 +229,7 @@ function baseGet() {
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
 function keepHere() {
+  _answersBy = null;
   const body = JSON.stringify(keptS());
   if (lsSet(LSK(), body)) return;
   lsDel(LSK_BASE()); // the family itself comes before the copy it is compared with

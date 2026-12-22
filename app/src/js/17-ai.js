@@ -167,6 +167,7 @@ function usageBody() {
   if (!rows.length) return `<p class="sm muted">No AI used yet.</p>`;
   const by = {};
   for (const r of rows) {
+    if (r.kind === "refused") continue; // cost nothing
     const k = r.kind === "tutor" ? r.place : r.kind,
       g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
     g.credits += Number(r.credits);
@@ -233,12 +234,19 @@ async function aiCheckPhoto(k, files) {
     .join("\n");
   ui.aiws = { k, busy: true };
   renderSheet();
+  // the photos are the child's work: they are kept in the gallery, whatever the check says
+  const about = { k: uk, title: pw.title, kind: "worksheet" };
+  Promise.all(files.map((f) => ASSETS && workAdd(f, about))).catch(() =>
+    toast("Couldn't save the photo to the gallery."),
+  );
   try {
     const r = await SAMPLE.json(
       `You are checking a child's worksheet (age ${S.age || 8}, ${SUBJ[u.subj]}, "${pw.title}"). The photo shows the child's handwritten answers on the printed sheet. For each question below, read what the child wrote or drew and judge it kindly and honestly against the expected answer. Open questions have no single right answer: judge whether the reasoning makes sense. Return JSON {"results":[{"n":1,"verdict":"right"|"partly"|"not yet"|"can't read","note":"one short, warm sentence for the parent"}],"summary":"two sentences for the parent: what the child understands and one thing to talk about"}.\n\nQuestions:\n${qs}`,
       { images: files, purpose: "Check the photo of your child's worksheet against our answers." },
     );
-    ui.aiws = { k, res: r };
+    S.checks = { ...S.checks, [k]: { d: today, res: r } };
+    ui.aiws = null;
+    save();
   } catch (e) {
     ui.aiws = { k, err: e.code === "cancelled" ? "" : e.message || "Couldn't check just now." };
   }
@@ -248,11 +256,8 @@ async function aiCheckDraw(k, id) {
   if (!SAMPLE) return;
   const c = document.querySelector(`canvas[data-pad="${k}|${id}"]`);
   if (!c) return;
-  const [uk, wid] = k.split("#"),
-    u = unitBy(uk),
-    pw = u?.c?.p?.worksheets?.find((w) => w.id === wid),
-    [si, ii] = id.split("-").map(Number),
-    it = pw?.sections?.[si]?.[1]?.[ii];
+  const u = unitBy(k.split("#")[0]),
+    it = wsAsked(k, id);
   const blob = await new Promise((r) => c.toBlob(r, "image/png"));
   ui.aires = { ...(ui.aires || {}), [k + id]: "Checking…" };
   renderSheet();
@@ -261,7 +266,10 @@ async function aiCheckDraw(k, id) {
       `A child (age ${S.age || 8}) drew this for the task: "${it?.p || "a drawing"}" in a lesson on "${u?.title || ""}". Say kindly and honestly whether the drawing shows the idea, what is right in it, and one thing to add or fix. Return JSON {"verdict":"shows it"|"partly"|"not yet","note":"two short warm sentences"}.`,
       { images: [blob], purpose: "Check your child's drawing." },
     );
-    ui.aires[k + id] = `${r.verdict === "shows it" ? "✓" : r.verdict === "partly" ? "◐" : "…"} ${r.note || ""}`;
+    delete ui.aires[k + id];
+    const note = `${r.verdict === "shows it" ? "✓" : r.verdict === "partly" ? "◐" : "…"} ${r.note || ""}`;
+    S.checks = { ...S.checks, [k + "|" + id]: { d: today, note } };
+    save();
   } catch (e) {
     ui.aires[k + id] = e.code === "cancelled" ? "" : "Couldn't check just now.";
   }
@@ -702,7 +710,9 @@ async function fxSend() {
   box.scrollTop = 1e9;
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null,
     F = fxSt(),
-    age = S.age || 7;
+    about = { k: u ? "unit|" + u.id : "", title: q.slice(0, 70) || "Shown to IAm" };
+  if (pic && ASSETS) workAdd(pic, about).catch(() => toast("Couldn't save the photo to the gallery."));
+  const age = S.age || 7;
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.

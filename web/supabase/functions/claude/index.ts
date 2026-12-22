@@ -2,7 +2,8 @@
 // The app sends { input, images, docs, tier } (docs: PDFs, such as a family's own book); this function checks the signed-in parent, applies a daily limit,
 // calls Claude with the server's API key, and returns { text, json }.
 // Secrets (Supabase dashboard -> Edge Functions -> Secrets): ANTHROPIC_API_KEY
-// REQUIRE_PLUS (default "true"): Claude needs AI credits (bought as top-up packs); each call takes one, and one is given back if the call fails
+// REQUIRE_PLUS (default "true"): Claude needs AI credits (bought as top-up packs); each call takes one, and a call that gets no answer (it failed,
+//   Claude refused, or the answer was empty) costs the family nothing; refusals are counted in ai_ledger as kind "refused"
 // The app asks for a tier; each tier uses the cheapest model that does that job well:
 //   quick   (sorting what a parent typed, tagging photos, filing the home shelf)  Claude Haiku 5.5
 //   default (questions in a unit, checking work, writing quizzes and topics)      Claude Sonnet 5.5
@@ -145,29 +146,61 @@ Deno.serve(async (req) => {
     if (left === null || left < 0) return reply(req, 402, { code: "needs_plan", message: "AI needs credits. Top up to use it." });
     credits = left;
   }
-  const giveBack = async () => { if (!tutor && credits !== null) await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 }); };
+  const giveBack = async () => {
+    if (tutor || credits === null) return;
+    const { data: left } = await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 });
+    if (typeof left === "number") credits = left;
+  };
 
   try {
-    const stream = anthropic.beta.messages.stream({
-      model,
+    const ask = (m: string) => anthropic.beta.messages.stream({
+      model: m,
       max_tokens: tier === "complex" || docs.length ? 32000 : 16000,
       // the tutor thinks a little harder than the other quick jobs
       output_config: { effort: tutor && tier === "quick" ? "medium" : EFFORT[tier] ?? "medium" },
       // Sonnet and Opus can hand a refused or overloaded request to a fallback model; Haiku has no fallback
-      ...(model.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
+      ...(m.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
       messages,
     });
-    // everything that happens once Claude has finished: totals, credits, the family's record, the saved talk
-    const settle = async (msg: Awaited<ReturnType<typeof stream.finalMessage>>) => {
-      // text read from the keep costs a tenth, and text put into it a quarter more, than ordinary input
+    type Msg = Awaited<ReturnType<ReturnType<typeof ask>["finalMessage"]>>;
+    // what was read and written. Text read from the keep costs a tenth, and text put into it a quarter more, than ordinary input
+    const tokens = (msg: Msg) => {
       const u = msg.usage as unknown as { input_tokens?: number; output_tokens?: number; cache_read_input_tokens?: number; cache_creation_input_tokens?: number } | undefined;
-      const inTok = Math.round((u?.input_tokens ?? 0) + (u?.cache_creation_input_tokens ?? 0) * 1.25 + (u?.cache_read_input_tokens ?? 0) * 0.1), outTok = u?.output_tokens ?? 0;
+      return [Math.round((u?.input_tokens ?? 0) + (u?.cache_creation_input_tokens ?? 0) * 1.25 + (u?.cache_read_input_tokens ?? 0) * 0.1), u?.output_tokens ?? 0];
+    };
+    // the family's own record of where credits went: what it was for and what it cost, never the words
+    const record = (kind: string, msg: Msg, used: number) => {
+      const [inTok, outTok] = tokens(msg);
+      return admin.from("ai_ledger").insert({ user_id: user.id, kind, place: String(body.log?.place || body.purpose || "").slice(0, 120), credits: used, in_tokens: inTok, out_tokens: outTok, model: String(msg.model) }).then(() => {}, () => {});
+    };
+    // Claude's answer. A refusal is counted; the quick model has no fallback of its own, so its refusal is asked once more of the
+    // default model, unless some of the words have already gone out
+    const answer = async (onText?: (d: string) => void) => {
+      let sent = false;
+      const run = async (m: string) => {
+        const stream = ask(m);
+        if (onText) stream.on("text", (d: string) => { sent = true; onText(d); });
+        const msg = await stream.finalMessage();
+        if (msg.stop_reason === "refusal") await record("refused", msg, 0);
+        return msg;
+      };
+      const first = await run(model);
+      return first.stop_reason === "refusal" && model.includes("haiku") && !sent ? await run(MODELS.default) : first;
+    };
+    // everything that happens once Claude has finished: totals, credits, the family's record, the saved talk
+    const settle = async (msg: Msg) => {
+      const [inTok, outTok] = tokens(msg);
       await admin.from("ai_usage").upsert({
         user_id: user.id, day,
         calls: (use?.calls ?? 0) + (tutor ? 0 : 1),
         in_tokens: (use?.in_tokens ?? 0) + inTok,
         out_tokens: (use?.out_tokens ?? 0) + outTok,
       });
+      const refused = msg.stop_reason === "refusal",
+        text = refused ? "" : msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim(),
+        done = { refused, text, truncated: msg.stop_reason === "max_tokens", model: msg.model };
+      // no answer, no charge
+      if (!text) { await giveBack(); return { ...done, credits }; }
       // the credit taken up front covers a typical answer; a costlier one takes the rest now
       if (tutor) {
         const { data: left } = await admin.rpc("charge_tutor", { p_user: user.id, p_amt: costIn(msg.model, inTok, outTok) });
@@ -176,15 +209,11 @@ Deno.serve(async (req) => {
         const more = creditsFor(msg.model, inTok, outTok) - 1;
         if (more > 0) { const { data: left } = await admin.rpc("take_ai_credits", { p_user: user.id, p_n: more }); if (typeof left === "number") credits = left; }
       }
-      // the family's own record of where credits went: what it was for and what it cost, never the words
-      const used = tutor ? Math.round(costIn(msg.model, inTok, outTok) * 1000) / 1000 : creditsFor(msg.model, inTok, outTok);
-      await admin.from("ai_ledger").insert({ user_id: user.id, kind: tutor ? "tutor" : body.log?.kind === "iam" ? "iam" : "other", place: String(body.log?.place || body.purpose || "").slice(0, 120), credits: used, in_tokens: inTok, out_tokens: outTok, model: String(msg.model) }).then(() => {}, () => {});
-      if (msg.stop_reason === "refusal") return { refused: true as const };
-      const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();
+      await record(tutor ? "tutor" : body.log?.kind === "iam" ? "iam" : "other", msg, tutor ? Math.round(costIn(msg.model, inTok, outTok) * 1000) / 1000 : creditsFor(msg.model, inTok, outTok));
       // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer
-      if ((body.log?.kind === "iam" || tutor) && body.log?.question && text)
+      if ((body.log?.kind === "iam" || tutor) && body.log?.question)
         await admin.from("iam_chats").insert({ user_id: user.id, place: String(body.log.place ?? "").slice(0, 200), question: String(body.log.question).slice(0, 2000), answer: text.slice(0, 8000) }).then(() => {}, () => {});
-      return { refused: false as const, text, truncated: msg.stop_reason === "max_tokens", model: msg.model, credits };
+      return { ...done, credits };
     };
     // IAm's lessons ask for a stream: the words go out as they are written, so he can start talking at once
     if (body.stream && tutor) {
@@ -192,9 +221,8 @@ Deno.serve(async (req) => {
       return new Response(new ReadableStream({
         async start(ctl) {
           try {
-            stream.on("text", (d: string) => ctl.enqueue(line({ d })));
-            const r = await settle(await stream.finalMessage());
-            if (r.refused) { await giveBack(); ctl.enqueue(line({ error: { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." } })); }
+            const r = await settle(await answer((d) => ctl.enqueue(line({ d }))));
+            if (r.refused) { ctl.enqueue(line({ error: { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." } })); }
             else ctl.enqueue(line({ done: true, text: r.text, truncated: r.truncated, credits: r.credits }));
           } catch (_e) {
             await giveBack();
@@ -204,8 +232,8 @@ Deno.serve(async (req) => {
         },
       }), { headers: { ...cors(req), "content-type": "application/x-ndjson", "cache-control": "no-store" } });
     }
-    const r = await settle(await stream.finalMessage());
-    if (r.refused) return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." });
+    const r = await settle(await answer());
+    if (r.refused) return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one, so no credits were used. Try wording it differently.", credits: r.credits });
     return reply(req, 200, { text: r.text, json: extractJson(r.text), truncated: r.truncated, model: r.model, credits: r.credits });
   } catch (e) {
     await giveBack();

@@ -27,7 +27,7 @@ function showcaseView() {
    ${
      P.length
        ? `<p class="xs muted">Tap the photos to show. ${F.ids.length} chosen.</p><div class="upgrid">${P.map((w) => `<button class="uptile showtile" aria-pressed="${F.ids.includes(w.id)}" data-act="showpick" data-id="${esc(w.id)}"><img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Photo")}" loading="lazy"></button>`).join("")}</div><button class="btn" data-act="showmake" ${F.ids.length && SHOWCASE ? "" : "disabled"}>Create the link</button>`
-       : `<p class="note">No photos yet. Add some in Photos and files first.</p>`
+       : `<p class="note">No photos yet. Add some in the gallery first.</p>`
    }${SHOWCASE ? "" : `<p class="xs muted">${NOFILES}</p>`}</section>`;
 }
 Object.assign(ACT, {
@@ -50,7 +50,7 @@ Object.assign(ACT, {
     b.disabled = true;
     try {
       const { token } = await SHOWCASE.create({ title, child: S.child || "", items });
-      showSt().unshift({ token, title, n: items.length, date: today });
+      showSt().unshift({ token, title, n: items.length, ids: items.map((x) => x.id), date: today });
       ui.show = null;
       sfx("win");
       commit();

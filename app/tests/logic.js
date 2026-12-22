@@ -673,9 +673,40 @@ const say = (ok, what, more) => {
   });
   say(!r[0] && !r[1], "Clear removes the kept drawing", r);
 
+  // the five states: a finished unit needs a refresher while an answer is wrong, and is mastered at 5 right with none wrong
+  r = await p.evaluate(async () => {
+    const id = Object.keys(DATA.units).find((x) => x.startsWith("sci") && fxUnitSt("unit|" + x) === "none"),
+      k = "unit|" + id,
+      out = [statusOf(k)];
+    fxSt().done[id] = { ["open:" + DATA.units[id].parts[0][0]]: today };
+    out.push(statusOf(k));
+    DATA.units[id].parts.forEach((x) => (fxSt().done[id][x[0]] = 1));
+    fxSt().done[id]["unit:man"] = today;
+    save();
+    out.push(statusOf(k));
+    const q = { id: qid(k, "Why?"), k, q: "Why?", a: "Because" };
+    qRecord(q, false);
+    out.push(statusOf(k), rfDkQuestions(await fxLoad(id), k, today)[0].id === q.id);
+    for (let i = 0; i < RF_PER; i++) rfRecord({ id: "t" + i, k }, true);
+    out.push(statusOf(k), rfQueue(today).find((x) => x.k === k)?.g);
+    qRecord(q, true);
+    out.push(statusOf(k), rfQueue(today).find((x) => x.k === k)?.g);
+    delete fxSt().done[id];
+    S.rfq = {};
+    delete S.qa[q.id];
+    save();
+    return [...out, Object.values(STATUS).join()];
+  });
+  say(
+    r.join() ===
+      "none,learning,completed,refresh,true,refresh,learn,mastered,keep,Not started,Started,Finished,Needs refresher,Mastered",
+    "a lesson goes through the five states, and a wrong answer always comes back first",
+    r,
+  );
+
   say(!errs.length, "no errors on the way", errs);
   console.log(fails ? `${fails} failed` : "all the rules hold");
   await b.close();
   process.exit(fails ? 1 : 0);
 })();
-const rankOK = (s) => ({ none: 0, learning: 1, completed: 2, mastered: 3 })[s];
+const rankOK = (s) => ({ none: 0, learning: 1, completed: 2, refresh: 2, mastered: 3 })[s];

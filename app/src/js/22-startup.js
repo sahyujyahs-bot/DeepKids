@@ -13,6 +13,7 @@ document.addEventListener("error", unitPicFallback, true);
 ["pointerdown", "keydown", "scroll"].forEach((ev) =>
   document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),
 );
+window.addEventListener("online", padsLater);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -301,6 +302,14 @@ document.addEventListener("change", async (e) => {
     }
     return;
   }
+  if (t.dataset.upt) {
+    const w = (S.work || []).find((x) => x.id === t.dataset.upt);
+    if (w) {
+      w.title = t.value.trim();
+      save();
+    }
+    return;
+  }
   if (t.dataset.sch) {
     S.school = { ...(S.school || {}), [t.dataset.sch]: t.value };
     save();
@@ -334,11 +343,10 @@ document.addEventListener("change", async (e) => {
     toast("Saving photo…");
     try {
       for (const f of [...t.files].slice(0, 4)) {
-        const r = await ASSETS.upload(f);
-        S.work = [...(S.work || []), { id: r.id, k, date: today, title: u?.title || "" }];
+        await workAdd(f, { k, title: u?.title || "" });
       }
       sfx("ok");
-      toast("Photo saved to the journey");
+      toast("Photo saved to the gallery");
       commit();
     } catch (err) {
       toast(
@@ -448,6 +456,7 @@ document.getElementById("hello").onclick = () => {
     SAMPLE = (await window.claude?.use?.("sample")) || null;
     ASSETS = (await window.claude?.use?.("assets")) || null;
     SHOWCASE = (await window.claude?.use?.("showcase")) || null;
+    padsLater(); // drawings that never reached the account go now
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;

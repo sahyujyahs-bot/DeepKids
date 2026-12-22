@@ -1322,9 +1322,9 @@ function workCtl(u, id, text) {
   const s = st === "done" ? "done" : st === "started" ? "going" : st === "skip" ? "skip" : "none",
     line =
       st === "done"
-        ? `Completed ${fmt(w.done)}${w.started && w.started !== w.done ? ` · started ${fmt(w.started)}` : ""} ✓`
+        ? `Finished ${fmt(w.done)}${w.started && w.started !== w.done ? ` · started ${fmt(w.started)}` : ""} ✓`
         : st === "started"
-          ? `Ongoing · started ${fmt(w.started)}`
+          ? `Started ${fmt(w.started)}`
           : st === "skip"
             ? "Not doing this"
             : "Not started";
@@ -1336,8 +1336,6 @@ function quizBtns(k, n, i, q) {
       `<button class="btn xs ${r === v ? (v ? "accent" : "soft") : ""}" aria-pressed="${r === v}" data-act="qz" data-k="${k}" data-n="${n}" data-i="${i}" data-r="${v}" data-q="${esc(q.q)}" data-a="${esc(q.a)}">${l}</button>`;
   return `<div class="row" style="gap:6px;margin:4px 0 8px">${b(1, "Got it")}${b(0, "Not yet")}</div>`;
 }
-const padKey = (p) => "dk-pad-" + (ACC || "guest") + "-" + p;
-const padOf = (p) => p.split(/\|(?=[^|]*$)/); // a drawing box's worksheet and question
 function ansHtml(it, v, pad) {
   try {
     return ansHtml_(it, v, pad);
@@ -1349,7 +1347,7 @@ function ansHtml_(it, v, pad) {
   const no = `<p class="xs muted">Not answered</p>`,
     ok = (b) => (b ? ` <span class="fok">✓</span>` : ` <span class="fno">✗</span>`);
   if (it.t === "draw") {
-    const im = pad && lsGet(padKey(pad));
+    const im = pad && padSrc(pad);
     return im ? `<img class="fimg" src="${im}" alt="Drawing">` : v ? `<p class="sm">Drawn on paper ✓</p>` : no;
   }
   if (v === undefined || v === "" || (typeof v === "object" && !Object.keys(v).length)) return no;
@@ -1437,10 +1435,11 @@ function wsQuestion(k, id, it, qn) {
 function wsItem(k, id, it, qn) {
   if (it.t !== "forces") {
     let h = wsQuestion(k, id, it, qn);
+    const said = ui.aires?.[k + id] || S.checks?.[k + "|" + id]?.note;
     if (it.t === "draw" && SAMPLE)
       h = h.replace(
         /<\/div>\s*$/,
-        `<button class="link sm" data-act="aidraw" data-k="${k}" data-id="${id}">✦ Check my drawing (uses AI)</button>${ui.aires?.[k + id] ? `<p class="sm note">${esc(ui.aires[k + id])}</p>` : ""}</div>`,
+        `<button class="link sm" data-act="aidraw" data-k="${k}" data-id="${id}">✦ Check my drawing (uses AI)</button>${said ? `<p class="sm note">${esc(said)}</p>` : ""}</div>`,
       );
     return h;
   }
@@ -1480,11 +1479,19 @@ function wsView() {
   let h = wsSheet();
   const k = ui.sheet.w ? ui.sheet.k + "#" + ui.sheet.w : "";
   if (!k) return h;
-  const st = ui.aiws?.k === k ? ui.aiws : null;
+  const st = ui.aiws?.k === k ? ui.aiws : S.checks?.[k];
   const box = `<section class="card"><span class="eyebrow">Did it on paper?</span><p class="sm">Take a photo of the printed sheet and DeepKids AI will check it against our answers, question by question. ${SAMPLE ? "" : "(Needs AI credits.)"}</p>${SAMPLE ? `<label class="btn sm soft self-start">📷 Check a photo of the paper sheet (uses AI)<input type="file" accept="image/*" capture="environment" multiple id="wsPhoto" data-k="${k}" hidden></label>` : ""}
    ${st?.busy ? `<p class="sm">Checking…</p>` : ""}${st?.err ? `<p class="sm note">${esc(st.err)}</p>` : ""}
    ${st?.res ? `<div class="col" style="gap:4px">${(st.res.results || []).map((r) => `<div class="sm">${r.verdict === "right" ? "✓" : r.verdict === "partly" ? "◐" : r.verdict === "not yet" ? "✕" : "?"} <b>Q${r.n}</b> ${esc(r.note || "")}</div>`).join("")}<p class="sm"><b>${esc(st.res.summary || "")}</b></p><p class="xs muted">Checked by AI: it can misread handwriting, so look over anything surprising.</p></div>` : ""}</section>`;
   return h + box;
+}
+// the question behind an answer: k is a chapter, or "chapter#sheet" for a worksheet of a lesson pack; id is "section-question"
+function wsAsked(k, id) {
+  const [uk, w] = k.split("#"),
+    [si, ii] = id.split("-").map(Number),
+    u = unitByK(uk),
+    W = w ? u?.c?.p?.worksheets?.find((x) => x.id === w)?.sections : u?.c?.x?.wsd;
+  return W?.[si]?.[1]?.[ii];
 }
 function initPads() {
   document.querySelectorAll("canvas.pad").forEach((c) => {
@@ -1502,11 +1509,16 @@ function initPads() {
     x.strokeStyle = getComputedStyle(document.body).color;
     let d = false,
       drew = false;
+    // the drawing so far comes back first: nothing can be drawn before it, or it would be written over
     const key = padKey(c.dataset.pad),
-      old = lsGet(key);
+      old = padSrc(c.dataset.pad);
+    let wait = !!old;
     if (old) {
       const im = new Image();
-      im.onload = () => x.drawImage(im, 0, 0, r.width, r.height);
+      im.onload = () => {
+        x.drawImage(im, 0, 0, r.width, r.height);
+        wait = false;
+      };
       im.src = old;
     }
     const pt = (e) => {
@@ -1514,6 +1526,7 @@ function initPads() {
       return [e.clientX - b.left, e.clientY - b.top];
     };
     c.onpointerdown = (e) => {
+      if (wait) return toast("Your drawing hasn't loaded yet. Check your connection, or tap Clear to start again.");
       d = true;
       drew = true;
       c.setPointerCapture(e.pointerId);
@@ -1531,14 +1544,15 @@ function initPads() {
       if (!drew) return;
       try {
         const s = document.createElement("canvas");
-        s.width = Math.min(480, c.width);
+        s.width = Math.min(ASSETS ? 1080 : 480, c.width); // smaller where the phone is the only place it is kept
         s.height = Math.round((s.width * c.height) / c.width);
         const g = s.getContext("2d");
         g.fillStyle = "#fff";
         g.fillRect(0, 0, s.width, s.height);
         g.drawImage(c, 0, 0, s.width, s.height);
-        lsSet(key, s.toDataURL("image/jpeg", 0.7));
+        lsSet(key, s.toDataURL("image/jpeg", 0.8));
       } catch (e) {}
+      padsLater();
       const [k, id] = padOf(c.dataset.pad);
       if (!answerOf(k, id)) {
         setA(k, id, today);
@@ -1742,11 +1756,7 @@ Object.assign(ACT, {
     v[l] = b.dataset.x;
     setA(k, b.dataset.id, v);
     ui.sel[k + b.dataset.id] = undefined;
-    const [si, ii] = b.dataset.id.split("-").map(Number),
-      [uk, w] = k.split("#"), // a worksheet of a lesson pack is "chapter#sheet"
-      u = unitByK(uk),
-      it = (w ? pkFind(u, w)[1].sections : u.c.x.wsd)[si][1][ii];
-    sfx(it.pairs.some((p) => p[0] === l && p[1] === b.dataset.x) ? "ok" : "tick");
+    sfx(wsAsked(k, b.dataset.id).pairs.some((p) => p[0] === l && p[1] === b.dataset.x) ? "ok" : "tick");
     commit();
   },
   mreset(b, e, a, k) {
@@ -1754,10 +1764,8 @@ Object.assign(ACT, {
     sfx("flip");
     commit();
   },
-  clearpad(b, e, a, k) {
-    const [key, id] = padOf(b.dataset.pad);
-    lsDel(padKey(b.dataset.pad)); // the kept picture goes too, or it comes back
-    if (S.ans[key]) delete S.ans[key][id];
+  clearpad(b) {
+    padClear(b.dataset.pad);
     sfx("flip");
     commit();
   },

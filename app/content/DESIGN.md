@@ -30,7 +30,7 @@ Every screen is the same family: calm paper, white cards, one red action. The ru
 
 **Subject colours** (`subjClass(subject)` sets `--c`): Maths peacock, English #5B4BB7, Hindi margin red, Science #3C8A3F, DeepKids turmeric. A subject colour is used softly: a small icon square or number square (14% tint with the colour as text), a left line, a progress bar, the stars on a Progress card, the tint of the subject banner. Never white or dark text on a full block of subject colour.
 
-**Status**: not started = grey pill, in progress = turmeric, done = peacock.
+**Status**: five states, the same words everywhere (`STATUS`): Not started = grey pill, Started = turmeric, Finished = peacock, Needs refresher = soft red (a finished lesson with an answer still wrong), Mastered = 5 questions right when they came back.
 
 ### Type
 One system for the whole app, enforced by `app/build/check_type_scale.py` (part of `npm run lint`). Text is set by **role**: every rule that sets text says `font: var(--t-body)` (or another role below) and nothing else. A role is one whole font setting, defined once in `:root` from **two fonts** (Rozha One `--poster`, Mukta `--body`), **five sizes**, **three weights** (400, 600, 700) and **four line heights**. The lint fails on a `font:` that is not a role, a font-family, a line-height other than 1/0/normal, or a role with a size or family beside it. A rule that only changes the size (`font-size: var(--fs-small)`) or adds bold (`font-weight: 700`) keeps the role around it.

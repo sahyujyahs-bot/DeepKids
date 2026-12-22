@@ -86,7 +86,13 @@ const BOARDS = {
   nios: "NIOS (Open Basic Education)",
   waldorf: "Waldorf",
 };
-const STATUS = { none: "Not started", learning: "Learning", completed: "Completed", mastered: "Mastered" };
+const STATUS = {
+  none: "Not started",
+  learning: "Started",
+  completed: "Finished",
+  refresh: "Needs refresher",
+  mastered: "Mastered",
+};
 const DAYN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const DAYFULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const DEF_DAYS = {
