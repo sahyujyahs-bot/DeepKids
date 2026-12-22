@@ -275,6 +275,17 @@
    0.8133
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.order-chaos.zero-sum.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333,
+  "crop": [
+   0.0575,
+   0.0217,
+   0.885,
+   0.885
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.order-chaos.zero-sum.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

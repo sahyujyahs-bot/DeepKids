@@ -303,6 +303,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a4.1": {
+  "src": "media/img/sci.the-very-small.molecules.L4/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.22,
+   0.0133,
+   0.7612,
+   0.8633
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.molecules.L4/setup.e1.0.webp",
   "drawn": true,
@@ -378,6 +389,22 @@
    0.02,
    0.855,
    0.9583
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.the-very-small.molecules.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.the-very-small.molecules.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.1312,
+   0.015,
+   0.8688,
+   0.945
   ]
  },
  "spot.4": {

@@ -210,6 +210,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 0.981,
+  "crop": [
+   0.0862,
+   0.0183,
+   0.7188,
+   0.9767
+  ]
+ },
  "setup.a1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L4/setup.a1.2.webp",
   "drawn": true,
@@ -219,6 +230,17 @@
    0.0217,
    0.9512,
    0.9067
+  ]
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.432,
+  "crop": [
+   0.0188,
+   0.015,
+   0.9812,
+   0.9133
   ]
  },
  "setup.e1.0": {

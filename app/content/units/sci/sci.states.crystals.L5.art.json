@@ -347,6 +347,17 @@
    0.73
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.states.crystals.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.1062,
+   0.0133,
+   0.7875,
+   0.915
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.states.crystals.L5/spot.1.webp",
   "drawn": true,

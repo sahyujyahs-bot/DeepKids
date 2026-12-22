@@ -475,6 +475,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.3": {
+  "src": "media/img/sci.light.how-we-see.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.6": {
   "src": "media/img/sci.light.how-we-see.L3/spot.6.webp",
   "drawn": true,

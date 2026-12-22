@@ -383,6 +383,22 @@
    0.6217
   ]
  },
+ "setup.a6.1": {
+  "src": "media/img/sci.plants.water-transport.L3/setup.a6.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a6.2": {
+  "src": "media/img/sci.plants.water-transport.L3/setup.a6.2.webp",
+  "drawn": true,
+  "ar": 1.054,
+  "crop": [
+   0.1175,
+   0.0133,
+   0.7762,
+   0.9817
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.plants.water-transport.L3/setup.c1.0.webp",
   "drawn": true,

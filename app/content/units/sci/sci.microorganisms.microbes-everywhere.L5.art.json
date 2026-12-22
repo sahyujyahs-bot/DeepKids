@@ -241,6 +241,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.838,
+  "crop": [
+   0.0188,
+   0.0133,
+   0.9625,
+   0.6983
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -309,6 +320,11 @@
    0.8425,
    0.845
   ]
+ },
+ "setup.g2.0": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L5/setup.g2.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L5/story.0.webp",

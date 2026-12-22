@@ -435,6 +435,38 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.0": {
+  "src": "media/img/sci.water.saving-water.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8875,
+   0.7917
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.water.saving-water.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.205,
+   0.0133,
+   0.72,
+   0.9867
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.water.saving-water.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.water.saving-water.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.6": {
   "src": "media/img/sci.water.saving-water.L3/spot.6.webp",
   "drawn": true,

@@ -228,6 +228,27 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.light.light-in-space.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.381,
+  "crop": [
+   0.02,
+   0.0133,
+   0.96,
+   0.9267
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.light.light-in-space.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.light.light-in-space.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.light-in-space.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -276,6 +297,11 @@
    0.81,
    0.91
   ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.light.light-in-space.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.light.light-in-space.L4/story.0.webp",

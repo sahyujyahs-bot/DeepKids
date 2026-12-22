@@ -247,6 +247,17 @@
    0.9617
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.315,
+  "crop": [
+   0.0825,
+   0.1133,
+   0.8725,
+   0.885
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.e1.0.webp",
   "drawn": true,
@@ -316,6 +327,17 @@
    0.035,
    0.6575,
    0.935
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.0575,
+   0.0283,
+   0.885,
+   0.9333
   ]
  },
  "story.0": {

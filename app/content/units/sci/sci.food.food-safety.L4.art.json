@@ -561,6 +561,17 @@
    0.8218
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.food.food-safety.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 0.84,
+  "crop": [
+   0.1938,
+   0.0217,
+   0.6125,
+   0.9717
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.food.food-safety.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

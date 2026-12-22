@@ -447,6 +447,11 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.2": {
+  "src": "media/img/sci.habitats.adaptations.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.4": {
   "src": "media/img/sci.habitats.adaptations.L3/spot.4.webp",
   "credit": "Jiro Iguchi, CC BY, via iNaturalist",

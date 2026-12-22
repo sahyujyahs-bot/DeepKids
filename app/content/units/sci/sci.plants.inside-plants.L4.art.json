@@ -300,6 +300,27 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.plants.inside-plants.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.plants.inside-plants.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.plants.inside-plants.L4/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.263,
+  "crop": [
+   0.12,
+   0.015,
+   0.8338,
+   0.88
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.plants.inside-plants.L4/setup.e1.0.webp",
   "drawn": true,
@@ -336,6 +357,22 @@
    0.0933,
    0.885,
    0.83
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.plants.inside-plants.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.plants.inside-plants.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.0475,
+   0.015,
+   0.9212,
+   0.95
   ]
  },
  "spot.3": {

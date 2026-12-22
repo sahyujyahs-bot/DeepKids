@@ -499,6 +499,17 @@
    0.9038
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.what-is-life.inside-a-cell.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.102,
+  "crop": [
+   0.095,
+   0.015,
+   0.81,
+   0.98
+  ]
+ },
  "spot.4": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/spot.4.webp",
   "drawn": true,
@@ -509,6 +520,11 @@
    1.0,
    0.8467
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.what-is-life.inside-a-cell.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/story.0.webp",

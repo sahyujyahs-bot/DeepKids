@@ -296,6 +296,33 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.1": {
+  "src": "media/img/sci.energy.heat-moves.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.0612,
+   0.015,
+   0.8312,
+   0.9417
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.energy.heat-moves.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.1737,
+   0.02,
+   0.8225,
+   0.9267
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.energy.heat-moves.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.energy.heat-moves.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

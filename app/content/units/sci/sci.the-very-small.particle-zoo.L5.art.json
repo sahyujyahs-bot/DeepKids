@@ -228,6 +228,17 @@
    0.9467
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.07,
+   0.0133,
+   0.86,
+   0.8667
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.the-very-small.particle-zoo.L5/setup.a2.2.webp",
   "drawn": true,
@@ -237,6 +248,17 @@
    0.0133,
    0.81,
    0.9867
+  ]
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.055,
+   0.015,
+   0.89,
+   0.9117
   ]
  },
  "setup.e1.0": {
@@ -270,6 +292,17 @@
   "src": "media/img/sci.the-very-small.particle-zoo.L5/setup.e1.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.the-very-small.particle-zoo.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 0.884,
+  "crop": [
+   0.0988,
+   0.0217,
+   0.645,
+   0.9733
+  ]
  },
  "spot.3": {
   "src": "media/img/sci.the-very-small.particle-zoo.L5/spot.3.webp",

@@ -192,6 +192,11 @@
    0.8798
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.2": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/setup.a3.2.webp",
   "drawn": true,
@@ -222,6 +227,17 @@
    0.0767,
    0.6975,
    0.9233
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.0812,
+   0.09,
+   0.8375,
+   0.8733
   ]
  },
  "story.0": {

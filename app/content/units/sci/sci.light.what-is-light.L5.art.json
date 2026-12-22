@@ -292,6 +292,17 @@
    0.7954
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.light.what-is-light.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.086,
+  "crop": [
+   0.245,
+   0.0133,
+   0.755,
+   0.9267
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.light.what-is-light.L5/spot.2.webp",
   "drawn": true,

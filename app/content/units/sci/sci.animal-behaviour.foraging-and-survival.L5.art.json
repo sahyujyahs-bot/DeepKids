@@ -231,6 +231,17 @@
    0.6067
   ]
  },
+ "setup.c1.1": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/setup.c1.1.webp",
+  "drawn": true,
+  "ar": 1.462,
+  "crop": [
+   0.045,
+   0.02,
+   0.91,
+   0.83
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/setup.e1.0.webp",
   "drawn": true,

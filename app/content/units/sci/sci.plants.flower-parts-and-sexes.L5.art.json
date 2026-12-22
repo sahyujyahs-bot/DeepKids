@@ -343,6 +343,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.26,
+  "crop": [
+   0.0512,
+   0.015,
+   0.8975,
+   0.95
+  ]
+ },
  "spot.6": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/spot.6.webp",
   "credit": "Jagdish Supekar, CC BY, via iNaturalist",

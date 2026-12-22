@@ -224,6 +224,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.energy.transfers.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.energy.transfers.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.1325,
+   0.0133,
+   0.735,
+   0.915
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.energy.transfers.L5/setup.ch1.2.webp",
   "drawn": true,
@@ -283,6 +299,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.g1.0": {
+  "src": "media/img/sci.energy.transfers.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 0.825,
+  "crop": [
+   0.2062,
+   0.02,
+   0.5888,
+   0.9517
+  ]
+ },
  "setup.g1.1": {
   "src": "media/img/sci.energy.transfers.L5/setup.g1.1.webp",
   "drawn": true,
@@ -292,6 +319,17 @@
    0.0133,
    0.66,
    0.875
+  ]
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.energy.transfers.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.269,
+  "crop": [
+   0.0575,
+   0.0433,
+   0.885,
+   0.93
   ]
  },
  "setup.p1.1": {

@@ -285,6 +285,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.materials.magnetic-materials.L4/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.396,
+  "crop": [
+   0.02,
+   0.0317,
+   0.965,
+   0.9217
+  ]
+ },
  "setup.a5.0": {
   "src": "media/img/sci.materials.magnetic-materials.L4/setup.a5.0.webp",
   "drawn": true,

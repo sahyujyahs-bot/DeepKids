@@ -594,6 +594,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.4": {
+  "src": "media/img/sci.forces.flight.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 0.927,
+  "crop": [
+   0.1688,
+   0.0183,
+   0.6625,
+   0.9533
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.forces.flight.L3/spot.7.webp",
   "drawn": true,

@@ -318,6 +318,17 @@
    0.9284
   ]
  },
+ "setup.a8.1": {
+  "src": "media/img/sci.planet-earth.rocks.L4/setup.a8.1.webp",
+  "drawn": true,
+  "ar": 1.467,
+  "crop": [
+   0.0562,
+   0.0217,
+   0.8875,
+   0.8067
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.rocks.L4/setup.e1.0.webp",
   "drawn": true,

@@ -280,6 +280,22 @@
    0.9483
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.health.medicines-and-poisons.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.health.medicines-and-poisons.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.326,
+  "crop": [
+   0.1238,
+   0.02,
+   0.7475,
+   0.7517
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.e1.0.webp",
   "drawn": true,
@@ -299,6 +315,28 @@
   "src": "media/img/sci.health.medicines-and-poisons.L4/setup.e1.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.health.medicines-and-poisons.L4/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.078,
+  "crop": [
+   0.12,
+   0.0217,
+   0.76,
+   0.94
+  ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.health.medicines-and-poisons.L4/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.31,
+  "crop": [
+   0.0562,
+   0.0217,
+   0.8875,
+   0.9033
+  ]
  },
  "spot.1": {
   "src": "media/img/sci.health.medicines-and-poisons.L4/spot.1.webp",

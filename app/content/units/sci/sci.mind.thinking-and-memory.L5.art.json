@@ -246,6 +246,28 @@
    0.8167
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.mind.thinking-and-memory.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.422,
+  "crop": [
+   0.0288,
+   0.015,
+   0.9388,
+   0.88
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.mind.thinking-and-memory.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0812,
+   0.0217,
+   0.8375,
+   0.895
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.mind.thinking-and-memory.L5/setup.ch1.2.webp",
   "drawn": true,

@@ -553,6 +553,16 @@
    0.79
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.light.reflection.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.reflection.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.7": {
   "src": "media/img/sci.light.reflection.L4/spot.7.webp",
   "credit": "Bigul Malayi, CC0, via WordPress Photos",

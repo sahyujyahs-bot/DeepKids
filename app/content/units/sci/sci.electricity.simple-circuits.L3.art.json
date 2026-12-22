@@ -496,10 +496,48 @@
    0.88
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.electricity.simple-circuits.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.236,
+  "crop": [
+   0.0,
+   0.0117,
+   0.8438,
+   0.91
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.electricity.simple-circuits.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.527,
+  "crop": [
+   0.0,
+   0.1267,
+   1.0,
+   0.8733
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.electricity.simple-circuits.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.4": {
   "src": "media/img/sci.electricity.simple-circuits.L3/spot.4.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.electricity.simple-circuits.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.757,
+  "crop": [
+   0.0575,
+   0.325,
+   0.885,
+   0.6717
+  ]
  },
  "spot.6": {
   "src": "media/img/sci.electricity.simple-circuits.L3/spot.6.webp",

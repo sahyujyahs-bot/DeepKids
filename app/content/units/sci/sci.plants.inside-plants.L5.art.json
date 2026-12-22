@@ -266,6 +266,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.plants.inside-plants.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.558,
+  "crop": [
+   0.0812,
+   0.1417,
+   0.8375,
+   0.7167
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.plants.inside-plants.L5/setup.e1.0.webp",
   "drawn": true,
@@ -314,6 +325,17 @@
    0.92
   ]
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.plants.inside-plants.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.291,
+  "crop": [
+   0.0562,
+   0.015,
+   0.8875,
+   0.9167
+  ]
+ },
  "setup.g2.0": {
   "src": "media/img/sci.plants.inside-plants.L5/setup.g2.0.webp",
   "drawn": true,
@@ -336,6 +358,17 @@
    0.9267
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.plants.inside-plants.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.105,
+   0.0133,
+   0.795,
+   0.9583
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.plants.inside-plants.L5/spot.3.webp",
   "drawn": true,
@@ -346,6 +379,11 @@
    0.7025,
    0.9133
   ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.plants.inside-plants.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.plants.inside-plants.L5/spot.5.webp",

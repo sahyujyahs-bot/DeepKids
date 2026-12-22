@@ -300,6 +300,28 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.3": {
+  "src": "media/img/sci.ecology.biodiversity.L4/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.349,
+  "crop": [
+   0.0375,
+   0.0217,
+   0.9375,
+   0.9267
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.ecology.biodiversity.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.318,
+  "crop": [
+   0.0312,
+   0.0133,
+   0.9375,
+   0.9483
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.ecology.biodiversity.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

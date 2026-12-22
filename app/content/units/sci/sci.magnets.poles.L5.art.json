@@ -260,6 +260,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.magnets.poles.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.546,
+  "crop": [
+   0.06,
+   0.015,
+   0.9162,
+   0.79
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.magnets.poles.L5/setup.e1.0.webp",
   "drawn": true,
@@ -351,6 +362,28 @@
    0.0217,
    0.5325,
    0.935
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.magnets.poles.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 0.699,
+  "crop": [
+   0.2425,
+   0.0183,
+   0.515,
+   0.9817
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.magnets.poles.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.041,
+  "crop": [
+   0.1175,
+   0.015,
+   0.765,
+   0.98
   ]
  },
  "spot.4": {

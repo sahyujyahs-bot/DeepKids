@@ -283,6 +283,17 @@
   "credit": "avocat, CC BY, via iNaturalist",
   "ar": 1.218
  },
+ "spot.2": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 0.901,
+  "crop": [
+   0.1688,
+   0.0067,
+   0.6712,
+   0.9933
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/spot.5.webp",
   "drawn": true,

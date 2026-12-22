@@ -280,6 +280,27 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.1": {
+  "src": "media/img/sci.chemistry.bonds.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.034,
+  "crop": [
+   0.1912,
+   0.015,
+   0.7638,
+   0.985
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.chemistry.bonds.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.chemistry.bonds.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.5": {
   "src": "media/img/sci.chemistry.bonds.L5/spot.5.webp",
   "credit": "Barbara Terhal, CC0, via iNaturalist",
@@ -295,6 +316,11 @@
    0.8075,
    0.9733
   ]
+ },
+ "spot.7": {
+  "src": "media/img/sci.chemistry.bonds.L5/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.chemistry.bonds.L5/story.0.webp",

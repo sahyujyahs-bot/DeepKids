@@ -528,8 +528,29 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.food.where-food-comes-from.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 0.976,
+  "crop": [
+   0.1675,
+   0.0917,
+   0.665,
+   0.9083
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.food.where-food-comes-from.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.5": {
   "src": "media/img/sci.food.where-food-comes-from.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.food.where-food-comes-from.L3/spot.6.webp",
   "drawn": true,
   "ar": 1.333
  },

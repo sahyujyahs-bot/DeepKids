@@ -165,6 +165,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.city-nature.L3/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -189,6 +194,17 @@
   "src": "media/img/sci.habitats.city-nature.L3/setup.e2.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.habitats.city-nature.L3/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.155,
+  "crop": [
+   0.1075,
+   0.0217,
+   0.7925,
+   0.915
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.habitats.city-nature.L3/spot.5.webp",

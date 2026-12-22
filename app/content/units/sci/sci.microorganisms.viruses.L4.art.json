@@ -364,6 +364,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.microorganisms.viruses.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.212,
+  "crop": [
+   0.1075,
+   0.015,
+   0.8012,
+   0.8817
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.microorganisms.viruses.L4/spot.0.webp",
   "drawn": true,

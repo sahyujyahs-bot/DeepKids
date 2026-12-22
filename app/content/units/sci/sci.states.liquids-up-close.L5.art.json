@@ -288,6 +288,22 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.356,
+  "crop": [
+   0.07,
+   0.0183,
+   0.885,
+   0.87
+  ]
+ },
  "setup.a3.2": {
   "src": "media/img/sci.states.liquids-up-close.L5/setup.a3.2.webp",
   "drawn": true,
@@ -299,8 +315,24 @@
    0.8983
   ]
  },
+ "setup.ch1.0": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.365,
+  "crop": [
+   0.0325,
+   0.0117,
+   0.935,
+   0.9133
+  ]
+ },
  "setup.ch1.1": {
   "src": "media/img/sci.states.liquids-up-close.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.ch1.2.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -406,6 +438,28 @@
    0.1083,
    0.6488,
    0.88
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.states.liquids-up-close.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.163,
+  "crop": [
+   0.0775,
+   0.02,
+   0.855,
+   0.98
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.states.liquids-up-close.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.547,
+  "crop": [
+   0.0562,
+   0.0283,
+   0.8875,
+   0.765
   ]
  },
  "story.0": {

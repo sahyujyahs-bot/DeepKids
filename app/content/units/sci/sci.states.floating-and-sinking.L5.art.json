@@ -331,6 +331,17 @@
    0.5517
   ]
  },
+ "setup.g1.1": {
+  "src": "media/img/sci.states.floating-and-sinking.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.065,
+  "crop": [
+   0.1638,
+   0.1017,
+   0.7012,
+   0.8783
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.states.floating-and-sinking.L5/spot.0.webp",
   "drawn": true,
@@ -351,6 +362,17 @@
    0.0167,
    0.6988,
    0.9833
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.states.floating-and-sinking.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 0.985,
+  "crop": [
+   0.2488,
+   0.0267,
+   0.6775,
+   0.9167
   ]
  },
  "spot.5": {

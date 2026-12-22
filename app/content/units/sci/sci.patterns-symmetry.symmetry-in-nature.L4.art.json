@@ -519,6 +519,39 @@
    0.815
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.521,
+  "crop": [
+   0.0,
+   0.0183,
+   1.0,
+   0.8767
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.111,
+  "crop": [
+   0.0925,
+   0.0117,
+   0.815,
+   0.9783
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.29,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.915
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/spot.5.webp",
   "drawn": true,

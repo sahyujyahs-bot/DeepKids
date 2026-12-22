@@ -288,6 +288,22 @@
    0.875
   ]
  },
+ "setup.a5.1": {
+  "src": "media/img/sci.water.saving-water.L5/setup.a5.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a5.2": {
+  "src": "media/img/sci.water.saving-water.L5/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.1062,
+   0.0133,
+   0.8112,
+   0.825
+  ]
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.water.saving-water.L5/setup.ch1.0.webp",
   "drawn": true,
@@ -425,6 +441,32 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.water.saving-water.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.water.saving-water.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.41,
+  "crop": [
+   0.065,
+   0.0217,
+   0.89,
+   0.8417
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.water.saving-water.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.water.saving-water.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.water.saving-water.L5/spot.4.webp",
   "drawn": true,
   "ar": 1.333
  },

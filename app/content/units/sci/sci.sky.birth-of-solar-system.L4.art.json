@@ -244,6 +244,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.003,
+  "crop": [
+   0.1275,
+   0.015,
+   0.7225,
+   0.96
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -290,6 +301,28 @@
   "src": "media/img/sci.sky.birth-of-solar-system.L4/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.2": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 0.952,
+  "crop": [
+   0.1488,
+   0.0183,
+   0.7012,
+   0.9817
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.152,
+  "crop": [
+   0.2075,
+   0.0283,
+   0.7875,
+   0.9117
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.sky.birth-of-solar-system.L4/spot.5.webp",

@@ -325,8 +325,18 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.0": {
+  "src": "media/img/sci.sky.stargazing.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.sky.stargazing.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.sky.stargazing.L3/spot.2.webp",
   "drawn": true,
   "ar": 1.333
  },

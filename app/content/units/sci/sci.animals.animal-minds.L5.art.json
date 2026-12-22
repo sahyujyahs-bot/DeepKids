@@ -201,6 +201,17 @@
    0.805
   ]
  },
+ "setup.g1.3": {
+  "src": "media/img/sci.animals.animal-minds.L5/setup.g1.3.webp",
+  "drawn": true,
+  "ar": 0.837,
+  "crop": [
+   0.22,
+   0.015,
+   0.56,
+   0.8917
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.animals.animal-minds.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

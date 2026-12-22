@@ -228,6 +228,28 @@
    0.9028
   ]
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.25,
+  "crop": [
+   0.1062,
+   0.0183,
+   0.7875,
+   0.84
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.311,
+  "crop": [
+   0.0575,
+   0.0283,
+   0.885,
+   0.9
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

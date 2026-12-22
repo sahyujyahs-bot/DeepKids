@@ -235,6 +235,22 @@
    0.9433
   ]
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0438,
+   0.0183,
+   0.9125,
+   0.9767
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.habitats.L4/setup.e1.0.webp",
   "drawn": true,

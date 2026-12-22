@@ -262,6 +262,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.community.caring-for-others.L2/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.0825,
+   0.02,
+   0.835,
+   0.9083
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.community.caring-for-others.L2/setup.e1.0.webp",
   "drawn": true,
@@ -308,6 +319,17 @@
   "src": "media/img/sci.community.caring-for-others.L2/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.2": {
+  "src": "media/img/sci.community.caring-for-others.L2/spot.2.webp",
+  "drawn": true,
+  "ar": 1.075,
+  "crop": [
+   0.125,
+   0.0133,
+   0.7875,
+   0.9767
+  ]
  },
  "story.0": {
   "src": "media/img/sci.community.caring-for-others.L2/story.0.webp",

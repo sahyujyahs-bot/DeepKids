@@ -251,6 +251,17 @@
    0.81
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.mind.brains-and-computers.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 0.976,
+  "crop": [
+   0.0612,
+   0.06,
+   0.6688,
+   0.9133
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.mind.brains-and-computers.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

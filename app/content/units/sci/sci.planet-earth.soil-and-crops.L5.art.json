@@ -261,6 +261,17 @@
    0.8783
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.009,
+  "crop": [
+   0.135,
+   0.015,
+   0.7288,
+   0.9633
+  ]
+ },
  "setup.a4.0": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.a4.0.webp",
   "drawn": true,
@@ -271,6 +282,11 @@
    0.735,
    0.9133
   ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.e1.0.webp",
@@ -354,6 +370,16 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/spot.4.webp",
   "drawn": true,
   "ar": 1.333
  },

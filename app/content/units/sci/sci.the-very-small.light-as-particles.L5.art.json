@@ -300,6 +300,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.the-very-small.light-as-particles.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.the-very-small.light-as-particles.L5/setup.ch1.2.webp",
   "drawn": true,
@@ -343,6 +348,39 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.the-very-small.light-as-particles.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.179,
+  "crop": [
+   0.0825,
+   0.0133,
+   0.8725,
+   0.9867
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.the-very-small.light-as-particles.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.029,
+  "crop": [
+   0.1875,
+   0.0133,
+   0.7588,
+   0.9833
+  ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.the-very-small.light-as-particles.L5/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.302,
+  "crop": [
+   0.05,
+   0.0217,
+   0.905,
+   0.9267
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.the-very-small.light-as-particles.L5/spot.1.webp",
   "drawn": true,
@@ -350,6 +388,11 @@
  },
  "spot.3": {
   "src": "media/img/sci.the-very-small.light-as-particles.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.the-very-small.light-as-particles.L5/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

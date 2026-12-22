@@ -618,6 +618,17 @@
    0.7846
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.what-is-life.cells.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.364,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.9362,
+   0.915
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.what-is-life.cells.L3/spot.1.webp",
   "drawn": true,

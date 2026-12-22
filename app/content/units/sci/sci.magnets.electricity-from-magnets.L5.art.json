@@ -311,10 +311,48 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.12,
+   0.015,
+   0.76,
+   0.9133
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.magnets.electricity-from-magnets.L5/spot.0.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.1": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.39,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.9,
+   0.8633
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.818,
+  "crop": [
+   0.0,
+   0.2667,
+   1.0,
+   0.7333
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.magnets.electricity-from-magnets.L5/spot.4.webp",

@@ -592,6 +592,22 @@
    0.74
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.light.refraction.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.light.refraction.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.196,
+  "crop": [
+   0.0738,
+   0.015,
+   0.8525,
+   0.95
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.light.refraction.L3/spot.7.webp",
   "drawn": true,

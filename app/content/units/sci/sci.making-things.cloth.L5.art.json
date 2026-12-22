@@ -594,6 +594,28 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.0": {
+  "src": "media/img/sci.making-things.cloth.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.0562,
+   0.0183,
+   0.8875,
+   0.9817
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.making-things.cloth.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 0.842,
+  "crop": [
+   0.3312,
+   0.0133,
+   0.5988,
+   0.9483
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.making-things.cloth.L5/spot.7.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief",

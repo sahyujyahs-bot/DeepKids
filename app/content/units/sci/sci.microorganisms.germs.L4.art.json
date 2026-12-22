@@ -544,6 +544,17 @@
    0.7938
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.microorganisms.germs.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.1312,
+   0.015,
+   0.795,
+   0.88
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.microorganisms.germs.L4/spot.5.webp",
   "drawn": true,

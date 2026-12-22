@@ -458,6 +458,28 @@
   "credit": "Ankur Panchbudhe, CC BY 2.0, via Flickr",
   "ar": 1.501
  },
+ "spot.1": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.073,
+  "crop": [
+   0.2175,
+   0.0283,
+   0.7575,
+   0.9417
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.chemistry.kinds-of-reactions.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.1312,
+   0.0133,
+   0.7362,
+   0.9483
+  ]
+ },
  "spot.4": {
   "src": "media/img/sci.chemistry.kinds-of-reactions.L4/spot.4.webp",
   "credit": "Dhinal Chheda, CC BY 2.0, via Flickr",

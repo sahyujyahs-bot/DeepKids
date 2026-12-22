@@ -253,6 +253,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.forces.air-water-resistance.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.0438,
+   0.005,
+   0.9125,
+   0.975
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.forces.air-water-resistance.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.684,
+  "crop": [
+   0.0,
+   0.175,
+   1.0,
+   0.7917
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.forces.air-water-resistance.L4/setup.e1.0.webp",
   "drawn": true,
@@ -305,6 +327,17 @@
   "src": "media/img/sci.forces.air-water-resistance.L4/setup.e2.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.forces.air-water-resistance.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.2062,
+   0.1267,
+   0.7688,
+   0.8667
+  ]
  },
  "setup.p1.3": {
   "src": "media/img/sci.forces.air-water-resistance.L4/setup.p1.3.webp",

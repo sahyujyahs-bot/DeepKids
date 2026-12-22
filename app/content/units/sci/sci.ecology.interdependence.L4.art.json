@@ -393,6 +393,16 @@
    0.825
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.ecology.interdependence.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.ecology.interdependence.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.ecology.interdependence.L4/story.0.webp",
   "drawn": true,

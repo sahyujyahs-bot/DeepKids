@@ -253,6 +253,22 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.states.plasma.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.states.plasma.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.17,
+   0.0183,
+   0.6975,
+   0.91
+  ]
+ },
  "setup.a2.2": {
   "src": "media/img/sci.states.plasma.L4/setup.a2.2.webp",
   "drawn": true,
@@ -331,6 +347,11 @@
  },
  "spot.0": {
   "src": "media/img/sci.states.plasma.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.states.plasma.L4/spot.3.webp",
   "drawn": true,
   "ar": 1.333
  },

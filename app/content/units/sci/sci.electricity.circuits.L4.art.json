@@ -333,6 +333,39 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a5.1": {
+  "src": "media/img/sci.electricity.circuits.L4/setup.a5.1.webp",
+  "drawn": true,
+  "ar": 1.629,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.9162,
+   0.75
+  ]
+ },
+ "setup.a5.2": {
+  "src": "media/img/sci.electricity.circuits.L4/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 0.964,
+  "crop": [
+   0.17,
+   0.0433,
+   0.66,
+   0.9133
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.electricity.circuits.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.33,
+  "crop": [
+   0.0312,
+   0.0183,
+   0.9375,
+   0.94
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.circuits.L4/setup.e1.0.webp",
   "drawn": true,
@@ -372,6 +405,28 @@
   "src": "media/img/sci.electricity.circuits.L4/setup.e2.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.electricity.circuits.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0,
+   0.015,
+   1.0,
+   0.8417
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.electricity.circuits.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.219,
+  "crop": [
+   0.0962,
+   0.0133,
+   0.8062,
+   0.8817
+  ]
  },
  "spot.5": {
   "src": "media/img/sci.electricity.circuits.L4/spot.5.webp",

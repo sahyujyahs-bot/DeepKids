@@ -444,6 +444,22 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.3": {
+  "src": "media/img/sci.microorganisms.germs.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.microorganisms.germs.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.121,
+  "crop": [
+   0.1075,
+   0.0167,
+   0.785,
+   0.9333
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.microorganisms.germs.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

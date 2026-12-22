@@ -396,6 +396,17 @@
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
   "ar": 1.333
  },
+ "spot.1": {
+  "src": "media/img/sci.changes.reversible-and-irreversible.L2/spot.1.webp",
+  "drawn": true,
+  "ar": 1.351,
+  "crop": [
+   0.0825,
+   0.0217,
+   0.885,
+   0.8733
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.changes.reversible-and-irreversible.L2/spot.3.webp",
   "drawn": true,

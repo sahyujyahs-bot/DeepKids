@@ -338,6 +338,17 @@
    0.5938
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.056,
+  "crop": [
+   0.1688,
+   0.1417,
+   0.6625,
+   0.8367
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

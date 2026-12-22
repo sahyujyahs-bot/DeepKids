@@ -350,6 +350,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p2.0": {
+  "src": "media/img/sci.body.how-we-breathe.L3/setup.p2.0.webp",
+  "drawn": true,
+  "ar": 1.214,
+  "crop": [
+   0.05,
+   0.015,
+   0.8925,
+   0.98
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.body.how-we-breathe.L3/spot.0.webp",
   "credit": "Ramnarayan K, CC BY, via iNaturalist",

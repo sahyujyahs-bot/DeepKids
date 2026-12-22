@@ -444,6 +444,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.4": {
+  "src": "media/img/sci.microorganisms.parasites.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.microorganisms.parasites.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

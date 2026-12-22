@@ -544,6 +544,11 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.0": {
+  "src": "media/img/sci.plants.plant-variety.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.plants.plant-variety.L4/story.0.webp",
   "drawn": true,

@@ -571,6 +571,17 @@
    0.94
   ]
  },
+ "spot.6": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 1.182,
+  "crop": [
+   0.0938,
+   0.02,
+   0.8125,
+   0.9167
+  ]
+ },
  "spot.7": {
   "src": "media/img/sci.magnets.magnets-and-materials.L4/spot.7.webp",
   "drawn": true,
