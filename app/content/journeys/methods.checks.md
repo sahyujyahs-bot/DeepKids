@@ -47,3 +47,7 @@ File: `methods.json`. Twelve sessions (watch, question, fair, measure, record, c
 - Nightingale's election to the Royal Statistical Society (year and wording).
 - The Jeevani agreement figures and the exact decade of the Kani contact.
 - Safety of home foods in the blind test depends on the family: allergy line included.
+
+## Wish animations (December 2026)
+- cause, block 3: `follow`. A sun and two bars that both rise with the heat, using the ten made-up days of the practice table (days between two table days are joined by a straight line, and the words say so). The two bars have their own scales, and the words say that too. The old "tap one sun for each hot day" task is now done in the maths box below.
+- wrong, block 6: `drift`. Rough outlines of seven pieces of land slide from one joined land (about 200 million years ago, which Wegener called Pangaea) to today, each at one steady speed. This is a simple picture of something more complicated: the real outlines, the dates and the speeds differ, and the words say so. The only figure is arithmetic: 5 cm a year is 2,500 km in 50 million years.

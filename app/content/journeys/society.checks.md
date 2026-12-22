@@ -56,3 +56,8 @@ Written December 2026. For: "Society & Rules", "Politics". Strictly non-partisan
 ## For the app
 - Session 9 asks the child to send a real letter to the ward member with a grown-up; session 7 gives the number 1098. Both are worth a second look by the founder.
 - Overlap with the Debates journey is kept light and cross-referenced: its "votes" sitting counts nine ballots three ways (here: eleven ballots, four ways, plus the Condorcet loop and lots); its "change" sitting covers Savitribai Phule, Ramabai, Douglass, and Gandhi and Ambedkar on caste (here: Vaikom, Mahad, Chipko, Montgomery, Narmada, and a different open question).
+
+## Wish animations (December 2026)
+- votes, block 3: `vote`. The eleven ballots; four counts, the last (face to face) in three small two-way contests and then a verdict. The winners come out of the code as Hill, Museum, Lake and Lake, as the wish said.
+- law, block 3: `house`. 543 seats in ten arcs, yes seats filling from the left. Two sliders: yes votes, and members present and voting (55, the quorum, to 543). Lines for the ordinary bill (more than half of those voting) and for a change to the Constitution (two-thirds of those voting, and never fewer than 272, as the maths box says). Simplified: the Speaker's casting vote, absent members who vote by other means and the other House are not drawn.
+- news, block 3: `spread`. Three rows of a forwarding tree; a slider for how many each person forwards to (1 to 5); tap a person in the second or third row to make them pause and check, and their branch goes grey. The counter gives the people spared by round 8 and the people who would see it (first sender counted), worked out with the sum of 5 to the power of each round. Only three rows are drawn; later rounds are in the words.

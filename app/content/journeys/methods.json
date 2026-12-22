@@ -1282,14 +1282,79 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🌞",
-      "total": 10,
-      "pick": "hot days in the practice table"
+      "k": "follow",
+      "label": "How hot the day is",
+      "t": [
+       28,
+       39,
+       30
+      ],
+      "h": 84,
+      "days": [
+       [
+        28,
+        40,
+        12,
+        1
+       ],
+       [
+        29,
+        45,
+        15,
+        5
+       ],
+       [
+        30,
+        50,
+        20,
+        9
+       ],
+       [
+        31,
+        60,
+        25,
+        2
+       ],
+       [
+        33,
+        90,
+        40,
+        7
+       ],
+       [
+        35,
+        120,
+        55,
+        8
+       ],
+       [
+        36,
+        150,
+        70,
+        3
+       ],
+       [
+        37,
+        170,
+        80,
+        6
+       ],
+       [
+        38,
+        190,
+        85,
+        4
+       ],
+       [
+        39,
+        210,
+        95,
+        10
+       ]
+      ]
      },
-     "wish": "A small scatter picture: two sets of bars (ice-creams sold and swimmers) that both rise when the child slides a hidden 'heat' slider, so they see both follow the third thing.",
-     "do": "Look at the practice table in the maths box below. Tap one sun for each day that was hotter than 35 degrees.",
-     "see": "You will find that the days with the most ice-cream and the most swimmers are the hot ones. Counting is the first step. The next step is asking what sits behind the pattern."
+     "do": "Slide the heat from 28 to 39 degrees and watch both bars. Then look at the practice table in the maths box below and find the days hotter than 35 degrees: how many are there?",
+     "see": "You will find that the days with the most ice-cream and the most swimmers are the hot ones. Both bars rise with the heat, and neither bar is pushing the other. Counting is the first step. The next step is asking what sits behind the pattern."
     },
     {
      "type": "know",
@@ -1830,9 +1895,12 @@
     {
      "type": "know",
      "title": "The continents that moved",
+     "pic": {
+      "k": "drift",
+      "label": "Millions of years on"
+     },
      "text": "Look at a map of the world. The east coast of South America seems to fit against the west coast of Africa. In 1912 the German scientist Alfred Wegener suggested that the continents were once joined and slowly drifted apart. He pointed to matching rocks and matching fossils on different sides of the ocean. But he could not explain what force could push whole continents, and many geologists rejected his idea. In the 1950s and 1960s, maps of the sea floor and studies of magnetism in rocks showed new evidence: the sea floor spreads from long underwater ridges, carrying continents with it. Today we say the Earth's hard outer shell is broken into plates. India is on one: it moves north and east by about 5 cm a year, and pushed up the Himalaya.",
-     "unit": "sci.planet-earth.volcanoes-and-earthquakes",
-     "wish": "Continents shown as shapes sliding slowly from one old joined shape to today's shape, with a slider for millions of years."
+     "unit": "sci.planet-earth.volcanoes-and-earthquakes"
     },
     {
      "type": "people",

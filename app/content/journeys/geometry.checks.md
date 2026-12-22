@@ -93,3 +93,6 @@ Script checks: JSON parses; every `unit` id exists as `units/*/<id>.L*.json`; ev
 
 ## Left open or to verify before release
 Items marked O above. Main ones: the Baudhayana wording, Madhava dates and the Whish citation, Rice's years, Athangudi GI year, pentagon-tiling 2015/2017 details, Gift and Rani Siromoney details, Survey dates, Tamil/Hindi spellings. No web search was available or used: all sources are from memory, hedged in the text where unsure. No unit tests or build were run (as asked).
+
+## Wish animations (December 2026)
+- tile, block 3: `tiles`. An L-shaped tile of four squares on a floor of 6 by 4; tap to slide, Turn, Flip, Place, Take back. It goes dark on a copy already placed. The words count the squares covered and left empty and say when the floor has no gaps. This floor can be covered (24 = 6 tiles) but the picture does not say how, and does not tell the child which moves are needed.

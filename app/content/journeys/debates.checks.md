@@ -130,3 +130,6 @@ Picture kinds used beyond the list in JOURNEYS.md: `morph` (session 6, the bars 
 4. Whether the Uthiramerur tickets were drawn by a child: often said, not confirmed, left out.
 5. Kamala Sohonie's birth year (1911 or 1912) and the exact terms Raman set.
 6. The Gandhi and Ambedkar block (session 11): wording to be read by the founder.
+
+## Wish animations (December 2026)
+- votes, block 3: `vote`. The nine ballots as slips of coloured squares (top square the first choice); Most first choices, Knock-out and Points, each with Next step. The three winners (Kabaddi, Lagori, Pallanguzhi) are worked out by the code from the ballots, not typed in, and kept in the words as the child goes.
