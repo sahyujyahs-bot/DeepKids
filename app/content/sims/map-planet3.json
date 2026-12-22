@@ -1,0 +1,107 @@
+{
+  "sci.environment.caring": [
+    {
+      "id": "rain-takes-litter",
+      "title": "Where does the rain take the litter?",
+      "why": "Pour rain on a sloping street and see light litter travel to the drain and the pond while a pebble stays."
+    }
+  ],
+  "sci.environment.swachh-bharat": [
+    {
+      "id": "twin-pit-toilet",
+      "title": "The twin-pit toilet",
+      "why": "Slide through the years to see one pit fill while the other rests and turns waste into safe manure."
+    }
+  ],
+  "sci.waste.reduce-reuse-recycle": [
+    {
+      "id": "paper-fibres-round",
+      "title": "Paper fibres, round and round",
+      "why": "Recycle a sheet again and again and watch its fibres shorten until the paper tears."
+    }
+  ],
+  "sci.waste.sorting-waste": [
+    {
+      "id": "mix-and-unmix",
+      "title": "Mixing is quick, unmixing is slow",
+      "why": "Shake peels and paper together in a moment, then count the taps it takes to sort them back."
+    }
+  ],
+  "sci.water.water-at-home": [
+    {
+      "id": "water-to-the-home",
+      "title": "Follow the water home",
+      "why": "Follow water from rain to a tap, a handpump or a tanker, one step at a time."
+    }
+  ],
+  "sci.water.water-sources-and-uses": [
+    {
+      "id": "ice-land-ice-sea",
+      "title": "Ice on land, ice on the sea",
+      "why": "Melt floating ice and land ice in a tank and see which one raises the water level."
+    }
+  ],
+  "sci.weather.climate-science": [
+    {
+      "id": "ice-sunlight-loop",
+      "title": "The ice and sunlight loop",
+      "why": "Give a toy Earth a small push and watch melting ice make the change grow, then settle."
+    }
+  ],
+  "sci.weather.forecasting": [
+    {
+      "id": "hundred-forecasts",
+      "title": "A hundred forecasts",
+      "why": "Run the same forecast a hundred times from slightly different starts and count the runs with rain."
+    }
+  ],
+  "sci.weather.weather": [
+    {
+      "id": "weather-station",
+      "title": "A weather station",
+      "why": "Turn the wind, change its speed and pour rain to see what a vane, spinning cups and two rain gauges show."
+    }
+  ],
+  "sci.planet-earth.earth-shared-home": [
+    {
+      "id": "thin-skin-of-air",
+      "title": "The thin skin of air",
+      "why": "See how thin the layer of air round the Earth really is, then stretch it to see its layers."
+    }
+  ],
+  "sci.day-night-seasons.rhythms-of-nature": [
+    {
+      "id": "sleeping-leaves-clock",
+      "title": "Sleeping leaves and a flower clock",
+      "why": "Slide through three days to see bean leaves rise and fall, even in a dark box, and flowers open at their own hours."
+    }
+  ],
+  "sci.electricity.microcontrollers": [
+    {
+      "id": "washing-machine-list",
+      "title": "The washing machine's list",
+      "why": "Step a chip through its list of instructions, then open the door or break a sensor and see what the chip does."
+    }
+  ],
+  "sci.electricity.uses-of-electricity": [
+    {
+      "id": "station-to-fan",
+      "title": "From the power station to my fan",
+      "why": "Follow the wire from a power station to a fan, then cause a power cut and see what keeps working."
+    }
+  ],
+  "sci.light.light-sources": [
+    {
+      "id": "light-maker-or-not",
+      "title": "Light maker or not?",
+      "why": "Dim the room and switch a torch, a diya and a phone on and off to see which things make their own light."
+    }
+  ],
+  "sci.sound.volume-and-pitch": [
+    {
+      "id": "string-four-ways",
+      "title": "One string: loud or soft, high or low",
+      "why": "Pluck harder to change loudness only, and change length, pull or thickness to change pitch only."
+    }
+  ]
+}
