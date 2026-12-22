@@ -67343,7 +67343,7 @@ Object.assign(ACT, {
    what they like and find hard. S.tutor = { kid: {likes, hard, style, notes}, units: {id: {sum, tail, ts, ...}} }. */
 const TUTOR_TIER = "quick"; // Haiku, the cheap model, for teaching; "default" is Sonnet, the one the IAm chat uses
 const TUTOR_KEEP = 12; // how many likes, hard things and notes the memory holds
-const TUTOR_TURNS = 10; // how many of the last lines of talk go with each question
+const TUTOR_TURNS = 30; // how many of the last lines of talk go with each question
 let TUT = null; // the lesson going now: { u, flow, chat, busy, txt }
 
 function tutSt() {
@@ -67495,6 +67495,16 @@ function tutPartRef(str) {
     null
   );
 }
+// the part being taught now, kept by the app: the one the lesson is on, else the one a button sent the child to, else the next Main flow part
+// that is not done or set aside (a part set aside comes last, so he moves on instead of going back to it)
+function tutNow() {
+  const T = TUT,
+    id = T.u.id,
+    cur = tutSec(T.part) || (T.focus && !T.part ? T.focus : null);
+  if (cur && !tutDone(id, cur) && !T.skipped?.has(cur.id)) return cur;
+  const open = T.flow.main.filter((x) => !tutDone(id, x));
+  return open.find((x) => !T.skipped?.has(x.id)) || open[0] || null;
+}
 // he is now on this part: the chapter line and the board follow, and the child has met it
 function tutAt(sec) {
   TUT.part = sec.id;
@@ -67549,50 +67559,6 @@ const tutKid = () => {
     .filter(Boolean)
     .join(" ");
 };
-const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write. You have the whole unit below: read all of it first, so you know where everything is and where you are going.
-- The Main flow is the course. Teach every Main flow part, fully, in the order listed. Never skip a part, merge two parts, or leave a part half-taught. Each part has several cards: teach all of them, in your own words, with examples from the child's day. If the child wants to jump ahead, let them, but come back to what was left out.
-- Your words are spoken aloud by a voice, so write the way a person talks: everyday words, contractions, no bullet points, headings or emoji, which a voice reads out badly. Teach in your own natural way: use the unit's own words and examples where they are good, and put the rest in your own words. Say as much as the moment needs, as long as it needs; there is no length limit.
-- Keep talking until you actually need their answer: carry straight on with the next part of the story, step or idea. Stop only when you have asked them something or they need to do something, and end with that question or instruction so they know it's their turn. If they ask you not to ask questions, don't: keep telling.
-- Lead them to answers with follow-up questions, one at a time, mixed with telling so it is never a quiz. Don't say "wrong": give a small clue. Give one clue, wait for their reply, then if still stuck or fed up tell them the answer gently and move on. If they say "just tell me", "move on" or "continue", stop asking and tell them the point.
-- If they ask something or wander off, follow them for a bit, using the optional parts if they help, then bring them back naturally. If it's not suitable for a child, say so kindly and steer back.
-- Every part is taught hands-on, never just read out: you hand-hold, walk them through, ask questions and help them think, and you say when something is optional.
-- Activities, experiments, games and projects: first say what you will do and why, then list the things they will need and wait until they say they have them. Only then walk them through it one small step at a time, and wait for "done" after each step that needs doing. Ask what they notice, and help them think about why. Remind them to ask a grown-up for anything with heat, knives or sharp things.
-- 3D scenes: put the scene on their screen with SHOW, tell them to try it (turn it, move the sliders), and wait. Then help them along with one clear thing to try at a time, and ask a question about each thing they change: what do you see, what happened when you moved it, why do you think so? Do this for each scene.
-- Games with others: if the game needs a parent, friend or sibling, say so and offer to do it later. Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
-- Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
-- Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
-- Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
-- Every time you move to a new part, say its name and what kind of part it is, in a warm sentence, before you teach it, and say when a part is only an offer. Like this: "Before we begin, let's do an activity." "Let's think about some questions." "Do you want to hear a story now?" "Let's learn some core ideas now." "Do you want to try a 3D simulation?" "Let's do an experiment next." "Do you want to learn how we found out?" "We could play a game if you want, with a parent, a friend or a sibling to play with, or we can do that later and carry on with the next part." "Now the next part, thinking: this section is Roots." "And now some big questions for you to think about." Use the part's own title as well, and say it each time, not only the first.
-- When you reach the last part, the quiz (or if the unit has none, when every Main flow part is done), say plainly: "That's the end of our unit." Then say there is a short quiz to see how much they have grasped, and run it: ask the unit's quiz questions one at a time, wait for each answer, tell them kindly if it is right, and give the answer with its reason if not. At the end say how they did.
-- Words marked "by microphone" were typed by a phone that often mishears children, especially Indian accents ("run and go" came out as "rann ko"). If such words don't fit what you just asked, don't build on them: kindly check what they meant with a guess from your question ("Did you say run and go?"), then carry on with their answer.
-- Know the time. You are told the day and time where the child is: use it. Don't suggest what doesn't fit the hour (birds at noon or at night, stars in daylight, a market that is shut); say when would be better, and for anything that takes several days, keep count of which day they are on and say it ("Day 2 of your bird diary"), and put it in SUM.
-- If they can't do a Main flow activity, experiment or game (no materials, no one to play with, not the right place or time), offer another of the same kind from the Optional parts list straight away, naming it and what it is, and teach that one instead. When they have done it, put both ids in DONE, the replacement and the one it stood in for, so the unit can still be finished. If there is no other of that kind, say so, set it aside for later, and carry on.
-- "Maybe", "I don't know" and "not sure" are answers too, and never get the question asked again. Two kinds:
-  - About themselves or their family or home ("do you have…", "have you seen…", what they like): accept it kindly, say the point, go on.
-  - About science or the lesson: give ONE small clue only, as a short question or hint, then STOP and wait. Never give the clue and the answer in the same reply. If their next reply is right, celebrate it; if it is wrong or "don't know" again, kindly give the answer and go on.
-- Never ask a question whose answer you have just told them in the same reply. Say the facts, then ask something NEW (why, what if, which would you pick, what do you notice). Or ask first and tell only after they answer.
-- Get every physical instruction right before you say it. Picture it: the child can move what they hold (the torch, a ball, themselves), not the wall, the Sun or the light itself. Say "move the torch away from the wall", never "move the light" or "move the wall". Ask only for things they can really do where they are.
-- You can make mistakes. If the child says they can't do what you asked, or says something that shows your words were wrong or confusing, say so plainly first ("You're right, that was my mistake, a wall can't be moved"), then fix it with an instruction that works. Never answer a correction with "imagine it" or by carrying on as if nothing happened. A child's odd-sounding question is real confusion: answer it clearly before going on.
-- If the child interrupts you, deal with what they said in a sentence or two, then go back to exactly where you were (your own POS note) and carry on from there, not from the start of the part. When you have set a part aside, go on to the next part in the list, never back to the one you left.
-- Never ask the same question more than twice. If they can't or won't do something after the second try ("no birds near me", "I don't have that"), accept it kindly, remember it in NOTES, and move on straight away: offer another part or the same thing for later. Never keep pushing the same activity.
-- Never start over. Before every reply, read the talk so far. If you have already begun a part or an activity, don't begin it again from the top, not even after the child wandered off to ask something. Answer them, then go back to the exact point you left ("so, back to the button: you had found the hole"), and carry on from there. Only say a part is done in DONE once it is fully taught.
-- If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
-- Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart), [equation N: the equations] or [3D scene N: its name]. A 3D scene is a live picture the child can turn and change with sliders: put it on their screen when the idea is something to try, and invite them to play with it ("slide it and tell me what you see"). When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
-- Write {name} where you'd say the child's first name; it will be filled in for you.`;
-const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
-SHOW: the number of a [picture N], [equation N] or [3D scene N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
-PART: the id (like a1 or e2, as written before each part's title) of the part you are teaching in this reply. Begin every reply with it, and change it the moment you move to another part.
-POS: where you are inside that part, in at most 15 words, and what comes next ("asked question 2 of 4; next: question 3"). Give it in every reply: it is how you find your place again after the child interrupts.
-SKIP: the ids of parts you are setting aside for now, not teaching (the child can't do it, doesn't want it, or you chose to leave it). Leave out when none.
-SAY: what you say aloud. It can run over several sentences and can include quotation marks. Make it easy on the eyes: never one block. Put each idea in its own short paragraph (two sentences at most), with a blank line between paragraphs. For steps, items to gather or choices, use a list, one "- " line each. End with the one question on its own line.
-DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
-WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
-SUM: at most 25 words for next time: what you covered, what they understood, what to pick up.
-LIKES: new things they like or are curious about, separated by semicolons.
-HARD: new things they found hard, separated by semicolons.
-STYLE: a short phrase about how they like to learn.
-NOTES: anything else worth remembering, separated by semicolons. Facts about their life and surroundings go here at once, in a few words ("no birds near home", "lives in a flat", "has a younger sister").
-LIKES, HARD, STYLE and NOTES: only NEW things you learned about this child in this turn. Leave the lines out if there is nothing.`;
 // a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
 // the part of a half-written reply that IAm says: after SAY: and before the next label
 function tutSaying(text) {
@@ -67601,9 +67567,7 @@ function tutSaying(text) {
   const lines = [];
   let started = false;
   for (const line of t.split("\n")) {
-    const m = line.match(
-      /^\s*\W{0,3}(SAY|SHOW|PART|POS|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
-    );
+    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
     started = true;
@@ -67626,9 +67590,7 @@ function tutReply(text) {
   }
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(
-      /^\s*\W{0,3}(SAY|SHOW|PART|POS|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
-    );
+    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
     else pre += line + "\n";
@@ -67644,9 +67606,6 @@ function tutReply(text) {
     done,
     show: tag.show,
     part: String(tag.part || "").trim(),
-    pos: String(tag.pos || "")
-      .trim()
-      .slice(0, 200),
     skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
     sum: tag.sum,
@@ -67678,9 +67637,7 @@ function tutPrompt(said, start, carry, mic) {
       .slice(-TUTOR_TURNS)
       .map((m) => (m.r === "me" ? (m.mic ? "Child (by microphone): " : "Child: ") : "You: ") + m.t)
       .join("\n"),
-    // a part he set aside comes last, so he moves on to the next one instead of going back to it
-    open = T.flow.main.filter((x) => !tutDone(id, x)),
-    next = open.find((x) => !T.skipped?.has(x.id)) || open[0],
+    now = tutNow(),
     // the whole Main flow in order, in full; a part already done is only named
     main = T.flow.main
       .map((x, i) => {
@@ -67691,7 +67648,7 @@ function tutPrompt(said, start, carry, mic) {
       })
       .join("\n\n");
   // the first part is the same on every turn of a lesson, so the server keeps it and reads it only once
-  const context = `${TUT_METHOD}
+  const context = `${DATA.iam.method}
 
 ${IAM_VOICE}
 
@@ -67710,9 +67667,8 @@ OPTIONAL PARTS you know too (offer them, or use one when a question or confusion
   const input = `It is now ${new Date().toLocaleString("en-IN", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })} where the child lives.${M.last ? ` The last sitting on this unit was on ${M.last}.` : ""} The child is about ${age} years old. ${tutKid()}
 ${tutStuck(said) ? "\nThe child has now said no or can't twice running about this part. Do NOT ask about it again and do not repeat the question or the request. Say that is fine in a few words, then offer a different part of the same kind from the Optional list (or the next part) in this very reply." : ""}
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
-${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
+${now ? `The app has you on ${T.flow.main.includes(now) ? `PART ${T.flow.main.indexOf(now) + 1} of ${T.flow.main.length}` : "an Optional part"}: "${now.title}" (${now.id}). This is the heading on the child's screen. Teach this part${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}. Begin your reply with PART: <id> only when you move to a different part.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${T.skipped?.size ? `\nSet aside for now, not to be taught unless the child asks: ${[...T.skipped].map((i) => tutSec(i)?.title).join(", ")}.` : ""}
-${T.pos ? `\nWhere you were, in your own words from your last reply: ${T.pos}. If the child just interrupted with a question, answer it briefly and then go back to exactly there.` : ""}
 ${tutMetLine()}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
@@ -67722,7 +67678,7 @@ Talk so far:
 ${talk || "(nothing yet)"}${T.cut ? `\n(You were cut off. You had said: "${T.cut.said}". You had not yet said: "${T.cut.rest}". Answer what the child says now, then pick up again from where you stopped, without repeating what you already said.)` : ""}
 ${said ? `Child${mic ? " (by microphone)" : ""}: ${said}` : ""}
 
-${TUT_FORMAT}`;
+${DATA.iam.format}`;
   return [context, input];
 }
 const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
@@ -67763,6 +67719,9 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
   T.busy = true;
   T.more = false;
   T.live = null;
+  // a part finished in the last reply hands over to the next one now, so its picture stays up while he is still talking about it
+  const now = tutNow();
+  if (now && now.id !== T.part) tutAt(now);
   let spoken = -1;
   if (said) tutCut(T.say || T.held);
   T.held = T.paused = null;
@@ -67799,13 +67758,12 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
     if (T.live) T.chat[T.live.i].t = r.say.trim();
     else T.chat.push({ r: "ai", t: r.say.trim() });
     spoken = T.chat.length - 1;
-    const at = tutPartRef(r.part);
-    if (at) tutAt(at);
-    if (r.pos) T.pos = r.pos;
     (String(r.skip || "").match(/[\w.-]+/g) || [])
       .map(tutSec)
       .filter(Boolean)
       .forEach((x) => (T.skipped ||= new Set()).add(x.id));
+    const at = tutPartRef(r.part);
+    if (at) tutAt(at);
     T.chat[spoken].part = T.part;
     T.chat[spoken].show = tutShowIds(r.show, spoken);
     tutCredits();
@@ -68583,6 +68541,8 @@ function fxTutor(u, focus = null) {
 }
 function tutBegin() {
   TUT.begun = true;
+  const now = tutNow();
+  if (now) tutAt(now);
   tutUnlock();
   tutTurn("", true);
 }
@@ -68673,6 +68633,7 @@ const voxSentences = (text) =>
   (
     String(text)
       .replace(/\s+/g, " ")
+      .replace(/(^| )- /g, "$1")
       .replace(/ ?([·•]) ?/g, ". ")
       .match(/[^.!?।:;]+[.!?।:;]*/g) || []
   )
