@@ -1957,12 +1957,97 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Month of the year (1 is January)",
-      "min": 1,
-      "max": 12,
-      "start": 6,
-      "unit": "",
+      "k": "trade",
+      "box": [
+       33,
+       84,
+       28,
+       -9
+      ],
+      "month": [
+       1,
+       12,
+       6
+      ],
+      "route": [
+       [
+        46.5,
+        12.6
+       ],
+       [
+        61,
+        15.5
+       ],
+       [
+        75.4,
+        10.2
+       ]
+      ],
+      "grid": [
+       [
+        54,
+        18
+       ],
+       [
+        61,
+        18
+       ],
+       [
+        68,
+        18
+       ],
+       [
+        54,
+        12
+       ],
+       [
+        61,
+        12
+       ],
+       [
+        68,
+        12
+       ],
+       [
+        54,
+        6
+       ],
+       [
+        61,
+        6
+       ],
+       [
+        68,
+        6
+       ]
+      ],
+      "labels": [
+       [
+        40,
+        2,
+        "East Africa"
+       ],
+       [
+        47,
+        22,
+        "Arabia"
+       ],
+       [
+        78,
+        22,
+        "India"
+       ],
+       [
+        63,
+        23.5,
+        "Arabian Sea"
+       ],
+       [
+        77.5,
+        10.6,
+        "Kerala"
+       ]
+      ],
       "show": [
        {
         "at": [
@@ -2001,9 +2086,8 @@
        }
       ]
      },
-     "do": "Slide through the twelve months and read which way the wind blows over the Arabian Sea.",
-     "see": "The wind reverses twice a year, as regularly as a clock. A sailor who knows this can cross the open sea to India in one season and be blown home in the next. The Roman writer Pliny gave the crossing as about forty days: roughly 3,200 km, or about 80 km a day, slower than walking pace but never stopping. The same reversal works in the Bay of Bengal, and carried ships between India's east coast and Southeast Asia. Traders had to stay for months in the foreign port waiting for the wind, and while they waited they learned languages, married, built places of worship and swapped ideas.",
-     "wish": "A simple map of the Arabian Sea with the coasts of East Africa, Arabia and India. A month slider turns the wind arrows round, and a small ship sails with them: towards Kerala from June to September, back to the west from November to February, and waiting in port in between."
+     "do": "Slide through the twelve months. Watch the wind arrows turn round over the Arabian Sea, and the ship sail with them or wait in port.",
+     "see": "The wind reverses twice a year, as regularly as a clock. A sailor who knows this can cross the open sea to India in one season and be blown home in the next. The Roman writer Pliny gave the crossing as about forty days: roughly 3,200 km, or about 80 km a day, slower than walking pace but never stopping. The same reversal works in the Bay of Bengal, and carried ships between India's east coast and Southeast Asia. Traders had to stay for months in the foreign port waiting for the wind, and while they waited they learned languages, married, built places of worship and swapped ideas."
     },
     {
      "type": "know",
@@ -2173,12 +2257,287 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "realms",
+      "w": 120,
+      "h": 104,
+      "box": [
+       66,
+       100.5,
+       37,
+       6
+      ],
+      "land": [
+       "asia",
+       "lanka",
+       "sumatra"
+      ],
       "label": "Year (a minus sign means BCE)",
       "min": -600,
       "max": 1700,
       "start": -600,
-      "unit": "",
+      "realms": [
+       [
+        "Magadha",
+        85.3,
+        25.3,
+        3.2,
+        1.6,
+        -600,
+        -322
+       ],
+       [
+        "Other northern states",
+        76.5,
+        29.5,
+        6,
+        2.4,
+        -600,
+        -322
+       ],
+       [
+        "Mauryas",
+        80,
+        22,
+        12.5,
+        8.5,
+        -321,
+        -185
+       ],
+       [
+        "Cholas",
+        79.3,
+        10.9,
+        0.9,
+        0.7,
+        -321,
+        300
+       ],
+       [
+        "Pandyas",
+        78,
+        9.4,
+        0.9,
+        0.7,
+        -321,
+        300
+       ],
+       [
+        "Cheras (Keralaputras)",
+        76.5,
+        10.4,
+        0.6,
+        1.1,
+        -321,
+        300
+       ],
+       [
+        "Satavahanas",
+        78.5,
+        17.5,
+        5,
+        2.6,
+        -184,
+        300
+       ],
+       [
+        "Kushans",
+        72.5,
+        32,
+        4.5,
+        2.8,
+        -184,
+        300
+       ],
+       [
+        "Kalinga (Kharavela)",
+        85.5,
+        20.3,
+        2,
+        1.5,
+        -184,
+        300
+       ],
+       [
+        "Guptas",
+        82,
+        26,
+        7,
+        2.6,
+        301,
+        600
+       ],
+       [
+        "Vakatakas",
+        78.8,
+        20.8,
+        3.5,
+        1.8,
+        301,
+        600
+       ],
+       [
+        "Pallavas",
+        79.6,
+        12.6,
+        1.8,
+        1.2,
+        301,
+        900
+       ],
+       [
+        "Kadambas",
+        75.2,
+        14.6,
+        1.6,
+        1.1,
+        301,
+        600
+       ],
+       [
+        "Kamarupa",
+        92,
+        26.2,
+        3,
+        1.2,
+        301,
+        600
+       ],
+       [
+        "Harsha",
+        79,
+        27.5,
+        5,
+        2,
+        601,
+        650
+       ],
+       [
+        "Chalukyas",
+        75.5,
+        16.2,
+        4,
+        2,
+        601,
+        750
+       ],
+       [
+        "Rashtrakutas",
+        76,
+        18.5,
+        4,
+        2,
+        751,
+        900
+       ],
+       [
+        "Palas",
+        87,
+        25,
+        5,
+        2,
+        751,
+        900
+       ],
+       [
+        "Cholas at Thanjavur",
+        79.5,
+        10.9,
+        2.2,
+        1.6,
+        850,
+        1279
+       ],
+       [
+        "Hoysalas",
+        76.2,
+        13.2,
+        1.7,
+        1.4,
+        901,
+        1300
+       ],
+       [
+        "Kakatiyas",
+        79.6,
+        18,
+        2.3,
+        1.5,
+        901,
+        1300
+       ],
+       [
+        "Eastern Gangas",
+        85.2,
+        20,
+        2.2,
+        1.6,
+        901,
+        1300
+       ],
+       [
+        "Delhi Sultanate",
+        77.2,
+        28.6,
+        4.5,
+        2.2,
+        1206,
+        1526
+       ],
+       [
+        "Ahoms",
+        94.5,
+        26.8,
+        2.2,
+        1,
+        1228,
+        1700
+       ],
+       [
+        "Vijayanagara",
+        77,
+        14.5,
+        4.2,
+        3.2,
+        1336,
+        1565
+       ],
+       [
+        "Bahmani and Deccan sultanates",
+        76.8,
+        17.8,
+        3.5,
+        1.7,
+        1347,
+        1700
+       ],
+       [
+        "Gajapatis",
+        85.2,
+        20.3,
+        2.5,
+        1.8,
+        1434,
+        1541
+       ],
+       [
+        "Mughals",
+        79,
+        26.5,
+        6.5,
+        2.6,
+        1526,
+        1700
+       ],
+       [
+        "Marathas",
+        74.2,
+        18.5,
+        2.2,
+        2.2,
+        1650,
+        1700
+       ]
+      ],
       "show": [
        {
         "at": [
@@ -2229,11 +2588,19 @@
         ],
         "say": "Vijayanagara at Hampi from about 1336; the Bahmani and Deccan sultanates; the Gajapatis in Odisha; the Mughals from 1526; the Ahoms defeat a Mughal fleet at Saraighat in 1671; the Marathas rise."
        }
+      ],
+      "notes": [
+       {
+        "at": [
+         -321,
+         -185
+        ],
+        "say": "The Satiyaputras are named too, but where they lived is not settled, so they have no patch."
+       }
       ]
      },
-     "do": "Slide slowly from 600 BCE to 1700 CE. At each stop, count how many different kingdoms are named.",
-     "see": "At no point in these 2,300 years is there one India under one ruler with one language. There are always several centres at once, in the south, the Deccan, the north, the east and the north-east, trading, fighting, marrying and borrowing from one another. A history that follows only one of them leaves most of the country out.",
-     "wish": "An outline map of the Indian subcontinent. A year slider from 600 BCE to 1700 CE lights up soft patches where each kingdom named in the words stood, so the child sees several at once and sees them shift."
+     "do": "Slide slowly from 600 BCE to 1700 CE. At each stop, count how many different kingdoms are lit, and see which parts of the map are lit at once.",
+     "see": "At no point in these 2,300 years is there one India under one ruler with one language. There are always several centres at once, in the south, the Deccan, the north, the east and the north-east, trading, fighting, marrying and borrowing from one another. A history that follows only one of them leaves most of the country out."
     },
     {
      "type": "know",
@@ -2407,7 +2774,7 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "river",
       "label": "Year BCE (slide left to move forward in time)",
       "min": 1300,
       "max": 2600,
@@ -2444,9 +2811,8 @@
        }
       ]
      },
-     "do": "Start at 2600 BCE and slide slowly to the left, towards 1300 BCE. Read each stage.",
-     "see": "There is no single day on which the Indus civilisation ended. It took two or three hundred years, which is ten generations. A child born in the middle of it might have noticed only that grandmother's stories were about a bigger, busier town.",
-     "wish": "A river seen from above with five small towns on its banks. A slider for time slowly thins the river and shifts its course, and the towns left without water fade while new small villages appear further east."
+     "do": "Start at 2600 BCE and slide slowly to the left, towards 1300 BCE. Watch the river thin, the five towns beside it, and the small villages in the east. Read each stage.",
+     "see": "There is no single day on which the Indus civilisation ended. It took two or three hundred years, which is ten generations. A child born in the middle of it might have noticed only that grandmother's stories were about a bigger, busier town. (The river in the picture is one made-up river: the real cities lay along several, and many causes worked together.)"
     },
     {
      "type": "know",

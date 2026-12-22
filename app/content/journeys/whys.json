@@ -550,12 +550,9 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "shells",
       "label": "Shells of stars added",
-      "min": 1,
       "max": 100,
-      "start": 1,
-      "unit": "shells",
       "show": [
        {
         "at": [
@@ -594,9 +591,8 @@
        }
       ]
      },
-     "do": "Slide to add shell after shell of stars around the Earth.",
-     "see": "The total never stops growing, because no shell is too far to count. This is the argument known as Olbers' paradox. A paradox is an argument where every step looks right and the ending is plainly wrong. When that happens, one of the starting ideas has to go. Here there were three: that stars go on for ever in space, that they have shone for ever in time, and that the universe stands still.",
-     "wish": "Onion shells of stars around a small Earth, seen in cross-section. A slider adds shells outward; each new shell shows 4, 9, 16… times as many dots, each dot drawn fainter, and a bar for 'light reaching Earth' grows by one equal step per shell until the gaps between dots close and the background turns bright."
+     "do": "Slide to add shell after shell of stars around the Earth. Look at how many dots each new shell has, how faint each dot is, and the bar of light reaching Earth.",
+     "see": "The total never stops growing, because no shell is too far to count. This is the argument known as Olbers' paradox. A paradox is an argument where every step looks right and the ending is plainly wrong. When that happens, one of the starting ideas has to go. Here there were three: that stars go on for ever in space, that they have shone for ever in time, and that the universe stands still."
     },
     {
      "type": "know",
@@ -2589,17 +2585,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "joint",
-      "label": "Angle between the Sun and the food",
+      "k": "dance",
       "deg": [
        0,
        180,
        40
+      ],
+      "dist": [
+       200,
+       2000,
+       600
       ]
      },
-     "do": "Think of the flat arm as the line from the hive to the Sun, and the moving arm as the line from the hive to the food. Slide to open the angle between them.",
-     "see": "A bee measures this angle outside, in flight, from the Sun and the pattern of light in the sky. Back in the dark hive she turns her body by the same angle away from straight up, and dances. Her sisters, crowding round and feeling her movements, measure the angle from 'up' and turn it back into an angle from the Sun when they fly out. And because the Sun moves about 15 degrees every hour, a bee who dances for a long time slowly shifts her angle to keep the message true.",
-     "wish": "A waggle dance on a vertical comb beside a small map. A slider sets the angle of the food from the Sun's direction; on the comb a bee traces a figure-of-eight whose straight waggle run is tilted by the same angle from vertical; on the map a dotted flight line leaves the hive at that angle to a Sun symbol. A second slider for distance lengthens the waggle run."
+     "do": "Slide the angle between the Sun and the food. On the map the flight line opens from the Sun by that angle; on the dark comb the bee's waggle run tilts away from straight up by the same angle. Then slide the distance and watch the waggle run get longer.",
+     "see": "A bee measures this angle outside, in flight, from the Sun and the pattern of light in the sky. Back in the dark hive she turns her body by the same angle away from straight up, and dances. Her sisters, crowding round and feeling her movements, measure the angle from 'up' and turn it back into an angle from the Sun when they fly out. And because the Sun moves about 15 degrees every hour, a bee who dances for a long time slowly shifts her angle to keep the message true."
     },
     {
      "type": "know",
@@ -2843,21 +2842,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "grow",
-      "what": "Odd steps taken",
-      "steps": [
-       0,
-       24,
-       0
-      ],
-      "start": 1000,
-      "factor": 0.75,
-      "step": "odd steps",
-      "unit": "on average"
+      "k": "hail",
+      "start": 27,
+      "max": 100
      },
-     "do": "Add steps and watch the bars. Each bar is three quarters of the one before.",
-     "see": "Here is why most mathematicians believe every chain comes down. An odd step roughly triples a number, and the answer is always even, so a halving always follows: together, about times one and a half. But half the time the result is even again and is halved a second time, and sometimes a third. Averaged out, each odd step with its halvings multiplies the number by about three quarters. So on average the chain shrinks, as these bars do. This is a simple picture and it is not a proof. 'On average' leaves room for one strange number that keeps getting unlucky for ever, and a proof has to shut out every such number, not most of them.",
-     "wish": "A hailstone stepper: the child types or slides to a starting number (1 to 100); pressing 'Step' applies the rule once, writes the new number in a growing chain, and adds a point to a graph that rescales as the chain climbs; a counter shows steps so far and the highest point reached; 'Run' plays the rest to 1."
+     "do": "Press Step to apply the rule once and watch the graph grow. Press Run to go to the end. Then try other numbers: which one climbs highest before it comes down?",
+     "see": "Here is why most mathematicians believe every chain comes down. An odd step roughly triples a number, and the answer is always even, so a halving always follows: together, about one and a half times the number. But half the time the result is even again and is halved a second time, and sometimes a third. Averaged out, each odd step with its halvings multiplies the number by about three quarters. So on average the chain shrinks, even though a single chain zigzags up and down, as in the graph. This is a simple picture and it is not a proof. 'On average' leaves room for one strange number that keeps getting unlucky for ever, and a proof has to shut out every such number, not most of them."
     },
     {
      "type": "know",

@@ -54,3 +54,8 @@ Journey `whys` ("Whys and Mysteries"), for "Why Questions" and "Mysteries in Sci
 - The `joint` sim stands in for the waggle dance; its words say "The joint is open N°", which is why a `wish` is asked for.
 - `toss` keeps the last 400 tosses, so the text asks for 4 presses of "Toss 100", not 10.
 - `unit` on `math` blocks (yawn, indus) is not drawn as a link by the app today; the ids are real.
+
+## Wish animations (people)
+- `shells` (dark): up to 100 shells; k × k dots each k × k times fainter, so each shell adds the same light. Only the first twelve shells are drawn (the sentence says so). Checked at both widths.
+- `dance` (someone): angle and distance sliders; the comb and the map agree at every angle checked (0, 40, 90, 180). Distances are drawn on a simple scale.
+- `hail` (numbers): Step, Run, Number − and +, Pick one; start 27 reaches 9232 and 1 in 111 steps (70 halvings, 41 odd steps), checked against a calculation.

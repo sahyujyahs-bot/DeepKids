@@ -47,3 +47,8 @@ Written December 2026. For: "Languages". Strictly non-ranking and non-political:
 - The classical-language list and any ranking of languages by age are left out, to keep the journey non-ranking.
 - Three-language policy, Hindi and English as official languages, linguistic states and the Eighth Schedule demands are described with each side's reasons and no verdict.
 - The signs in session 7 should be checked by a deaf ISL user before any animation is drawn (said in the wish).
+
+## Wish animations (people)
+- `mouth` (mouth): five places, buzz and puff, and ten scripts; tongue shapes are a simple drawing, not a scan. Checked at 390 and 320 px; Tamil shows its single letter. The Roman letters are the same in every script; the script letters come from the Unicode order.
+- `family` (families): Older, Newer, All families, and a tap opens a family with words for two and three (from the session). No dates are invented.
+- NOT built: `sign` (sign languages). The wish needs real signs checked by Deaf Indian Sign Language users; it keeps its stand-in and its `wish` key.

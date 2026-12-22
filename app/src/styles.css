@@ -9460,3 +9460,34 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .lensmo {
   scroll-margin-top: 72px; /* clear of the header when a moment is scrolled to */
 }
+
+/* sims: people */
+.swpose {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.swfrom {
+  animation: swfrom 0.7s var(--ease-out);
+}
+.swish {
+  animation: swish var(--t-med) var(--ease-out) both;
+}
+.swmorph {
+  animation: swmorph 0.6s var(--ease-out);
+}
+@keyframes swfrom {
+  from {
+    transform: var(--from);
+  }
+}
+@keyframes swish {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+}
+@keyframes swmorph {
+  from {
+    d: var(--from);
+  }
+}
