@@ -361,16 +361,11 @@ p {
 nav.nav {
   position: fixed;
   z-index: 25;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: calc(12px + env(safe-area-inset-bottom, 0));
+  inset: auto 0 0;
   display: flex;
   gap: 2px;
-  padding: 7px 4px;
-  border-radius: 26px;
-  background: var(--surface);
-  box-shadow: 0 14px 34px -12px rgba(43, 35, 64, 0.45);
-  width: min(440px, calc(100% - 32px));
+  /* the bar reaches both edges and the bottom of the screen; on a tablet its buttons keep together in the middle */
+  padding: 6px max(8px, calc((100% - 560px) / 2)) calc(6px + env(safe-area-inset-bottom, 0));
 }
 nav.nav button {
   flex: 1;
@@ -399,6 +394,12 @@ nav.nav button[aria-current="page"] {
   background: var(--sun);
   color: #2b2340;
 }
+/* a line of reading stays short enough to follow on a wide screen (a note is a filled strip, so it keeps its width) */
+@media (min-width: 1000px) {
+  :is(main, dialog) :is(p, li):not(.note) {
+    max-width: 88ch;
+  }
+}
 /* room at the end for the bottom bar and IAm's button above it, so the last row can scroll clear of both */
 main {
   padding-bottom: calc(200px + env(safe-area-inset-bottom, 0));
@@ -407,6 +408,21 @@ main {
   nav.nav button {
     padding: 0;
     font: var(--t-tag) !important;
+  }
+}
+/* a phone turned sideways has little height: the header scrolls away, and the bar and IAm take less */
+@media (max-height: 480px) {
+  header.top {
+    position: static;
+  }
+}
+@media (max-height: 480px) and (max-width: 899px) {
+  nav.nav button {
+    height: 44px;
+    grid-auto-flow: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
   }
 }
 .plain {
@@ -2870,6 +2886,7 @@ dialog.mini::backdrop {
 }
 .readbtn {
   margin-left: auto;
+  min-height: var(--tap);
   padding: 6px 10px;
   border-radius: 99px;
   background: var(--surface);
@@ -4911,6 +4928,11 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
+@media (max-height: 480px) and (max-width: 899px) {
+  .fxfab .iam {
+    width: 52px;
+  }
+}
 /* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
 .fxfab.min .iam {
   width: 46px;
@@ -5964,6 +5986,17 @@ body.ai-locked [data-fx="photo"]::after {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* small things to tap take a finger a little above and below what is drawn */
+.link,
+.wdayh,
+.subjtick {
+  position: relative;
+}
+:is(.link, .wdayh, .subjtick, .tt.compact .ck)::after {
+  content: "";
+  position: absolute;
+  inset: -8px -4px;
+}
 /* a chip is one choice among several: a round pill, the chosen one is ink */
 .chip {
   display: inline-flex;
@@ -6598,6 +6631,18 @@ header.top .wrap {
     display: none;
   }
 }
+/* the smallest phones: only the first word, and the buttons close up so it shows whole */
+@media (max-width: 359px) {
+  header.top .wrap {
+    gap: 0;
+  }
+  #fxlogo {
+    padding-inline: 0;
+  }
+  #fxlogo small {
+    display: none;
+  }
+}
 #fxcrumb {
   margin: 0 0 0 var(--rail, 0); /* the same left edge and width as the page below (a wide screen's side bar takes the left) */
   padding-top: 10px;
@@ -6624,7 +6669,8 @@ header.top .wrap {
 .fxcr {
   border: 0;
   background: 0 0;
-  padding: 0;
+  padding: 10px 0;
+  margin-block: -10px; /* a taller place to tap, the same place on the page */
   font: inherit;
   color: var(--aqua);
   text-decoration: underline;
@@ -8596,10 +8642,7 @@ header.top #backTop {
     padding-bottom: calc(250px + env(safe-area-inset-bottom, 0));
   }
   nav.nav {
-    left: 0;
-    top: 0;
-    bottom: 0;
-    transform: none;
+    inset: 0 auto 0 0;
     width: var(--rail);
     flex-direction: column;
     justify-content: flex-start;
@@ -8610,8 +8653,7 @@ header.top #backTop {
     border-right: 1.5px solid var(--rule);
   }
   nav.nav button {
-    flex: 0 0 auto;
-    height: 68px;
+    flex: 0 1 68px; /* on a phone turned sideways the five share the height */
     border-radius: 14px !important;
   }
   nav.nav button[aria-current="page"] {
@@ -10505,9 +10547,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="0e5dab52113c8311d8";window.DK_APPV="0e5dab5211";window.DK_DATAV="3c83009787";window.DK_ITEMPARTS=4;window.DK_SCENES="/scenes.js?v=5c0be2ae51"</script>
-<script src="/config.js?v=0e5dab52113c8311d8"></script>
+<script>window.DK_BUILD="990899ddfe3c8393ab";window.DK_APPV="990899ddfe";window.DK_DATAV="3c83009787";window.DK_ITEMPARTS=4;window.DK_SCENES="/scenes.js?v=5c0be2ae51"</script>
+<script src="/config.js?v=990899ddfe3c8393ab"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=0e5dab52113c8311d8"></script>
+<script src="/platform.js?v=990899ddfe3c8393ab"></script>
 </body>
 </html>

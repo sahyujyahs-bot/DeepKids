@@ -69,6 +69,7 @@
     function done(yes) {
       choose(yes);
       host.remove();
+      document.documentElement.style.paddingBottom = "";
     }
     root.querySelector(".n").onclick = function () {
       done(false);
@@ -77,6 +78,9 @@
       done(true);
     };
     document.documentElement.appendChild(host); // the root, so an app that rebuilds the body cannot wipe it
+    // room at the end of the page for the bar, so what it covers can be scrolled clear of it
+    document.documentElement.style.paddingBottom =
+      root.querySelector(".b").offsetHeight + "px";
   }
   function start() {
     if (!saved()) ask();
