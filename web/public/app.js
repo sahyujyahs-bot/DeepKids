@@ -4744,7 +4744,6 @@ const CPFILTER = {
   deep: ["Go deeper", (it) => it.tag === "deep"],
 };
 const CPEXTRA = { quiz: "Quiz", voices: "Other views", vid: "Videos", res: "Links" };
-const CPEMOJI = { math: "🔢", sci: "🔬", eng: "📖", hin: "📖" };
 const cpRow = (label, text) => (text ? `<p class="cprow"><b>${label}:</b> ${esc(text)}</p>` : "");
 const cpItems = (P) => P.days.flatMap((d) => d.items || []);
 // one item of a part: a question to ask, an activity or experiment to do, or a worksheet
@@ -4812,9 +4811,7 @@ function pathHome(u) {
     U = u.c.units || [],
     shelf = shelfFor(u),
     unit = DATA.units?.[U[0]?.id],
-    pic =
-      (unit?.summary && fxCoverPic(unit)) ||
-      `<div class="fximg fxhero broken" data-e="${CPEMOJI[u.subj] || "📘"}"></div>`,
+    pic = (unit?.summary && fxCoverPic(unit)) || "",
     n = (k) => all.filter(CPFILTER[k][1]).length,
     extra = {
       quiz: (P.check || []).length,
