@@ -225,7 +225,6 @@ addEventListener("resize", iamReplace);
 addEventListener("resize", () => codeFitText());
 // drag to reorder: the Up next queue and today's list
 initDrag();
-addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
   if (e.target.id === "mbFile") onMyBookFiles(e.target);
@@ -641,17 +640,10 @@ document.addEventListener(
     e.preventDefault();
     e.stopPropagation();
     const s = b.dataset.s,
-      k = b.dataset.k,
-      ex = (S.extra || {})[s] || [];
-    if (!S.subjects.includes(s)) {
-      S.subjects = [...S.subjects, s];
-      S.levels = { ...S.levels, [s]: S.levels[s] || 3 };
-    }
+      k = b.dataset.k;
     ui.qs = s; // Plan > Up next opens on this subject
     ui.tq = "les";
-    S.extra = { ...(S.extra || {}), [s]: [...new Set([...ex, k])] };
-    if (b.dataset.front) S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
-    commit();
+    qPut("les", s, "les:" + k, b.dataset.front ? "first" : "last");
     celebrate();
     toast(
       b.dataset.front

@@ -193,11 +193,12 @@ function usageBody() {
     .join("")}</div>`;
 }
 const PAID_THANKS = "Payment received. Thank you!";
-// what a parent is told when a payment did not finish: if the money was taken but we could not confirm it yet, never say "nothing was charged"
+// what a parent is told when a payment did not finish. The bank can take the money before we hear of it, so never promise
+// that nothing was charged
 const payFailMsg = (e) =>
   e?.code === "paid_unconfirmed"
-    ? "Your payment went through, but we could not confirm it yet. Wait a minute and open the app again. If it still does not show, email sahyujyahs@gmail.com."
-    : "That didn't go through. Nothing was charged.";
+    ? "We're checking your payment. Wait a minute and open the app again. If it still doesn't show, email sahyujyahs@gmail.com."
+    : "We didn't get a payment. If your bank shows one, we're checking it: open the app again in a few minutes.";
 async function billingDo(fn, m, thanks) {
   ui.bill = { busy: true, m };
   renderSheet();
@@ -296,7 +297,7 @@ function plusView() {
     left = window.DK_PLATFORM?.plus?.()?.credits;
   return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="heading">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
-  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">As soon as you have credits, DeepKids reads it. No need to type it again.</span></div>` : ""}
+  ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">Once you have credits, we ask before reading it. No need to type it again.</span></div>` : ""}
   <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
   ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to top up AI credits." : "AI credits open soon. We'll let you know here as soon as they do."}</p>` : ""}`;
 }
@@ -338,18 +339,12 @@ async function afterUpgrade() {
   if (document.getElementById("fxChat")?.open) fxChat("");
   if (ui.sheet) goBack();
   if (S.pendAI && SAMPLE) {
-    const t = S.pendAI.text;
+    // the message that waited: the Planner asks before a credit is spent on it
     tab = "week";
     ui.seg = { ...(ui.seg || {}), week: "days" };
-    ui.dump = { text: t, chat: [] };
-    delete S.pendAI;
-    commit();
-    setTimeout(() => {
-      const ta = document.getElementById("dumpText");
-      if (ta) ta.value = t;
-      runDump();
-    }, 300);
-  } else commit();
+    ui.addmode = "say";
+  }
+  commit();
 }
 /* a message the phone can't read well: too long, nothing found, or sentences that aren't plans */
 // a message read on the phone, part by part: sentences, and "and her grandmother visits…" style second parts
@@ -522,9 +517,11 @@ function localDump(text) {
   render();
 }
 const needAICard = (D_) =>
-  D_.needAI && !SAMPLE
-    ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. AI reads anything, and keeps this message to read after upgrading.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">DeepKids Plus</button></div>`
-    : "";
+  S.pendAI && SAMPLE
+    ? `<div class="needai"><div><b>Shall AI read this message?</b><p class="sm">“${esc(S.pendAI.text)}”</p><p class="xs muted">It waited for your credits. Reading it uses AI credits, usually one.</p></div><div class="row"><button class="btn sm" data-act="pendread" ${D_.busy ? "disabled" : ""}>Read it</button><button class="btn sm soft" data-act="penddrop">No, remove it</button></div></div>`
+    : D_.needAI && !SAMPLE
+      ? `<div class="needai"><span class="lk">🔒</span><div><b>${D_.items?.length ? "We read most of it. One part we couldn't:" : "We couldn't read this one:"}</b><p class="sm">“${esc(S.pendAI?.text || "")}”</p><p class="xs muted">Try it as a class, trip, rest time or to-do with a day or time ("Swimming Tue 5 pm"), or use Add by hand. AI can read anything. We keep this message, and ask before reading it once you have credits.</p></div><button class="btn sm soft" data-act="plus" data-r="chat">Get AI credits</button></div>`
+      : "";
 function dumpChat(D_) {
   const Q = D_.questions || [],
     C = D_.chat || [];
@@ -812,6 +809,17 @@ Object.assign(ACT, {
   plus(b, e, a, k) {
     sfx("flip");
     openSheet({ mode: "plus", r: b.dataset.r || "" });
+  },
+  pendread() {
+    ui.dump = { text: S.pendAI.text, chat: [] };
+    delete S.pendAI;
+    commit();
+    runDump();
+  },
+  penddrop() {
+    delete S.pendAI;
+    sfx("flip");
+    commit();
   },
   plusgo(b, e, a, k) {
     plusGo();

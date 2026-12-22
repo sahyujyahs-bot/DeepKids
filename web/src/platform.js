@@ -260,7 +260,7 @@
       const rzp=new window.Razorpay({key:ord.key_id,subscription_id:ord.subscription_id,name:"DeepKids",description:ord.what,
         prefill:{email:ord.email,name:ord.name},theme:{color:"#8E8DD8"},
         modal:{ondismiss:()=>fin(false)},
-        handler:async r=>{try{await fn("plus",{action:"subscribe_verify",...r});await plusStatus();fin(!!plus.subscription&&plus.subscription.status!=="created")}catch(e){unconfirmed()}}});
+        handler:async r=>{try{await fn("plus",{action:"subscribe_verify",...r});await plusStatus();if(plus.subscription&&plus.subscription.status!=="created")fin(true);else unconfirmed()}catch(e){unconfirmed()}}});
       rzp.open()})}
   /* from one plan to another (monthly to yearly): the new one starts the day the current period ends, and is paid for like a new subscription */
   const switchPlan=months=>subscribe(months,"switch");
@@ -275,7 +275,7 @@
       const rzp=new window.Razorpay({key:ord.key_id,order_id:ord.order_id,amount:ord.amount,currency:ord.currency,name:"DeepKids",description:"DeepKids · "+ord.what,
         prefill:{email:ord.email,name:ord.name},theme:{color:"#8E8DD8"},
         modal:{ondismiss:()=>fin(false)},
-        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();fin(have())}catch(e){unconfirmed()}}});
+        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();if(have())fin(true);else unconfirmed()}catch(e){unconfirmed()}}});
       rzp.open()})}
   /* after the free week: the app waits here until a subscription is on; what the family did is kept */
   function paywall(){return new Promise(res=>{
@@ -285,9 +285,9 @@
       <p style="font-size:13px">Renews automatically (card or UPI AutoPay) until you cancel. You can cancel any time in Settings, then Plan and subscription. AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms" target="_blank" rel="noopener">Terms</a> · <a href="/privacy" target="_blank" rel="noopener">Privacy</a></p>
       <button class="out" id="dkOut">Log out</button></div></div>`;
     $("#dkOut").onclick=async()=>{await sb.auth.signOut();location.reload()};
-    document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false;
-      try{ok=await subscribe(plus.prices[+b.dataset.i].months)}catch(e){console.warn("pay",e)}
-      if(ok){location.reload();return}b.disabled=false;$("#dkPayMsg").textContent="The payment didn't go through. Nothing was charged."})})}
+    document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false,checking=false;
+      try{ok=await subscribe(plus.prices[+b.dataset.i].months)}catch(e){checking=e?.code==="paid_unconfirmed";console.warn("pay",e)}
+      if(ok){location.reload();return}b.disabled=false;$("#dkPayMsg").textContent=checking?"We're checking your payment. Wait a minute and open the app again.":"We didn't get a payment. If your bank shows one, we're checking it: open the app again in a few minutes."})})}
 
   /* ---------- service worker: serves /_blob/ photos from private storage, caches the app ---------- */
   async function startSW(){if(!("serviceWorker" in navigator)||T)return;if(GUEST){navigator.serviceWorker.register("/sw.js").catch(()=>{});return}try{

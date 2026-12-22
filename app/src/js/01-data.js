@@ -11,6 +11,8 @@ const subjOpen = (board, boards, s) =>
     : BOARD_CODES.includes(board)
       ? (boards?.length ? boards : [board]).some((b) => DATA.items.some((i) => i.board === b && i.subj === s && i.c?.p))
       : true;
+// a subject the track does not teach still stays in the plan while the family has lessons of its own choosing in it
+const subjStays = (board, boards, s) => subjOpen(board, boards, s) || !!S.extra?.[s]?.length;
 // boards that teach by age band, not class: each band serves these classes (our levels) with the lessons kept at `item`
 const BOARD_BANDS = {
   nios: {

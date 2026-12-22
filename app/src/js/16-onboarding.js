@@ -70,7 +70,7 @@ const obFromPlan = () =>
       subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
       levels: S.levels,
       // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
-      picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
+      picked: S.setup ? Object.fromEntries([...S.subjects, ...(S.boardSubj || [])].map((x) => [x, 1])) : {},
       hpd: S.hpd || DEF_HPD,
       mode: S.mode || (S.plus ? "booksplus" : "books"),
     }),
@@ -130,7 +130,12 @@ const bandNote = (boards) =>
     .map((b) => `<p class="xs muted">${BOARD_BANDS[b].note}</p>`)
     .join("");
 // a board track starts with the usual four subjects, less the ones its boards have no books for
-const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjOpen(d.board, d.boards, s));
+// a family coming back to a board gets the subjects it had there (S.boardSubj); any other starts with all the board has
+const obBoardSubjects = (d) => {
+  const has = ["math", "eng", "hin", "sci"].filter((s) => subjOpen(d.board, d.boards, s)),
+    had = onBoardTrack() ? [] : has.filter((s) => S.boardSubj?.includes(s));
+  return had.length ? had : has;
+};
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = d.unschool ? "unschool" : isB ? "board" : d.board,
@@ -344,7 +349,7 @@ function obNext() {
   if (d.unschool && (d.interests || []).length < 3)
     return no("Pick at least 3 things " + d.child + " is curious about");
   if (d.unschool) d.subjects = [...DK_OPEN]; // every unschooling family starts on Science, the subject that is open
-  d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
+  d.subjects = d.subjects.filter((x) => subjStays(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
   if (ob.building) return; // a second tap while the plan is being made does nothing
@@ -392,6 +397,7 @@ function obBuild(stay) {
   d.plus = d.mode !== "books";
   const picks = d.interests || [];
   delete d.interests; // S.interests holds interest records (addInterest), not the names picked here
+  if (S.setup && onBoardTrack() && !BOARD_CODES.includes(d.board)) S.boardSubj = S.subjects;
   Object.assign(S, d, { setup: true, since: S.since || today });
   picks.forEach(addInterest);
   ob = null;

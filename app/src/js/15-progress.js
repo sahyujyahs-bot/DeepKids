@@ -332,9 +332,9 @@ function doneHistory() {
        : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Lessons → To finish.</p>`
    }</section>`;
 }
-/* The school year as schools count it: it starts on the 1st of a month (April unless the parent says otherwise) */
+/* The school year as schools in India count it: from 1 April */
 function schoolYear() {
-  const m0 = S.yearStartMonth ?? 3,
+  const m0 = 3,
     t = parse(today),
     y = t.getMonth() >= m0 ? t.getFullYear() : t.getFullYear() - 1,
     start = new Date(y, m0, 1),
@@ -344,12 +344,6 @@ function schoolYear() {
     end: iso(new Date(y + 1, m0, 0)),
     gone: Math.min(1, Math.max(0, (t - start) / (end - start))),
   };
-}
-function yearStartChange(e) {
-  const y = e.target.closest?.("[data-yearstart]");
-  if (!y) return;
-  S.yearStartMonth = +y.value;
-  commit();
 }
 /* Are we on track? For each subject: a school spreads this year's syllabus over the school year, so by now it would have
    covered the same share of topics as the share of the year gone. Compare that with what's done, list what would catch
@@ -392,7 +386,7 @@ function onTrackView() {
     })
     .join("");
   return rows
-    ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[((S.yearStartMonth ?? 3) + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p><label class="xs muted">School year starts in <select class="inp" style="width:auto" data-yearstart="1">${MN.map((n, i) => `<option value="${i}" ${(S.yearStartMonth ?? 3) === i ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>${rows}</div></section>`
+    ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[(3 + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p></div>${rows}</div></section>`
     : "";
 }
 // Progress → Overview: what was started and is not finished yet, each with a Finish button
@@ -1487,6 +1481,10 @@ function chScore(u) {
     ].filter((p) => p[0] !== null),
     w = parts.reduce((a, p) => a + p[1], 0),
     score = w ? Math.round((parts.reduce((a, p) => a + p[0] * p[1], 0) / w) * 100) : null;
+  // marked done by the parent, without going through it here: the day they did that
+  const hand =
+    cov < 1 &&
+    (u.board === "unit" ? fxSt().done[u.c.unit]?.["unit:man"] : rank[statusOf(k)] >= 2 && S.progress[k].updated);
   const last = S.log
     .filter((l) => l.key === k)
     .map((l) => l.date)
@@ -1494,15 +1492,16 @@ function chScore(u) {
   return {
     u,
     cov,
+    done: hand ? "Marked done by the parent" : `${Math.round(cov * 100)}%`,
     acc,
     n,
     r,
     prac,
     score,
     grade: score == null ? "" : GRADE(score),
-    fin: statusOf(k) === "completed" || partsDone(k) >= sessionsFor(u),
-    from: last[0],
-    to: last[last.length - 1],
+    fin: rank[statusOf(k)] >= 2 || partsDone(k) >= sessionsFor(u),
+    from: last[0] || hand,
+    to: last[last.length - 1] || hand,
   };
 }
 function schoolData() {
@@ -1520,7 +1519,7 @@ function schoolData() {
       .map((id) => unitBy("unit|" + id)),
     studied = [
       ...Object.keys(S.progress || {})
-        .filter((k) => done(k) > 0)
+        .filter((k) => done(k) > 0 || rank[statusOf(k)] >= 2)
         .map(unitByK),
       ...fxStarted,
     ].filter((u) => u && u.board !== "gen"),
@@ -1622,7 +1621,7 @@ function schoolView() {
           )
             .map(
               (c) =>
-                `<tr><td><b>${esc(chT(c.u))}</b><br><span class="xs muted">${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</span></td><td>${Math.round(c.cov * 100)}%</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "%"}<span class="xs muted">${c.n ? ` (${c.r}/${c.n})` : ""}</span></td><td>${c.score == null ? "—" : `<b>${c.grade}</b> ${c.score}`}</td></tr>`,
+                `<tr><td><b>${esc(chT(c.u))}</b><br><span class="xs muted">${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</span></td><td>${c.done}</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "%"}<span class="xs muted">${c.n ? ` (${c.r}/${c.n})` : ""}</span></td><td>${c.score == null ? "—" : `<b>${c.grade}</b> ${c.score}`}</td></tr>`,
             )
             .join("")}</table></details>`
         : ""
@@ -1657,7 +1656,7 @@ function transcriptDoc() {
       .filter((x) => x.L.length)
       .map(
         (x) =>
-          `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Chapter</th><th>Board · level</th><th>Dates</th><th>Completed</th><th>Accuracy</th><th>Score</th><th>Grade</th></tr>${x.L.map((c) => `<tr><td>${esc(chT(c.u))}</td><td>${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</td><td>${c.from ? esc(fmt(c.from)) + (c.to && c.to !== c.from ? " – " + esc(fmt(c.to)) : "") : ""}</td><td>${Math.round(c.cov * 100)}%</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "% (" + c.r + "/" + c.n + ")"}</td><td>${c.score ?? "—"}</td><td>${c.grade || "—"}</td></tr>`).join("")}</table>`,
+          `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Chapter</th><th>Board · level</th><th>Dates</th><th>Completed</th><th>Accuracy</th><th>Score</th><th>Grade</th></tr>${x.L.map((c) => `<tr><td>${esc(chT(c.u))}</td><td>${esc(BOARDN[c.u.board] || c.u.book)} · ${esc(lvN(c.u.board, c.u.level))}</td><td>${c.from ? esc(fmt(c.from)) + (c.to && c.to !== c.from ? " – " + esc(fmt(c.to)) : "") : ""}</td><td>${c.done}</td><td>${c.acc == null ? "—" : Math.round(c.acc * 100) + "% (" + c.r + "/" + c.n + ")"}</td><td>${c.score ?? "—"}</td><td>${c.grade || "—"}</td></tr>`).join("")}</table>`,
       )
       .join("") || `<p>No chapters recorded yet.</p>`
   }
@@ -1810,7 +1809,6 @@ function folderPrint() {
 }
 const JOURNEY_TABS = {
   high: "Highlights",
-  board: "Syllabus progress",
   beyond: "Beyond the syllabus",
 };
 function jrView() {
@@ -1825,17 +1823,6 @@ function jPart(p) {
       W = workOf().slice(-6).reverse();
     if (Qs.length || W.length)
       h += `<section class="sec"><div class="sech"><h3>Highlights</h3></div>${Qs.map((q) => `<div class="quote ${subjClass(q.u.subj)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`).join("")}${thumbs(W)}</section>`;
-  }
-  if (p === "board") {
-    const bs = boardsOn();
-    if (bs.length)
-      h += `<section class="sec"><div class="sech"><h3>${JOURNEY_TABS.board}</h3><span class="xs muted">school year from ${fmt(AY0())}</span></div>${bs
-        .map((b) => {
-          const R = S.subjects.map((s) => ({ s, r: boardRows(s, b) })).filter((x) => x.r);
-          if (!R.length) return "";
-          return `<div class="card"><b class="heading">${BOARDS[b]}</b>${R.map(({ s, r }) => `<div class="col" style="gap:4px"><div class="sech"><span class="sm" style="font-weight:700">${SUBJ[s]}</span><span class="xs ${r.behind.length ? "" : "muted"}" style="${r.behind.length ? "color:var(--bad);font-weight:800" : ""}">${r.behind.length ? `${r.behind.length} behind` : r.done.length >= r.exp ? "On track" : ""} · ${r.done.length} of ${r.us.length}</span></div><div class="bar ${subjClass(s)}"><span style="width:${(r.done.length / r.us.length) * 100}%;background:var(--c)"></span></div></div>`).join("")}</div>`;
-        })
-        .join("")}</section>`;
   }
   if (p === "beyond") {
     const beyond = S.log.filter((l) => l.kind === "free"),
@@ -1992,24 +1979,6 @@ function quotes(filter) {
   });
   return out;
 }
-const AY0 = () => {
-  const d = parse(today),
-    y = d.getMonth() >= 3 ? d.getFullYear() : d.getFullYear() - 1;
-  return iso(new Date(y, 3, 1));
-};
-function boardRows(s, b) {
-  const us = collateAt(s, S.levels[s]).board.filter((u) => u.board === b);
-  if (!us.length) return null;
-  const frac = Math.min(1, Math.max(0, (parse(today) - parse(AY0())) / (365 * 864e5))),
-    exp = Math.round(us.length * frac);
-  return {
-    us,
-    exp,
-    done: us.filter((u) => rank[statusOf(u.k)] >= 2),
-    prog: us.filter((u) => statusOf(u.k) === "learning"),
-    behind: us.slice(0, exp).filter((u) => rank[statusOf(u.k)] < 2),
-  };
-}
 function jsubView() {
   const s = ui.sheet.s,
     x = subjStats(s);
@@ -2057,11 +2026,6 @@ function jsubView() {
           `<div class="quote ${subjClass(s)}"><span class="eyebrow">${esc(q.q || "")}</span><p>“${esc(q.a)}”</p><span class="xs muted">${esc(q.u.title)}</span></div>`,
       )
       .join("")}${thumbs(W)}</section>`;
-  boardsOn().forEach((b) => {
-    const r = boardRows(s, b);
-    if (!r) return;
-    h += `<section class="card"><h3 class="heading">${BOARDS[b]}</h3><p class="xs muted">By this point in the school year, about ${r.exp} of ${r.us.length} chapters would usually be done.</p>${r.behind.length ? `<div><span class="eyebrow err">Not done yet, but due by now</span><div class="row mt6">${r.behind.map((u) => `<button class="chip" data-act="chapter" data-k="${u.k}">${esc(u.title)}</button>`).join("")}</div></div>` : `<p class="sm" style="font-weight:700;color:var(--good)">On track for this point in the year.</p>`}${r.prog.length ? `<div><span class="eyebrow">In progress</span><div class="row mt6">${r.prog.map((u) => `<button class="chip" data-act="chapter" data-k="${u.k}">${esc(u.title)}</button>`).join("")}</div></div>` : ""}</section>`;
-  });
   const fr = [...new Set(logs.filter((l) => l.kind === "free").map((l) => l.title))];
   if (fr.length)
     h += `<section class="card"><h3 class="heading">Learned beyond the syllabus</h3><div class="row">${fr.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></section>`;
@@ -2187,16 +2151,7 @@ function overviewView() {
    ${rfCard()}
    <section class="sec"><h2>More about each subject</h2>${S.subjects.map((s) => menu(`data-act="jsub" data-s="${s}"`, face("var(--forest)", hsh(s) % 14, "happy"), SUBJ[s], "Every topic, the time spent and the learning path")).join("")}</section>
    <section class="sec"><h2>How we compare with school</h2>${menu('data-act="seg" data-k="journey" data-v="school"', face("var(--peri)", 9, "calm"), "See the comparison", "Only if you want it. Also the school report and tests")}</section>
-   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn || W ? `${Qn} answers in ${kid}'s words · ${W} photos` : "Answers and photos of work")}${
-     S.board !== "combined" && boardsOn().length > 1
-       ? menu(
-           'data-act="jrsheet" data-p="board"',
-           face("var(--sky)", 13, "calm"),
-           JOURNEY_TABS.board,
-           "What's done and what's due",
-         )
-       : ""
-   }${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
+   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn || W ? `${Qn} answers in ${kid}'s words · ${W} photos` : "Answers and photos of work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */

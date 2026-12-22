@@ -19,6 +19,18 @@ function mainMates(k) {
     (a, b) => off(a) - off(b) || alike(b) - alike(a) || shared(a) - shared(b),
   );
 }
+// a family on the DeepKids track adds a book chapter to its plan: these are our own units on the same topic, the closest
+// few, which come right after it. The rest are on the chapter's page
+const unitsWith = (k) =>
+  onDkTrack() && !k.startsWith("unit|")
+    ? mainMates(k)
+        .slice(0, 3)
+        .map((u) => u.k)
+    : [];
+const unitsWithSay = (k) => {
+  const n = unitsWith(k).length;
+  return n ? ` ${n} DeepKids unit${n > 1 ? "s" : ""} on the same topic come${n > 1 ? "" : "s"} right after it.` : "";
+};
 /* Runs on every draw: notices what was just finished on another track, and puts its lesson on the main track next. S.cross.seen
    keeps each finished lesson with the one it led to (to), whether that was put in the queue here (put), and the family's
    answer (did). What was finished before the family came to this main track is only noted: nothing is asked about it. */

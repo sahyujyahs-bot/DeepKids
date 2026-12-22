@@ -1006,6 +1006,12 @@ function dateWords(t) {
     if (iso(dt) < addDays(today, -30)) dt = new Date(now.getFullYear() + 1, mo, d);
     return iso(dt);
   }
+  // the weekend is its Saturday (from Sunday morning, today); its Sunday is added in localParse
+  if (/\bweekend\b/.test(t)) {
+    const wd = now.getDay(),
+      sat = addDays(today, wd ? 6 - wd : 0);
+    return /\bnext weekend\b/.test(t) ? addDays(sat, wd ? 7 : 6) : sat;
+  }
   m = new RegExp(DAYRE).exec(t);
   if (!m) return null;
   let k = (DAYW[m[1]] - now.getDay() + 7) % 7;
@@ -1014,12 +1020,29 @@ function dateWords(t) {
 }
 const dayNames = (t) =>
   [...t.toLowerCase().matchAll(new RegExp(DAYRE, "g"))].map((m) => DAYW[m[1]]).filter((v, i, a) => a.indexOf(v) === i);
+// "a trip Saturday and Sunday", "this Tue and Thu": days named for one time only
+const onceDays = (l) =>
+  dayNames(l).length > 1 &&
+  !/\b(every|each|weekly)\b|\b(sun|mon|tues|wednes|thurs|fri|satur)days\b/.test(l) &&
+  (/\b(this|next|coming)\b/.test(l) || (OUTW.test(l) && !CLASSW.test(l)));
+// the other days of a plan for one time only: the weekend's Sunday, or the later days named
+function moreDates(t, first) {
+  const l = t.toLowerCase();
+  if (!first) return [];
+  if (/\bweekend\b/.test(l)) return parse(first).getDay() === 6 ? [addDays(first, 1)] : [];
+  if (!onceDays(l)) return [];
+  return dayNames(l)
+    .map((d) => addDays(first, (d - parse(first).getDay() + 7) % 7))
+    .filter((d) => d !== first)
+    .sort();
+}
 function recurring(t) {
   const l = t.toLowerCase();
   if (/\bevery ?day\b|\bdaily\b|\beach day\b/.test(l)) return [0, 1, 2, 3, 4, 5, 6];
   if (/\bweek ?days\b|\bmon(day)?\s*(-|–|to)\s*fri(day)?\b/.test(l)) return [1, 2, 3, 4, 5];
-  if (/\bweekends?\b/.test(l)) return [0, 6];
+  if (/\bweekends\b|\b(every|each) weekend\b/.test(l)) return [0, 6]; // "this weekend" is one weekend, not every one
   const D = dayNames(l);
+  if (onceDays(l)) return null;
   if (
     D.length &&
     (/\bevery\b|\beach\b|\bweekly\b|\b(sun|mon|tues|wednes|thurs|fri|satur)days\b/.test(l) || D.length > 1)
@@ -1185,7 +1208,7 @@ function localParse(text) {
       if (!it.start && type !== "outing")
         asks.push({ i: items.length, need: "time", q: `What time is ${title}? (e.g. 5 to 6 pm)` });
     }
-    items.push(it);
+    items.push(it, ...(days || type === "todo" ? [] : moreDates(seg, date)).map((d) => ({ ...it, date: d })));
   });
   return { items, asks };
 }
@@ -1518,34 +1541,16 @@ function whenOf(txt) {
     W = { one: 1, an: 1, a: 1, two: 2, three: 3, half: 0.5 },
     hx = /(\d+(?:\.\d+)?|one|two|three|an|a|half)\s*(?:hours?|hrs?)/.exec(t),
     dur = /half an hour/.test(t) ? 30 : hx ? (W[hx[1]] ?? +hx[1]) * 60 : +(/(\d+)\s*min/.exec(t) || [])[1] || 0;
-  let days = null;
-  if (/every ?day|daily|each day/.test(t)) days = [0, 1, 2, 3, 4, 5, 6];
-  else if (/week ?days|mon(day)?\s*(-|–|to)\s*fri/.test(t)) days = [1, 2, 3, 4, 5];
-  else if (/weekends?/.test(t)) days = [0, 6];
-  else {
-    const D = [
-      ["sun", 0],
-      ["mon", 1],
-      ["tue", 2],
-      ["wed", 3],
-      ["thu", 4],
-      ["fri", 5],
-      ["sat", 6],
-    ]
-      .filter(([k]) => new RegExp("\\b" + k + "[a-z]*").test(t))
-      .map((x) => x[1]);
-    if (D.length && (/every|on |\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*s\b/.test(t) || D.length > 1)) days = D;
-  }
-  return { start: T[0] ? f(T[0]) : null, end: T[1] ? f(T[1]) : null, days, dur };
+  return { start: T[0] ? f(T[0]) : null, end: T[1] ? f(T[1]) : null, dur };
 }
 const RESTW = /\b(nap|naps|napping|sleep|sleeps|sleeping|rest|rests|resting)\b/i;
 function fixItem(x) {
   if (["have", "update"].includes(x.type)) return x;
   const txt = [x.title, x.note].join(" "),
-    w = whenOf(txt);
-  if (x.date && !/every|daily/i.test(txt)) w.days = null;
+    w = whenOf(txt),
+    days = x.date ? null : recurring(txt);
   if (RESTW.test(txt) && ["todo", "note", "chore", "reminder"].includes(x.type)) x.type = "rest";
-  if (!x.days?.length && w.days) x.days = w.days;
+  if (!x.days?.length && days) x.days = days;
   if (!x.start && w.start) {
     x.start = w.start;
     if (!x.end && w.end) x.end = w.end;

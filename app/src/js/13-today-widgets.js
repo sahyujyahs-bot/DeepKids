@@ -155,11 +155,32 @@ function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
   }
   return out;
 }
+// what an Unschooling family put in its plan itself, in its own order, until it is finished
+const chosenLeft = () => (S.chosen || []).map(unitByK).filter((u) => u && rank[statusOf(u.k)] < 2);
+// the book chapters among them (Today's picks are DeepKids units, so these have rows of their own)
+const chosenRows = () =>
+  chosenLeft()
+    .filter((u) => u.board !== "unit")
+    .map((u) =>
+      taskRow({
+        u,
+        ty: "les",
+        title: chT(u),
+        sub: unitTrack(u),
+        state: statusOf(u.k) === "learning" ? "going" : "none",
+        open: `data-act="chapter" data-k="${esc(u.k)}"`,
+        go: statusOf(u.k) === "learning" ? "Go on" : "Start",
+      }),
+    );
 function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
     L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
-    // first, what goes deeper into something they finished on another track
+    // first, what goes deeper into something they finished on another track, then what the family added to its plan
     out = crossNext().map((x) => ({ id: x.to.c.unit, why: `Goes deeper into ${x.from.title}` }));
+  chosenLeft().forEach((u) => {
+    if (u.board === "unit" && uwState(u.c.unit) === "none" && !out.some((o) => o.id === u.c.unit))
+      out.push({ id: u.c.unit, why: "You added this" });
+  });
   for (let i = 0; out.length < 2 && i < Math.min(2, L.length); i++) {
     const l = L[(first ? i : seed * 2 + i) % L.length],
       free = l.ids.filter((id) => uwState(id) === "none" && !out.some((o) => o.id === id));
@@ -394,11 +415,17 @@ const planSessions = () =>
     : upcoming();
 // Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
 const uwQueue = () =>
-  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${uwReorder(
-    Object.keys(DATA.units)
-      .map((id) => unitBy("unit|" + id))
-      .filter((u) => u && uwState(u.c.unit) === "none"),
-  )
+  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${chosenRows().join("")}${[
+    ...new Set([
+      ...chosenLeft().filter((u) => u.board === "unit"),
+      ...uwReorder(
+        Object.keys(DATA.units)
+          .map((id) => unitBy("unit|" + id))
+          .filter(Boolean),
+      ),
+    ]),
+  ]
+    .filter((u) => uwState(u.c.unit) === "none")
     .slice(0, 12)
     .map((u) => uwRow(u.c.unit))
     .join("")}</div></section>`;
@@ -454,7 +481,7 @@ function unschoolToday() {
     ui.uxFirst && !ui.shuf
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div><div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
+  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div>${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
 }
 Object.assign(ACT, {
   uwprep(b) {

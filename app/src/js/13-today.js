@@ -395,18 +395,19 @@ const ADDJOB = {
   class: "It goes on the calendar every week. Mark it done on Today and the hours build up as a skill.",
   interest: "Kept for your child, linked to topics you can add to the plan. Not put on the calendar.",
   todo: "It shows on that day's list on Today.",
-  outing: "It goes on the calendar. Afterwards DeepKids asks how it went and counts it as learning.",
+  outing:
+    "It goes on the calendar, once or every weekend. Afterwards DeepKids asks how it went and counts it as learning.",
   did: "Counted as learning: linked to the topics it teaches, in hours, in History and on the transcript.",
   went: "Counted as learning: linked to the topics it teaches, in hours, in History and on the transcript.",
   remind: "It shows on Today at that time.",
   rest: "A routine on the calendar. Lessons are planned around it.",
-  other: "It goes on the calendar on that day, and lessons fit around it.",
+  other: "It goes on the calendar, and lessons fit around it.",
   have: "It goes on HomeShelf, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
 };
 // the kind chosen in Add by hand, with who and how often it repeats (the kind's own default until changed)
 function qaPick() {
   const kd = ui.qkind || "class",
-    repeats = ["class", "remind", "rest"].includes(kd);
+    repeats = ["class", "outing", "remind", "rest", "other"].includes(kd);
   return {
     kd,
     repeats,

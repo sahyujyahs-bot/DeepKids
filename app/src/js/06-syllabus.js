@@ -61,9 +61,11 @@ function addedUnits(subj, lvl) {
   if (lvl !== S.levels[subj]) return [];
   // the plan follows one board, so a chapter of another board the family has on is still an extra
   const ex = (S.extra || {})[subj] || [],
-    main = [...boardsOn(), ...BORROW()].find((b) =>
-      DATA.items.some((i) => i.board === b && i.subj === subj && i.level === bandItem(b, lvl)),
-    );
+    main =
+      subjOpen(S.board, boardsOn(), subj) &&
+      [...boardsOn(), ...BORROW()].find((b) =>
+        DATA.items.some((i) => i.board === b && i.subj === subj && i.level === bandItem(b, lvl)),
+      );
   return [...DATA.items, ...myBookItems(), ...liveItems()].filter(
     (i) => i.subj === subj && ex.includes(i.k) && !(i.board === main && i.level >= lvl),
   );
@@ -98,6 +100,7 @@ function plannedAt(s, l) {
   }
   const c = collateAt(s, l),
     m = modeOf();
+  if (!subjOpen(S.board, boardsOn(), s)) return orderUnits(s, [], c.ex, 1); // only what the family added
   let base = [];
   for (const b of [...boardsOn(), ...BORROW()]) {
     const u = c.board.filter((i) => i.board === b);

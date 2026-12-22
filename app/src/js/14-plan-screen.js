@@ -242,6 +242,7 @@ const PLANKEYS = [
   "interests",
   "plus",
   "subjects",
+  "boardSubj",
   "levels",
   "picked",
   "hpd",
@@ -324,7 +325,8 @@ function subjectsCard() {
   const word = obLvlWord({ board: S.board }),
     cards = visSubj(S.board)
       .map((k) => {
-        const open = subjOpen(S.board, boardsOn(), k),
+        const taught = subjOpen(S.board, boardsOn(), k),
+          open = taught || S.subjects.includes(k), // or only the lessons the family added
           on = S.subjects.includes(k),
           st = S.board === "waldorf" ? "" : subjState(S.board, boardsOn(), k)[0],
           head = `<div class="sech"><div style="min-width:0"><h4>${SUBJ[k]}</h4>${st && st !== "Opening soon" ? `<span class="xs muted">${esc(st)}</span>` : ""}</div>${open ? `<button class="btn sm ${on ? "" : "soft"}" aria-pressed="${on}" data-act="subtog" data-s="${k}">${on ? "✓ Added" : "+ Add"}</button>` : `<span class="pill">Opening soon</span>`}</div>`;
@@ -334,9 +336,9 @@ function subjectsCard() {
             : [1, 2, 3, 4, 5],
           l = S.levels[k],
           cur = schedule(k).filter((x) => x.u.level === l);
-        return `<div class="card subjset ${subjClass(k)}">${head}<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
+        return `<div class="card subjset ${subjClass(k)}">${head}${taught ? `<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>` : ""}
      <div class="row"><select class="inp" style="width:auto;height:40px" id="hpd-${k}" data-hpd="${k}" aria-label="${SUBJ[k]} hours a day">${[0.25, 0.5, 0.75, 1, 1.5, 2, 3].map((v) => `<option value="${v}" ${hpdOf(k) === v ? "selected" : ""}>${v} h a day</option>`).join("")}</select><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((dd) => `<button aria-pressed="${daysOf(k).includes(dd)}" data-act="day" data-s="${k}" data-d="${dd}">${DAYN[dd]}</button>`).join("")}</div></div>
-     <p class="xs muted">${cur.length} lesson days left at this ${word.toLowerCase()}${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
+     <p class="xs muted">${taught ? `${cur.length} lesson days left at this ${word.toLowerCase()}` : "Only the chapters you added yourself"}${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
       })
       .join("");
   return `<section class="sec" id="paceSec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Add a subject, then set its class, time and days</span></div><div class="col" style="gap:12px">${cards}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
@@ -697,12 +699,13 @@ function planLesson(s, k) {
     S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
 }
 // puts a lesson in its subject's queue. "first": the very front; "soon": right after whatever is already started, ahead of
-// everything not begun; "last": after all of this class's topics
+// everything not begun; "last": after all of this class's topics. A book chapter brings our units on its topic with it
 function qPlace(s, k, where) {
   planLesson(s, k);
-  const nx = ((S.next || {})[s] || []).filter((x) => x !== k),
+  const put = [k, ...unitsWith(k)],
+    nx = ((S.next || {})[s] || []).filter((x) => !put.includes(x)),
     cur = plannedAt(s, S.levels[s])
-      .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
+      .filter((z) => rank[statusOf(z.k)] < 2 && !put.includes(z.k))
       .map((z) => z.k),
     all = [...new Set([...nx, ...cur])],
     begun = all.filter((x) => statusOf(x) === "learning");
@@ -710,15 +713,22 @@ function qPlace(s, k, where) {
     ...(S.next || {}),
     [s]:
       where === "first"
-        ? [k, ...nx]
+        ? [...put, ...nx]
         : where === "soon"
-          ? [...begun, k, ...nx.filter((x) => !begun.includes(x))]
-          : [...all, k],
+          ? [...begun, ...put, ...nx.filter((x) => !begun.includes(x))]
+          : [...all, ...put],
   };
-  S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
+  S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => !put.includes(x)) };
+  if (S.unschool) {
+    const had = (S.chosen || []).filter((x) => !put.includes(x));
+    S.chosen = where === "last" ? [...had, ...put] : [...put, ...had];
+  }
 }
 // takes a lesson out of the order the family set; it goes back to its own place in the plan
-const qDrop = (s, k) => (S.next = { ...(S.next || {}), [s]: ((S.next || {})[s] || []).filter((x) => x !== k) });
+function qDrop(s, k) {
+  S.next = { ...(S.next || {}), [s]: ((S.next || {})[s] || []).filter((x) => x !== k) };
+  if (S.chosen) S.chosen = S.chosen.filter((x) => x !== k);
+}
 function qPut(ty, s, r, where) {
   const key = r.slice(r.indexOf(":") + 1);
   if (ty === "les") {
@@ -749,7 +759,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -1802,7 +1812,7 @@ ${routinesText()}${keepInMind()}
 The parent wrote the message below${D_.files?.length ? " and attached photos (they may be WhatsApp screenshots, notes, timetables or receipts)" : ""}${D_.chat?.length ? ". It ends with their answers to your earlier questions" : ""}.
 Pull out every class, tuition, online class, outing, rest or nap, meal, chore, to-do, exam, reminder, and every learning item the family owns (books, games, electronics, equipment, tools). Also pull out anything the child already did, made or experienced (cooked, gardened, built, visited, watched, played): type "did"; and anything the child said or asked: type "said". Give these their date and, if told, "mins".
 Rules:
-- Anything that repeats ("every day", "weekdays", "on Mondays") is weekly, with "days" as numbers, 0 = Sunday to 6 = Saturday. "Every day" is [0,1,2,3,4,5,6]; "weekdays" is [1,2,3,4,5]. Never make a repeating thing a todo.
+- Anything that repeats ("every day", "weekdays", "on Mondays") is weekly, with "days" as numbers, 0 = Sunday to 6 = Saturday. "Every day" is [0,1,2,3,4,5,6]; "weekdays" is [1,2,3,4,5]. Never make a repeating thing a todo. Only "every weekend" or "weekends" repeats. "This weekend", "next weekend" and a trip on Saturday and Sunday happen once: one item for each day, with its "date" and "days" null.
 - Rest, naps, sleep and meals are type "rest" or "meal" with a start and end. A time given relative to something ("1 hour rest after tuition") gets real times worked out from that thing's end time, on the same days.
 - Times are 24-hour HH:MM. "4pm-5pm" is 16:00–17:00. If only a length is given, set end from it.
 - If an item is already in the list above, leave it out. If the message changes one (new time, new days), return {"type":"update","id":"<its id>", with the new fields}.
@@ -2197,7 +2207,7 @@ Object.assign(ACT, {
     }, 2500);
     sfx("ok");
     toast(
-      `${b.dataset.w === "first" ? "Put first" : "Added at the end"}: no. ${n} in the ${ty === "les" ? SUBJ[b.dataset.s] : WORK_TYPES[ty][0].toLowerCase()} queue. See Plan → Queue.`,
+      `${b.dataset.w === "first" ? "Put first" : "Added at the end"}: no. ${n} in the ${ty === "les" ? SUBJ[b.dataset.s] : WORK_TYPES[ty][0].toLowerCase()} queue.${ty === "les" ? unitsWithSay(r.slice(4)) : ""} See Plan → Queue.`,
       4500,
     );
     render();
@@ -2295,7 +2305,7 @@ Object.assign(ACT, {
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
-    if (!subjOpen(S.board, boardsOn(), s)) return toast(`${SUBJ[s]} is not open on this track yet`);
+    if (!on && !subjOpen(S.board, boardsOn(), s)) return toast(`${SUBJ[s]} is not open on this track yet`);
     if (on && S.subjects.length < 2) {
       sfx("no");
       toast("Keep at least one subject");

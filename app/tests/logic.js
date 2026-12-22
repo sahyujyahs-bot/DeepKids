@@ -524,6 +524,155 @@ const say = (ok, what, more) => {
     return x ? [qPut("les", "sci", "les:" + x.k, "first"), qPos(unitBy(x.k)), nextUp("sci").u.k === x.k] : "none";
   });
   say(r === "none" || (r[1] === 1 && r[2]), "a chapter from the family's second board can be added to the queue", r);
+  // one plan: a book chapter added on the DeepKids track goes in the queue with our units on its topic
+  await family();
+  r = await p.evaluate(() => {
+    const k = DATA.items.find((i) => i.board === "ncert" && i.level === 3 && i.title === "Getting to Know Plants").k,
+      n = qPut("les", "sci", "les:" + k, "first"),
+      top = lessonOrder("sci").slice(0, 4);
+    return {
+      n,
+      k,
+      top: top.map((u) => u.k),
+      say: unitsWithSay(k),
+      links: unitBy(k).c.units.map((x) => "unit|" + x.id),
+    };
+  });
+  say(
+    r.n === 1 && r.top[0] === r.k && r.top.slice(1).every((k) => r.links.includes(k)) && /3 DeepKids units/.test(r.say),
+    "a board chapter on the DeepKids track is no. 1, our units on it next",
+    r,
+  );
+  r = await p.evaluate(() => {
+    const m = DATA.items.find((i) => i.board === "ncert" && i.subj === "math" && i.level === 3).k,
+      n = qPut("les", "math", "les:" + m, "first");
+    ui.prof = "plan";
+    openSheet({ mode: "profile" });
+    const card = document.querySelector('[data-act="subtog"][data-s="math"]')?.closest(".card").innerText;
+    sheet.close();
+    return [n, S.subjects.join(), plannedUnits("math").length, card];
+  });
+  say(
+    r[0] === 1 && r[1] === "sci,math" && r[2] === 1 && /chapters you added yourself/.test(r[3]),
+    "a Maths chapter joins a DeepKids plan alone, without the rest of the book",
+    r,
+  );
+  await family({ unschool: true });
+  r = await p.evaluate(() => {
+    const k = DATA.items.find((i) => i.board === "ncert" && i.level === 3 && i.title === "Getting to Know Plants").k;
+    qPut("les", "sci", "les:" + k, "last");
+    render();
+    const today_ = document.querySelector("#main").innerText;
+    return [
+      /Getting to Know Plants/.test(today_),
+      uwPicksFresh(dayNo + 1)[0],
+      /Getting to Know Plants/.test(uwQueue()),
+    ];
+  });
+  say(r[0] && r[1].why === "You added this" && r[2], "an Unschooling family sees the chapter and its units too", r);
+
+  // back to a board: the subjects and classes the family had there
+  await family({ ...NCERT, subjects: ["math", "sci"], levels: { math: 2, sci: 3 } });
+  for (const t of ["combined", "board"]) {
+    await p.evaluate(() => {
+      ui.prof = "plan";
+      openSheet({ mode: "profile" });
+    });
+    await p.click(`[data-act="trackset"][data-t="${t}"]`);
+    r = await p.evaluate(() => document.querySelector(".planupdate").innerText);
+    await p.click('[data-act="planupdate"]');
+  }
+  const back = await p.evaluate(() => [S.subjects.join(), S.levels.math]);
+  say(/Maths added/.test(r) && back[0] === "math,sci" && back[1] === 2, "back on a board, Maths is offered again", [
+    r,
+    back,
+  ]);
+
+  // weekends: one, or every one
+  r = await p.evaluate(() => {
+    const f = (t) =>
+      localParse(t)
+        .items.map((x) => [x.type, x.date ? parse(x.date).getDay() : "", (x.days || []).join("")].join(":"))
+        .join(" ");
+    return [
+      "Goa this weekend",
+      "trip Saturday and Sunday",
+      "Swimming every weekend 5 pm",
+      "Buy shoes this weekend",
+      "Chess Sat and Sun 5 pm",
+    ].map(f);
+  });
+  say(
+    /^todo:\d:$/.test(r[0]) &&
+      /^outing:6: outing:0:$/.test(r[1]) &&
+      r[2] === "class::06" &&
+      /^todo:\d:$/.test(r[3]) &&
+      r[4] === "class::60",
+    '"this weekend" is one weekend, "every weekend" repeats',
+    r,
+  );
+  await p.evaluate(() => {
+    ui.qkind = "outing";
+    ui.qrep = null;
+    openSheet({ mode: "qadd", kind: "outing" });
+  });
+  say(
+    await p.$('#sheet [data-act="qrep"][data-r="we"], dialog [data-act="qrep"][data-r="we"]'),
+    "an outing can repeat on weekends",
+  );
+  await p.evaluate(() => sheet.close());
+
+  // a chapter marked done by hand is on the transcript, and says so
+  await family(NCERT);
+  r = await p.evaluate(() => {
+    const u = plannedUnits("sci")[0];
+    markLearnt(u);
+    const D = transcriptDoc();
+    return [
+      D.includes(esc(chT(u))),
+      D.includes("Marked done by the parent"),
+      D.includes("NaN") || D.includes("undefined"),
+    ];
+  });
+  say(r[0] && r[1] && !r[2], "a chapter marked done by hand is on the transcript", r);
+
+  // a payment, and a message that waited for credits
+  r = await p.evaluate(() => [payFailMsg({ code: "paid_unconfirmed" }), payFailMsg()]);
+  say(
+    /checking your payment/.test(r[0]) && !/Nothing was charged/.test(r.join()),
+    "a payment is never called not charged",
+    r,
+  );
+  r = await p.evaluate(() => {
+    const was = SAMPLE;
+    let ran = 0;
+    SAMPLE = { json: async () => (ran++, { items: [] }) };
+    S.aiPlan = "on";
+    S.pendAI = { text: "Something odd", at: 1 };
+    tab = "week";
+    ui.seg = { week: "days" };
+    ui.addmode = "say";
+    commit();
+    const ask = document.querySelector("#main").innerText.includes("Shall AI read this message?");
+    document.querySelector('[data-act="penddrop"]').click();
+    const gone = !S.pendAI && !document.querySelector('[data-act="pendread"]');
+    SAMPLE = was;
+    delete S.aiPlan;
+    ui.addmode = null;
+    return [ask, ran, gone];
+  });
+  say(r[0] && r[1] === 0 && r[2], "a message that waited for credits is read only when the parent says so", r);
+
+  // clearing a drawing clears the kept picture
+  r = await p.evaluate(() => {
+    const pad = "ncert|x|3|1#w1|0-2";
+    lsSet(padKey(pad), "data:,x");
+    setA("ncert|x|3|1#w1", "0-2", today);
+    ACT.clearpad({ dataset: { pad } });
+    return [lsGet(padKey(pad)), answerOf("ncert|x|3|1#w1", "0-2")];
+  });
+  say(!r[0] && !r[1], "Clear removes the kept drawing", r);
+
   say(!errs.length, "no errors on the way", errs);
   console.log(fails ? `${fails} failed` : "all the rules hold");
   await b.close();

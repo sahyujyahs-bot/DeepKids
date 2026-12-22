@@ -1082,6 +1082,9 @@ function topicRow(u) {
 // the family chose to do this unit on this day: it goes in front of that day's other lessons, which move later the same day
 function chooseDay(s, k, date) {
   planLesson(s, k);
+  unitsWith(k)
+    .reverse()
+    .forEach((x) => qPlace(s, x, "soon"));
   S.now = { ...(S.now || {}), [date]: [...new Set([...(S.now?.[date] || []), k])] };
   commit();
 }
@@ -1578,12 +1581,12 @@ Object.assign(ACT, {
   fmorrow(b, e, a, k) {
     chooseDay(b.dataset.s, k, addDays(today, 1));
     sfx("ok");
-    toast("Added to tomorrow's plan");
+    toast("Added to tomorrow's plan." + unitsWithSay(k));
   },
   fqueue(b, e, a, k) {
     qPut("les", b.dataset.s, "les:" + k, "last");
     sfx("ok");
-    toast("Added to the end of the queue");
+    toast("Added to the end of the queue." + unitsWithSay(k));
   },
   pin(b, e, a, k) {
     const s = b.dataset.s;

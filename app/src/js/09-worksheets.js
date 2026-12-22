@@ -1337,6 +1337,7 @@ function quizBtns(k, n, i, q) {
   return `<div class="row" style="gap:6px;margin:4px 0 8px">${b(1, "Got it")}${b(0, "Not yet")}</div>`;
 }
 const padKey = (p) => "dk-pad-" + (ACC || "guest") + "-" + p;
+const padOf = (p) => p.split(/\|(?=[^|]*$)/); // a drawing box's worksheet and question
 function ansHtml(it, v, pad) {
   try {
     return ansHtml_(it, v, pad);
@@ -1538,7 +1539,7 @@ function initPads() {
         g.drawImage(c, 0, 0, s.width, s.height);
         lsSet(key, s.toDataURL("image/jpeg", 0.7));
       } catch (e) {}
-      const [k, id] = c.dataset.pad.split(/\|(?=[^|]*$)/);
+      const [k, id] = padOf(c.dataset.pad);
       if (!answerOf(k, id)) {
         setA(k, id, today);
         save();
@@ -1754,8 +1755,10 @@ Object.assign(ACT, {
     commit();
   },
   clearpad(b, e, a, k) {
-    const c = document.querySelector(`canvas[data-pad="${CSS.escape(b.dataset.pad)}"]`);
-    if (c) c.getContext("2d").clearRect(0, 0, c.width, c.height);
+    const [key, id] = padOf(b.dataset.pad);
+    lsDel(padKey(b.dataset.pad)); // the kept picture goes too, or it comes back
+    if (S.ans[key]) delete S.ans[key][id];
     sfx("flip");
+    commit();
   },
 });
