@@ -147,6 +147,8 @@ const rfTitle = (k) => {
   const u = unitByK(k);
   return u ? chT(u) : k;
 };
+// can this lesson be asked about? A DeepKids unit always can; a book chapter only when it has questions on its ideas
+const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
 // the units with a refresher to do: g is open (started, not finished), learn (completed, not mastered) or keep (mastered,
 // due to keep fresh)
 function rfQueue(date) {
@@ -162,7 +164,7 @@ function rfQueue(date) {
       g = m.open ? "open" : right >= RF_PER ? "keep" : completed ? "learn" : null;
     if (!g) return;
     if (g === "keep" && m.last && Math.round((parse(date) - parse(m.last)) / 864e5) < gap) return;
-    if (!rfIsDk(k) && !qBank(unitByK(k) || {}).some((x) => !x.rote)) return;
+    if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
   };
   Object.keys(DATA.units || {}).forEach(

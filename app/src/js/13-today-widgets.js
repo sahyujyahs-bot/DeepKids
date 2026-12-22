@@ -158,8 +158,9 @@ function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
 function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
     L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
-    out = [];
-  for (let i = 0; i < Math.min(2, L.length); i++) {
+    // first, what goes deeper into something they finished on another track
+    out = crossNext().map((x) => ({ id: x.to.c.unit, why: `Goes deeper into ${x.from.title}` }));
+  for (let i = 0; out.length < 2 && i < Math.min(2, L.length); i++) {
     const l = L[(first ? i : seed * 2 + i) % L.length],
       free = l.ids.filter((id) => uwState(id) === "none" && !out.some((o) => o.id === id));
     if (free.length) out.push({ id: free[first ? 0 : (seed * 3) % free.length], why: l.why });

@@ -2302,6 +2302,19 @@ function fxUnitStOf(k) {
     ? "learning"
     : "none";
 }
+// the day a unit was finished: when the family marked it, or the last day a part of it was done
+function fxFinishedOn(id) {
+  const D = fxSt().done[id] || {};
+  return (
+    D["unit:man"] ||
+    Object.keys(D)
+      .filter((k) => k.startsWith("at:"))
+      .map((k) => D[k])
+      .sort()
+      .at(-1) ||
+    ""
+  );
+}
 // Today ticks a unit's lesson done when its day's parts are all done, or the day's time is used up, whichever comes first
 function fxLogSession(id) {
   const u = unitBy("unit|" + id),
@@ -2354,7 +2367,7 @@ const FXWT = {
   experiments: "exp",
   projects: "proj",
   activities: "act",
-  games: "act",
+  games: "game",
   challenges: "act",
 };
 function fxTrack(rungs, s, l) {

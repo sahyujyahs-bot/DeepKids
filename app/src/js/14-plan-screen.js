@@ -329,6 +329,7 @@ const WORK_TYPES = {
   proj: ["Projects", "🧩"],
   exp: ["Experiments", "🧪"],
   act: ["Activities", "✂️"],
+  game: ["Games", "🎯"],
   ws: ["Worksheets", "📝"],
   qz: ["Quizzes", "❓"],
 };
@@ -503,40 +504,52 @@ function boardWorkItems(all) {
   return out;
 }
 // On the DeepKids and Unschooling tracks the projects, experiments, activities and worksheets are DeepKids' own (parts of
-// its units); a board's own come only on that board's track
+// its units); a board's own come only on that board's track.
+// A finished unit still offers what it had left to do with the hands or on paper (left), the unit finished last first
 function workItems(all) {
   const out = onBoardTrack() && !S.unschool ? boardWorkItems(all) : [],
-    up = new Set(all ? upcomingKeys() : []);
+    up = new Set(all ? upcomingKeys() : []),
+    W = weekSt(),
+    queued = new Set(Object.keys(W).flatMap((k) => (W[k].q ? k.slice(0, k.lastIndexOf("|")) : []))),
+    left = [];
   Object.keys(DATA.units || {}).forEach((id) => {
     const u = unitBy("unit|" + id);
     if (!u) return;
     const P = DATA.units[id].parts || [],
       X = fxStates(id),
-      next = up.has(u.k);
-    if (X.every((x) => x === "none") && !next) return;
+      next = up.has(u.k),
+      over = rank[statusOf(u.k)] >= 2;
+    if (X.every((x) => x === "none") && !next && !over && !queued.has(id)) return;
     P.forEach((p, i) => {
-      const x = X[i];
-      if (x !== "going" && x !== "pending" && !(next && x === "none")) return;
+      const x = X[i],
+        w = W[id + "|" + p[0]] || {},
+        ty = FXWT[p[2]] || "les",
+        rest = over && ["none", "pending"].includes(x) && !["les", "qz"].includes(ty);
+      if (w.st === "skip" || !(x === "going" || x === "pending" || rest || (x === "none" && (next || w.q)))) return;
       const multi = (p[5] || 1) > 1;
-      out.push({
-        ref: "fx:" + id + "|" + p[0],
-        ty: FXWT[p[2]] || "les",
+      (rest ? left : out).push({
+        ref: ty + ":" + id + "|" + p[0],
+        ty,
         u,
         id: p[0],
         title: p[1],
         st: x === "going" ? "going" : "none",
-        q: false,
-        pend: x === "pending",
-        state: x === "going" ? "going" : x === "none" ? "upcoming" : "new",
-        sub:
-          `Part ${i + 1} of ${P.length}` +
-          (x === "pending" ? " · reached the end, questions left" : multi ? ` · runs ${p[5]} days` : ""),
+        q: !!w.q,
+        pend: x === "pending" || rest,
+        rest,
+        state: x === "going" ? "going" : rest || x === "pending" ? "new" : w.q ? "queued" : "upcoming",
+        sub: rest
+          ? "Left from this unit, which is finished"
+          : `Part ${i + 1} of ${P.length}` +
+            (x === "pending" ? " · reached the end, questions left" : multi ? ` · runs ${p[5]} days` : ""),
         open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         go: x === "none" ? "Start" : "Continue",
       });
     });
   });
-  return out;
+  const on = drawnOnce("finishedOn", () => ({})),
+    when = (x) => (on[x.u.k] ??= fxFinishedOn(x.u.c.unit));
+  return [...left.sort((a, b) => when(b).localeCompare(when(a))), ...out];
 }
 function lessonsGoing() {
   return S.subjects.flatMap((s) =>
@@ -661,31 +674,35 @@ function planLesson(s, k) {
   if (!plannedUnits(s).some((z) => z.k === k))
     S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
 }
+// puts a lesson in its subject's queue. "first": the very front; "soon": right after whatever is already started, ahead of
+// everything not begun; "last": after all of this class's topics
+function qPlace(s, k, where) {
+  planLesson(s, k);
+  const nx = ((S.next || {})[s] || []).filter((x) => x !== k),
+    cur = plannedAt(s, S.levels[s])
+      .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
+      .map((z) => z.k),
+    all = [...new Set([...nx, ...cur])],
+    begun = all.filter((x) => statusOf(x) === "learning");
+  S.next = {
+    ...(S.next || {}),
+    [s]:
+      where === "first"
+        ? [k, ...nx]
+        : where === "soon"
+          ? [...begun, k, ...nx.filter((x) => !begun.includes(x))]
+          : [...all, k],
+  };
+  S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
+}
+// takes a lesson out of the order the family set; it goes back to its own place in the plan
+const qDrop = (s, k) => (S.next = { ...(S.next || {}), [s]: ((S.next || {})[s] || []).filter((x) => x !== k) });
 function qPut(ty, s, r, where) {
   const key = r.slice(r.indexOf(":") + 1);
   if (ty === "les") {
-    const k = key,
-      u = unitBy(k);
-    planLesson(s, k);
-    const nx = ((S.next || {})[s] || []).filter((x) => x !== k),
-      cur = plannedAt(s, S.levels[s])
-        .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
-        .map((z) => z.k);
-    // "soon": right after whatever is already started, ahead of everything not begun; "last": after all of this class's topics
-    const all = [...new Set([...nx, ...cur])],
-      begun = all.filter((x) => statusOf(x) === "learning");
-    S.next = {
-      ...(S.next || {}),
-      [s]:
-        where === "first"
-          ? [k, ...nx]
-          : where === "soon"
-            ? [...begun, k, ...all.filter((x) => !begun.includes(x))]
-            : [...all, k],
-    };
-    S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
+    qPlace(s, key, where);
     commit();
-    return qPos(u);
+    return qPos(unitBy(key));
   }
   const W = weekSt(),
     w = { ...(W[key] || {}) };
@@ -848,18 +865,31 @@ const upList = (t) => {
 // finished the next one takes its place
 // the project row counts as done on the day the family started the project (a project that runs several days) or finished it
 function projectDoneOn(pj, date) {
-  if (!pj.ref?.startsWith("fx:")) return false;
-  const [id, pid] = pj.ref.slice(3).split("|"),
-    D = fxSt().done[id] || {};
+  const D = fxSt().done[pj.u.c?.unit] || {},
+    pid = pj.id;
   return D["start:" + pid] === date || D["at:" + pid] === date;
 }
 function nextProject() {
   if (_planMemo && "proj" in _planMemo) return _planMemo.proj;
   const L = workItems(true).filter((x) => x.ty === "proj"),
-    q = new Set(wqList("proj").map((x) => x.ref)),
-    pj = L.find((x) => x.state === "going") || L.find((x) => q.has(x.ref)) || L[0] || null;
+    pj = L.find((x) => x.state === "going") || wqList("proj")[0] || L[0] || null;
   if (_planMemo) _planMemo.proj = pj;
   return pj;
+}
+// a game for the weekend: one you queued, else one left over from a finished unit; the game played that day stays, ticked
+function weekendGame(date) {
+  const L = workItems().filter((x) => x.ty === "game"),
+    played = Object.entries(fxSt().done).flatMap(([id, D]) =>
+      fxParts({ id })
+        .filter((p) => p[2] === "games" && D["at:" + p[0]] === date)
+        .map((p) => ({
+          id: p[0],
+          title: p[1],
+          u: unitBy("unit|" + id),
+          open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
+        })),
+    )[0];
+  return played || wqList("game")[0] || L.find((x) => x.rest) || null;
 }
 // everything started or reached but not tried, in one list per kind; each row says which it is
 function finishView() {

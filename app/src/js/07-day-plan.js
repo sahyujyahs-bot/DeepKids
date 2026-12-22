@@ -293,9 +293,9 @@ function sideSessions(date) {
     .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
   if (going)
     projectsNow().forEach((pj) => {
-      if (!pj.ref?.startsWith("fx:")) return;
-      const [id, pid] = pj.ref.slice(3).split("|"),
-        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+      if (!pj.u.c?.unit) return;
+      const id = pj.u.c.unit,
+        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pj.id);
       if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
     });
   [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
@@ -622,6 +622,20 @@ function buildDayPlan(date) {
         );
     }
   });
+  const gm = weekend && date >= today && weekendGame(date);
+  if (gm)
+    items.push({
+      id: "game",
+      at: 24 * 60 - 1,
+      anytime: true,
+      dur: 20,
+      who: "both",
+      kind: "project",
+      title: "Game: " + gm.title,
+      sub: `Weekend game · from ${chT(gm.u)}`,
+      pj: gm,
+      done: !!S.tl[date + "|game"] || projectDoneOn(gm, date),
+    });
   // games from the shelf wait for the weekend, and then also go with what was learnt in the last week
   if (weekend)
     S.log
@@ -745,6 +759,7 @@ function buildDayPlan(date) {
       refresh: ["Refresher", 10],
       finish: ["Finish what's started", 45],
       project: ["Project", 30],
+      game: ["Game", 20],
     }).forEach(([id, [t, d]]) => S.tl[date + "|" + id] && add(id, t, d));
     Object.entries(S.rs?.read || {}).forEach(([id, d]) => {
       const p = d === date && rsBy(id);

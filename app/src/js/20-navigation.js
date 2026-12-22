@@ -399,6 +399,7 @@ function drawAll() {
   sciMerge();
   subjTrim();
   intSync();
+  crossTrack();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();

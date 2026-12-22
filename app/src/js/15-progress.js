@@ -273,7 +273,6 @@ const EXPLORE_TYPES = {
   jny: ["Journeys", "🧭"],
   why: ["Why questions", "❔"],
   triv: ["Trivia rounds", "🎲"],
-  game: ["Games", "🎯"],
   book: ["Books read", "📖"],
   paper: ["Research papers", "📄"],
   web: ["Websites", "🌐"],
@@ -281,7 +280,7 @@ const EXPLORE_TYPES = {
 const exploreTranscript = () => {
   const L = exploreDone();
   return L.length
-    ? `<h2>Explored beyond lessons</h2><table><tr><th>Date</th><th>What</th><th>Kind</th><th>Part of</th></tr>${L.map((x) => `<tr><td>${x.date ? esc(fmt(x.date)) : ""}</td><td>${esc(x.sub2)}</td><td>${EXPLORE_TYPES[x.ty][0]}</td><td>${esc(x.title)}</td></tr>`).join("")}</table>`
+    ? `<h2>Explored beyond lessons</h2><table><tr><th>Date</th><th>What</th><th>Kind</th><th>Part of</th></tr>${L.map((x) => `<tr><td>${x.date ? esc(fmt(x.date)) : ""}</td><td>${esc(x.sub2)}</td><td>${DONE_TYPES[x.ty][0]}</td><td>${esc(x.title)}</td></tr>`).join("")}</table>`
     : "";
 };
 // the kinds in History: the kinds of work, what was explored, and things done outside the app
@@ -1232,7 +1231,7 @@ const DID_LINE = {
   proj: (x, ch) => `<li>Finished: ${esc(x.title)} <span class="xs muted">${ch}</span></li>`,
   start: (x, ch) => `<li>Started: ${esc(x.title)} <span class="xs muted">${ch}</span></li>`,
   ev: (x) => evLogLine(x),
-  explore: ({ x }) => `<li>${EXPLORE_TYPES[x.ty][1]} ${esc(x.sub2)} <span class="xs muted">${esc(x.title)}</span></li>`,
+  explore: ({ x }) => `<li>${DONE_TYPES[x.ty][1]} ${esc(x.sub2)} <span class="xs muted">${esc(x.title)}</span></li>`,
   check: (x) => `<li>Checked on: ${esc(x.title)}</li>`,
   life: (x) =>
     `<li>${LIFEK[x.m.kind][0]} ${esc(x.title)}${x.m.mins ? ` <span class="xs muted">${hmin(x.m.mins)}</span>` : ""}</li>`,
