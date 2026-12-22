@@ -421,6 +421,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.19": {
+  "src": "media/img/sci.sky.exploring-space.L5/term.19.webp",
+  "drawn": true,
+  "ar": 1.192,
+  "crop": [
+   0.0838,
+   0.0283,
+   0.83,
+   0.9283
+  ]
+ },
  "term.2": {
   "src": "media/img/sci.sky.exploring-space.L5/term.2.webp",
   "drawn": true,

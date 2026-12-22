@@ -52,6 +52,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.15": {
+  "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.15.webp",
+  "drawn": true,
+  "ar": 1.611,
+  "crop": [
+   0.01,
+   0.015,
+   0.9825,
+   0.8133
+  ]
+ },
  "expl.16": {
   "src": "media/img/sci.seeds-and-life-cycles.seed-dispersal.L3/expl.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

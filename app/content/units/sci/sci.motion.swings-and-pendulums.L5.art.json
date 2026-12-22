@@ -116,6 +116,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.5": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L5/expl.5.webp",
+  "drawn": true,
+  "ar": 1.197,
+  "crop": [
+   0.1375,
+   0.015,
+   0.8575,
+   0.955
+  ]
+ },
  "expl.6": {
   "src": "media/img/sci.motion.swings-and-pendulums.L5/expl.6.webp",
   "drawn": true,

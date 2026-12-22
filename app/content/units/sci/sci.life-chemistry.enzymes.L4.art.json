@@ -401,6 +401,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "term.16": {
+  "src": "media/img/sci.life-chemistry.enzymes.L4/term.16.webp",
+  "drawn": true,
+  "ar": 1.138,
+  "crop": [
+   0.0825,
+   0.0133,
+   0.8025,
+   0.94
+  ]
+ },
  "term.17": {
   "src": "media/img/sci.life-chemistry.enzymes.L4/term.17.webp",
   "drawn": true,

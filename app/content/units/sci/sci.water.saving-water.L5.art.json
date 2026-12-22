@@ -620,6 +620,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "term.43": {
+  "src": "media/img/sci.water.saving-water.L5/term.43.webp",
+  "drawn": true,
+  "ar": 1.211,
+  "crop": [
+   0.02,
+   0.0133,
+   0.8962,
+   0.9867
+  ]
+ },
  "term.44": {
   "src": "media/img/sci.water.saving-water.L5/term.44.webp",
   "drawn": true,

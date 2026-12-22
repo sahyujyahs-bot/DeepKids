@@ -190,6 +190,17 @@
    0.7367
   ]
  },
+ "expl.8": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.8.webp",
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.0562,
+   0.035,
+   0.8875,
+   0.915
+  ]
+ },
  "expl.9": {
   "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.9.webp",
   "drawn": true,
@@ -395,6 +406,17 @@
    0.035,
    0.8,
    0.7567
+  ]
+ },
+ "term.16": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.16.webp",
+  "drawn": true,
+  "ar": 1.328,
+  "crop": [
+   0.045,
+   0.0133,
+   0.91,
+   0.9133
   ]
  },
  "term.17": {

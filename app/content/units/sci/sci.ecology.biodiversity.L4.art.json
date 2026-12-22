@@ -161,6 +161,17 @@
    0.8233
   ]
  },
+ "expl.6": {
+  "src": "media/img/sci.ecology.biodiversity.L4/expl.6.webp",
+  "drawn": true,
+  "ar": 1.538,
+  "crop": [
+   0.0175,
+   0.1033,
+   0.9575,
+   0.83
+  ]
+ },
  "expl.7": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.7.webp",
   "drawn": true,
@@ -336,6 +347,16 @@
   "credit": "Rejoice Gassah, CC BY, via iNaturalist",
   "ar": 1.043
  },
+ "term.11": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "term.12": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "term.13": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.13.webp",
   "drawn": true,
@@ -436,6 +457,11 @@
    0.755,
    0.9517
   ]
+ },
+ "term.25": {
+  "src": "media/img/sci.ecology.biodiversity.L4/term.25.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "term.26": {
   "src": "media/img/sci.ecology.biodiversity.L4/term.26.webp",

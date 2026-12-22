@@ -20,6 +20,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.12": {
+  "src": "media/img/sci.weather.forecasting.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.0325,
+   0.0267,
+   0.935,
+   0.9467
+  ]
+ },
  "expl.13": {
   "src": "media/img/sci.weather.forecasting.L5/expl.13.webp",
   "drawn": true,
@@ -127,6 +138,11 @@
    0.7412,
    0.945
   ]
+ },
+ "expl.8": {
+  "src": "media/img/sci.weather.forecasting.L5/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "expl.9": {
   "src": "media/img/sci.weather.forecasting.L5/expl.9.webp",
@@ -469,6 +485,11 @@
    0.6725,
    0.9667
   ]
+ },
+ "term.34": {
+  "src": "media/img/sci.weather.forecasting.L5/term.34.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "term.35": {
   "src": "media/img/sci.weather.forecasting.L5/term.35.webp",

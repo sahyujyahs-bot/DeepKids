@@ -169,6 +169,17 @@
   "credit": "NASA, public domain",
   "ar": 1.501
  },
+ "roots.0": {
+  "src": "media/img/sci.day-night-seasons.day-and-night.L4/roots.0.webp",
+  "drawn": true,
+  "ar": 1.304,
+  "crop": [
+   0.0712,
+   0.0133,
+   0.9288,
+   0.95
+  ]
+ },
  "setup.a1.0": {
   "src": "media/img/sci.day-night-seasons.day-and-night.L4/setup.a1.0.webp",
   "drawn": true,

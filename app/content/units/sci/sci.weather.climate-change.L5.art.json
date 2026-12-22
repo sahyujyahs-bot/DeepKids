@@ -1,4 +1,15 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.weather.climate-change.L5/expl.0.webp",
+  "drawn": true,
+  "ar": 1.176,
+  "crop": [
+   0.0512,
+   0.0217,
+   0.8288,
+   0.94
+  ]
+ },
  "expl.1": {
   "src": "media/img/sci.weather.climate-change.L5/expl.1.webp",
   "drawn": true,

@@ -64,6 +64,17 @@
    0.8133
   ]
  },
+ "expl.15": {
+  "src": "media/img/sci.light.living-light.L5/expl.15.webp",
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.02,
+   0.02,
+   0.92,
+   0.94
+  ]
+ },
  "expl.16": {
   "src": "media/img/sci.light.living-light.L5/expl.16.webp",
   "drawn": true,

@@ -424,6 +424,17 @@
   "credit": "NASA, public domain",
   "ar": 1.0
  },
+ "term.19": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/term.19.webp",
+  "drawn": true,
+  "ar": 1.244,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.9483
+  ]
+ },
  "term.2": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/term.2.webp",
   "drawn": true,

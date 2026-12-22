@@ -48,6 +48,17 @@
    0.855
   ]
  },
+ "expl.13": {
+  "src": "media/img/sci.animals.vertebrate-groups.L5/expl.13.webp",
+  "drawn": true,
+  "ar": 1.518,
+  "crop": [
+   0.0,
+   0.0117,
+   1.0,
+   0.8783
+  ]
+ },
  "expl.2": {
   "src": "media/img/sci.animals.vertebrate-groups.L5/expl.2.webp",
   "drawn": true,

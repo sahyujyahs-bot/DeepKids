@@ -21,6 +21,11 @@
    0.9633
   ]
  },
+ "expl.10": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.10.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.11": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.11.webp",
   "drawn": true,
@@ -74,10 +79,32 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.18": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.18.webp",
+  "drawn": true,
+  "ar": 1.794,
+  "crop": [
+   0.0512,
+   0.1933,
+   0.9375,
+   0.6967
+  ]
+ },
  "expl.19": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.334
+ },
+ "expl.2": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.2.webp",
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0438,
+   0.015,
+   0.9362,
+   0.9267
+  ]
  },
  "expl.20": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.20.webp",
@@ -658,6 +685,17 @@
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.49.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.5": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.5.webp",
+  "drawn": true,
+  "ar": 0.867,
+  "crop": [
+   0.25,
+   0.035,
+   0.6275,
+   0.965
+  ]
  },
  "term.50": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/term.50.webp",

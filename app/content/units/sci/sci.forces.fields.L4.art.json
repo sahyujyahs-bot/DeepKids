@@ -20,6 +20,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.11": {
+  "src": "media/img/sci.forces.fields.L4/expl.11.webp",
+  "drawn": true,
+  "ar": 0.948,
+  "crop": [
+   0.2312,
+   0.025,
+   0.6612,
+   0.93
+  ]
+ },
  "expl.12": {
   "src": "media/img/sci.forces.fields.L4/expl.12.webp",
   "drawn": true,

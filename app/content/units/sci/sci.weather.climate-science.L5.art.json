@@ -31,6 +31,17 @@
    0.7433
   ]
  },
+ "expl.12": {
+  "src": "media/img/sci.weather.climate-science.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 1.443,
+  "crop": [
+   0.02,
+   0.0133,
+   0.8588,
+   0.7933
+  ]
+ },
  "expl.13": {
   "src": "media/img/sci.weather.climate-science.L5/expl.13.webp",
   "drawn": true,
@@ -40,6 +51,17 @@
    0.0333,
    0.8112,
    0.79
+  ]
+ },
+ "expl.14": {
+  "src": "media/img/sci.weather.climate-science.L5/expl.14.webp",
+  "drawn": true,
+  "ar": 1.262,
+  "crop": [
+   0.02,
+   0.0133,
+   0.8138,
+   0.86
   ]
  },
  "expl.15": {
@@ -107,6 +129,17 @@
    0.865
   ]
  },
+ "expl.21": {
+  "src": "media/img/sci.weather.climate-science.L5/expl.21.webp",
+  "drawn": true,
+  "ar": 1.507,
+  "crop": [
+   0.0025,
+   0.015,
+   0.925,
+   0.8183
+  ]
+ },
  "expl.3": {
   "src": "media/img/sci.weather.climate-science.L5/expl.3.webp",
   "drawn": true,
@@ -154,6 +187,17 @@
    0.0333,
    0.735,
    0.8867
+  ]
+ },
+ "expl.8": {
+  "src": "media/img/sci.weather.climate-science.L5/expl.8.webp",
+  "drawn": true,
+  "ar": 1.338,
+  "crop": [
+   0.0625,
+   0.0133,
+   0.8612,
+   0.8583
   ]
  },
  "expl.9": {

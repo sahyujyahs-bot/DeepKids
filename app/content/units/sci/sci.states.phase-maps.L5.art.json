@@ -37,6 +37,28 @@
    0.9433
   ]
  },
+ "expl.13": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.13.webp",
+  "drawn": true,
+  "ar": 1.242,
+  "crop": [
+   0.0825,
+   0.015,
+   0.91,
+   0.9767
+  ]
+ },
+ "expl.14": {
+  "src": "media/img/sci.states.phase-maps.L5/expl.14.webp",
+  "drawn": true,
+  "ar": 1.235,
+  "crop": [
+   0.0712,
+   0.0133,
+   0.8725,
+   0.9417
+  ]
+ },
  "expl.15": {
   "src": "media/img/sci.states.phase-maps.L5/expl.15.webp",
   "drawn": true,

@@ -53,6 +53,17 @@
    0.9667
   ]
  },
+ "expl.14": {
+  "src": "media/img/sci.frontiers.synthetic-life.L5/expl.14.webp",
+  "drawn": true,
+  "ar": 1.303,
+  "crop": [
+   0.0538,
+   0.015,
+   0.8875,
+   0.9083
+  ]
+ },
  "expl.15": {
   "src": "media/img/sci.frontiers.synthetic-life.L5/expl.15.webp",
   "drawn": true,

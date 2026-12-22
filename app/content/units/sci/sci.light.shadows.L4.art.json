@@ -429,6 +429,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.24": {
+  "src": "media/img/sci.light.shadows.L4/term.24.webp",
+  "drawn": true,
+  "ar": 1.108,
+  "crop": [
+   0.1325,
+   0.015,
+   0.8175,
+   0.9833
+  ]
+ },
  "term.25": {
   "src": "media/img/sci.light.shadows.L4/term.25.webp",
   "drawn": true,

@@ -125,6 +125,17 @@
   "credit": "renjus box, CC BY, via iNaturalist",
   "ar": 1.501
  },
+ "expl.9": {
+  "src": "media/img/sci.community.transport-and-communication.L3/expl.9.webp",
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.12,
+   0.1433,
+   0.805,
+   0.8117
+  ]
+ },
  "flow.a1": {
   "src": "media/img/sci.community.transport-and-communication.L3/flow.a1.webp",
   "drawn": true,

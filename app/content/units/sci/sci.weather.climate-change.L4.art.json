@@ -119,6 +119,17 @@
    0.89
   ]
  },
+ "expl.2": {
+  "src": "media/img/sci.weather.climate-change.L4/expl.2.webp",
+  "drawn": true,
+  "ar": 1.301,
+  "crop": [
+   0.0,
+   0.015,
+   0.8925,
+   0.915
+  ]
+ },
  "expl.20": {
   "src": "media/img/sci.weather.climate-change.L4/expl.20.webp",
   "drawn": true,
@@ -561,6 +572,17 @@
    0.0333,
    0.81,
    0.8883
+  ]
+ },
+ "term.37": {
+  "src": "media/img/sci.weather.climate-change.L4/term.37.webp",
+  "drawn": true,
+  "ar": 0.986,
+  "crop": [
+   0.1438,
+   0.0317,
+   0.7125,
+   0.9633
   ]
  },
  "term.38": {

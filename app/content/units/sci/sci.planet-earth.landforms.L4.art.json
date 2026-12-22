@@ -45,6 +45,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.16": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.16.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.17": {
   "src": "media/img/sci.planet-earth.landforms.L4/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -123,6 +128,11 @@
   "src": "media/img/sci.planet-earth.landforms.L4/expl.8.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "expl.9": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "flow.a1": {
   "src": "media/img/sci.planet-earth.landforms.L4/flow.a1.webp",
