@@ -1,0 +1,44 @@
+{
+  "sci.changes.kitchen-science": [
+    {"id": "cut-apple-brown", "title": "Why a cut apple turns brown", "why": "Cut open one apple cell, then try lemon, boiling, the fridge or a bowl of water and see what stops the brown."}
+  ],
+  "sci.chemistry.computers-and-chemistry": [
+    {"id": "fold-the-chain", "title": "Fold the chain", "why": "Bend a chain of ten beads to make the dark beads touch, then let the computer try every fold."}
+  ],
+  "sci.chemistry.metals-and-colours": [
+    {"id": "ruby-or-emerald", "title": "One metal, two colours: ruby and emerald", "why": "Shine white light through a crystal and change how tightly chromium is held, and the light that is left turns from red to green."}
+  ],
+  "sci.materials.properties": [
+    {"id": "diamond-and-graphite", "title": "Same atoms: diamond and pencil lead", "why": "Push a diamond and a piece of pencil lead, both made only of carbon, and see sheets slide in one and nothing move in the other."}
+  ],
+  "sci.materials.sorting-materials": [
+    {"id": "katori-or-ball", "title": "Why a steel katori floats", "why": "Squash a floating steel katori smaller and smaller and find when the same steel sinks like a spoon."}
+  ],
+  "sci.materials.testing-materials": [
+    {"id": "stretch-and-let-go", "title": "Stretch and let go", "why": "Hang bottles of water from strips of rubber, cloth, plastic and paper, then empty them and see which strips spring back."}
+  ],
+  "sci.materials.using-materials": [
+    {"id": "alloy-layers", "title": "Why bronze is harder than copper", "why": "Push rows of copper atoms and watch them slide, then mix in a few tin atoms and see them get in the way."}
+  ],
+  "sci.materials.what-is-it-made-of": [
+    {"id": "cut-open-zoom", "title": "Cut it open and zoom in", "why": "Look inside a paper cup, a shirt, a spoon and a stick, first at their fibres or grains and then at their atoms."}
+  ],
+  "sci.states.melting-and-solidifying": [
+    {"id": "salt-on-ice", "title": "Salt on ice: melting and getting colder", "why": "Add salt or sugar to wet ice and watch more water leave the ice than join it, while the thermometer falls below zero."}
+  ],
+  "sci.states.strange-states": [
+    {"id": "liquid-crystal-pixel", "title": "One spot of a liquid crystal screen", "why": "Turn up the voltage and watch the twisted rods straighten, so the light is blocked and the spot goes dark."}
+  ],
+  "sci.making-things.biomimicry": [
+    {"id": "lotus-leaf-drop", "title": "Water on a lotus leaf", "why": "Roll a drop over a smooth leaf and over a bumpy lotus leaf and see which one is washed clean of dust."}
+  ],
+  "sci.making-things.design-and-build": [
+    {"id": "tube-lean", "title": "How far can a tube lean?", "why": "Tilt a table under a paper tube and watch a string from the balance point, then add a wide base or a load."}
+  ],
+  "sci.making-things.paper": [
+    {"id": "pulp-to-sheet", "title": "From pulp to a sheet of paper", "why": "Beat fibres apart in water, lift them on a screen, drain, press and dry, the way Kagzi papermakers make a sheet."}
+  ],
+  "sci.energy.vehicles-and-fuels": [
+    {"id": "fill-the-bus", "title": "Fill the bus", "why": "Send the same people by bus, by car and by scooter and compare the litres of fuel each way burns."}
+  ]
+}
