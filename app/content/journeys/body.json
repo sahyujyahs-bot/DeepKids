@@ -1,0 +1,3188 @@
+{
+ "id": "body",
+ "name": "Body & Health",
+ "for": [
+  "Body",
+  "Health",
+  "Living Well"
+ ],
+ "match": [
+  "body",
+  "health",
+  "healthy",
+  "heart",
+  "lungs",
+  "bones",
+  "muscles",
+  "blood",
+  "exercise",
+  "wellbeing",
+  "doctor",
+  "medicine",
+  "hygiene",
+  "growing"
+ ],
+ "about": "Twelve sittings in which a child studies the one body they will always have, their own: heart and blood, lungs, bones and joints, muscles, skin, the many senses, teeth, eyes and ears, food and water, growing up (with puberty, consent and body privacy told plainly), first aid, and how medicines are tested. Every sitting has a real experiment with things from an ordinary home, the maths to read the results, and the healers and scientists of India and the world, women first; it treats every kind of body with respect, gives no medical advice, and ends with the child writing a 'Manual for my own body'.",
+ "sessions": [
+  {
+   "id": "heart",
+   "n": 1,
+   "title": "The pump in your chest",
+   "question": "What is beating inside me, and where does my blood go?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Sit still and lay a hand flat on the middle of your chest, a little towards your left. Something in there is knocking. It began knocking about three weeks after you started growing inside your mother, months before you were born, and it has not taken a single break since. Make a fist: your heart is about that size. Today you count your heart, listen to it, build a small pump, and follow one drop of blood all the way round.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M53 12A7 7 0 1 0 67 12A7 7 0 1 0 53 12Z"
+       ],
+       [
+        "paper",
+        "M44 22H76Q82 22 82 30V74H38V30Q38 22 44 22Z"
+       ],
+       [
+        "fill",
+        "M63 38C61 33 54 34 55 40C56 45 63 50 63 50C63 50 70 45 71 40C72 34 65 33 63 38Z"
+       ],
+       [
+        "thin",
+        "M72 40L88 40"
+       ]
+      ],
+      "text": [
+       [
+        101,
+        38,
+        "your heart"
+       ],
+       [
+        101,
+        46,
+        "fist-sized"
+       ],
+       [
+        60,
+        79,
+        "a little to your left"
+       ]
+      ],
+      "caption": "The outline of a person seen from the front. The heart is drawn in the middle of the chest, slightly towards the person's left side, about the size of a fist."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count it, hear it, and be a heart",
+     "need": "A clock or phone that shows seconds, a helper, a bucket or large bowl of water, an empty squeezy bottle (a washed shampoo or sauce bottle), and a cardboard tube from a kitchen roll (or a sheet of paper rolled into a tube).",
+     "steps": [
+      {
+       "t": "Find your pulse. Turn one hand palm up. Lay two fingers of the other hand (not the thumb) on the wrist, just below the base of the thumb, and press lightly. Move them about until you feel a small tap. If you cannot find it there, try the side of your neck beside the windpipe, or lay your palm on your chest."
+      },
+      {
+       "t": "Sit quietly for two minutes. Your helper times 30 seconds while you count the taps. Double the count. That is your beats in a minute at rest."
+      },
+      {
+       "t": "Now make your body busy for one minute, in whatever way your body moves: march on the spot, dance, wheel fast, or punch the air while sitting. Stop, and count for 30 seconds straight away. Double it."
+      },
+      {
+       "t": "Listen. Put one end of the tube on your helper's chest, a little to their left, and your ear on the other end. In a quiet room you can hear two sounds for each beat: lub-dub, lub-dub."
+      },
+      {
+       "t": "Be a heart. Hold the open squeezy bottle under water until it fills. Squeeze: water shoots out. Let go: water rushes back in through the same hole. Watch which way the water moves each time."
+      },
+      {
+       "t": "Squeeze the bottle (or a rolled-up pair of socks) once for every beat of your resting pulse, for one whole minute. Notice how your hand feels at the end. Your heart does this all day and all night."
+      }
+     ],
+     "record": [
+      {
+       "k": "heartRest",
+       "label": "Beats in a minute at rest",
+       "unit": "beats"
+      },
+      {
+       "k": "heartBusy",
+       "label": "Beats in a minute straight after moving",
+       "unit": "beats"
+      }
+     ],
+     "safety": "Press lightly, and on one side of the neck only. If moving makes you dizzy or your chest hurts, stop and tell a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "When you let go of the bottle, the water came straight back in the way it went out. A heart that worked like that would push blood out and pull the same blood back. How does a real heart keep blood going one way?",
+     "options": [
+      "It squeezes too fast for blood to turn back",
+      "It has small doors that open one way only",
+      "Blood is too thick to flow backwards"
+     ],
+     "answer": 1,
+     "why": "The heart has four valves: flaps of thin, tough tissue that swing open when blood pushes from behind and are pushed shut when blood tries to come back. The lub-dub you heard is the sound of valves closing: 'lub' when the two between the upper and lower rooms shut, 'dub' when the two at the exits shut. If you guessed speed, it was a fair guess, but a fast pump with no valves would still slosh blood both ways, just as your bottle did."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "beat",
+      "bpm": [
+       40,
+       200,
+       80
+      ],
+      "lights": 1,
+      "what": "Beats a minute"
+     },
+     "do": "Set the slider to your resting number ({heartRest}) and tap your finger along with it. Then set it to your busy number ({heartBusy}). Then try 40, and 200.",
+     "see": "At rest there is a clear pause between beats; that pause is when the heart muscle itself rests and refills. When you move, your muscles ask for more oxygen, and the heart answers by beating faster and pushing more with each beat. A sleeping grown-up may be near 50. A hummingbird's heart can pass 1,000, and a blue whale's can drop to a handful of beats a minute on a deep dive. There is no one right number: bodies differ, and one body changes through the day."
+    },
+    {
+     "type": "know",
+     "title": "One heart, two pumps, two loops",
+     "text": "Your heart is a hollow muscle with four rooms. It is really two pumps side by side, beating together. The right side takes in blood that has come back from the body and sends it on a short loop to the lungs. There the blood lets go of carbon dioxide and picks up oxygen. It returns to the left side, which has the thickest wall, and the left side sends it on the long loop to everywhere else: brain, toes, skin, and the heart muscle itself, which has blood vessels of its own.\n\nVessels that carry blood away from the heart are arteries. They have thick, stretchy walls, and the tap you felt at your wrist is an artery wall bulging as a wave of pressure passes. Arteries branch into capillaries, tubes so narrow that red blood cells pass in single file. Through those thin walls oxygen and food move out to the cells, and waste moves in. Capillaries join up into veins, which carry blood back. At rest, a drop of blood takes about a minute to go round.\n\nBlood is a crowd in a liquid. A watery, straw-coloured liquid called plasma carries sugar, salts and messages. In it travel red blood cells, who carry oxygen; white blood cells, who defend you (the Microbes journey follows them); and platelets, who plug a leak. Blood is always red. It is bright red when full of oxygen and dark red when it has given oxygen away. It is never blue. Veins look bluish through skin because of how light passes through skin, and drawings use blue only to tell the two loops apart.\n\nNot every heart is built the same way. About one baby in a hundred is born with a heart shaped a little differently, and many of them need no treatment, while others are helped by an operation. Blood differs too: people belong to blood groups such as A, B, AB and O. In 1952, in Bombay, Dr Y. M. Bhende and his colleagues found a very rare group that had been mistaken for O. It is still called the Bombay blood group, and people who have it can only receive blood from one another.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M46 6H74V20H46Z"
+       ],
+       [
+        "soft",
+        "M40 60H80V74H40Z"
+       ],
+       [
+        "fill",
+        "M53 40A7 7 0 1 0 67 40A7 7 0 1 0 53 40Z"
+       ],
+       [
+        "thin",
+        "M60 40C30 34 30 13 46 13M74 13C90 13 90 34 60 40M60 40C90 46 90 67 80 67M40 67C30 67 30 46 60 40"
+       ],
+       [
+        "red",
+        "M58 40A2 2 0 1 0 62 40A2 2 0 1 0 58 40Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        15,
+        "lungs"
+       ],
+       [
+        60,
+        69,
+        "the body"
+       ],
+       [
+        16,
+        40,
+        "heart"
+       ],
+       [
+        100,
+        22,
+        "short loop"
+       ],
+       [
+        100,
+        58,
+        "long loop"
+       ]
+      ],
+      "caption": "A heart in the middle with two loops of tube. A dot of blood leaves the heart, goes up round the short loop through the lungs, comes back to the heart, then goes down round the long loop through the body and returns. The heart pulses.",
+      "moves": [
+       {
+        "item": 4,
+        "path": "M60 40C30 34 30 13 46 13L74 13C90 13 90 34 60 40C90 46 90 67 80 67L40 67C30 67 30 46 60 40",
+        "dur": 8,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 2,
+        "dur": 0.8
+       }
+      ]
+     },
+     "wish": "A blood-flow story the child steps through: a heart with its four rooms and valves that open and shut, dark red blood entering the right side, going to the lungs, coming back bright red to the left side and out to the body; a slider for beats a minute makes the whole loop run faster.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "How many beats in a day?",
+     "text": "Your count was for one minute. Multiplying turns it into an hour, a day, a year. Meenakshi in Madurai counted 84 beats in a minute at rest.",
+     "worked": [
+      {
+       "t": "Beats in one hour: there are 60 minutes.",
+       "eq": "84 × 60 = 5,040"
+      },
+      {
+       "t": "Beats in one day: there are 24 hours.",
+       "eq": "5,040 × 24 = 1,20,960"
+      },
+      {
+       "t": "Her busy count was 126. How many extra beats did the busy minute need?",
+       "eq": "126 − 84 = 42"
+      },
+      {
+       "t": "A grown-up's heart pushes out roughly 70 millilitres of blood with each beat. At 70 beats a minute:",
+       "eq": "70 × 70 = 4,900 ml, nearly 5 litres"
+      },
+      {
+       "t": "A grown-up has about 5 litres of blood. So at rest, about all of a grown-up's blood passes through the heart every minute."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own number, {heartRest}. How many beats is that in one hour?",
+       "a": "Your number × 60. If you counted 90, that is 5,400.",
+       "hint": "Multiply by 6, then put a zero on the end."
+      },
+      {
+       "q": "How many times bigger was your busy count than your resting count?",
+       "a": "Divide {heartBusy} by {heartRest}. For Meenakshi, 126 ÷ 84 = 1.5, so one and a half times.",
+       "hint": "If the busy number is double, the answer is 2."
+      },
+      {
+       "q": "About how many beats has a ten-year-old's heart made, at 1,20,960 a day?",
+       "a": "1,20,960 × 365 × 10 is about 44 crore (440 million).",
+       "hint": "First find one year: about 4.4 crore."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "What Charaka and Sushruta wrote about the heart",
+     "text": "People in India have studied the body for a very long time. Two great books of Ayurveda, the Charaka Samhita and the Sushruta Samhita, were put together over centuries by many hands. Scholars do not agree on their dates: the oldest layers are usually placed some centuries before the Common Era, and the books went on being added to for several hundred years after.\n\nThe Charaka Samhita calls the heart hridaya. It says the heart is the seat of ojas, a vital essence, and of consciousness, and that ten great vessels rise from the heart and carry ojas through the whole body, pulsing as they go. The Sushruta Samhita is best known for surgery. It describes well over a hundred instruments, tells students to practise cuts on gourds and stitches on cloth, and gives a way to rebuild a nose from a flap of the person's own skin. Ayurveda explains health as a balance of three doshas, called vata, pitta and kapha, and fits treatment to each person.\n\nModern medicine describes the heart as a pump that sends blood round in two loops. A physician from Damascus, Ibn al-Nafis, wrote down the loop through the lungs in the 1200s, and William Harvey of England showed the whole circuit with measurements in a book printed in 1628. Modern medicine finds that thinking and feeling depend on the brain (the Brain & Mind journey is about that), and it has found no substance matching ojas or the doshas.\n\nThese are two different ways of knowing, with different questions and different tests. The old physicians noticed true things: that vessels spread out from the heart, and that they pulse. Being old does not make an idea right, and being new does not make an idea right either. What counts is how an idea is tested, and you will run such a test yourself in session 11.",
+     "when": "Charaka Samhita and Sushruta Samhita: compiled over many centuries, dates argued; Ibn al-Nafis about 1213 to 1288; Harvey's book 1628"
+    },
+    {
+     "type": "people",
+     "who": "Sivaramakrishna Iyer Padmavati",
+     "when": "1917 to 2020",
+     "where": "Born in Burma; worked in Delhi",
+     "text": "When Padmavati came to Delhi in the early 1950s, India had hardly any doctors who specialised in the heart. She had studied medicine in Rangoon and trained further abroad. At Lady Hardinge Medical College, a college for women, she set up a heart clinic and north India's first laboratory for looking inside a living heart through a thin tube. She founded the All India Heart Foundation in 1962 and the National Heart Institute in 1981, and she taught many of the heart doctors who came after her. She was still seeing patients when she was past a hundred. She died in 2020, aged 103.",
+     "credit": "She is recognised as India's first woman heart specialist. Much of her research was on heart damage that can follow an untreated throat infection in children, an illness tied to crowded homes and little money."
+    },
+    {
+     "type": "open",
+     "q": "Can a healer learn about the whole body by feeling the pulse?",
+     "views": [
+      {
+       "who": "Practitioners of Ayurveda, Siddha and Unani medicine",
+       "view": "Yes. Reading the pulse at the wrist (nadi pariksha) has been taught for centuries. A trained reader attends to many qualities of the pulse besides its speed, and uses them to judge the balance of the body."
+      },
+      {
+       "who": "Heart doctors trained in modern medicine",
+       "view": "The pulse gives real information: how fast the heart beats, whether the rhythm is steady, and how strong the wave is. For anything more they rely on instruments, such as a recording of the heart's electrical signals."
+      },
+      {
+       "who": "Vrinda Kurande and colleagues, who reviewed the tests done so far (2013)",
+       "view": "When two practitioners read the same person's pulse without talking to each other, they often did not agree. They asked for more and better studies before deciding either way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 1 of your book. Draw the outline of a body and put your heart where you felt it. Beside it write your two numbers: {heartRest} at rest and {heartBusy} after moving, with the date and the time of day. Then draw the two loops and follow one drop of blood round with arrows."
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "n": 2,
+   "title": "How air gets in, and why",
+   "question": "What pulls air into me, and what does my body do with it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put one hand on your chest and one on your belly, and breathe as you always do. Which hand moves more? Now take one slow, deep breath and feel your ribs swing up and out like the handle of a bucket. You have done this about twenty times a minute since the minute you were born, mostly without noticing. In the last session your blood went to the lungs to fetch oxygen. Today you find out how the oxygen got there.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 8H80Q88 8 88 18V60H32V18Q32 8 40 8Z"
+       ],
+       [
+        "soft",
+        "M56 20C46 20 40 34 40 50C40 56 50 56 56 52Z"
+       ],
+       [
+        "soft",
+        "M64 20C74 20 80 34 80 50C80 56 70 56 64 52Z"
+       ],
+       [
+        "cut",
+        "M60 4V20M60 20L56 24M60 20L64 24"
+       ],
+       [
+        "red",
+        "M32 60Q60 46 88 60"
+       ]
+      ],
+      "text": [
+       [
+        78,
+        6,
+        "windpipe"
+       ],
+       [
+        102,
+        36,
+        "lungs"
+       ],
+       [
+        60,
+        68,
+        "diaphragm"
+       ],
+       [
+        60,
+        76,
+        "a sheet of muscle"
+       ]
+      ],
+      "caption": "A chest seen from the front with two lungs, a windpipe coming down between them and splitting in two, and a curved sheet of muscle, the diaphragm, under the lungs."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A lung in a bottle, and a breath in a bottle",
+     "need": "For the model: a small clear plastic bottle, two balloons, tape or a rubber band, and a grown-up with scissors. For measuring a breath: a large clear plastic bottle (1 or 2 litres), a bucket or deep vessel of water, a bendy straw or a short piece of clean tube, a marker pen, and a measuring cup. A clock that shows seconds.",
+     "steps": [
+      {
+       "t": "Count first. Sit quietly. Your helper times one minute while you count each breath in. Do not try to change it."
+      },
+      {
+       "t": "The grown-up cuts the bottom off the small bottle and covers the cut edge with tape so that it is not sharp."
+      },
+      {
+       "t": "Push one balloon down inside the bottle and stretch its mouth over the mouth of the bottle. This is the lung."
+      },
+      {
+       "t": "The grown-up ties a knot in the neck of the second balloon and cuts off its wide end. Stretch it over the open bottom of the bottle and tape it in place. This is the diaphragm."
+      },
+      {
+       "t": "Pinch the knot and pull the bottom balloon gently down. Watch the balloon inside. Push the bottom up. Watch again. You never blew into the lung."
+      },
+      {
+       "t": "Now a real breath. Fill the big bottle to the brim with water, cover its mouth with your palm, turn it upside down in the bucket of water and take your hand away under water. The water stays in. Push one end of the straw up into the bottle's mouth."
+      },
+      {
+       "t": "Take one full breath in, then blow out through the straw as long as you can, in one go. Your air pushes water out of the bottle. Your helper marks the new water level with the pen."
+      },
+      {
+       "t": "Lift the bottle out, stand it upright, and use the measuring cup to fill it with water up to the pen mark. The water you pour in is the size of your big breath."
+      }
+     ],
+     "record": [
+      {
+       "k": "breathRest",
+       "label": "Breaths in a minute at rest",
+       "unit": "breaths"
+      },
+      {
+       "k": "breathBig",
+       "label": "Air in one big breath out",
+       "unit": "ml"
+      }
+     ],
+     "safety": "A grown-up does the cutting. Blow out only once or twice, then rest: many hard breaths in a row can make anyone dizzy. No breath-holding contests, ever."
+    },
+    {
+     "type": "predict",
+     "q": "When you pulled the bottom balloon down, the balloon inside filled up. Nobody blew into it. What filled it?",
+     "options": [
+      "The bottom balloon sucked the air in",
+      "The air outside pushed its way in",
+      "The balloon stretched itself"
+     ],
+     "answer": 1,
+     "why": "Pulling the bottom down made more room inside the bottle. The air in there spread out and pressed less. The air outside, pressing as hard as ever, pushed in through the only opening until the two were even again. 'Sucking' is how it feels, so that guess is natural, but nothing can pull on air. Your lungs work the same way. They have no muscle of their own. Your diaphragm flattens and your ribs lift, the chest gets roomier, and the air around you pushes in."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "pacer",
+      "inn": [
+       2,
+       6,
+       3
+      ],
+      "out": [
+       2,
+       8,
+       4
+      ]
+     },
+     "do": "Breathe along with the ring for one minute. Then make the out-breath a little longer than the in-breath and breathe along again.",
+     "see": "You just changed your breathing on purpose. You cannot do that with your heartbeat or your digestion. Breathing is one of the few things in the body that runs by itself and can also be taken over, which is why yoga's breath practices (pranayama), singing and swimming all train it. The Yoga journey has a session on what a slow out-breath does to the heart. If you ever feel dizzy, stop and breathe as you normally do.",
+     "wish": "The bottle lung as a moving model: a slider pulls the diaphragm down and up, the chest space grows, dots of air move in through the windpipe and the two lungs fill; a second view shows ribs swinging out like bucket handles."
+    },
+    {
+     "type": "know",
+     "title": "Down the windpipe, into the blood",
+     "text": "Air comes in through your nose, where hairs and sticky mucus catch dust and the air is warmed and dampened. It passes down the windpipe, which splits in two, one branch for each lung. Each branch splits again and again, about twenty-three times, like an upside-down tree. At the tips are the air sacs, called alveoli: hundreds of millions of them, each smaller than a grain of salt. Spread out flat, their walls would cover a floor many times bigger than your whole skin. A lung is a sponge of tiny rooms more than it is a balloon.\n\nEach air sac is wrapped in capillaries. The wall between air and blood is thinner than anything you can see. Oxygen is more crowded in the air than in the blood arriving from the body, so oxygen moves across into the blood, where red blood cells pick it up. Carbon dioxide is more crowded in that blood than in the air, so it moves the other way. Nothing pumps the gases across. Each simply spreads from where there is more of it to where there is less. That spreading is called diffusion.\n\nYou do not use up all the oxygen. The air you breathe in is about 21 parts oxygen in every 100. The air you breathe out still has about 16. That is why one person's breath can help another person who has stopped breathing. Breathed-out air has about a hundred times more carbon dioxide than the air that went in.\n\nWhy do you need oxygen at all? Every living cell in you releases energy from food, and nearly all of them use oxygen to do it. Carbon dioxide is what is left over. The strong need to breathe that you feel when you hold your breath comes mostly from carbon dioxide building up in your blood, long before oxygen runs short.\n\nLungs differ. Some people's airways tighten easily and make breathing hard work; this is called asthma, and an inhaler opens the airways again. If you ever find it hard to breathe, tell a grown-up straight away.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "math",
+     "title": "Breaths in a day, and how big is a breath?",
+     "text": "Lakshmi in Vijayawada counted 22 breaths in a minute at rest, and her big breath pushed 1,400 ml of water out of the bottle.",
+     "worked": [
+      {
+       "t": "Breaths in an hour:",
+       "eq": "22 × 60 = 1,320"
+      },
+      {
+       "t": "Breaths in a day:",
+       "eq": "1,320 × 24 = 31,680"
+      },
+      {
+       "t": "A quiet breath is much smaller than a big one. A grown-up's quiet breath is about 500 ml, half a litre; a child's is smaller."
+      },
+      {
+       "t": "If each of Lakshmi's quiet breaths is 300 ml, how much air does she move in a minute?",
+       "eq": "22 × 300 = 6,600 ml = 6.6 litres"
+      },
+      {
+       "t": "How many quiet breaths fit in her one big breath?",
+       "eq": "1,400 ÷ 300 is between 4 and 5"
+      },
+      {
+       "t": "Even after the biggest breath out, some air stays in the lungs. They are never empty, so the bottle shows the air you can move, not all the air you hold."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own count, {breathRest}. How many breaths is that in an hour?",
+       "a": "Your number × 60. For 20 breaths a minute, 1,200.",
+       "hint": "Multiply by 6 and add a zero."
+      },
+      {
+       "q": "In session 1 your heart beat {heartRest} times a minute. About how many heartbeats is that for each breath?",
+       "a": "Divide {heartRest} by {breathRest}. For many people it is about 4.",
+       "hint": "84 beats and 21 breaths gives 84 ÷ 21 = 4."
+      },
+      {
+       "q": "Your big breath was {breathBig} ml. How many of those would fill a 20-litre water can?",
+       "a": "20,000 ÷ your number. For 1,000 ml, 20 breaths.",
+       "hint": "20 litres is 20,000 ml."
+      }
+     ],
+     "unit": "sci.air.air-around-us"
+    },
+    {
+     "type": "people",
+     "who": "Marie Krogh",
+     "when": "1874 to 1943",
+     "where": "Copenhagen, Denmark",
+     "text": "A hundred years ago, some of the best-known scientists believed the lungs actively pumped oxygen into the blood, the way a gland makes sweat. Marie Krogh, a doctor, and her husband August measured the gases in air and blood with instruments they built themselves, and showed that plain diffusion was enough to explain what they found. In 1915 Marie published a way to measure how easily gas crosses from a living person's lungs into their blood. The person takes one breath containing a tiny, harmless trace of a marker gas, and the breath is measured as it comes out.",
+     "credit": "August Krogh won a Nobel Prize in 1920 for related work on capillaries, and his name is the one most books remember. Marie's single-breath method, changed only a little, is used in hospital lung tests all over the world today."
+    },
+    {
+     "type": "history",
+     "title": "Breath, prana and a burning candle",
+     "text": "In Sanskrit the word prana means both breath and life, and the Upanishads tell stories in which the senses argue over who matters most until breath starts to leave and all of them beg it to stay. Patanjali's Yoga Sutra, compiled roughly two thousand years ago, names the steadying of breath, pranayama, as one of the eight limbs of yoga. Later books such as the Hatha Yoga Pradipika, from about the 1400s, describe breathing practices in detail. These traditions studied what breath does to the mind by careful practice. They did not know of oxygen.\n\nNobody did until the 1770s, when Carl Scheele in Sweden and Joseph Priestley in England separately made a gas in which candles burned brighter and a mouse lived longer. In Paris, Antoine Lavoisier named that gas oxygen and worked out, by measuring, that breathing is a slow, cool kind of burning: oxygen is used and carbon dioxide is given out. The detailed drawings of those breathing experiments were made by Marie-Anne Paulze Lavoisier, who also translated the English papers her husband could not read and kept the laboratory's records.",
+     "when": "Yoga Sutra: roughly 2,000 years ago, date argued; oxygen: 1770s and 1780s"
+    },
+    {
+     "type": "open",
+     "q": "How clean does air have to be for lungs to stay well?",
+     "views": [
+      {
+       "who": "The World Health Organization (2021)",
+       "view": "After weighing hundreds of studies, it lowered its guideline for the finest dust in air (called PM2.5) to an average of 5 micrograms in each cubic metre over a year. Most people on Earth breathe air dirtier than that."
+      },
+      {
+       "who": "India's national air standards (set in 2009)",
+       "view": "The yearly limit for the same dust is 40. A limit has to be something a country can actually reach, step by step, and India is working down from much higher levels through its clean-air programme."
+      },
+      {
+       "who": "Many researchers who study air and health",
+       "view": "No level has been found below which the fine dust does no harm at all, so every step cleaner helps, and children's growing lungs gain the most."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 2. Draw your bottle lung and label which balloon is the lung and which is the diaphragm. Write your two numbers: {breathRest} breaths a minute and {breathBig} ml in one big breath. Then finish this sentence in your own words: 'Air comes into me because…'"
+    }
+   ]
+  },
+  {
+   "id": "bones",
+   "n": 3,
+   "title": "A frame that is alive",
+   "question": "How can bones be light and strong at the same time, and how do I bend?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Feel your own frame. Run a finger along your collarbone, count the bumps down the back of your neck, press the hard cap on your knee, and find the bones of one finger: three in a row. A skeleton in a picture looks dry and dead. Yours is wet, pink, fed by blood, and busy remaking itself. Your long bones are tubes, not solid rods. Today you test why a tube is such a good idea, and you measure your own hinges.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 30C14 24 14 14 24 16C30 8 40 16 36 26L84 26C80 16 90 8 96 16C106 14 106 24 98 30C106 36 106 46 96 44C90 52 80 44 84 34L36 34C40 44 30 52 24 44C14 46 14 36 22 30Z"
+       ],
+       [
+        "soft",
+        "M40 28H80V32H40Z"
+       ],
+       [
+        "thin",
+        "M60 30L60 50"
+       ],
+       [
+        "thin",
+        "M26 22L26 64"
+       ],
+       [
+        "thin",
+        "M94 38L94 64"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        56,
+        "hollow middle, marrow"
+       ],
+       [
+        26,
+        71,
+        "spongy end"
+       ],
+       [
+        92,
+        71,
+        "hard outer wall"
+       ]
+      ],
+      "caption": "A long bone drawn on its side: knobbly at both ends and a straight shaft between them. The shaft is a tube with a hollow middle that holds marrow, and the ends are spongy inside."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The paper bone test, and a hunt for hinges",
+     "need": "Four sheets of the same paper (old notebook pages are fine), tape, a pile of books or notebooks of about the same size, a ruler, and a square corner of paper to use as an angle measure.",
+     "steps": [
+      {
+       "t": "Sheet 1: stand it on its edge and try to rest one book on top. Sheet 2: fold it into a zigzag fan, stand it on end, and add books one by one until it gives way."
+      },
+      {
+       "t": "Sheet 3: roll it into a wide tube, about as wide as your wrist, and tape it. Stand it on end. Lay the first book flat and centred on top, then add books one at a time. Count how many it holds before it buckles."
+      },
+      {
+       "t": "Sheet 4: roll it into a narrow tube, about as wide as your thumb, and tape it. Test it the same way. Which tube held more? Was it what you expected?"
+      },
+      {
+       "t": "Look at where each tube failed. Tubes rarely crush from the top; they kink somewhere along the side. Write down where."
+      },
+      {
+       "t": "Now your own hinges. Fold the square corner of paper in half to make a half-square-corner. A square corner is 90 degrees; the fold is 45. Use it to judge how far your elbow, knee, wrist and one finger joint can open and close."
+      },
+      {
+       "t": "Try to move each joint in other directions. Which joints only swing like a door (elbow, knee, fingers)? Which can circle all the way round (shoulder, hip)? Which twist (the top of your neck, your forearm)?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tubeWide",
+       "label": "Books held by the wide tube",
+       "unit": "books"
+      },
+      {
+       "k": "tubeThin",
+       "label": "Books held by the narrow tube",
+       "unit": "books"
+      },
+      {
+       "k": "elbowBend",
+       "label": "How far my elbow closes from straight",
+       "unit": "degrees"
+      }
+     ],
+     "safety": "Build on the floor so falling books land near the ground, and keep toes out of the way. Move joints only as far as is comfortable; never force one."
+    },
+    {
+     "type": "predict",
+     "q": "You have one sheet of paper. In which shape will it hold up the most books?",
+     "options": [
+      "Standing flat on its edge",
+      "Folded into a zigzag",
+      "Rolled into a tube"
+     ],
+     "answer": 2,
+     "why": "The tube usually wins by a long way, and the zigzag comes second. A flat sheet bends at the first push, because all its material lies in one thin line. In a tube the same material sits in a ring, far from the middle, and to bend the tube you would have to stretch one side and squash the other at once. If you guessed the zigzag, you spotted the same trick: folds also move material away from the middle. Your thigh bone uses the tube plan, and so do bamboo, wheat stalks, bicycle frames and scaffolding poles."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "joint",
+      "label": "Elbow",
+      "deg": [
+       0,
+       180,
+       90
+      ]
+     },
+     "do": "Slide the joint to 180° (a straight arm), then 90° (a square corner), then as far closed as your own elbow goes. Compare with your own arm.",
+     "see": "An elbow is a hinge: it opens to about a straight line and closes until the forearm meets the upper arm, and it will not go sideways. Measuring a joint in degrees is exactly what a physiotherapist does after an injury, to see how movement is coming back week by week. Some people's joints open further than most, and some less. Both are ways that bodies come."
+    },
+    {
+     "type": "know",
+     "title": "Bone is alive, and joints are where bones meet",
+     "text": "Bone is a living tissue. It is built of two things woven together: a tough, slightly stretchy protein called collagen, and hard crystals of a calcium mineral packed around it. The mineral alone would be brittle like chalk. The collagen alone would bend like rubber. Together they make something that is hard and still gives a little, so it rarely snaps.\n\nInside bone live cells with different jobs. Some dissolve old bone and others lay down new bone, all the time, so that over some years most of your skeleton is replaced. Bone gets thicker where it is loaded and thinner where it is not: astronauts who float for months lose bone, and a tennis player's racket arm has thicker bone than the other. A broken bone knits itself; a plaster cast only holds the pieces still while the cells work. In the hollow middle of many bones is marrow, where new blood cells are born, millions every second.\n\nA newborn has about 300 separate pieces of bone and cartilage. Many fuse as a child grows, and most adults end up with 206 bones. 'Most' is the honest word: some people have an extra rib or a few extra small bones in a hand or foot, and never know.\n\nWhere two bones meet is a joint. The ends are capped with smooth, springy cartilage and bathed in a slippery fluid, and straps called ligaments hold the bones together. The shape of the ends decides the movement: a hinge at the elbow and knee, a ball in a socket at the shoulder and hip, a pivot at the top of the neck. Bones do not move themselves. Each is a rigid bar that a muscle pulls on, which makes it a lever. The Forces journey is about levers, and next session you meet the muscles that pull them.\n\nBodies are framed in many ways. Some people are born with bones that break easily, with a curved spine, with shorter limbs, or without a limb; some lose a limb later. People move on feet, on wheels, with crutches, and with limbs made in a workshop. Each is a way of getting about.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 30H56Q62 30 62 36V44Q62 50 56 50H10Z"
+       ],
+       [
+        "paper",
+        "M66 30H112V50H66Q60 46 60 40Q60 34 66 30Z"
+       ],
+       [
+        "red",
+        "M62 33Q58 40 62 47"
+       ],
+       [
+        "fold",
+        "M52 24Q61 18 72 24M52 56Q61 62 72 56"
+       ],
+       [
+        "thin",
+        "M61 40L61 70"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        42,
+        "bone"
+       ],
+       [
+        92,
+        42,
+        "bone"
+       ],
+       [
+        61,
+        14,
+        "ligaments hold"
+       ],
+       [
+        61,
+        76,
+        "smooth cartilage and fluid"
+       ]
+      ],
+      "caption": "Two bone ends meeting at a joint. A smooth layer of cartilage caps the ends, with slippery fluid between, and dashed straps of ligament run across above and below to hold the bones together."
+     },
+     "unit": "sci.body.skeleton"
+    },
+    {
+     "type": "math",
+     "title": "Counting books and measuring bends",
+     "text": "A test is fairer when it is repeated and when only one thing changes. Ananya in Mysuru tested each tube three times with a fresh sheet and the same notebooks.",
+     "worked": [
+      {
+       "t": "Wide tube: 9, 11 and 10 notebooks. Narrow tube: 5, 7 and 6."
+      },
+      {
+       "t": "Average for the wide tube:",
+       "eq": "(9 + 11 + 10) ÷ 3 = 10"
+      },
+      {
+       "t": "Average for the narrow tube:",
+       "eq": "(5 + 7 + 6) ÷ 3 = 6"
+      },
+      {
+       "t": "Each notebook weighs about 150 grams. The wide tube held:",
+       "eq": "10 × 150 = 1,500 g = 1.5 kg"
+      },
+      {
+       "t": "One sheet of paper weighs about 5 grams. The tube held how many times its own weight?",
+       "eq": "1,500 ÷ 5 = 300 times"
+      },
+      {
+       "t": "Her elbow goes from straight (180°) to closed (35°). How far does it swing?",
+       "eq": "180 − 35 = 145°"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your wide tube held {tubeWide} books and your narrow one {tubeThin}. What is the difference?",
+       "a": "Subtract the smaller from the larger. If they held the same, the difference is 0, and that is a result too."
+      },
+      {
+       "q": "A square corner is 90°. How many square corners make a straight line? A full turn?",
+       "a": "Two make a straight line (180°). Four make a full turn (360°).",
+       "hint": "Fold a paper square corner and lay two side by side."
+      },
+      {
+       "q": "Why did Ananya use a fresh sheet for every test?",
+       "a": "A sheet that has buckled once is weaker along the crease, so reusing it would change two things at once: the shape and the damage."
+      }
+     ],
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "people",
+     "who": "Ram Chandra Sharma and Pramod Karan Sethi",
+     "when": "The foot was made in 1968 or 1969",
+     "where": "Jaipur, Rajasthan",
+     "text": "The artificial feet sold in the 1960s were made for people who wear shoes and sit on chairs. They were stiff and costly, and useless to someone who walks barefoot through a wet field, squats, or sits cross-legged on the floor. At the Sawai Man Singh hospital in Jaipur, a craftsman named Ram Chandra Sharma, who made aids for the hospital's patients, worked with the bone surgeon Dr P. K. Sethi on something better. The story told in Jaipur is that Sharma got the idea while watching a cycle tyre being repaired with hot rubber. Their foot of rubber and wood bends at the ankle, needs no shoe and costs very little. It has since been fitted, free of charge, to very large numbers of people in India and in many other countries.",
+     "credit": "Dr Sethi received the Magsaysay Award and the Padma Shri in 1981. Ram Chandra Sharma, who had little schooling and shaped the foot with his own hands, was left out of most of the honours for many years."
+    },
+    {
+     "type": "history",
+     "title": "Counting bones, and seeing them without cutting",
+     "text": "How many bones has a person? The Sushruta Samhita says 300 and the Charaka Samhita says 360. Modern anatomy books say 206. The old physicians were not careless. They counted teeth, nails and pieces of cartilage, and counted separately some knobs and ridges that modern anatomy treats as parts of one bone. A count depends on what you decide one bone is. You saw the same thing with a baby's 300 pieces.\n\nFor most of history the only way to see a living person's bones was to feel them. Then, in late 1895, Wilhelm Röntgen in Germany found rays that pass through flesh and are stopped by bone. One of the first pictures he made was of the hand of his wife, Anna Bertha, with her ring on it. Within months doctors were using X-rays to find breaks. During the First World War, Marie Curie fitted out cars with X-ray machines and drove them to field hospitals with her daughter Irène, who was seventeen when she began, and they trained women to run them. Nobody yet knew that too many X-rays harm the body. Today the dose is kept very small.",
+     "when": "The Samhitas: compiled over many centuries, dates argued; X-rays: 1895; the X-ray cars: 1914 to 1918"
+    },
+    {
+     "type": "open",
+     "q": "What makes the pop when someone cracks their knuckles?",
+     "views": [
+      {
+       "who": "Greg Kawchuk's team in Canada (2015)",
+       "view": "They filmed a knuckle inside a scanner while it was pulled. The pop came at the instant a gas-filled space suddenly opened in the joint fluid. Nothing burst: the sound is a bubble forming."
+      },
+      {
+       "who": "Vineeth Chandran Suja and Abdul Barakat (2018)",
+       "view": "Their mathematical model of a knuckle says the sound fits a bubble partly collapsing, and that a bubble can still be seen afterwards because it does not collapse fully."
+      },
+      {
+       "who": "Donald Unger, a doctor in the United States",
+       "view": "He cracked the knuckles of his left hand only, for about sixty years, and found no more joint trouble in that hand than in the other. One person is a small test, and it speaks to harm, not to where the sound comes from. Larger surveys have also found no link with worn joints."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 3. Draw your two paper tubes and write how many books each held ({tubeWide} and {tubeThin}). Then draw your arm as two straight lines with the elbow between, once fully open and once fully closed, and write the angle of each. List three joints of yours that are hinges and two that are a ball in a socket."
+    }
+   ]
+  },
+  {
+   "id": "muscles",
+   "n": 4,
+   "title": "Muscles can only pull",
+   "question": "How do I move, why do I get tired, and why does my body feel better after moving?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Rest one arm on a table, palm up, and wrap your other hand around the upper arm. Bend the elbow slowly. The front of the upper arm swells and hardens under your fingers. Now press the back of your hand down on the table as if to straighten the arm against it. The front goes soft and the back of the arm hardens. Last session you found that bones are levers. Today you meet what pulls them, find out why muscles come in pairs, and tire one out on purpose.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 20L60 24M60 24L100 10"
+       ],
+       [
+        "fill",
+        "M24 17C36 8 50 10 60 20C48 20 36 20 24 17Z"
+       ],
+       [
+        "soft",
+        "M22 24C36 32 50 32 62 27C48 24 36 24 22 24Z"
+       ],
+       [
+        "dark",
+        "M57.8 24A2.2 2.2 0 1 0 62.2 24A2.2 2.2 0 1 0 57.8 24Z"
+       ],
+       [
+        "cut",
+        "M52 10L40 12M42.5 12.9L40 12L42.0 10.4"
+       ],
+       [
+        "thin",
+        "M40 31L40 50"
+       ]
+      ],
+      "text": [
+       [
+        46,
+        6,
+        "front muscle pulls: arm bends"
+       ],
+       [
+        40,
+        56,
+        "back muscle lets go"
+       ],
+       [
+        96,
+        18,
+        "forearm"
+       ],
+       [
+        12,
+        12,
+        "shoulder"
+       ]
+      ],
+      "caption": "An arm bent at the elbow. A muscle along the front of the upper arm is short and thick and pulls the forearm up, while the muscle along the back is long and loose."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pairs, and a tiring test",
+     "need": "A spring clothes peg (or a soft ball, or just your hand opening and closing), a clock that shows seconds, a helper, paper and pencil.",
+     "steps": [
+      {
+       "t": "Find three pairs. Bend and straighten your elbow, your knee, and your wrist. Each time, feel which muscle hardens to bend the joint and which hardens to straighten it. They are never the same muscle."
+      },
+      {
+       "t": "Stand, or sit tall. Lean very slightly forward and back and feel the muscles in your legs or your trunk switch on and off. Standing still is work."
+      },
+      {
+       "t": "The tiring test. Hold the peg between thumb and first finger. When your helper says go, squeeze it fully open and let it close, as many times as you can in 30 seconds. Count aloud. That is round 1."
+      },
+      {
+       "t": "Rest for only 10 seconds. Then round 2, with the same hand, for 30 seconds. Then 10 seconds of rest and round 3, and again for round 4. Your helper writes each count."
+      },
+      {
+       "t": "Now rest that hand for three full minutes. Shake it loosely. Then do one more round of 30 seconds."
+      },
+      {
+       "t": "Notice two more things: where in your hand and forearm you felt the tiredness, and how that place feels tomorrow morning."
+      }
+     ],
+     "record": [
+      {
+       "k": "peg1",
+       "label": "Squeezes in round 1",
+       "unit": ""
+      },
+      {
+       "k": "peg2",
+       "label": "Round 2",
+       "unit": ""
+      },
+      {
+       "k": "peg3",
+       "label": "Round 3",
+       "unit": ""
+      },
+      {
+       "k": "peg4",
+       "label": "Round 4",
+       "unit": ""
+      },
+      {
+       "k": "pegRest",
+       "label": "After three minutes of rest",
+       "unit": ""
+      }
+     ],
+     "safety": "A tired, warm feeling is expected. Sharp pain is a signal to stop."
+    },
+    {
+     "type": "predict",
+     "q": "The muscle on the front of your upper arm pulls your forearm up. What straightens the arm again?",
+     "options": [
+      "The same muscle pushes the forearm back",
+      "A different muscle, on the back of the arm, pulls it",
+      "The bone springs back by itself"
+     ],
+     "answer": 1,
+     "why": "A muscle can do only one thing: get shorter, and so pull. No muscle can push. To undo a pull, the body needs a second muscle on the other side of the joint pulling the other way, while the first one lets go. That is why muscles around joints come in pairs, and why you felt the back of your arm harden when you pressed down. If you guessed 'pushes back', you were thinking the way engineers build many machines, with pistons that push. Bodies use ropes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       4
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "This is a see-saw: a weight on the left, a turning point, and your push on the right. Move the turning point close to the weight, then far from it, and read how hard you must push.",
+     "see": "Your head works like this when you nod: the turning point is the top of your spine, the weight is the front of your head, and the push comes from neck muscles at the back. Now the surprise. Most muscles are attached very close to the joint, on the hard side of the lever. The muscle that bends your elbow grips the forearm only a few centimetres from the elbow, so to lift a 1 kg book in your hand it must pull with several kilograms. What the body gains in exchange is reach and speed: the muscle shortens a little, and the hand sweeps a long way, fast. The Forces journey has more on levers."
+    },
+    {
+     "type": "know",
+     "title": "What a muscle is, and why it tires",
+     "text": "You have three kinds of muscle. The muscles you move on purpose pull on bones, and there are more than 600 of them. Heart muscle beats on its own for a whole lifetime. A third, smooth kind squeezes food along your gut and narrows and widens your blood vessels, and you do not direct it.\n\nA muscle is a bundle of long cells called fibres, and each fibre is packed with two kinds of fine protein thread lying side by side. When a nerve signals the fibre, tiny arms on one kind of thread grab the other kind and haul it along, a little at a time, like a team pulling in a rope hand over hand. The threads slide past each other and the whole fibre gets shorter. Neither thread itself shrinks.\n\nEvery tug uses energy from food, carried by a small molecule called ATP. For hard work a muscle needs oxygen, which is why your heart and breathing sped up in session 1.\n\nWhy did your count drop in the peg test? For about a hundred years the usual answer was 'lactic acid builds up'. Careful experiments have overturned that. Lactate, the substance in question, turns out to be a fuel that muscles and the heart burn. Tiredness has several causes working together: salts and a substance called phosphate shift inside the working fibres and make the threads grip less well, fuel stores run down in long efforts, and the brain itself turns the effort down. Three minutes of rest let much of this reset, which is why your last round came back up.\n\nThe ache you may feel tomorrow is not lactic acid either. It comes from very small damage in fibres doing unfamiliar work, and the repair leaves the fibres a little thicker and stronger. That is how muscles grow: by being used, then rested.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 20H50M70 20H110M10 30H50M70 30H110"
+       ],
+       [
+        "red",
+        "M40 25H80"
+       ],
+       [
+        "thin",
+        "M24 54H56M64 54H96M24 64H56M64 64H96"
+       ],
+       [
+        "red",
+        "M40 59H80"
+       ],
+       [
+        "cut",
+        "M12 44L24 44M21.7 42.8L24 44L21.7 45.2"
+       ],
+       [
+        "cut",
+        "M108 44L96 44M98.3 45.2L96 44L98.3 42.8"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "muscle relaxed: threads overlap a little"
+       ],
+       [
+        60,
+        74,
+        "muscle pulling: threads slide together"
+       ]
+      ],
+      "caption": "Two rows of fine threads inside a muscle fibre. In the top row the thin threads only just overlap the thick thread in the middle. In the bottom row the thin threads have been pulled in towards the middle, so the whole unit is shorter, though no thread has changed length."
+     },
+     "unit": "sci.energy.energy-in-living-things"
+    },
+    {
+     "type": "know",
+     "title": "Why bodies like to move, each in its own way, and why they need rest",
+     "text": "A body that moves changes itself. Heart muscle gets stronger and the resting pulse often slows. Bones thicken where they are loaded. Muscles build more of the tiny power stations that burn fuel. Blood flow to the brain rises, and many studies find that people feel calmer and sleep more easily after moving. The World Health Organization suggests that children aim for an average of about an hour a day of movement that makes them breathe harder, in whatever form they enjoy. Play counts. So do dancing, cycling, swimming, kabaddi, carrying water, climbing trees and racing a wheelchair.\n\nThere is no one right way to move, because there is no one kind of body. Avani Lekhara of Jaipur, who uses a wheelchair, won Paralympic gold in rifle shooting at Tokyo and again at Paris in 2024. Sheetal Devi of Kishtwar in Jammu and Kashmir was born without arms and shoots a bow with her foot, shoulder and jaw; she won a Paralympic bronze in 2024 at seventeen. Mariyappan Thangavelu of Salem district in Tamil Nadu won Paralympic gold in the high jump in 2016. Most movement is nothing like sport, and a body that moves gently, or a little, is moving all the same.\n\nRest is the other half. The strengthening happens after the effort, while you rest and most of all while you sleep. The Brain & Mind journey has a whole session on what happens at night. A body that is ill, hurt or very tired is asking for rest, and listening to it is part of looking after it.",
+     "unit": "sci.health.exercise-and-rest"
+    },
+    {
+     "type": "math",
+     "title": "Reading your tiring graph",
+     "text": "Put your five counts on a graph: rounds along the bottom, squeezes up the side. Fathima in Kozhikode got 52, 44, 37, 33, and then 49 after her rest.",
+     "worked": [
+      {
+       "t": "Drop from round 1 to round 2:",
+       "eq": "52 − 44 = 8"
+      },
+      {
+       "t": "Drop from round 2 to round 3:",
+       "eq": "44 − 37 = 7"
+      },
+      {
+       "t": "Drop from round 3 to round 4:",
+       "eq": "37 − 33 = 4"
+      },
+      {
+       "t": "The drops get smaller: the line falls and then begins to level out."
+      },
+      {
+       "t": "Round 4 as a share of round 1:",
+       "eq": "33 out of 52 is a little under two thirds"
+      },
+      {
+       "t": "After three minutes of rest she was back to:",
+       "eq": "49 out of 52, almost all of it"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 6V66H114"
+       ],
+       [
+        "red",
+        "M28 20L46 31L64 41L82 47"
+       ],
+       [
+        "fold",
+        "M82 47L104 24"
+       ],
+       [
+        "dark",
+        "M26.5 20A1.5 1.5 0 1 0 29.5 20A1.5 1.5 0 1 0 26.5 20Z"
+       ],
+       [
+        "dark",
+        "M44.5 31A1.5 1.5 0 1 0 47.5 31A1.5 1.5 0 1 0 44.5 31Z"
+       ],
+       [
+        "dark",
+        "M62.5 41A1.5 1.5 0 1 0 65.5 41A1.5 1.5 0 1 0 62.5 41Z"
+       ],
+       [
+        "dark",
+        "M80.5 47A1.5 1.5 0 1 0 83.5 47A1.5 1.5 0 1 0 80.5 47Z"
+       ],
+       [
+        "dark",
+        "M102.5 24A1.5 1.5 0 1 0 105.5 24A1.5 1.5 0 1 0 102.5 24Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        73,
+        "1"
+       ],
+       [
+        46,
+        73,
+        "2"
+       ],
+       [
+        64,
+        73,
+        "3"
+       ],
+       [
+        82,
+        73,
+        "4"
+       ],
+       [
+        104,
+        73,
+        "after rest"
+       ],
+       [
+        92,
+        14,
+        "3 minutes of rest"
+       ]
+      ],
+      "caption": "A graph of squeezes in each round. The line falls from round 1 to round 4, less steeply each time, and after three minutes of rest the last point is back up near the first."
+     },
+     "ask": [
+      {
+       "q": "What was your own drop from round 1 to round 4?",
+       "a": "{peg1} minus {peg4}."
+      },
+      {
+       "q": "Did three minutes of rest bring you all the way back? Compare {pegRest} with {peg1}.",
+       "a": "Most people come back to nearly, but not quite, their first count. Full recovery takes longer."
+      },
+      {
+       "q": "How could you find out whether your other hand tires faster?",
+       "a": "Run the same test with the other hand: same peg, same times, same rests, on another day or after a long break. Change only the hand."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jean Hanson and Hugh Huxley; Andrew Huxley and Rolf Niedergerke",
+     "when": "1954",
+     "where": "The United States and England",
+     "text": "Until the 1950s most scientists thought a muscle shortens because its protein threads fold or coil up. Jean Hanson, an English zoologist skilled with a new kind of microscope, worked with Hugh Huxley at a laboratory in the United States on thin slices of muscle. They saw two sets of threads, and saw that when the muscle shortened, neither set got shorter: one slid in between the other. At the same time, in Cambridge, Andrew Huxley and Rolf Niedergerke reached the same idea by watching living fibres. The two pairs, who were not related and not working together, published side by side in the same issue of the journal Nature in May 1954.",
+     "credit": "The idea is often credited to 'the two Huxleys'. Jean Hanson, who went on to lead a research unit in London and died in 1973 at only 53, is the name most often left out."
+    },
+    {
+     "type": "open",
+     "q": "Why do muscles get tired?",
+     "views": [
+      {
+       "who": "Archibald Hill and others in the 1920s",
+       "view": "Hard-working muscle makes lactic acid when oxygen runs short, and the acid stops the muscle. This was the textbook answer for most of a century."
+      },
+      {
+       "who": "George Brooks in California (from the 1980s)",
+       "view": "Lactate is made all the time, even at rest, and is carried round the body to be burned as fuel. It is a helper, and it was blamed unfairly."
+      },
+      {
+       "who": "Håkan Westerblad, David Allen and Jan Lännergren (2002)",
+       "view": "In single muscle fibres studied in the laboratory, the build-up of phosphate, and changes in how calcium moves inside the fibre, explain the loss of force far better than acid does."
+      },
+      {
+       "who": "Tim Noakes in South Africa",
+       "view": "The brain acts as a governor. It turns down the effort before the body is in danger, so tiredness is partly a feeling the brain makes to protect you. Other researchers think he gives the brain too large a share."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 4. Draw your tiring graph with your five counts ({peg1}, {peg2}, {peg3}, {peg4}, then {pegRest}). Under it, draw an arm with its pair of muscles, and colour the one that is pulling. Then list the ways your own body most likes to move."
+    }
+   ]
+  },
+  {
+   "id": "skin",
+   "n": 5,
+   "title": "The cover that grows, sweats and mends",
+   "question": "What is my skin doing all day, and why do my hair and nails keep growing?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at a fingertip in good light: fine ridges run in curves, like a field ploughed on a hillside. Turn your hand over. The back has small criss-cross lines and tiny hairs, and no ridges at all. Look at a thumbnail: near the base there may be a pale half-moon. Your skin is your largest organ. Over most of your body it is only one or two millimetres thick, thinnest on the eyelids and thickest on the soles, and all of what you see is on the move, growing out from underneath.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M8 14H112V22H8Z"
+       ],
+       [
+        "paper",
+        "M8 22H112V52H8Z"
+       ],
+       [
+        "fill",
+        "M8 52H112V66H8Z"
+       ],
+       [
+        "cut",
+        "M18 4L18 40Q18 46 22 46"
+       ],
+       [
+        "thin",
+        "M44 14L44 36Q40 40 44 44Q48 40 44 36"
+       ],
+       [
+        "red",
+        "M8 48Q30 44 60 48Q90 52 112 48"
+       ],
+       [
+        "dark",
+        "M62.4 23A1.6 1.6 0 1 0 65.6 23A1.6 1.6 0 1 0 62.4 23Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        8,
+        "hair"
+       ],
+       [
+        56,
+        10,
+        "sweat pore"
+       ],
+       [
+        64,
+        31,
+        "colour cell"
+       ],
+       [
+        96,
+        20,
+        "outer layer"
+       ],
+       [
+        96,
+        38,
+        "living layer"
+       ],
+       [
+        60,
+        61,
+        "fat"
+       ],
+       [
+        60,
+        74,
+        "blood vessels run through"
+       ]
+      ],
+      "caption": "A slice through skin. On top is a thin outer layer. Under it is a thicker living layer, with a hair growing up from a root, a coiled sweat gland opening at a pore, a colour-making cell and blood vessels. Below is a layer of fat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fingerprints, a cooling test and a slow nail race",
+     "need": "A soft pencil, plain paper, clear sticky tape, a bowl of water, a fan or a piece of cardboard to wave, a ruler with millimetres, and a dab of nail polish or a permanent marker.",
+     "steps": [
+      {
+       "t": "Scribble a dark patch of pencil on paper. Rub one fingertip in it until it is grey. Press a piece of clear tape on the fingertip, peel it off and stick it on a clean page. Your print is on the tape."
+      },
+      {
+       "t": "Do all ten fingers and label them. Sort each print: a loop (ridges come in from one side, curve round and go back out the same side), a whorl (ridges make circles or a spiral), or an arch (ridges rise in the middle like a hill and go out the other side)."
+      },
+      {
+       "t": "Take the prints of one other person in your family. Are their patterns the same as yours, finger for finger?"
+      },
+      {
+       "t": "Cooling test. Dip one hand in water and leave the other dry. Hold both in front of the fan, or wave them. Which feels cooler? Wait until the wet hand has dried. Does the difference go away?"
+      },
+      {
+       "t": "The nail race. Put a small dot of nail polish or marker on one thumbnail, right where the nail comes out of the skin. Measure from the skin edge to the dot: today it is 0 mm. Measure again in two weeks and in four weeks, and write the numbers in your book."
+      }
+     ],
+     "record": [
+      {
+       "k": "loops",
+       "label": "Fingers with loops",
+       "unit": "of 10"
+      },
+      {
+       "k": "whorls",
+       "label": "Fingers with whorls",
+       "unit": "of 10"
+      },
+      {
+       "k": "arches",
+       "label": "Fingers with arches",
+       "unit": "of 10"
+      },
+      {
+       "k": "nailGrow",
+       "label": "How far the dot moved in 4 weeks (fill in later)",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Across very many people, which fingerprint pattern turns up most often?",
+     "options": [
+      "Loops",
+      "Whorls",
+      "Arches"
+     ],
+     "answer": 0,
+     "why": "Loops, on about six fingers in every ten. Whorls come next, on about three in ten, and arches are the rare ones, around one finger in twenty. The shares shift a little between different groups of people. Your own ten fingers may be nothing like this, since a single person is a small sample. Compare your counts: {loops} loops, {whorls} whorls and {arches} arches. Your ridges formed before you were born, shaped partly by your genes and partly by the exact way your fingertips grew and pressed in the womb, which is why even identical twins have different prints."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Depth below the surface of the skin on your arm",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "tenths of a mm",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "The surface. Flat, dead cells packed with a tough protein called keratin, overlapping like roof tiles. They keep water in and almost everything else out. Thousands flake off every minute."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Still the outer layer, but the cells here are alive. At its base, cells divide all the time and push the older ones upward. Here too are the colour cells, who make melanin."
+       },
+       {
+        "at": [
+         2,
+         8
+        ],
+        "say": "The living layer below. Fine blood vessels loop up here; they widen to let heat out and narrow to keep it in. Nerve endings for light touch, warmth, cold and pain sit here."
+       },
+       {
+        "at": [
+         9,
+         20
+        ],
+        "say": "Deeper in the living layer: coiled sweat glands, the roots of hairs, each with an oil gland and a tiny muscle that can stand the hair up, and sensors for pressure and stretch. Springy fibres let skin snap back."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "The layer of fat under the skin. It cushions, keeps warmth in and stores fuel. Below it lie the muscles you met last session."
+       }
+      ]
+     },
+     "do": "Slide slowly from 0 down to 30. Each step is one tenth of a millimetre deeper. Stop at each change and read what lives there.",
+     "see": "In two or three millimetres there are several layers and many jobs. Only the top part of a tenth of a millimetre is dead, and that part is what you touch, wash and see. Everything that grows, senses, sweats and heals is underneath it. The depths are rough figures for an arm; an eyelid is much thinner and a heel much thicker."
+    },
+    {
+     "type": "know",
+     "title": "What skin does",
+     "text": "Skin keeps your inside in and the outside out. It holds your water in, which matters more than anything else it does: a person who loses a large area of skin in a burn is in danger mainly from drying out and from microbes getting in.\n\nSkin keeps your temperature steady. When you are hot, blood vessels near the surface widen and sweat glands push salty water onto the skin. The wet hand felt cooler in your test because water takes heat with it when it turns to vapour. Sweat works only as it dries, which is why a sticky, humid day in Chennai or Kochi feels hotter than a dry day at the same temperature in Jaipur.\n\nSkin senses, as you will explore next session. It makes vitamin D when sunlight falls on it. It mends itself when cut, which is the subject of session 10. And it renews itself: a cell born at the base of the outer layer takes about a month to reach the surface and flake off.\n\nSkin is also home to vast numbers of microbes, most of whom do no harm and some of whom keep worse ones away. The Microbes journey has a session on who lives on you and one on how soap works. Washing removes sweat, oil, dirt and the microbes travelling on them. Sweat itself hardly smells. Body smell appears when skin bacteria feed on the oily sweat of the armpits, which begins around the years of puberty.",
+     "unit": "sci.health.hygiene"
+    },
+    {
+     "type": "know",
+     "title": "Colour, hair and nails",
+     "text": "Skin colour comes mostly from melanin, a dark pigment made by colour cells at the base of the outer layer. Here is a fact that surprises many people: someone with very dark skin and someone with very light skin have about the same number of colour cells. The difference is in how much melanin those cells make, and of which kind. Melanin soaks up the part of sunlight that damages DNA, and sunlight switches on more of it, which is a tan.\n\nOver thousands of generations, people whose ancestors lived under strong sun came to have more melanin, and people whose ancestors lived under weak sun came to have less, which let enough sunlight through to make vitamin D. Nina Jablonski and George Chaplin showed in 2000 how closely the skin colours of the world's peoples follow a map of sunlight. India holds almost the whole human range. Every shade is the working answer of someone's ancestors to their sky, and none is better. Even so, lighter skin has long been praised unfairly in India, in films and in advertisements for skin-lightening creams. In 2009 a Chennai group, Women of Worth, led by Kavitha Emmanuel, began a campaign called 'Dark is Beautiful' to challenge this.\n\nSome people's colour cells make very little melanin all over the body; this is albinism. In others, patches of skin lose their colour cells over time; this is vitiligo. Neither can be caught from anyone.\n\nHair and nails are made of keratin, the same tough protein as the skin's surface, and so are a cow's horn and a bird's feathers. Only the root is alive. The part you can see is dead, which is why cutting it does not hurt. Scalp hair grows roughly a centimetre a month and fingernails roughly three millimetres a month, toenails more slowly. Whether hair grows straight, wavy or tightly curled depends mainly on the shape of the tiny pit it grows from. Hair turns grey when the colour cells at its root stop working, at an age set mostly by your genes. Goosebumps are the tiny hair muscles pulling tight, a leftover from ancestors with thick fur.",
+     "unit": "sci.genetics.albinism"
+    },
+    {
+     "type": "math",
+     "title": "The speed of a nail and the fractions on your fingers",
+     "text": "Slow things can be measured if you wait. Rehana in Guwahati found that her dot had moved 3 mm in 4 weeks.",
+     "worked": [
+      {
+       "t": "4 weeks is 28 days. Growth in one day:",
+       "eq": "3 ÷ 28 is about 0.1 mm, a tenth of a millimetre"
+      },
+      {
+       "t": "Growth in a year, 52 weeks:",
+       "eq": "3 × 13 = 39 mm, about 4 cm"
+      },
+      {
+       "t": "Her thumbnail is 12 mm long from base to tip. How long does a whole new nail take?",
+       "eq": "12 ÷ 3 = 4 lots of four weeks, about 16 weeks"
+      },
+      {
+       "t": "Hair grows about 1 cm a month. Her plait is 48 cm long. How old is the hair at its tip?",
+       "eq": "48 months = 4 years"
+      },
+      {
+       "t": "Her prints: 6 loops, 3 whorls, 1 arch. Loops as a fraction:",
+       "eq": "6 out of 10 = 6/10 = 3/5"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Write your own loops as a fraction of ten fingers.",
+       "a": "{loops}/10. If you have 5, that is one half."
+      },
+      {
+       "q": "If a fingernail grows 3 mm a month, how far does it grow between one birthday and the next?",
+       "a": "3 × 12 = 36 mm, a little over three and a half centimetres."
+      },
+      {
+       "q": "A hair on your head is 30 cm long. Roughly when did its tip first come out of your scalp?",
+       "a": "About 30 months ago, which is two and a half years.",
+       "hint": "One centimetre for each month."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Azizul Haque and Hem Chandra Bose",
+     "when": "1890s",
+     "where": "Calcutta (now Kolkata), Bengal",
+     "text": "Everyone's ridges are different, so a print can show who touched something. But a drawer of ten thousand prints is useless unless you can find the one you want. In the 1890s two sub-inspectors of the Bengal Police, Azizul Haque and Hem Chandra Bose, worked on this problem in Calcutta under an officer named Edward Henry. Haque devised a mathematical way to sort every set of ten prints into one of 1,024 pigeonholes, using which fingers carry whorls. Bose worked out further ways to subdivide the sets. With their system a clerk could find a matching card in minutes. The world's first fingerprint bureau opened in Calcutta in 1897, and police forces around the world took the method up.",
+     "credit": "The method was named the 'Henry Classification System' after their superior. Haque and Bose had to ask the government for recognition and received it only in the 1920s. Historians of the subject have proposed calling it the Henry-Haque-Bose system."
+    },
+    {
+     "type": "open",
+     "q": "What are fingerprints for?",
+     "views": [
+      {
+       "who": "The common answer for a long time",
+       "view": "The ridges help us grip, like the tread of a tyre."
+      },
+      {
+       "who": "Roland Ennos and Peter Warman in Manchester (2009)",
+       "view": "They measured it. On smooth, dry surfaces, ridged fingertips grip less well than smooth skin would, because less skin touches the surface. So plain grip cannot be the whole story."
+      },
+      {
+       "who": "Georges Debrégeas's group in Paris (2009)",
+       "view": "The ridges shake as a finger slides over a surface, and that makes fine textures easier for the touch sensors to pick up. On this view the ridges are for feeling."
+      },
+      {
+       "who": "Mike Adams and colleagues in Birmingham and Korea (2020)",
+       "view": "The ridges carry many sweat pores and little channels, and together these keep the fingertip just damp enough, which gives the best grip on many surfaces, wet or dry."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 5. Stick in your ten taped prints and write loop, whorl or arch under each. Draw the slice through skin with its layers. Leave a space marked 'Nail race' and fill in the distance at two weeks and at four weeks."
+    }
+   ]
+  },
+  {
+   "id": "senses",
+   "n": 6,
+   "title": "How many senses do you have?",
+   "question": "How does my body know what is outside it, where its own parts are, and what it needs?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Close your eyes. Hold one arm out to the side, then bring your fingertip in to touch the tip of your nose. Most people land close. You could not see your hand or your nose. No sound, smell or taste guided you, and nothing touched you until the end. So how did you know where your hand was the whole way? Something inside you was reporting it. People have long said that we have a handful of senses, the ones with an organ you can point to on your face. Today you test at least ten.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M52 14A8 8 0 1 0 68 14A8 8 0 1 0 52 14Z"
+       ],
+       [
+        "paper",
+        "M50 24H70L74 52H46Z"
+       ],
+       [
+        "cut",
+        "M50 28L30 40M70 28L90 20M52 52L48 74M68 52L72 74"
+       ],
+       [
+        "thin",
+        "M68 12L88 8M52 12L30 8M60 36L60 36"
+       ],
+       [
+        "dark",
+        "M58.5 38A1.5 1.5 0 1 0 61.5 38A1.5 1.5 0 1 0 58.5 38Z"
+       ]
+      ],
+      "text": [
+       [
+        93,
+        8,
+        "balance: inner ear"
+       ],
+       [
+        18,
+        8,
+        "sight"
+       ],
+       [
+        98,
+        34,
+        "where my arm is"
+       ],
+       [
+        20,
+        54,
+        "warm, cold, pain"
+       ],
+       [
+        60,
+        45,
+        "hungry? thirsty?"
+       ],
+       [
+        60,
+        79,
+        "senses outside and inside"
+       ]
+      ],
+      "caption": "A person with labels pointing to different senses: sight at the eyes, balance in the inner ear, the sense of where an arm is, warmth, cold and pain in the skin, and hunger and thirst from inside the body."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Six stations for senses you were not told about",
+     "need": "A helper, a clock that shows seconds, three bowls of water (one cool from the tap, one at room warmth, one comfortably warm, mixed and tested by a grown-up), a few small pieces each of two crisp foods you both know are fine for you to eat (apple and raw carrot, or pear and cucumber), and a clear space near a wall.",
+     "steps": [
+      {
+       "t": "Where am I? Eyes closed, touch your nose with each forefinger in turn. Then hold both arms wide and bring the two forefingers together in front of you. How close did they come?"
+      },
+      {
+       "t": "Balance. Stand on one foot near the wall, eyes open, and have your helper time how long before your other foot touches down (stop at 60 seconds). Do it three times. Then three times with eyes closed. If standing on one foot is not for your body, sit on a cushion or a ball without holding on, and compare eyes open with eyes closed."
+      },
+      {
+       "t": "Warm or cool? Put one hand in the warm bowl and the other in the cool bowl for one full minute. Then put both hands together into the middle bowl. What does each hand tell you about the same water?"
+      },
+      {
+       "t": "Taste or smell? Close your eyes and pinch your nose shut. Your helper puts a small piece of one food on your tongue. Chew, and say which food it is. Then let go of your nose while still chewing."
+      },
+      {
+       "t": "Messages from inside. Sit quietly for one minute with your eyes closed and list every message your body is sending that is not about the outside world: hungry or full, thirsty, need the toilet, heart beating, tired, an itch, an ache, too warm."
+      },
+      {
+       "t": "Count up how many different kinds of sensing you used today."
+      }
+     ],
+     "record": [
+      {
+       "k": "balOpen",
+       "label": "Longest one-foot balance, eyes open",
+       "unit": "s"
+      },
+      {
+       "k": "balShut",
+       "label": "Longest balance, eyes closed",
+       "unit": "s"
+      },
+      {
+       "k": "sensesCount",
+       "label": "Kinds of sensing I counted today",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up tests the warm water on their own wrist first: comfortable, never hot. Balance within reach of a wall or your helper. Use only foods you know are safe for you."
+    },
+    {
+     "type": "predict",
+     "q": "You balanced on one foot with eyes open. With eyes closed, what will happen to your time?",
+     "options": [
+      "About the same, since balance is in the ears",
+      "A little shorter",
+      "Much shorter"
+     ],
+     "answer": 2,
+     "why": "For most people it is much shorter, often less than half. Balance is put together from three reports: the balance organs in your inner ears, which sense tilt and turning; the sensors in your muscles and joints, which sense where your body parts are and how the floor pushes back; and your eyes, which watch the room for sway. Take one away and the other two have to manage. If you guessed 'about the same', you were right that the ears matter, and there are people who balance superbly without sight: their brains have learned to lean harder on the other two."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "balance",
+      "lean": [
+       -30,
+       30,
+       0
+      ]
+     },
+     "do": "Lean the figure a little to one side, then further. Watch the line that drops from the middle of the body's weight, and the moment it turns red.",
+     "see": "You stay up only while that line lands inside your foot. On one foot the target is narrow, so your body makes tiny corrections many times a second, and to do that it must sense each small lean at once. The Yoga journey begins with this picture. Here the point is the sensing: three senses, none of them on the usual short list, working together so smoothly that you never notice them until you close your eyes."
+    },
+    {
+     "type": "know",
+     "title": "A long list",
+     "text": "A sense, to a scientist, is a set of sensor cells who respond to one kind of thing, plus the nerve pathway that carries their report to the brain. Count that way and the list is long.\n\nLooking outward: sight (sensor cells for dim light, and three kinds for colour); hearing; smell (humans have about 400 kinds of smell sensor); taste (sweet, sour, salty, bitter and the savoury taste called umami, and perhaps more); and touch, which is really several senses in one skin: light touch, pressure, vibration, stretch. Then warmth and cold, each with its own sensors, which report change more than they report temperature, as the middle bowl showed you. And pain, with sensors of its own that fire when something may be damaging you.\n\nLooking inward: balance, from fluid-filled loops and tiny weighted pads in each inner ear. Body position, from stretch sensors inside every muscle and tendon, the sense that found your nose in the dark. And a family of senses that report the state of your insides: hunger, thirst, a full bladder, a racing heart, being short of breath. The Brain & Mind journey has a session on those and on how the brain turns all these reports into what you experience.\n\nTwo things often taught are wrong. There is no 'tongue map': every part of the tongue that has taste buds can taste every taste. The map in old schoolbooks came from a German paper of 1901 that was misread. And most of what we call the taste of food is smell, reaching the nose from the back of the mouth, as the pinched-nose test showed. The 'heat' of a chilli is neither taste nor smell. A substance in chillies switches on the very sensors that detect scalding heat, so your brain is told, wrongly, that your mouth is hot. Black pepper does the same more mildly, and it was the heat in Indian cooking before chillies arrived from the Americas about five hundred years ago.\n\nPeople sense differently. Some people are blind or see little; some are Deaf or hear little; many, mostly boys, see fewer colours than most; a few are born unable to feel pain, or without a sense of smell. Each person builds a full world out of the senses they have. Other animals have senses humans lack entirely: many birds sense the Earth's magnetism, some fishes sense electricity, some snakes see warmth, and bats and dolphins hear echoes far above our range. Humans are animals with one set of senses among many.",
+     "unit": "sci.senses.more-senses"
+    },
+    {
+     "type": "math",
+     "title": "One number from three tries",
+     "text": "Balance times jump about from one try to the next, so one try tells you little. Scientists repeat and then find the average. Gurpreet in Amritsar timed herself.",
+     "worked": [
+      {
+       "t": "Eyes open: 41, 60 and 52 seconds. Eyes closed: 9, 14 and 7 seconds."
+      },
+      {
+       "t": "Average with eyes open:",
+       "eq": "(41 + 60 + 52) ÷ 3 = 153 ÷ 3 = 51 s"
+      },
+      {
+       "t": "Average with eyes closed:",
+       "eq": "(9 + 14 + 7) ÷ 3 = 30 ÷ 3 = 10 s"
+      },
+      {
+       "t": "How many times longer with eyes open?",
+       "eq": "51 ÷ 10 is about 5 times"
+      },
+      {
+       "t": "Her closed-eye tries ranged from 7 to 14 seconds: the longest was double the shortest. That spread is why one try is not enough."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Work out your own two averages from your three tries each.",
+       "a": "Add the three times and divide by 3, once for eyes open and once for eyes closed."
+      },
+      {
+       "q": "Gurpreet stopped at 60 seconds on one try. Is her real eyes-open average 51, more, or less?",
+       "a": "Probably more. On that try she could have gone on, so 60 is only the least it could have been.",
+       "hint": "What would have happened without the 60-second limit?"
+      },
+      {
+       "q": "Her grandmother Harbans Kaur managed 12 seconds with eyes open. Does that mean something is wrong?",
+       "a": "No. One-foot balance times usually get shorter as people grow old, and they differ a great deal between people. A number means something only when compared with the same person's earlier numbers, or with many people of the same age."
+      }
+     ],
+     "unit": "sci.body.keeping-balance"
+    },
+    {
+     "type": "people",
+     "who": "Linda Buck; David Julius; Ardem Patapoutian",
+     "when": "1991 to 2010",
+     "where": "The United States",
+     "text": "How does a nerve ending 'know' it has met a smell, heat or a push? In 1991 Linda Buck, working with Richard Axel, found the family of genes for the smell sensors: hundreds of different ones, far more than anyone had guessed. In 1997 David Julius's laboratory used the substance that makes chillies burn to hunt down the sensor for painful heat. And in 2010 Ardem Patapoutian's laboratory found the sensors for pressure: they switched off genes one by one in cells that respond to a poke, and the seventy-second gene they tried was the one. A close relative of that sensor turned out to be what the body-position sense depends on. Doctors have since met a few people born without a working copy. With eyes closed they cannot tell where their limbs are, and they learned to walk by watching their own feet.",
+     "credit": "Buck shared a Nobel Prize in 2004 and Julius and Patapoutian shared one in 2021. The seventy-two-gene search was carried out at the bench by Bertrand Coste, a researcher in Patapoutian's laboratory. Patapoutian himself grew up in Beirut during a war and reached the United States as a teenager."
+    },
+    {
+     "type": "history",
+     "title": "How the short list got long",
+     "text": "About 2,300 years ago the Greek thinker Aristotle listed sight, hearing, smell, taste and touch, and that count was repeated in Europe for two thousand years. Indian thinkers made lists too. The Samkhya school named the same organs of knowing, eye, ear, nose, tongue and skin, and then added manas, the mind, as a further organ that takes in what the others bring. Buddhist teaching likewise counts mind as a sixth sense base. So the idea that there is more to sensing than the organs on the face is old in India.\n\nThe list began to grow in science in 1826, when the Scottish surgeon Charles Bell argued for a 'muscle sense'. Around the same time the balance organs of the inner ear were found by experiment. In 1906 the English scientist Charles Sherrington gave the body-position sense its name, proprioception, and sorted the senses into those that look outward and those that look inward. Since then nearly every decade has added sensors.",
+     "when": "Aristotle: 300s BCE; Bell: 1826; Sherrington: 1906"
+    },
+    {
+     "type": "open",
+     "q": "So how many senses does a human have?",
+     "views": [
+      {
+       "who": "The count handed down from Aristotle",
+       "view": "A sense is what an organ you can point to does: eyes, ears, nose, tongue, skin. That gives a short list."
+      },
+      {
+       "who": "Many neuroscientists",
+       "view": "Count by kinds of sensor cell and the answer is much larger. Lists of about 9, about 21 and 33 are all in use, depending on whether, say, warm and cold are counted once or twice."
+      },
+      {
+       "who": "The philosopher Fiona Macpherson in Glasgow",
+       "view": "There may be no single right number. Senses can be divided by organ, by what they detect, by the sensor, or by how the experience feels, and each way of dividing gives a different count."
+      },
+      {
+       "who": "Barry Smith, who studies the senses in London",
+       "view": "The senses almost never work alone. Flavour is taste, smell and touch blended. Asking how they combine may be a better question than asking how many there are."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 6. Draw an outline of your body and mark every sense you tested where its sensors are: the inner ear for balance, muscles and joints for body position, skin for touch, warmth, cold and pain, and so on. Write your count ({sensesCount}) and your two balance averages. Then write which sense surprised you most."
+    }
+   ]
+  },
+  {
+   "id": "teeth",
+   "n": 7,
+   "title": "Teeth, eyes and ears",
+   "question": "How do my teeth, my eyes and my ears work, and how do I keep them working?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand at a mirror in good light and open wide. Count your teeth, top and bottom. Some are flat-edged for cutting, some pointed, some broad and bumpy for grinding. You may have gaps, wobbly ones, and new ones with wavy edges coming through. Now look into one of your own eyes. The black circle in the middle is a hole, the pupil, and the coloured ring around it is a muscle. Three parts of you, teeth, eyes and ears, get their own session because the working parts of each do not grow back, so they are worth knowing well.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 10C40 2 80 2 80 10C84 30 76 38 72 40L68 72C66 78 62 76 62 70L60 50L58 70C58 76 54 78 52 72L48 40C44 38 36 30 40 10Z"
+       ],
+       [
+        "soft",
+        "M46 14C46 8 74 8 74 14C76 28 70 34 66 38L64 60L60 44L56 60L54 38C50 34 44 28 46 14Z"
+       ],
+       [
+        "red",
+        "M56 20C56 16 64 16 64 20L62 48L60 36L58 48Z"
+       ],
+       [
+        "fold",
+        "M20 40H100"
+       ]
+      ],
+      "text": [
+       [
+        101,
+        10,
+        "enamel: hardest"
+       ],
+       [
+        100,
+        26,
+        "dentine"
+       ],
+       [
+        19,
+        22,
+        "soft middle:"
+       ],
+       [
+        19,
+        29,
+        "nerve and blood"
+       ],
+       [
+        18,
+        37,
+        "gum line"
+       ],
+       [
+        96,
+        62,
+        "root in the jaw"
+       ]
+      ],
+      "caption": "A tooth cut in half from top to bottom. A hard white cap of enamel covers the part above the gum. Under it is dentine, and in the centre is a soft space with a nerve and blood vessels that runs down through the root into the jawbone."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A tooth map, an acid test, a pupil and two ears",
+     "need": "A mirror, paper and pencil, a torch or a bright window, two glasses, vinegar, a piece of clean eggshell broken in two (or two small seashells), two spoons, and a helper.",
+     "steps": [
+      {
+       "t": "Tooth map. Draw two curved rows, upper and lower. Count your teeth and draw each one in its place. Mark any gaps, any wobbly teeth, and any new teeth."
+      },
+      {
+       "t": "Acid test, to read tomorrow. Put one piece of eggshell in a glass of vinegar and the other in a glass of water. Eggshell is made of a calcium mineral, a cousin of the mineral in tooth enamel. Look for bubbles now. Tomorrow, take both pieces out and compare how hard they are."
+      },
+      {
+       "t": "Pupil. Look at your eyes in the mirror in bright light. Cover both eyes with your hands for twenty seconds, then uncover them and watch the pupils at once."
+      },
+      {
+       "t": "Two ears. Sit with eyes closed. Your helper walks quietly around you and clicks two spoons together from eight different directions, one at a time. Point to where each click came from. Your helper counts how many times you pointed within a hand's width of right."
+      },
+      {
+       "t": "One ear. Press a palm firmly over one ear and repeat with eight more clicks. Compare the scores."
+      },
+      {
+       "t": "Find the edge of your hearing: your helper rubs finger and thumb together beside your ear and slowly moves away. How far before the sound fades? Is it the same for both ears?"
+      }
+     ],
+     "record": [
+      {
+       "k": "teethCount",
+       "label": "Teeth I can count today",
+       "unit": "teeth"
+      },
+      {
+       "k": "earsTwo",
+       "label": "Clicks found with two ears",
+       "unit": "of 8"
+      },
+      {
+       "k": "earsOne",
+       "label": "Clicks found with one ear covered",
+       "unit": "of 8"
+      }
+     ],
+     "safety": "Never shine a torch straight into an eye, and never look at the Sun. Nothing goes inside an ear."
+    },
+    {
+     "type": "predict",
+     "q": "With one ear covered, what happens to your score for pointing at the clicks?",
+     "options": [
+      "It stays the same: one ear hears the click fine",
+      "It gets worse, mostly for telling left from right",
+      "You cannot hear the clicks at all"
+     ],
+     "answer": 1,
+     "why": "One ear hears the click perfectly well. What it cannot do alone is tell where the click came from. A sound from your left reaches your left ear a tiny moment sooner, and slightly louder, than your right ear, and your brain works out the direction from those two small differences. Cover one ear and that comparison is gone. People who hear with one ear do learn other clues over time, such as how the shape of the outer ear colours a sound and what happens when they turn the head."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lens",
+      "f": 5,
+      "dist": [
+       6,
+       40,
+       20
+      ]
+     },
+     "do": "The line in the middle is a lens. Slide the object nearer to the lens and further from it, and watch where its picture forms on the other side, and which way up.",
+     "see": "The picture is upside down. The same is true inside your eye: the clear front of the eye and the lens behind the pupil throw an upside-down picture onto the retina at the back, and your brain has never known it any other way. In this model the picture moves when the object moves. Your eye cannot move its retina, so a ring of muscle changes the shape of the lens: fatter for near things, flatter for far ones. When the eyeball is a little too long for its lens, far things focus in front of the retina and look blurred. That is short sight, and a lens worn in front of the eye moves the picture back into place. The Light journey has more on lenses."
+    },
+    {
+     "type": "know",
+     "title": "Teeth: the hardest thing you own",
+     "text": "Enamel, the white cap of a tooth, is the hardest substance in your body, harder than bone. It is almost pure mineral and has no living cells in it. That is its weakness: bone can mend because cells live inside it, but enamel cannot grow back. Under the enamel is dentine, which is alive, and in the middle is a soft pulp with a nerve and blood vessels.\n\nYou grow two sets. The first twenty teeth start to loosen at about six, as the second set pushes up from below and the first set's roots dissolve. The second set can number up to thirty-two, and the last four, far at the back, arrive in the late teens or later, or never. Teeth are not bones, though both are hardened with calcium minerals.\n\nYour eggshell showed what wears a tooth away: acid. Many kinds of bacteria live on teeth, in a soft film you can feel with your tongue when you wake. When sugars or starches reach them, they make acid, and for about half an hour afterwards the acid draws mineral out of the enamel. Then your saliva washes the acid off and lays a little mineral back. So what counts for teeth is how many separate times a day they meet sugar, more than how much. A sweet eaten with a meal is one acid bath; the same sweet nibbled all afternoon is many. No food needs to be feared.\n\nBrushing wipes the film away before it thickens. Fluoride, which is in most toothpastes, makes the surface of enamel more resistant to acid. Dentists' groups suggest brushing twice a day, the last time just before sleep, since less saliva flows at night. In much of India people have long cleaned their teeth by chewing the end of a twig of neem or babool into a brush. A few small studies suggest a carefully used twig cleans about as well as a brush, but the evidence is thinner than for a soft brush and fluoride paste. The Microbes journey has more on the bacteria of the mouth.",
+     "unit": "sci.body.teeth"
+    },
+    {
+     "type": "know",
+     "title": "Eyes and ears: sensors you cannot replace",
+     "text": "At the back of each eye, the retina holds more than a hundred million light-sensing cells. Most work in dim light and see no colour. A few million, crowded near the centre, see colour and fine detail. The pupil you watched is the eye's way of controlling how much light gets in: wide in the dark, narrow in bright light.\n\nSound is a shaking of the air. Your outer ear funnels it to the eardrum, a skin as thin as paper. The eardrum's shaking is passed along three tiny bones, the smallest in your body; the last is about as big as a grain of rice. They pass it into the cochlea, a snail-shaped tube of fluid. There, several thousand hair cells in each ear turn movement into nerve signals. Deeper in the same inner ear sit the balance organs from last session.\n\nIn birds and fishes, damaged hair cells grow back. In humans they do not. Sound that is very loud, or fairly loud for hours, wears them out for good. A rough guide many hearing specialists give: if you must shout to be heard by someone at arm's length, the sound is loud enough to do harm over time. Firecrackers close by, loudspeakers at festivals and headphones at full volume all pass that mark. Ear wax, on the other hand, is not dirt. The ear makes it to trap dust and moves it outward by itself. Poking anything into the ear canal packs it in and can tear the eardrum.\n\nNot everyone sees or hears, and people have invented whole languages and scripts to suit. Sign languages, including Indian Sign Language, are full languages with their own grammar. Braille, six raised dots read by fingertip, was worked out by Louis Braille in France when he was a teenager, and it is used for Indian scripts under the name Bharati Braille. If print looks blurred to you, or you often ask people to repeat themselves, tell a grown-up. Eye and ear tests are simple, and glasses and hearing aids are tools like any other.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "math",
+     "title": "The smallest gap your brain can time",
+     "text": "How much sooner does a sound from one side reach the nearer ear? You can work it out. Sound moves through air at about 340 metres every second. Kaveri in Thanjavur measured straight through her head, ear to ear, with a ruler and two books: 15 cm. The path round the head is longer, so take about 20 cm.",
+     "worked": [
+      {
+       "t": "20 cm as metres:",
+       "eq": "20 ÷ 100 = 0.2 m"
+      },
+      {
+       "t": "Time = distance ÷ speed:",
+       "eq": "0.2 ÷ 340 is about 0.0006 s"
+      },
+      {
+       "t": "That is six ten-thousandths of a second, the largest gap there can be, for a sound from straight out to one side."
+      },
+      {
+       "t": "For a sound only a little off centre the gap is far smaller, a few hundred-thousandths of a second, and people can still tell which side it is on."
+      },
+      {
+       "t": "A quick blink takes about 0.1 s. How many times shorter is the ear gap?",
+       "eq": "0.1 ÷ 0.0006 is about 170 times shorter"
+      }
+     ],
+     "ask": [
+      {
+       "q": "An elephant's ears are about 1 metre apart, going round the head. What is the largest gap for an elephant?",
+       "a": "1 ÷ 340 is about 0.003 s, five times longer than yours.",
+       "hint": "Distance ÷ speed, with the distance 1 m."
+      },
+      {
+       "q": "Why might a tiny animal, such as a mouse, find it harder to use time gaps?",
+       "a": "With ears only a centimetre or two apart, the gap is tiny, so small animals lean more on the difference in loudness, and on very high notes, which a small head blocks well."
+      },
+      {
+       "q": "You found {earsTwo} clicks of 8 with two ears and {earsOne} with one. Which fell more: front-and-back clicks or left-and-right ones?",
+       "a": "Look at your helper's notes. For most people it is left and right that suffers most with one ear covered."
+      }
+     ],
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "people",
+     "who": "G. Natchiar and Govindappa Venkataswamy",
+     "when": "From 1976",
+     "where": "Madurai, Tamil Nadu",
+     "text": "The commonest cause of blindness in India is cataract: the clear lens inside the eye slowly turns cloudy, usually in old age. It has been treated in India for a very long time. The Sushruta Samhita describes pushing the clouded lens aside with a fine needle, and that operation spread across the old world. It often did harm, and it is no longer advised. Today the cloudy lens is taken out and a clear plastic one is put in, in about a quarter of an hour. The problem was reaching everyone who needed it. In 1976 Dr Govindappa Venkataswamy, a retired eye surgeon whose own fingers had been twisted by arthritis since his thirties, opened an eye hospital of eleven beds in a rented house in Madurai. He started it with his sister, Dr G. Natchiar, also an eye surgeon, and other members of the family. They named it Aravind. Patients who could pay did; those who could not were treated free, with the same surgeons. Dr Natchiar built up the eye camps that went out to villages to find people who would never have reached a town hospital.",
+     "credit": "The hospital is usually told as the story of one man, 'Dr V'. Dr Natchiar and the other founding members of the family did the surgery, ran the camps and trained the thousands of young village women who work as Aravind's eye-care assistants. It is now among the largest eye-care services in the world."
+    },
+    {
+     "type": "open",
+     "q": "Why are more and more children short-sighted?",
+     "views": [
+      {
+       "who": "Kathryn Rose, Ian Morgan and colleagues in Sydney (2008)",
+       "view": "Among thousands of schoolchildren, those who spent more time outdoors were less often short-sighted, however much reading they did. They think bright daylight slows the lengthening of the growing eye."
+      },
+      {
+       "who": "Mingguang He's team in Guangzhou, China (2015)",
+       "view": "They ran a fair test. Some schools, chosen by lot, added one outdoor class a day. After three years, fewer children in those schools had become short-sighted."
+      },
+      {
+       "who": "Researchers who study families and twins",
+       "view": "Short sight runs in families, and long hours of close work, books or screens, also go with it. Light, close work and genes probably all play a part, and their shares are still argued."
+      },
+      {
+       "who": "Rohit Saxena's team at AIIMS in Delhi",
+       "view": "Their survey of Delhi schoolchildren found short sight in more than one child in ten, and less of it among children who spent more time outdoors. Indian surveys taken together suggest it is becoming more common in cities."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Page 7. Stick in your tooth map ({teethCount} teeth today) and date it; draw it again in six months. Write what happened to the eggshell in vinegar and the one in water. Then draw a head from above with a click on one side, and show with two lines why the sound reaches one ear first."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "n": 8,
+   "title": "What food and water do inside you",
+   "question": "What does my body make out of food, and how does it tell me when it needs water?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think back over what you ate yesterday. Rice or roti or ragi, dal or sambar, curd, a vegetable, a fruit, perhaps an egg or fish, something fried, something sweet. Within a day or two, parts of all of it had become parts of you: the wall of a blood cell, a millimetre of nail, the warmth in your hands, the energy for a thought. A body has to be built and run from the outside, and food is the only building material it gets. Today you find out what the different parts of food do, and how your body tells you about water.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M26 40A34 34 0 1 0 94 40A34 34 0 1 0 26 40Z"
+       ],
+       [
+        "soft",
+        "M46 44A14 14 0 1 0 74 44A14 14 0 1 0 46 44Z"
+       ],
+       [
+        "fill",
+        "M30 28A6 6 0 1 0 42 28A6 6 0 1 0 30 28Z"
+       ],
+       [
+        "fill",
+        "M78 28A6 6 0 1 0 90 28A6 6 0 1 0 78 28Z"
+       ],
+       [
+        "soft",
+        "M54 16A6 6 0 1 0 66 16A6 6 0 1 0 54 16Z"
+       ],
+       [
+        "fill",
+        "M33 56A5 5 0 1 0 43 56A5 5 0 1 0 33 56Z"
+       ],
+       [
+        "soft",
+        "M77 56A5 5 0 1 0 87 56A5 5 0 1 0 77 56Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        45,
+        "grain"
+       ],
+       [
+        36,
+        29,
+        "dal"
+       ],
+       [
+        84,
+        29,
+        "curd"
+       ],
+       [
+        60,
+        17,
+        "greens"
+       ],
+       [
+        38,
+        57,
+        "oil"
+       ],
+       [
+        82,
+        57,
+        "fruit"
+       ],
+       [
+        60,
+        79,
+        "many foods, many jobs"
+       ]
+      ],
+      "caption": "A round plate seen from above with rice or roti in the middle and small bowls around it for dal, curd, greens, something cooked in oil, and fruit."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A fat test, a plate sort and a one-day water log",
+     "need": "A sheet of brown paper or plain newspaper, a pencil, and small bits of about eight foods from your kitchen (for example a groundnut, a piece of coconut, cooked rice, a slice of banana, a drop of oil or ghee, a piece of roti, some dal, a slice of cucumber). For the log: paper stuck up where you will see it all day.",
+     "steps": [
+      {
+       "t": "Fat test. Draw eight circles on the paper and write a food's name in each. Rub each food hard on its circle. Brush off the crumbs and leave the paper to dry for half an hour."
+      },
+      {
+       "t": "Hold the paper up to a window. A wet mark dries and disappears. A mark that stays and lets light through is fat. Count the foods that left one."
+      },
+      {
+       "t": "Plate sort. Write down everything in one meal today. Beside each food, write what it mostly brings: fuel from starch or sugar (grains, potato, fruit, jaggery), building material (dal, beans, milk, curd, egg, fish, meat, nuts), fat (oil, ghee, nuts, coconut), or mainly vitamins, minerals, fibre and water (vegetables, greens, fruit). Many foods bring several."
+      },
+      {
+       "t": "Water log, for one whole day. Make a tally mark for every glass or cup of anything you drink: water, milk, buttermilk, juice, tea."
+      },
+      {
+       "t": "Each time you use the toilet that day, glance at the colour of your urine before flushing and write a number: 1 for almost clear, 2 for pale yellow, 3 for yellow, 4 for dark yellow. Note the time."
+      },
+      {
+       "t": "At the end of the day, look for a pattern between the two lists."
+      }
+     ],
+     "record": [
+      {
+       "k": "fatFoods",
+       "label": "Foods that left a fat mark",
+       "unit": "of 8"
+      },
+      {
+       "k": "drinks",
+       "label": "Glasses and cups I drank in one day",
+       "unit": ""
+      },
+      {
+       "k": "peeMorning",
+       "label": "Colour number, first thing in the morning",
+       "unit": "1 to 4"
+      },
+      {
+       "k": "peeEvening",
+       "label": "Colour number in the evening",
+       "unit": "1 to 4"
+      }
+     ],
+     "safety": "Use only foods that are safe for you; leave out anything you are allergic to."
+    },
+    {
+     "type": "predict",
+     "q": "At what time of day is urine usually darkest?",
+     "options": [
+      "First thing in the morning",
+      "Just after lunch",
+      "It is the same all day"
+     ],
+     "answer": 0,
+     "why": "First thing in the morning, for most people. You drank nothing all night but went on losing water in your breath and through your skin. Your kidneys answered by taking back more water from the urine they were making, so less of it, and more concentrated, collected in the bladder. The yellow colour comes from a substance left over when worn-out red blood cells are broken down; the less water it is mixed with, the darker it looks. Compare your own numbers: {peeMorning} in the morning and {peeEvening} in the evening."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Colour number of urine",
+      "min": 1,
+      "max": 5,
+      "start": 2,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1, almost clear. There is plenty of water to spare, and the kidneys are letting the extra go. Common after drinking a lot."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2, pale yellow, like straw. The usual colour when a body has the water it needs."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3, clear yellow. Still ordinary. Usual in the morning and after play."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4, dark yellow. The kidneys are holding water back. This is the body's way of asking for a drink, and it usually comes with thirst."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5, something else. Bright yellow often follows a vitamin tablet, and pink can follow beetroot. Brown or red with no such reason, or pain when passing urine, is something to tell a grown-up about today."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 5 and read what each colour usually means.",
+     "see": "Urine colour is a message you can read several times a day, free. It is only a rough one: foods, vitamin tablets and some medicines change the colour, and so does how long the urine sat in the bladder. Thirst is the other message, and for a healthy child the two together are a good guide. On a hot day or after hard play you lose much more water as sweat, and salt with it, so the body needs more of both."
+    },
+    {
+     "type": "know",
+     "title": "What each part of food does",
+     "text": "Starches and sugars are the body's quick fuel. Rice, wheat, ragi, jowar, potato, banana and jaggery are rich in them. Your gut breaks them down to a simple sugar, glucose, which the blood carries to every cell. The brain alone uses about a fifth of your fuel when you are resting.\n\nFats are a dense fuel store, and much more. Every one of your cells is wrapped in a skin made of fat. Your nerves are insulated with it. Vitamins A, D, E and K can only be absorbed along with fat. Oil, ghee, coconut, groundnuts, sesame, milk, egg yolk and fish all supply fat, and your fat test showed where.\n\nProteins are the building material and the workers. Muscle threads, the collagen in bone and skin, the oxygen-carrier in red blood cells and the antibodies that fight infection are all proteins. They are made from twenty small units, nine of which the body cannot make and must get from food. Milk, curd, eggs, fish and meat supply all nine in good balance, and so does soya. Grains run short of one and pulses run short of another, so eating them together fills both gaps, which is what dal with rice, idli and dosa (rice with urad dal), khichdi and rajma with rice all do.\n\nVitamins and minerals are needed in small amounts for particular jobs: iron to carry oxygen, calcium for bone, iodine (added to salt in India) for a gland that sets the body's pace, vitamin A for the retina, vitamin C for making collagen. Vitamins were discovered through their absence. In the 1890s in Java, Christiaan Eijkman saw that hens fed polished white rice grew weak in the legs, and recovered when fed the brown rice bran. His colleague Gerrit Grijns worked out that the bran held something the body needs in tiny amounts. It was the first vitamin to be found. Fibre, the part of plants that you cannot digest, feeds the microbes of your gut and keeps food moving.\n\nNo food is good or bad in itself. Each brings some things and lacks others, which is why bodies do well on many different foods over a week. Families eat differently for reasons of place, belief, money, taste and health, and one person's plate is no one else's business. How the gut takes food apart is in the Cooking and Baking journeys.",
+     "unit": "sci.food.nutrients"
+    },
+    {
+     "type": "know",
+     "title": "Water, kidneys and thirst",
+     "text": "More than half of your body is water. It is the liquid of your blood, the inside of every cell, your sweat, tears and saliva. You lose water all day in urine, in sweat, in your breath (breathe on a cold mirror to see it) and in stools, and you take it in with drinks and with food. Cucumber, watermelon, rasam and curd are mostly water.\n\nThe balance is kept by your two kidneys, each about the size of your fist, at the back just under the ribs. All your blood passes through them many times a day. Each kidney holds about a million tiny filters. They let water, salts and small waste molecules out of the blood, and then take back nearly all of the water and whatever else the body still needs. What is left over is urine. It trickles down to the bladder, and stretch sensors in the bladder wall tell you when it is filling.\n\nSensors in the brain taste how salty your blood is. When it gets a little too concentrated, two things happen: a message tells the kidneys to save water, so your urine darkens, and you feel thirsty.\n\nHow much should a person drink? You may hear 'eight glasses a day'. Nobody has found good evidence for that number. Need depends on your size, the weather, how much you move and what you eat. For a healthy person, drinking when thirsty and a little more in heat or hard play works well. Someone losing a lot of water through diarrhoea needs water with the right amounts of salt and sugar, a mixture worked out and proved in India and Bangladesh by doctors including Dilip Mahalanabis in 1971. The Microbes journey tells that story.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M36 20C24 20 20 34 24 46C28 56 40 56 42 46C44 40 38 38 40 32C42 26 42 20 36 20Z"
+       ],
+       [
+        "fill",
+        "M84 20C96 20 100 34 96 46C92 56 80 56 78 46C76 40 82 38 80 32C78 26 78 20 84 20Z"
+       ],
+       [
+        "cut",
+        "M42 38Q52 44 56 62M78 38Q68 44 64 62"
+       ],
+       [
+        "soft",
+        "M52 62H68Q72 62 70 70Q66 78 60 78Q54 78 50 70Q48 62 52 62Z"
+       ],
+       [
+        "red",
+        "M60 4V30M60 30L44 34M60 30L76 34"
+       ]
+      ],
+      "text": [
+       [
+        78,
+        8,
+        "blood in"
+       ],
+       [
+        16,
+        16,
+        "kidney"
+       ],
+       [
+        104,
+        16,
+        "kidney"
+       ],
+       [
+        60,
+        71,
+        "bladder"
+       ],
+       [
+        94,
+        62,
+        "tubes carry urine"
+       ]
+      ],
+      "caption": "Two bean-shaped kidneys, one on each side. Blood comes in from above. A thin tube runs down from each kidney to the bladder, a small bag in the middle below them."
+     },
+     "unit": "sci.body.kidneys-and-waste"
+    },
+    {
+     "type": "math",
+     "title": "Water sums",
+     "text": "Bhavana in Hubballi weighs 30 kg and kept the one-day log.",
+     "worked": [
+      {
+       "t": "If about six tenths of a body is water, the water in Bhavana is:",
+       "eq": "30 × 6 ÷ 10 = 18 kg"
+      },
+      {
+       "t": "One litre of water weighs 1 kg. So she carries about:",
+       "eq": "18 litres"
+      },
+      {
+       "t": "Her tally: 5 glasses of water, 1 of milk, 2 of buttermilk. Each glass holds 200 ml.",
+       "eq": "8 × 200 = 1,600 ml = 1.6 litres"
+      },
+      {
+       "t": "A grown-up's kidneys filter about 180 litres from the blood in a day and send out about 1.5 litres as urine. How much is taken back?",
+       "eq": "180 − 1.5 = 178.5 litres"
+      },
+      {
+       "t": "So more than 99 parts in every 100 are taken back. The kidney's main work is saving water and useful things; getting rid of waste takes very little of it."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Roughly how much water is in your own body? Use six tenths of your weight.",
+       "a": "Your weight in kg × 6 ÷ 10. For 25 kg, that is 15 kg, or 15 litres.",
+       "hint": "Find one tenth first, then multiply by 6."
+      },
+      {
+       "q": "You drank {drinks} glasses. If each holds 200 ml, how many millilitres is that?",
+       "a": "{drinks} × 200. Six glasses would be 1,200 ml."
+      },
+      {
+       "q": "Bhavana's drinks came to 1.6 litres, yet doctors reckon a child of her size takes in more water than that in a day. Where does the rest come from?",
+       "a": "From food. Rice, dal, vegetables, fruit and curd are mostly water, and the body also makes a little water when it burns fuel."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Kamala Sohonie",
+     "when": "1911 to 1998",
+     "where": "Born in Indore; worked in Bengaluru, Cambridge, Coonoor and Mumbai",
+     "text": "In 1933 Kamala Bhagvat, who had come first in her university in chemistry, applied to study at the Indian Institute of Science in Bengaluru. Its director, the physicist C. V. Raman, turned her down because she was a woman. She refused to accept it, and accounts say she sat in protest outside his office until he let her in on a year's trial, under conditions no man was given. She did so well that the institute began admitting women. She went to Cambridge, where in 1939 she earned a doctorate for finding, in potatoes, a substance that plant cells need in order to use oxygen; the same substance works in our own cells. Back in India she chose to study the foods that the poorest Indians actually ate: pulses, rice, and neera, the sweet sap tapped from palm trees. She measured what they contain and showed how such cheap foods could supply nutrients that children and pregnant women lacked.",
+     "credit": "She is often called the first Indian woman to earn a doctorate in a science subject from a British university; the botanist Janaki Ammal had earned hers in the United States some years before. Kamala Sohonie was kept out of senior posts for years, and became director of her institute in Mumbai only near the end of her career."
+    },
+    {
+     "type": "open",
+     "q": "How much water does a person need each day?",
+     "views": [
+      {
+       "who": "Heinz Valtin, a kidney scientist in the United States (2002)",
+       "view": "He searched for the evidence behind 'eight glasses of water a day' and found none. Healthy people's thirst and kidneys keep the balance well."
+      },
+      {
+       "who": "Yosuke Yamada and a large international team (2022)",
+       "view": "They measured how much water actually passes through the body each day in more than 5,600 people from 26 countries, from babies to people in their nineties. It ranged from about 1 litre to about 6, depending on body size, age, weather, work and whether the person was pregnant. One figure cannot fit everyone."
+      },
+      {
+       "who": "Public-health bodies that publish daily amounts",
+       "view": "People still ask for a number, and a rough guide helps those planning school meals, relief camps and water supplies. Their figures are meant as planning averages for groups, and they include the water in food."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 8. Stick in your fat-test paper and label the marks. Copy your water log: {drinks} drinks, and the colour numbers with their times. Then write three foods you enjoy and, beside each, one thing it gives your body."
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "n": 9,
+   "title": "Growing and changing",
+   "question": "How does a body grow, what will change as I grow up, and who decides about my body?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find something you have outgrown: last year's sandals, a kurta with sleeves that stop short, a mark on a door frame. You did not feel yourself growing, and yet here is the proof. Since session 1 your nail dot has moved and your heart has beaten several million times. Today you start a record that will run for a year. You will also read, plainly, about the changes that turn a child's body into an adult's, and about the rule that your body belongs to you.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 6V68H114"
+       ],
+       [
+        "red",
+        "M14 62C20 40 26 36 40 32C60 26 70 24 80 16C88 10 100 9 112 9"
+       ],
+       [
+        "fold",
+        "M40 68V32M80 68V16"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        75,
+        "baby"
+       ],
+       [
+        60,
+        75,
+        "childhood"
+       ],
+       [
+        97,
+        75,
+        "puberty spurt"
+       ],
+       [
+        28,
+        10,
+        "height"
+       ],
+       [
+        104,
+        6,
+        "adult"
+       ]
+      ],
+      "caption": "A graph of height against age. The line climbs very steeply in the first two years, then steadily through childhood, then steeply again for a few years during puberty, and then levels off at adult height."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A height log, and two surprises",
+     "need": "A wall or door frame you are allowed to mark, a hardback book, a pencil, a measuring tape or a ruler, a helper, and a page in your notebook ruled as a table with twelve rows.",
+     "steps": [
+      {
+       "t": "Evening height. In the evening, stand barefoot with heels, bottom and shoulders against the wall, looking straight ahead. Your helper rests the book flat on your head with its edge square against the wall, and makes a small pencil mark under it. Measure from the floor to the mark."
+      },
+      {
+       "t": "Morning height. The next morning, as soon as you get up, measure again in exactly the same way. Compare."
+      },
+      {
+       "t": "Arm span. Stand against the wall with both arms stretched out level. Your helper marks the tip of each middle finger. Measure between the marks, and compare with your height."
+      },
+      {
+       "t": "If standing against a wall is not for your body, measure lying down on a firm bed or a mat, with the book against your feet and another at your head; or use the arm span as your record. Doctors use both when they need to."
+      },
+      {
+       "t": "Start the log. Write today's date and your morning height in the first row of the table. Choose a day of the month. Measure on that day, in the morning, for the next eleven months."
+      },
+      {
+       "t": "Ask at home whether anyone wrote down your length at birth or your height in earlier years, and add those to the page."
+      }
+     ],
+     "record": [
+      {
+       "k": "hEvening",
+       "label": "Height in the evening",
+       "unit": "cm"
+      },
+      {
+       "k": "hMorning",
+       "label": "Height the next morning",
+       "unit": "cm"
+      },
+      {
+       "k": "span",
+       "label": "Arm span",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You measured in the evening and again the next morning. What will you find?",
+     "options": [
+      "Exactly the same",
+      "A little taller in the morning",
+      "A little taller in the evening"
+     ],
+     "answer": 1,
+     "why": "Most people are taller in the morning, by about a centimetre. Between the bones of your spine sit more than twenty springy discs, full of water. All day, the weight of your upper body squeezes a little water out of them. At night, lying down, they soak it back up. This is why a height log should always be measured at the same time of day. If you guessed 'the same', check your two numbers: {hMorning} in the morning and {hEvening} in the evening. Astronauts, who float with nothing pressing on their spines, grow a few centimetres taller in space and shrink back on Earth."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Age",
+      "min": 0,
+      "max": 20,
+      "start": 8,
+      "unit": "years",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "The fastest growth after birth. In the first year a baby grows about 25 cm, half as long again, and the brain doubles in weight."
+       },
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "Growth slows. Legs lengthen faster than the trunk, so the body's shape changes from a baby's to a child's. The first twenty teeth are all in by about three."
+       },
+       {
+        "at": [
+         5,
+         8
+        ],
+        "say": "Steady growth of about 5 or 6 cm a year. The first teeth begin to loosen. In some children, the first signals of puberty begin towards the end of these years."
+       },
+       {
+        "at": [
+         9,
+         13
+        ],
+        "say": "Puberty begins for most children somewhere in these years, at a different age for each. Then comes the growth spurt: for a year or two, a body can grow 8 cm or more in a year. Girls usually have the spurt about two years earlier than boys."
+       },
+       {
+        "at": [
+         14,
+         17
+        ],
+        "say": "For many, the spurt is over or ending; for those who started later, it is in full swing. Hands and feet finish first, then legs, then the trunk."
+       },
+       {
+        "at": [
+         18,
+         20
+        ],
+        "say": "The growing zones near the ends of the long bones have turned to solid bone, and height is settled. The brain goes on reshaping itself for some years more."
+       }
+      ]
+     },
+     "do": "Slide from birth to twenty and read what bodies are usually doing at each age.",
+     "see": "Growth comes in two bursts with a long steady stretch between. Every age given here is an average with a wide spread around it. Two friends of the same age can be several years apart in how far their bodies have got, and both be completely well. Children who start late are not behind; they simply grow for longer."
+    },
+    {
+     "type": "know",
+     "title": "How a body gets taller",
+     "text": "You grow taller at particular places. Near each end of every long bone is a thin plate of cartilage where cells divide, stack up in columns and are then replaced by bone, pushing the ends of the bone apart. An X-ray of a child's hand shows these plates as dark gaps. At the end of puberty they turn to bone, and growing taller stops.\n\nThe plates are driven by growth hormone, a chemical message sent out by a gland the size of a pea under the brain. Most of it is released during deep sleep. Growing also needs building material, especially protein and minerals, which is why a child who is ill or hungry for a long time grows more slowly and often catches up afterwards.\n\nHow tall you end up depends largely on the genes you received from your parents, and partly on food and health in childhood. Average heights in many countries, India among them, have risen over the last hundred years as children became better fed and were ill less often.\n\nHuman beings come in a wide range of sizes, and every one of them is a whole person. Some people are much shorter than most all their lives because their bones grow differently. Height says nothing about strength of mind, kindness or worth.",
+     "unit": "sci.body.growing"
+    },
+    {
+     "type": "know",
+     "title": "Puberty, in plain words",
+     "text": "Puberty is the set of changes, spread over several years, by which a child's body becomes an adult's body, one that could help to make a baby. It starts when the brain begins sending a new hormone signal to the ovaries (two small organs inside the lower belly of most girls) or to the testes (which hang in a pouch of skin, the scrotum, behind the penis in most boys). They answer by making hormones of their own, which travel in the blood and change many parts of the body. It usually begins between about 8 and 13 in girls and between about 9 and 14 in boys. Starting a little earlier or later than that is common too.\n\nSome changes happen to everyone. You grow fast. You sweat more, and the sweat under your arms begins to smell, so washing daily becomes more useful. Hair grows under the arms and around the genitals. Skin gets oilier and pimples are common. Feelings can be stronger and change faster, and you may want more privacy.\n\nIn bodies with ovaries, the breasts grow, often one before the other, and the hips widen. Then periods begin. About once a month the uterus, the organ where a baby could grow, builds up a soft lining. If no baby has begun, the lining comes away and leaves the body through the vagina as blood, over a few days. It is caught with a cloth pad, a disposable pad or a cup. Periods are a sign that a body is working as it should. They are not an illness, and science finds nothing unclean about them or about a person who is having one. Many Indian families have customs about periods, such as staying out of the kitchen or the temple. These are customs, and many people are now questioning them. In Coimbatore, Arunachalam Muruganantham built a low-cost machine so that women's groups could make their own pads, and Aditi Gupta started the Menstrupedia comic so that girls could read the facts for themselves.\n\nIn bodies with testes, the testes and then the penis grow. The voice box enlarges and the voice 'breaks' and settles lower. Shoulders broaden, and hair appears on the face. The testes start making sperm. The penis sometimes stiffens by itself, and fluid carrying sperm may come out during sleep. Both are ordinary and are no one's fault.\n\nBodies vary here as everywhere. A few people are born with bodies that do not fit either usual pattern; the word for this is intersex. And some people know themselves to be a girl, a boy or neither in a way that differs from what was said when they were born. In 2014 the Supreme Court of India recognised their right to be counted as who they are. Whatever a body is doing, the correct names of its parts, vulva, vagina, breasts, penis, testes, are ordinary words, and questions about them are good questions to bring to a trusted grown-up or a doctor.",
+     "unit": "sci.body.messages-in-the-body"
+    },
+    {
+     "type": "know",
+     "title": "Your body belongs to you",
+     "text": "Your body is yours. Nobody is allowed to touch it in a way you do not want. You may say no to a hug, a kiss, a tickle or sitting on a lap, even from a relative, and even if it seems rude. Other people have the same right over their bodies, so ask before you hug, and stop when someone says stop.\n\nSome parts of your body are private: the parts your underwear covers, and your mouth. No one may touch them, look at them, photograph them, or ask you to touch or look at theirs. There are only two exceptions. A parent or carer may need to help a small child wash. A doctor or nurse may need to examine you, with a grown-up you trust in the room, after explaining why. Even then you may ask what is happening and ask for it to stop.\n\nIf anyone breaks these rules, or does anything that leaves you feeling uneasy, frightened or confused, it is never your fault. That is true if the person is someone you know and like, which is how it most often happens. It is true if you did not say no, if you took a gift, or if you were told it was a secret or were threatened. Secrets about touching are never to be kept. Surprises, such as a birthday present, are different: they make people happy, and they are told in the end.\n\nWhat to do: say no if you can, get away if you can, and tell a grown-up you trust. If that person does not listen or does not believe you, tell another, and keep telling until someone helps. Count on the fingers of one hand five grown-ups you could tell, in your home and outside it. In India you can also call 1098, the child helpline, or 112, at any hour and free of charge. A law called the POCSO Act, passed in 2012, protects every child under 18, boys and girls alike. The same rules hold for photographs and messages on a phone.",
+     "unit": "sci.health.safe-touch"
+    },
+    {
+     "type": "math",
+     "title": "Reading a growth record",
+     "text": "The oldest known growth record of one child was kept in France by Philibert de Montbeillard, who measured his son regularly from birth in 1759 until he was eighteen. It already shows the two bursts. Here is a made-up record in the same spirit for Nandini in Mangaluru, measured each birthday morning.",
+     "worked": [
+      {
+       "t": "Age 6: 114 cm. Age 7: 120 cm. Age 8: 125 cm. Age 9: 131 cm."
+      },
+      {
+       "t": "Growth from 6 to 7:",
+       "eq": "120 − 114 = 6 cm"
+      },
+      {
+       "t": "Growth from 7 to 8:",
+       "eq": "125 − 120 = 5 cm"
+      },
+      {
+       "t": "Growth from 8 to 9:",
+       "eq": "131 − 125 = 6 cm"
+      },
+      {
+       "t": "Average growth in a year:",
+       "eq": "(6 + 5 + 6) ÷ 3 is between 5 and 6 cm"
+      },
+      {
+       "t": "About how much is that in one month?",
+       "eq": "roughly half a centimetre"
+      },
+      {
+       "t": "Half a centimetre is smaller than the morning-to-evening change. So monthly measurements wobble, and the trend shows clearly only over several months."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How much taller were you this morning than last evening?",
+       "a": "{hMorning} minus {hEvening}. For most people it is between half a centimetre and one and a half."
+      },
+      {
+       "q": "Compare your arm span ({span}) with your height ({hMorning}). Which is bigger?",
+       "a": "In many people they are within a few centimetres of each other. In young children the span is often a little shorter than the height; in adults it is often a little longer."
+      },
+      {
+       "q": "Why must every measurement in your log be made at the same time of day?",
+       "a": "Because your height changes by about a centimetre through the day, which is more than a month's growth. Measuring at different times would hide the growth."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "open",
+     "q": "Why does puberty begin earlier now than it did a hundred years ago?",
+     "views": [
+      {
+       "who": "Historians of growth, following James Tanner",
+       "view": "Records from Europe show that the average age of a girl's first period fell by several years between the mid-1800s and the mid-1900s. Children who are better fed and less often ill grow and mature sooner."
+      },
+      {
+       "who": "Marcia Herman-Giddens and colleagues in the United States (1997)",
+       "view": "In a study of about 17,000 girls seen by children's doctors, breast growth was starting earlier than the textbooks of the time said."
+      },
+      {
+       "who": "Anders Juul's group in Copenhagen",
+       "view": "They found the same shift in Danish girls within about fifteen years, too fast for genes to explain. They suspect that some chemicals in everyday products may play a part, and say this is not yet proved."
+      },
+      {
+       "who": "Other researchers",
+       "view": "Some of the change may come from children being heavier on average than before, and some from doctors measuring differently. Nobody yet knows each cause's share."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 9. Rule a table with twelve rows: date, morning height, and how much you grew since last time. Fill in the first row ({hMorning} cm). Write your arm span beside it. On the facing page, draw your hand and write on each finger the name of one grown-up you trust. Under it write the numbers 1098 and 112."
+    }
+   ]
+  },
+  {
+   "id": "aid",
+   "n": 10,
+   "title": "When something goes wrong",
+   "question": "What can I do myself when someone is hurt, and who comes when we call?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look for an old scrape or scratch on yourself, or remember the last one. First it bled. Within minutes the bleeding stopped by itself. A dark crust formed. A week or two later the crust fell off and there was new pink skin underneath. You did none of that on purpose. A body does most of its own repairs, and first aid is mostly a matter of helping it and not getting in its way. Today you practise the few things a child can really do, and learn who does the rest.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 30H36V52H6Z"
+       ],
+       [
+        "paper",
+        "M45 30H75V52H45Z"
+       ],
+       [
+        "paper",
+        "M84 30H114V52H84Z"
+       ],
+       [
+        "red",
+        "M16 30L21 40L26 30"
+       ],
+       [
+        "dark",
+        "M55 30L60 38L65 30Z"
+       ],
+       [
+        "fill",
+        "M92 27H106V31H92Z"
+       ],
+       [
+        "soft",
+        "M92 31L99 37L106 31Z"
+       ],
+       [
+        "cut",
+        "M37 41L44 41M41.7 39.8L44 41L41.7 42.2"
+       ],
+       [
+        "cut",
+        "M76 41L83 41M80.7 39.8L83 41L80.7 42.2"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        60,
+        "1. bleeds"
+       ],
+       [
+        60,
+        60,
+        "2. clot plugs"
+       ],
+       [
+        99,
+        60,
+        "3. scab on top,"
+       ],
+       [
+        99,
+        67,
+        "new skin below"
+       ],
+       [
+        60,
+        14,
+        "a scratch mending, over two weeks"
+       ]
+      ],
+      "caption": "Three pictures of the same small cut in skin. In the first the cut is open and bleeding. In the second a dark clot fills the cut. In the third a scab sits on top and new skin has grown across underneath."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The call, the card, the scratch and the box",
+     "need": "A helper, paper and a pen, a washable felt pen, soap, running water, a clean cloth, a sticking plaster, and your family's first-aid box if there is one.",
+     "steps": [
+      {
+       "t": "The card. Write on a card: your full name, your full address with a landmark that a stranger could find, and the phone numbers of two grown-ups. Add 112 at the top. Learn the address and one phone number by heart, then stick the card near the door."
+      },
+      {
+       "t": "The call. Your helper plays the person who answers 112. Pretend your grandmother has fallen and cannot get up. Say: who you are, what has happened, exactly where you are, and the number you are calling from. Answer the helper's questions. Do not hang up until they tell you to. Swap roles and try a different emergency."
+      },
+      {
+       "t": "The scratch. Draw a short line on your forearm with the felt pen: that is a pretend scratch with dirt in it. First wash your own hands with soap. Then hold the 'scratch' under gently running clean water and wash around it with soap until the line is gone. Pat dry with the clean cloth and cover with the plaster."
+      },
+      {
+       "t": "The press. Pretend your helper's arm has a cut that is bleeding a lot. Fold the clean cloth, press it firmly on the place, and hold. Your helper lifts the arm above the level of the heart. You would keep pressing, without lifting the cloth to peek, until a grown-up takes over."
+      },
+      {
+       "t": "The box. With a grown-up, open the first-aid box and check what is in it. Count the useful things, check the dates on any tubes, and write a list of what is missing."
+      },
+      {
+       "t": "The walk. Walk through your home with a grown-up and find five things that could hurt a small child: a hot vessel near a table edge, medicines within reach, a loose wire, a wet floor, a bucket of water left full. Fix the ones you can."
+      }
+     ],
+     "record": [
+      {
+       "k": "boxItems",
+       "label": "Useful things in our first-aid box",
+       "unit": ""
+      },
+      {
+       "k": "hazards",
+       "label": "Dangers we found and fixed on the home walk",
+       "unit": ""
+      }
+     ],
+     "safety": "This is practice. Never dial 112 for a pretend emergency: a real person answers, and a real caller may be waiting."
+    },
+    {
+     "type": "predict",
+     "q": "Someone touches a hot pan and burns a finger. The skin is red and painful. What helps most in the first minutes?",
+     "options": [
+      "Toothpaste, ghee or turmeric on the burn",
+      "Cool running water for a long time",
+      "Ice pressed on the burn"
+     ],
+     "answer": 1,
+     "why": "Cool running tap water, for a long time: at least ten minutes, and many first-aid guides say twenty. Skin goes on cooking after it leaves the pan, because the heat is still in it, and running water carries that heat away. Ice is too cold and can damage the skin further. Toothpaste, ghee, butter and turmeric are used in very many homes, and they are offered with love, but they hold the heat in and can carry germs into broken skin, so first-aid organisations advise against them. After cooling, a grown-up decides what happens next. Any burn that blisters, is bigger than a coin, or is on the face or hands needs a doctor."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "➕",
+      "total": 10,
+      "pick": "A basic home first-aid box: sticking plasters, clean gauze, a roll of bandage, sticky tape, a clean cloth, soap, small scissors, a thermometer, ORS packets, and a card of emergency numbers. Tap one cross for each that your home has."
+     },
+     "do": "Tap a cross for each of the ten things you found in your box. Then make a shopping list of what is missing.",
+     "see": "Nearly everything in a first-aid box does one of three jobs: it cleans, it covers, or it presses. None of it heals. The healing is done by the body, and the box only keeps dirt out and blood in while that happens. Medicines are a separate matter. They belong out of the reach of small children, and a grown-up decides about them."
+    },
+    {
+     "type": "know",
+     "title": "How a cut mends itself",
+     "text": "When skin is cut, the cut ends of the small blood vessels tighten at once. Platelets, the tiny cell fragments you met in session 1, stick to the torn edges and to one another and form a soft plug. Then a chain of reactions in the blood turns a dissolved protein into long sticky threads. The threads weave through the plug and trap red blood cells, and in a few minutes there is a firm clot. Dried, it is the scab.\n\nUnder the scab, white blood cells arrive and swallow dirt, dead cells and microbes; the Microbes journey follows them closely. The area turns a little red and warm because extra blood is being sent there. Skin cells at the edges of the cut divide and creep across. New blood vessels grow in. When the surface is whole again, the scab is no longer needed and falls off. Picking it off early tears the new skin.\n\nThis is why a scratch is washed: clean running water and soap remove soil and most of the microbes before the clot seals them in. Soil can carry the bacteria that cause tetanus, which is one reason children are vaccinated against it and why a deep or dirty wound should be shown to a grown-up.\n\nSome people's blood clots slowly, because one of the proteins in the chain is missing; this is called haemophilia, and it is treated by supplying that protein. And sometimes a wound does not go the usual way. Spreading redness, swelling, pus, or pain that gets worse after the second day are signs to tell a grown-up.",
+     "unit": "sci.body.immune-system"
+    },
+    {
+     "type": "know",
+     "title": "What a child can do, and what the grown-ups do",
+     "text": "Three steps come before everything else, in this order. One: stop and look. Is it safe for me? Do not run into a road, into water, towards fire, or near a fallen electric wire. A second hurt person helps nobody. Two: shout for a grown-up. Three: if no grown-up comes, call 112. It is India's one emergency number for police, fire and ambulance, and it is free to call. Many states still answer the older numbers too, such as 108 for an ambulance.\n\nA few things a child can do while help is coming. A scratch: wash and cover, as you practised. Bleeding: press with a clean cloth and keep pressing. A burn: cool running water. A nosebleed: sit up, lean forward, and pinch the soft part of the nose for ten minutes, breathing through the mouth. Someone who has fainted or will not wake: get help; never give them food or water. A bite from a dog, cat or monkey: wash the wound with soap under running water for a full fifteen minutes, and tell a grown-up the same day, because the doctor may need to give injections that prevent rabies. A snakebite: keep the person still and calm and get to a hospital quickly; never cut, suck or tie anything tightly round the bite.\n\nThe rest is for grown-ups and trained people: giving any medicine, moving someone who has fallen badly, helping someone who is choking or has stopped breathing. If you were first on the scene, your job is the call.\n\nPeople are sometimes afraid to help a stranger hurt on the road, in case they are blamed or kept for hours by police or a hospital. Since 2016, rules upheld by the Supreme Court of India have protected such helpers, who are called Good Samaritans: they need not give their name, cannot be held back, and cannot be made to pay.",
+     "unit": "sci.basic-needs.staying-safe"
+    },
+    {
+     "type": "people",
+     "who": "The ASHA workers of India",
+     "when": "Since 2005",
+     "where": "Villages and city neighbourhoods across India",
+     "text": "For most people in India, the first person who comes when someone is ill is neither a doctor nor an ambulance. She is a woman from their own village or lane, often in a uniform sari, carrying a register and a small kit. ASHA stands for Accredited Social Health Activist, and the word asha means hope. The scheme began in 2005. There are now more than a million ASHAs, every one of them a woman chosen from the community she serves. She visits newborn babies at home, goes with women to hospital for childbirth, reminds families about vaccinations, carries medicines for tuberculosis and malaria, hands out ORS, and knows which child in which house has a fever. During the Covid pandemic the ASHAs went from door to door. In May 2022 the World Health Organization gave India's ASHA workers its Global Health Leaders Award.",
+     "credit": "ASHAs are counted as volunteers, not government employees. They are paid a small sum for each task and have gone on strike in several states for a proper wage. A great deal of India's progress in keeping mothers and babies alive rests on work that is still paid as if it were a favour."
+    },
+    {
+     "type": "people",
+     "who": "The Irula snake catchers, among them Vadivel Gopal and Masi Sadaiyan",
+     "when": "Cooperative founded in 1978",
+     "where": "Near Chennai, Tamil Nadu",
+     "text": "The medicine for a snakebite is antivenom, and to make antivenom you first need venom. Much of India's comes from one place. The Irula are an Adivasi people of Tamil Nadu who have tracked snakes for generations, reading the faintest marks in dust. When a wildlife law of 1972 ended the trade in snake skins, they lost their living. In 1978, with the snake scientist Romulus Whitaker, Irula women and men formed a cooperative. Its members catch cobras, kraits, Russell's vipers and saw-scaled vipers under licence, keep each snake for a few weeks, collect venom from them several times, and release them again where they were found. The venom is sold to the laboratories that make antivenom. In 2023 two of the cooperative's members, Vadivel Gopal and Masi Sadaiyan, were awarded the Padma Shri.",
+     "credit": "People bitten by snakes in India owe their treatment in good part to a skill passed down in a community that has long been poor and looked down on. The snakes give too: each is caught, handled and milked for a medicine that saves human lives, and people disagree about how fair that is to them."
+    },
+    {
+     "type": "open",
+     "q": "India has more deaths from snakebite than any other country. Is one antivenom enough for the whole of it?",
+     "views": [
+      {
+       "who": "Kartik Sunagar's laboratory at the Indian Institute of Science, Bengaluru (studies from 2019)",
+       "view": "The venom of the same kind of snake differs a great deal from one region of India to another. In their tests, antivenom made from Tamil Nadu venom worked less well against some snakes from the north, the east and the desert. They want venom collected region by region."
+      },
+      {
+       "who": "The makers of antivenom and the health services that use it",
+       "view": "The present antivenom saves a great many lives every year and is the only one there is. Changing how it is made would take years of testing, and hospitals cannot be left without it meanwhile."
+      },
+      {
+       "who": "The World Health Organization (plan published in 2019)",
+       "view": "Half of snakebite deaths could be prevented by 2030, mostly by getting people to treatment faster and by making antivenoms better and easier to reach. Speed matters at least as much as the recipe."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 10. Copy your emergency card into your book: name, address with a landmark, two phone numbers, 112. Write the three first steps in your own words. Then write the list of what your first-aid box needs ({boxItems} useful things found) and the dangers you fixed on your walk ({hazards})."
+    }
+   ]
+  },
+  {
+   "id": "trial",
+   "n": 11,
+   "title": "How do we know a medicine works?",
+   "question": "How can anyone be sure that a medicine helped, and who has been left out of the testing?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "With a grown-up, look at a strip or bottle of medicine from your home, without opening it. Find the name, the amount of medicine in each tablet or spoonful, the date after which it should not be used, and a batch number. Behind that small strip are years of testing on thousands of people. The testing is needed because of something you already know from session 10: bodies mend themselves. Most coughs, fevers and aches get better whether or not you take anything. So how could anyone tell whether the medicine did it? Today you run a medicine test yourself, with paper people.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M53 12A7 7 0 1 0 67 12A7 7 0 1 0 53 12Z"
+       ],
+       [
+        "cut",
+        "M54 18L30 34M32.6 33.8L30 34L31.2 31.7"
+       ],
+       [
+        "cut",
+        "M66 18L90 34M88.8 31.7L90 34L87.4 33.8"
+       ],
+       [
+        "soft",
+        "M8 38H52V62H8Z"
+       ],
+       [
+        "soft",
+        "M68 38H112V62H68Z"
+       ],
+       [
+        "dark",
+        "M14 46A2 2 0 1 0 18 46A2 2 0 1 0 14 46Z"
+       ],
+       [
+        "dark",
+        "M22 46A2 2 0 1 0 26 46A2 2 0 1 0 22 46Z"
+       ],
+       [
+        "dark",
+        "M30 46A2 2 0 1 0 34 46A2 2 0 1 0 30 46Z"
+       ],
+       [
+        "dark",
+        "M38 46A2 2 0 1 0 42 46A2 2 0 1 0 38 46Z"
+       ],
+       [
+        "dark",
+        "M18 54A2 2 0 1 0 22 54A2 2 0 1 0 18 54Z"
+       ],
+       [
+        "dark",
+        "M26 54A2 2 0 1 0 30 54A2 2 0 1 0 26 54Z"
+       ],
+       [
+        "dark",
+        "M34 54A2 2 0 1 0 38 54A2 2 0 1 0 34 54Z"
+       ],
+       [
+        "dark",
+        "M74 46A2 2 0 1 0 78 46A2 2 0 1 0 74 46Z"
+       ],
+       [
+        "dark",
+        "M82 46A2 2 0 1 0 86 46A2 2 0 1 0 82 46Z"
+       ],
+       [
+        "dark",
+        "M90 46A2 2 0 1 0 94 46A2 2 0 1 0 90 46Z"
+       ],
+       [
+        "dark",
+        "M98 46A2 2 0 1 0 102 46A2 2 0 1 0 98 46Z"
+       ],
+       [
+        "dark",
+        "M78 54A2 2 0 1 0 82 54A2 2 0 1 0 78 54Z"
+       ],
+       [
+        "dark",
+        "M86 54A2 2 0 1 0 90 54A2 2 0 1 0 86 54Z"
+       ],
+       [
+        "dark",
+        "M94 54A2 2 0 1 0 98 54A2 2 0 1 0 94 54Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        13,
+        "coin"
+       ],
+       [
+        30,
+        70,
+        "new medicine"
+       ],
+       [
+        90,
+        70,
+        "look-alike"
+       ],
+       [
+        60,
+        78,
+        "same illness, same care, one difference"
+       ]
+      ],
+      "caption": "A coin at the top decides which of two groups each person joins. The group on the left gets the new medicine. The group on the right gets a look-alike with no medicine in it. Everything else is the same for both."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The paper-people medicine trial",
+     "need": "Paper and a pencil (or 20 buttons, seeds or pebbles), a coin, one die from a board game, and two plates or two circles drawn on the floor.",
+     "steps": [
+      {
+       "t": "Make 20 paper people: tear a sheet into 20 pieces and number them. All 20 have 'itchy spots', a made-up illness that clears up within a week in about half of all people whatever they do."
+      },
+      {
+       "t": "Round 1, no medicine at all. Roll the die once for each person. A 1, 2 or 3 means their spots cleared; a 4, 5 or 6 means not yet. Count how many of the 20 got better with nothing."
+      },
+      {
+       "t": "Round 2, a fair test of a new cream. Toss the coin for each person: heads goes on the 'cream' plate, tails on the 'look-alike' plate. The coin decides, never you."
+      },
+      {
+       "t": "For each person on the look-alike plate, roll the die: 1, 2 or 3 means better, as before. For each person on the cream plate, a 1, 2, 3 or 4 means better. The cream is set to help a little: it gives one extra chance in six."
+      },
+      {
+       "t": "Count how many got better on each plate, and how many people were on each plate. Write the result as 'so many out of so many' for each."
+      },
+      {
+       "t": "Run round 2 two more times with the same 20 people. Does the cream plate win every time? By the same amount?"
+      },
+      {
+       "t": "Round 3, a cream that does nothing. Toss for plates again, but this time use 1, 2 or 3 for both plates. Count. Is there still a difference between the plates?"
+      }
+     ],
+     "record": [
+      {
+       "k": "noMed",
+       "label": "Round 1: got better with no medicine",
+       "unit": "of 20"
+      },
+      {
+       "k": "creamBetter",
+       "label": "Round 2, first run: better on the cream plate",
+       "unit": ""
+      },
+      {
+       "k": "plainBetter",
+       "label": "Round 2, first run: better on the look-alike plate",
+       "unit": ""
+      },
+      {
+       "k": "creamWins",
+       "label": "Runs of round 2 in which the cream plate did better",
+       "unit": "of 3"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Twenty people with colds take a new syrup. A week later, eighteen of them are well. What does that show?",
+     "options": [
+      "The syrup works for 18 in 20 people",
+      "The syrup works a little",
+      "Nothing yet: we need to know what happens without the syrup"
+     ],
+     "answer": 2,
+     "why": "Nothing yet. Colds get better in about a week by themselves, so eighteen of twenty might have been well anyway, as your round 1 showed for itchy spots ({noMed} of 20 got better with nothing). To know what the syrup added, you need a second group of similar people who did not get it, and then you compare. If you chose the first answer, you reasoned as nearly everyone does: I took it, I got better, so it worked. That feels like proof, and it is the reason that useless remedies have kept good reputations for centuries in every country."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🙂",
+      "total": 20,
+      "pick": "Twenty people have joined a trial of a medicine for headaches. Ten got the medicine and ten got a look-alike with nothing in it, chosen by coin. Roll your die once for each face: for the first ten, a 1 to 4 means 'better within an hour'; for the last ten, a 1 to 3 does. Tap each face that got better."
+     },
+     "do": "Play it through once and write down how many of the first ten and how many of the last ten you tapped. Clear it and play it twice more.",
+     "see": "With only ten people in each group, the result swings a great deal from one run to the next, and sometimes the look-alike group does better even though the medicine really helps. Luck alone can make a difference of two or three. That is why real trials enrol hundreds or thousands of people, and why one trial is never the last word.",
+     "wish": "A trial machine: the child picks a group size (10, 100, 1,000) and how much the medicine truly helps (nothing, a little, a lot); a coin sorts the people into two groups, each person turns green or stays grey, and the two totals are shown side by side; pressing 'run again' many times shows how much luck moves the result at each size."
+    },
+    {
+     "type": "know",
+     "title": "What makes a medicine test fair",
+     "text": "A fair test of a medicine has a few parts, and each one closes off a particular way of fooling ourselves.\n\nA comparison group. Some people get the new treatment and others do not, and both are followed in the same way. Without this, you cannot separate what the medicine did from what the body did.\n\nChance decides who goes where. If doctors choose, they may, without meaning to, give the new medicine to the patients who look strongest, and then the medicine will seem to work. A coin, or a computer playing the coin's part, has no opinions. This is called randomising, and you did it with your coin.\n\nA look-alike. People who believe they have been treated often feel better: pain eases, and worry lifts. So the comparison group gets a tablet or cream that looks the same and has no medicine in it, called a placebo, or else the best existing treatment. Where possible, neither the patients nor the doctors who examine them know who got which until the end. This is called blinding.\n\nEnough people, counted honestly. As your die showed, small groups give wobbly answers. The plan is written down and made public before the trial starts, so that nobody can quietly choose which results to report afterwards. Harms are counted as carefully as benefits.\n\nConsent. Nobody may be put in a trial without having it explained in their own language and freely agreeing, and they may leave at any time. For a child, a parent must agree and the child must be asked too. Before a new medicine reaches people it is usually tested on animals, most often mice and rats, who cannot agree to anything. Many people think this is justified by the lives saved, many think it is wrong, and scientists are working on ways to need it less.",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "math",
+     "title": "Comparing two groups",
+     "text": "Results come as 'so many out of so many'. To compare groups of different sizes, turn both into the same kind of number. In Shanthi's first run in Tirunelveli, the coin put 11 people on the cream plate and 9 on the look-alike plate.",
+     "worked": [
+      {
+       "t": "Cream plate: 8 of 11 got better. Look-alike plate: 4 of 9 got better."
+      },
+      {
+       "t": "Cream, as a number out of 100:",
+       "eq": "8 ÷ 11 is about 73 in 100"
+      },
+      {
+       "t": "Look-alike, out of 100:",
+       "eq": "4 ÷ 9 is about 44 in 100"
+      },
+      {
+       "t": "The difference:",
+       "eq": "73 − 44 = 29 in 100"
+      },
+      {
+       "t": "But the die was set so that the cream helps 4 in 6 and the look-alike 3 in 6. The true difference is:",
+       "eq": "4/6 − 3/6 = 1/6, about 17 in 100"
+      },
+      {
+       "t": "Her small trial made the cream look nearly twice as good as it is. On her second run it was 6 of 10 against 6 of 10: no difference at all. Both were luck around the same true answer."
+      }
+     ],
+     "ask": [
+      {
+       "q": "In your first run, {creamBetter} got better on the cream plate and {plainBetter} on the other. Can you say from this run alone that the cream works?",
+       "a": "Not safely. With about ten people in each group, a gap of two or three often appears by luck. Look at all three runs together ({creamWins} of 3 went the cream's way)."
+      },
+      {
+       "q": "In round 3 the cream did nothing. Did one plate still come out ahead?",
+       "a": "Very often it does, by one, two or three people. That is what luck looks like, and it is why a single small trial that 'shows a difference' should not be believed too quickly."
+      },
+      {
+       "q": "If 600 people were on each plate, about how many would get better on each, using the die's rules?",
+       "a": "Cream: 4 in 6 of 600 is 400. Look-alike: 3 in 6 of 600 is 300. With numbers this large, luck moves each total by only a few, so the gap of 100 would be plain.",
+       "hint": "Find one sixth of 600 first."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Anandibai Joshi, Kadambini Ganguly, Rukhmabai and Muthulakshmi Reddi",
+     "when": "1886 to 1954",
+     "where": "Maharashtra, Bengal, Gujarat and Tamil Nadu",
+     "text": "A hundred and fifty years ago, many Indian women would not be examined by a man, and there were no women doctors trained in the new hospital medicine, so countless women got no care from it at all. Four women changed that, against fierce opposition.\n\nAnandibai Joshi of Maharashtra lost a baby when she was fourteen, for want of care, and decided to become a doctor. She sailed to America and earned her degree from the Woman's Medical College of Pennsylvania in March 1886. She came home already ill with tuberculosis and died the next year, at twenty-one, before she could practise. Kadambini Ganguly of Bengal qualified at Calcutta Medical College in the same year, 1886, became the first woman trained in India to practise this medicine, raised a large family, and, accounts of her life say, was still seeing patients on the day she died in 1923.\n\nRukhmabai of Bombay had been married at eleven. As a young woman she refused to go and live with the husband chosen for her. He took her to court, and in 1887 a judge ordered her to go to him or go to prison. She said she would rather go to prison. The case was argued across India and Britain and was settled the next year. She then studied medicine in London, qualified in 1894, and ran women's hospitals in Surat and later Rajkot for some thirty-five years. Her stand is said to have helped bring about a law of 1891 that raised the age below which a girl could not be treated as a wife.\n\nMuthulakshmi Reddi of Pudukkottai in Tamil Nadu was the first woman student at Madras Medical College, in 1907, and graduated in 1912 at the top of her class. In the 1920s she became the first woman member of a law-making council in British India and worked for laws to protect girls. In about 1931 she opened the Avvai Home in Chennai for girls with nowhere to go. After her sister died of cancer she campaigned for years for a hospital for it. The Cancer Institute at Adyar opened in 1954 and still treats poor patients free.",
+     "credit": "Before and alongside them, nearly every baby in India was delivered by a dai, a traditional midwife, usually a poor woman, often Dalit, whose skill was passed from mother to daughter and whose names were almost never written down."
+    },
+    {
+     "type": "history",
+     "title": "Fair tests from a ship to Madras, and the people left out",
+     "text": "In 1747 James Lind, a ship's surgeon in the British navy, had twelve sailors sick with scurvy. He divided them into six pairs, kept them in the same part of the ship on the same food, and gave each pair a different remedy of the day: cider, vinegar, sea water, and so on. One pair got two oranges and a lemon each day. Within a week those two were nearly well. It is one of the first known trials with comparison groups. Lind chose the pairs himself, and the coin came two hundred years later: in a British trial of the tuberculosis drug streptomycin, reported in 1948, chance decided who was treated.\n\nIndia has run trials that changed the world's practice. In 1956 the Tuberculosis Chemotherapy Centre in Madras, now Chennai, faced a hard question: must people with tuberculosis be kept for a year in a special hospital, which India could never build for everyone, or could they take the new medicines at home? It assigned 193 patients by chance to hospital or home. After a year, and again after five years, the home patients had done about as well, and their families had not caught the illness more often. Treatment at home became the rule across the world. In 1949 a Bombay heart doctor, Rustom Jal Vakil, reported in a British journal his careful study of fifty patients with high blood pressure treated with sarpagandha root, a plant long used in Ayurveda. Chemists then found the substance in the root that does the work, and it became one of the first modern medicines for blood pressure. In China in the 1970s, Tu Youyou searched old books of Chinese medicine in the same spirit, found a clue in one about 1,700 years old, and drew from a wormwood plant the most important malaria medicine in use today. She received a Nobel Prize in 2015.\n\nTrials can only tell you about the kinds of people who were in them, and for decades many kinds were left out. After a medicine called thalidomide, given to pregnant women around 1960, harmed thousands of babies, the United States advised in 1977 that women who could become pregnant should be kept out of the early stages of drug trials. The aim was protection. The result was that many medicines were tested mostly on men, and then given to women at doses worked out for men's bodies. The advice was reversed in 1993. Children were left out for similar reasons, so many medicines given to children were never tested in children. Old people, who take the most medicines, have often been left out too. And most studies of how genes affect health have been done on people of European ancestry, though they are a small part of all the people on Earth. The remedy is to include people with care; shutting them out did not keep them safe. India has begun reading the DNA of thousands of people from its many communities for this reason, and every trial in India must now be listed in a public register.\n\nThere is a darker side to this history. People have been used in experiments without being told or asked, usually the poor and the powerless. The rules about consent that you read above were written because of them.",
+     "when": "Lind: 1747; streptomycin trial: 1948; Vakil: 1949; Madras study: begun 1956; United States advice on women: 1977, reversed 1993"
+    },
+    {
+     "type": "open",
+     "q": "Should Ayurveda and other traditional medicines be tested in the same way as modern drugs?",
+     "views": [
+      {
+       "who": "Many Ayurvedic physicians",
+       "view": "Ayurveda fits the treatment to the person: two people with the same complaint may get different medicines, food and routines. A trial that gives everyone the same pill does not test what they actually do. Centuries of use count as evidence too."
+      },
+      {
+       "who": "M. S. Valiathan, heart surgeon and author of studies of Charaka and Sushruta (1934 to 2024)",
+       "view": "Ayurveda holds a great store of observations that deserve to be studied with the full tools of modern science. He called this 'Ayurvedic biology'. Neither blind belief nor blind dismissal is science."
+      },
+      {
+       "who": "Researchers such as Ashok Vaidya in Mumbai",
+       "view": "Start from what has long been used in people, as Vakil did with sarpagandha, then work backwards to find how and whether it works. Trials can also be designed to allow the treatment to be fitted to each person."
+      },
+      {
+       "who": "Many doctors and scientists of modern medicine",
+       "view": "Any claim that a treatment helps can be tested fairly, whatever its origin, and patients deserve that. Long use shows that people valued a remedy, but it cannot show that it works. Some preparations have also been found to contain lead or mercury: a study led by Robert Saper in 2008 found them in about a fifth of the Ayurvedic products it bought online."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Page 11. Write up your trial like a scientist: the question, what you did, and the results of all the runs as 'so many out of so many'. Then answer in your own words: 'Why did a coin choose the plates?' Lastly, write the name of one of the four doctors and one sentence about what she had to overcome."
+    }
+   ]
+  },
+  {
+   "id": "manual",
+   "n": 12,
+   "title": "The manual for my own body",
+   "question": "What have I found out about this one body, and how will I look after it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Spread out the eleven pages you have made. A heart counted, a breath measured in a bottle, tubes loaded with books, a tiring graph, ten fingerprints, a balance timed with eyes closed, a tooth map, a water log, a height that changed overnight, an emergency card, and a medicine trial. A machine comes with a manual written by its maker. Nobody wrote one for your body, and nobody else could, because nobody else has ever lived in it. Today you write that manual.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M24 12H60V70H24Z"
+       ],
+       [
+        "paper",
+        "M60 12H96V70H60Z"
+       ],
+       [
+        "cut",
+        "M60 12V70"
+       ],
+       [
+        "thin",
+        "M30 24H54M30 32H54M30 40H54M30 48H46"
+       ],
+       [
+        "red",
+        "M66 52L72 40L78 46L84 30L90 36"
+       ],
+       [
+        "fill",
+        "M75 20C73.5 16.5 68.5 17.5 69.5 21.5C70 25 75 28.5 75 28.5C75 28.5 80 25 80.5 21.5C81.5 17.5 76.5 16.5 75 20Z"
+       ]
+      ],
+      "text": [
+       [
+        42,
+        18,
+        "my numbers"
+       ],
+       [
+        78,
+        62,
+        "my graphs"
+       ],
+       [
+        60,
+        78,
+        "Manual for my own body"
+       ]
+      ],
+      "caption": "An open booklet. The left page has lines of writing headed 'my numbers'. The right page has a small heart and a line graph."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure again, then make the manual",
+     "need": "Your eleven notebook pages, four sheets of plain paper, a needle and thread or a stapler (used by a grown-up), pencils or pens, a clock that shows seconds, a measuring tape and a helper.",
+     "steps": [
+      {
+       "t": "Measure again. Count your resting pulse three times, a few minutes apart, and work out the average. Do the same for breaths in a minute. Measure your height this morning. Time your one-foot balance, eyes open and eyes closed."
+      },
+      {
+       "t": "Fold the four sheets in half together to make a booklet of sixteen pages. A grown-up stitches or staples the fold."
+      },
+      {
+       "t": "Cover: 'Manual for my own body', your name, and today's date. Pages 2 and 3, 'My numbers': every measurement from the twelve sessions, each with its date. Put today's numbers beside the first ones."
+      },
+      {
+       "t": "Pages 4 and 5, 'My map': an outline of your body with the heart, lungs, kidneys, the joints you tested, and where each sense has its sensors. Pages 6 and 7, 'How my body is its own': fingerprints, tooth map, anything about your body that differs from most, and what helps it."
+      },
+      {
+       "t": "Pages 8 and 9, 'What my body tells me': how you know you are thirsty, hungry, tired, unwell or uneasy, in your own words. Pages 10 and 11, 'My care plan': a table for one week with a row each for moving in a way I enjoy, water, teeth, washing, time outdoors, sleep, and something that makes me glad."
+      },
+      {
+       "t": "Pages 12 and 13, 'If something goes wrong': your emergency card, the three first steps, and your five trusted grown-ups. Pages 14 and 15, 'People who found things out': the three people from this journey you most want to remember. Back cover: 'Questions I still have'."
+      },
+      {
+       "t": "Read the manual aloud to someone at home, and ask them one thing about their own body that they wish they had known at your age."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseNow",
+       "label": "Resting pulse today, average of three counts",
+       "unit": "beats"
+      },
+      {
+       "k": "breathNow",
+       "label": "Breaths in a minute today, average of three",
+       "unit": "breaths"
+      },
+      {
+       "k": "heightNow",
+       "label": "Morning height today",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up handles the needle or stapler."
+    },
+    {
+     "type": "predict",
+     "q": "In session 1 your resting pulse was {heartRest}. You have just counted it three times more. What did you find?",
+     "options": [
+      "All three counts the same as in session 1",
+      "The counts differ a little, from each other and from session 1",
+      "Today's counts are wildly different, so one of them must be wrong"
+     ],
+     "answer": 1,
+     "why": "Almost certainly they differ a little. A resting pulse drifts by several beats with the time of day, how warm you are, what you just ate, whether you are excited, and whether you are fighting off a cold. None of the counts is the true one and none is wrong. This is why doctors and scientists rarely trust a single measurement. They repeat, take an average, and above all watch how a number changes in the same person over time."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "☀️",
+      "total": 7,
+      "pick": "Come back when you have followed your care plan for a week. Tap one sun for each day on which you did most of what you planned."
+     },
+     "do": "Tap a sun for each day. Then look at your plan and change anything that was too hard, too dull or not needed.",
+     "see": "A care plan is a guess about what suits your body, and a week of trying is the test. If you missed days, the plan may need changing; nothing is wrong with you. Plans that last are usually small, pleasant and fitted to the person. You are the only one who can find out what that is for you."
+    },
+    {
+     "type": "know",
+     "title": "A range, and a body's own normal",
+     "text": "Through this journey you were given typical figures: a child's pulse, the number of adult bones, the age at which puberty starts. Every one of them was a range with blurred edges, and in every session there were people outside the range who were perfectly well. Typical only means common.\n\nSo your own numbers matter more than the book's. Your pulse today is {pulseNow}, and in session 1 it was {heartRest}. Your height is {heightNow} cm. A doctor who measures a child is mostly asking whether this child is following their own curve. That is why your manual has dates on everything, and why it is worth adding to it each year.\n\nSome things about health are in your hands, and a great many are not. A child does not choose the air of their city, the water in their tap, the money in their home, the genes they were given, or plain luck. Illness and disability are never a punishment or a failure, and nobody earns them or deserves them. The largest gains in human health came from things people did together: clean water, drains, vaccines, enough food, and care that reaches everyone. Your care plan is your part of this, and the rest is shared.\n\nThis journey gave no medical advice, on purpose. It cannot see you. If something about your body worries you, or hurts, or has changed, tell a grown-up you trust, and let a doctor or nurse who can examine you do the rest.",
+     "unit": "sci.body.organs-inside"
+    },
+    {
+     "type": "math",
+     "title": "A day and a week in numbers",
+     "text": "Your manual is full of numbers. Two last pieces of maths make them more useful: the average of repeated counts, and how a day divides up. Thangam in Coimbatore counted her resting pulse three times.",
+     "worked": [
+      {
+       "t": "Her counts were 86, 80 and 83. The average:",
+       "eq": "(86 + 80 + 83) ÷ 3 = 249 ÷ 3 = 83"
+      },
+      {
+       "t": "In session 1 she had counted 88. The change:",
+       "eq": "88 − 83 = 5 beats lower"
+      },
+      {
+       "t": "Is 5 beats a real change? Her three counts today were already 6 apart (80 to 86). A change smaller than the spread of your own counts may be nothing more than wobble."
+      },
+      {
+       "t": "A day has 24 hours. If she sleeps 10 hours, sleep takes:",
+       "eq": "10 out of 24, a little under half the day"
+      },
+      {
+       "t": "An hour of active play is what fraction of her 14 waking hours?",
+       "eq": "1 out of 14"
+      },
+      {
+       "t": "Two minutes of brushing, twice a day, for a year:",
+       "eq": "4 × 365 = 1,460 minutes, about 24 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the spread of your own three pulse counts today (largest minus smallest)?",
+       "a": "Subtract your smallest count from your largest. For most people it is between 2 and 10 beats."
+      },
+      {
+       "q": "Is the difference between {pulseNow} and {heartRest} bigger than that spread?",
+       "a": "If it is bigger, something probably changed: the time of day, the season, or your fitness. If it is smaller, it may be only wobble."
+      },
+      {
+       "q": "How many hours of your day go to sleep, to school or lessons, to meals, and to play? Do they add up to 24?",
+       "a": "Write your own four numbers and add them. Whatever is left over is everything else: washing, travelling, helping at home, doing nothing.",
+       "hint": "Start with the time you go to sleep and the time you wake."
+      }
+     ],
+     "unit": "math.time.daily-time"
+    },
+    {
+     "type": "people",
+     "who": "Rani Bang and Abhay Bang",
+     "when": "From 1986",
+     "where": "Gadchiroli, Maharashtra",
+     "text": "Rani Bang, a women's doctor, and Abhay Bang, a doctor of public health, could have worked anywhere. In 1986 they settled in Gadchiroli, a forested district that is home mostly to Adivasi communities, and began by asking the people there what they needed most. Rani Bang's survey of women in two villages found that nearly all had health problems that no doctor had ever asked them about, and it changed how the world thought about women's health in poor places. The couple then turned to newborn babies, who were dying at home in their first weeks, far from any hospital. They trained a woman in each village, most with only a few years of school, to visit every newborn, keep the baby warm, spot the signs of danger and treat infections. They compared 39 villages that had such a worker with 47 that did not, and in 1999 reported that newborn deaths had fallen by about half. It was not a coin-toss trial, and it was argued over, but coin-toss trials elsewhere later found that home visits do save newborn lives. Home visits to newborns are now part of what ASHA workers do all over India.",
+     "credit": "The work rested on village women such as the health workers and traditional midwives of Gadchiroli, who learned to do what had been thought possible only for doctors."
+    },
+    {
+     "type": "history",
+     "title": "Health for everyone",
+     "text": "When India became independent in 1947, a baby born that year could expect, on average, to live only about thirty-two years. That figure was so low mainly because very many babies and small children died of infections. A committee led by Sir Joseph Bhore had reported the year before, in 1946, that no one should go without medical care because they could not pay, and that care should begin in the village. In 1978, at a meeting in Alma-Ata in Central Asia, the countries of the world set the goal of 'health for all' through that same kind of local care.\n\nToday a baby born in India can expect to live to about seventy. Most of those added years came from clean water, vaccines, ORS, enough food, medicines for tuberculosis and malaria, and trained birth attendants. A smaller share came from machines and operations. The work is unfinished, since care still reaches some people far more easily than others. But everyone alive today owes part of their lifespan to ASHAs, vaccinators, sanitation workers, water engineers and nurses whose names they will never know.",
+     "when": "Bhore Committee report: 1946; Alma-Ata: 1978"
+    },
+    {
+     "type": "open",
+     "q": "What does it mean to be healthy?",
+     "views": [
+      {
+       "who": "The World Health Organization (its founding document, 1948)",
+       "view": "Health is complete physical, mental and social well-being, and not merely the absence of disease."
+      },
+      {
+       "who": "Machteld Huber and colleagues in the Netherlands (2011)",
+       "view": "By that definition almost nobody is healthy. Better to call health the ability to adapt and to manage one's own life in the face of physical, emotional and social challenges."
+      },
+      {
+       "who": "The Sushruta Samhita",
+       "view": "A person is healthy (svastha, 'settled in oneself') when the body's doshas, its digestive fire, its tissues and its wastes are in balance, and the self, the senses and the mind are content."
+      },
+      {
+       "who": "Disability-rights thinkers, such as Javed Abidi in India (1965 to 2018)",
+       "view": "A person who is blind, Deaf, or uses a wheelchair can be completely healthy. What limits them is mostly steps without ramps, books without Braille and attitudes, which are faults in how society is built and not in the person."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "The last page of your manual. Write three things you now know about your own body that you did not know twelve sessions ago. Write one thing your body does well that you are glad of. Write your own answer to the question 'What does it mean to be healthy?' Then sign and date the manual, and put next year's date on the cover as the day to measure everything again."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "Manual for My Own Body",
+  "closing": "You now hold a manual that nobody else could have written, because nobody else lives in your body. It has your heart counted at rest and after moving, one big breath measured in a bottle, the load a paper bone can carry, the angle of your elbow, a graph of a muscle tiring and recovering, your ten fingerprints, the speed of your thumbnail, your balance with eyes open and closed, a map of your teeth, a day of water, your height in the morning and the evening, an emergency card you know by heart, a medicine trial you ran with a coin, and a care plan you tested for a week. You know how each thing was found out and by whom, from Sushruta and Charaka to Kadambini Ganguly, Muthulakshmi Reddi, Kamala Sohonie, the ASHA workers and the Irula snake catchers, and you know which questions are still open. You also know that bodies come in many kinds and that yours is one good kind among them. Keep the manual. Measure again every year, and when something worries you, tell a grown-up you trust."
+ }
+}

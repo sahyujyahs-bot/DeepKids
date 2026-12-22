@@ -1,0 +1,3158 @@
+{
+ "id": "sustainability",
+ "name": "Sustainability",
+ "for": [
+  "Sustainability"
+ ],
+ "match": [
+  "sustainable",
+  "sustainability",
+  "environment",
+  "climate",
+  "pollution",
+  "recycle",
+  "recycling",
+  "waste",
+  "energy",
+  "solar",
+  "renewable",
+  "conservation",
+  "plastic",
+  "water",
+  "forest"
+ ],
+ "about": "Twelve sittings in which a child measures their own home (water, electricity, waste, food, clothes, the street's trees and traffic) and follows each thing out into the world: groundwater and johads, compost and waste-pickers, coal, dams and the Sun, millets, forests and the people who defended them, plastic, the climate, cities, repair, and how ordinary people changed things. It is honest about who uses the most, fair to the differing views on what to do, never blames children or poor families, counts other living beings in, and ends with a family plan and one thing shared with the street.",
+ "sessions": [
+  {
+   "id": "enough",
+   "n": 1,
+   "title": "What is enough?",
+   "question": "How much can we take from the Earth and still leave enough for everyone else, for ever?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A home is a little like a body. Things come in all day: water, electricity, food, cooking gas, things in packets. Things go out all day too: dirty water, peels, wrappers, smoke, heat. Most of us never see where the things come from or where they go. Today you follow them. You do not need to buy or bring anything: only your eyes, your feet and a pencil.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 40L60 22L80 40V64H40Z"
+       ],
+       [
+        "dark",
+        "M40 40L60 22L80 40"
+       ],
+       [
+        "thin",
+        "M8 34L36 46M34.0 43.7L36 46L33.0 46.1"
+       ],
+       [
+        "thin",
+        "M8 52L36 52M33.3 50.7L36 52L33.3 53.3"
+       ],
+       [
+        "thin",
+        "M8 70L36 58M33.0 57.9L36 58L34.0 60.3"
+       ],
+       [
+        "red",
+        "M84 46L112 34M109.0 33.9L112 34L110.0 36.3"
+       ],
+       [
+        "red",
+        "M84 52L112 52M109.3 50.7L112 52L109.3 53.3"
+       ],
+       [
+        "red",
+        "M84 58L112 70M110.0 67.7L112 70L109.0 70.1"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        28,
+        "water"
+       ],
+       [
+        14,
+        48,
+        "power"
+       ],
+       [
+        14,
+        78,
+        "food"
+       ],
+       [
+        104,
+        28,
+        "smoke"
+       ],
+       [
+        104,
+        48,
+        "drain"
+       ],
+       [
+        104,
+        78,
+        "waste"
+       ],
+       [
+        60,
+        54,
+        "home"
+       ]
+      ],
+      "caption": "A house in the middle. Three arrows go in from the left, marked water, power and food. Three arrows go out on the right, marked smoke, drain and waste."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The in-and-out walk, and the start of your one-week audit",
+     "need": "A notebook and pencil. A grown-up to show you the electricity meter. Nothing else.",
+     "steps": [
+      {
+       "t": "Walk through every room, the kitchen, the bathroom and the roof or yard. Write two lists. IN: everything that comes into your home from outside (water from a tap, tanker, well or can; electricity; cooking gas or firewood; food; things in packets; sunlight; air). OUT: everything that leaves (water down the drain, kitchen peels, dry rubbish, smoke, old things given away)."
+      },
+      {
+       "t": "For three things on the IN list, ask a grown-up: where does this come from before it reaches us? Write what they know, and write 'not known' where nobody knows. 'Not known' is a real finding."
+      },
+      {
+       "t": "With a grown-up, find your electricity meter. Do not touch the meter or any wire. Read the number that is marked kWh (it may be the biggest number on the little screen, and the screen may change every few seconds: wait for kWh). Write the number and today's date. This is the first reading of your audit. An audit is a careful count of what is really used, measured and not guessed."
+      },
+      {
+       "t": "Count who lives in your home. First the people. Then the others: a dog or cat, plants in pots, the sparrows or pigeons on the ledge, the gecko on the wall, the ants by the sugar tin. They are neighbours too, and they also need water, food and a safe place."
+      },
+      {
+       "t": "Keep this page. Over the next sessions you will measure your water for a day, your waste for a day, and read the meter again after a week or more. By the end you will know your own home in numbers."
+      }
+     ],
+     "record": [
+      {
+       "k": "ins",
+       "label": "How many different things come IN",
+       "unit": "things"
+      },
+      {
+       "k": "outs",
+       "label": "How many different things go OUT",
+       "unit": "things"
+      },
+      {
+       "k": "meter1",
+       "label": "First electricity meter reading",
+       "unit": "kWh"
+      },
+      {
+       "k": "people",
+       "label": "People living in your home",
+       "unit": "people"
+      },
+      {
+       "k": "others",
+       "label": "Other living beings you counted at home",
+       "unit": "beings"
+      }
+     ],
+     "safety": "Look at the electricity meter, never touch the meter, the box or any wire. A grown-up comes with you to the meter and to the roof."
+    },
+    {
+     "type": "predict",
+     "q": "A village pond holds 100 fish. Every year the fish have enough young to add about 20 more. How many fish can the village catch each year and still have fish for ever?",
+     "options": [
+      "All 100: fish grow back",
+      "About 20, or a few less",
+      "None at all"
+     ],
+     "answer": 1,
+     "why": "If the village takes about as many as are added each year, the pond stays full year after year. Take all 100 and there are no parents left, so next year there is nothing. If you said 'none', that was a kind thought, and the fish would be glad, but people who fish need to eat too. The careful answer is to find the number that the pond can give, and then leave a few more for the herons, otters and kingfishers who fish there as well."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Fish the village catches each year (the pond holds 100 fish and adds about 20 a year)",
+      "min": 0,
+      "max": 100,
+      "start": 20,
+      "unit": "fish",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "The village takes less than the pond adds. The fish stay plenty, and the herons, otters and turtles who also eat here have enough. The village could take a few more and still be safe."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "The village takes about what the pond adds. This can go on for ever, if the count is honest and a bad year is allowed for. Closer to 11 leaves a share for the other beings who fish here."
+       },
+       {
+        "at": [
+         21,
+         40
+        ],
+        "say": "The village takes more than the pond adds. Each year there are fewer parents, so fewer young, so the gap grows faster. Nothing looks wrong for the first few years. Then, quite suddenly, the nets come up nearly empty."
+       },
+       {
+        "at": [
+         41,
+         100
+        ],
+        "say": "The pond is emptied in a year or two. Everyone got a big catch once. After that nobody gets any: not the village, not the herons, and the fish themselves are gone."
+       }
+      ]
+     },
+     "do": "Slide slowly from 0 to 100 and read each message. Find the largest number that can go on for ever.",
+     "see": "The word for 'can go on for ever' is sustainable. The pond itself tells you the number: you may take what grows back, and no more. This is a simple picture. A real pond has good and bad years, and fish grow at different speeds, so real fishing communities keep a safety gap. The same idea works for a forest, a well, the soil of a field and the air."
+    },
+    {
+     "type": "know",
+     "title": "Enough is a number you can find",
+     "text": "Some things grow back or flow again: fish, trees, rain, sunlight, wind, the water under the ground. Other things do not come back in any time that matters to us: coal, oil and gas took millions of years to form, and metal ores are dug only once.\n\nSustainability means living so that what we take can keep being given, and what we throw out can keep being taken in. In 1987 a United Nations group led by Gro Harlem Brundtland, a doctor who was Norway's prime minister, put it this way: meeting the needs of people today without taking away the chance of people in the future to meet their own needs.\n\nMany people now add something her report said less about. The Earth is not only for humans. A river is home to fish, a tree is home to hundreds of beings, and they have their own lives and their own needs. 'Enough' has to leave room for them too.\n\nSo sustainability has three questions. Does this grow back as fast as we take it? Can the Earth take in what we throw out as fast as we throw it? And is it shared fairly, among people and with other beings?",
+     "unit": "sci.planet-earth.earth-shared-home"
+    },
+    {
+     "type": "know",
+     "title": "Who takes the most? An honest look",
+     "text": "People do not all take the same amount. Researchers at Oxfam and the Stockholm Environment Institute added up the carbon dioxide gas that people's ways of living put into the air between 1990 and 2015. They found that the richest tenth of the world's people caused about half of it. The poorer half of all people together caused less than a tenth.\n\nA person in India causes about 2 tonnes of carbon dioxide a year on average, which is less than half the world average. A poor family in India, or anywhere, causes far less than that. Children cause the least of all, because children do not decide how electricity is made or how cities are built.\n\nSo when you measure your home in this journey, nobody is blaming you or your family. The biggest part of the problem comes from how the world makes electricity, steel and cement and moves people and goods, and those are choices made by governments and large companies.\n\nThen why measure at all? For three reasons. A scientist cannot care for what she has not measured. A home that knows its numbers wastes less water and money. And a person who can measure a home can later measure a street, a town and a country, and can tell a true claim from an empty one.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "people",
+     "who": "Donella Meadows, with Dennis Meadows, Jørgen Randers and William Behrens",
+     "when": "1972",
+     "where": "Massachusetts, USA",
+     "text": "Donella Meadows (1941–2001) was a scientist who studied systems: things with many parts that push on each other, like a pond, a city or the whole world. She was the lead writer of a book called 'The Limits to Growth'. Her team built one of the first computer models of the whole world, with people, food, factories, pollution and the things dug from the ground all joined together. The model showed what your slider showed: if taking keeps growing on an Earth that does not grow, things go well for a long time and then go badly rather quickly. The book did not say when. It said the world could choose a steady path. Many economists argued that she had not counted on new inventions and on prices, which make people switch to other things when something runs short. That argument is still going on, and both sides have been partly right.",
+     "credit": "The book is often spoken of as the work of a club of businessmen who paid for it. The lead author who did the thinking and the writing was Donella Meadows."
+    },
+    {
+     "type": "history",
+     "title": "Old rules for 'enough'",
+     "when": "many centuries, in many places",
+     "text": "The idea is far older than the word. All over India, communities set aside patches of forest that nobody may cut: the kavu of Kerala, the devarakadu of Kodagu in Karnataka, the kovil kaadu of Tamil Nadu, the sarna of Jharkhand, the law kyntang of Meghalaya. Fishing communities on many coasts rest their nets in the weeks when fish lay their eggs. Herding peoples move their animals so that grass can grow back. These were rules made by ordinary people who had watched what happens when too much is taken. Mohandas Gandhi is remembered as saying that the Earth gives enough for everyone's need but not for everyone's greed; the words were written down by his secretary Pyarelal."
+    },
+    {
+     "type": "open",
+     "q": "People agree far more about the problem than about the answer. What is the best way for the world to live within 'enough'?",
+     "views": [
+      {
+       "who": "People who trust new technology, such as the writers of 'An Ecomodernist Manifesto' (2015)",
+       "view": "Invent our way through: solar and nuclear power, better batteries, crops that give more from less land. Then everyone can live well and more land can be left to other beings."
+      },
+      {
+       "who": "Degrowth thinkers, such as Jason Hickel and Giorgos Kallis",
+       "view": "The rich countries and rich people already take too much. They should make and buy less, and share more. No invention makes endless growth possible on one Earth."
+      },
+      {
+       "who": "Elinor Ostrom (1933–2012) and others who study shared things",
+       "view": "Neither governments nor markets alone. Villages and fishing communities across the world have looked after forests, ponds and canals for centuries with their own rules. Give local people the right and they often manage well."
+      },
+      {
+       "who": "Climate-justice voices, such as Sunita Narain of the Centre for Science and Environment in Delhi",
+       "view": "Start with fairness. Those who took the most space in the air must cut first and fastest, and poor people must still be able to get electricity, homes and food."
+      },
+      {
+       "who": "Economists such as William Nordhaus",
+       "view": "Put a price on pollution, so that everything dirty costs more and everything clean costs less. Then millions of buyers and companies change what they do without being ordered to."
+      },
+      {
+       "who": "Many Adivasi and Indigenous communities",
+       "view": "Land, rivers and forests are relatives to be cared for and not goods to be used up. Where our rights over our forests are respected, the forests are often in better health."
+      },
+      {
+       "who": "Most people who work on this",
+       "view": "It will take some of each. Which mix, and who decides, is the real argument. You will meet each of these views again in this journey."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your home in the middle of a page. Draw an arrow in for each thing on your IN list and an arrow out for each thing on your OUT list. Write your first meter reading {meter1} kWh and today's date in a corner. Put a question mark on every arrow where nobody at home knew where the thing comes from or goes.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "n": 2,
+   "title": "Where our water comes from, and where it goes",
+   "question": "Where was the water in my glass yesterday, and where will my bath water be tomorrow?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Turn on a tap and water comes. It looks as if the wall makes it. But every drop was somewhere else yesterday: in a river, a lake, a tank on the roof, or in the dark under the ground. And the water that runs down your drain does not vanish either. It goes on to someone: to a sewer, a pit, a canal, a field, a river where fish live. In session 1 you put water on your IN list and your OUT list. Today you measure it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M10 14H30V30H10Z"
+       ],
+       [
+        "dark",
+        "M20 30V44H52"
+       ],
+       [
+        "paper",
+        "M52 36H76V62H52Z"
+       ],
+       [
+        "dark",
+        "M76 56H92V70"
+       ],
+       [
+        "thin",
+        "M4 70Q30 64 60 72T116 70"
+       ],
+       [
+        "thin",
+        "M34 40L48 40M45.3 38.7L48 40L45.3 41.3"
+       ],
+       [
+        "thin",
+        "M92 60L92 68M93.3 65.3L92 68L90.7 65.3"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        10,
+        "tank"
+       ],
+       [
+        64,
+        50,
+        "home"
+       ],
+       [
+        100,
+        62,
+        "drain"
+       ],
+       [
+        60,
+        78,
+        "river or ground"
+       ]
+      ],
+      "caption": "A water tank on the left with a pipe leading into a home. From the home another pipe leads down to a wavy line marked river or ground."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One day of water, counted",
+     "need": "A bucket, a mug, an empty 1-litre bottle, a watch or phone timer, a notebook stuck up near the bathroom with a pencil on a string.",
+     "steps": [
+      {
+       "t": "Find out how much your bucket holds. Fill it using the 1-litre bottle and count the bottles. Do the same for your mug (you may need to count how many mugs fill the bottle). Use this water for plants or washing afterwards."
+      },
+      {
+       "t": "Time your tap. Open one tap the way you usually do and time how many seconds it takes to fill the 1-litre bottle. Do it twice and take the middle."
+      },
+      {
+       "t": "For one whole day, everyone at home makes a tally mark on the notebook each time they use water: a bucket for a bath, a flush, a bucket for washing clothes, a sinkful for vessels, pots for cooking and drinking, water for plants and animals. A flush is usually between 6 and 10 litres: ask a grown-up to check the size written inside the cistern lid, or count it as 8."
+      },
+      {
+       "t": "In the evening, add up. Buckets × litres in a bucket, flushes × litres in a flush, and so on. Add the parts to get your home's water for one day."
+      },
+      {
+       "t": "Ask a grown-up, and if you can an older neighbour: where does our water come from? A river (which one)? A borewell (how deep, and was it always that deep)? A tanker (from where)? And where does our drain go?"
+      }
+     ],
+     "record": [
+      {
+       "k": "bucketL",
+       "label": "Litres your bucket holds",
+       "unit": "litres"
+      },
+      {
+       "k": "tapsec",
+       "label": "Seconds for your tap to fill 1 litre",
+       "unit": "s"
+      },
+      {
+       "k": "waterday",
+       "label": "Water your whole home used in one day",
+       "unit": "litres"
+      },
+      {
+       "k": "source",
+       "label": "Where your water comes from",
+       "unit": ""
+      },
+      {
+       "k": "borewell",
+       "label": "Depth of the borewell or well, if you have one",
+       "unit": "m"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A borewell brings up water from deep under the ground. What is that water sitting in, down there?",
+     "options": [
+      "A big underground lake, like a cave full of water",
+      "The tiny gaps between grains of sand and the cracks in rock",
+      "Pipes that come from the sea"
+     ],
+     "answer": 1,
+     "why": "Almost all groundwater sits in very small spaces: between sand grains, and in cracks and pores of rock, like water in a wet sponge or in a pot of wet sand. Caves full of water exist in a few limestone places, so it is a fair guess, but they are rare. This matters, because water moves through tiny gaps slowly. A layer of wet rock or sand that can give water to a well is called an aquifer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 30H116"
+       ],
+       [
+        "fill",
+        "M4 54H116V76H4Z"
+       ],
+       [
+        "dark",
+        "M80 14V60M76 14H84"
+       ],
+       [
+        "soft",
+        "M4 30H116V54H4Z"
+       ],
+       [
+        "cut",
+        "M28.2 8A1.8 1.8 0 1 0 31.8 8A1.8 1.8 0 1 0 28.2 8Z"
+       ],
+       [
+        "cut",
+        "M46.2 6A1.8 1.8 0 1 0 49.8 6A1.8 1.8 0 1 0 46.2 6Z"
+       ],
+       [
+        "red",
+        "M78.2 58A1.8 1.8 0 1 0 81.8 58A1.8 1.8 0 1 0 78.2 58Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M30 8L30 30L34 56",
+        "dur": 5,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M48 6L48 30L44 58",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 6,
+        "path": "M80 58L80 16",
+        "dur": 1.5,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        24,
+        26,
+        "ground"
+       ],
+       [
+        30,
+        68,
+        "wet rock (aquifer)"
+       ],
+       [
+        98,
+        12,
+        "pump"
+       ],
+       [
+        30,
+        44,
+        "dry soil"
+       ]
+      ],
+      "caption": "A slice through the ground. Two rain drops fall and creep slowly down through dry soil into a blue layer of wet rock. A pump pipe on the right pulls a red drop up quickly, again and again."
+     },
+     "do": "Watch the two rain drops going down and the pump's drop coming up. Count how many drops the pump lifts in the time one rain drop takes to arrive.",
+     "see": "The pump is fast and the rain is slow. Rain has to soak down through soil and rock, which can take months or years, and much of the rain runs off or dries up before it gets there. If pumps take water out faster than rain puts it in, the top of the wet layer, called the water table, sinks. Then every well has to be dug deeper. It is the pond from session 1 again, only hidden under your feet.",
+     "wish": "A slice through the ground with rain falling, some running off a hard road and some soaking through soil into an aquifer whose water level is shown. A slider for the number of pumps and a switch for a rain pit or johad: with more pumps the water level drops and the shallow well goes dry first; with the pit, more rain reaches the aquifer and the level slowly rises."
+    },
+    {
+     "type": "know",
+     "title": "The water under India",
+     "text": "India takes more water out of the ground than any other country, by most counts. Most of it goes to grow crops, and much of the rest to towns. In many places the water table has been falling for years: in parts of Punjab, Haryana, Rajasthan, Tamil Nadu, Telangana and Karnataka, borewells that found water at 30 metres a generation ago are now drilled to several hundred.\n\nWhen the level falls, the first to lose are the families who cannot pay to drill deeper, and the trees, streams and wetland beings whose roots and homes depended on water near the surface. Near the sea, when too much fresh water is pumped out, salty sea water creeps in to take its place, as has happened along parts of the Chennai coast.\n\nGroundwater does grow back, if rain is helped to soak in and if less is taken than returns. It is a pond that refills, slowly. That makes it a problem people can really solve, and in the stories below, they did.\n\nAnd the OUT side: the water you used is still water. If it runs untreated into a lake or river, the soap, food and germs in it take the oxygen that fish need. If it is cleaned, or run through a bed of plants and gravel, it can water trees or refill the ground.",
+     "unit": "sci.water.water-sources-and-uses"
+    },
+    {
+     "type": "math",
+     "title": "How much rain lands on a roof?",
+     "text": "Rain is measured by how deep it would lie on flat ground: 10 millimetres of rain means a layer 10 mm deep. A layer 1 mm deep on 1 square metre is exactly 1 litre. So the sum is simple: litres = square metres × millimetres.",
+     "worked": [
+      {
+       "t": "A roof 10 m long and 5 m wide has an area of:",
+       "eq": "10 × 5 = 50 m²"
+      },
+      {
+       "t": "One good shower gives 20 mm of rain. Water landing on the roof:",
+       "eq": "50 × 20 = 1,000 litres"
+      },
+      {
+       "t": "Some splashes away or dries. If about 8 parts in 10 are caught:",
+       "eq": "1,000 × 8 ÷ 10 = 800 litres"
+      },
+      {
+       "t": "A town gets 1,000 mm of rain in a year. On the same roof, in a year:",
+       "eq": "50 × 1,000 = 50,000 litres"
+      },
+      {
+       "t": "If a home uses 500 litres a day, that roof's rain would last:",
+       "eq": "50,000 ÷ 500 = 100 days"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Pace out your own roof or the floor of your home with a grown-up (one big step is about 1 metre). What is its area, and how many litres land on it in a 20 mm shower?",
+       "a": "Length × width gives the area in m². Multiply by 20 for the litres.",
+       "hint": "Area first, then × 20."
+      },
+      {
+       "q": "Your home used {waterday} litres in a day. How many days of your water does one 20 mm shower on your roof hold?",
+       "a": "Litres from the shower ÷ {waterday}.",
+       "hint": "Divide the rain by one day's use."
+      },
+      {
+       "q": "Your tap took {tapsec} seconds to fill 1 litre. How many litres run away if the tap is left on for 2 minutes while brushing?",
+       "a": "120 ÷ {tapsec} litres.",
+       "hint": "2 minutes is 120 seconds."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 30H90V44H30Z"
+       ],
+       [
+        "dark",
+        "M30 44V70M90 44V70M90 44H100V66"
+       ],
+       [
+        "fill",
+        "M94 60H112V74H94Z"
+       ],
+       [
+        "thin",
+        "M40 8L36 22M56 8L52 22M72 8L68 22M88 8L84 22"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        40,
+        "roof 50 m²"
+       ],
+       [
+        103,
+        56,
+        "tank"
+       ],
+       [
+        18,
+        16,
+        "rain"
+       ]
+      ],
+      "caption": "Rain falling on a flat roof marked 50 square metres. A pipe from the roof's edge leads down into a tank."
+     },
+     "unit": "sci.water.rainwater-harvesting"
+    },
+    {
+     "type": "people",
+     "who": "Mayilamma and the people of Plachimada",
+     "when": "2002 onwards",
+     "where": "Plachimada, Palakkad district, Kerala",
+     "text": "Mayilamma belonged to the Eravalar community, an Adivasi people, and worked on other people's fields. A soft-drink bottling factory had opened beside her village and was drawing large amounts of groundwater. Villagers found their wells falling and the water turning bad to drink. On 22 April 2002 Mayilamma and her neighbours, most of them Adivasi women, sat down in protest at the factory gate, and they kept the protest going for years. The village council refused to renew the factory's licence, the matter went to the courts, and a state government study in 2003 reported lower levels and poorer water in some wells. The company argued that poor rainfall was the cause. The factory stopped work and never restarted. Mayilamma died in 2007. A question she raised is still being argued in India: can the owner of a piece of land pump as much as they like of the water under it, when that water flows under everyone's land?",
+     "credit": "News reports of the time often named the politicians and well-known visitors who came to Plachimada. The protest was begun and kept alive by Adivasi women farm workers who had no money or schooling to speak of."
+    },
+    {
+     "type": "history",
+     "title": "Catching the rain: old works, a village's johads, and a law",
+     "when": "from about 2,000 years ago to today",
+     "text": "People in dry parts of India learned long ago to hold rain where it falls. On the Kaveri river in Tamil Nadu stands the Kallanai, a low stone dam that splits the river into channels to water the delta. Tradition says the Chola king Karikala had it built about two thousand years ago, and after many repairs it still works. Across Tamil Nadu, thousands of tanks called eri were built in chains, so that when one filled, the overflow ran to the next, and villages chose people to look after them. The stepwells of Gujarat and Rajasthan let people walk down to water that lay deep in the dry season; one of the grandest, Rani ki Vav at Patan, was built in the 11th century by Queen Udayamati. In Rajasthan a johad is a curved bank of earth across a slope: monsoon water collects behind the bank and over the following weeks soaks into the ground and refills the wells below. Under British rule and afterwards, many village tanks passed from village hands to government departments, and a great number silted up.\n\nIn 1985 Rajendra Singh, a young man trained in Ayurveda, came with friends to the dry villages of Alwar in Rajasthan meaning to start a clinic. As he tells it, an old farmer of Gopalpura village told him the village needed water, not medicine, and that the way to get it was to rebuild the crumbling johads. Singh and the villagers dug; the villagers gave their labour and much of the cost. After the rains, wells nearby held water again. Village after village joined, and his group, Tarun Bharat Sangh, says several thousand johads and small dams have since been built in more than a thousand villages (reports give different counts). Streams such as the Arvari, which had flowed only in the monsoon, began to flow for most of the year, and the villages along the Arvari formed their own river council to agree rules for sharing. Singh received the Ramon Magsaysay Award in 2001 and the Stockholm Water Prize in 2015. He has said himself that the knowledge belonged to the village elders and the digging was done by villagers, many of them women who until then had walked hours each day for water.\n\nIn 2003, after years of failed rains, Tamil Nadu made rainwater harvesting compulsory for every building in the state: pipes lead roof rain into a pit or well to soak in. After heavy rain in 2005, Chennai's water board reported that the city's groundwater had risen and credited both the rain and the pits; how much was due to each has not been neatly separated. Many pits were later left blocked, and in 2019 Chennai's main reservoirs ran almost dry. A law starts the work. The cleaning and checking has to go on every year."
+    },
+    {
+     "type": "open",
+     "q": "Who does the water under the ground belong to?",
+     "views": [
+      {
+       "who": "Indian law for most of the last 150 years",
+       "view": "Whoever owns the land may draw the water under it. This is why a farm or factory with a strong pump can lawfully take a great deal."
+      },
+      {
+       "who": "A judge of the Kerala High Court in the Plachimada case, 2003",
+       "view": "Groundwater is held in trust for the public. The government must protect it, and no one landowner may drain what belongs to all. (A later bench of the same court allowed the factory some water, and the argument went on to the Supreme Court.)"
+      },
+      {
+       "who": "Water scientists such as Himanshu Kulkarni in Pune",
+       "view": "An aquifer does not stop at a fence. It should be managed as one shared thing by all the people who live over it, who first need to map it and measure it together."
+      },
+      {
+       "who": "Many farmers",
+       "view": "Without the borewell there is no crop and no income. Any rule must give farmers another dependable source, or pay for water-saving ways of watering, before it limits pumping."
+      },
+      {
+       "who": "Some river scientists",
+       "view": "Every pit and small dam that holds water in one village leaves a little less to flow to the villages and the river beings downstream. Small works should be planned for a whole river valley together."
+      },
+      {
+       "who": "People who speak for rivers and wetlands",
+       "view": "The fish, the otters, the trees along the bank and the river herself also need the groundwater that feeds streams in the dry months. They cannot come to a meeting, so someone must count their share."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the journey of your water as a map: from where it starts (as far back as you could find out) to your tap, and from your drain to where it ends up. Write on it: one day's water = {waterday} litres, bucket = {bucketL} litres. Mark with a star the place on the map where your family could catch or save the most water.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "waste",
+   "n": 3,
+   "title": "There is no place called 'away'",
+   "question": "When we throw something away, where is 'away', and who is there?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "We say we throw things 'away'. But walk behind the rubbish truck in your mind. The bag goes to a shed, a dump, a furnace, a recycler's yard, a roadside, a drain. Every one of those is a real place, and somebody is there: a waste-picker sorting, a cow or dog searching, a family living beside the dump, fish in the drain's river. In session 1 you listed what goes OUT. Today you open the bin, with gloves on, and look.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 34H32V60H12Z"
+       ],
+       [
+        "dark",
+        "M10 34H34"
+       ],
+       [
+        "thin",
+        "M36 46L54 30M51.1 30.8L54 30L52.8 32.8"
+       ],
+       [
+        "thin",
+        "M36 48L54 48M51.3 46.7L54 48L51.3 49.3"
+       ],
+       [
+        "thin",
+        "M36 50L54 66M52.8 63.2L54 66L51.1 65.2"
+       ],
+       [
+        "fill",
+        "M58 22H82V36H58Z"
+       ],
+       [
+        "soft",
+        "M58 42H82V56H58Z"
+       ],
+       [
+        "red",
+        "M58 62H82V76H58Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        30,
+        "bin"
+       ],
+       [
+        70,
+        31,
+        "wet"
+       ],
+       [
+        70,
+        51,
+        "dry"
+       ],
+       [
+        70,
+        71,
+        "reject"
+       ],
+       [
+        100,
+        31,
+        "compost"
+       ],
+       [
+        100,
+        51,
+        "recycler"
+       ],
+       [
+        100,
+        71,
+        "dump"
+       ]
+      ],
+      "caption": "One mixed bin on the left with three arrows leading to three boxes: wet, which goes to compost; dry, which goes to a recycler; and reject, which goes to a dump."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One day's waste sort, and a compost pot",
+     "need": "One day of your home's waste, old newspaper to spread on the floor, washing-up gloves or a plastic bag over each hand, three bowls or bags, a kitchen scale if you have one (or just compare by lifting), a clay pot or old bucket with a few holes in the bottom and sides, dry leaves or torn newspaper or coconut fibre, a handful of garden soil or old compost.",
+     "steps": [
+      {
+       "t": "Spread the newspaper. With gloves on, and a grown-up beside you, sort one day's waste into three piles. WET: peels, leftover food, tea leaves, flowers. DRY: paper, cardboard, plastic, metal, glass. REJECT: things that are neither, such as sweepings, sanitary waste, dirty multi-layer packets. A grown-up alone handles anything sharp, and sets aside batteries, bulbs and old medicines: these are hazardous and go to a collection point, never into the bin."
+      },
+      {
+       "t": "Weigh each pile on the kitchen scale (put it in a bowl, and take away the weight of the bowl). No scale? Lift each pile and write which is heaviest, middle and lightest."
+      },
+      {
+       "t": "Now start a compost pot. A grown-up makes the holes if the pot has none. Put a layer of dry leaves or torn paper at the bottom, as deep as your hand is wide. Add today's wet pile, chopped small. Sprinkle the handful of soil over it: the soil brings the tiny beings who do the work. Cover with another layer of dry leaves."
+      },
+      {
+       "t": "Keep the pot in a shady, airy corner on a tray. Every day add the wet waste and cover it with dry leaves, about the same amount of each. Every few days stir with a stick to let air in. It should feel like a squeezed-out sponge: if wet and smelly, add dry leaves; if dry, sprinkle water."
+      },
+      {
+       "t": "In six to ten weeks the bottom of the pot will be dark and crumbly and smell like a forest floor. Write the date you started. You will need this compost in a later session and in your last one."
+      },
+      {
+       "t": "Wash your hands well with soap."
+      }
+     ],
+     "record": [
+      {
+       "k": "wetg",
+       "label": "Weight of one day's wet waste",
+       "unit": "g"
+      },
+      {
+       "k": "dryg",
+       "label": "Weight of one day's dry waste",
+       "unit": "g"
+      },
+      {
+       "k": "rejectg",
+       "label": "Weight of one day's reject waste",
+       "unit": "g"
+      },
+      {
+       "k": "compostday",
+       "label": "Date you started the compost pot",
+       "unit": ""
+      }
+     ],
+     "safety": "Gloves on, and a grown-up with you. A grown-up handles broken glass, blades, tins with sharp edges, batteries, bulbs and medicines. Wash hands with soap afterwards. Leave cooked meat, fish, oil and milk products out of a small home compost pot: they smell and bring rats."
+    },
+    {
+     "type": "predict",
+     "q": "In most Indian homes, which pile is the heaviest?",
+     "options": [
+      "Wet waste: peels and leftover food",
+      "Plastic",
+      "Paper and cardboard"
+     ],
+     "answer": 0,
+     "why": "In most Indian towns, about half of household waste by weight is wet kitchen waste. Plastic looks like the most because it is bulky and bright and does not squash down, so if you chose plastic, your eyes were telling you the truth about space, not weight. This is good news: the heaviest half of your bin can become soil at home, with no truck and no dump."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "What is thrown (0 banana peel, 1 newspaper, 2 cotton cloth, 3 steel tin, 4 plastic bottle, 5 glass jar)",
+      "min": 0,
+      "max": 5,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Banana peel. In a warm compost pot, the peel is gone in a few weeks. Bacteria, fungi and worms eat the peel and turn the peel into soil that feeds new plants."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Newspaper. Weeks to a few months in damp soil. Paper is made of plant fibre, so the same small beings can eat it. Better still, paper can be pulped and made into paper again several times first."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Cotton cloth. Some months to a few years, depending on damp and warmth. Cotton is plant fibre too. Cloth with polyester in it lasts far longer."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Steel tin. Rusts away over some decades. Nothing eats steel, but air and water slowly turn it to rust. Steel and aluminium can be melted and used again and again, which is why the kabadiwala pays for them."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Plastic bottle. Nobody knows exactly, because plastic bottles have existed for less than a hundred years. Almost no living being can digest plastic. Sun and waves break a bottle into smaller and smaller bits, called microplastics. Estimates run to hundreds of years."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Glass jar. Thousands of years or more: glass beads made in ancient India still exist. Glass does not rot, but glass is made from sand, harms little as it lies, and can be melted and remade for ever. A jar reused at home is better still."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 5 and read how long each thing stays in the world. These are rough estimates: how fast things break down depends on warmth, damp and air.",
+     "see": "The things that rot quickly are all made by living beings: plants made the peel, the paper and the cotton. Living beings learned to eat what other living beings make, over hundreds of millions of years. Plastic and glass are new to them. So 'rot' is something done by someone, and where no one can eat a thing, it stays."
+    },
+    {
+     "type": "know",
+     "title": "Rot is work, done by living beings",
+     "text": "Your compost pot is a crowded town. Bacteria and fungi, far too small to see, arrive on the soil and the peels and begin to eat. As they eat and breathe, the heap warms up: a big compost heap can become too hot to keep your hand in. Then come the larger workers: mites, springtails, millipedes, and in a heap on the ground, earthworms. Together they are called decomposers.\n\nThey take apart what plants built, and set free the nitrogen, potassium and other things that the next plants need. A forest has no dustbin and no rubbish truck, because every leaf that falls is somebody's meal. Scientists call this a cycle: nothing is thrown out of the circle.\n\nThe workers need air, like you. That is why you stir. In a dump, wet waste is buried under tonnes of rubbish with no air, and different microbes take over who give off methane, a gas that warms the Earth strongly (you will meet methane in the climate session). So the same peel can become soil in your pot or a warming gas in a dump. The peel is the same. What changes is where the peel goes. (The Microbes journey tells much more about these beings.)",
+     "unit": "sci.ecology.cycles-and-decomposers"
+    },
+    {
+     "type": "know",
+     "title": "What happens to the rest",
+     "text": "Dry waste that is clean and sorted has value. Paper goes back to paper mills, metal to furnaces, glass to glass works, and some plastics to makers of pipes, mats and fibre. Waste that is mixed and dirty is worth almost nothing, which is why sorting at home, before things touch each other, matters so much.\n\nWhat is not composted or recycled is dumped or burned. Big dumps such as Ghazipur in Delhi, Deonar in Mumbai and Kodungaiyur in Chennai have grown into hills. Rain washes dirty liquid out of them into the groundwater you met in session 2, and they sometimes catch fire. Burning waste in the open gives off smoke that harms lungs, and burning plastic gives off poisons, so never burn it.\n\nPeople who work with waste use a ladder of choices, best first: refuse what you do not need, reduce, reuse, repair, recycle, and only then throw. Recycling is good, but it is low on the ladder, because it still takes transport, heat and water. The best waste is the waste that was never made.\n\nIt was not always so. Ask the oldest person you know what their family threw away when they were small. In most Indian homes of a few generations ago the answer is: very little. Food was served on leaves or metal plates, shopping came home in cloth bags and paper cones, peels went to a cow, the hens or a pit, and old paper, tins and bottles were sold to a trader who came calling down the street, as they still are. Thin plastic bags and packets became common only in the last forty years or so. The old habit of throwing, harmless when everything rotted, stayed the same while the things thrown changed.",
+     "unit": "sci.waste.sorting-waste"
+    },
+    {
+     "type": "math",
+     "title": "From one day to one year",
+     "text": "One day's pile looks small. Multiplying shows what it becomes, and fractions show what share each pile is.",
+     "worked": [
+      {
+       "t": "Suppose one home's day is 600 g wet, 300 g dry and 100 g reject. Total:",
+       "eq": "600 + 300 + 100 = 1,000 g = 1 kg"
+      },
+      {
+       "t": "Wet as a fraction of the whole:",
+       "eq": "600 out of 1,000 = 6/10 = 3/5"
+      },
+      {
+       "t": "Wet waste in a year (365 days):",
+       "eq": "600 g × 365 = 219,000 g = 219 kg"
+      },
+      {
+       "t": "If the wet and dry piles are composted and recycled, what is left for the truck each day:",
+       "eq": "1,000 − 600 − 300 = 100 g, one tenth"
+      },
+      {
+       "t": "A street of 40 such homes, reject only, in a year:",
+       "eq": "100 g × 40 × 365 = 1,460 kg, instead of 14,600 kg"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your home's piles were {wetg} g wet, {dryg} g dry and {rejectg} g reject. What is the total, and roughly what fraction is wet?",
+       "a": "Add the three. Then compare {wetg} with the total: is it about a half, more, or less?",
+       "hint": "Add first. A half means wet is the same as the other two together."
+      },
+      {
+       "q": "How many kilograms of wet waste does your home make in a year?",
+       "a": "{wetg} × 365, then divide by 1,000 to turn grams into kilograms.",
+       "hint": "1,000 g = 1 kg."
+      },
+      {
+       "q": "If your compost pot takes all your wet waste, by what fraction does your bin shrink?",
+       "a": "The same fraction that wet waste was of the total.",
+       "hint": "It is the fraction you found in the first question."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "The waste-pickers of Pune, and their union and cooperative",
+     "when": "1993 onwards",
+     "where": "Pune, Maharashtra",
+     "text": "Long before any city had a recycling plan, India's recycling was being done by hand, by people who walked the streets and dumps before dawn collecting paper, plastic, metal and glass to sell. Most were women, most from Dalit communities, and they were called 'ragpickers', chased by guards and treated as thieves of rubbish. In 1993 the waste-pickers of Pune formed a trade union, the Kagad Kach Patra Kashtakari Panchayat. Their argument was plain: we are workers, we save the city money on every tonne we remove, and we are owed identity cards, safety and respect. Around 2007 they formed SWaCH, a cooperative wholly owned by its waste-picker members, and the city gave it the work of collecting waste from door to door. Today it has more than 3,000 members, most of them women, who serve a large part of the city and send a great share of what they collect to recycling and composting. Members such as Suman More, who began waste-picking as a child, have spoken for waste-pickers at meetings of the United Nations' labour body. Similar groups work elsewhere: Hasiru Dala in Bengaluru, begun by Nalini Shekar, and Chintan in Delhi, begun by Bharati Chaturvedi.",
+     "credit": "Cities win prizes for cleanliness and companies advertise their recycling. A very large part of the plastic and paper recycled in India is first picked, sorted and carried by waste-pickers, who are seldom named, are paid little, and breathe and touch what the rest of us throw. When your family hands over sorted, clean dry waste, you make their work safer."
+    },
+    {
+     "type": "open",
+     "q": "Who should have the job, and the cost, of dealing with packaging once the food inside is eaten?",
+     "views": [
+      {
+       "who": "India's Plastic Waste Management Rules (2016, with later changes)",
+       "view": "The companies that make and sell things in plastic must arrange and pay to collect that plastic back. This is called extended producer responsibility."
+      },
+      {
+       "who": "Waste-pickers' groups, such as the Alliance of Indian Wastepickers",
+       "view": "Any new system must include us and pay us fairly. Schemes that hand the waste to big contractors and machines take away the living of the people who built India's recycling."
+      },
+      {
+       "who": "Many city governments and some engineers",
+       "view": "Burn mixed waste in closed plants to make electricity. It shrinks the dumps quickly and needs little sorting by households."
+      },
+      {
+       "who": "Researchers at the Centre for Science and Environment and many citizens' groups",
+       "view": "Indian waste is too wet to burn well, and such plants have polluted the air around them. Sort at home, compost the wet half near where it is made, and recycle the dry. The town of Alappuzha in Kerala did this ward by ward."
+      },
+      {
+       "who": "Many shopkeepers and makers of goods",
+       "view": "Packaging keeps food clean and safe and stops it spoiling, and wasted food is a loss too. Rules should not make food costlier for poor families."
+      },
+      {
+       "who": "People who speak for other beings",
+       "view": "Cows, dogs, birds and sea turtles eat plastic by mistake and many die of it. They pay a cost they had no part in making."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three piles to scale: if wet was heaviest, draw that pile biggest. Write the weights: wet {wetg} g, dry {dryg} g, reject {rejectg} g. Then draw the compost pot in layers and write the start date. Leave space beside the pot to write what you see and smell each week.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "n": 4,
+   "title": "Counting electricity, and cooking with the Sun",
+   "question": "What is a 'unit' on our electricity bill, and where was it made?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 1 you wrote down a number from your electricity meter. Since then the number has gone up, because the meter counts every bit of electricity that enters your home. Somewhere, perhaps hundreds of kilometres away, something was burned, or water fell, or wind blew, or sunlight landed on a panel, to make it. Today you do two things. You catch some of the Sun's energy yourself, in a box. And you learn to read your home's electricity the way an engineer does.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 40H50V66H14Z"
+       ],
+       [
+        "fill",
+        "M18 46H46V60H18Z"
+       ],
+       [
+        "dark",
+        "M14 40L8 22"
+       ],
+       [
+        "cut",
+        "M84 16A8 8 0 1 0 100 16A8 8 0 1 0 84 16Z"
+       ],
+       [
+        "thin",
+        "M84 22L34 44M37.0 44.1L34 44L35.9 41.7"
+       ],
+       [
+        "thin",
+        "M86 26L12 30M14.8 31.2L12 30L14.6 28.6"
+       ],
+       [
+        "thin",
+        "M10 30L28 46M26.8 43.2L28 46L25.1 45.2"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        32,
+        "Sun"
+       ],
+       [
+        32,
+        74,
+        "box cooker"
+       ],
+       [
+        6,
+        16,
+        "foil"
+       ]
+      ],
+      "caption": "The Sun at top right. Its rays go into a box with a clear lid, and one ray bounces off a foil flap standing at the back of the box and goes down into the box."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a solar cooker, and read the meter again",
+     "need": "A cardboard box with a lid or flap (a shoe box or pizza box), kitchen foil, black paper or a black cloth, a clear plastic sheet or a clear glass plate, tape, old newspaper, two small dark steel bowls or lids, two equal pieces of chocolate or two equal blobs of butter or ghee, a watch, a sunny spot around midday. A grown-up for cutting.",
+     "steps": [
+      {
+       "t": "Line the bottom of the box with the black paper or cloth. Pack crumpled newspaper around the inside walls to hold the warmth in."
+      },
+      {
+       "t": "A grown-up cuts a window in the lid, leaving a border as wide as two fingers. Tape the clear plastic or lay the glass over the window so the box closes with a see-through top."
+      },
+      {
+       "t": "Cover a flat piece of card with foil, shiny side out. Stand it at the back of the box, leaning so that it throws extra sunlight down through the window. You will see a bright patch move as you tilt: aim the patch into the box."
+      },
+      {
+       "t": "Between about 11 in the morning and 2 in the afternoon, put one bowl with chocolate inside the box and close it. Put the other bowl with its chocolate beside the box in the same sunshine, in the open. This second bowl is your fair comparison."
+      },
+      {
+       "t": "Check every five minutes without opening the box: look through the window. Write how many minutes each piece takes to go soft and glossy all the way through. Stop at 60 minutes if one has not melted."
+      },
+      {
+       "t": "While you wait, go with a grown-up and read the electricity meter again, without touching it. Write the kWh number and count the days since your first reading."
+      }
+     ],
+     "record": [
+      {
+       "k": "meltbox",
+       "label": "Minutes for the chocolate in the box to melt",
+       "unit": "min"
+      },
+      {
+       "k": "meltopen",
+       "label": "Minutes for the chocolate in the open to melt",
+       "unit": "min"
+      },
+      {
+       "k": "meter2",
+       "label": "Second electricity meter reading",
+       "unit": "kWh"
+      },
+      {
+       "k": "days",
+       "label": "Days between the two meter readings",
+       "unit": "days"
+      }
+     ],
+     "safety": "A grown-up does the cutting. The inside of the box and the bowl can get hot enough to hurt: a grown-up lifts the bowl out with a cloth. Never look at the Sun, and do not stare at the bright patch from the foil. Look at the meter, never touch it."
+    },
+    {
+     "type": "predict",
+     "q": "Which uses more electricity: one LED bulb left on for 10 hours, or a water-heating rod (or geyser) used for 10 minutes?",
+     "options": [
+      "The LED bulb for 10 hours",
+      "The heater for 10 minutes",
+      "Both about the same"
+     ],
+     "answer": 1,
+     "why": "A common LED bulb draws about 9 watts. A heating rod or geyser draws about 2,000 watts, more than two hundred times as much. Ten hours of the bulb is about 90 watt-hours. Ten minutes of the heater is about 330. If you chose the bulb because 10 hours is so long, you were counting only time. Electricity used is how hard something pulls multiplied by how long it pulls. Making heat pulls hardest of all."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How hard an appliance pulls, in watts",
+      "min": 0,
+      "max": 2000,
+      "start": 9,
+      "unit": "W",
+      "show": [
+       {
+        "at": [
+         0,
+         15
+        ],
+        "say": "An LED bulb, about 7 to 12 watts. A phone charging, about 5 to 20. One unit on your bill keeps a 10-watt bulb lit for 100 hours."
+       },
+       {
+        "at": [
+         16,
+         100
+        ],
+        "say": "A ceiling fan, about 30 watts for the newest kind and 50 to 75 for older ones. An old tube light, about 40. A television, about 50 to 100. One unit lasts these between 10 and 30 hours."
+       },
+       {
+        "at": [
+         101,
+         500
+        ],
+        "say": "A fridge while its motor is running, a desktop computer, an air cooler. A fridge motor switches on and off all day, so a fridge uses roughly one unit a day, more if old or often opened."
+       },
+       {
+        "at": [
+         501,
+         1200
+        ],
+        "say": "A mixer-grinder (but only for a few minutes), an electric iron at about 1,000 watts, an induction stove. One unit is gone in about an hour."
+       },
+       {
+        "at": [
+         1201,
+         2000
+        ],
+        "say": "A room air conditioner while cooling, a geyser, a water-heating rod, an electric kettle. One unit lasts only 30 to 45 minutes. In a home that has these, they are usually most of the bill."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 2,000 and find where each thing in your home sits. Then go and read the labels on three real appliances: the watts are printed on a sticker or plate, marked W.",
+     "see": "The things that make light or move air pull gently. The things that make heat or cold pull hard. These are typical figures and yours may differ, so trust the label. Notice also who has what: a great many Indian homes have only the first two rows, and their whole month's electricity can be less than what one air conditioner uses in a few days."
+    },
+    {
+     "type": "know",
+     "title": "Why the box got hot",
+     "text": "Sunlight is energy travelling. When sunlight lands on something black, the black surface takes in nearly all of it and warms up. Something white or shiny sends most of it back, which is why your foil could throw light into the box. The clear lid lets sunlight in but stops the warm air from blowing away, and the newspaper slows the warmth leaking through the walls. So energy came in faster than it could leave, and the inside kept getting warmer. That is all a solar cooker is: a trap for sunlight. On a clear day a well-made box cooker gets hot enough to cook rice and dal, slowly, in two to three hours, with no fuel and no smoke.\n\nIts limits are honest ones. It works only when the Sun is high and the sky clear, it is slow, and the cook has to stand outside. In many families the cooking is still left to women, and a cooker that adds hours to that work will not be used. A design is only good if it suits the person who does the job.\n\nA solar panel on a roof does something different. It turns sunlight straight into electricity, with nothing getting very hot. Both begin with the same gift: on a clear midday, roughly 1,000 watts of sunlight land on every square metre of ground facing the Sun. That is one whole heating rod's worth, on a patch the size of a small table.",
+     "unit": "sci.energy.using-the-sun"
+    },
+    {
+     "type": "know",
+     "title": "Where India's electricity is made, and what each way costs",
+     "text": "In the year 2024–25, about three quarters of India's electricity came from burning fuel, nearly all of it coal. About 8 parts in 100 came from big dams, about 14 from solar, wind and other renewable sources together, and about 3 from nuclear plants. The renewable share is growing fast. Each way has real gains and real costs. No honest person can say one of them is free.\n\nCoal runs day and night whatever the weather, and lakhs of families in Jharkhand, Odisha, Chhattisgarh and West Bengal live by coal mining. But burning coal gives off more of the gas that heats the Earth than any other way, its smoke and ash harm the lungs of people living nearby, and mines have taken forests and the lands of Adivasi villages.\n\nBig dams give power with no smoke and can be switched on in minutes. But a dam drowns a valley with its forest and villages, moves people from their homes, stops fish from travelling, and in the young, steep Himalaya carries a risk of disaster.\n\nNuclear plants make huge amounts of steady power from very little fuel and give off almost none of the heating gas. But the used fuel stays dangerous for thousands of years and must be guarded, a serious accident is rare but terrible (Chernobyl in 1986, Fukushima in 2011), and the plants are costly and slow to build.\n\nWind and solar burn nothing and are now among the cheapest ways to make new electricity. But the Sun sets and the wind drops, so they need batteries, dams or other plants to fill the gaps. Large solar parks cover land where herders grazed their animals, power lines kill birds such as the great Indian bustard, who is close to disappearing, and panels and batteries need mined metals and must be recycled at the end.",
+     "unit": "sci.energy.renewable-and-not"
+    },
+    {
+     "type": "math",
+     "title": "Watts, units, and a real bill",
+     "text": "A watt (W) measures how hard something is pulling electricity at this moment. A thousand watts is a kilowatt (kW). If something pulls 1 kilowatt for 1 hour, it has used 1 kilowatt-hour (kWh). One kWh is exactly one 'unit' on your bill. So: units = kilowatts × hours.",
+     "worked": [
+      {
+       "t": "An iron of 1,000 W used for 1 hour:",
+       "eq": "1 kW × 1 h = 1 unit"
+      },
+      {
+       "t": "An LED bulb of 10 W: how many hours for 1 unit?",
+       "eq": "1,000 ÷ 10 = 100 hours"
+      },
+      {
+       "t": "A meter read 1,390 on day 1 and 1,432 seven days later. Units used:",
+       "eq": "1,432 − 1,390 = 42 units"
+      },
+      {
+       "t": "Units per day:",
+       "eq": "42 ÷ 7 = 6 units a day"
+      },
+      {
+       "t": "In a 30-day month:",
+       "eq": "6 × 30 = 180 units"
+      },
+      {
+       "t": "If each unit costs ₹6 (a round number for practice; your state's price is on your bill and changes with how much you use):",
+       "eq": "180 × 6 = ₹1,080"
+      },
+      {
+       "t": "An old 60 W bulb for 5 hours a day, all year:",
+       "eq": "60 × 5 × 365 = 109,500 Wh, about 110 units"
+      },
+      {
+       "t": "A 9 W LED doing the same job:",
+       "eq": "9 × 5 × 365 = 16,425 Wh, about 16 units"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your readings were {meter1} and {meter2}, {days} days apart. How many units did your home use, and how many per day?",
+       "a": "{meter2} − {meter1} gives the units. Divide by {days} for units per day.",
+       "hint": "Subtract, then divide."
+      },
+      {
+       "q": "Find last month's bill. Does your units-per-day × 30 come close to the units printed on it? Why might it differ?",
+       "a": "It should be near but not equal: the season, guests, fans or heaters change it. A week is a sample of the year, and a sample is never exact.",
+       "hint": "Think about what was different this week."
+      },
+      {
+       "q": "A fan of 75 W runs 10 hours a night. How many units in a 30-day month? And a new 30 W fan?",
+       "a": "75 × 10 × 30 = 22,500 Wh = 22.5 units. The 30 W fan: 9 units.",
+       "hint": "Watts × hours × days, then ÷ 1,000."
+      }
+     ],
+     "unit": "sci.energy.work-and-power"
+    },
+    {
+     "type": "people",
+     "who": "Anna Mani",
+     "when": "1918–2001",
+     "where": "Born at Peermade in Travancore (now Kerala); worked in Bengaluru and Pune",
+     "text": "Before anyone can use the Sun or the wind, somebody has to measure them: how much sunlight falls on each part of India in each month, and how hard the wind blows. In India that somebody was Anna Mani. As a young physicist she worked in C. V. Raman's laboratory in Bengaluru on how diamonds and rubies glow. She then joined the India Meteorological Department in Pune, where she led the making in India of nearly a hundred kinds of weather instruments that had until then been bought from abroad. In 1957–58 she set up a chain of stations across the country to measure sunlight, and later wind. Her books of numbers, a handbook of solar radiation data for India (1980) and 'Solar Radiation over India' (1981), and her later wind surveys, became the starting point for engineers planning solar plants and wind farms. She rose to be Deputy Director General of the department. The idea of trapping sunlight in a box is older: the Swiss scientist Horace-Bénédict de Saussure built glass-lidded hot boxes in 1767, and in the 1950s the Hungarian-born scientist Mária Telkes designed solar ovens for families with little fuel.",
+     "credit": "Anna Mani did the research for a doctorate in Raman's laboratory and published papers from it, but the university would not give her the degree because she had not first taken a master's. She was never given the title. India's solar and wind maps rest on her measurements all the same."
+    },
+    {
+     "type": "open",
+     "q": "Crores of Indian families still use very little electricity and deserve more. How should India make it?",
+     "views": [
+      {
+       "who": "The Government of India",
+       "view": "Build solar, wind, hydro and nuclear power very fast (it has promised 500 gigawatts of non-fossil capacity by 2030 and net-zero emissions by 2070) while still using coal for some decades so that the lights stay on."
+      },
+      {
+       "who": "Coal workers' unions and researchers of a 'just transition', such as Chandra Bhushan of iFOREST",
+       "view": "Whole districts live by coal. Closing mines without new work, schools and land for those families would be a second injustice. Plan their future first."
+      },
+      {
+       "who": "India's Department of Atomic Energy and other supporters of nuclear power",
+       "view": "Only nuclear plants can give huge, steady power without the heating gas. Their safety record per unit of electricity is good."
+      },
+      {
+       "who": "The People's Movement Against Nuclear Energy at Kudankulam, Tamil Nadu, led by fishing families",
+       "view": "The risks and the waste are placed beside our homes and our sea without our consent. Put the money into Sun and wind."
+      },
+      {
+       "who": "Builders of small, local power, such as SELCO in Bengaluru and the women solar engineers trained at Barefoot College in Tilonia, Rajasthan",
+       "view": "Put panels on roofs and in villages, owned by the people who use them. It reaches poor homes sooner and needs no drowned valleys."
+      },
+      {
+       "who": "Degrowth thinkers and many climate-justice groups",
+       "view": "The first question is who uses how much. If the richest homes and countries used less, far fewer plants of any kind would be needed."
+      },
+      {
+       "who": "People who speak for rivers, forests and grassland beings",
+       "view": "Count us in every plan. A 'clean' project that ends a river's fish or a grassland's birds is not clean for them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your solar cooker and label the black lining, the clear lid, the foil and the newspaper, with one line on what each does. Write: melted in the box in {meltbox} minutes, in the open in {meltopen} minutes. Then make your home's electricity table: three appliances, their watts from the label, the hours each runs in a day, and the units each uses.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "n": 5,
+   "title": "What is on the plate, and where did they grow?",
+   "question": "Where did my lunch grow, who grew the plants, and what did growing them take?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at one plate of food. The rice, ragi or wheat was a field of grass-like plants a few months ago. The dal was a pod on a small bush. The oil was a seed. The salt was sea water or a salt lake. Each needed soil, water, sunlight and many months, and the work of farmers, pickers, drivers and cooks. Some of what is on your plate grew within a day's walk. Some crossed India or an ocean. Today you trace a plate. (The Farming and Cooking journeys go much further into growing and making food.)",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M34 44A26 26 0 1 0 86 44A26 26 0 1 0 34 44Z"
+       ],
+       [
+        "soft",
+        "M43 40A9 9 0 1 0 61 40A9 9 0 1 0 43 40Z"
+       ],
+       [
+        "fill",
+        "M66 38A6 6 0 1 0 78 38A6 6 0 1 0 66 38Z"
+       ],
+       [
+        "cut",
+        "M60 56A6 6 0 1 0 72 56A6 6 0 1 0 60 56Z"
+       ],
+       [
+        "thin",
+        "M14 20L38 34M36.3 31.5L38 34L35.0 33.8"
+       ],
+       [
+        "thin",
+        "M106 20L82 34M85.0 33.8L82 34L83.7 31.5"
+       ],
+       [
+        "thin",
+        "M60 78L62 64M60.3 66.5L62 64L62.9 66.9"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        14,
+        "field"
+       ],
+       [
+        106,
+        14,
+        "pond or sea"
+       ],
+       [
+        30,
+        74,
+        "garden"
+       ]
+      ],
+      "caption": "A round plate with three heaps of food on it. Arrows point to the plate from a field, from a pond or the sea, and from a garden."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Trace one plate, and weigh what is left",
+     "need": "One ordinary meal, the packets and sacks in your kitchen, a notebook, a kitchen scale or a small bowl, a grown-up who knows the market. If you can: a spoonful each of two or three millets (ragi, jowar, bajra, foxtail millet) and of rice, to look at and later to cook with a grown-up.",
+     "steps": [
+      {
+       "t": "Write down every food in today's main meal, down to the oil, salt and spices. Most meals have between 10 and 20."
+      },
+      {
+       "t": "For each one, find out where the plant or animal grew. Read the packet or sack: it often names a state or town. Ask the vegetable seller where today's vegetables came from and which are in season now. Write 'not known' where nobody knows."
+      },
+      {
+       "t": "Sort your list into three: grown in my district or state; grown elsewhere in India; grown in another country. Count each group."
+      },
+      {
+       "t": "After the meal, collect everything edible that was cooked but not eaten, from all the plates and the pots. Weigh it, or count it in spoonfuls."
+      },
+      {
+       "t": "Put a few grains of each millet and of rice side by side on a dark cloth. Compare size, shape and colour, and draw them. Ask an elder which of these their own grandparents ate most."
+      }
+     ],
+     "record": [
+      {
+       "k": "foods",
+       "label": "Different foods in the meal",
+       "unit": "foods"
+      },
+      {
+       "k": "local",
+       "label": "Foods grown in your own district or state",
+       "unit": "foods"
+      },
+      {
+       "k": "far",
+       "label": "Foods from another country",
+       "unit": "foods"
+      },
+      {
+       "k": "leftg",
+       "label": "Cooked food left uneaten after one meal",
+       "unit": "g"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "For most foods, which changes the food's share of Earth-heating gas more?",
+     "options": [
+      "How far the food travelled",
+      "What the food is and how the plants or animals were raised",
+      "The colour of the packet"
+     ],
+     "answer": 1,
+     "why": "In 2018 Joseph Poore and Thomas Nemecek gathered measurements from about 38,000 farms across the world. For most foods, travel was a small slice of the total. The big slices came from the farm: land cleared, fertiliser, the methane that flooded rice fields and cattle give off. Travel does matter a great deal for the few foods sent by aeroplane. If you chose distance, you chose what most people believe, and local food has other real gifts: it is fresher, it keeps nearby farmers in work, and you can know who grew it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "●",
+      "total": 20,
+      "pick": "Tap one dot for each food in your meal that grew in your own district or state."
+     },
+     "do": "Tap a dot for each of your local foods. Compare the count with {foods}, the number of foods in the whole meal.",
+     "see": "Your count shows how much of your plate you could visit. There is no right number. A plate in Kerala with rice from Andhra Pradesh and dal from Madhya Pradesh is an ordinary Indian plate, and trade between regions is how people get through a bad harvest. What is worth knowing is the story of each food, because then you can ask good questions about it."
+    },
+    {
+     "type": "know",
+     "title": "Millets, rice and wheat: the grains that feed India",
+     "text": "Millets are a family of small-seeded grasses. The big three in India are jowar (sorghum; cholam in Tamil, jonna in Telugu), bajra (pearl millet; kambu, sajja) and ragi (finger millet; kezhvaragu in Tamil, ragulu in Telugu, nachni in Marathi, mandua in Uttarakhand). The smaller ones include foxtail millet (thinai, korra), little millet (samai), kodo millet (varagu) and barnyard millet (kuthiraivali). People in India have grown some of them for more than four thousand years.\n\nMillets can grow on rain alone in dry places, in thin soil, in heat that would wither wheat. Paddy rice, grown standing in water, needs several times as much water for each kilogram of grain. Millets also hold more iron, calcium and fibre than polished white rice: ragi is one of the richest plant sources of calcium.\n\nThen why did so many people stop eating them? From the 1960s, new kinds of rice and wheat that gave very large harvests were planted across India, and the government bought those two grains from farmers at a promised price and sold them cheaply through ration shops. That kept crores of people from hunger, and it still does. Millets were left out of the system. They also give less grain from each field, and several have a hard husk that took hours of pounding, work done by women. So millets came to be called the food of the poor.\n\nThat is changing. Small machines now remove the husk, some states buy millets for ration shops and school meals, and the United Nations, at India's suggestion, named 2023 the International Year of Millets. Here is what is true so far: India needs rice and wheat, and India's dry lands and falling groundwater need millets. The argument is about the mix.",
+     "unit": "sci.planet-earth.soil-and-crops"
+    },
+    {
+     "type": "know",
+     "title": "Seasonal, wasted, and who else is on the farm",
+     "text": "Plants who fruit in their own season need less help: no heated shed, no long cold storage. Each place has its own calendar, and your vegetable seller knows it better than any book. Ask what has just arrived and what is just ending.\n\nBy one United Nations estimate, about a third of all the food grown in the world, by weight, is never eaten. In richer homes and cities most of that is thrown out from kitchens and plates. In poorer places most is lost earlier, to rats, damp and heat, because farmers lack good stores and roads. All the water, land and work that grew it are lost with it. Cooking the amount that will be eaten is one of the plainest things a family can do, and your leftover weighing shows where you stand.\n\nA farm is also home to others. Earthworms, fungi and bacteria make the soil. Bees, flies and moths carry pollen so that fruit can form. Spiders, frogs and birds eat the insects who eat the crop. And the cows, buffaloes, goats, hens and fish who are raised for milk, eggs and meat are living beings with feelings and wants of their own. People hold different views, from deep conviction, about whether and how to eat animals and what we owe them. Studies do find that, kilogram for kilogram, most foods from animals take more land and give off more heating gas than most foods from plants. A great many Indian meals are already among the lightest on Earth.",
+     "unit": "sci.food.where-food-comes-from"
+    },
+    {
+     "type": "people",
+     "who": "The women of the Deccan Development Society sanghams, and Rahibai Popere",
+     "when": "1980s onwards",
+     "where": "Zaheerabad, Telangana; and Kombhalne, Ahmednagar district, Maharashtra",
+     "text": "Around Zaheerabad in Telangana, the land is red, stony and dry. From the 1980s, women there, most of them Dalit farmers with tiny plots or none, formed village groups called sanghams with the help of the Deccan Development Society. They brought worn-out land back to life and planted it the old way: many millets, pulses and oilseeds mixed in one field, so that whatever the rain does, something gives a harvest. They kept the seeds of dozens of kinds in clay pots and baskets and lent them to each other, to be repaid in seed after harvest. About five thousand women in some seventy villages have taken part. They showed with their own fields that people called poor and unschooled could feed their villages from land that officials had written off.\n\nIn the hills of Maharashtra, Rahibai Popere, a farmer of the Mahadeo Koli Adivasi community, did something like it on her own. She noticed that the old kinds of rice, beans and vegetables were disappearing, collected their seeds from elders, grew them, and gave them out to thousands of farmers. She is called Beejmata, the seed mother, and received the Padma Shri.",
+     "credit": "For most of history, choosing which seeds to keep for next year was women's work, in India and across the world. Every grain and vegetable we eat was shaped by thousands of years of that choosing. Seed companies and research stations began with what those farmers had already made."
+    },
+    {
+     "type": "history",
+     "title": "The Green Revolution",
+     "when": "from the 1960s",
+     "text": "In the early 1960s India did not grow enough grain for its people and depended on shiploads of wheat from the United States. Then plant breeders, among them Norman Borlaug in Mexico and M. S. Swaminathan (1925–2023, born in Kumbakonam, Tamil Nadu) in India, brought in short, sturdy kinds of wheat and rice that could take much more fertiliser and water and turn them into grain. Farmers in Punjab, Haryana and western Uttar Pradesh, and then the rice deltas of the south, took them up. Within a few years India's wheat harvest had grown enormously, and the country has not had to beg for grain since. This is called the Green Revolution.\n\nIt had costs that showed later. The new kinds needed pumped water, and the water table in Punjab has been sinking ever since. Heavy use of fertiliser and pest poisons harmed soil, water and farm workers' health. Thousands of local kinds of rice and millet were dropped for a few new ones. And farmers who could afford pumps and fertiliser gained far more than those who could not. Swaminathan himself said so, and spent his later years calling for an 'evergreen revolution': high harvests without harm to the land."
+    },
+    {
+     "type": "open",
+     "q": "How should India grow food for 140 crore people and still keep soil, water and other beings well?",
+     "views": [
+      {
+       "who": "M. S. Swaminathan and many farm scientists",
+       "view": "Keep the high-yielding ways that ended famine, and repair their damage with science: less water for each crop, better soil care, more kinds of crops, fair prices for farmers."
+      },
+      {
+       "who": "Vandana Shiva and the group Navdanya, which she started in 1991",
+       "view": "The Green Revolution and the big seed companies took seeds and independence away from farmers and wore out the land. Farmers should save their own seeds and farm without factory chemicals, with many crops together."
+      },
+      {
+       "who": "Scientists who disagree with Vandana Shiva, including 39 who signed an open letter in 2020",
+       "view": "Several of her claims are not supported by evidence, among them that India had little hunger before the Green Revolution and that genetically changed crops are unsafe. Harvests that tripled on nearly the same land spared forests from the plough."
+      },
+      {
+       "who": "Andhra Pradesh's community natural farming programme, run largely through women's self-help groups",
+       "view": "Lakhs of farmers are trying farming with no bought chemicals, using mulch, mixed crops and preparations made from cow dung and urine. Early studies report lower costs; whether harvests hold up over many years on a large scale is still being measured."
+      },
+      {
+       "who": "People who point to Sri Lanka in 2021",
+       "view": "When a whole country banned chemical fertiliser almost overnight, harvests fell sharply. Whatever the right direction is, sudden change without preparation hurts farmers and eaters."
+      },
+      {
+       "who": "Farmers' unions across India",
+       "view": "Whatever we grow, we must be paid enough to live on. Ask farmers to grow millets or to use less water, and then buy what they grow at a fair price."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your plate and, around it, a line from each food to where the plant or animal grew: a small map with your home in the middle. Write the numbers: {foods} foods, {local} from your own state, {far} from another country, and {leftg} g left uneaten. Draw the grains of two millets and of rice at many times their real size.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "forests",
+   "n": 6,
+   "title": "The people who stood with the trees",
+   "question": "Who looks after a forest, and who is a forest for?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand under the biggest tree you can find and look up for a full minute. You are not looking at one living being. Ants are walking up the bark. A spider has a web in a fork. Birds, squirrels or bats rest above. Moss, lichen and fungi live on the trunk, and under your feet the roots are joined to threads of fungus that trade food with the tree. A big old tree is a town. A forest is thousands of such towns joined together, with elephants, deer, frogs, people, streams and soil. This session is about people who protected forests, sometimes with their lives, and about a hard question: whose forest is this?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M58 76V44M62 76V44"
+       ],
+       [
+        "fill",
+        "M42 30A18 18 0 1 0 78 30A18 18 0 1 0 42 30Z"
+       ],
+       [
+        "soft",
+        "M35 38A9 9 0 1 0 53 38A9 9 0 1 0 35 38Z"
+       ],
+       [
+        "soft",
+        "M67 38A9 9 0 1 0 85 38A9 9 0 1 0 67 38Z"
+       ],
+       [
+        "cut",
+        "M52 24A2 2 0 1 0 56 24A2 2 0 1 0 52 24Z"
+       ],
+       [
+        "red",
+        "M68 30A2 2 0 1 0 72 30A2 2 0 1 0 68 30Z"
+       ],
+       [
+        "thin",
+        "M40 76Q50 70 58 76M62 76Q72 70 82 76"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        24,
+        "birds"
+       ],
+       [
+        96,
+        30,
+        "insects"
+       ],
+       [
+        96,
+        72,
+        "roots and fungi"
+       ]
+      ],
+      "caption": "One large tree with a round crown. Small dots in the crown stand for birds and insects, and thin lines under the ground stand for roots and fungus threads."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A tree census of your street",
+     "need": "A piece of string about 4 metres long, a ruler or measuring tape, a notebook, a grown-up to walk with you.",
+     "steps": [
+      {
+       "t": "With a grown-up, walk your street, lane or a corner of a park. Count every tree. Give each a number and, if you can find out, write the name people call the tree in your language."
+      },
+      {
+       "t": "For each tree, wrap the string around the trunk at the height of your chest. Pinch the string where it meets, lay the string along the tape and write the girth in centimetres. A wider trunk almost always means an older tree."
+      },
+      {
+       "t": "Choose the biggest tree. Sit quietly near the tree for ten minutes and list everyone you see or hear using the tree: kinds of birds, squirrels, ants, butterflies, spiders, lizards, moss, people resting in the shade. Count kinds, not single beings."
+      },
+      {
+       "t": "Stand in the Sun for a minute and then under the tree for a minute. Write what you feel on your skin."
+      },
+      {
+       "t": "Ask an older neighbour: which trees stood here when you were small? Who planted these? Which ones are gone, and why?"
+      }
+     ],
+     "record": [
+      {
+       "k": "trees",
+       "label": "Trees on your street",
+       "unit": "trees"
+      },
+      {
+       "k": "girth",
+       "label": "Girth of the biggest tree",
+       "unit": "cm"
+      },
+      {
+       "k": "guests",
+       "label": "Kinds of living beings using the biggest tree",
+       "unit": "kinds"
+      },
+      {
+       "k": "oldtree",
+       "label": "What the neighbour remembered",
+       "unit": ""
+      }
+     ],
+     "safety": "Walk with a grown-up and stay off the road. Do not put your hand into holes in trunks: someone may live there. Leave nests alone."
+    },
+    {
+     "type": "predict",
+     "q": "Two pieces of land are the same size. One is a natural forest of many kinds of trees, old and young. The other is a neat plantation of one kind of tree, all planted in the same year. Which is home to more kinds of living beings?",
+     "options": [
+      "The plantation: the trees are healthier",
+      "The natural forest",
+      "Exactly the same: a tree is a tree"
+     ],
+     "answer": 1,
+     "why": "The mixed, old forest, by a long way. Different trees flower and fruit in different months, dead wood feeds fungi and beetles, hollows house owls and hornbills, and the tangle below shelters frogs and deer. A plantation of one kind offers one kind of food for a few weeks, and little else. If you chose 'the same', you were counting trees, which is how forests were counted for a long time. This is why 'we planted a million trees' and 'we saved a forest' are not the same claim."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "Forest",
+        "cdgoal"
+       ],
+       [
+        "Fields and village",
+        "cdf"
+       ]
+      ],
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "Paint a forest of about 20 squares in one corner and another of about 20 in the opposite corner. Paint fields and a village across the middle. Now you have 10 forest squares left to add. Try them two ways: as a third small patch on its own, or as a thin path of forest joining the two big ones.",
+     "see": "An elephant family, a tiger looking for a mate or a hornbill carrying seeds needs to move between forests. A thin strip of trees that joins two forests is called a corridor, and a corridor can matter more than size alone suggests: joined forests act like one big one. But look at who lives where you painted the corridor. Real corridors cross real farms and villages, and the people there have to agree, be paid fairly for crops that elephants eat, and be kept safe. Drawing the line is the easy part."
+    },
+    {
+     "type": "know",
+     "title": "What a forest is, and whose",
+     "text": "A forest is a community: trees of many kinds and ages, and all who live among them. Forests hold soil on slopes, let rain soak into the ground instead of rushing off, cool the air (you felt it under your tree), and take carbon dioxide out of the air to build wood. But a forest is first of all home, and the beings who live there have their own lives to lead whether or not they are useful to us.\n\nNot every wild place is a forest, and trees do not belong everywhere. India's grasslands, deserts and wetlands were long marked on maps as 'wasteland', and well-meant tree planting has harmed them. A grassland is the right and only home of blackbuck, wolves, and the great Indian bustard.\n\nPeople have lived in India's forests for thousands of years. Adivasi and other forest communities gathered food, honey, bamboo, medicine and fodder, farmed small clearings, and kept rules about what could be taken. In the 1800s the British rulers declared most forests to be government property, to supply timber for railways and ships. With one law, people who had always lived there became trespassers in their own homes, and independent India kept those laws for decades.\n\nIn 2006 Parliament passed the Forest Rights Act, which says its purpose is to undo a 'historical injustice'. It recognises the right of forest-dwelling families to the land they live on and farm, and the right of a whole village, through its assembly (the gram sabha), to manage and protect its own forest. In 2009 Mendha Lekha, a Gond village in Gadchiroli, Maharashtra, was among the first to receive such community rights; its people now manage their bamboo themselves. In 2013 the Supreme Court left it to the village assemblies of the Dongria Kondh people in the Niyamgiri hills of Odisha to decide whether their sacred mountain could be mined for aluminium ore, and every assembly said no.",
+     "unit": "sci.ecology.biodiversity"
+    },
+    {
+     "type": "people",
+     "who": "Gaura Devi and the women of Reni",
+     "when": "March 1974",
+     "where": "Reni village, Chamoli district, now in Uttarakhand",
+     "text": "In the high valleys of the Himalaya, village women walked every day into the forest for firewood, fodder and water. They knew that where the slopes were cut bare, springs dried up and landslides and floods followed. In 1974 the government sold about 2,500 trees near Reni to a contractor. On the day the loggers came, the men of the village had been called away to a town on other business. A girl saw the loggers and ran to tell Gaura Devi, who led the village women's group. Gaura Devi and about 27 women and girls went up to the forest and stood between the men and the trees. By all accounts the loggers threatened and insulted them, and one had a gun. The women said that the forest was their mother's home, and stayed through the night. The loggers left. The government then set up a committee, which agreed with the women, and felling in that valley was stopped for ten years. The movement was called Chipko, 'to hug', from a protest the year before at Mandal village, where Chandi Prasad Bhatt and the village cooperative he led had told people to hold on to the trees. In 1980 the government stopped the cutting of green trees in those Himalayan hills for fifteen years.",
+     "credit": "The two men most often named for Chipko, Chandi Prasad Bhatt and Sunderlal Bahuguna, did organise and travel and speak for it, and both won famous prizes. The women who actually stood in front of the axes at Reni could not read or write, and for many years their names were left out of the telling. Gaura Devi died in 1991, little known outside her hills."
+    },
+    {
+     "type": "people",
+     "who": "Saalumarada Thimmakka, Tulsi Gowda, Jadav Payeng and Wangari Maathai",
+     "when": "1940s to today",
+     "where": "Karnataka; Assam; Kenya",
+     "text": "Thimmakka was a labourer in Hulikal village, Karnataka, who had never been to school. She and her husband Chikkaiah had no children. They began planting banyan saplings along the road to the next village, Kudur, carrying water to them for kilometres and fencing them with thorns against cattle. Over the years they raised 385 banyans along about four kilometres of road, and people named her Saalumarada, 'row of trees'. She died in November 2025, a very old woman; her family gave her age as 114.\n\nTulsi Gowda, of the Halakki community in Uttara Kannada, Karnataka, worked for decades in a forest department nursery. Foresters with degrees came to her, because she could tell the mother tree of any kind, knew when each one's seeds were ready, and could bring up saplings of kinds others could not. She received the Padma Shri.\n\nJadav Payeng, of the Mising community in Assam, began planting on a bare sandbank of the Brahmaputra in 1979, as a young man. He has kept on ever since. The forest, called Molai after his pet name, now covers about 550 hectares, and elephants, deer, rhinos and tigers have come to live there.\n\nIn Kenya, the biologist Wangari Maathai (1940–2011) listened to village women who said their streams were drying and firewood was far away. In 1977 she started the Green Belt Movement, which paid women a little for each seedling they raised that survived. They have planted tens of millions of trees. When she also stood up against rulers who were grabbing public forests, she was beaten and jailed. In 2004 she became the first African woman to receive the Nobel Peace Prize.",
+     "credit": "Three of these four had little or no schooling, and their knowledge was for long not counted as knowledge. Thimmakka's husband Chikkaiah shared the work until he died. And each would say that after the planting comes the real work, the years of watering and guarding, which seldom gets a photograph."
+    },
+    {
+     "type": "history",
+     "title": "Three hundred years of standing with trees",
+     "when": "1730 to 1983",
+     "text": "The Bishnoi of Rajasthan follow 29 rules set down in the 1400s by their teacher Jambheshwar, among them never to cut a green tree and never to harm an animal. By the community's account, in 1730 the Maharaja of Jodhpur sent men to cut khejri trees at the village of Khejarli to burn lime for a new palace. A woman named Amrita Devi put her arms around a tree and said that a head given for a tree was a cheap price. She was killed, then her daughters, and then, as word spread to other villages, Bishnoi men and women came and did the same, until 363 people had died. When the Maharaja heard, he stopped the cutting and forbade the felling of trees and the hunting of animals in Bishnoi villages. Blackbuck and chinkara still walk freely there.\n\nChipko in 1973 and 1974 took up the same act, without the killing. In September 1983 it travelled south: in Salkani village in the Western Ghats of Karnataka, people led by Pandurang Hegde and others hugged trees that contractors had come to fell. In Kannada the movement was called Appiko. It spread through the hill districts and helped bring a halt to the felling of green trees in those forests. Along the way came another fight in the south: from the late 1970s, scientists, teachers and the poet Sugathakumari campaigned to stop a dam that would have drowned Silent Valley in Kerala, one of the last homes of the lion-tailed macaque. The dam was dropped, and the valley was made a national park in the 1980s."
+    },
+    {
+     "type": "open",
+     "q": "To protect tigers, elephants and forests, should people be moved out of forests?",
+     "views": [
+      {
+       "who": "Some wildlife scientists and groups such as Wildlife First",
+       "view": "Large animals such as tigers need large areas with no villages, cattle or cutting. Where families have agreed to move out with fair payment and land, as in Karnataka's Bhadra reserve, forest and wildlife recovered, and many families say their lives improved."
+      },
+      {
+       "who": "Adivasi organisations and forest-rights groups such as the Campaign for Survival and Dignity",
+       "view": "Lakhs of people have been pushed out of their homes in the name of wildlife, often with force and little payment, and thrown into poverty. The same forests are then opened to tourists, mines and roads. That is injustice, not conservation."
+      },
+      {
+       "who": "The Soliga people of the Biligiri Rangaswamy Temple hills in Karnataka",
+       "view": "We have lived beside tigers for centuries and hold them sacred. In 2011 our villages won community forest rights inside a tiger reserve, among the first in India to do so, and the tigers there have not suffered for it."
+      },
+      {
+       "who": "Ecologists who study both",
+       "view": "The evidence is mixed and depends on the place. Some forests managed by communities are in better health than government reserves next door; some are worse. What matters most seems to be whether local people have real rights and real say."
+      },
+      {
+       "who": "India's law",
+       "view": "The Forest Rights Act and the wildlife law say that people may be moved from the core of a reserve only if scientists show that living together is not possible there, only with the free consent of the village assembly, and only with a full package of land and payment. In practice these steps are often skipped."
+      },
+      {
+       "who": "Speaking for the animals",
+       "view": "The tiger, the elephant and the hornbill want what anyone wants: room, food, safety for their young. Both of the human sides above claim to speak for them. They would probably ask first that the forest not be cut for a mine or a highway."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a map of your street's trees with each tree's number, name and girth. Write: {trees} trees, the biggest {girth} cm round, with {guests} kinds of beings using that one tree. Then draw one of the people from today's session at the moment that mattered, and write one sentence on what you think they were feeling.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "plastic",
+   "n": 7,
+   "title": "The stuff that does not rot",
+   "question": "Why is plastic so useful and so hard to get rid of, and can all of it really be recycled?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 3 your slider said that nobody knows how long a plastic bottle lasts, because almost no living being can eat plastic. Today you look at plastic as a material. Pick up five plastic things and feel them: a water bottle, the bottle's cap, a milk packet, a curd cup, a toy. They bend, crackle and squash differently, because 'plastic' is not one stuff but a large family. Turn each over and look for a small triangle of arrows with a number from 1 to 7 inside. That number says which member of the family you are holding. (The Materials units go deeper into what things are made of.)",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 20H38V26L44 34V70H16V34L22 26Z"
+       ],
+       [
+        "fill",
+        "M22 14H38V20H22Z"
+       ],
+       [
+        "dark",
+        "M82 30L98 58H66Z"
+       ],
+       [
+        "thin",
+        "M46 16L40 17M42.9 17.8L40 17L42.5 15.3"
+       ],
+       [
+        "thin",
+        "M60 46L46 50M49.0 50.5L46 50L48.2 48.0"
+       ]
+      ],
+      "text": [
+       [
+        58,
+        14,
+        "cap: 2 or 5"
+       ],
+       [
+        70,
+        42,
+        "bottle: 1"
+       ],
+       [
+        82,
+        52,
+        "1"
+       ],
+       [
+        82,
+        70,
+        "look for this mark"
+       ]
+      ],
+      "caption": "A plastic bottle with a separate cap. The cap is marked 2 or 5 and the bottle 1. Beside it is a triangle with the number 1 inside, the mark to look for."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The float test that recyclers use",
+     "need": "Clean plastic waste from your dry pile: a water or soft-drink bottle (marked 1), the bottle's cap, a milk packet or thick carry bag, a curd or ice-cream cup, a shampoo bottle, any others. Scissors and a grown-up to cut. A large clear bowl or jar of water. Salt and a spoon.",
+     "steps": [
+      {
+       "t": "Find the number on each thing and write a list: thing, number. Some will have no mark; write 'none'."
+      },
+      {
+       "t": "A grown-up cuts a piece about the size of a thumbnail from each thing. Keep them in order so you know which is which (write the number on each piece with a marker if you can)."
+      },
+      {
+       "t": "Before testing, guess for each piece: float or sink? Write your guesses."
+      },
+      {
+       "t": "Push each piece fully under the water with the spoon, shake off any bubbles clinging to the piece, and let go. Write F for float or S for sink beside each number."
+      },
+      {
+       "t": "Now stir in salt, a spoonful at a time, up to about ten spoonfuls in a big glass. Watch the pieces that sank. Does any piece rise? Write which."
+      },
+      {
+       "t": "Last, count every single-use plastic thing that came into your home today: packets, wrappers, bags, bottles, cups, straws. Single-use means made to be used once and thrown."
+      }
+     ],
+     "record": [
+      {
+       "k": "floaters",
+       "label": "Pieces that floated in plain water",
+       "unit": "pieces"
+      },
+      {
+       "k": "sinkers",
+       "label": "Pieces that sank in plain water",
+       "unit": "pieces"
+      },
+      {
+       "k": "rose",
+       "label": "Number on the piece that rose in salt water, if any",
+       "unit": ""
+      },
+      {
+       "k": "singleuse",
+       "label": "Single-use plastic things that came home in one day",
+       "unit": "things"
+      }
+     ],
+     "safety": "A grown-up does the cutting: cut plastic can have sharp edges. Tip the salt water down a drain, not onto plants."
+    },
+    {
+     "type": "predict",
+     "q": "You drop a piece of a water bottle and a piece of the same bottle's cap into water. What happens?",
+     "options": [
+      "Both float: plastic is light",
+      "Both sink",
+      "The cap floats and the bottle piece sinks"
+     ],
+     "answer": 2,
+     "why": "The bottle is a plastic called PET (number 1), which is heavier than water for its size. The cap is usually HDPE (2) or polypropylene (5), which are lighter than water. If you said both float, that is what a whole closed bottle does, but only because of the air inside. Recycling works use exactly this: bottles are chopped into flakes and tipped into a tank of water, and the cap flakes float off the top while the bottle flakes sink."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "float",
+      "dens": [
+       0.2,
+       2,
+       0.9
+      ],
+      "salt": [
+       0,
+       250,
+       0
+      ],
+      "what": "How heavy the plastic is for its size (water is 1)"
+     },
+     "do": "Set the heaviness to 0.9 (cap plastics, numbers 2, 4 and 5 are between 0.9 and 0.97). Then 1.05 (number 6, the hard kind in some curd cups). Then 1.38 (bottle plastic, number 1). For each, add salt to the water and watch.",
+     "see": "Anything lighter than water for its size floats; anything heavier sinks. Salt makes the water itself heavier, so the piece at 1.05 rises when enough salt is added, while bottle plastic at 1.38 stays down. Sorters use a row of tanks with different liquids to pull a mixed heap of plastic apart, one kind at a time. It works only for clean, single-kind pieces. A chips packet is several plastics and a metal film pressed together, and no tank can separate those."
+    },
+    {
+     "type": "know",
+     "title": "What plastic is, and why living beings cannot eat it",
+     "text": "Plastic is made of very long molecules called polymers: thousands of the same small unit joined end to end, like a chain of paper clips. Living beings make polymers too. The cellulose in wood and cotton is one, and so are silk and wool. Bacteria and fungi have had hundreds of millions of years to learn to cut those chains apart, which is what rotting is.\n\nThe chains in plastic are made in factories, nearly all from oil and gas, and are joined in ways that almost no living being has the tools to cut. That is exactly what makes plastic so useful. It does not rot, rust or soak through. It is light, cheap and easy to mould. Clean syringes, blood bags, water pipes, helmets, light vehicle parts and food that keeps without spoiling all depend on it. The first fully factory-made plastic, Bakelite, was made in 1907 by Leo Baekeland in New York. Polythene, the plastic of bags, was found by accident in a laboratory in England in 1933. The one-piece carry bag was designed in Sweden by Sten Gustaf Thulin and patented in 1965; his family says he meant each bag to be used many times.\n\nThe trouble is that we now make things meant to last five minutes from a material that lasts centuries. Sun, waves and rubbing break plastic into bits too small to see, called microplastics. They have been found in the deepest sea, in mountain snow, in salt, in rain, and in 2022 for the first time in human blood. Here is what we know so far: they are almost everywhere, and some animals who swallow many are harmed. What these tiny amounts do inside a human body is not yet known, and many scientists are working on it.",
+     "unit": "sci.chemistry.polymers"
+    },
+    {
+     "type": "know",
+     "title": "The honest story of recycling",
+     "text": "In 2017 three scientists, Roland Geyer, Jenna Jambeck and Kara Lavender Law, added up all the plastic ever made: about 8,300 million tonnes since 1950. Of all that had become waste, they found that about 9 parts in 100 had been recycled, about 12 had been burned, and about 79 were lying in dumps or in nature.\n\nWhy so little? Each kind of plastic must be recycled separately, as your float test showed. Dirty or mixed plastic is nearly worthless. Most plastic can be remelted only once or twice before the chains shorten and it becomes weaker, so a bottle usually becomes fibre or a mat, not another bottle. And new plastic made from oil is often cheaper than collected, washed and remelted plastic.\n\nSo the little triangle of arrows does not mean 'this will be recycled'. It only names the kind. In India, bottles (1) and hard containers (2, 5) are recycled at high rates, because waste-pickers collect them and traders pay for them. Thin bags and multi-layer packets mostly are not.\n\nThis is not a reason for gloom. It tells us where effort works: clean, single-kind plastic does get recycled; refusing and reusing beat recycling; and the design of packaging, which companies and laws decide, matters more than any one family's bin.",
+     "unit": "sci.materials.natural-and-made"
+    },
+    {
+     "type": "math",
+     "title": "Out of every hundred",
+     "text": "'Parts in 100' is called per cent. It lets you compare shares of very large numbers by picturing just 100 things.",
+     "worked": [
+      {
+       "t": "Picture all plastic waste ever made as 100 bottles. Recycled:",
+       "eq": "9 bottles"
+      },
+      {
+       "t": "Burned:",
+       "eq": "12 bottles"
+      },
+      {
+       "t": "In dumps or in nature:",
+       "eq": "100 − 9 − 12 = 79 bottles"
+      },
+      {
+       "t": "So for every 1 recycled, how many are lying somewhere?",
+       "eq": "79 ÷ 9 is nearly 9"
+      },
+      {
+       "t": "A home brings in 12 single-use plastic things a day. In a year:",
+       "eq": "12 × 365 = 4,380 things"
+      },
+      {
+       "t": "If the family finds a way to refuse 4 of the 12 each day, the year's total falls by:",
+       "eq": "4 × 365 = 1,460 things, one third"
+      }
+     ],
+     "ask": [
+      {
+       "q": "{singleuse} single-use plastic things came into your home in a day. How many is that in a year?",
+       "a": "{singleuse} × 365.",
+       "hint": "Multiply by 365."
+      },
+      {
+       "q": "Of your test pieces, {floaters} floated and {sinkers} sank. What fraction floated?",
+       "a": "{floaters} out of ({floaters} + {sinkers}).",
+       "hint": "Add the two for the whole."
+      },
+      {
+       "q": "Look at your day's single-use list. Which three things could your family refuse or replace most easily, and how many a year would that save?",
+       "a": "Pick three, count how many of each arrive in a day, add, and multiply by 365.",
+       "hint": "Choose the easy ones first: the best change is one that lasts."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Jenna Jambeck; Rajagopalan Vasudevan; and the fishers of Kollam",
+     "when": "2001 to today",
+     "where": "Georgia, USA; Madurai, Tamil Nadu; Neendakara, Kerala",
+     "text": "Jenna Jambeck is an engineer who studies rubbish. In 2015 she led the first careful estimate of how much plastic slides from land into the sea each year: somewhere around 8 million tonnes, most of it from places where waste is not collected at all. Her number changed the question from 'who litters?' to 'who has no waste collection, and why?'\n\nIn Madurai, the chemistry professor Rajagopalan Vasudevan of Thiagarajar College of Engineering found, in the early 2000s, that shredded waste plastic can be melted as a thin coat onto hot road stones before the tar is added. The plastic helps stone and tar grip each other, and a kilometre of road swallows a great many carry bags. Many thousands of kilometres of such roads have been laid in India, and he was given the Padma Shri. Some scientists ask whether these roads shed microplastics as they wear; that is still being studied.\n\nAt Neendakara harbour in Kollam, Kerala, fishing crews found plastic in every haul of their nets. Under a programme called Suchitwa Sagaram, 'clean sea', begun in 2017 when J. Mercykutty Amma was the state's fisheries minister, the crews stopped throwing that plastic back. They bring the plastic to shore in bags, where a team of women from the fishing community wash, sort and shred it for road-making.",
+     "credit": "The plastic that does get recycled in India is recycled because of waste-pickers, whom you met in session 3, and because of sorters like the women of Neendakara. Professor Vasudevan gave his method to the government free of charge."
+    },
+    {
+     "type": "open",
+     "q": "What should the world do about plastic?",
+     "views": [
+      {
+       "who": "Many governments, including India's",
+       "view": "Ban the worst single-use items. Sikkim banned plastic carry bags in 1998, and India banned a list of single-use items across the country in July 2022. Bans are simple to understand, though hard to enforce."
+      },
+      {
+       "who": "Makers of plastic and many economists",
+       "view": "Plastic keeps food from spoiling and is far lighter to carry than glass or metal, which saves fuel. Replacing all of it could do more harm than good. Improve collection and recycling instead."
+      },
+      {
+       "who": "Countries and scientists pressing for a strong worldwide plastics treaty",
+       "view": "Recycling cannot keep up. The amount of new plastic made each year must itself be limited. Talks on a treaty began in 2022, and by 2025 the countries had not yet agreed."
+      },
+      {
+       "who": "Waste-pickers' organisations",
+       "view": "Whatever is decided, the people who collect and sort must be part of it, and paid. A ban that removes the plastics we sell, with nothing in their place, removes our income."
+      },
+      {
+       "who": "Inventors of new materials",
+       "view": "Make plastics from plants that microbes can digest, or find and breed microbes and enzymes that can eat today's plastics. Some have been found; none yet works fast enough outside a factory."
+      },
+      {
+       "who": "Sea turtles, albatrosses, cows and whales, if they could speak",
+       "view": "We swallow your bags because they look like our food. We did not make them and cannot avoid them. Please keep them out of our homes."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a plastic identity chart: for each of your test pieces, draw the thing, write the number in the triangle, and write F or S for plain water. Circle the piece that rose in salt water. Underneath, write your home's count: {singleuse} single-use things in one day, and the three your family chose to refuse or replace.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "n": 8,
+   "title": "The blanket of air",
+   "question": "Why is the Earth getting warmer, how do we know, and what is still not known?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you ever climbed into a car or a bus that has been standing in the Sun with the windows shut? The air inside is far hotter than the air outside. Your solar cooker in session 4 did the same. Sunlight got in easily, and the warmth could not get out as fast. The whole Earth has something a little like that around it: a thin layer of air that lets sunlight in and slows the escape of warmth. Without it the Earth would be frozen. With more of certain gases in it, the Earth warms. Today you test the idea, then look at the evidence, including what scientists are still unsure of.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M20 86A40 40 0 1 0 100 86A40 40 0 1 0 20 86Z"
+       ],
+       [
+        "soft",
+        "M14 70Q60 22 106 70"
+       ],
+       [
+        "cut",
+        "M97 12A7 7 0 1 0 111 12A7 7 0 1 0 97 12Z"
+       ],
+       [
+        "thin",
+        "M98 18L70 46M72.8 45.0L70 46L71.0 43.2"
+       ],
+       [
+        "red",
+        "M54 46L42 30M42.6 32.9L42 30L44.7 31.4"
+       ],
+       [
+        "red",
+        "M40 28L48 40M47.6 37.0L48 40L45.4 38.5"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        68,
+        "Earth"
+       ],
+       [
+        24,
+        44,
+        "air"
+       ],
+       [
+        104,
+        28,
+        "Sun"
+       ],
+       [
+        34,
+        20,
+        "heat sent back"
+       ]
+      ],
+      "caption": "The curve of the Earth with a thin layer of air above it. A ray comes in from the Sun and reaches the ground. A red arrow of heat rises from the ground, and part of it is turned back down by the air."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two glasses in the Sun",
+     "need": "Two glasses or jars exactly alike, water, a piece of clear plastic wrap or a clear plastic bag and a rubber band, a sunny windowsill or balcony, a watch. A room thermometer if you have one (not the fever kind).",
+     "steps": [
+      {
+       "t": "Fill both glasses to the same height with water from the same jug, so they start equally warm. Dip a clean finger in each: they should feel the same."
+      },
+      {
+       "t": "Cover one glass tightly with the clear plastic and the rubber band. Leave the other open."
+      },
+      {
+       "t": "Stand both side by side in full sunshine for one hour. Make sure neither shades the other."
+      },
+      {
+       "t": "After an hour, uncover the first glass and at once dip a finger into each, or use the thermometer in each for one minute. Which is warmer? If you have a thermometer, write both temperatures."
+      },
+      {
+       "t": "Look at the underside of the plastic. What do you see on it, and where did that come from?"
+      }
+     ],
+     "record": [
+      {
+       "k": "warmer",
+       "label": "Which glass was warmer: covered or open",
+       "unit": ""
+      },
+      {
+       "k": "tcover",
+       "label": "Temperature of the covered glass, if measured",
+       "unit": "°C"
+      },
+      {
+       "k": "topen",
+       "label": "Temperature of the open glass, if measured",
+       "unit": "°C"
+      }
+     ],
+     "safety": "Use only a room thermometer, never a glass fever thermometer, in the Sun. Do not leave glasses where they can fall."
+    },
+    {
+     "type": "predict",
+     "q": "Carbon dioxide is the main gas that people have added to the air. Out of every 10,000 tiny particles of air, about how many are carbon dioxide?",
+     "options": [
+      "About 2,000",
+      "About 100",
+      "About 4"
+     ],
+     "answer": 2,
+     "why": "About 4 in every 10,000. Air is nearly all nitrogen and oxygen, and those two let heat rays pass straight through. If you guessed a big number because carbon dioxide matters so much, that was sensible, and it surprised scientists too. A very small amount has a large effect, in the way a few drops of ink can colour a whole bucket of water. It also means that human activity, small as it seems beside the whole sky, has been able to change that number by half."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Carbon dioxide in the air, in parts per million (ppm)",
+      "min": 180,
+      "max": 450,
+      "start": 280,
+      "unit": "ppm",
+      "show": [
+       {
+        "at": [
+         180,
+         220
+        ],
+        "say": "An ice age. Air bubbles trapped in very old Antarctic ice show that in the coldest times of the last 800,000 years, carbon dioxide was about 180 to 200 ppm, and ice lay kilometres thick over northern Europe and Canada."
+       },
+       {
+        "at": [
+         221,
+         300
+        ],
+        "say": "The warm times between ice ages, and all of human farming and city life until about 250 years ago: around 280 ppm. For 800,000 years the number moved only between about 180 and 300."
+       },
+       {
+        "at": [
+         301,
+         330
+        ],
+        "say": "1958. Charles Keeling began measuring the air on top of Mauna Loa, a mountain in Hawaii, far from any factory. His first reading was 313 ppm. The measuring has gone on every day since."
+       },
+       {
+        "at": [
+         331,
+         400
+        ],
+        "say": "The air of the 1970s to about 2015. The line climbs every single year, a little faster each decade."
+       },
+       {
+        "at": [
+         401,
+         450
+        ],
+        "say": "Now. In 2025 the year's average at Mauna Loa was about 427 ppm, and in the yearly peak it passed 430. That is about half as much again as the 280 that held before coal, oil and gas were burned."
+       }
+      ]
+     },
+     "do": "Start at 180 and slide slowly up to 430. Read each message, and notice how much of the slider belongs to the last few decades.",
+     "see": "For hundreds of thousands of years the number stayed inside a narrow band. In about 250 years, and mostly in the last 70, it has left that band. We know the extra comes from burning coal, oil and gas because carbon from those fuels carries a chemical fingerprint that can be read in the air, and because the amount matches what has been burned. (4 in 10,000 is the same as 400 in a million.)",
+     "wish": "The Sun on the left sending yellow rays through a layer of air to the ground. The ground sends up red heat rays. Dots of carbon dioxide in the air catch some red rays and send them off in all directions, half back down. A slider adds or removes dots from 180 to 450 ppm, and a thermometer for the ground rises or falls slowly to match, with the years 1750, 1958 and today marked on the slider."
+    },
+    {
+     "type": "know",
+     "title": "How the blanket really works",
+     "text": "Sunlight passes through the air and warms the ground and the sea. Every warm thing gives off heat as rays you cannot see, called infrared. The Earth's surface glows with these heat rays day and night, and they head out towards space.\n\nMost of the air, nitrogen and oxygen, lets heat rays through. But a few gases catch them: water vapour, carbon dioxide, methane and some others. A molecule of carbon dioxide that catches a heat ray shakes, and then sends a new heat ray off in a random direction, about half the time back towards the ground. So the heat has a harder journey out, and the surface stays warmer. This is the greenhouse effect, and these are the greenhouse gases. Without any, the Earth's surface would average about 18 degrees below zero. With the natural amount it averages about 15 degrees above. Life as we know it depends on the blanket. The problem is a blanket getting thicker.\n\nNow be honest about your two glasses. The covered glass was warmer for two plain reasons: the plastic stopped warm, damp air from blowing away, and stopped the water from cooling itself by drying (those were the droplets you saw). A car in the Sun and a real glass greenhouse warm up mainly the same way, by trapping air. The Earth's blanket does not trap air; it catches heat rays. So your glasses are a model of the main idea, energy coming in more easily than it can leave, and not a copy of the real thing. Scientists use models like this all the time, and always say where a model stops being true.",
+     "unit": "sci.weather.climate-science"
+    },
+    {
+     "type": "know",
+     "title": "What is known, what is not, and what people are doing",
+     "text": "What is known. Thermometers on land, at sea and on satellites agree that the Earth's surface has warmed by more than 1.1 degrees since the late 1800s, and 2024 was the first single year measured at more than 1.5 degrees above that old level. The seas have risen by about 20 centimetres since 1900. Glaciers in the Himalaya and nearly everywhere else are shrinking. In its 2021 report, the world's climate scientists, reviewing many thousands of studies together, wrote that it is 'unequivocal', beyond doubt, that human activity has caused the warming.\n\nWhat this means in India: more days of dangerous heat; monsoon rain arriving in heavier bursts with longer dry gaps; stronger cyclones on some coasts; the sea taking land in places such as the Sundarbans. It falls hardest on people who work outdoors and live in thin-roofed homes, and on other beings, such as corals, who cannot move away.\n\nWhat is not settled. Exactly how much warming a given amount of gas brings: if carbon dioxide doubles, the best estimate is about 3 degrees, but it could be about 2.5 or 4. How clouds will change. How fast the great ice sheets of Greenland and Antarctica will melt. How the monsoon will shift in each district. And the biggest unknown of all, which is not science: what people will choose to do.\n\nPeople are doing two kinds of things. Mitigation means adding less gas: cleaner electricity, less waste of energy, keeping forests and wetlands. Adaptation means getting ready for the change already coming. After a terrible heat wave in 2010, Ahmedabad made South Asia's first city heat plan in 2013, with warnings, drinking water points and cool roofs, and deaths in later heat waves fell. Odisha lost about ten thousand people to a cyclone in 1999; in 2013, with warnings and shelters ready, it moved about a million people to safety before Cyclone Phailin, and a few dozen died. Both kinds of work are needed, and both work.",
+     "unit": "sci.weather.climate-change"
+    },
+    {
+     "type": "math",
+     "title": "Whose gas is it? Sharing out the numbers",
+     "text": "Countries can be compared in three fair ways: how much they add now, how much they add for each person, and how much they have added in all since coal-burning began. Each way gives a different order, and people in arguments often pick the one that suits them. A careful person looks at all three. The figures below are rounded, for carbon dioxide from fuels, around 2023.",
+     "worked": [
+      {
+       "t": "Carbon dioxide for each person in a year, in tonnes: India about 2, the world average about 4.7, the United States about 14.",
+       "eq": "2, 4.7, 14"
+      },
+      {
+       "t": "How many times the Indian average is the American average?",
+       "eq": "14 ÷ 2 = 7 times"
+      },
+      {
+       "t": "Of all the carbon dioxide added since 1750, the United States added about a quarter. India added between 3 and 4 parts in 100.",
+       "eq": "about 25 and about 3.5 out of 100"
+      },
+      {
+       "t": "India has about 18 of every 100 people in the world. Its share of people compared with its share of the gas added so far:",
+       "eq": "18 people, 3.5 gas"
+      },
+      {
+       "t": "By income (Oxfam and the Stockholm Environment Institute, 1990–2015): the richest 10 people in every 100 caused about 52 parts in 100. The poorest 50 caused about 7.",
+       "eq": "52 + 7 = 59, so the middle 40 caused about 41"
+      }
+     ],
+     "ask": [
+      {
+       "q": "If the richest 10 in 100 people caused 52 parts, how many parts did each of those ten cause on average? And each of the poorest 50?",
+       "a": "52 ÷ 10 = 5.2 parts each. 7 ÷ 50 = 0.14 parts each. That is about 37 times as much.",
+       "hint": "Divide each group's share by the number of people in the group."
+      },
+      {
+       "q": "India today adds more carbon dioxide in a year than any country except China and the United States. India's amount for each person is under half the world average. How can both be true?",
+       "a": "India has a very large number of people. A small amount each, multiplied by about 145 crore, is a large total.",
+       "hint": "Total = amount for each person × number of people."
+      },
+      {
+       "q": "Which of the three ways of comparing do you think is fairest, and why?",
+       "a": "There is no single right answer. Most scientists and negotiators say all three matter.",
+       "hint": "Think about who has used the air so far, and who still lacks electricity."
+      }
+     ],
+     "unit": "math.number-sense.comparing-ordering"
+    },
+    {
+     "type": "people",
+     "who": "Eunice Newton Foote; and Sunita Narain with Anil Agarwal",
+     "when": "1856; 1991",
+     "where": "New York State, USA; Delhi, India",
+     "text": "In 1856 Eunice Newton Foote, an American scientist and campaigner for women's rights, filled glass tubes with different gases, put a thermometer in each and stood them in the Sun. The tube of carbon dioxide grew hotter than the others and stayed hot longer. She wrote that an atmosphere with more of that gas would give the Earth a higher temperature. It is the first known statement of the idea. At the big science meeting that year her paper was read out by a man, Joseph Henry. Three years later the Irish physicist John Tyndall, with better instruments, showed that these gases catch heat rays in particular, and for 150 years the discovery was given his name alone. Foote's paper was found again by a retired geologist, Raymond Sorenson, around 2010. In 1896 Svante Arrhenius in Sweden worked out by hand roughly how much the Earth would warm if coal-burning doubled the carbon dioxide.\n\nIn 1991, as the world's governments prepared their first climate agreement, a report from a research institute in Washington listed India and China among the chief causes of the problem. Sunita Narain and Anil Agarwal, of the Centre for Science and Environment in Delhi, answered with a short book, 'Global Warming in an Unequal World'. They showed that the report had counted the methane from a poor farmer's rice field and cattle the same as the petrol burned in a rich family's second car. They named the difference: survival emissions and luxury emissions. And they argued that the air is shared property, so every person on Earth has a right to an equal part of it. The idea entered the 1992 climate treaty as 'common but differentiated responsibilities': all must act, and those who did most to cause the problem must act first and help the rest. The Paris Agreement of 2015 keeps that principle, and in 2022 countries agreed to set up a fund for the loss and damage suffered by the countries that did least to cause the warming.",
+     "credit": "Eunice Foote was not allowed to present her own paper, and was left out of the history of climate science for a century and a half. Sunita Narain was about thirty when she co-wrote a book that changed how half the world argued at the climate talks."
+    },
+    {
+     "type": "open",
+     "q": "What is the fairest and best way to stop the warming?",
+     "views": [
+      {
+       "who": "The climate scientists' panel (the IPCC)",
+       "view": "To hold warming near 1.5 or 2 degrees, the world's emissions must fall quickly and reach about zero around the middle of this century. Every tenth of a degree avoided matters, so it is never 'too late' and never 'done'."
+      },
+      {
+       "who": "Sunita Narain and many governments of poorer countries",
+       "view": "Rich countries used up most of the safe space in the air. They must cut fastest and pay for clean energy and protection in poorer countries, whose people still need more energy, not less."
+      },
+      {
+       "who": "Governments of several rich countries",
+       "view": "Past emissions were made before the harm was understood. What matters now is that today's largest emitters, including China and India, also cut quickly, or the sums cannot add up."
+      },
+      {
+       "who": "Economists such as William Nordhaus",
+       "view": "Make polluters pay for each tonne. A price on carbon lets every company and family find its own cheapest way to cut."
+      },
+      {
+       "who": "Young campaigners such as Greta Thunberg in Sweden and Ridhima Pandey in Uttarakhand",
+       "view": "Leaders have known the science for decades and acted too slowly. The people who will live longest with the results must be heard now."
+      },
+      {
+       "who": "Adivasi and Indigenous peoples' organisations",
+       "view": "Lands that our communities manage hold much of the world's remaining forest and wildlife. Protect our rights and you protect the carbon. Do not take our land for 'green' projects without asking."
+      },
+      {
+       "who": "Engineers working on removing carbon dioxide",
+       "view": "Cutting will not be enough; some gas must also be taken back out, by forests, soils and machines. Critics answer that this must not become an excuse to keep burning."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the Earth, the Sun and the blanket of air with arrows for sunlight coming in and heat rays going out and being sent back. On the same page draw your two glasses and write which was warmer ({warmer}) and the two reasons why. Then write one thing about climate that scientists are sure of, and one thing they are still finding out.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "n": 9,
+   "title": "Lungs, legs and road space",
+   "question": "What is the best way to move a lot of people through a town, for our bodies and for the air?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand at the edge of a busy road for one minute, well back and holding a grown-up's hand, and just watch. Count how many people are inside each car. Look at how much road one car fills and how much one bus fills. Feel the heat coming off the road and the engines, and notice the smell and the noise. Now think of your own body in the middle of all this: your lungs, drawing in this air about twenty times a minute. This session is about the body in the town, and the sums that town planners do.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 26H116M4 70H116"
+       ],
+       [
+        "cut",
+        "M10 34H26V42H10Z"
+       ],
+       [
+        "cut",
+        "M32 34H48V42H32Z"
+       ],
+       [
+        "cut",
+        "M54 34H70V42H54Z"
+       ],
+       [
+        "fill",
+        "M10 54H58V64H10Z"
+       ],
+       [
+        "dark",
+        "M90 40A2 2 0 1 0 94 40A2 2 0 1 0 90 40Z"
+       ],
+       [
+        "dark",
+        "M98 40A2 2 0 1 0 102 40A2 2 0 1 0 98 40Z"
+       ],
+       [
+        "dark",
+        "M106 40A2 2 0 1 0 110 40A2 2 0 1 0 106 40Z"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        32,
+        "3 cars: about 5 people"
+       ],
+       [
+        34,
+        76,
+        "1 bus: about 50 people"
+       ],
+       [
+        100,
+        50,
+        "walkers"
+       ]
+      ],
+      "caption": "A road seen from above. Three cars in a row take up about the same length of road as one bus. The label says the three cars hold about five people and the one bus about fifty."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A ten-minute road count, and your own engine",
+     "need": "A safe place to stand or sit away from the traffic (a balcony, a shop step, a bus shelter) with a grown-up, a notebook with a tally table, a watch, and afterwards an open space to walk fast or skip.",
+     "steps": [
+      {
+       "t": "Make a tally table with rows for: people walking, cycles, two-wheelers, autos, cars, buses. Give each row two columns: 'vehicles' and 'people in them'."
+      },
+      {
+       "t": "For exactly ten minutes, tally everything that passes in one direction. For each car and two-wheeler, also count the people riding. For a bus, guess: nearly empty (10), half full (25), full (50)."
+      },
+      {
+       "t": "Add up each row. Then work out, for cars only: people ÷ cars. That is the average number of people a car is carrying on your road."
+      },
+      {
+       "t": "Now your own engine. Sit still for two minutes. Find your pulse on your wrist or the side of your neck and count the beats for 30 seconds. Double the number: that is beats a minute at rest. Count your breaths for 30 seconds and double that too."
+      },
+      {
+       "t": "Walk very fast, skip or climb stairs for two minutes. Straight away count pulse and breaths again for 30 seconds each and double them."
+      }
+     ],
+     "record": [
+      {
+       "k": "cars",
+       "label": "Cars in ten minutes",
+       "unit": "cars"
+      },
+      {
+       "k": "carpeople",
+       "label": "People in those cars",
+       "unit": "people"
+      },
+      {
+       "k": "buses",
+       "label": "Buses in ten minutes",
+       "unit": "buses"
+      },
+      {
+       "k": "walkers",
+       "label": "People walking and cycling",
+       "unit": "people"
+      },
+      {
+       "k": "pulserest",
+       "label": "Heartbeats a minute at rest",
+       "unit": "beats"
+      },
+      {
+       "k": "pulsefast",
+       "label": "Heartbeats a minute after exercise",
+       "unit": "beats"
+      },
+      {
+       "k": "breathfast",
+       "label": "Breaths a minute after exercise",
+       "unit": "breaths"
+      }
+     ],
+     "safety": "Do the count from a safe place away from the road, with a grown-up. On a day when the air is smoky or the heat is fierce, do the exercise part indoors and gently."
+    },
+    {
+     "type": "predict",
+     "q": "A road lane is full of cars, each carrying one or two people. The same lane is then given to buses only. About how many times as many people can that lane move in an hour?",
+     "options": [
+      "About the same",
+      "About twice as many",
+      "Many times as many, perhaps five to ten"
+     ],
+     "answer": 2,
+     "why": "A bus takes the road space of about three cars but can carry forty or fifty people where three cars carry about five. Transport planners' handbooks put a lane of cars at roughly 2,000 people an hour and a lane of buses at several times that, with a railway line far higher still. If you said twice, you were on the right side. The real gap is bigger because the space each person takes on the road shrinks so much when people sit together."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "Cars (2 squares each, 2 people)",
+        "cdx"
+       ],
+       [
+        "Bus (6 squares, 48 people)",
+        "cdgoal"
+       ],
+       [
+        "Walkers and cycles (1 square, 2 people)",
+        "cdf"
+       ]
+      ],
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "This grid is a stretch of road of 100 squares. First fill half of it with cars: every 2 squares you paint is one car carrying 2 people. Count the people. Clear it. Now paint 6 squares for a bus of 48 people, and see how many buses fit in the same half. Then try a mix, and leave a strip for walkers and cycles.",
+     "see": "Fifty squares of cars is 25 cars and 50 people. Fifty squares of buses is 8 buses and 384 people, with 2 squares to spare. Fifty squares of walkers and cycles is 100 people. A traffic jam is mostly a geometry problem: too few people in too much metal. These are round figures for practice, and a real road also needs gaps between vehicles. The idea stays true: the more people share a vehicle or use their own legs, the more people a street can carry."
+    },
+    {
+     "type": "know",
+     "title": "Your body in the town's air and heat",
+     "text": "When you exercised, your pulse and breathing both sped up. Your muscles were burning food for energy and needed more oxygen, so your lungs pulled in more air and your heart pumped blood faster to carry the oxygen round. A child at rest breathes about twenty times a minute, faster than a grown-up, and takes in more air for their size.\n\nAir carries more than oxygen. Engines, burning rubbish, cooking fires, factories, brick kilns, building dust and crop burning put tiny particles into it. The hairs and sticky lining of your nose catch the larger ones. The smallest, called PM2.5 because they are under 2.5 thousandths of a millimetre across, slip past, reach the deepest parts of the lungs, and can pass into the blood. Over years they harm lungs and hearts, and children's growing lungs most. Many Indian cities, most of all across the northern plains in winter, have some of the highest levels in the world. Families who cook on wood or dung breathe heavy smoke indoors as well, and that falls mostly on women and small children.\n\nYour body also has to stay near 37 degrees. In heat you sweat, and the sweat drying on your skin carries heat away. When the air is both hot and damp, sweat cannot dry and the body struggles. A city makes this worse: dark roads and concrete soak up the Sun all day and give the heat back at night, so a city centre can be several degrees hotter than the fields around it. Trees, ponds and pale roofs cool a neighbourhood. You measured that yourself under your big tree in session 6.\n\nWalking and cycling are good for nearly every part of the body, and doctors find that their benefits are large. On days when the air quality index is very poor, it is wise to play gently and, if you can, indoors; clean air to move in is something every child should be able to expect.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "know",
+     "title": "Engines, smoke and other ways to move",
+     "text": "A petrol or diesel engine burns fuel with air. Out of the exhaust pipe come carbon dioxide, which warms the Earth, and a mix of gases and soot that harm lungs. The more people share one engine, the less fuel and smoke for each of them, which is why a full bus or train is so much cleaner per person than a car with one rider.\n\nElectric vehicles have no exhaust pipe, so the street's air is cleaner at once. The electricity still has to be made, and in India most of it is from coal for now. Most studies find that an electric vehicle still causes less heating gas over its life than a petrol one, and that the gap widens as electricity gets cleaner. Batteries need lithium, cobalt and nickel, which are mined, sometimes at a heavy cost to the people and land near the mines.\n\nA town built so that school, shop and work are near home needs less transport of any kind. For most of history every town was like that. The safety bicycle with two equal wheels and a chain, much like yours, dates from the 1880s. India's first passenger train ran from Bombay to Thane in 1853, and its first underground metro opened in Kolkata in 1984.\n\nA road is also a barrier. For frogs, snakes, deer and elephants, a busy road through a forest or wetland is a wall that kills many who try to cross. Underpasses and bridges built for animals, such as those on the highway through the Pench forests in central India, are being used by tigers, deer and many others.",
+     "unit": "sci.energy.vehicles-and-fuels"
+    },
+    {
+     "type": "math",
+     "title": "Per person: the sum that changes the answer",
+     "text": "To compare ways of travelling fairly, divide by the number of people carried. The fuel figures here are typical round numbers for city driving.",
+     "worked": [
+      {
+       "t": "A car goes about 15 km on 1 litre of petrol. With 1 person inside, 1 litre moves:",
+       "eq": "15 × 1 = 15 person-kilometres"
+      },
+      {
+       "t": "The same car with 4 people:",
+       "eq": "15 × 4 = 60 person-kilometres"
+      },
+      {
+       "t": "A scooter goes about 45 km on a litre, with 1 rider:",
+       "eq": "45 × 1 = 45 person-kilometres"
+      },
+      {
+       "t": "A city bus goes only about 4 km on a litre of diesel, but with 40 people:",
+       "eq": "4 × 40 = 160 person-kilometres"
+      },
+      {
+       "t": "The same bus running nearly empty with 5 people:",
+       "eq": "4 × 5 = 20 person-kilometres"
+      },
+      {
+       "t": "Walking pace is about 5 km an hour, and easy cycling about 12. A school 3 km away takes:",
+       "eq": "walking 3 ÷ 5 = 36 minutes; cycling 3 ÷ 12 = 15 minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "On your road you counted {cars} cars carrying {carpeople} people. What is the average number of people in a car? How many person-kilometres does a litre give at that average?",
+       "a": "{carpeople} ÷ {cars} people per car. Multiply that by 15.",
+       "hint": "Divide people by cars first."
+      },
+      {
+       "q": "Your pulse went from {pulserest} to {pulsefast} beats a minute. How many more beats is that in one minute, and in a 15-minute cycle ride?",
+       "a": "{pulsefast} − {pulserest} more each minute; multiply by 15 for the ride.",
+       "hint": "Subtract, then multiply."
+      },
+      {
+       "q": "A bus with 40 people gives 160 person-kilometres a litre. How many people must be in the bus for it to be no better than a car with 1 person (15)?",
+       "a": "15 ÷ 4 is under 4 people. With 4 or more riders the bus already does better than the one-person car.",
+       "hint": "The bus goes 4 km a litre, so each rider adds 4."
+      }
+     ],
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "people",
+     "who": "The women of Pudukkottai; and the clean-air campaign of Delhi",
+     "when": "1991–92; 1996–2002",
+     "where": "Pudukkottai district, Tamil Nadu; Delhi",
+     "text": "In 1991 the district of Pudukkottai in Tamil Nadu ran a campaign to teach every adult to read, called Arivoli Iyakkam, the 'light of knowledge' movement. Its organisers, with the district collector Sheela Rani Chunkath, saw that village women could not get to classes, markets or clinics because they depended on men for every journey. So cycling was added to the lessons. Women who had learned taught others, and women in saris rode in great public rallies. More than a lakh of women learned to ride within about a year: farm workers, quarry workers, teachers, village nurses. They said the bicycle gave them back hours of each day and the freedom to go where they chose. Some men mocked and objected at first, and the women rode on.\n\nIn Delhi in 1996 the Centre for Science and Environment, led by Anil Agarwal with Sunita Narain and Anumita Roychowdhury, published a report on the city's air under the title 'Slow Murder'. They gathered the evidence on what diesel smoke does to lungs and pressed the case in public and before the Supreme Court. In 1998 the court ordered every bus, taxi and auto in Delhi to change from diesel and petrol to compressed natural gas, a cleaner-burning fuel. Bus owners and oil companies fought the order for years. By the end of 2002 the whole public fleet had changed, and the worst of the black smoke was gone. As the number of private cars then multiplied, Delhi's air grew bad again. One victory was not enough, and the work goes on.",
+     "credit": "The journalist P. Sainath recorded the Pudukkottai women's own words. The cycling movement is rarely found in books on transport, though few transport plans anywhere changed as many lives for so little money."
+    },
+    {
+     "type": "open",
+     "q": "How should an Indian city move its people?",
+     "views": [
+      {
+       "who": "City governments building metros and flyovers",
+       "view": "Big cities need fast railways under and over the ground, and wider roads to end jams. Metros in Delhi, Chennai, Bengaluru, Kochi and other cities carry lakhs of people a day."
+      },
+      {
+       "who": "Transport researchers such as the late Dinesh Mohan of IIT Delhi",
+       "view": "Flyovers and wide roads fill up with more cars within a few years. Most trips in Indian cities are short, and most people walk, cycle or take a bus. Spend first on footpaths, safe cycle lanes and many more buses, which cost far less than a metro."
+      },
+      {
+       "who": "Supporters of electric vehicles",
+       "view": "Switch every scooter, auto, car and bus to electricity. India's streets would be quieter and their air cleaner within years."
+      },
+      {
+       "who": "Street vendors' unions and people who cycle to work",
+       "view": "We are the city's oldest green transport and green shops, and we are pushed off the road and footpath by every widening. Plan streets with us in them."
+      },
+      {
+       "who": "Car makers and many families",
+       "view": "A family vehicle is safety, comfort and time saved, above all for women, children and old people travelling at night. People will leave it at home only when the bus or train is truly as safe and dependable."
+      },
+      {
+       "who": "Speaking for street trees, birds and street dogs",
+       "view": "We live on these streets too. A road widened by cutting its trees is hotter for everyone who walks it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your stretch of road from above with ten minutes of traffic on it, each kind of vehicle in its own colour, and write the totals. Write the average number of people in a car on your road. Beside it draw your body with heart and lungs and write: at rest {pulserest} beats a minute, after exercise {pulsefast} beats and {breathfast} breaths a minute.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "mend",
+   "n": 10,
+   "title": "Mend, lend and borrow",
+   "question": "What did it take to make my shirt, and what happens if we look after things instead of replacing them?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find the oldest thing in your home that is still used: a brass vessel, a grinding stone, a sewing machine, a steel trunk, a grandmother's sari made into a quilt. Somebody looked after that thing for all those years: washed, oiled, sharpened, stitched, fixed. That looking-after is work, usually unpaid and usually unnoticed, and it is one of the strongest tools there is for living within 'enough'. A thing used for twenty years in place of two has saved nine others from being made. Today is about clothes, and about mending, lending and borrowing. (The Stitching journey teaches the stitches properly, and the journeys on machines and hardware show how things work inside, which is where fixing starts.)",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 20L52 14H68L80 20L92 34L82 40L76 32V66H44V32L38 40L28 34Z"
+       ],
+       [
+        "red",
+        "M56 44L64 52M64 44L56 52"
+       ],
+       [
+        "dark",
+        "M58.5 28A1.5 1.5 0 1 0 61.5 28A1.5 1.5 0 1 0 58.5 28Z"
+       ],
+       [
+        "dark",
+        "M58.5 36A1.5 1.5 0 1 0 61.5 36A1.5 1.5 0 1 0 58.5 36Z"
+       ],
+       [
+        "thin",
+        "M90 60L108 48M108 48L104 47"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        74,
+        "a mended shirt"
+       ],
+       [
+        100,
+        66,
+        "needle"
+       ]
+      ],
+      "caption": "A shirt with two buttons and a small cross-stitched patch on the front, and a needle with thread beside it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A wardrobe count and one real mend",
+     "need": "Your own clothes, a notebook, one thing that needs mending (a loose button, an open seam, a small tear, a broken strap, a book with a torn page), a needle and thread or strong tape or glue, and a grown-up who mends.",
+     "steps": [
+      {
+       "t": "Take out all your own clothes and count them, in groups: tops, bottoms, dresses, school clothes, festival clothes. Do not count socks one by one."
+      },
+      {
+       "t": "Make two piles: things you wore in the last month, and things you did not. Count both. For the second pile, sort again: too small, torn or stained, do not like, kept for a festival."
+      },
+      {
+       "t": "Read the labels on five things. Write what each is made of (cotton, polyester, a mix) and where it was made."
+      },
+      {
+       "t": "Choose one thing to mend. With a grown-up beside you, mend it: sew the button back with six passes of thread and a firm knot, or close the seam with small backstitches, or tape the page. Take your time. A mend that shows is nothing to hide."
+      },
+      {
+       "t": "Find the pile that is too small or not liked. With a grown-up, decide where each thing could go while still good: a younger cousin or neighbour, a swap with a friend, a group that collects clothes. Clean and fold them first."
+      },
+      {
+       "t": "Ask an elder how old the oldest thing in your home is, and who has looked after that thing."
+      }
+     ],
+     "record": [
+      {
+       "k": "clothes",
+       "label": "Clothes you own",
+       "unit": "things"
+      },
+      {
+       "k": "worn",
+       "label": "Clothes you wore in the last month",
+       "unit": "things"
+      },
+      {
+       "k": "mended",
+       "label": "What you mended",
+       "unit": ""
+      },
+      {
+       "k": "oldest",
+       "label": "Age of the oldest thing still used in your home",
+       "unit": "years"
+      }
+     ],
+     "safety": "A needle is sharp: sew sitting down, with a grown-up beside you, and put the needle back in its case or a piece of cloth the moment you finish. A grown-up does any cutting."
+    },
+    {
+     "type": "predict",
+     "q": "A ₹200 T-shirt falls apart after 10 wears. A ₹500 T-shirt is worn 100 times and mended once. Which one cost more for each time it was worn?",
+     "options": [
+      "The ₹500 one: it cost more",
+      "The ₹200 one",
+      "The same"
+     ],
+     "answer": 1,
+     "why": "₹200 ÷ 10 is ₹20 for each wear. ₹500 ÷ 100 is ₹5 for each wear. The 'cheap' shirt cost four times as much each time it was worn. If you chose the ₹500 shirt, you were reading the price tag, which is what shops want us to read. The honest price of a thing is its cost divided by its uses. It is also true that a family with only ₹200 in hand today cannot choose the ₹500 shirt. Being poor often costs more in the end, and that is not the family's fault."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Times a ₹400 kurta is worn before being thrown away",
+      "min": 1,
+      "max": 200,
+      "start": 10,
+      "unit": "wears",
+      "show": [
+       {
+        "at": [
+         1,
+         5
+        ],
+        "say": "Worn a few times. Each wear cost between ₹80 and ₹400. Nearly all the water, dye, electricity and hours of sewing went to waste. Much 'fast fashion' is made to be worn about this often."
+       },
+       {
+        "at": [
+         6,
+         30
+        ],
+        "say": "Worn for a season. Each wear cost between about ₹13 and ₹65."
+       },
+       {
+        "at": [
+         31,
+         100
+        ],
+        "say": "Worn for a few years, probably with a button resewn and a seam closed. Each wear cost between ₹4 and ₹13."
+       },
+       {
+        "at": [
+         101,
+         200
+        ],
+        "say": "Worn, mended, handed down, worn again. Each wear cost ₹2 to ₹4. Then the cloth becomes a duster, a quilt layer or a bag. This is how most clothing was used everywhere until about two generations ago."
+       }
+      ]
+     },
+     "do": "Slide from 1 up to 200 and watch what each wear costs. Find the number of wears where one wear costs about ₹10.",
+     "see": "Nothing about the kurta changed as you slid. The cotton field, the dye, the tailor's hours were all spent before the first wear. What changed was how much use the world got back for them. Making a thing last twice as long halves the number that must be made."
+    },
+    {
+     "type": "know",
+     "title": "What one shirt takes",
+     "text": "Cotton is the fluffy fibre around the seeds of the cotton plant. India grows more cotton than almost any other country, most of all in Gujarat, Maharashtra and Telangana. Cotton is a thirsty and much-sprayed crop. One widely quoted estimate is that about 2,700 litres of water, counting the rain that fell on the field, go into a single cotton T-shirt; the true figure depends a great deal on where and how the cotton grew.\n\nThe fibre is spun, woven or knitted, bleached and dyed. Dyeing uses a great deal of water and chemicals. Tiruppur in Tamil Nadu knits and dyes T-shirts for the whole world, and for years its dye works turned the Noyyal river many colours and left farms downstream with water they could not use. In 2011 the Madras High Court ordered dyeing units shut until they cleaned and reused their water, and many now do.\n\nThen the cloth is cut and sewn, nearly always by hand at a machine, and most of the people sewing are young women. On 24 April 2013 a building full of clothing factories, Rana Plaza near Dhaka in Bangladesh, collapsed, and more than 1,100 workers died. Cracks had been seen in the walls the day before, and the workers had been ordered back in. After it, clothing brands and unions signed a binding agreement on fire and building safety that has made more than a thousand factories safer.\n\nPolyester and nylon are plastics, from the family you met in session 7. They need no field and little water, and they are strong and cheap. Each wash shakes loose tiny fibres, which are a large part of the microplastics now found in rivers and seas.\n\n'Fast fashion' means clothes made very cheaply to be bought often and worn little. By one estimate, the number of garments made in the world each year about doubled between 2000 and 2015, while the number of times each was worn fell.",
+     "unit": "sci.making-things.cloth"
+    },
+    {
+     "type": "know",
+     "title": "The economy of care",
+     "text": "When people count a country's wealth they add up what was bought and sold. A shirt bought is counted. A shirt mended at home is not. A meal in a restaurant is counted; a meal cooked for the family is not. Nor is fetching water, raising a child, nursing a sick parent, or sweeping the lane. In 1988 the New Zealand economist Marilyn Waring wrote a book, 'If Women Counted', showing that most of this uncounted work across the world is done by women, and that without it nothing else could run. India's own time-use survey of 2019 found that women spend several times as many hours a day on unpaid housework and care as men do.\n\nSome economists now call all the work of looking after people, things and places the economy of care. It uses little material and causes little pollution. Mending, cleaning a tank, composting, minding a seed store, repairing a cycle: these make what we have last longer, which is the opposite of taking more. If such work were shared fairly between men and women, and respected and paid where it is a job, a society could live well while using less.\n\nBorrowing and lending are part of it. One drill, ladder or pressure cooker can serve ten homes. A library is the same idea for books: one copy, hundreds of readers. S. R. Ranganathan, born in 1892 at Sirkazhi in Tamil Nadu, wrote five laws for libraries in 1931; the first is 'Books are for use'. In Kerala, P. N. Panicker joined 47 small village reading rooms into a library movement in 1945 that grew to thousands. The same thinking now gives toy libraries, tool libraries and seed libraries.\n\nIndia has old arts of making use last. Bengal's kantha, Maharashtra's godhadi and the kavand quilts of the Siddi women of Karnataka are all stitched from layers of worn-out saris and dhotis: nothing wasted, and often very beautiful.",
+     "unit": "sci.community.caring-for-others"
+    },
+    {
+     "type": "math",
+     "title": "The honest price of a thing",
+     "text": "Cost for each use = price ÷ number of uses. A repair adds to the price but adds far more to the uses.",
+     "worked": [
+      {
+       "t": "School shoes cost ₹600 and last 150 school days:",
+       "eq": "600 ÷ 150 = ₹4 a day"
+      },
+      {
+       "t": "At day 150 the sole comes loose. A cobbler stitches the sole for ₹60, and the shoes last 100 more days. Total cost and total days:",
+       "eq": "600 + 60 = ₹660; 150 + 100 = 250 days"
+      },
+      {
+       "t": "Cost for each day now:",
+       "eq": "660 ÷ 250 = ₹2.64 a day"
+      },
+      {
+       "t": "Without the repair, the family buys a second pair for the next 100 days:",
+       "eq": "600 + 600 = ₹1,200 for 300 days of shoes, of which 250 are used"
+      },
+      {
+       "t": "Money the repair saved over those 250 days:",
+       "eq": "1,200 − 660 = ₹540, and one pair of shoes not made"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You own {clothes} clothes and wore {worn} of them last month. What fraction did you wear? How many waited in the cupboard?",
+       "a": "{worn} out of {clothes} worn; {clothes} − {worn} waiting.",
+       "hint": "Subtract for the ones not worn."
+      },
+      {
+       "q": "A ₹300 bag is used every school day for 2 years (about 200 days a year). What is the cost for each day? What if a strap repair of ₹40 gives the bag a third year?",
+       "a": "300 ÷ 400 = 75 paise a day. With the repair: 340 ÷ 600, about 57 paise a day.",
+       "hint": "Count the days first."
+      },
+      {
+       "q": "Ten families on a street each need a ladder about twice a year. A ladder costs ₹2,000. How much is spent if each buys one, and if they share one?",
+       "a": "₹20,000 against ₹2,000. Sharing saves ₹18,000 and nine ladders.",
+       "hint": "Multiply for ten; one for sharing."
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "people",
+     "who": "Kalpona Akter; Meenakshi and Anshu Gupta; Martine Postma",
+     "when": "1990s to today",
+     "where": "Dhaka, Bangladesh; Delhi, India; Amsterdam, the Netherlands",
+     "text": "Kalpona Akter went to work in a clothing factory in Dhaka when she was twelve, sewing for very long hours. As a teenager she learned that the law gave workers rights, and she began to organise. She was dismissed and kept off the factories' hiring lists, and later jailed for a time. She now leads the Bangladesh Center for Workers Solidarity, and after Rana Plaza she travelled the world telling buyers what clothes cost the people who sew them. She does not ask people to stop buying clothes made in Bangladesh, because millions of women earn their living that way. She asks that the workers be safe and fairly paid.\n\nIn Delhi in 1999, Meenakshi Gupta and Anshu Gupta started Goonj with 67 pieces of their own clothing. Goonj collects used clothes and household things from cities, sorts and repairs them, and takes them to villages, where they are given as payment for work the villagers themselves choose to do, such as digging a well or mending a road. Its workers stitch what cannot be worn into school bags, mats and cloth pads.\n\nIn Amsterdam on 18 October 2009, the journalist Martine Postma held the first Repair Café: a hall, some tools, and neighbours good at fixing things, where anyone could bring a broken toaster or a torn coat and learn to mend it for free. There are now thousands of Repair Cafés in many countries, including one in Bengaluru started in 2015 by Purna Sarkar and Antara Mukherji.",
+     "credit": "India hardly needed the idea taught: the cobbler under the tree, the cycle-repair stall, the tailor who alters, the woman who trades steel vessels for old clothes, and the mobile-phone repairer are a repair economy older and larger than any café, and the people in it are seldom thanked."
+    },
+    {
+     "type": "open",
+     "q": "If everyone bought fewer new things and repaired the old, would that be good for the people who make things?",
+     "views": [
+      {
+       "who": "Garment workers' leaders such as Kalpona Akter",
+       "view": "Do not boycott us. Our jobs are how millions of women feed their families and win some independence. Demand fair pay and safe factories instead."
+      },
+      {
+       "who": "Degrowth thinkers",
+       "view": "The richest fifth of the world buys far more than it needs or uses. They should buy much less, pay much more for each thing, and the makers should be paid properly for fewer, better goods."
+      },
+      {
+       "who": "Many economists",
+       "view": "Poor countries grew richer by making things to sell. If rich buyers suddenly buy much less, the first to suffer will be workers in Bangladesh, India and Vietnam, unless other work is ready."
+      },
+      {
+       "who": "The right-to-repair movement, and India's government, which set up a right-to-repair portal in 2022",
+       "view": "Makers should have to sell spare parts and share repair manuals, and stop designing things that cannot be opened. Repair gives skilled local jobs in every town."
+      },
+      {
+       "who": "Some manufacturers",
+       "view": "Home repair of complicated things like phones and batteries can be unsafe, and designs are our property. Repairs should be done by trained, approved people."
+      },
+      {
+       "who": "Feminist economists such as Marilyn Waring",
+       "view": "Start by counting. If care and repair work were measured and valued, we would see that a good life depends on it far more than on new purchases."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the thing you mended, before and after, and show the stitches. Write: I own {clothes} clothes and wore {worn} last month; the oldest thing in our home is {oldest} years old. Then draw that oldest thing and write the names of everyone who has looked after that thing.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "changers",
+   "n": 11,
+   "title": "People who changed things, and how they argued",
+   "question": "How does one person, or one village, change what a whole country does?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In every session so far you have met people who changed something: Mayilamma at the factory gate, the waste-pickers of Pune, Anna Mani with her instruments, the sangham women with their seeds, Gaura Devi in the forest, Eunice Foote with her glass tubes. None of them began with power. Today you look at how change happens: what such people actually do, day after day. You will also see that good people who want the same thing can disagree sharply about how to get there, and that an argument about evidence, carried on honestly, is how everyone learns.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M16 40A4 4 0 1 0 24 40A4 4 0 1 0 16 40Z"
+       ],
+       [
+        "dark",
+        "M42 30A4 4 0 1 0 50 30A4 4 0 1 0 42 30Z"
+       ],
+       [
+        "dark",
+        "M42 52A4 4 0 1 0 50 52A4 4 0 1 0 42 52Z"
+       ],
+       [
+        "dark",
+        "M72 22A4 4 0 1 0 80 22A4 4 0 1 0 72 22Z"
+       ],
+       [
+        "dark",
+        "M72 40A4 4 0 1 0 80 40A4 4 0 1 0 72 40Z"
+       ],
+       [
+        "dark",
+        "M72 60A4 4 0 1 0 80 60A4 4 0 1 0 72 60Z"
+       ],
+       [
+        "thin",
+        "M24 38L42 31M39.0 30.8L42 31L40.0 33.2"
+       ],
+       [
+        "thin",
+        "M24 42L42 51M40.2 48.6L42 51L39.0 51.0"
+       ],
+       [
+        "thin",
+        "M50 28L72 23M69.1 22.3L72 23L69.7 24.9"
+       ],
+       [
+        "thin",
+        "M50 32L72 39M69.8 36.9L72 39L69.0 39.4"
+       ],
+       [
+        "thin",
+        "M50 54L72 59M69.7 57.1L72 59L69.1 59.7"
+       ],
+       [
+        "fill",
+        "M94 30H112V52H94Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        54,
+        "one"
+       ],
+       [
+        103,
+        26,
+        "a rule"
+       ],
+       [
+        60,
+        74,
+        "tell, show, measure, ask"
+       ]
+      ],
+      "caption": "One person on the left is linked by arrows to two people, and they to three more. On the right is a box marked 'a rule'. Underneath are the words tell, show, measure, ask."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ask someone who has seen it change",
+     "need": "The oldest person who will talk with you (a grandparent, a neighbour, a shopkeeper who has been there for decades), your notebook, and half an hour of their time. A second older person if you can, to compare.",
+     "steps": [
+      {
+       "t": "Ask what year they were born, and where they lived when they were your age."
+      },
+      {
+       "t": "Ask five questions, and write their answers in their own words. When you were my age: where did your water come from? What did your family throw away? What trees, birds and animals were here that are gone, and which have newly come? How hot were the summers, and when did the rains arrive? How did you travel to school or work?"
+      },
+      {
+       "t": "Ask: what one thing about this place is better now than then? What one thing is worse?"
+      },
+      {
+       "t": "Ask: did you ever see ordinary people here change something, by complaining, organising, building or refusing? What did they do, and did it work?"
+      },
+      {
+       "t": "Thank them. Later, read your notes and mark each answer M for 'a memory' and E for 'something I could check with evidence' (an old photograph, a record, a second person). Both are valuable, and they are not the same."
+      }
+     ],
+     "record": [
+      {
+       "k": "born",
+       "label": "Year the person was born",
+       "unit": ""
+      },
+      {
+       "k": "better",
+       "label": "The one thing they said is better now",
+       "unit": ""
+      },
+      {
+       "k": "worse",
+       "label": "The one thing they said is worse now",
+       "unit": ""
+      },
+      {
+       "k": "changed",
+       "label": "Something they saw ordinary people change",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the 1980s scientists found that gases from spray cans and fridges were destroying the ozone layer high in the air, which shields all life from the Sun's harmful rays. What happened next?",
+     "options": [
+      "Nothing: it was too big a problem",
+      "Every country in the world agreed to stop making those gases, and the ozone layer is healing",
+      "The gases turned out to be harmless"
+     ],
+     "answer": 1,
+     "why": "It is true, and it is worth remembering whenever someone says the world never agrees on anything. If you chose 'nothing', you have probably heard a lot of gloomy news, and gloomy news leaves this story out. The story is in the next box. It took thirteen years from the first warning to the treaty, and those years were filled with exactly the kind of argument you will read about today."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "People who know about it",
+      "steps": [
+       0,
+       20,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "weeks",
+      "unit": "people"
+     },
+     "do": "Suppose one person learns something true and important, and each week every person who knows tells one person who did not. Slide forward week by week to 20.",
+     "see": "After 10 weeks, about a thousand people know. After 20 weeks, about a million. Real news does not spread this neatly: some people do not listen, and some forget. But it shows why the slow, plain work of telling matters. Chipko spread from valley to valley on foot, through songs and village women's groups, and Appiko came south with people who walked from village to village for weeks. Nobody in these stories had a television channel. They had neighbours."
+    },
+    {
+     "type": "know",
+     "title": "How a change is won: the ozone story",
+     "text": "In 1974 two chemists in California, Mario Molina, who was from Mexico, and Sherwood Rowland, worked out on paper that gases called CFCs, used in spray cans and fridges, would drift up and break apart the ozone high in the air. The companies that made CFCs said there was no proof, and for years attacked the two scientists by name.\n\nIn 1985 three scientists of the British Antarctic Survey, Joe Farman, Brian Gardiner and Jonathan Shanklin, published measurements from the ground showing that the ozone above Antarctica was thinning dramatically each spring: the 'ozone hole'. In 1986 the American chemist Susan Solomon led an expedition to Antarctica, in winter, that showed how it happened: the gases did their damage on the surfaces of ice clouds.\n\nIn 1987 countries signed the Montreal Protocol, a treaty to stop making these gases, and strengthened it several times as the evidence grew. Richer countries paid into a fund to help poorer ones change their factories. In time every country in the world joined it. Chemists invented replacements. The ozone layer has begun to heal, and scientists expect it to return to its 1980 state over Antarctica around 2066.\n\nLook at the steps, because they are the same in every story today. Someone notices and measures. Others check the measurement, and doubt it, which is fair, until the evidence is strong. People who never read a science paper learn about it and care. Those who profit from things as they are resist. A rule is made, with fairness built in so that the poorer are helped. And then, for decades, somebody keeps measuring to see that the rule is kept.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "people",
+     "who": "Sugathakumari; and Sunita Narain",
+     "when": "1970s to today",
+     "where": "Thiruvananthapuram and Silent Valley, Kerala; Delhi",
+     "text": "In the 1970s the Kerala electricity board planned a dam on the Kunthi river that would drown Silent Valley, a rainforest in Palakkad district, one of the least disturbed in India, home to the lion-tailed macaque and thousands of other beings. Scientists and schoolteachers of the people's science movement, Kerala Sasthra Sahithya Parishad, studied the plan and argued that the power could be had in other ways. The poet Sugathakumari (1934–2020) gave the campaign its voice. Her poem 'Marathinu Stuthi', a hymn to a tree, was recited at meeting after meeting across the state, and she and other writers formed a society to defend nature. Many people in Kerala wanted the dam and the electricity, and said so angrily. After years of public debate the central government dropped the project in 1983, and Silent Valley became a national park. It was one of the first times in India that a large project was stopped by argument and evidence alone.\n\nSunita Narain joined the Centre for Science and Environment in Delhi in 1982, straight from school, and has led it for many years. Her way of working is to measure first and then publish. With Anil Agarwal she gathered India's old rainwater knowledge into a book, 'Dying Wisdom' (1997), which helped bring johads and tanks back into government plans. You have met her work on Delhi's air and on climate fairness. In 2003 her laboratory tested soft drinks sold in India and reported pesticide traces above European limits. The companies disputed the testing; a committee of Parliament examined the matter and upheld the laboratory's findings, and India set standards. Her critics in industry say she is too quick to alarm; her critics among activists say she is too ready to work with governments. She says the poor are the real environmentalists, because their lives depend directly on land, water and forest.",
+     "credit": "The Silent Valley campaign is often credited to famous scientists and to the Prime Minister who signed the order. It was carried for years by teachers, students and a poet, most of them unpaid."
+    },
+    {
+     "type": "people",
+     "who": "Vandana Shiva; Greta Thunberg and Ridhima Pandey",
+     "when": "1980s to today",
+     "where": "Dehradun, India; Stockholm, Sweden; Haridwar, Uttarakhand",
+     "text": "Vandana Shiva, born in Dehradun in 1952, studied physics and the philosophy of science. She wrote about the women of Chipko, and in 1991 started Navdanya, which runs seed banks and trains farmers to save seed and farm without factory chemicals. With others she campaigned against foreign patents on neem and on basmati rice, on the ground that Indian farmers had known those uses for centuries; the patents were later cancelled or cut back. Many people around the world honour her as a defender of small farmers. Many scientists say that some of what she says is wrong: that she has blamed farmers' suicides on genetically changed cotton without good evidence, and that she opposes crops, such as a rice with added vitamin A, that might help poor children. Both things can be true of one person. She has raised real questions about who owns seeds, and some of her factual claims have not stood up to checking. A careful listener takes each claim on its own evidence, whoever makes it.\n\nOn 20 August 2018 Greta Thunberg, fifteen years old, sat down outside Sweden's parliament with a hand-painted sign instead of going to school, to ask the government to keep its own climate promises. Other pupils joined, and within a year millions of young people in many countries were holding school strikes. Some leaders said children belonged in class. Others pointed out that young campaigners from poorer countries, such as Vanessa Nakate of Uganda, were doing the same work and getting far less notice. In India, Ridhima Pandey of Uttarakhand was nine when, in 2017, she brought a case asking the country's green court to make the government act on climate change; she had seen the floods of 2013 in her state. In 2019 she and Greta Thunberg were among sixteen children who took a complaint to the United Nations.",
+     "credit": "Children did not cause the problem and do not hold the power to fix it. What these young people did was ask the adults in charge, in public, to do what they had already promised."
+    },
+    {
+     "type": "history",
+     "title": "The Narmada: a fair telling of a hard argument",
+     "when": "1961 to 2017",
+     "text": "The Narmada flows west across Madhya Pradesh, Maharashtra and Gujarat to the sea. A plan was made for many dams along the river, the largest being the Sardar Sarovar dam in Gujarat, whose foundation stone was laid in 1961.\n\nThe case for it: Gujarat's north and west, Kutch and Saurashtra, and parts of Rajasthan are dry, and drought there meant thirst, dead cattle and families leaving home. The dam and its long canal were to bring drinking water to thousands of villages and many towns, water many lakh hectares of fields, and make electricity.\n\nThe case against: the lake behind the dam would drown the homes, fields and forests of tens of thousands of families in the valley, a great many of them Adivasi: Bhil, Bhilala, Tadvi and others. In the mid-1980s Medha Patkar, a social scientist, came to the valley to study the plan and found that many of the people to be moved had not even been told. She stayed. The movement she helped form with the villagers, the Narmada Bachao Andolan, held marches, fasts and sit-ins in which people refused to leave as the water rose. They asked first for fair resettlement, land for land, and later for the dam to be stopped. They argued that smaller works could bring water with far less harm.\n\nWhat happened: the World Bank, which had lent money, sent an independent review. Its report in 1992 found that resettlement and environmental planning were badly lacking, and the Bank's part in the project ended the next year. In 2000 the Supreme Court, by two judges to one, allowed the dam to be built, in stages, with each stage to wait until the families affected had been resettled. The dam reached its full height in 2017.\n\nWhere it stands: the canal does bring drinking water to a large part of Gujarat, including places that had none, and millions of people depend on it. Less land has been irrigated than was promised, because many small canals were not finished for years. Many displaced families received land and houses; many others say they received poor land, or money in place of land, or nothing, and some cases are still in court. Largely because of this struggle, India's rules now give people who are to be displaced more rights than before. People who have studied it for decades still disagree on whether it was worth it. Both sides were arguing for the lives of poor people."
+    },
+    {
+     "type": "open",
+     "q": "Was the Sardar Sarovar dam worth what it cost?",
+     "views": [
+      {
+       "who": "The Government of Gujarat",
+       "view": "Yes. Water from the Narmada reaches thousands of villages and towns that had none, has ended the yearly fear of drought for millions, and waters fields that were dust."
+      },
+      {
+       "who": "Medha Patkar and the Narmada Bachao Andolan",
+       "view": "No. Those who paid the price were mostly Adivasi and poor farming families who were not asked and were not properly resettled. The benefits were overstated and went first to cities, industries and better-off farmers."
+      },
+      {
+       "who": "The majority of the Supreme Court, 2000",
+       "view": "The dam serves a great public need and may go ahead, provided resettlement keeps pace with construction."
+      },
+      {
+       "who": "Justice S. P. Bharucha, the judge who disagreed",
+       "view": "The project had not been given a proper environmental clearance after full study. Work should stop until that is done."
+      },
+      {
+       "who": "The World Commission on Dams, 2000, on which Medha Patkar sat with engineers and dam builders",
+       "view": "Large dams have brought real benefits, but in too many cases at a cost to displaced people and rivers that was unacceptable and could have been avoided. No dam should be built without the agreement of the people affected."
+      },
+      {
+       "who": "Speaking for the river",
+       "view": "Fish such as the hilsa, who swim up from the sea to lay their eggs, the forests of the valley floor, and the river's own mouth, where the sea now pushes in, were given no say and no resettlement."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a timeline across two pages from the year {born}, when the person you interviewed was born, to today. Above the line write what they told you: what is better ({better}), what is worse ({worse}), and what they saw people change. Below the line add five dates from this journey that matter to you, with a name beside each. Mark with a star the one person from the whole journey you would most like to meet, and write your first question for them.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "n": 12,
+   "title": "Our family's plan",
+   "question": "Now that we know our home in numbers, what will we do, and what will we do together with our street?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open your notebook to the first page: the drawing of your home with arrows in and out and a lot of question marks. Turn the pages. You now know where your water comes from and how many litres you use. You know what a unit of electricity is and how many your home uses in a day. You know the weight of your waste, the story of your plate, the trees on your street and who lives in them, and the names of many people who changed things. Very few grown-ups know these numbers about their own homes. Today your family turns what you know into a plan: three things you will measure, and one thing you will share with your street.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 10H98V72H22Z"
+       ],
+       [
+        "thin",
+        "M30 24H90M30 36H90M30 48H90M30 60H70"
+       ],
+       [
+        "fill",
+        "M28 24A2 2 0 1 0 32 24A2 2 0 1 0 28 24Z"
+       ],
+       [
+        "fill",
+        "M28 36A2 2 0 1 0 32 36A2 2 0 1 0 28 36Z"
+       ],
+       [
+        "fill",
+        "M28 48A2 2 0 1 0 32 48A2 2 0 1 0 28 48Z"
+       ],
+       [
+        "red",
+        "M28 60A2 2 0 1 0 32 60A2 2 0 1 0 28 60Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        20,
+        "1. water"
+       ],
+       [
+        60,
+        32,
+        "2. electricity"
+       ],
+       [
+        60,
+        44,
+        "3. waste"
+       ],
+       [
+        60,
+        56,
+        "with our street"
+       ],
+       [
+        60,
+        78,
+        "our plan"
+       ]
+      ],
+      "caption": "A sheet of paper titled our plan, with four lines: water, electricity, waste, and a fourth line in another colour that says with our street."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Write the plan, measure again, and take one thing to the street",
+     "need": "Your whole notebook, a large sheet of paper, pens, everyone who lives in your home for half an hour, your compost pot, and the same bucket, scale and meter you used before.",
+     "steps": [
+      {
+       "t": "Hold a family meeting. Read out your numbers: water in a day ({waterday} litres), electricity units in a day (from {meter1}, {meter2} and {days}), wet and reject waste in a day ({wetg} g and {rejectg} g), single-use plastic in a day ({singleuse}), food left after a meal ({leftg} g). Ask everyone which numbers surprised them."
+      },
+      {
+       "t": "Together choose three things to measure and improve. For each, write four lines on the big sheet: the number now; the number we will try for; what exactly we will do; who will do it. Choose changes your family can truly keep up. A small change kept for a year beats a large one dropped in a week. Share the work fairly: it must not all land on one person."
+      },
+      {
+       "t": "Choose a date about four weeks away to measure all three again in exactly the same way. Write the date on the sheet and hang the sheet where everyone sees it."
+      },
+      {
+       "t": "Now the street. Choose one thing to share with neighbours. Some ideas: give a jar of your finished compost and show how the pot works; start a swap shelf or box for books, toys and clothes; make a watering rota for the street's trees in summer; learn your waste collector's name and agree as a street to hand over sorted, clean waste; lend out one tool; show your tree map and ask where a new tree is wanted; take your rain sum to the building's meeting."
+      },
+      {
+       "t": "Make a one-page poster or note about that one thing, with one real number from your own audit on it. With a grown-up, take it to at least three neighbours and listen to what they say. Write down their ideas and objections too."
+      },
+      {
+       "t": "On the measuring date, measure again and write the new numbers beside the old ones, whether they went down, stayed or went up. A plan that tells the truth is a good plan."
+      }
+     ],
+     "record": [
+      {
+       "k": "m1",
+       "label": "First thing your family will measure",
+       "unit": ""
+      },
+      {
+       "k": "m2",
+       "label": "Second thing",
+       "unit": ""
+      },
+      {
+       "k": "m3",
+       "label": "Third thing",
+       "unit": ""
+      },
+      {
+       "k": "street",
+       "label": "The one thing you shared with your street",
+       "unit": ""
+      },
+      {
+       "k": "homes",
+       "label": "Homes on your street or in your building",
+       "unit": "homes"
+      }
+     ],
+     "safety": "Visit neighbours with a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "One home saves 30 litres of water a day. If 20 homes on the street each do the same, how much is saved in a year?",
+     "options": [
+      "About 600 litres",
+      "About 11,000 litres",
+      "About 219,000 litres"
+     ],
+     "answer": 2,
+     "why": "30 litres × 20 homes is 600 litres a day, and 600 × 365 days is 219,000 litres a year, enough to fill a small swimming pool. If you chose 600, you stopped at one day, which is where most thinking stops. Two multiplications, by neighbours and by days, are what turn a small careful habit into something a river or an aquifer can feel."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "●",
+      "total": 30,
+      "pick": "Tap one dot for each home on your street or in your building. Then count again, tapping only the homes you spoke to."
+     },
+     "do": "Tap a dot for every home near you. Stop at {homes} if you counted them in the try. Think of each dot as a family with its own water, waste and electricity numbers.",
+     "see": "Your home is one dot. Whatever your family saves is multiplied by every dot that joins in. You do not need all of them. Studies of new habits, such as putting solar panels on roofs, find that people are far more likely to start when a neighbour they can see has already done it. One home that measures and shares can be the start."
+    },
+    {
+     "type": "know",
+     "title": "What a home can do, and what it cannot",
+     "text": "Be clear-eyed about size. A careful family can cut its own water, waste and electricity by a real amount, save money, and make the lives of the waste collector, the neighbours and the street's trees and birds better at once. That is worth doing for its own sake.\n\nA family cannot, by itself, change how India makes electricity, whether the town has buses and footpaths, what packaging companies use, or how much the world's richest people burn. Those are decided by governments, companies and courts. No child and no poor family should ever feel that the Earth's troubles are their fault, or that saving a bucket of water settles the matter.\n\nBut look back at who changed those bigger things in this journey. They were ordinary people who knew their own place in numbers and details, and who then acted together: a village assembly, a union of waste-pickers, a women's seed group, a street that counted its trees. The steps between one home and a country are the street, the school, the ward or panchayat, the town, the state. At each step there are people whose job is to listen: a ward councillor, a panchayat member, a village assembly open to every adult. Grown-ups have a vote. Children have questions, numbers and a voice, and a letter from a child with a measured fact in it gets read.\n\nAnd remember who else the plan is for. The sparrow on the ledge, the tree outside, the fish downstream of your drain and the earthworms in your compost never signed up to anything. A good plan asks, for each change: is this better for them as well?",
+     "unit": "sci.environment.caring"
+    },
+    {
+     "type": "math",
+     "title": "Before and after, and multiplying up",
+     "text": "A plan is tested with two measurements taken the same way, and a subtraction. Then multiplication shows what the change is worth.",
+     "worked": [
+      {
+       "t": "A home used 480 litres of water a day. After a month of the plan it uses 420. Saved each day:",
+       "eq": "480 − 420 = 60 litres"
+      },
+      {
+       "t": "As a fraction of the starting amount:",
+       "eq": "60 out of 480 = 1/8"
+      },
+      {
+       "t": "Saved in a year:",
+       "eq": "60 × 365 = 21,900 litres"
+      },
+      {
+       "t": "The home used 6 units of electricity a day and now uses 5. At ₹6 a unit (a practice figure), money saved in a year:",
+       "eq": "1 × 365 × 6 = ₹2,190"
+      },
+      {
+       "t": "Reject waste fell from 150 g a day to 100 g. In a year that is:",
+       "eq": "50 × 365 = 18,250 g, about 18 kg less for the dump"
+      },
+      {
+       "t": "If 12 homes on the street do the same with waste:",
+       "eq": "18 × 12 = 216 kg a year"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Write your own before-and-after for one of your three numbers when the measuring date comes. How much changed each day, and what is that in a year?",
+       "a": "After minus before, then × 365.",
+       "hint": "Measure the same way both times, or the comparison is not fair."
+      },
+      {
+       "q": "Your street has {homes} homes. If each saved what your home saved, what would the street save in a year?",
+       "a": "Your yearly saving × {homes}.",
+       "hint": "One more multiplication."
+      },
+      {
+       "q": "One of your numbers went up, not down. Is the plan a failure?",
+       "a": "No. First ask why: guests, a hot month, a mistake in measuring? Then decide whether to change the plan or the target. Scientists learn most from results they did not expect.",
+       "hint": "A week or a month is a sample; samples vary."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Streets, villages and towns that did it together",
+     "when": "2006 to today",
+     "where": "Kerala, Karnataka, Tamil Nadu, Chhattisgarh, Rajasthan",
+     "text": "In Kerala, tens of thousands of women in green uniforms, the Haritha Karma Sena, go from house to house in nearly every panchayat and town collecting clean plastic and other dry waste for a small monthly fee. They are members of Kudumbashree, the state's network of women's neighbourhood groups, and the work is theirs to run.\n\nIn Ambikapur, Chhattisgarh, the town handed its waste to women's self-help groups in 2015. Several hundred women collect from every door, sort the waste into dozens of kinds at neighbourhood centres and sell it. The town's old dump was closed and the site turned into a park.\n\nIn Bengaluru, the writer Usha Rajagopalan and her neighbours watched Puttenahalli lake turn into a rubbish pit. Around 2010 they formed a trust, raised money, and persuaded the city to restore the lake and let residents look after it. Birds of many dozens of kinds have returned.\n\nIn Odanthurai, a village panchayat near Coimbatore in Tamil Nadu, the panchayat president R. Shanmugam and the village took a bank loan in the mid-2000s and bought their own wind turbine, which powers the village's street lights and water pumps and sells the rest.\n\nIn Meenangadi, in Kerala's Wayanad hills, the panchayat set out in 2016 to become carbon-neutral: it counted the whole panchayat's emissions, as you counted your home's, and among other things pays farmers a yearly sum for each tree they keep standing.\n\nIn Piplantri, Rajasthan, since 2006 the village plants 111 trees each time a girl is born and puts aside money in her name, a custom begun by the sarpanch Shyam Sundar Paliwal in memory of his daughter Kiran.",
+     "credit": "Almost none of these names are known outside their districts. Most of the people doing the daily work are women, and much of it is the unglamorous kind: collecting, sorting, watering, counting, turning up every week."
+    },
+    {
+     "type": "open",
+     "q": "Does what one family does really matter?",
+     "views": [
+      {
+       "who": "The climate scientist Michael Mann",
+       "view": "Be careful. The idea of a personal 'carbon footprint' was pushed hard by an oil company's advertising in the 2000s, and it can shift blame from large polluters to ordinary people. What counts most is changing laws and energy systems."
+      },
+      {
+       "who": "Elinor Ostrom, in her last writings on climate",
+       "view": "Do not wait for one big worldwide answer. Action at many levels at once, homes, streets, towns, states and countries, each learning from the others, is how hard shared problems get solved."
+      },
+      {
+       "who": "Sunita Narain",
+       "view": "Most Indian families already live lightly. The duty to cut lies first with the rich, in India and in the world. But everyone has the right and the need to protect their own water, air and land."
+      },
+      {
+       "who": "Researchers who study how habits spread",
+       "view": "People copy the neighbours they can see. One visible example on a street does far more than its own small saving."
+      },
+      {
+       "who": "People who practise a faith or a tradition of care, among them Bishnoi, Jain, Buddhist and many Adivasi communities",
+       "view": "It matters because it is right, whether or not it changes the totals. How you treat water, a tree or an animal is part of who you are."
+      },
+      {
+       "who": "You",
+       "view": "You have measured a home for twelve sessions. You are now one of the people whose view counts. Write it in your book."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make the last pages of your book. Copy your family's plan: three things to measure ({m1}, {m2}, {m3}), the numbers now, the numbers you are trying for, and the measuring date. Stick in or redraw the poster about what you shared with your street ({street}). Leave a blank table headed 'One month later' and 'One year later'. On the very last page, write a letter to yourself to open in one year: what you measured, what surprised you, and what you hope your home and street will be like.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "Our Home and the Earth: My Field Book",
+  "closing": "By the end the child has a book that no one else could have written: a drawing of their home with everything that comes in and goes out; a map of their water from source to drain with one day's litres counted; three weighed piles of waste and a compost pot's diary; a solar cooker they built and timed, and their home's electricity worked out from two meter readings; a traced plate of food; a census of the street's trees and who lives in them; a float-test chart of plastics; a model of the Earth's blanket with its limits written down; a ten-minute traffic count and their own pulse; a mended thing; an elder's memories set on a timeline; and a family plan with three measured numbers and one thing shared with the street, with a page left open for the same measurements a year later."
+ }
+}

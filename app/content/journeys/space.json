@@ -1,0 +1,3100 @@
+{
+ "id": "space",
+ "name": "Space",
+ "for": [
+  "Space",
+  "Celestial Bodies"
+ ],
+ "match": [
+  "space",
+  "star",
+  "stars",
+  "planet",
+  "planets",
+  "moon",
+  "sun",
+  "galaxy",
+  "astronomy",
+  "telescope",
+  "rocket",
+  "constellation",
+  "solar system",
+  "comet",
+  "universe"
+ ],
+ "about": "Twelve sittings that take a child who loves the sky from finding north by the pole star and the Moon's changing face, through the Sun as a star, a true-to-scale solar system on a strip of paper, how distances and ingredients of stars are known, orbits and rockets, shooting stars and comets, the lives of stars, the Milky Way and the size of things, the expanding universe and what nobody yet understands, the question of life elsewhere, to a family sky night. Each sitting has something real to do with things from home, the people and history behind the ideas (Aryabhata, Leavitt, Saha, Chandrasekhar, ISRO's scientists and many more), and a page for a book the child keeps.",
+ "sessions": [
+  {
+   "id": "north",
+   "n": 1,
+   "title": "Which way is north when it is dark?",
+   "question": "How can I find north and find my way by the stars, and what do people in India and all over the world see up there?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look up on a clear night, a little while after sunset, once your eyes have got used to the dark. The stars are not scattered at random. Some of them sit in patterns that people everywhere have noticed and named. In India, seven bright stars shaped like a ladle or a bullock cart are the Saptarishi, the seven sages. One faint star near them hardly moves all night. That star is called Dhruva, the steady one, and it shows where north is.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "fill",
+        "M57.6 24A2.4 2.4 0 1 0 62.4 24A2.4 2.4 0 1 0 57.6 24Z"
+       ],
+       [
+        "fill",
+        "M34.2 64A1.8 1.8 0 1 0 37.8 64A1.8 1.8 0 1 0 34.2 64Z"
+       ],
+       [
+        "fill",
+        "M28.2 74A1.8 1.8 0 1 0 31.8 74A1.8 1.8 0 1 0 28.2 74Z"
+       ],
+       [
+        "fill",
+        "M46.2 78A1.8 1.8 0 1 0 49.8 78A1.8 1.8 0 1 0 46.2 78Z"
+       ],
+       [
+        "fill",
+        "M52.2 66A1.8 1.8 0 1 0 55.8 66A1.8 1.8 0 1 0 52.2 66Z"
+       ],
+       [
+        "fill",
+        "M68.2 64A1.8 1.8 0 1 0 71.8 64A1.8 1.8 0 1 0 68.2 64Z"
+       ],
+       [
+        "fill",
+        "M84.2 60A1.8 1.8 0 1 0 87.8 60A1.8 1.8 0 1 0 84.2 60Z"
+       ],
+       [
+        "fill",
+        "M98.2 64A1.8 1.8 0 1 0 101.8 64A1.8 1.8 0 1 0 98.2 64Z"
+       ],
+       [
+        "dark",
+        "M30 74L48 78L54 66L36 64L30 74"
+       ],
+       [
+        "thin",
+        "M54 66L70 64L86 60L100 64"
+       ],
+       [
+        "fold",
+        "M30 74L36 64L60 24"
+       ],
+       [
+        "fill",
+        "M88.1 57A0.9 0.9 0 1 0 89.9 57A0.9 0.9 0 1 0 88.1 57Z"
+       ]
+      ],
+      "text": [
+       [
+        64,
+        19,
+        "Dhruva"
+       ],
+       [
+        4,
+        86,
+        "Saptarishi, the seven sages"
+       ],
+       [
+        76,
+        52,
+        "Vasistha and Arundhati"
+       ]
+      ],
+      "caption": "Seven bright stars form a ladle. A dashed line through the two stars at the end of the ladle's cup points to a faint star, Dhruva, the pole star, which marks north. The middle star of the handle has a tiny partner beside it, the pair that Indian tradition calls Vasistha and Arundhati."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find north and draw your own star map",
+     "need": "A clear evening, a grown-up to come outside with you, paper, a pencil, a clipboard or a hard book to lean on, a torch with a red cloth or red paper over it (red light spoils your night eyes less), and your own fist.",
+     "steps": [
+      {
+       "t": "Before it gets dark, find where the Sun sets. Stand facing it. That is west. Now stretch your arms out: your right hand points roughly north and your left hand south. A phone compass can check you. Pick something on the north horizon, such as a tree or a building, and remember it."
+      },
+      {
+       "t": "After dark, go to a spot away from bright lamps. Wait ten minutes without looking at any screen. Your eyes slowly open up and many more stars appear."
+      },
+      {
+       "t": "Look north. If you can see the Saptarishi (the Big Dipper), find the two stars at the end of its cup, the ones farthest from the handle. Follow the line they make upward, about five times the gap between them, to a star that is bright enough but not blazing. That is Dhruva. From the far south of India the ladle sits low or may be hidden by the horizon at some times of year. If you cannot find it, use your north mark from step 1 and look up from it."
+      },
+      {
+       "t": "Measure how high Dhruva is. Hold your arm straight and make a fist. One fist is about 10 degrees of sky. Count fists, one on top of the other, from the north horizon up to Dhruva. Write the number, even if it is a part of a fist (say, one and a half)."
+      },
+      {
+       "t": "Draw a star map. Put a small cross in the middle of your paper for Dhruva and mark north at the top. Using the red torch only to see the paper, draw the five or six brightest stars you can see, in the right places around it, and join any that look like a shape. Give each shape your own name."
+      },
+      {
+       "t": "Wait one hour (do something else nearby, or come back). Look again at the same stars. Draw them in a different colour on the same map, using Dhruva as the pin. What moved, and what did not?"
+      }
+     ],
+     "record": [
+      {
+       "k": "fists",
+       "label": "Fists from the north horizon up to Dhruva",
+       "unit": "fists"
+      },
+      {
+       "k": "mark",
+       "label": "What is on the north horizon, under Dhruva (a word)",
+       "unit": ""
+      },
+      {
+       "k": "starsMap",
+       "label": "Stars you drew on your map",
+       "unit": "stars"
+      }
+     ],
+     "safety": "Go out with a grown-up, to a safe place such as a terrace, a yard or an open field, never alone in the dark. Look for steps and holes before it is fully dark."
+    },
+    {
+     "type": "predict",
+     "q": "You watch the sky for a whole hour. What happens to Dhruva, the pole star?",
+     "options": [
+      "It moves across the sky like the Moon does, from east to west",
+      "It hardly moves, and the other stars slowly turn around it",
+      "It sets and rises again like the Sun"
+     ],
+     "answer": 1,
+     "why": "It hardly moves. The Earth spins around a line through the north and south poles, and that line points almost straight at Dhruva. A star that sits right on that line has nowhere to go, so the others seem to circle it, about 15 degrees every hour, one full turn in a day. If your second drawing showed {starsMap} stars, the ones you drew should have all turned the same way around the same pin."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Where you live: how far north you are",
+      "min": 8,
+      "max": 35,
+      "start": 13,
+      "unit": "degrees north",
+      "show": [
+       {
+        "at": [
+         8,
+         11
+        ],
+        "say": "Far south India. Kanyakumari is about 8 degrees north. Dhruva is less than one fist above the north horizon, so a hill, a tree or a building can hide it."
+       },
+       {
+        "at": [
+         12,
+         15
+        ],
+        "say": "Chennai and Bengaluru are about 13 degrees north. Dhruva is about one and a bit fists high."
+       },
+       {
+        "at": [
+         16,
+         19
+        ],
+        "say": "Hyderabad (about 17) and Mumbai (about 19). Dhruva is about two fists above the horizon."
+       },
+       {
+        "at": [
+         20,
+         26
+        ],
+        "say": "Bhubaneswar, Nagpur, Kolkata and Ahmedabad lie in this band. Dhruva is between two and a half fists high."
+       },
+       {
+        "at": [
+         27,
+         30
+        ],
+        "say": "Jaipur, Lucknow, Delhi (about 29) and Dehradun. Dhruva is close to three fists high."
+       },
+       {
+        "at": [
+         31,
+         35
+        ],
+        "say": "Chandigarh, Srinagar and Leh (about 34). Dhruva is more than three fists above the horizon."
+       }
+      ]
+     },
+     "do": "Slide to the place where you live, or where your grandparents live. Then slide to somewhere far north or far south.",
+     "see": "The height of Dhruva above the north horizon is the same as how far north of the equator you stand. Walk north and Dhruva climbs; at the North Pole it would be overhead. This is how sailors could tell their latitude from the sky. Compare it with your own count of {fists} fists (one fist is about 10 degrees)."
+    },
+    {
+     "type": "know",
+     "title": "Why one star stays still, and what the sky is made of",
+     "text": "The stars look as if they are painted on a great dome turning over us. They are not. They are suns, almost all far, far beyond the Solar System, and it is the Earth that turns. Turning once in a day, we face a different part of space each hour, and so stars rise in the east and set in the west, just as the Sun does.\n\nThe Earth spins on a line through its poles. Extended into space, that line points very near a star in the Little Bear, called Polaris in English and Dhruva Tara in Sanskrit and several Indian languages. It is not the brightest star in the sky, only a medium bright one, which is why the Saptarishi help us to find it. It is really within less than one degree of the true north point.\n\nThe pole star will not be the pole star forever. The Earth wobbles very slowly, like a spinning top, taking about 26,000 years for one wobble. In the time of the pyramids the pole was near another star, Thuban, and in about 12,000 years the north will point near a very bright star, Vega.\n\nSouth of the equator no bright star marks the south. People there use a small cross of four stars called Crux, the Southern Cross. From the far south of India it can be seen low in the south on some evenings of the year.\n\nA star pattern, a constellation, is a shape that people have drawn between stars that look close together. The stars of one pattern are usually at very different distances. The shape is a story and a map, not a real object in space.",
+     "unit": "sci.sky.stargazing"
+    },
+    {
+     "type": "math",
+     "title": "Fists, degrees and a full circle",
+     "text": "A full turn is 360 degrees. Your closed fist, at arm's length, covers about 10 degrees of sky. Your thumb's width is about 2 degrees. These are good enough for measuring on any sky.",
+     "worked": [
+      {
+       "t": "The Earth takes one day, 24 hours, to turn 360 degrees. In one hour, a star near Dhruva moves",
+       "eq": "360 ÷ 24 = 15 degrees"
+      },
+      {
+       "t": "Delhi is about 29 degrees north. In fists, Dhruva's height is",
+       "eq": "29 ÷ 10 = 2.9 fists"
+      },
+      {
+       "t": "Kanyakumari is about 8 degrees north, so Dhruva is",
+       "eq": "8 ÷ 10 = 0.8 of a fist"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many degrees does a star move round Dhruva in 4 hours? How many fists is that?",
+       "a": "4 × 15 = 60 degrees, which is 6 fists of sky.",
+       "hint": "15 degrees each hour."
+      },
+      {
+       "q": "You measured {fists} fists. Multiply by 10: how many degrees is that? Look up the latitude of your town. Are they close?",
+       "a": "They should be within a few degrees. A fist is only a rough measure, so being off by 5 degrees is fine.",
+       "hint": "fists × 10 = degrees."
+      },
+      {
+       "q": "A friend says Dhruva is 4 fists high where they live. About how far north of the equator is their town?",
+       "a": "About 40 degrees north, so far north of any place in India.",
+       "hint": "Degrees = fists × 10."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mau Piailug (1932 to 2010) and Nainoa Thompson",
+     "when": "1976",
+     "where": "Satawal (Micronesia), Hawaii and Tahiti",
+     "text": "Mau Piailug was a master navigator from the tiny island of Satawal, who learned from his elders how to cross the open Pacific with no compass, no map and no instrument, using the rising and setting places of stars, the swell of the waves and the flights of birds. In 1976 he guided the canoe Hōkūle‘a from Hawaii to Tahiti, more than 4,000 kilometres, using only these. He then taught the Hawaiian Nainoa Thompson, who became a navigator in his turn. The voyage helped many people to see that islanders of the Pacific had planned their journeys with great knowledge, and had not simply drifted.",
+     "credit": "Earlier western writers often said the islands were settled by drifting or by accident. Pacific navigators and the Polynesian Voyaging Society, with scientists such as Ben Finney, showed this was knowledge handed down by many people over many generations."
+    },
+    {
+     "type": "history",
+     "title": "The Moon's twenty-seven houses",
+     "when": "in the oldest Sanskrit texts, over 2,500 years ago, and still used today",
+     "text": "The Moon goes once round the sky against the stars in a little over 27 days. Observers in India divided this path into 27 stretches, one for each night of the Moon's journey, and named the star groups in each: Ashwini, Bharani, Krittika, Rohini and on to Revati. These are the nakshatras, and the first lists of them are found in the oldest Sanskrit texts, the Vedas. In Tamil, Telugu, Kannada and Malayalam they are the natchathiram or nakshatram, and for many families the star the Moon was in on the day a child was born is part of the child's name and the family's calendar. Other peoples made something like it: Chinese astronomers had 28 lunar mansions, and Arabic ones had 28 manzils. Three different peoples looked at the same Moon crossing the same stars and each made a map of the Moon's road. Rohini is the bright reddish star Aldebaran, in Taurus, and the Moon passes close to it."
+    },
+    {
+     "type": "open",
+     "q": "Whose sky is the sky map? Who gets to name the stars, and which pictures should we keep?",
+     "views": [
+      {
+       "who": "The International Astronomical Union (IAU)",
+       "view": "In 1922 and 1930 it fixed 88 shared regions of the sky so that astronomers anywhere in the world can say exactly where something is. These regions are mostly based on Greek and Roman stories."
+      },
+      {
+       "who": "Indian astronomers and sky watchers",
+       "view": "The nakshatras and the seven sages are older or as old as many of the western shapes, and many people want them taught as equal maps rather than as folk stories."
+      },
+      {
+       "who": "Aboriginal Australian peoples and other Indigenous groups",
+       "view": "They also see dark patterns in the Milky Way, such as the Emu in the Sky, where the shape is made of dark dust and not of bright stars. They argue that a map of only the bright dots misses half of what people have seen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or draw your two star maps (before and after an hour) on one page. Mark north, Dhruva, the horizon mark, and the number of fists. Name your own star shapes and tell the story of one of them.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "n": 2,
+   "title": "Why the Moon changes shape",
+   "question": "Why does the Moon grow and shrink every month, and why does it always show me the same face?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you drew a star map. The stars stay in their places night after night. The Moon does not: it is a thin curve one week, a bright round plate another, and gone altogether some nights. And yet it always shows you the same dark patches, like a face looking at you. Each night it also rises a little later than the night before. Something steady must be behind all this change.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M5 32A9 9 0 1 0 23 32A9 9 0 1 0 5 32Z"
+       ],
+       [
+        "thin",
+        "M28 32A9 9 0 1 0 46 32A9 9 0 1 0 28 32Z"
+       ],
+       [
+        "fill",
+        "M37 23A9 9 0 0 1 37 41A4.5 9 0 0 0 37 23Z"
+       ],
+       [
+        "thin",
+        "M51 32A9 9 0 1 0 69 32A9 9 0 1 0 51 32Z"
+       ],
+       [
+        "fill",
+        "M60 23A9 9 0 0 1 60 41Z"
+       ],
+       [
+        "thin",
+        "M74 32A9 9 0 1 0 92 32A9 9 0 1 0 74 32Z"
+       ],
+       [
+        "fill",
+        "M83 23A9 9 0 0 1 83 41A4.5 9 0 0 1 83 23Z"
+       ],
+       [
+        "thin",
+        "M97 32A9 9 0 1 0 115 32A9 9 0 1 0 97 32Z"
+       ],
+       [
+        "fill",
+        "M97 32A9 9 0 1 0 115 32A9 9 0 1 0 97 32Z"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        52,
+        "new"
+       ],
+       [
+        29,
+        52,
+        "crescent"
+       ],
+       [
+        52,
+        52,
+        "half"
+       ],
+       [
+        75,
+        52,
+        "gibbous"
+       ],
+       [
+        98,
+        52,
+        "full"
+       ]
+      ],
+      "caption": "The Moon through a month: new Moon (not seen), a thin crescent, a half Moon, a gibbous Moon (more than half lit) and a full Moon. The bright part grows and then shrinks."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Be the Earth, and drop a meteorite",
+     "need": "A room that can be made dark, one lamp with a bare bulb (no shade) on a table, a ball or a round fruit such as an orange stuck on a pencil, a tray, flour, a spoon of cocoa powder or ground pepper, three marbles or small stones of different sizes, a ruler, a pencil and paper.",
+     "steps": [
+      {
+       "t": "Part A, the phases. Put the lamp at one side of the dark room. You are the Earth: your head is the Earth. The ball, held out at arm's length on its pencil, is the Moon. Always hold it above the level of your head so your own shadow does not fall on it."
+      },
+      {
+       "t": "Stand with your back to the lamp and hold the ball out in front. Look at the ball. Which part is lit? Now turn slowly, left, keeping the ball at arm's length in front of you. Stop four times, when the lamp is at your right, in front of you, at your left and behind you. Draw the lit part of the ball each time."
+      },
+      {
+       "t": "Write down where the ball was (in front of the lamp, beside it, or across from it) when it looked completely round and bright, and when it showed only a thin edge or nothing."
+      },
+      {
+       "t": "Part B, the craters. Fill the tray with about two fingers of flour. Smooth it. Sprinkle cocoa powder lightly on top, so you can see the colours move."
+      },
+      {
+       "t": "Drop the smallest marble from 20 cm above the flour, and lift it out with a spoon. Measure the width of the hole (the crater), and look at the cocoa 'rays' thrown out around it."
+      },
+      {
+       "t": "Drop the same marble from 40 cm, and then the biggest one from 20 cm. Measure each crater and write it down. Which makes the bigger crater, a faster marble or a heavier one?"
+      },
+      {
+       "t": "On the next clear night, and for a few nights after, look at the Moon after sunset. Draw its shape each night and write down when it rose, if you can find the time."
+      }
+     ],
+     "record": [
+      {
+       "k": "fullspot",
+       "label": "Where was the ball when it looked completely round (a short phrase)",
+       "unit": ""
+      },
+      {
+       "k": "c20",
+       "label": "Crater width: small marble dropped from 20 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "c40",
+       "label": "Crater width: same marble dropped from 40 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "cbig",
+       "label": "Crater width: big marble dropped from 20 cm",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Do not touch the bulb, which can get hot. Never shine a torch or lamp into anyone's eyes. Put the tray on newspaper to keep the floor clean."
+    },
+    {
+     "type": "predict",
+     "q": "Why do we see the Moon as a crescent, a half and a full circle?",
+     "options": [
+      "The Earth's shadow covers part of the Moon",
+      "The Moon turns itself on and off like a lamp",
+      "We see more or less of the Moon's sunlit half as the Moon goes round the Earth"
+     ],
+     "answer": 2,
+     "why": "The third. Half of the Moon is always lit by the Sun, just as half of the Earth is always in daylight. As the Moon goes round the Earth we look at that lit half from different sides. Your ball did exactly this: {fullspot}. The Earth's shadow falls on the Moon only in a lunar eclipse, a rare event that is a different thing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Days since the new Moon",
+      "min": 0,
+      "max": 29,
+      "start": 0,
+      "unit": "days",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "New Moon. The Moon is between us and the Sun, so the side facing us is dark. In the Indian calendar this is Amavasya."
+       },
+       {
+        "at": [
+         2,
+         6
+        ],
+        "say": "A thin crescent in the western sky after sunset, growing each night. This half of the month, as the Moon grows, is called Shukla Paksha."
+       },
+       {
+        "at": [
+         7,
+         8
+        ],
+        "say": "First quarter: a half Moon, seen high in the evening. We see half of the lit half, so half of the round face."
+       },
+       {
+        "at": [
+         9,
+         13
+        ],
+        "say": "Gibbous: more than half lit and growing."
+       },
+       {
+        "at": [
+         14,
+         15
+        ],
+        "say": "Full Moon (Purnima). The Earth is between the Sun and Moon, so the whole face is lit. It rises as the Sun sets."
+       },
+       {
+        "at": [
+         16,
+         21
+        ],
+        "say": "Waning: the Moon shrinks and rises later and later, after the evening. This half is Krishna Paksha."
+       },
+       {
+        "at": [
+         22,
+         23
+        ],
+        "say": "Last quarter: a half Moon again, lit on the other side. It rises near midnight."
+       },
+       {
+        "at": [
+         24,
+         29
+        ],
+        "say": "A thin waning crescent in the east before sunrise, getting thinner until the next new Moon."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 29 slowly. Stop at the full Moon and at both half Moons and say, out loud, where the Sun, Earth and Moon are lined up.",
+     "see": "The Moon takes about a month to go through the whole cycle. Half is always lit; the shape depends on how much of the lit half faces us. Compare with the four drawings you made in your room."
+    },
+    {
+     "type": "know",
+     "title": "The Moon: a neighbour that faces us, and tugs the sea",
+     "text": "The Moon is about a quarter as wide as the Earth (about 3,500 kilometres across) and about 384,000 kilometres away. It has no light of its own. It shines by the Sun's light bouncing off it. People in India understood this long ago: Aryabhata wrote, in the Aryabhatiya in 499 CE, that the Moon and the planets shine by the light of the Sun.\n\nThe Moon turns once on its own axis in the same time that it goes once round the Earth. That is why one face, with its dark patches, is always towards us. The far side is not dark, it gets as much sunshine as the near side. We simply never see it from Earth.\n\nThe Moon is covered with round holes, craters, made when pieces of rock and metal hit it. The Earth was hit as often, but we have air, rain, wind and moving land to wear the craters away. The Moon has almost no air and no weather, so its craters stay for billions of years. The big dark patches, which people call the Moon's face, are wide plains of old lava.\n\nThe Moon pulls on the Earth, and the sea is free to move, so water heaps up on the side facing the Moon and also on the side away from it. As the Earth turns we pass through these heaps, giving two high tides a day, about 12 hours and 25 minutes apart. At new Moon and full Moon the Sun and Moon pull together and the tides are strongest. These are spring tides, which has nothing to do with the season.",
+     "unit": "sci.sky.moon-phases"
+    },
+    {
+     "type": "math",
+     "title": "Why the Moon rises later each night",
+     "text": "The Moon goes once round the Earth against the stars in about 27.3 days. Meanwhile the Earth turns once in 24 hours. In one day the Moon moves on a little, so the Earth has to turn a little extra before the Moon appears again.",
+     "worked": [
+      {
+       "t": "The Moon's own motion across the sky each day:",
+       "eq": "360 ÷ 27.3 ≈ 13.2 degrees"
+      },
+      {
+       "t": "The Earth turns 15 degrees every hour, so the extra turning needs",
+       "eq": "13.2 ÷ 15 ≈ 0.88 hours, about 53 minutes"
+      },
+      {
+       "t": "So the Moon rises about 50 minutes later every night, on average. The time from one moonrise to the next is about 24 hours and 50 minutes, and that is also why high tides come about 50 minutes later each day."
+      }
+     ],
+     "ask": [
+      {
+       "q": "The Moon rises at 7:00 pm today. About when will it rise tomorrow and the day after?",
+       "a": "About 7:50 pm tomorrow and about 8:40 pm the day after.",
+       "hint": "Add about 50 minutes each night."
+      },
+      {
+       "q": "Use your three crater widths. How much wider was the crater from a drop of 40 cm ({c40} cm) than from 20 cm ({c20} cm)? And what did the big marble do ({cbig} cm)?",
+       "a": "Compare by subtraction or by dividing. Faster and heavier things both make bigger craters, because they carry more energy.",
+       "hint": "Subtract the smaller from the larger."
+      },
+      {
+       "q": "The Moon takes about 29.5 days from full Moon to full Moon. The Indian calendar divides this into 30 tithis. About how long is one tithi?",
+       "a": "About 29.5 ÷ 30 ≈ 0.98 days, nearly a day. Real tithis are not all the same length, because the Moon moves at changing speeds.",
+       "hint": "Divide days by 30."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mylswamy Annadurai, P. Veeramuthuvel and Carle Pieters",
+     "when": "2008 and 2023",
+     "where": "Bengaluru, Sriharikota, and Providence in the USA",
+     "text": "Mylswamy Annadurai, from a village near Pollachi in Tamil Nadu, led India's first Moon mission, Chandrayaan-1, launched in October 2008. A small probe from it landed on the Moon, and an instrument on board, the Moon Mineralogy Mapper built by a NASA team led by Carle Pieters, found signs of water in the Moon's dust, reported in 2009. Chandrayaan-3 landed near the Moon's south pole on 23 August 2023, a place no one had landed before, and its project director was P. Veeramuthuvel, from Villupuram in Tamil Nadu. India became the fourth country to land on the Moon.",
+     "credit": "Thousands of engineers, many of them women, built these missions. Carle Pieters, a woman scientist, led the team that built the instrument which found the water signs, and her name is easy to miss in the story of the mission."
+    },
+    {
+     "type": "history",
+     "title": "Who first drew the Moon's mountains?",
+     "when": "1609",
+     "text": "In 1609 and 1610 the Italian Galileo Galilei turned a new telescope on the Moon and drew mountains and craters, showing the Moon was a world and not a smooth silver plate. A few months before him, in July 1609, the English mathematician and astronomer Thomas Harriot drew the Moon with a smaller telescope of his own. Harriot's drawing was not printed, and Galileo's was, and so most people remember only Galileo. Many centuries earlier Indian and Arab astronomers had worked out the Moon's motion precisely without any telescope, using naked-eye watching and careful tables."
+    },
+    {
+     "type": "open",
+     "q": "How did the Moon form?",
+     "views": [
+      {
+       "who": "William Hartmann and Donald Davis (1975); Alastair Cameron and William Ward (1976)",
+       "view": "A body about the size of Mars hit the young Earth about 4.5 billion years ago, and the debris joined to make the Moon. This giant impact idea is the one most scientists work from."
+      },
+      {
+       "who": "Robin Canup and others",
+       "view": "Computer models of the impact are made to fit, but they usually give a Moon with more of the impactor than the real Moon seems to have, and the Moon's rocks are strangely like Earth's. So the exact details are open."
+      },
+      {
+       "who": "Simon Lock and Sarah Stewart (2017)",
+       "view": "The impact may have made a spinning cloud of hot rock, a 'synestia', from which the Moon formed. This is one of several new ideas being tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Start a Moon calendar page. Draw the Moon's shape on each clear night for at least a week, with the date and the time it rose if you know it. Under it, write in your own words why the phases happen, and stick your crater measurements on the same page.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "n": 3,
+   "title": "Our own star, the Sun",
+   "question": "Is the Sun really a star, how big is it, and how can I measure it safely?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "The Sun in the day and the stars at night look nothing alike, yet they are the same kind of thing. The stars you drew in session 1 are suns, so far away that each shrinks to a dot. The Sun is the one star close enough to feel. Never look at it, not even for a moment, not through glasses, a phone or a telescope. Today we learn about it safely by looking at its picture on paper, and by thinking.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M12 40A36 36 0 1 0 84 40A36 36 0 1 0 12 40Z"
+       ],
+       [
+        "fill",
+        "M107.67 40A0.33 0.33 0 1 0 108.33 40A0.33 0.33 0 1 0 107.67 40Z"
+       ],
+       [
+        "thin",
+        "M86 40H104"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        38,
+        "Sun"
+       ],
+       [
+        86,
+        56,
+        "Earth, drawn to scale"
+       ],
+       [
+        86,
+        36,
+        "a dot"
+       ]
+      ],
+      "caption": "The Sun drawn as a big disc, and the Earth beside it drawn to the same scale: a speck less than one hundredth the width of the Sun. More than 100 Earths would fit across the Sun's face."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A picture of the Sun on paper",
+     "need": "A square of card or thick paper, a piece of kitchen foil, a pin, tape, a sheet of white paper, a ruler or tape measure, a sunny day, and a place in sunlight to stand. A grown-up pokes the hole.",
+     "steps": [
+      {
+       "t": "Cut a hole about 3 cm across in the card and tape foil over it. A grown-up pokes one clean hole in the middle of the foil with the pin. Make the hole as small as the pin can make it, and measure its width roughly in millimetres."
+      },
+      {
+       "t": "Stand with your back to the Sun. Never turn round to look at the Sun and never look through the hole towards it. Hold the card so sunlight goes through the hole and falls on the white paper, which a helper holds in a shadow of your body. Your shadow falls in front of you."
+      },
+      {
+       "t": "Move the paper back and forth until you see a small round bright spot, a picture of the Sun. The spot is dim but sharp. Make the paper exactly 100 cm from the hole, using a ruler or string as a gauge."
+      },
+      {
+       "t": "Measure the width of the round spot in millimetres. Do this a few times, and take the middle number."
+      },
+      {
+       "t": "Now try 50 cm and 150 cm. Measure the spot each time. How does the picture's width change with the distance?"
+      }
+     ],
+     "record": [
+      {
+       "k": "holew",
+       "label": "Width of the pinhole (about)",
+       "unit": "mm"
+      },
+      {
+       "k": "d100",
+       "label": "Width of the Sun's picture at 100 cm",
+       "unit": "mm"
+      },
+      {
+       "k": "d50",
+       "label": "Width of the Sun's picture at 50 cm",
+       "unit": "mm"
+      },
+      {
+       "k": "d150",
+       "label": "Width of the Sun's picture at 150 cm",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Never look at the Sun, not even through the pinhole, not even for a moment. Look only at the picture on the paper, with your back to the Sun. Do not use binoculars, a telescope or a magnifying glass for this: they can burn paper, skin and eyes."
+    },
+    {
+     "type": "predict",
+     "q": "Roughly how many Earths could fit side by side across the face of the Sun?",
+     "options": [
+      "About 10",
+      "About 109",
+      "About 10,000"
+     ],
+     "answer": 1,
+     "why": "About 109. The Sun is a ball of gas about 1.4 million kilometres across, and the Earth is about 12,700 kilometres across. Divide them and you get about 109. If the Sun were hollow, about 1.3 million Earths could fit inside it. Yet the Sun is a middle-sized star: many stars are much bigger and many are smaller."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M26 40A34 34 0 1 0 94 40A34 34 0 1 0 26 40Z"
+       ],
+       [
+        "dark",
+        "M45.8 32A2.2 2.2 0 1 0 50.2 32A2.2 2.2 0 1 0 45.8 32Z"
+       ],
+       [
+        "dark",
+        "M50.4 44A1.6 1.6 0 1 0 53.6 44A1.6 1.6 0 1 0 50.4 44Z"
+       ],
+       [
+        "dark",
+        "M65.4 50A2.6 2.6 0 1 0 70.6 50A2.6 2.6 0 1 0 65.4 50Z"
+       ],
+       [
+        "thin",
+        "M26 40A34 34 0 0 0 94 40"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M30 34Q60 18 90 34",
+        "dur": 10,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M34 46Q60 66 86 46",
+        "dur": 10,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M46 56Q70 62 94 52",
+        "dur": 10,
+        "loop": true
+       }
+      ],
+      "caption": "Sunspots, drawn as dark spots, slowly travel across the face of the Sun as it turns. This picture is speeded up.",
+      "text": [
+       [
+        40,
+        76,
+        "Sunspots, speeded up"
+       ]
+      ]
+     },
+     "do": "Watch the spots cross. Each one starts on the left edge and vanishes on the right edge. Imagine watching the real Sun in telescope pictures on a screen, day after day.",
+     "see": "Dark patches, sunspots, move across the Sun, which tells us it spins. A spot near the equator crosses faster than one near the poles, because the Sun is gas and not solid. At the equator one turn takes about 25 days; near the poles about a third longer. Sunspots look dark because they are cooler (about 1,500 degrees cooler) than the glowing gas around them. They are still very bright."
+    },
+    {
+     "type": "know",
+     "title": "A ball of gas, shining by fusion",
+     "text": "The Sun is a huge ball of hot gas, mostly hydrogen and helium. Its surface is about 5,500 degrees Celsius, and its centre is about 15 million degrees. The weight of all the Sun's layers squeezes the centre so hard and so hot that hydrogen atoms join together to make helium. This is called fusion. It turns a little of their mass into a huge amount of energy: about four million tonnes of the Sun are turned into light and heat every second. The Sun has so much to spare that it has been shining for about 4.6 billion years and has about as long again to go.\n\nThat energy takes thousands of years to work its way out from the centre. Then light crosses the 150 million kilometres to us in about 8 minutes and 20 seconds, the number you may have met in the Light journey. Plants use it, and so do you: nearly all the energy in your food was sunshine first.\n\nThe Sun is a star of a common kind, sometimes called a yellow dwarf (it looks white if you could see it clearly; yellow is our sky's doing). It is the same stuff as the stars of the Saptarishi. The reason it looks so different is its distance: the next nearest star, Proxima Centauri, is about 270,000 times farther.\n\nThe Sun's magnetism makes sunspots, and flares of hot gas, and a stream of charged particles called the solar wind. The wind makes the glow of aurora near the poles, and it can disturb satellites. Sunspots come and go in a cycle of roughly 11 years, and the most recent peak was in the middle of the 2020s.",
+     "unit": "sci.sky.the-sun"
+    },
+    {
+     "type": "math",
+     "title": "Measuring the Sun with a ruler",
+     "text": "The picture of the Sun on your paper is a copy of the Sun made by straight rays through a tiny hole, just like the pinhole camera in the Light journey. A triangle from the Sun to the hole is similar to a triangle from the hole to the picture. So: width of picture ÷ distance to paper = Sun's real width ÷ Sun's real distance. We know the Sun's distance, about 150 million kilometres, so we can work out how wide it is.",
+     "worked": [
+      {
+       "t": "Say the picture is 9 mm wide at a distance of 100 cm (1000 mm). The ratio of distance to width is",
+       "eq": "1000 ÷ 9 ≈ 111"
+      },
+      {
+       "t": "The Sun's distance is 111 times its width, so its width is",
+       "eq": "150,000,000 ÷ 111 ≈ 1,350,000 km"
+      },
+      {
+       "t": "That is within a few percent of the true figure, about 1.39 million km. Not bad for a card, a pin and a ruler."
+      },
+      {
+       "t": "A bigger hole makes the spot a little wider. If your pinhole is 1 mm wide, subtract 1 mm from the picture's width first."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own numbers. Take {d100} minus {holew}, then divide 1000 by the answer. What do you get? (It should be near 108.)",
+       "a": "If you got somewhere between 90 and 130, your measurement is good. Then divide 150,000,000 by your number to get your own estimate of the Sun's width in kilometres.",
+       "hint": "Distance in mm divided by picture width in mm."
+      },
+      {
+       "q": "At 50 cm the picture should be half as wide as at 100 cm. Is {d50} about half of {d100}? And {d150} about one and a half times?",
+       "a": "Nearly. A picture is in proportion to distance. If it is not, check the hole size and the sharpness of the edge.",
+       "hint": "Compare the three numbers."
+      },
+      {
+       "q": "If the Sun is 109 times as wide as the Earth, and the Earth is about 12,700 km wide, about how wide is the Sun?",
+       "a": "109 × 12,700 ≈ 1,384,000 km, about 1.4 million km.",
+       "hint": "Multiply."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Aryabhata (born 476 CE)",
+     "when": "499 CE",
+     "where": "Kusumapura (near modern Patna), Bihar",
+     "text": "Aryabhata wrote the Aryabhatiya in verse in 499 CE. He wrote that the Moon and the planets shine by reflected sunlight, that eclipses are shadows, and that the Earth turns on its axis. His words are well known: as a man in a moving boat sees the still trees on the bank go backwards, so do people on the Earth see the still stars go westwards. His number for one turn of the Earth against the stars is extremely close to the modern one, 23 hours, 56 minutes and 4 seconds. What is debated is how widely his idea of a turning Earth was taken up. Later Indian astronomers such as Brahmagupta (seventh century) argued against it, and some commentators read the verses another way. A few modern historians, among them the Dutch mathematician B. L. van der Waerden, have said that the way Aryabhata worked out the planets shows signs of a Sun-centred idea, but many scholars do not accept that. Most agree he taught the turning Earth and was far ahead of the time.",
+     "credit": "Aryabhata is rightly famous. But his work was made possible by earlier astronomers of the Vedic and Siddhanta traditions, whose names are mostly lost, and by the later scholars who preserved and explained it, such as Bhaskara I and the commentators of Kerala."
+    },
+    {
+     "type": "history",
+     "title": "A hundred years of watching the Sun, and Aditya-L1",
+     "when": "1899 onward, and 2023 to 2024",
+     "text": "In the hills above Kodaikanal in Tamil Nadu, the Kodaikanal Solar Observatory began observing the Sun in 1899. In 1909, John Evershed, working there, found that gas flows outwards across sunspots, a finding called the Evershed effect. The observatory's daily photographs of the Sun, more than a century of them, have been scanned so that scientists can study many sunspot cycles. Then, on 2 September 2023, India launched Aditya-L1, a spacecraft to watch the Sun from space. It travelled for about four months to a point about 1.5 million kilometres towards the Sun, called L1, where the pulls of the Earth and Sun balance so that a spacecraft can stay in place, and in January 2024 it settled into its orbit around it. Its project director was Nigar Shaji, a scientist from Tamil Nadu who has worked at ISRO for decades. From L1 it can watch the Sun without the Earth ever getting in the way."
+    },
+    {
+     "type": "open",
+     "q": "Why is the Sun's outer atmosphere, the corona, hundreds of times hotter than its surface?",
+     "views": [
+      {
+       "who": "Eugene Parker (1988) and others",
+       "view": "Countless tiny explosions, 'nanoflares', in the Sun's magnetic field could heat the corona, a little at a time, everywhere."
+      },
+      {
+       "who": "Scientists who study waves in the Sun",
+       "view": "Waves travelling up along magnetic field lines may carry energy upward and drop it as heat in the corona."
+      },
+      {
+       "who": "Missions such as Parker Solar Probe and Aditya-L1",
+       "view": "They are flying and measuring to settle the question, with several ideas still alive. We do not yet know how much each explanation counts for."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your three pictures of the Sun (or draw the spots), write your own estimate of the Sun's width, and compare it to the Earth drawn to scale. Then write what you would tell a friend about why we must never look at the Sun.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "planets",
+   "n": 4,
+   "title": "A solar system on a strip of paper",
+   "question": "How big are the planets and how far apart are they, really? Can I build a true-to-scale model that fits in my home?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pictures in books show the planets in a neat row, big and close, like beads on a string. That picture is wrong in two ways. The planets are very different in size, and they are very far apart, so far that no page could show both at the same scale. Today we build a model that is honest about the distances, and later a second one honest about the sizes.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M2 30A3 3 0 1 0 8 30A3 3 0 1 0 2 30Z"
+       ],
+       [
+        "thin",
+        "M6 30L116 30"
+       ],
+       [
+        "fill",
+        "M6.28 30A1.1 1.1 0 1 0 8.48 30A1.1 1.1 0 1 0 6.28 30Z"
+       ],
+       [
+        "fill",
+        "M7.46 30A1.1 1.1 0 1 0 9.66 30A1.1 1.1 0 1 0 7.46 30Z"
+       ],
+       [
+        "fill",
+        "M8.45 30A1.1 1.1 0 1 0 10.65 30A1.1 1.1 0 1 0 8.45 30Z"
+       ],
+       [
+        "fill",
+        "M10.3 30A1.1 1.1 0 1 0 12.5 30A1.1 1.1 0 1 0 10.3 30Z"
+       ],
+       [
+        "fill",
+        "M23.36 30A1.1 1.1 0 1 0 25.56 30A1.1 1.1 0 1 0 23.36 30Z"
+       ],
+       [
+        "fill",
+        "M38.91 30A1.1 1.1 0 1 0 41.11 30A1.1 1.1 0 1 0 38.91 30Z"
+       ],
+       [
+        "fill",
+        "M73.06 30A1.1 1.1 0 1 0 75.26 30A1.1 1.1 0 1 0 73.06 30Z"
+       ],
+       [
+        "fill",
+        "M111.76 30A1.1 1.1 0 1 0 113.95 30A1.1 1.1 0 1 0 111.76 30Z"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        22,
+        "Sun"
+       ],
+       [
+        11,
+        44,
+        "inner four"
+       ],
+       [
+        20,
+        22,
+        "Jupiter"
+       ],
+       [
+        36,
+        44,
+        "Saturn"
+       ],
+       [
+        68,
+        22,
+        "Uranus"
+       ],
+       [
+        100,
+        44,
+        "Neptune"
+       ]
+      ],
+      "caption": "A line from the Sun to Neptune, drawn to scale. The four inner planets are crowded together close to the Sun. Jupiter and Saturn are in the next stretch, and Uranus and Neptune lie far out in the empty dark."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The solar system on a strip, and in a lane",
+     "need": "A long strip of paper about 32 cm long (two strips of paper joined with tape, or the edge of a roll of paper), a ruler, a pencil, a chickpea, a hair or a thread, a grain of mustard seed or a pin head, and a long place to walk (a corridor, a terrace, a road or a field), with a grown-up.",
+     "steps": [
+      {
+       "t": "Part A. On your strip put a dot at the left end for the Sun. The distance of a planet from the Sun is measured in AU, the distance from the Earth to the Sun. Use 1 centimetre for each AU. Mark and label: Mercury 0.4 cm, Venus 0.7 cm, Earth 1 cm, Mars 1.5 cm, Jupiter 5.2 cm, Saturn 9.6 cm, Uranus 19.2 cm and Neptune 30.1 cm."
+      },
+      {
+       "t": "Look at your strip. What do you notice about where the four small planets are, compared with the rest? Write down one thing."
+      },
+      {
+       "t": "Part B. Now make the same model in a lane, where 1 AU is one metre (about one big step). Put a chickpea for the Sun at the start: on this scale the Sun is about as wide as a chickpea, 9 millimetres."
+      },
+      {
+       "t": "On this scale the planets are tiny. The Earth is about as wide as one hair (a tenth of a millimetre), put at 1 metre. Jupiter is about as wide as a mustard seed (about 1 mm), at 5.2 metres. Saturn is a little smaller, at 9.6 metres, and Uranus and Neptune are specks, at about 19 and 30 metres. Put a marker (a stone or a bit of paper) at each place, and the planet itself (a seed, a hair) beside it if you can."
+      },
+      {
+       "t": "Walk from the Sun to Neptune, counting your steps. Time yourself. At each planet, say its name and what you know about it. Notice the walk between Mars and Jupiter."
+      }
+     ],
+     "record": [
+      {
+       "k": "jupcm",
+       "label": "Where is Jupiter on your strip (distance from the Sun)",
+       "unit": "cm"
+      },
+      {
+       "k": "nepcm",
+       "label": "Where is Neptune on your strip",
+       "unit": "cm"
+      },
+      {
+       "k": "steps",
+       "label": "Steps from the chickpea Sun to Neptune",
+       "unit": "steps"
+      },
+      {
+       "k": "walk",
+       "label": "Time to walk from the Sun to Neptune",
+       "unit": "s"
+      }
+     ],
+     "safety": "Choose a lane or corridor that is safe: no traffic, no steps you might trip on, no moving vehicles. A grown-up comes with you."
+    },
+    {
+     "type": "predict",
+     "q": "On a strip with the Sun at one end and Neptune at the other end, where would Jupiter sit?",
+     "options": [
+      "Halfway along the strip",
+      "About one sixth of the way along",
+      "Right next to the Sun"
+     ],
+     "answer": 1,
+     "why": "About one sixth of the way, because Jupiter is 5.2 AU from the Sun and Neptune 30.1 AU: 5.2 ÷ 30.1 ≈ 0.17. Most of the solar system's width is the long empty stretch beyond Saturn. If your strip has Jupiter at {jupcm} cm and Neptune at {nepcm} cm, divide the first by the second."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance from the Sun, 1 cm for each AU",
+      "min": 0,
+      "max": 31,
+      "start": 1,
+      "unit": "AU",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Close to the Sun lie Mercury (0.4) and Venus (0.7). Both are so close, they are inside the first centimetre."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Earth (1 AU) and Mars (1.5 AU). All four rocky planets are inside 2 AU. Mars is the one that looks red."
+       },
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "The asteroid belt, a wide ring of rocks and dust, lies around 2 to 3.5 AU. It is mostly empty space with many small bodies."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Jupiter, 5.2 AU. It is more than 11 Earths wide and has dozens of known moons."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "Empty stretch between Jupiter and Saturn."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Saturn, 9.6 AU, with its rings made of countless pieces of ice and rock."
+       },
+       {
+        "at": [
+         11,
+         18
+        ],
+        "say": "A long, empty stretch. Light from the Sun here is hundreds of times weaker than at Earth."
+       },
+       {
+        "at": [
+         19,
+         19
+        ],
+        "say": "Uranus, 19.2 AU, which spins tipped on its side."
+       },
+       {
+        "at": [
+         20,
+         29
+        ],
+        "say": "Another long stretch of nothing."
+       },
+       {
+        "at": [
+         30,
+         31
+        ],
+        "say": "Neptune, 30.1 AU. Beyond lies a belt of icy bodies, the Kuiper belt, where Pluto roams."
+       }
+      ]
+     },
+     "do": "Slide along from the Sun to Neptune and notice where the words change. Try to find the biggest gaps.",
+     "see": "The planets are tiny compared with the spaces between them. More than half of the width of the model is empty between Jupiter and Neptune. All four rocky planets fit inside 2 AU, which is a very small corner of the whole."
+    },
+    {
+     "type": "know",
+     "title": "Eight planets, many neighbours, and mostly empty space",
+     "text": "The Sun holds almost all (about 99.8 per cent) of the mass of the Solar System. The planets formed from a spinning disc of gas and dust around the young Sun about 4.6 billion years ago. Near the Sun it was hot, so only rock and metal could stay solid, which is why the four planets close to it, Mercury, Venus, Earth and Mars, are small and rocky. Far out it was cold enough for ice, and the big planets could gather a lot of gas, so Jupiter and Saturn are giants of hydrogen and helium, and Uranus and Neptune are giants with more ice.\n\nAlong with the planets there are moons (Jupiter alone has dozens), the asteroid belt, the Kuiper belt, and countless comets. The Earth is the only one we know to have life, and it is a small blue dot in a very large place. Mercury, Venus, Mars, Jupiter and Saturn can be seen with the naked eye as bright steady points: they do not twinkle the way stars do. In Sanskrit they are Budha, Shukra, Mangala, Brihaspati (Guru) and Shani; in Tamil, Mars is Chevvai and Venus is Velli. These names, and the idea that they wander among the stars, are very old: the word 'planet' itself comes from a Greek word for wanderer.\n\nUranus and Neptune can only be seen with a telescope, and were found only in 1781 (William Herschel, helped by his sister Caroline) and 1846. Some astronomers think there might be another large planet far beyond Neptune, but it has not been found.",
+     "unit": "sci.sky.solar-system"
+    },
+    {
+     "type": "math",
+     "title": "Scale: shrinking the real sizes",
+     "text": "A scale model makes everything smaller by the same number. The Earth is 149.6 million km from the Sun, and 1 AU is exactly that distance. If 1 AU becomes 1 metre, then every length is divided by 149.6 million and multiplied by 1000 mm. Do the sum once and you can do it for everything.",
+     "worked": [
+      {
+       "t": "Earth's width is 12,742 km. On a scale of 1 m = 149.6 million km (149,600,000 km):",
+       "eq": "12,742 ÷ 149,600,000 = 0.000085 m"
+      },
+      {
+       "t": "In millimetres, that is",
+       "eq": "0.000085 × 1000 = 0.085 mm"
+      },
+      {
+       "t": "Jupiter is 139,820 km wide, which is about 11 times Earth's width, so on this scale it is",
+       "eq": "0.085 × 11 ≈ 0.93 mm"
+      },
+      {
+       "t": "The Sun is 1.39 million km across, about 109 times Earth's width, so it is",
+       "eq": "0.085 × 109 ≈ 9.3 mm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Neptune is 30.1 AU from the Sun. If 1 AU is one big step of 0.8 metres, how far is it in metres?",
+       "a": "30.1 × 0.8 ≈ 24 metres.",
+       "hint": "Multiply 30.1 by 0.8."
+      },
+      {
+       "q": "Use your walk: you took {steps} steps to Neptune in {walk} seconds. If the real Sun's light took 4 hours to reach Neptune, and your walk was the same trip, how many real hours does one second of your walk stand for?",
+       "a": "4 hours is 14,400 seconds, so divide 14,400 by {walk}. For example, if you took 30 seconds, each second is 480 seconds (8 minutes) of light's journey.",
+       "hint": "Convert hours to seconds first."
+      },
+      {
+       "q": "If Earth were as wide as a hair at 1 m, how far away would the nearest other star, Proxima Centauri, be? (It is about 268,000 AU.)",
+       "a": "268,000 metres, or 268 kilometres. The strip would stretch about as far as a long journey between two cities. This is why stars look like dots.",
+       "hint": "1 AU is 1 metre, so just read the number as metres."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Venetia Burney (later Venetia Phair, 1918 to 2009) and Clyde Tombaugh",
+     "when": "1930",
+     "where": "Oxford, England; Flagstaff, Arizona, USA",
+     "text": "In 1930 Clyde Tombaugh, a young man from a Kansas farm, working at Lowell Observatory in Arizona, found a new world beyond Neptune by comparing photographs of the same part of the sky taken on different nights, to spot the one thing that moved. In Oxford, England, an eleven-year-old schoolgirl, Venetia Burney, heard the news at breakfast from her grandfather and suggested the name Pluto, after the god of the underworld, because it must be so dark and cold. Her grandfather passed it on to astronomers, and it was chosen. Venetia later became a teacher and lived to the age of 90.",
+     "credit": "Tombaugh's careful night-by-night photography is much better known than the child's suggestion that gave the world its name. Lowell Observatory's astronomers had searched for a ninth planet for years before him."
+    },
+    {
+     "type": "history",
+     "title": "Kerala's Sun-centred planets",
+     "when": "1500",
+     "text": "In 1501 the astronomer Nilakantha Somayaji (1444 to about 1545), of Tirur in Kerala, finished a book called the Tantrasamgraha. In it he explained a model in which Mercury, Venus, Mars, Jupiter and Saturn all travel round the Sun, while the Sun travels round the Earth. This is very like the model that the Danish astronomer Tycho Brahe came to many decades later. Nilakantha was part of the 'Kerala school' of astronomers and mathematicians, begun by Madhava of Sangamagrama in the fourteenth century, who worked out the infinite series for sine, cosine and pi, two or three centuries before they were found in Europe. Their work was passed on by students and by commentaries in Malayalam and Sanskrit."
+    },
+    {
+     "type": "open",
+     "q": "Is Pluto a planet?",
+     "views": [
+      {
+       "who": "The International Astronomical Union (vote in 2006) and Mike Brown (who found the icy world Eris in 2005)",
+       "view": "A planet must be round, go round the Sun and have cleared its neighbourhood of other large bodies. Pluto has not, and there are other similar worlds beyond Neptune, so Pluto is a 'dwarf planet'."
+      },
+      {
+       "who": "Alan Stern (leader of NASA's New Horizons mission, which flew past Pluto in 2015) and other planetary scientists",
+       "view": "The 2006 definition is poor, because Earth, Mars and Jupiter have not completely cleared their paths either. A world with mountains, ice plains, an atmosphere and moons should be called a planet."
+      },
+      {
+       "who": "Many students and teachers",
+       "view": "What matters is understanding what each body is like. The name is a human choice. What would your definition be?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your paper strip in your book and add the sizes table you worked out (Earth, Jupiter and the Sun as seeds or hairs). Write which of the three planets you would most like to visit, and what you would take.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "howweknow",
+   "n": 5,
+   "title": "How can anyone know how far a star is, or what it is made of?",
+   "question": "Nobody has been to a star. How do we know its distance, its heat and what it is made of?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold your thumb up at arm's length and look at it against something far away, such as a tree or a door. Shut one eye, then the other. Your thumb seems to jump sideways, though it has not moved. Your two eyes look from two places, and a thing close to you shifts more than a thing far away. This one trick, magnified, is how astronomers first measured a star's distance.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M7.5 30A2.5 2.5 0 1 0 12.5 30A2.5 2.5 0 1 0 7.5 30Z"
+       ],
+       [
+        "fill",
+        "M7.5 50A2.5 2.5 0 1 0 12.5 50A2.5 2.5 0 1 0 7.5 50Z"
+       ],
+       [
+        "dark",
+        "M37.8 40A2.2 2.2 0 1 0 42.2 40A2.2 2.2 0 1 0 37.8 40Z"
+       ],
+       [
+        "thin",
+        "M110 4V76"
+       ],
+       [
+        "fold",
+        "M10 30L110 63"
+       ],
+       [
+        "fold",
+        "M10 50L110 17"
+       ],
+       [
+        "red",
+        "M108 17L108 63"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        22,
+        "left eye"
+       ],
+       [
+        2,
+        66,
+        "right eye"
+       ],
+       [
+        33,
+        34,
+        "thumb"
+       ],
+       [
+        88,
+        12,
+        "far wall"
+       ],
+       [
+        78,
+        40,
+        "the jump"
+       ]
+      ],
+      "caption": "Two eyes look at a thumb. The left eye sees the thumb against the wall at a low spot, the right eye at a high spot. The distance between them on the wall is the jump. The nearer the thumb, the bigger the jump."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A pencil that jumps",
+     "need": "A pencil, a lump of clay or dough to stand it up, a wall (or door) that you can stick paper on, a long tape or a metre ruler, a few sticky notes, and a table about 3 metres from the wall. A friend or grown-up to help.",
+     "steps": [
+      {
+       "t": "Stand with your nose at the edge of the table, 300 cm (3 metres) from the wall. Stand the pencil upright in clay, 30 cm from your nose, straight in front of you."
+      },
+      {
+       "t": "Close your left eye and look at the pencil with your right eye only. Ask your helper to put a sticky note on the wall exactly behind the pencil. Now close your right eye and open your left, and put a second note behind the pencil as seen with the left eye."
+      },
+      {
+       "t": "Measure the distance between the two notes. That is the jump."
+      },
+      {
+       "t": "Do the same with the pencil 60 cm from your nose, and then 120 cm. Write down each jump."
+      },
+      {
+       "t": "Measure the distance between the centres of your two eyes (your helper will help), roughly 6 cm."
+      }
+     ],
+     "record": [
+      {
+       "k": "j30",
+       "label": "Jump with the pencil at 30 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "j60",
+       "label": "Jump with the pencil at 60 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "j120",
+       "label": "Jump with the pencil at 120 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "gap",
+       "label": "Distance between your two eyes",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Astronomers look at the sky in January and again in July, when the Earth is on opposite sides of its orbit. Which stars shift most against the faraway background?",
+     "options": [
+      "The faintest stars",
+      "The nearest stars",
+      "All stars shift the same amount"
+     ],
+     "answer": 1,
+     "why": "The nearest ones. This is exactly your thumb: your eyes are the two places the Earth is in January and July, and a star close to us jumps more than one far away. Even for the nearest star the jump is tiny, much smaller than anything you can see with your own eyes. That is why for thousands of years stars looked fixed, and why some people argued that the Earth could not be going around the Sun."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the pencil is from your eyes (wall at 300 cm, eyes 6 cm apart)",
+      "min": 20,
+      "max": 200,
+      "start": 60,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         20,
+         29
+        ],
+        "say": "Pencil very close: it jumps about 56 to 84 cm on the wall. A huge shift."
+       },
+       {
+        "at": [
+         30,
+         49
+        ],
+        "say": "Jumps about 31 to 54 cm on the wall."
+       },
+       {
+        "at": [
+         50,
+         79
+        ],
+        "say": "Jumps about 17 to 30 cm on the wall."
+       },
+       {
+        "at": [
+         80,
+         119
+        ],
+        "say": "Jumps about 9 to 16 cm on the wall."
+       },
+       {
+        "at": [
+         120,
+         199
+        ],
+        "say": "Jumps about 3 to 9 cm. It is getting hard to measure."
+       },
+       {
+        "at": [
+         200,
+         200
+        ],
+        "say": "Jumps only about 3 cm. Far away things hardly shift at all."
+       }
+      ]
+     },
+     "do": "Slide the pencil from near to far and watch the jump shrink. Compare what you read here with the three numbers you measured.",
+     "see": "The nearer the pencil, the bigger the jump. For stars, the 'eyes' are the two ends of the Earth's orbit, 300 million kilometres apart, and the 'pencil' is so far away that the shift is a tiny fraction of a degree. But it can be measured with a telescope."
+    },
+    {
+     "type": "know",
+     "title": "The ladder of distances, and reading light",
+     "text": "The first person to measure the distance of a star by this method was the German astronomer Friedrich Bessel, in 1838, for a faint star called 61 Cygni. It is about 11 light years away. A light year is how far light goes in a year, about 9.5 million million kilometres. The nearest star to the Sun, Proxima Centauri, is 4.2 light years away. A space telescope, Gaia, launched by Europe in 2013, has measured the positions and tiny shifts of well over a billion stars.\n\nBut parallax works only for the nearer stars. For farther ones, astronomers use a ladder. Each rung uses what is known from the one below. The next rung uses stars called Cepheids, whose brightness pulses on and off, and the slower the pulse, the brighter the star truly is. Compare how bright it truly is with how bright it looks, and you can find how far it is, just as you judge how far a lamp is by how dim it seems.\n\nAnd we know what stars are made of by reading their light. If you pass starlight through a prism, the rainbow is crossed by dark lines. Each kind of atom takes out its own colours, like a fingerprint. This is the same idea that you met in the Light journey (look back at the light fingerprints). Stars of different heat show different lines, and so the lines tell us both what a star is made of and how hot it is.",
+     "unit": "sci.light.light-fingerprints"
+    },
+    {
+     "type": "math",
+     "title": "From a jump to a distance",
+     "text": "The two eyes and the pencil make one triangle, and the two notes on the wall and your eyes make a bigger one with the same shape. So the size of the jump and the distances follow a rule: jump ÷ (wall distance − pencil distance) = eye gap ÷ pencil distance. A little rearranging gives a way to find the pencil's distance from the jump alone: pencil distance = eye gap × wall distance ÷ (jump + eye gap).",
+     "worked": [
+      {
+       "t": "Eyes 6 cm apart, wall 300 cm away, and the jump measured as 54 cm:",
+       "eq": "6 × 300 ÷ (54 + 6) = 1800 ÷ 60"
+      },
+      {
+       "t": "So the pencil is",
+       "eq": "30 cm away"
+      },
+      {
+       "t": "Real star distance works in the same way. The nearest star Proxima Centauri shifts by 0.77 arcseconds (an arcsecond is a 3,600th of a degree) when seen from opposite sides of the Earth's orbit. Its distance in parsecs is 1 divided by that number:",
+       "eq": "1 ÷ 0.77 ≈ 1.3 parsecs"
+      },
+      {
+       "t": "One parsec is 3.26 light years, so Proxima is",
+       "eq": "1.3 × 3.26 ≈ 4.2 light years"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your first measurement. Put {gap} for the eye gap and {j30} for the jump: work out the distance with the formula (use a wall distance of 300 cm). Is it close to 30?",
+       "a": "gap × 300 ÷ (jump + gap) should come to about 30 cm. If it is near, your measurement was good.",
+       "hint": "Multiply gap by 300, then divide by jump plus gap."
+      },
+      {
+       "q": "Do the same for the pencil at 120 cm, using {j120}. Does the formula give about 120 cm?",
+       "a": "It should, within a bit. A small error in a small jump gives a large error in distance. That is also the problem for real stars: the shifts are so small that measurement errors matter a lot.",
+       "hint": "Same formula, new number."
+      },
+      {
+       "q": "A star has a parallax of 0.1 arcseconds. How far is it in parsecs and in light years?",
+       "a": "1 ÷ 0.1 = 10 parsecs, and 10 × 3.26 ≈ 33 light years.",
+       "hint": "Distance in parsecs is 1 divided by the shift."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Henrietta Swan Leavitt, Annie Jump Cannon and Cecilia Payne-Gaposchkin",
+     "when": "1893 to 1925",
+     "where": "Harvard College Observatory, Massachusetts, USA",
+     "text": "At Harvard, a group of women, who were paid much less than men and were called 'computers', measured and sorted tens of thousands of stars on photographic plates. Henrietta Leavitt (1868 to 1921) noticed in 1912 that in a group of Cepheid stars in the Small Magellanic Cloud, the slower ones were truly brighter. This gave astronomers their ruler for faraway galaxies. Annie Jump Cannon (1863 to 1941), who was deaf, sorted hundreds of thousands of stars by their spectral lines into the classes O, B, A, F, G, K and M, which are still used. Cecilia Payne, an English student who later became Cecilia Payne-Gaposchkin (1900 to 1979), showed in her 1925 thesis that stars are made mostly of hydrogen and helium. The senior astronomer Henry Norris Russell at first told her she must be wrong, and later reached the same result and published it. She is now rightly credited with it.",
+     "credit": "Leavitt did the work for which others became famous: Edwin Hubble used her ruler. A Swedish mathematician, Gösta Mittag-Leffler, wanted to nominate her for a Nobel prize in 1925, but she had died four years earlier. These women were employed to do routine counting and sorting, and did much more than they were asked."
+    },
+    {
+     "type": "history",
+     "title": "Meghnad Saha's equation and a calendar for India",
+     "when": "1920 and 1952",
+     "text": "Meghnad Saha (1893 to 1956) was born in a village in what is now Bangladesh, to a poor family, and he rose through the schools by his own hard work to become one of India's leading physicists. In 1920 he worked out how heat knocks electrons off atoms, and how much, at each temperature. This Saha equation explained why stars of different heat show different lines in their light, and it is what Cecilia Payne used to find what stars are made of. Later Saha was a chairman of the group that reformed the Indian calendar in 1952, so that the country would have one national calendar based on careful astronomy instead of the many regional ones, and he also worked hard for planning India's rivers and for science institutes in Kolkata."
+    },
+    {
+     "type": "open",
+     "q": "How sure are we of the distance to far-away galaxies?",
+     "views": [
+      {
+       "who": "Adam Riess and the SH0ES team",
+       "view": "Using Cepheid stars and the rungs above them, they find the universe is growing at about 73 units (km per second for each megaparsec of distance). This is the fastest of the three answers."
+      },
+      {
+       "who": "Wendy Freedman and colleagues",
+       "view": "Using the brightest red giant stars as a different rung, they find about 70, between the other two."
+      },
+      {
+       "who": "The Planck satellite team",
+       "view": "They use the glow left over from the early universe and get about 67, the slowest. The three results disagree by a few per cent. This is called the Hubble tension, and it is open. We return to it in session 10."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your parallax picture, with the eyes, the pencil, the wall and the two notes. Write your three measured jumps and the distance you worked out for each one. Then write one thing the stars' light tells us, and who found it.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "orbits",
+   "n": 6,
+   "title": "Falling and missing: why the Moon never lands",
+   "question": "What is gravity, why doesn't the Moon fall down, and how do rockets and satellites stay up?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Throw a ball gently and it lands at your feet. Throw it harder and it lands farther away. Throw it as hard as you can and it lands farther still, but still it lands, because the Earth pulls it down. Now think of a thrower on a very high mountain who could throw so fast that the ground curves away below as quickly as the ball drops. The ball would keep falling and never land. That is an orbit, and it is how the Moon, and every satellite, goes round us.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "dark",
+        "M26 64A34 34 0 1 0 94 64A34 34 0 1 0 26 64Z"
+       ],
+       [
+        "fill",
+        "M58.4 30A1.6 1.6 0 1 0 61.6 30A1.6 1.6 0 1 0 58.4 30Z"
+       ],
+       [
+        "fold",
+        "M60 30Q70 30 78 40"
+       ],
+       [
+        "fold",
+        "M60 30Q96 24 92 64"
+       ],
+       [
+        "thin",
+        "M20 64A40 40 0 1 0 100 64A40 40 0 1 0 20 64Z"
+       ]
+      ],
+      "text": [
+       [
+        66,
+        20,
+        "mountain top"
+       ],
+       [
+        2,
+        86,
+        "slow throw lands soon, fast throw lands far, fastest goes round"
+       ]
+      ],
+      "caption": "Newton's cannon. A ball thrown from a mountain top follows a curve that lands near, a curve that lands farther, and, if it is fast enough, a curve that goes right around the Earth. The outer ring is the orbit."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two coins that fall, and a swinging stone",
+     "need": "Two coins of the same kind, a table, a ruler, a piece of string about 1 metre long, a stone or a heavy key, tape, a phone with a stopwatch, a doorframe or a hook to hang the string from, paper.",
+     "steps": [
+      {
+       "t": "Part A. Put one coin on the table edge, with a ruler flat behind it. Put the other coin on the edge of the ruler, next to the first, hanging just over the edge. Hit the ruler's end sideways so the first coin is flicked off sideways while the second drops straight down. (A little practice makes it work.) Listen as they hit the floor. One click or two? Try this five times."
+      },
+      {
+       "t": "Part B. Tie the stone to the string. Hang it from a hook or tape the string to the top of a doorframe, so it can swing freely. Measure the length from the hook to the middle of the stone in centimetres."
+      },
+      {
+       "t": "Pull the stone to one side by a small angle (about a hand's width) and let go. Start your stopwatch when the stone passes its lowest point. Count 10 full swings (out and back is one swing) and stop. Write down the time. Do it three times and take the middle value."
+      },
+      {
+       "t": "Make the string half as long and do it again. Does the stone swing faster or slower?"
+      }
+     ],
+     "record": [
+      {
+       "k": "clicks",
+       "label": "Did the two coins make one click or two? (a word)",
+       "unit": ""
+      },
+      {
+       "k": "len",
+       "label": "Length of the string",
+       "unit": "cm"
+      },
+      {
+       "k": "t10",
+       "label": "Time for 10 swings",
+       "unit": "s"
+      }
+     ],
+     "safety": "Do the swinging stone where nobody is standing in its path. Use a light stone, hung from something that cannot fall."
+    },
+    {
+     "type": "predict",
+     "q": "One coin is flicked sideways off the table and the other is dropped straight down at the same moment. Which hits the floor first?",
+     "options": [
+      "The dropped one",
+      "They hit together",
+      "The flicked one, because it was moving"
+     ],
+     "answer": 1,
+     "why": "They land together. The sideways push changes where the coin goes but not how fast gravity pulls it down. Falling and moving sideways are separate. Your ears told you: {clicks}. The ball in the Newton's cannon picture falls just the same as a ball dropped, but moves sideways so fast that the ground curves away. Falling and missing the Earth is all an orbit is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M54 40A6 6 0 1 0 66 40A6 6 0 1 0 54 40Z"
+       ],
+       [
+        "thin",
+        "M60 24A16 16 0 1 1 60 56A16 16 0 1 1 60 24"
+       ],
+       [
+        "thin",
+        "M60 12A28 28 0 1 1 60 68A28 28 0 1 1 60 12"
+       ],
+       [
+        "fill",
+        "M58 24A2 2 0 1 0 62 24A2 2 0 1 0 58 24Z"
+       ],
+       [
+        "fill",
+        "M57.5 12A2.5 2.5 0 1 0 62.5 12A2.5 2.5 0 1 0 57.5 12Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M60 24A16 16 0 1 1 60 56A16 16 0 1 1 60 24",
+        "dur": 5,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M60 12A28 28 0 1 1 60 68A28 28 0 1 1 60 12",
+        "dur": 12,
+        "loop": true
+       }
+      ],
+      "caption": "A planet in the middle and two moons going round it. The inner moon goes round much faster than the outer one.",
+      "text": [
+       [
+        66,
+        38,
+        "planet"
+       ],
+       [
+        4,
+        76,
+        "near moon: fast. far moon: slow"
+       ]
+      ]
+     },
+     "wish": "A real orbit simulator: a launch-speed slider from 0 to very fast. At slow speeds the thing falls back to the planet; at one speed it goes round in a circle; a bit faster gives a long oval; faster still and it flies away. A dotted trail shows each try, and a counter shows the time for one round.",
+     "do": "Watch the two moons. Count how many times the near one goes round while the far one goes round once.",
+     "see": "Closer in, gravity is stronger, so a moon must move faster to avoid falling in, and it takes less time to go round. For the Moon, 384,000 km away, one trip takes a month; for the International Space Station, about 400 km above us, it takes about an hour and a half. This was worked out by Johannes Kepler about 1619, and later explained by Newton."
+    },
+    {
+     "type": "know",
+     "title": "Gravity pulls everything towards everything",
+     "text": "Gravity is a pull between anything that has mass. You pull on the Earth, and the Earth pulls on you; because it is so big, you feel the pull and it hardly notices yours. In 1687 Isaac Newton showed that the same pull that makes an apple fall holds the Moon in its path. The Moon is falling towards us all the time: in each second it drops about one and a half millimetres from the straight line it would otherwise follow. But it is also moving sideways at about 1 kilometre a second, so it keeps missing.\n\nA satellite close to the Earth has to move at about 7.7 kilometres a second, nearly 28,000 kilometres an hour, to go round without falling back. To go on a one-way trip away from the Earth altogether, a rocket needs about 11 kilometres a second, the escape speed. A rocket works by throwing hot gas backward very fast, which pushes it forwards. It does not push against the air: it works in empty space.\n\nAstronauts in the International Space Station look weightless. But gravity there is still nearly as strong as on the ground (about 9 tenths). They float because they and the station are falling together, always missing the Earth.\n\nSome satellites sit 35,786 kilometres above the equator. There, one round takes exactly a day, so a satellite stays above the same place. India's INSAT and GSAT satellites, which carry television, weather pictures and phone links, are in this kind of orbit. Satellites in low orbits, a few hundred kilometres up, take pictures of crops, floods and cities and go round in about 90 minutes.",
+     "unit": "sci.gravity.orbits"
+    },
+    {
+     "type": "math",
+     "title": "How long does one swing take, and how long is a lap?",
+     "text": "A pendulum of length L takes about T = 2π × √(L ÷ g) seconds for one swing, where g is how fast gravity speeds a falling thing (about 9.8 metres per second, every second). Rearranged, g = 4 × π × π × L ÷ (T × T), which means you can measure gravity with a string and a stone.",
+     "worked": [
+      {
+       "t": "Suppose a 1 metre string takes 20.1 seconds for 10 swings. One swing is",
+       "eq": "20.1 ÷ 10 = 2.01 s"
+      },
+      {
+       "t": "Then g is about",
+       "eq": "4 × 9.87 × 1 ÷ (2.01 × 2.01) ≈ 9.8 metres per second, each second"
+      },
+      {
+       "t": "A lap round the Earth for a satellite 400 km up is a circle of radius 6,371 + 400 = 6,771 km. Its distance is",
+       "eq": "2 × 3.14 × 6,771 ≈ 42,500 km"
+      },
+      {
+       "t": "At 7.7 km each second, one lap takes",
+       "eq": "42,500 ÷ 7.7 ≈ 5,500 s, about 92 minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own numbers. Divide {t10} by 10 to get one swing T. Your string was {len} cm long, which is a number of metres. Work out g = 4 × 9.87 × L ÷ T². Is it near 9.8?",
+       "a": "It should be between about 9 and 10.5. Small errors in timing are the reason for differences. The more swings you time, the better.",
+       "hint": "Convert centimetres to metres first (divide by 100)."
+      },
+      {
+       "q": "The International Space Station takes about 92 minutes to go once round. How many times does it go round in a day, and so how many sunrises do the astronauts see?",
+       "a": "A day is 24 × 60 = 1,440 minutes. 1,440 ÷ 92 ≈ 15.7, so about 16 sunrises a day.",
+       "hint": "Minutes in a day divided by minutes in a lap."
+      },
+      {
+       "q": "A geostationary satellite takes 24 hours to go once round, at 35,786 km above the equator. What fraction of the Earth's turning does it do in one hour?",
+       "a": "One twenty-fourth, or 15 degrees out of 360, the same as the shadow you measured in the Light journey. It keeps up with the turning Earth.",
+       "hint": "One lap in 24 hours."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ritu Karidhal, Muthayya Vanitha, Nandini Harinath and other women of ISRO",
+     "when": "2013 to 2023",
+     "where": "ISRO, Bengaluru and Sriharikota",
+     "text": "India's Mars Orbiter Mission, called Mangalyaan, was built by a large team, and many of its members were women, among them Nandini Harinath and Ritu Karidhal, who were senior members of the operations team, and engineers such as Minal Rohit and Moumita Dutta. Ritu Karidhal, from Lucknow, later was mission director for Chandrayaan-2 and is credited by many reports with working on the Chandrayaan-3 mission too; reports differ on her exact title for that mission. Muthayya Vanitha, a Tamil engineer, became the project director of Chandrayaan-2 in 2019, a mission that two women led as its mission and project directors. Nigar Shaji, from Tamil Nadu, led Aditya-L1.",
+     "credit": "News stories often call them 'rocket women', as if it were unusual. Many women have worked at ISRO since its first years. Their titles are described differently in different reports, so check the ISRO website for the exact words."
+    },
+    {
+     "type": "history",
+     "title": "Mysore's rockets, a church at Thumba, and a satellite named for Aryabhata",
+     "when": "1780s to 2014",
+     "text": "In the 1780s Hyder Ali and his son Tipu Sultan of Mysore had armies with iron-cased rockets, which were much stronger than earlier rockets made with paper or bamboo cases, and they fired them against British armies at battles such as Pollilur (1780) and Seringapatam. Some of these rockets were taken to England, where William Congreve developed his own rockets from them. Much later, on 21 November 1963, India's first rocket was launched from Thumba, near Thiruvananthapuram, a place chosen because it lies near the Earth's magnetic equator. The parts of the rocket were carried to the launch site by bicycle and bullock cart, and a church there served as an office and workshop. The idea was Vikram Sarabhai's (1919 to 1971), and the first launch was of a small American-made rocket. On 19 April 1975 India's first satellite, Aryabhata, built near Bengaluru, was launched by a Soviet rocket. On 24 September 2014 Mangalyaan went into orbit around Mars, making India the first country in Asia to reach Mars and the first anywhere to do it on its first attempt."
+    },
+    {
+     "type": "open",
+     "q": "What is gravity, at the very smallest scales?",
+     "views": [
+      {
+       "who": "Albert Einstein (1915) and most physicists",
+       "view": "Gravity is not a pull across space but the bending of space and time by mass. This idea has passed every test so far, including the discovery of gravitational waves in 2015."
+      },
+      {
+       "who": "String theory researchers such as Edward Witten",
+       "view": "Gravity may come from tiny vibrating strings, so that gravity and the other forces can be joined in one theory. It has not been tested."
+      },
+      {
+       "who": "Loop quantum gravity researchers such as Abhay Ashtekar, Carlo Rovelli and Lee Smolin",
+       "view": "Space itself may be made of tiny pieces that cannot be divided further. This too is not yet tested. At present, no one knows how to join gravity with the rules for very small things."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write down your pendulum numbers and your own value of g. Draw Newton's cannon picture in your own way. Then write, in two sentences, why the Moon does not fall down on us.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "visitors",
+   "n": 7,
+   "title": "Shooting stars, dirty snowballs and rocks that fell",
+   "question": "What is a shooting star, what is a comet, and what happened when big rocks from space hit the Earth?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch the night sky for long enough, and a bright streak will cross it in a second and be gone. People call it a shooting star, but it is not a star. Nothing falls from a star. It is a tiny bit of rock or metal, often no bigger than a grain of sand, burning up high in the air. Once in a long while, a great fuzzy comet with a tail hangs in the sky for weeks. Today we find out what both of them are, and what they have to do with each other.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M4 40A6 6 0 1 0 16 40A6 6 0 1 0 4 40Z"
+       ],
+       [
+        "fill",
+        "M73.5 40A2.5 2.5 0 1 0 78.5 40A2.5 2.5 0 1 0 73.5 40Z"
+       ],
+       [
+        "fold",
+        "M80 38L116 28"
+       ],
+       [
+        "fold",
+        "M80 40L118 40"
+       ],
+       [
+        "fold",
+        "M80 42L116 52"
+       ],
+       [
+        "thin",
+        "M18 40H70"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        56,
+        "Sun"
+       ],
+       [
+        64,
+        56,
+        "comet"
+       ],
+       [
+        88,
+        20,
+        "tail, always pointing away from the Sun"
+       ]
+      ],
+      "caption": "A comet has a head and a tail. The tail always points away from the Sun, whichever way the comet is moving."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count the shooting stars, and make a dirty snowball",
+     "need": "A grown-up to come outside, a mat or a blanket to lie on, a torch with red paper over it (or a phone with its brightness turned right down), paper and pencil, a clock, a small cup, water, a spoon of soil or cocoa powder, a tray, and a freezer.",
+     "steps": [
+      {
+       "t": "The day before, stir a spoon of soil or cocoa into a small cup of water and freeze it overnight. This is your comet."
+      },
+      {
+       "t": "Choose a dark place that is safe, such as a terrace, a field or a yard, away from lamps. Lie on your back on the mat, looking upwards, with a grown-up. Wait ten minutes for your eyes to adjust. The best time is after midnight or just before dawn, when we face the way the Earth is moving, but any time on a clear night will show a few."
+      },
+      {
+       "t": "Count the shooting stars you see in ten minutes. Make a tally mark for each one. Then count another ten minutes, and another, 30 minutes in all. Write down roughly which direction each came from and whether it left a trail."
+      },
+      {
+       "t": "If you can, pick the date of a meteor shower. The Perseids (about 12 or 13 August), the Leonids (about 17 or 18 November) and the Geminids (about 13 or 14 December) are good ones for India. Look up the dates for this year, as the best night can change a little."
+      },
+      {
+       "t": "Back indoors, tip your frozen comet onto the tray in a warm place, in the sunshine from a window, if there is some. Watch it melt. What is left behind, and how is it spread out?"
+      }
+     ],
+     "record": [
+      {
+       "k": "m1",
+       "label": "Shooting stars in the first 10 minutes",
+       "unit": "meteors"
+      },
+      {
+       "k": "m2",
+       "label": "Shooting stars in the second 10 minutes",
+       "unit": "meteors"
+      },
+      {
+       "k": "m3",
+       "label": "Shooting stars in the third 10 minutes",
+       "unit": "meteors"
+      }
+     ],
+     "safety": "Go out with a grown-up and stay in a safe place. Never lie on a road or where there is traffic. On a very cloudy night, try again another day."
+    },
+    {
+     "type": "predict",
+     "q": "A comet is moving away from the Sun, going back to the cold outer dark. Which way does its tail point?",
+     "options": [
+      "Behind it, trailing the way it has come",
+      "Always pointing away from the Sun, so here it is in front",
+      "Always pointing towards the Sun"
+     ],
+     "answer": 1,
+     "why": "The second. The tail is made when the Sun's warmth turns the comet's ice into gas and loosens dust, and the Sun's light and the stream of particles from the Sun (the solar wind) blow it directly away from the Sun. So on the way out, the comet moves tail first, with its tail ahead of it. A tail can be millions of kilometres long, though the comet's solid heart is only a few kilometres wide."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "☄️",
+      "total": 24,
+      "pick": "shooting stars in a pretend half hour on a good night (tap each one as you count)"
+     },
+     "do": "Tap the little comets one at a time, as if you were counting shooting stars in your tally. See the running total.",
+     "see": "Counting in blocks of ten minutes is what real meteor watchers do, with a notebook and a red light. They add up thousands of such tallies from all over the world to find how strong a shower is."
+    },
+    {
+     "type": "know",
+     "title": "Rock, ice and dust that wander in",
+     "text": "Asteroids are rocky or metal bodies left over from when the planets formed. Most go round the Sun in the belt between Mars and Jupiter. There are millions, but the whole belt together has less mass than our Moon. The biggest, Ceres, found by Giuseppe Piazzi in Italy on 1 January 1801, is now called a dwarf planet and is about 940 kilometres wide.\n\nComets are lumps of ice, dust and rock a few kilometres wide, formed in the cold outer regions of the Solar System. Most live far away in the Kuiper belt, beyond Neptune, or in the Oort cloud, a huge cloud of icy bodies far beyond that. Sometimes one is pushed towards the Sun on a long oval path. As it warms, ice turns to gas and the comet grows a glowing cloud and two tails: one of dust, which is a little curved, and one of glowing gas, which is straight. Halley's comet comes back about every 75 years; it was last close in 1986, and the next time is due in 2061.\n\nA meteoroid is a small piece of rock, a meteor is the bright streak it makes as it burns in the air about 80 to 100 kilometres up, and if a piece reaches the ground it is called a meteorite. Meteor showers happen when the Earth passes through the dusty trail left by a comet. A few times a year the Earth meets the same trail at the same place in its orbit, so showers come back on nearly the same dates every year.\n\nThe Earth gets hit now and then by bigger things. The Lonar crater in Maharashtra, about 1.8 kilometres across, is one such hole, in a hard volcanic rock. ISRO has teams that watch for dangerous things overhead: they track old satellites and rocket pieces, and, as scientists do worldwide, look for asteroids that might come near the Earth. In 2022 a NASA spacecraft, DART, hit a small asteroid called Dimorphos on purpose and changed its orbit, to show that it is possible to nudge such a rock.",
+     "unit": "sci.sky.moons-asteroids-comets"
+    },
+    {
+     "type": "math",
+     "title": "Tally, rate and average",
+     "text": "A tally is a quick way to count something that keeps happening. To find a rate, such as shooting stars an hour, we count over a known time and scale up. Taking an average over several counts gives a steadier answer than a single count.",
+     "worked": [
+      {
+       "t": "Say you counted 4, 6 and 5 shooting stars in three blocks of 10 minutes. The total is",
+       "eq": "4 + 6 + 5 = 15 in 30 minutes"
+      },
+      {
+       "t": "There are two lots of 30 minutes in an hour, so the rate is",
+       "eq": "15 × 2 = 30 shooting stars an hour"
+      },
+      {
+       "t": "Halley's comet came in 1986 and is due in 2061. The gap is",
+       "eq": "2061 − 1986 = 75 years"
+      },
+      {
+       "t": "A child who is 8 in 1986 would be 83 in 2061. Halley's comet is a visitor that most people see once or twice in a lifetime."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Add up your own three counts, {m1}, {m2} and {m3}. What is your rate in shooting stars an hour?",
+       "a": "Add the three and multiply by 2. On an ordinary night a few an hour is normal. During a good meteor shower, it can be dozens.",
+       "hint": "The three blocks add up to half an hour."
+      },
+      {
+       "q": "The Perseids come every year about 12 August. If a comet's trail crosses the Earth's path at the same point each year, why does the shower return on the same dates?",
+       "a": "Because the Earth takes a year to go round the Sun, and so reaches the same point on the same date each year, and the trail of dust is still there.",
+       "hint": "Think of the Earth's yearly lap."
+      },
+      {
+       "q": "A shower gives 60 shooting stars an hour. About how many in a night of 5 hours' watching?",
+       "a": "60 × 5 = 300.",
+       "hint": "Rate times hours."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Caroline Herschel (1750 to 1848) and Maria Mitchell (1818 to 1889)",
+     "when": "1786 and 1847",
+     "where": "Slough, England; Nantucket, USA",
+     "text": "Caroline Herschel was brought up poor in Hannover (now in Germany), and at 22 went to join her brother William in England. She became his assistant, and then an astronomer in her own right, searching the sky with a small telescope while he looked with the large one. She discovered eight comets, the first in 1786, and is often described as the first woman in England to be paid for scientific work, by the King. Maria Mitchell, a librarian's daughter on the island of Nantucket in the USA, found a comet on 1 October 1847 and won a gold medal from the King of Denmark for it; she then became the first professor of astronomy at the new Vassar College, where she taught young women and spoke up for women to be paid fairly.",
+     "credit": "Caroline spent much of her life copying and tidying her brother's results. She is remembered less than William, though she found things he did not. Maria Mitchell was one of the first to teach women astronomy at a college."
+    },
+    {
+     "type": "history",
+     "title": "Ketu, the smoky banner",
+     "when": "Vedic times to the present",
+     "text": "In Sanskrit the word ketu means a banner or a flag, and also a comet. A comet was called a dhumaketu, 'the banner of smoke', and ancient Indian books such as Varahamihira's Brihat Samhita (about the sixth century CE) list many kinds of ketu, and say what they were thought to foretell. Today we know that a comet is only a ball of ice and dust, no sign of any kind. In 1949 the astronomer Vainu Bappu, working in the USA, helped to find a comet with two colleagues, Bart Bok and Gordon Newkirk (you met this story in the Light journey), and it was named the Bappu–Bok–Newkirk comet."
+    },
+    {
+     "type": "open",
+     "q": "What ended the age of the dinosaurs, about 66 million years ago?",
+     "views": [
+      {
+       "who": "Luis and Walter Alvarez (1980) and the many scientists who followed, such as Peter Schulte and his team (2010)",
+       "view": "A rock about 10 kilometres wide hit the Earth at Chicxulub, in what is now Mexico, and set off fires, a dark sky and a long cold spell that killed most large animals."
+      },
+      {
+       "who": "Gerta Keller and others",
+       "view": "The huge volcanic eruptions that made the Deccan Traps in western India, which poured out lava over hundreds of thousands of years, were the main cause or at least a large part of it, and the impact came too late or was not alone."
+      },
+      {
+       "who": "Many scientists today",
+       "view": "Probably both together made it much worse for living things. The question is how much each one counted. The Deccan lava flows are right here in India, and are one of the places where this is being studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your tally and your shooting-star rate. Draw your frozen comet and what it left behind. Then draw a comet with its tail pointing the right way, with the Sun, and write why the tail points where it does.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "starlife",
+   "n": 8,
+   "title": "Born in a cloud, shining by fusion, and what comes after",
+   "question": "How is a star born, how long does it shine, how does it end, and what has that to do with us?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find the three bright stars in a line that form the belt of Orion, the hunter (in India, a deer, Mriga), on a winter night. Above and to the left is a star that looks reddish, Betelgeuse, which is the nakshatra Ardra. Below and to the right is a star that looks blue-white, Rigel. They are both huge, and yet they differ. A star is not just a point: it has a colour, a size, an age and a story. Today we read that story from the colour, the size and the weight.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M6.6 26A1.4 1.4 0 1 0 9.4 26A1.4 1.4 0 1 0 6.6 26Z M12.6 32A1.4 1.4 0 1 0 15.4 32A1.4 1.4 0 1 0 12.6 32Z M9.6 38A1.4 1.4 0 1 0 12.4 38A1.4 1.4 0 1 0 9.6 38Z M16.6 28A1.4 1.4 0 1 0 19.4 28A1.4 1.4 0 1 0 16.6 28Z M4.6 34A1.4 1.4 0 1 0 7.4 34A1.4 1.4 0 1 0 4.6 34Z M14.6 40A1.4 1.4 0 1 0 17.4 40A1.4 1.4 0 1 0 14.6 40Z M8.6 30A1.4 1.4 0 1 0 11.4 30A1.4 1.4 0 1 0 8.6 30Z M18.6 35A1.4 1.4 0 1 0 21.4 35A1.4 1.4 0 1 0 18.6 35Z"
+       ],
+       [
+        "fill",
+        "M35 35A5 5 0 1 0 45 35A5 5 0 1 0 35 35Z"
+       ],
+       [
+        "dark",
+        "M56 35A14 14 0 1 0 84 35A14 14 0 1 0 56 35Z"
+       ],
+       [
+        "fill",
+        "M101 35A3 3 0 1 0 107 35A3 3 0 1 0 101 35Z"
+       ],
+       [
+        "thin",
+        "M24 35H33"
+       ],
+       [
+        "thin",
+        "M46 35H54"
+       ],
+       [
+        "thin",
+        "M86 35H98"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        52,
+        "gas cloud"
+       ],
+       [
+        33,
+        50,
+        "star"
+       ],
+       [
+        55,
+        54,
+        "red giant"
+       ],
+       [
+        94,
+        50,
+        "white dwarf"
+       ]
+      ],
+      "caption": "A star like our Sun: it begins in a cloud of gas, shines steadily for billions of years, swells into a big red giant, and ends as a small, hot, white dwarf."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Read the star colours, and squeeze a balloon",
+     "need": "A clear evening, a grown-up, a star map (the one you drew or an app), a balloon, a pencil, paper and your eyes.",
+     "steps": [
+      {
+       "t": "Pick four bright stars. In winter evenings use Betelgeuse (Ardra) and Rigel in Orion, Sirius (the brightest star, in the Dog), and Aldebaran (Rohini). In summer evenings use Antares (Jyeshtha) in Scorpius, Arcturus and Vega. A sky app can tell you which is which."
+      },
+      {
+       "t": "Look at each for a minute with your own eyes. Is it reddish, orange, white or bluish? Write down each name and the colour you see. It is easier if you look slightly to one side of the star."
+      },
+      {
+       "t": "Part B. Blow up a balloon halfway. Gently squeeze it with both hands. Feel the air inside push back. A star is balanced like this: its own weight squeezes it in, and the heat inside pushes outward."
+      },
+      {
+       "t": "Squeeze harder with your hands, and then ease off. Watch the balloon shrink and swell. Write, in your own words, what you felt."
+      }
+     ],
+     "record": [
+      {
+       "k": "star1",
+       "label": "Name of your first star and its colour",
+       "unit": ""
+      },
+      {
+       "k": "star2",
+       "label": "Name of your second star and its colour",
+       "unit": ""
+      }
+     ],
+     "safety": "Go out with a grown-up. Blow balloons only if you are not allergic to them, and never put a broken balloon in your mouth."
+    },
+    {
+     "type": "predict",
+     "q": "Which star lives longer, a very heavy one many times the weight of the Sun, or a light one smaller than the Sun?",
+     "options": [
+      "The heavy one, because it has more fuel",
+      "The light one, because the heavy one burns its fuel far faster",
+      "They live the same time"
+     ],
+     "answer": 1,
+     "why": "The light one. A heavy star has more fuel, but its centre is squeezed so hard that it burns its fuel at a terrific rate and shines thousands of times brighter. Like a car with a huge tank but a hungry engine, it runs out sooner. A star much heavier than the Sun lasts only some millions of years, while small stars last for trillions of years, longer than the universe has existed so far."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How heavy the star is, compared with the Sun (1 = the Sun)",
+      "min": 1,
+      "max": 30,
+      "start": 1,
+      "unit": "× the Sun's weight",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "The Sun: about 10 billion years of shining in all. It is about 4.6 billion years old, so it is a bit under halfway."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "Two to three times the Sun's weight: roughly one billion years or less, and shorter the heavier it is."
+       },
+       {
+        "at": [
+         4,
+         8
+        ],
+        "say": "Four to eight times the Sun: roughly a few hundred million years."
+       },
+       {
+        "at": [
+         9,
+         15
+        ],
+        "say": "Ten times the Sun: roughly twenty to thirty million years. It will end as a supernova."
+       },
+       {
+        "at": [
+         16,
+         30
+        ],
+        "say": "Twenty times the Sun or more: around ten million years or fewer. Compare this to the age of the dinosaurs: they lasted about 165 million years."
+       }
+      ]
+     },
+     "do": "Slide from 1 up to 30. Say aloud how many times shorter the star's life gets.",
+     "see": "A rough rule is that the life of a star shrinks very quickly as it gets heavier. This is why the brightest blue stars you can see in the sky are all young, born only millions of years ago: the old blue stars have already gone."
+    },
+    {
+     "type": "know",
+     "title": "How a star lives and ends",
+     "text": "Stars are born in great clouds of gas and dust, called nebulae. Gravity pulls a clump of the cloud together; as it shrinks it heats up, until at the centre, at about ten million degrees, hydrogen atoms begin to join into helium. That is fusion, and the star begins to shine. From then, the squeeze of gravity inward is balanced by the push of heat outward, like your balloon, and the star can shine steadily for most of its life.\n\nA star like the Sun uses up the hydrogen at its centre in about 10 billion years. Then it swells into a red giant, hundreds of times wider, and puffs off its outer layers into a glowing shell. What is left is a white dwarf, a ball as big as the Earth but as heavy as a star, which slowly cools for ever. This will be the Sun's end, in about five billion years.\n\nA much heavier star goes further. Its centre makes heavier and heavier elements, up to iron, and then collapses in a second, and the outer layers are blasted off in a supernova, so bright that for a while it shines as bright as a whole galaxy. What is left behind is either a neutron star, as heavy as a star but a few kilometres across, or a black hole, from which not even light can escape.\n\nHow do we know all this, when no star can be watched for more than a tiny bit of its life? Because a sky holds stars of every age at the same moment. A visitor to a school sees small children, teenagers and grandparents in one afternoon, and can work out the whole of a human life without waiting 80 years. We do the same with stars, and the pieces fit.\n\nAnd the stars' ashes are the building stuff of us. Almost all the carbon, oxygen, calcium and iron in your body were made inside stars, or in their explosions, billions of years ago, and scattered into new clouds from which the Sun and the Earth formed.",
+     "unit": "sci.sky.stars-and-galaxies"
+    },
+    {
+     "type": "math",
+     "title": "A star's life as one year",
+     "text": "Very large numbers are easier to feel when they are shrunk. Let the whole 10 billion year life of the Sun be one year, from 1 January to 31 December. Every year of the Sun's real life is shrunk by 10 billion times, so one real year becomes about 3 thousandths of a second.",
+     "worked": [
+      {
+       "t": "The Sun is 4.6 billion years old, so it is about this far through the year:",
+       "eq": "4.6 ÷ 10 × 365 ≈ 168 days, about 17 June"
+      },
+      {
+       "t": "Life on Earth began about 3.7 billion years ago, which is 0.9 billion years after the Sun formed:",
+       "eq": "0.9 ÷ 10 × 365 ≈ 33 days, early February"
+      },
+      {
+       "t": "The end of the dinosaurs was 66 million years ago:",
+       "eq": "66 ÷ 10,000 × 365 ≈ 2.4 days before now"
+      },
+      {
+       "t": "Modern people have been on Earth about 300,000 years, which is 0.00003 of the Sun's life:",
+       "eq": "0.00003 × 365 × 24 × 60 ≈ 16 minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The Sun has about five billion years still to shine. In the year picture, what date will it start to swell into a red giant?",
+       "a": "In the picture, the Sun is 4.6 ÷ 10 through. The remaining 5.4 ÷ 10 ends the year, so the swelling happens at around 31 December. Nothing in our lives will change for a very long time.",
+       "hint": "Remaining time is 10 minus 4.6 billion."
+      },
+      {
+       "q": "If your own life of about 80 years were shrunk onto the same year, how much of a second would it be? (One year is 31.5 million seconds.)",
+       "a": "80 ÷ 10,000,000,000 × 31,500,000 ≈ 0.25 seconds. A quarter of a second.",
+       "hint": "80 years is 80 ÷ 10 billion of the whole."
+      },
+      {
+       "q": "A rough rule says that a star of mass M (in Suns) shines for about 10 ÷ (M × M × √M) billion years. For M = 4, √M = 2. How long does it shine?",
+       "a": "M × M × √M = 4 × 4 × 2 = 32. 10 ÷ 32 ≈ 0.3 billion years, about 300 million years.",
+       "hint": "Work the bottom first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Subrahmanyan Chandrasekhar (1910 to 1995) and Jocelyn Bell Burnell (born 1943)",
+     "when": "1930 and 1967",
+     "where": "Lahore, Madras, Cambridge and Chicago; Cambridge, England",
+     "text": "Subrahmanyan Chandrasekhar, born in Lahore into a Tamil family and educated in Madras (now Chennai), worked out on a ship to England in 1930, aged 19, that a white dwarf heavier than about 1.4 Suns cannot hold itself up and must collapse. In 1935 the famous astronomer Arthur Eddington publicly mocked the idea and it was set aside for years. It is now called the Chandrasekhar limit, and in 1983 he shared the Nobel Prize for it. Jocelyn Bell, a graduate student in Cambridge, noticed in 1967 a strange regular pulse of radio waves in the printouts from her radio telescope. She insisted it was real. These pulses came from spinning neutron stars, called pulsars, and she had found the first ones. The Nobel Prize in 1974 went to her supervisor Antony Hewish and to Martin Ryle, and not to her.",
+     "credit": "Jocelyn Bell Burnell later gave away a large prize of her own, the 2018 Breakthrough Prize money, to help women, refugees and other under-represented students to study physics. Chandrasekhar was badly treated by a famous senior scientist for an idea that was later proved right."
+    },
+    {
+     "type": "history",
+     "title": "Stardust: a paper with four authors",
+     "when": "1957",
+     "text": "In 1957 four scientists, Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle, published a long paper known as B2FH, from their initials, showing how each of the elements is made in stars. It said that we are literally made of material cooked in earlier generations of stars. Margaret Burbidge (1919 to 2020) had, in her early career, been refused time at a big telescope in California because she was a woman, and she got in by listing her husband as the observer and herself as his assistant. Later she became a director of the Royal Greenwich Observatory, and she declined a prize from an American society because it was open only to women."
+    },
+    {
+     "type": "open",
+     "q": "Where did the gold in a wedding ring come from?",
+     "views": [
+      {
+       "who": "The LIGO and Virgo teams, with Indian scientists of IndIGO and IUCAA in Pune (2017)",
+       "view": "In 2017 they detected the ripples in space from two neutron stars crashing together, and telescopes saw the light of the aftermath, which showed that heavy elements such as gold and platinum are made in such collisions."
+      },
+      {
+       "who": "Daniel Siegel and colleagues (2019)",
+       "view": "Some rare kinds of collapsing star may also make heavy elements, and may have made much of the gold in the universe. How much came from which is not settled."
+      },
+      {
+       "who": "LIGO-India (planned in Maharashtra)",
+       "view": "A new detector, being planned for the Hingoli district in Maharashtra, would help to catch more of these crashes and find out how often they happen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the life of a star like the Sun in six pictures, from cloud to white dwarf, and write one sentence under each. Add the colours of the stars you saw, and one reason the colour of a star matters.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "galaxies",
+   "n": 9,
+   "title": "The river of milk in the sky, and how big is big?",
+   "question": "What is the Milky Way, how many stars are in it, and how can I feel how big it really is?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "On a really dark night, far from city lights, a pale, cloudy band stretches right across the sky. In Sanskrit and Hindi it is called Akasha Ganga, the river of the sky, and in English the Milky Way. Through binoculars or a good camera the cloud turns out to be countless stars, too close together to tell apart by eye. We are looking along the flat disc of a huge wheel of stars, and we are inside it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M64 40L64.71 40.4L65.35 40.91L65.9 41.54L66.34 42.26L66.64 43.08L66.8 43.96L66.78 44.91L66.59 45.89L66.22 46.88L65.65 47.88L64.88 48.84L63.92 49.76L62.77 50.62L61.44 51.37L59.94 52.02L58.28 52.53L56.49 52.89L54.59 53.09L52.61 53.1L50.56 52.91L48.48 52.52L46.41 51.92L44.37 51.11L42.41 50.08L40.54 48.84L38.82 47.4L37.27 45.76L35.92 43.94L34.8 41.95L33.95 39.82L33.39 37.58L33.13 35.23L33.21 32.82L33.63 30.37L34.4 27.91L35.54 25.48L37.04 23.11L38.89 20.84L41.09 18.69L43.63 16.71"
+       ],
+       [
+        "thin",
+        "M56 40L55.29 39.6L54.65 39.09L54.1 38.46L53.66 37.74L53.36 36.92L53.2 36.04L53.22 35.09L53.41 34.11L53.78 33.12L54.35 32.12L55.12 31.16L56.08 30.24L57.23 29.38L58.56 28.63L60.06 27.98L61.72 27.47L63.51 27.11L65.41 26.91L67.39 26.9L69.44 27.09L71.52 27.48L73.59 28.08L75.63 28.89L77.59 29.92L79.46 31.16L81.18 32.6L82.73 34.24L84.08 36.06L85.2 38.05L86.05 40.18L86.61 42.42L86.87 44.77L86.79 47.18L86.37 49.63L85.6 52.09L84.46 54.52L82.96 56.89L81.11 59.16L78.91 61.31L76.37 63.29"
+       ],
+       [
+        "fill",
+        "M56 40A4 4 0 1 0 64 40A4 4 0 1 0 56 40Z"
+       ],
+       [
+        "red",
+        "M48.01 57.46A2 2 0 1 0 52.01 57.46A2 2 0 1 0 48.01 57.46Z"
+       ]
+      ],
+      "text": [
+       [
+        68,
+        38,
+        "centre"
+       ],
+       [
+        44.01247592286858,
+        66.4585105950531,
+        "our Sun"
+       ],
+       [
+        2,
+        76,
+        "seen from above"
+       ]
+      ],
+      "caption": "Our galaxy, drawn as if seen from above, with its curling arms of stars. The Sun lies about two thirds of the way from the centre to the edge."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The Milky Way on a plate, and the galaxy on a road",
+     "need": "A dark plate or tray, a spoon of salt or flour, a stick or a spoon, sticky notes or small stones, a tape measure, a long safe place to walk (a corridor, a lane, a field), a grown-up.",
+     "steps": [
+      {
+       "t": "Part A. Sprinkle a thin layer of flour or salt on a dark plate. Stir it once, slowly, round and round, with a spoon in the middle. Look at the pattern. Where is the flour thick and where thin? Make a small dot with a pencil about two thirds of the way from the middle to the edge. That is where the Sun would be."
+      },
+      {
+       "t": "Part B. Now we shrink space so that 1 light year (the distance light travels in a year, nearly 10 million million km) is 1 metre. Mark the Sun with a sticky note at your starting point. Walk 4 metres and mark Proxima Centauri, the nearest star (4.2 light years)."
+      },
+      {
+       "t": "Walk on and mark Sirius at about 9 metres (8.6 light years), and Vega at 25 metres (25 light years). Count how many of your own steps each is. Notice how few stars there are within a hundred paces: the space between stars is mostly empty."
+      },
+      {
+       "t": "Now imagine the rest on this scale. The centre of the galaxy would be 26 kilometres away, about as far as a drive from one end of a big city to the other. The far edge of the galaxy would be about 100 kilometres away, a couple of hours by road. And the nearest large galaxy, Andromeda, would be about 2,500 kilometres from where you stand."
+      },
+      {
+       "t": "Measure the length of one step of yours in centimetres."
+      }
+     ],
+     "record": [
+      {
+       "k": "step",
+       "label": "Length of one of your steps",
+       "unit": "cm"
+      },
+      {
+       "k": "stepsV",
+       "label": "Steps from the Sun to Vega",
+       "unit": "steps"
+      },
+      {
+       "k": "stepsS",
+       "label": "Steps from the Sun to Sirius",
+       "unit": "steps"
+      }
+     ],
+     "safety": "Pick a safe lane with no traffic and a grown-up with you."
+    },
+    {
+     "type": "predict",
+     "q": "On the same scale (1 light year = 1 metre), the whole Solar System out to Neptune's path is how wide?",
+     "options": [
+      "As big as a football pitch",
+      "About as wide as a coin",
+      "About one millimetre, the width of a grain of rice's edge"
+     ],
+     "answer": 2,
+     "why": "About one millimetre. Neptune is 30 AU from the Sun, and 1 AU is about 1 / 63,000 of a light year. So the Solar System out to Neptune is about 60 AU across, which is 60 ÷ 63,000 of a metre, a bit less than a millimetre. In the galaxy, our whole planetary neighbourhood is a speck on a city-sized map."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Metres across",
+      "steps": [
+       0,
+       21,
+       0
+      ],
+      "start": 1,
+      "factor": 10,
+      "step": "zeros after the 1",
+      "unit": "m"
+     },
+     "do": "Press to add one zero at a time. Stop at each of these and name something of that size: about 1 metre (you), 7 zeros (the Earth), 9 (the Moon's path is near here), 11 (the Earth's distance from the Sun), 13 (Neptune's path), 16 (one light year), 21 (the Milky Way).",
+     "see": "Each step is ten times bigger than the one before, and yet you only need 21 steps to go from you to the whole galaxy. This is why scientists write big numbers with powers of ten: 10 to the power 21 is a 1 with 21 zeros."
+    },
+    {
+     "type": "know",
+     "title": "A galaxy is a city of stars",
+     "text": "A galaxy is a huge family of stars, gas and dust held together by gravity. Our Milky Way has somewhere between 100 billion and 400 billion stars (we cannot count exactly, because dust hides many), and it is about 100,000 light years across. It is a spiral with a bar of stars through its middle. The Sun is about 26,000 light years from the centre and goes once round in roughly 230 million years. In the middle sits a black hole about four million times as heavy as the Sun, called Sagittarius A*. The astronomers Reinhard Genzel and Andrea Ghez won the Nobel Prize in 2020 for showing this, by following stars that whip round it, and in 2022 a global team made the first picture of it.\n\nThe dark lanes you can see in the Milky Way are not empty: they are clouds of dust that hide the stars behind them. Different peoples have seen different shapes in them. In some Indigenous traditions in Australia the dark shapes make an emu, and the Inca saw a llama and other animals.\n\nOther galaxies are everywhere. The nearest big one, Andromeda, is about 2.5 million light years away, so the light you see from it tonight, as a faint smudge, left it before our kind of human existed. There are hundreds of billions of galaxies in the part of the universe we can see, in clusters and long threads, with huge empty gaps between them. Our own galaxy and Andromeda are both in a small group, which is part of a much larger cloud of galaxies that astronomers have named Laniakea.",
+     "unit": "sci.story-of-universe.galaxies"
+    },
+    {
+     "type": "math",
+     "title": "Powers of ten and the light year",
+     "text": "A power of ten is a way to write a very big number by counting its zeros. 10 × 10 = 100 = 10 to the power 2. A light year is how far light goes in a year: 300,000 kilometres a second times the number of seconds in a year.",
+     "worked": [
+      {
+       "t": "There are 60 × 60 × 24 × 365 seconds in a year:",
+       "eq": "60 × 60 × 24 × 365 = 31,536,000 s"
+      },
+      {
+       "t": "Light goes about 300,000 km each second, so in a year:",
+       "eq": "300,000 × 31,536,000 ≈ 9,460,000,000,000 km"
+      },
+      {
+       "t": "That is about 9.5 followed by 12 zeros, 9.5 × 10 to the power 12 km. On our shrunk scale it is 1 metre, so the Sun to Proxima, 4.2 light years, is"
+      },
+      {
+       "t": "1 metre × 4.2 =",
+       "eq": "4.2 metres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The Sun is 26,000 light years from the middle of the galaxy. On the 1 metre per light year scale, how many kilometres is that?",
+       "a": "26,000 metres = 26 kilometres.",
+       "hint": "1,000 metres make a kilometre."
+      },
+      {
+       "q": "You walked {stepsV} steps to Vega, which is 25 metres. How long is your step in metres? Does it agree with {step} cm?",
+       "a": "25 ÷ steps = step length in metres. For example, 25 ÷ 33 ≈ 0.76 m, which is 76 cm. The two numbers should agree if you took your measurement carefully.",
+       "hint": "Divide 25 by your step count."
+      },
+      {
+       "q": "The Milky Way is 100,000 light years across and Andromeda is 2.5 million light years away. How many Milky Ways laid side by side would reach Andromeda?",
+       "a": "2,500,000 ÷ 100,000 = 25. About 25 Milky Ways.",
+       "hint": "Divide the big number by the small one."
+      }
+     ],
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "people",
+     "who": "Ruby Payne-Scott (1912 to 1981) and Govind Swarup (1929 to 2020)",
+     "when": "1940s and 1990s",
+     "where": "Sydney, Australia; Pune, India",
+     "text": "Ruby Payne-Scott, an Australian physicist, was one of the first people in the world to do radio astronomy. In the 1940s she showed that radio waves from the Sun come in bursts linked to sunspots. When she married in 1944 she had to keep it secret, because married women were not allowed to hold permanent jobs in the public service, and in 1951 she had to leave her post when she was expecting a baby. Govind Swarup, born in Thane in 1929, studied the sky with radio waves in Australia and the USA, came back to India and led the building of the Giant Metrewave Radio Telescope near Pune, thirty dishes, each 45 metres wide, working from the late 1990s. It was for a time the largest radio telescope of its kind in the world. In 2023, data from it and from other telescopes helped to give the first clues to a faint hum of gravitational waves running through the universe.",
+     "credit": "Swarup built the telescope with hundreds of engineers and students at the National Centre for Radio Astrophysics in Pune, and the work of Payne-Scott was long overlooked."
+    },
+    {
+     "type": "history",
+     "title": "The day the Milky Way got smaller",
+     "when": "1920 to 1924",
+     "text": "Until about a hundred years ago, many astronomers believed the Milky Way was the whole universe, and that the faint spiral smudges in the sky, called nebulae, were clouds inside it. In 1920, Harlow Shapley and Heber Curtis held a public 'Great Debate' about it in Washington. The question was settled in 1924 by Edwin Hubble, who used the biggest telescope of the time to find Cepheid stars in the Andromeda nebula. Using Henrietta Leavitt's rule (session 5), he worked out that Andromeda was far too far away to be inside our galaxy: it was a galaxy of its own. In one stroke the universe became enormously bigger, and our galaxy became one among countless others."
+    },
+    {
+     "type": "open",
+     "q": "How did the first galaxies form so quickly?",
+     "views": [
+      {
+       "who": "Ivo Labbé and colleagues (2023), using the James Webb Space Telescope",
+       "view": "They reported what looked like very large, bright galaxies from only a few hundred million years after the beginning, earlier and bigger than most models expected, and said this may force a rethink."
+      },
+      {
+       "who": "Other astronomers, using more careful measurements",
+       "view": "Some of those were found to be smaller, or powered by a black hole at their centre, so that the surprise is less than first thought. The picture is still being corrected."
+      },
+      {
+       "who": "Theorists of galaxy growth",
+       "view": "Stars may have formed more efficiently in the early universe than they do today. Observations and models are both changing quickly."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your plate galaxy. Draw your road model as a line with sticky notes: Sun, Proxima, Sirius, Vega, and an arrow for the galaxy's edge at 100 km. Write what surprised you most.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "universe",
+   "n": 10,
+   "title": "A universe that grows, and the things we cannot see",
+   "question": "Is the universe really growing, how do we know it began, and what are dark matter and dark energy that nobody has seen?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In 1929 the astronomer Edwin Hubble found something strange. When he looked at the light of faraway galaxies, nearly all of them were moving away from us, and the farther away a galaxy was, the faster it went. We are not in a special place. If you could stand in any other galaxy you would see the same. It is as if the space between the galaxies is itself stretching, like the dough of a rising loaf with raisins in it, where every raisin moves away from every other.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M9.5 30A2.5 2.5 0 1 0 14.5 30A2.5 2.5 0 1 0 9.5 30Z"
+       ],
+       [
+        "fill",
+        "M30 30A2 2 0 1 0 34 30A2 2 0 1 0 30 30Z"
+       ],
+       [
+        "fill",
+        "M60 30A2 2 0 1 0 64 30A2 2 0 1 0 60 30Z"
+       ],
+       [
+        "fill",
+        "M98 30A2 2 0 1 0 102 30A2 2 0 1 0 98 30Z"
+       ],
+       [
+        "thin",
+        "M16 30L26 30"
+       ],
+       [
+        "thin",
+        "M36 30L52 30"
+       ],
+       [
+        "thin",
+        "M66 30L90 30"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        46,
+        "us"
+       ],
+       [
+        26,
+        46,
+        "near"
+       ],
+       [
+        56,
+        46,
+        "farther"
+       ],
+       [
+        92,
+        46,
+        "far"
+       ],
+       [
+        30,
+        14,
+        "short arrow"
+       ],
+       [
+        56,
+        14,
+        "longer"
+       ],
+       [
+        88,
+        14,
+        "longest"
+       ]
+      ],
+      "caption": "Galaxies on a line, with arrows showing how fast they move away from us. The farther the galaxy, the longer the arrow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The universe on a balloon",
+     "need": "A round balloon, a marker pen, a piece of string or a soft tape measure, a ruler, paper and pencil, a helper.",
+     "steps": [
+      {
+       "t": "Blow the balloon up just a little, so it is soft and not stretched, and tie it. Put five dots in a line with the marker: A, B, C, D and E, about 2 cm apart. A is you, and B to E are galaxies."
+      },
+      {
+       "t": "Using the string laid along the balloon's surface, measure the distance from A to B, from A to C, from A to D and from A to E. Write them down."
+      },
+      {
+       "t": "Ask a helper to untie and blow up the balloon more, then tie it again. The dots should be pulled apart. Measure the four distances again."
+      },
+      {
+       "t": "Work out, for each dot, how much farther it is from A than it was. Which dot moved away most? Which least?"
+      },
+      {
+       "t": "Now put a finger on E instead, as if you lived on E. Measure how far A moved from E. Does everything still move away from you?"
+      }
+     ],
+     "record": [
+      {
+       "k": "ab1",
+       "label": "A to B before",
+       "unit": "cm"
+      },
+      {
+       "k": "ab2",
+       "label": "A to B after",
+       "unit": "cm"
+      },
+      {
+       "k": "ae1",
+       "label": "A to E before",
+       "unit": "cm"
+      },
+      {
+       "k": "ae2",
+       "label": "A to E after",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Balloons can pop. Wear nothing on your face that matters, and never put a broken balloon in your mouth."
+    },
+    {
+     "type": "predict",
+     "q": "The universe is expanding, so there must be a centre where it all started to expand from. Where is it on your balloon?",
+     "options": [
+      "At the middle of the balloon, inside it",
+      "At one dot, the first one",
+      "Nowhere on the surface: every dot sees all the others move away from it"
+     ],
+     "answer": 2,
+     "why": "Nowhere on the surface. A dot on the skin of the balloon sees every other dot move away, whichever dot it is. The middle of the balloon is not on its skin, so it is not a place on the surface at all. In the same way the Big Bang was not an explosion from a place in space. It was the stretching of all of space everywhere at once. This balloon is only a picture, since space has three directions and the skin has two."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far away the galaxy is (millions of light years)",
+      "min": 10,
+      "max": 1000,
+      "start": 100,
+      "unit": "million light years",
+      "show": [
+       {
+        "at": [
+         10,
+         49
+        ],
+        "say": "A galaxy 10 to 49 million light years away goes away from us at roughly 200 to 1,000 kilometres every second."
+       },
+       {
+        "at": [
+         50,
+         149
+        ],
+        "say": "A galaxy 50 to 150 million light years away: roughly 1,000 to 3,200 kilometres every second."
+       },
+       {
+        "at": [
+         150,
+         399
+        ],
+        "say": "150 to 400 million light years: roughly 3,200 to 8,600 kilometres a second."
+       },
+       {
+        "at": [
+         400,
+         799
+        ],
+        "say": "400 to 800 million light years: roughly 8,600 to 17,000 kilometres a second."
+       },
+       {
+        "at": [
+         800,
+         1000
+        ],
+        "say": "About a billion light years: roughly 17,000 to 21,000 kilometres a second, a fraction of the speed of light."
+       }
+      ]
+     },
+     "do": "Slide from near to far and read the speed. Double the distance: what happens to the speed?",
+     "see": "Double the distance and you double the speed. This steady rule, called Hubble's law, comes from using a speed of about 70 kilometres a second for every 3.26 million light years. The true figure is not agreed (session 5 told you why): different teams get between 67 and 73. The sum here is a rough one."
+    },
+    {
+     "type": "know",
+     "title": "The Big Bang, and what is a theory",
+     "text": "The idea that the universe began hot and dense and has been stretching and cooling ever since is called the Big Bang model. The Belgian priest and physicist Georges Lemaître first worked out in 1927 that the universe must be expanding, two years before Hubble's measurements, and the English astronomer Fred Hoyle gave it the name 'Big Bang' in a radio talk in 1949. It is the best explanation we have, because several independent things all point to it. The galaxies are moving apart. There is a faint glow of microwaves coming from every direction, left over from when the universe was about 380,000 years old, found by accident in 1964 by Arno Penzias and Robert Wilson (and predicted earlier by Ralph Alpher and Robert Herman). And the mix of the lightest elements, mostly hydrogen and about a quarter helium, is what the hot early universe should have made.\n\nOur best estimate is that this began about 13.8 billion years ago. The Big Bang model does not say what happened at the very first moment, nor what, if anything, was before. It describes how the universe changed from a hot, dense state, not why it started. The idea of 'inflation', a very rapid stretching at the start, was proposed by Alan Guth, Alexei Starobinsky and Andrei Linde, and it explains some puzzles, but it is not yet proved.\n\nA scientific theory is a tested, well-supported explanation, and the Big Bang is the leading one, not a guess. Scientists test it, and they have changed parts of it again and again.",
+     "unit": "sci.story-of-universe.big-bang"
+    },
+    {
+     "type": "math",
+     "title": "How old is a universe that expands at a steady rate?",
+     "text": "If every galaxy has been moving away at a steady speed, we can run the film backwards. Speed = distance ÷ time, so time = distance ÷ speed. And Hubble's law says speed is proportional to distance, so the distance cancels: the time is the same for every galaxy, and it is 1 divided by Hubble's number.",
+     "worked": [
+      {
+       "t": "One megaparsec (the unit astronomers use) is 3.09 × 10 to the power 19 km, that is 30,900,000,000,000,000,000 km. With a speed of 70 km each second per megaparsec:",
+       "eq": "30,900,000,000,000,000,000 ÷ 70 ≈ 440,000,000,000,000,000 s"
+      },
+      {
+       "t": "A year has about 31.5 million seconds, so the time is",
+       "eq": "440 × 10 to the power 15 ÷ 31.5 × 10 to the power 6 ≈ 14 billion years"
+      },
+      {
+       "t": "This is quite close to the best figure, 13.8 billion years. That is not a coincidence: the speed of the expansion has changed a little over time, but not by a lot."
+      }
+     ],
+     "ask": [
+      {
+       "q": "On your balloon, A to B went from {ab1} cm to {ab2} cm and A to E from {ae1} cm to {ae2} cm. Divide each 'after' by its 'before'. Are the two numbers about the same?",
+       "a": "They should be about the same, because the balloon stretches evenly everywhere. That is what an even expansion means: every distance gets multiplied by the same number.",
+       "hint": "After ÷ before."
+      },
+      {
+       "q": "The farther dot gained more distance. By what factor is the gain at E bigger than at B?",
+       "a": "Divide (ae2 − ae1) by (ab2 − ab1). It will be near the ratio of the original distances, which is Hubble's law on a balloon.",
+       "hint": "Find each gain by subtraction first."
+      },
+      {
+       "q": "If the expansion rate were 73 instead of 70, would the age be longer or shorter?",
+       "a": "Shorter, because a faster rate means the same stretching took less time: 14 × 70 ÷ 73 ≈ 13.4 billion years.",
+       "hint": "A bigger divisor gives a smaller answer."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Vera Rubin (1928 to 2016) and Priyamvada Natarajan",
+     "when": "1970s and today",
+     "where": "Washington, USA; Yale, USA, and Coimbatore, India",
+     "text": "Vera Rubin, an American astronomer, measured how fast the stars in the outer parts of spiral galaxies go round. If only the visible stars and gas were there, the outer ones should go more slowly, like the outer planets in the Solar System. They did not. They went round as fast as the inner ones, which means there is far more mass in a galaxy than we can see. When Rubin was young, the astronomy school at Princeton did not admit women, and she took her degree elsewhere. Priyamvada Natarajan, born in Coimbatore, is a Yale astrophysicist who maps this unseen mass by how it bends the light of galaxies behind it, a technique called gravitational lensing.",
+     "credit": "Rubin worked closely with the instrument-builder Kent Ford, and earlier hints came from Fritz Zwicky in the 1930s, who found that galaxies in the Coma cluster moved too fast for the matter we see. Rubin never won the Nobel Prize, though many think she deserved it."
+    },
+    {
+     "type": "history",
+     "title": "1998: the universe is speeding up",
+     "when": "1998 and 2011",
+     "text": "Astronomers expected the pull of gravity to be slowing the expansion. In 1998 two teams, one led by Saul Perlmutter and one by Brian Schmidt and Adam Riess, measured exploding stars called Type Ia supernovae in far galaxies, and found them fainter, and so farther, than expected. The expansion is not slowing down. It is speeding up. Something is pushing space apart, and scientists named it dark energy. The three leaders won the Nobel Prize in 2011."
+    },
+    {
+     "type": "open",
+     "q": "What are dark matter and dark energy?",
+     "views": [
+      {
+       "who": "Most astronomers and particle physicists",
+       "view": "Dark matter is a kind of particle, not yet found, which makes up about a quarter of everything. Many detectors, deep underground (such as LUX-ZEPLIN in the USA) have looked for it and have not yet seen it. Dark energy, about two thirds, may be a constant property of space, as Einstein once suggested in another form."
+      },
+      {
+       "who": "Mordehai Milgrom (1983) and a few others",
+       "view": "There may be no dark matter at all, but gravity may behave differently when it is very weak (an idea called MOND). It explains the spinning of galaxies well, but struggles with other things, such as galaxy clusters."
+      },
+      {
+       "who": "The DESI survey team (2024 to 2025)",
+       "view": "Their measurements hint that dark energy might not be constant but may change with time. The hint is not yet strong enough to be sure."
+      },
+      {
+       "who": "Jayant Narlikar (born 1938) and a few others",
+       "view": "Narlikar, a founder of IUCAA in Pune, long argued for other ideas, such as a quasi-steady-state universe that keeps making matter. Most cosmologists think the evidence favours the Big Bang model, but he kept asking what the evidence is."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your balloon before and after. Write why the universe has no centre, in your own words. Then write one thing scientists know about the universe, and one thing they do not.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "lifeelsewhere",
+   "n": 11,
+   "title": "Is anyone out there?",
+   "question": "Is there life on other worlds, how would we know, and how would we say hello?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Nobody has found life anywhere except on Earth. Not one microbe, not one footprint. And yet astronomers have found thousands of planets circling other stars, some of them about as big as the Earth. Every one of those stars is a sun like ours, and the galaxy has hundreds of billions of them. The question 'are we alone?' is one of the biggest open questions there is. Today we look at how scientists look for an answer, and we are careful to say only what we know.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M4 35A10 10 0 1 0 24 35A10 10 0 1 0 4 35Z"
+       ],
+       [
+        "thin",
+        "M36 35L110 35"
+       ],
+       [
+        "thin",
+        "M50 28A12 12 0 0 1 50 42"
+       ],
+       [
+        "fill",
+        "M48 35A2 2 0 1 0 52 35A2 2 0 1 0 48 35Z"
+       ],
+       [
+        "fill",
+        "M75.5 35A2.5 2.5 0 1 0 80.5 35A2.5 2.5 0 1 0 75.5 35Z"
+       ],
+       [
+        "dark",
+        "M98 35A2 2 0 1 0 102 35A2 2 0 1 0 98 35Z"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        56,
+        "star"
+       ],
+       [
+        44,
+        22,
+        "too hot"
+       ],
+       [
+        70,
+        22,
+        "just right?"
+       ],
+       [
+        92,
+        22,
+        "too cold"
+       ]
+      ],
+      "caption": "A star and three planets. The one in the middle is at a distance where water could stay liquid on its surface, which is called the habitable zone. Being in that zone does not mean there is life."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Write a message that anyone could read",
+     "need": "Graph paper, or paper ruled into a grid of 5 squares across and 7 down (35 squares), a pencil, a black or dark crayon, a family member or friend, and a sheet to list what you need to live.",
+     "steps": [
+      {
+       "t": "Part A. Think about what life needs. Walk round your home and list everything you and your family need to stay alive: for example water, air, warmth, food, light, other people. Write them down."
+      },
+      {
+       "t": "Look at your list. Which of these could you find on the Moon? On Mars? On a moon of Jupiter that has an ocean under its ice? Put a tick for each place and each need."
+      },
+      {
+       "t": "Part B. Draw a message for someone who does not speak any of our languages, using only black or empty squares on a grid that is 5 squares across and 7 squares down. Choose one idea: a picture of the Sun and Earth, a number, a face, or a plant. Fill in the black squares."
+      },
+      {
+       "t": "Give it to someone in your family with no hints. Ask them what they think it says. Write down what they said."
+      },
+      {
+       "t": "Count how many of the 35 squares you filled in."
+      }
+     ],
+     "record": [
+      {
+       "k": "needs",
+       "label": "Number of needs on your list of what life needs",
+       "unit": "needs"
+      },
+      {
+       "k": "decoded",
+       "label": "Did your helper read the message? (yes, partly or no)",
+       "unit": ""
+      },
+      {
+       "k": "black",
+       "label": "Black squares in your message",
+       "unit": "squares"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Astronomers find a planet where water could be liquid on the surface. Does that show that there is life on it?",
+     "options": [
+      "Yes, water means life",
+      "No, it only means that life could be possible there",
+      "Yes, if it is the same size as Earth"
+     ],
+     "answer": 1,
+     "why": "No, it only means that the conditions could allow it. Liquid water is one thing that life as we know it needs, but it is not the only one. Mars once had rivers and lakes, and we still do not know if there was ever life there. We have only one example of a living world, our own, so it is hard to say what is needed, and the answer might be different on other worlds."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 6
+     },
+     "do": "Switch the lamps on and off to make the number 23, and then 73. Then make the number 35, the size of your grid. Watch the ones and zeros.",
+     "see": "Computers, and the message that scientists sent into space in 1974, write everything in ones and zeros. The Arecibo message had 1,679 of them. The number 1,679 is 23 times 73, and nothing else, so anyone who finds it can arrange it as 23 columns and 73 rows, and a picture appears. Your grid 5 × 7 works in a similar way: 35 is 5 times 7."
+    },
+    {
+     "type": "know",
+     "title": "Where could life be, and how do we look?",
+     "text": "Life on Earth lives in many surprising places: in boiling springs, in rock under the ground, deep in the dark ocean around hot vents where no sunlight ever reaches, in ice, and in the clouds. So scientists no longer look only for 'Earth twins'. They look wherever there is liquid water, an energy source and the right chemistry.\n\nOne place is Mars, where the rover Perseverance landed in 2021 in Jezero crater, a place that once held a lake, and has been collecting rock samples for a future journey back to Earth. Another is the moons that have oceans hidden under ice: Europa, which goes round Jupiter, and Enceladus, which goes round Saturn and throws plumes of water and tiny grains into space that the Cassini spacecraft flew through. A third is the planets round other stars, called exoplanets. The first around a star like the Sun was found in 1995 by Michel Mayor and Didier Queloz, who won the Nobel Prize in 2019. Today there are thousands, and telescopes such as the James Webb Space Telescope can study the air of some of them.\n\nThe signs of life that scientists look for are called biosignatures: a gas in the air that something living makes, such as oxygen on Earth together with methane, which would not last long without being made again. But non-living processes can sometimes make the same things, so one clue is never enough.\n\nOther scientists look for signals from clever beings: radio waves or flashes of light that nature would not make. This is called SETI, the Search for Extraterrestrial Intelligence. So far no confirmed signal has been found.\n\nIf microbes are ever found on another world, they will be someone, and not an it: living beings with their own ways of life, even though they are tiny. The Earth's own microbes, as you saw in the Microbes journey, are a huge part of life here already.",
+     "unit": "sci.sky.life-beyond-earth"
+    },
+    {
+     "type": "math",
+     "title": "The Drake equation: a way to organise our guesses",
+     "text": "In 1961 the American astronomer Frank Drake wrote a list of the things we would need to know to guess how many civilisations in our galaxy we could contact. You multiply them together: how many stars form each year, what fraction have planets, how many planets per star could hold life, what fraction of those do have life, what fraction of those get clever beings, what fraction send signals, and how long they send them for.",
+     "worked": [
+      {
+       "t": "A careful sceptic's guesses: 1 star a year, half have planets, 0.2 planets that could hold life, one in ten start life, one in ten of these make clever beings, one in ten of those send signals, and they send for 1,000 years:",
+       "eq": "1 × 0.5 × 0.2 × 0.1 × 0.1 × 0.1 × 1,000 = 0.1"
+      },
+      {
+       "t": "This gives 0.1: probably nobody else in the galaxy at this moment."
+      },
+      {
+       "t": "A hopeful guesser: 2 stars a year, 1 (all have planets), 0.2, 1 (life always starts), 0.5, 0.5 and a million years:",
+       "eq": "2 × 1 × 0.2 × 1 × 0.5 × 0.5 × 1,000,000 = 100,000"
+      },
+      {
+       "t": "This gives 100,000. The two answers differ by a million times, because several of the numbers are simply not known. The equation does not give an answer; it tells us what to find out."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Make your own guess for each of the seven numbers and multiply them. What do you get? Which number are you least sure of?",
+       "a": "Any answer is fine, if the multiplication is right. Most people are least sure about the fraction that starts life, and about how long a civilisation lasts, because we know only one example of each.",
+       "hint": "Write the seven numbers in a row and multiply, two at a time."
+      },
+      {
+       "q": "Your message used {black} black squares out of 35. What fraction of the grid is black? Write it as a fraction and as a percent.",
+       "a": "Black squares ÷ 35. For example 14 out of 35 is 2/5, or 40 per cent.",
+       "hint": "Part over whole."
+      },
+      {
+       "q": "1,679 = 23 × 73. Why would it be a bad idea to send a message with 1,680 bits, which can be arranged in many shapes?",
+       "a": "1,680 has many factors (such as 40 × 42 or 30 × 56), so the reader could arrange it into many different rectangles and might choose the wrong one. 1,679 has only one choice, so the picture comes out right.",
+       "hint": "Count how many ways you can multiply to make each number."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "people",
+     "who": "Jill Tarter and Frank Drake",
+     "when": "1960 and since",
+     "where": "Green Bank, West Virginia, and California, USA",
+     "text": "Frank Drake (1930 to 2022) pointed a radio telescope at two nearby sun-like stars in 1960, in a project called Ozma, the first modern search for signals. Jill Tarter (born 1944) spent her career at the SETI Institute and helped to build the telescope arrays that listen for signals, and she has said that for many years some other scientists thought the search was not worth the time. She was the model, in part, for the main character in Carl Sagan's novel Contact.",
+     "credit": "Tarter and her team had to keep going when the US Congress cut off public money for SETI in 1993, and raised funds from many people instead."
+    },
+    {
+     "type": "history",
+     "title": "Many worlds, long ago",
+     "when": "over 2,000 years",
+     "text": "The question is very old. The Greek thinker Epicurus (about 300 BCE) said that there must be countless worlds, while Aristotle said there was only one. In India, Buddhist and Jain writings and the Puranas speak of countless worlds and world-systems, though in their own ways and not as planets around stars. In the twelfth century the Persian scholar Fakhr al-Din al-Razi wrote that God's power need not stop at one universe, and said there might be more than one. And on 15 August 1977 an American radio telescope called Big Ear recorded a strong narrow signal that lasted 72 seconds. The astronomer Jerry Ehman circled it on the printout and wrote 'Wow!'. It has never been heard again, and nobody knows what it was."
+    },
+    {
+     "type": "open",
+     "q": "Have we already seen signs of life beyond Earth?",
+     "views": [
+      {
+       "who": "Nikku Madhusudhan and his team at Cambridge (2023, 2025)",
+       "view": "Nikku Madhusudhan, who studied in India, reported a possible sign of a gas called dimethyl sulphide, which on Earth is made by living things, in the air of a planet called K2-18 b, 120 light years away."
+      },
+      {
+       "who": "Other research teams who looked at the same data again",
+       "view": "They did not find a convincing signal, and said that the data are too weak to say. The claim is still being checked."
+      },
+      {
+       "who": "Jane Greaves and her team at Cardiff (2020)",
+       "view": "They said they had found phosphine, a gas that on Earth is made by living things, in the clouds of Venus. Other astronomers reanalysed the data, and some say that the signal is not there. The question is still being argued."
+      },
+      {
+       "who": "Carl Sagan and Ernst Mayr (1995 debate)",
+       "view": "Sagan thought clever beings must be common. Mayr, a biologist, thought that simple life may be common but that clever life is very rare. We do not know who is right."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your 5 × 7 message into your book with your helper's guess. Write one sign of life you would look for, and why one clue is never enough. Write one question about space that you would most like answered.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "skynight",
+   "n": 12,
+   "title": "Your family's sky night and your Book of the Sky",
+   "question": "How can I show my family everything I have learned under a real night sky, and keep it in a book?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You can now do something that few people can. You can find north by Dhruva, say why the Moon has phases, measure the Sun with a pin, build the Solar System on a strip of paper, say how a star's distance is found, and explain why a comet's tail points away from the Sun. Tonight you are the guide. Your family has not done any of this, and you can show them the sky as someone who knows it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M30 14A9 9 0 1 0 30 32A7 7 0 1 1 30 14Z"
+       ],
+       [
+        "fill",
+        "M68.5 14A1.5 1.5 0 1 0 71.5 14A1.5 1.5 0 1 0 68.5 14Z"
+       ],
+       [
+        "fill",
+        "M86.8 26A1.2 1.2 0 1 0 89.2 26A1.2 1.2 0 1 0 86.8 26Z"
+       ],
+       [
+        "fill",
+        "M98.8 10A1.2 1.2 0 1 0 101.2 10A1.2 1.2 0 1 0 98.8 10Z"
+       ],
+       [
+        "fill",
+        "M56.4 40A1.6 1.6 0 1 0 59.6 40A1.6 1.6 0 1 0 56.4 40Z"
+       ],
+       [
+        "fill",
+        "M102.8 38A1.2 1.2 0 1 0 105.2 38A1.2 1.2 0 1 0 102.8 38Z"
+       ],
+       [
+        "thin",
+        "M4 60L116 60"
+       ],
+       [
+        "dark",
+        "M10 60L10 52L14 60"
+       ],
+       [
+        "dark",
+        "M20 60L20 50L25 60"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        68,
+        "your family, on a terrace or a field"
+       ],
+       [
+        64,
+        22,
+        "planet"
+       ]
+      ],
+      "caption": "A crescent Moon, some stars and a steady planet over a rooftop or field, where a family has come to look at the sky."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Run a family sky night",
+     "need": "A clear evening and a safe, open spot (a terrace, a field or a quiet yard) with a grown-up, mats or chairs, a warm cloth, a red-covered torch, your star maps, a compass or phone app for planets and the Space Station, a pair of binoculars if you have them, snacks, and your notebook.",
+     "steps": [
+      {
+       "t": "Choose the night. Look at your Moon calendar. For craters and the Moon, a night around first quarter is best. For the Milky Way and meteors, choose a night with no Moon at all. Ask a grown-up to check the sky is likely to be clear."
+      },
+      {
+       "t": "At dusk, after the Sun has completely set, gather the family. Find west where the Sun went down, and then north. Show everyone how to find Dhruva with the Saptarishi and the fist measure. Count how many family members find it themselves."
+      },
+      {
+       "t": "Look for the Moon. With binoculars, if you have them, look at its craters along the edge of the dark part, where the shadows are longest. Only look at the Moon or at the sky when the Sun is completely down, and never at the Sun."
+      },
+      {
+       "t": "Find the bright steady lights that do not twinkle: they are planets. A phone sky app or a planetarium website can tell you which are up tonight. Write down which ones you saw."
+      },
+      {
+       "t": "Find out when the International Space Station passes overhead tonight, from a sky app or a website of passes for your town. Watch it cross the sky as a bright steady light that does not blink, for about four to six minutes. Wave: the astronauts on board may be looking down at you."
+      },
+      {
+       "t": "Count shooting stars for ten minutes, as you did in session 7. Then tell your family one story about the sky, from your book: perhaps the nakshatras, a thing about the Sun, or what the Moon is made of."
+      },
+      {
+       "t": "Give each person a turn to ask one question about the sky. Write every question in your notebook, even the ones you cannot answer. Those are the best ones."
+      }
+     ],
+     "record": [
+      {
+       "k": "nfound",
+       "label": "Family members who found Dhruva",
+       "unit": "people"
+      },
+      {
+       "k": "nplanets",
+       "label": "Planets you saw",
+       "unit": "planets"
+      },
+      {
+       "k": "iss",
+       "label": "Minutes the Space Station took to cross the sky",
+       "unit": "min"
+      },
+      {
+       "k": "nq",
+       "label": "Questions the family asked",
+       "unit": "questions"
+      }
+     ],
+     "safety": "Never look at the Sun, even through binoculars, even at dusk before it has fully set. Go with a grown-up, to a safe place with no traffic and no cliffs or water. Keep torches (even red ones) pointed at the ground and never at anyone's eyes."
+    },
+    {
+     "type": "predict",
+     "q": "How can you tell a planet from a star by eye?",
+     "options": [
+      "Planets twinkle more than stars",
+      "A planet usually shines with a steadier light and does not twinkle as much",
+      "Planets are always blue"
+     ],
+     "answer": 1,
+     "why": "A planet usually shines with a steadier light. A star is so far away that its light comes from a single point, and the air moves that point about, so it twinkles. A planet is close enough to be a tiny disc, and the jiggles of the air average out. A planet very low on the horizon can twinkle too, so check it is not near the horizon. Also, over days and weeks, a planet moves against the stars, and 'planet' means 'wanderer'."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How old the Moon is, in days since new Moon",
+      "min": 0,
+      "max": 29,
+      "start": 7,
+      "unit": "days",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "New Moon or a very thin crescent. The best nights for the Milky Way, faint stars, shooting stars and a family counting game. Moonlight does not wash out the sky."
+       },
+       {
+        "at": [
+         3,
+         6
+        ],
+        "say": "A thin crescent low in the west after sunset. Set early. You may see the dark part of the Moon faintly lit by sunlight reflected from the Earth, called earthshine."
+       },
+       {
+        "at": [
+         7,
+         9
+        ],
+        "say": "First quarter: the Moon is high at dusk and sets around midnight. Best night for craters: shadows along the edge of the light show the mountains."
+       },
+       {
+        "at": [
+         10,
+         13
+        ],
+        "say": "Gibbous, getting bright. Good for the Moon, but its light begins to wash out the fainter stars."
+       },
+       {
+        "at": [
+         14,
+         16
+        ],
+        "say": "Full Moon: rising at sunset. Beautiful, but the sky is bright. Craters look flat because the Sun shines straight on them. Poor night for faint things."
+       },
+       {
+        "at": [
+         17,
+         22
+        ],
+        "say": "The Moon rises later in the evening, then at night. You can enjoy the early evening dark before it rises."
+       },
+       {
+        "at": [
+         23,
+         29
+        ],
+        "say": "A waning crescent rising in the early morning hours. The first part of the night is dark. Good again for faint things."
+       }
+      ]
+     },
+     "do": "Slide through the month and pick two nights, one to show the Moon and one to show the Milky Way and meteors.",
+     "see": "A sky night needs choosing the night. A bright Moon is lovely to look at, and it is also the enemy of faint things, so a good planner uses the Moon calendar you made in session 2."
+    },
+    {
+     "type": "know",
+     "title": "What you can see, and where the dark is",
+     "text": "With your own eyes you can see a few thousand stars on a good night, five planets, the Moon, the Milky Way, and sometimes meteors, comets and the bright moving dot of the Space Station. With binoculars you can see the craters of the Moon and four little dots of light beside Jupiter, which are its four biggest moons. You can see the Pleiades (the Krittika, the Seven Sisters), a little cluster of stars that look like a small spoon, with many more stars than your eyes alone show. In a dark place the faint smudge of the Andromeda galaxy appears in the autumn sky: light that left it 2.5 million years ago.\n\nBut most children now live under skies too bright to see the Milky Way. Street lamps and sky glow wash out the faint stars. The best sites on Earth for telescopes are dark, high, dry and cold. India's highest, near Hanle in Ladakh, has the Indian Astronomical Observatory, and in 2022 the area became the Hanle Dark Sky Reserve, the first in India.\n\nIf you have a chance to travel, go to a place away from cities. Many families in India find that a trip to a village, a hill station or the sea shore, with no lights, shows a sky they have never seen.\n\nA good rule for all sky-watching: stay safe, stay warm, be patient, and never look at the Sun.",
+     "unit": "sci.sky.sun-moon-stars"
+    },
+    {
+     "type": "math",
+     "title": "Your sky in numbers",
+     "text": "A good scientist keeps a table of the numbers she has found. Here is the sky night's last sum, and a table to fill in for your book.",
+     "worked": [
+      {
+       "t": "The Space Station goes at about 7.7 km each second. In a pass that takes 5 minutes (300 seconds), the distance it covers is",
+       "eq": "7.7 × 300 = 2,310 km"
+      },
+      {
+       "t": "That is farther than the straight-line distance from Chennai to Delhi (about 1,760 km). The station looks slow because it is 400 km up and nearly always far from you."
+      },
+      {
+       "t": "Compare your numbers: 109 Earths across the Sun (session 3), 1 AU = 1 metre model (session 4), 15 degrees an hour (session 1), 50 minutes later each night for the Moon (session 2), 13.8 billion years since the start of the expanding universe (session 10)."
+      }
+     ],
+     "ask": [
+      {
+       "q": "The ISS took {iss} minutes to cross your sky. Multiply by 60 for seconds and then by 7.7 for kilometres. How far did it go while you watched?",
+       "a": "For example, 5 minutes: 5 × 60 × 7.7 = 2,310 km.",
+       "hint": "Minutes to seconds, then speed times time."
+      },
+      {
+       "q": "{nfound} family members found Dhruva and {nplanets} planets were seen. If the family has 6 people, what fraction found Dhruva?",
+       "a": "The number found out of 6, such as 4 out of 6, which is 2/3.",
+       "hint": "Part over whole."
+      },
+      {
+       "q": "If the Moon rose at 6:30 pm on the night of the full Moon, about when does it rise five nights later?",
+       "a": "About 50 minutes later each night: 5 × 50 = 250 minutes, which is 4 hours and 10 minutes, so about 10:40 pm.",
+       "hint": "Add 50 minutes for each night."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rakesh Sharma, Kalpana Chawla and Sirisha Bandla",
+     "when": "1984, 1997 and 2003, 2021",
+     "where": "Patiala, Karnal and Guntur; and space",
+     "text": "On 3 April 1984, Rakesh Sharma, born in Patiala, flew on a Soviet spacecraft, Soyuz T-11, and became the first Indian in space. When the Prime Minister, Indira Gandhi, asked him how India looked from up there, he said, 'Saare Jahan Se Achha', better than the whole world. Kalpana Chawla, born in Karnal, Haryana (1962 to 2003), flew on the American space shuttle in 1997 and again in 2003, when the shuttle Columbia broke up as it came home, and she was lost with her six crewmates. Sirisha Bandla, born in Guntur, Andhra Pradesh, flew on a private spacecraft in 2021. India's own human spaceflight programme, Gaganyaan, is being prepared by ISRO.",
+     "credit": "Behind every astronaut are many people on the ground. Kalpana Chawla's story has inspired many girls in India to study science and engineering."
+    },
+    {
+     "type": "history",
+     "title": "Four little lights beside Jupiter",
+     "when": "January 1610",
+     "text": "In January 1610 Galileo Galilei pointed a telescope at Jupiter and saw three, and then four, tiny stars lined up beside it, changing places night after night. They were moons circling Jupiter, the first clear proof that not everything goes round the Earth. At about the same time the German astronomer Simon Marius also saw them, and gave them the names we use, Io, Europa, Ganymede and Callisto. Galileo accused Marius of copying; most historians today believe that Marius saw them on his own. You can see them yourself with ordinary binoculars held steady against a wall."
+    },
+    {
+     "type": "open",
+     "q": "Who owns the dark night sky?",
+     "views": [
+      {
+       "who": "Astronomers and the IAU Centre for the Protection of the Dark and Quiet Sky",
+       "view": "Thousands of new satellites are being launched, and they leave bright streaks across telescope pictures and across the sky. They ask for darker satellites, fewer of them, and rules."
+      },
+      {
+       "who": "Satellite companies such as SpaceX, and people who need internet links in far villages",
+       "view": "Satellites bring internet and phone links to places that never had them. The companies say that they have darkened their satellites and are working with astronomers."
+      },
+      {
+       "who": "Indigenous peoples and many communities around the world",
+       "view": "The night sky is part of their culture, their stories and their calendar. They say that nobody should be allowed to take it from everyone else without asking."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make your Book of the Sky. Put together the best page from each of the eleven sessions: your star map, Moon calendar, Sun pictures, planet strip, parallax drawing, pendulum numbers, meteor tally, star-life drawing, galaxy road, balloon universe and message grid. Add a cover, the questions your family asked, and one question that you will keep for the rest of your life.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of the Sky",
+  "closing": "By the end your child has a book in their own hand: two star maps with north marked by Dhruva, a Moon calendar and a crater tray, a pinhole picture of the Sun and a home measurement of its width, a paper strip and a lane model of the Solar System, a parallax test and the distance worked from it, a pendulum measure of gravity, a meteor tally and a frozen comet, the life of a star in six pictures, a walk across the galaxy at one metre to the light year, a balloon universe, a 5 by 7 message for anyone who may be listening, and a family sky night with the questions everyone asked. They also have a list of questions science has not yet settled."
+ }
+}

@@ -1,0 +1,2619 @@
+{
+ "id": "earth",
+ "name": "Earth Science and Geography",
+ "for": [
+  "Earth Science",
+  "Geography"
+ ],
+ "match": [
+  "earth",
+  "geography",
+  "volcano",
+  "earthquake",
+  "rock",
+  "rocks",
+  "mountain",
+  "river",
+  "ocean",
+  "weather",
+  "climate",
+  "map",
+  "continent",
+  "soil",
+  "desert"
+ ],
+ "about": "Twelve sessions on the planet under and around us: its layers and how we know them, the moving plates, earthquakes and volcanoes, rocks, soil, rivers, mountains and deserts, the monsoon, climate, the ocean, and the child's own place. Each session has a hands-on activity from an ordinary home, with India first and real people, including the many who were overlooked.",
+ "sessions": [
+  {
+   "id": "layers",
+   "n": 1,
+   "title": "Journey to the centre of the Earth, and how anyone knows",
+   "question": "What is under my feet, all the way down, and how can anyone know when nobody has been there?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand still and press your feet into the ground. Under you is soil, then rock, and then more rock, and then more, for a very long way. The deepest hole people have ever drilled, the Kola borehole in Russia, went down about 12 kilometres. The distance to the centre of the Earth is about 6,371 kilometres. So every hole people have dug is only a scratch. Yet scientists can tell you what is down there. How?",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 100,
+      "items": [
+       [
+        "soft",
+        "M4 50a46 46 0 1 0 92 0a46 46 0 1 0 -92 0"
+       ],
+       [
+        "fold",
+        "M25 50a25 25 0 1 0 50 0a25 25 0 1 0 -50 0"
+       ],
+       [
+        "red",
+        "M41 50a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       ],
+       [
+        "dark",
+        "M50 4V0"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        52,
+        "core"
+       ],
+       [
+        34,
+        22,
+        "mantle"
+       ],
+       [
+        60,
+        96,
+        "crust: a skin"
+       ]
+      ],
+      "caption": "The Earth cut in half, drawn to scale. The thin outer skin is the crust, then the thick mantle, then the outer core, and a small solid ball at the very centre."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw the Earth to scale",
+     "need": "Newspaper or a big sheet of paper, a pencil, a piece of string about 30 cm long, a ruler, and a pencil sharpener's worth of patience.",
+     "steps": [
+      {
+       "t": "Today 1 centimetre on your paper means 500 kilometres of Earth. Put a dot in the middle of the sheet. Tie the string to the pencil so that the string between the knot and the pencil tip is 12.7 cm long. Hold the free end on the dot and draw a circle. That is the whole Earth: 6,371 km ÷ 500 = about 12.7 cm."
+      },
+      {
+       "t": "Now shorten the string to 7 cm and draw a second circle. This is the edge of the outer core, which is about 3,480 km from the centre (3,480 ÷ 500 = about 7 cm)."
+      },
+      {
+       "t": "Shorten the string to 2.4 cm and draw a third circle. This is the solid inner core, about 1,220 km from the centre."
+      },
+      {
+       "t": "The crust is between about 5 km (under the sea) and 70 km (under the tallest mountains). With 500 km to a centimetre, how many millimetres thick should it be on your drawing? Do the sum before you look at your pencil line."
+      },
+      {
+       "t": "Measure how thick your pencil line is, in millimetres. Is it thicker than the crust?"
+      }
+     ],
+     "record": [
+      {
+       "k": "crust_mm",
+       "label": "How thick is a 35 km crust on your drawing?",
+       "unit": "mm"
+      },
+      {
+       "k": "line_mm",
+       "label": "How thick is your pencil line?",
+       "unit": "mm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these is closest to what the very centre of the Earth is like?",
+     "options": [
+      "A hollow space, with air",
+      "A solid ball, inside a liquid layer, inside solid rock",
+      "A ball of liquid all the way through"
+     ],
+     "answer": 1,
+     "why": "The second. The centre is a solid ball of iron and nickel (mostly), with a liquid layer around it, and thick solid rock around that. It is so hot there, thousands of degrees, that you would expect everything to be liquid. But the weight of all the rock above squeezes it so hard that the very centre stays solid. You will meet the person who first worked this out in a minute."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How deep you have gone",
+      "min": 0,
+      "max": 6371,
+      "start": 0,
+      "unit": "km",
+      "show": [
+       {
+        "at": [
+         0,
+         35
+        ],
+        "say": "The crust: the rock skin we live on. The deepest drilled hole (about 12 km) is still inside it."
+       },
+       {
+        "at": [
+         36,
+         2900
+        ],
+        "say": "The mantle: hot rock that is solid, but over millions of years it creeps and flows, a little like very stiff dough. It is most of the Earth's volume."
+       },
+       {
+        "at": [
+         2901,
+         5150
+        ],
+        "say": "The outer core: liquid metal, mostly iron and nickel. Its slow swirling is thought to make the Earth's magnetic field, which turns a compass needle."
+       },
+       {
+        "at": [
+         5151,
+         6371
+        ],
+        "say": "The inner core: a solid ball of iron and nickel, hotter than anywhere you have ever been, held solid by the huge squeeze."
+       }
+      ]
+     },
+     "do": "Slide down from the surface to the centre. Stop at 12 km and notice how little of the journey the deepest hole made.",
+     "see": "At 12 km you are about 1 part in 500 of the way. All the layers are in the pages of the Earth's own record: the waves of earthquakes."
+    },
+    {
+     "type": "know",
+     "title": "Four layers, and what each one does",
+     "text": "The Earth has four main layers. The crust is the thin outer skin, about 5 to 10 km thick under the oceans and about 30 to 70 km thick under the continents. The mantle is thick solid rock, about 2,900 km deep. The outer core is liquid metal, down to about 5,150 km. The inner core is a solid ball of metal with a radius of about 1,220 km.\n\nThe mantle is not a sea of lava, as people often draw it. It is solid rock that is hot enough to flow very slowly, centimetres a year. That slow flow, and the heat leaking up from below, is what moves the plates that carry the continents (Session 2).\n\nThe outer core is liquid and moving. Many scientists think that motion is what makes the Earth's magnetic field, the field that your compass follows and that bends the path of fast particles from the Sun.",
+     "unit": "sci.planet-earth.structure-of-earth"
+    },
+    {
+     "type": "know",
+     "title": "The Earth rings like a bell",
+     "text": "When an earthquake happens, it sends waves through the whole planet, like a bell when it is struck. Seismometers all over the world record them. There are two kinds that matter here. P waves push and pull the rock, like a push along a row of coins. They are the fastest and can travel through solid rock and liquid. S waves shake the rock from side to side, like a rope flicked sideways. They travel through solid rock, but not through a liquid.\n\nIn 1906 the Irish-born geologist Richard Oldham noticed that S waves never arrived on the far side of the Earth. Something in the middle must be liquid. Around 1914 Beno Gutenberg worked out how deep that liquid starts, about 2,900 km. In 1909 the Croatian scientist Andrija Mohorovičić saw that waves speed up at a certain depth, where the crust ends and the mantle begins.\n\nNobody drilled to any of these places. They read the planet like a doctor with an ultrasound, from the outside."
+    },
+    {
+     "type": "people",
+     "who": "Inge Lehmann",
+     "when": "1888 to 1993",
+     "where": "Copenhagen, Denmark",
+     "text": "Lehmann was a Danish seismologist who went through the recordings of faint P waves after earthquakes. Some P waves turned up in a zone where they should not have, behind the liquid core, where the core was supposed to hide them. In 1936 she wrote a short paper, titled just \"P′\", showing that they were bouncing off a hard, solid ball inside the liquid core. That is the inner core. Other seismologists came to accept her idea, and later work with better instruments confirmed it. She lived to 104 and kept working long after most people retire.",
+     "credit": "Other scientists had the same waves in front of them and took the core as one liquid ball. She was the one to see that the faint waves mattered, and she did it while working in a small national institute, without a big university team."
+    },
+    {
+     "type": "math",
+     "title": "Scale drawings and wave travel times",
+     "text": "A scale drawing keeps every length in the same proportion. A scale of '1 cm : 500 km' means 1 cm on paper stands for 500 km on the ground. Seismologists use another kind of sum: distance = speed × time. If a P wave travels at about 6 kilometres a second near the surface (speeds increase with depth, so this is a simple pretend speed), how long would it take to go the whole 2,900 km down to the core?",
+     "worked": [
+      {
+       "t": "Divide the distance by the speed",
+       "eq": "2,900 ÷ 6 = about 483 seconds"
+      },
+      {
+       "t": "Change seconds to minutes",
+       "eq": "483 ÷ 60 = about 8 minutes"
+      },
+      {
+       "t": "Real waves speed up with depth, so the real trip is a little shorter.",
+       "eq": "about 7 to 8 minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Using 1 cm : 500 km, how long on paper is a 1,000 km line?",
+       "a": "2 cm",
+       "hint": "1,000 ÷ 500."
+      },
+      {
+       "q": "The Kola borehole went 12 km. About how many times deeper is the centre? (6,371 ÷ 12)",
+       "a": "About 530 times",
+       "hint": "6,000 ÷ 12 is 500. A bit more."
+      },
+      {
+       "q": "An S wave travels about 3.5 km every second. How far does it travel in 10 seconds?",
+       "a": "35 km",
+       "hint": "Speed × time."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Is the inner core spinning at a different speed from the rest of the Earth?",
+     "views": [
+      {
+       "who": "Xiaodong Song and Paul Richards (1996)",
+       "view": "Reported that the inner core seemed to turn a little faster than the surface, a bit like a ball spinning inside a liquid."
+      },
+      {
+       "who": "Other research groups",
+       "view": "Later studies disagree on whether it speeds up, slows down, wobbles back and forth over decades, or does not move at all. The waves that reach the inner core are few and hard to read."
+      },
+      {
+       "who": "What we all agree on",
+       "view": "The inner core is solid, thanks to Inge Lehmann. What it is doing, we are still working out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Glue or tape your scale Earth into your book. Label the four layers. Write one sentence in your own words: how do we know the core is liquid?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "plates",
+   "n": 2,
+   "title": "The jigsaw planet: plates that carry whole countries",
+   "question": "Do the continents really move, and how fast?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a map of the world. Put your finger on the bulge of Brazil, then on the dent in West Africa. Do they seem to fit? In the late 1500s, the Flemish mapmaker Abraham Ortelius is said to have wondered the same about the Atlantic coasts. For a long time people laughed at the idea that whole continents move. They are not laughing now.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M5 10 L35 8 L45 25 L35 45 L40 62 L18 60 L10 30 Z"
+       ],
+       [
+        "fill",
+        "M70 10 L100 8 L112 25 L100 45 L96 62 L78 60 L65 30 Z"
+       ],
+       [
+        "red",
+        "M50 35H60M57 31L61 35L57 39"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        5,
+        "Africa-ish"
+       ],
+       [
+        68,
+        5,
+        "Brazil-ish"
+       ]
+      ],
+      "caption": "A simple drawing of two shapes with edges that fit, standing for the coasts of Africa and South America, with an arrow showing them being pulled apart."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fit the continents, and feel how slow a plate is",
+     "need": "An old atlas or newspaper map (or a drawing), scissors, a pencil, a ruler, paper cut in strips 5 cm long, tape.",
+     "steps": [
+      {
+       "t": "Trace South America and Africa from a map and cut them out (a grown-up can help with hard shapes). Push the two coasts together. Which edges fit? Now also cut out India, Madagascar and Antarctica, and try to slot them against Africa. This is one way the continents seem to have been joined."
+      },
+      {
+       "t": "Plates move about as fast as your fingernails grow: 2 to 10 centimetres a year. Take a strip of paper 5 cm long. That is a year of moving for a plate going at 5 cm a year."
+      },
+      {
+       "t": "Tape strips end to end on the floor. How many strips make a metre? Lay down as many strips as it takes to cross your room."
+      },
+      {
+       "t": "Measure the length of your room in metres. Each metre is 20 strips, which is 20 years of plate travel."
+      }
+     ],
+     "record": [
+      {
+       "k": "room_m",
+       "label": "How long is your room?",
+       "unit": "m"
+      },
+      {
+       "k": "room_years",
+       "label": "How many years for a plate at 5 cm a year to cross it? (your room in metres × 20)",
+       "unit": "years"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The plate that India sits on moves about as fast as...",
+     "options": [
+      "a person running",
+      "a snail on a good day",
+      "a fingernail growing"
+     ],
+     "answer": 2,
+     "why": "A fingernail growing. At 5 cm a year it is far too slow to see, but over millions of years it adds up to thousands of kilometres. For part of its journey India was moving much faster than that, perhaps three times as fast, and slowed down after it met Asia."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Millions of years of drifting at 5 cm a year (a plain, steady speed)",
+      "min": 0,
+      "max": 60,
+      "start": 0,
+      "unit": "million years",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Zero years: no distance yet."
+       },
+       {
+        "at": [
+         1,
+         10
+        ],
+        "say": "1 million years is 50 km. Ten million is 500 km: about as far as Chennai to Bengaluru and a bit more."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "Up to 1,000 km: the distance from Chennai to Hyderabad by road is about 630 km."
+       },
+       {
+        "at": [
+         21,
+         45
+        ],
+        "say": "Between about 1,000 and 2,250 km: crossing most of India."
+       },
+       {
+        "at": [
+         46,
+         60
+        ],
+        "say": "2,300 to 3,000 km: nearly the length of India from Kashmir to Kanyakumari (about 3,200 km). Real India went even further, because it moved faster for a long time."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 60 million years and watch the distance grow.",
+     "see": "Tiny steps become a huge journey. Plates do not hurry; they have all the time there is.",
+     "wish": "A morph map: India as a shape moving north from near Madagascar and Antarctica at the south to touch Asia at about 50 million years ago, with the Himalaya rising where it meets. A time slider moves it."
+    },
+    {
+     "type": "know",
+     "title": "Plates, and what happens where they meet",
+     "text": "The crust and the top, rigid part of the mantle are broken into about a dozen big pieces and many small ones. They are called plates, and they float on the softer rock below. Where two plates meet there are three things that can happen. They can pull apart, which is what happens along the mid-ocean ridges, where new seafloor is made. They can crash into each other: one plate may dive under another, or both may crumple up into mountains. Or they can slide past each other, which is what happens at the San Andreas fault in California.\n\nEarthquakes and volcanoes and mountain ranges are mostly found along the edges of plates. The proof that plates move is now direct: with GPS, we can watch stations move by centimetres a year. There was also older evidence. The same fossil plants, such as the fern-like Glossopteris, are found in India, Africa, South America, Antarctica and Australia, places now separated by oceans.\n\nIndia is on its own plate, the Indian plate, which meets the Eurasian plate along the Himalaya. The story of India's journey is told in the Deep time lens; here we look at the idea itself.",
+     "unit": "sci.planet-earth.structure-of-earth"
+    },
+    {
+     "type": "people",
+     "who": "Marie Tharp",
+     "when": "1920 to 2006",
+     "where": "New York, USA",
+     "text": "Tharp was a geologist and mapmaker. Women were not allowed on research ships at the time, so while her colleague Bruce Heezen went out to sea and measured the ocean floor with sound, she stayed in the office and turned his numbers into the first maps of the seafloor. In the Atlantic she saw a deep valley running down the middle of a mountain chain, the mid-Atlantic ridge. A valley that pulls apart would mean the seafloor is spreading. Heezen at first dismissed it as 'girl talk'. Later evidence proved her right, and the map they made together, published in 1977, showed the world's ocean floors for the first time.",
+     "credit": "Heezen's name was often put first, and for a long time she was mentioned as his assistant. The idea that the seafloor spreads also needed Harry Hess and others, but she drew the picture first."
+    },
+    {
+     "type": "history",
+     "title": "Gondwana: named from India",
+     "text": "The ancient supercontinent that once joined India, Africa, South America, Antarctica and Australia is called Gondwana. It was named in the 1800s by the Austrian geologist Eduard Suess, after a region in central India, the land of the Gond people, where some of the key rocks and fossils had been studied. Indian geologists such as D. N. Wadia (1883 to 1969), who wrote the first big books on the geology of the Himalaya and of India, helped make the story clear. The Wadia Institute of Himalayan Geology in Dehradun is named after him.",
+     "when": "1800s to 1900s"
+    },
+    {
+     "type": "math",
+     "title": "Speed, time and distance, with big numbers",
+     "text": "The plate sums are simple but the numbers are big, so we need to change units. 5 cm a year for 1 million years: 5 × 1,000,000 = 5,000,000 cm. There are 100,000 cm in a kilometre, so 5,000,000 ÷ 100,000 = 50 km. That is why a million years is only 50 km.",
+     "worked": [
+      {
+       "t": "Distance in 1 million years",
+       "eq": "5 cm × 1,000,000 = 5,000,000 cm"
+      },
+      {
+       "t": "Change to km (divide by 100,000)",
+       "eq": "5,000,000 ÷ 100,000 = 50 km"
+      },
+      {
+       "t": "In 50 million years",
+       "eq": "50 × 50 = 2,500 km"
+      }
+     ],
+     "ask": [
+      {
+       "q": "If India moved 15 cm a year for 20 million years, how far?",
+       "a": "3,000 km",
+       "hint": "15 × 20,000,000 = 300,000,000 cm. Divide by 100,000 cm in a km."
+      },
+      {
+       "q": "At 5 cm a year, how many years to move 1 metre?",
+       "a": "20 years",
+       "hint": "100 cm ÷ 5 cm."
+      },
+      {
+       "q": "Your room is {room_m} metres long. How many years at 5 cm a year?",
+       "a": "{room_m} × 20 years",
+       "hint": "Each metre takes 20 years."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "What pushes and pulls the plates?",
+     "views": [
+      {
+       "who": "Arthur Holmes (1920s and 1930s)",
+       "view": "Proposed that slow currents of heat in the mantle, like the stirring in a pan on a stove, carry the plates along."
+      },
+      {
+       "who": "Many geoscientists today",
+       "view": "Think the heavy edge of a plate sinking into the mantle (slab pull) is the biggest force, with the push from the ridges and the flow of the mantle also helping. How much each one matters is still argued."
+      },
+      {
+       "who": "Gillian Foulger and a few others",
+       "view": "Question whether narrow plumes of hot rock rising from deep down, which many textbooks show, exist at all. Most geologists still think some do. The Deccan story (Session 4) is part of this argument."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page 'My jigsaw': stick the continents you cut out and label them. Write down how many years a plate takes to cross your room.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "quakes",
+   "n": 3,
+   "title": "When the ground shakes: earthquakes and what to do",
+   "question": "Why does the ground shake, and how do people keep each other safe?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Bend a ruler slowly. It bends and bends, and then it snaps back. The Earth's crust does the same. Plates push on each other very slowly, the rock bends a little, and one day, in seconds, it slips. The slipping shakes the ground. The place where it slipped is the focus, and the spot above it is the epicentre.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M10 35H60L60 20H10Z"
+       ],
+       [
+        "fill",
+        "M60 35H110V50H60Z"
+       ],
+       [
+        "red",
+        "M60 20L60 50"
+       ],
+       [
+        "dark",
+        "M25 15L45 15M40 12L45 15L40 18"
+       ],
+       [
+        "dark",
+        "M95 55L75 55M80 52L75 55L80 58"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        10,
+        "rock bends"
+       ],
+       [
+        62,
+        64,
+        "slips here: a fault"
+       ]
+      ],
+      "caption": "Two blocks of rock side by side along a crack called a fault. Each is pushed the opposite way. They stick, bend, and then slip all at once."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Stuck, then slip, and a shake table",
+     "need": "A heavy book, a rubber band (a long one), a ruler, a tray or large lid, a few cups, dry rice or sand, building blocks or books.",
+     "steps": [
+      {
+       "t": "Loop the rubber band around a heavy book on a table. Pull it slowly with the ruler beside it. The book sits still while the band stretches, then suddenly jerks forward. Do it three times. Each jerk is a small earthquake: a fault is stuck, stores strain, then slips."
+      },
+      {
+       "t": "Measure how far the band stretched (in cm) just before the book moved. Repeat with something rougher or smoother under the book."
+      },
+      {
+       "t": "Make a shake table: put 2 cm of dry rice or sand on a tray. Build a tall, thin tower from blocks and a short, wide one on top."
+      },
+      {
+       "t": "Hold the tray at both ends and shake it gently side to side, slowly at first, then faster. Which tower falls first?"
+      },
+      {
+       "t": "Now practise Drop, Cover, Hold On with your family: get down on hands and knees, cover your head and neck under a sturdy table, and hold on to a table leg. Try getting there from your bed and from the kitchen."
+      }
+     ],
+     "record": [
+      {
+       "k": "stretch1",
+       "label": "How far did the band stretch before the book moved?",
+       "unit": "cm"
+      },
+      {
+       "k": "tower",
+       "label": "Which tower fell first: tall or wide?",
+       "unit": "word"
+      }
+     ],
+     "safety": "Do the shake table on the floor. Keep fingers out from under books. Do not practise running out of a building: in a real earthquake the safest move is to Drop, Cover and Hold On where you are."
+    },
+    {
+     "type": "predict",
+     "q": "In a strong earthquake you are inside a house. What should you do first?",
+     "options": [
+      "Run out to the stairs as fast as you can",
+      "Drop down, cover your head under something sturdy, and hold on",
+      "Stand in a doorway and wait"
+     ],
+     "answer": 1,
+     "why": "Drop, Cover and Hold On. Most people are hurt by things falling on them, or by falling while running. Stay away from windows, shelves and anything heavy that can topple. When the shaking stops, go out calmly, and stay out in the open away from walls and wires, because aftershocks follow."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "swing",
+      "length": [
+       0.2,
+       2,
+       1
+      ]
+     },
+     "do": "Change the length of the swinging string. Count the swings in a few seconds.",
+     "see": "A long pendulum swings slowly and a short one swings fast. A building also has its own slow or fast sway, taller ones slower. If the ground shakes at about the same rhythm as the building sways, the shaking builds up, as when you push a swing at the right moment. Engineers try to design buildings so that this does not happen."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Magnitude of the earthquake",
+      "min": 4,
+      "max": 9,
+      "start": 4,
+      "unit": "magnitude",
+      "show": [
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Magnitude 4: a baseline. You would feel it and things might rattle."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Magnitude 5: about 32 times the energy of magnitude 4."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Magnitude 6: about 1,000 times the energy of magnitude 4. Latur in 1993 was about 6.2."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Magnitude 7: about 32,000 times the energy of magnitude 4. Bhuj in 2001 was about 7.7."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Magnitude 8: about 1,000,000 times the energy of magnitude 4."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Magnitude 9: about 32 million times the energy of magnitude 4. The 2004 Indian Ocean earthquake was about 9.1."
+       }
+      ]
+     },
+     "do": "Slide the magnitude up one step at a time and watch how the energy multiplies.",
+     "see": "Each step up is about 32 times more energy, not just a bit more. Every step also makes the ground move about 10 times as far."
+    },
+    {
+     "type": "know",
+     "title": "Waves, zones and why Latur was strange",
+     "text": "When the fault slips, waves spread out from the focus. A seismograph (a heavy weight held still on a spring or string while the ground moves under it) records them. The size is given as a magnitude. The older Richter scale has mostly been replaced by the moment magnitude, but the idea is the same: each step up is a much bigger earthquake.\n\nIndia has parts that shake often and parts that shake rarely. The Himalaya and the Northeast sit where plates collide, so they are in the highest-risk zone, and Bhuj in Kutch, Gujarat, is also in a high-risk zone. Most of south India is lower risk. But the 1993 Latur earthquake in Maharashtra, in the middle of the Indian plate and far from any plate edge, showed that big earthquakes can happen almost anywhere, and that old houses of stone and mud are most at risk.\n\nMore than the shaking itself, collapsing buildings are what kill people. So strong construction, not predicting, is the best protection.\n\nOn 30 September 1993, before dawn, an earthquake of magnitude about 6.2 shook Latur and Osmanabad in Maharashtra, around the village of Killari. Most of the houses were of stone and mud. Estimates of those who died vary, from about 8,000 to around 10,000. On 26 January 2001, Republic Day morning, a magnitude 7.7 earthquake hit Kutch in Gujarat. More than 13,000 people died (sources differ, some give much more), and big towns such as Bhuj and Anjar were badly damaged. After both earthquakes India rebuilt villages, and building codes and training in earthquake-safe building spread. The ground does not choose; the buildings decide who is safe.",
+     "unit": "sci.planet-earth.volcanoes-and-earthquakes"
+    },
+    {
+     "type": "know",
+     "title": "Tsunami: the sea at the end of an earthquake",
+     "text": "On 26 December 2004 a magnitude 9.1 earthquake off the coast of Sumatra, where one plate dives under another, pushed up a huge area of the seafloor and lifted the sea above it. The waves crossed the Indian Ocean in a few hours. In India more than 10,000 people died (figures differ by source), in Tamil Nadu, especially Nagapattinam, in Andhra Pradesh and Kerala, and in the Andaman and Nicobar Islands.\n\nA tsunami is not one big wave but many, and the sea may first draw back far from the shore. If you are near the coast and feel strong or long shaking, or see the sea suddenly go back, do not wait for an official warning and do not go to look. Walk or run up to high ground or the upper floors of a strong building. After 2004, India built a Tsunami Early Warning Centre at INCOIS in Hyderabad, which began working in 2007.\n\nMany people were saved by knowledge. In Phuket, Thailand, a 10-year-old English girl, Tilly Smith, had learned about tsunamis in a geography lesson two weeks before, recognised the sea pulling back and told her parents, who got the beach cleared. Reports say communities in the Andaman Islands, and on Simeulue in Indonesia, who had passed down stories about what the sea does before a tsunami, moved to higher ground.",
+     "unit": "sci.weather.natural-events"
+    },
+    {
+     "type": "math",
+     "title": "Powers: why each step is 32 times bigger",
+     "text": "Magnitude is a scale where each step is a multiplication, not an addition. The ground moves about 10 times more per step, and the energy goes up by about 32 times, because 32 is close to the square root of 1,000 (32 × 32 is about 1,000). So two steps is 32 × 32 = about 1,000 times the energy.",
+     "worked": [
+      {
+       "t": "One step: energy",
+       "eq": "about 32 ×"
+      },
+      {
+       "t": "Two steps: 32 × 32",
+       "eq": "about 1,000 ×"
+      },
+      {
+       "t": "Three steps: 1,000 × 32",
+       "eq": "about 32,000 ×"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many times more energy is magnitude 8 than magnitude 6?",
+       "a": "About 1,000 times",
+       "hint": "Two steps."
+      },
+      {
+       "q": "And magnitude 9 compared with magnitude 7?",
+       "a": "About 1,000 times",
+       "hint": "Two steps again."
+      },
+      {
+       "q": "Your book moved after the band stretched {stretch1} cm. If you stretch it twice as far, is the jerk bigger or smaller?",
+       "a": "Usually bigger: more stored strain gives a bigger slip",
+       "hint": "More strain means a larger slip."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Can earthquakes be predicted?",
+     "views": [
+      {
+       "who": "Most seismologists today",
+       "view": "Say that we can say where earthquakes are likely and how often, but not the day and hour. There is no reliable short-term signal."
+      },
+      {
+       "who": "The Haicheng story, China, 1975",
+       "view": "Officials moved people out of the city hours before a big earthquake after small tremors, and many lived. The next year, an earthquake in Tangshan with no such warning killed a great many. The sign that worked once did not work again."
+      },
+      {
+       "who": "Koyna, Maharashtra, 1967",
+       "view": "A magnitude of about 6.3 earthquake near the Koyna dam, with many deaths, is one of the most famous cases of a reservoir that may be linked to earthquakes. How filling a lake changes the rock below is still studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a plan of your home. Mark in blue the safest place to Drop, Cover and Hold On in every room, and in red the things that could fall. Fix one red thing with a grown-up.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "volcano",
+   "n": 4,
+   "title": "Fire from below: volcanoes, and the lava that built the Deccan",
+   "question": "Why do some volcanoes ooze and some explode, and was India once covered in lava?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the Western Ghats from a train, or from a photo, near Mumbai or Pune. The hills have flat tops and look like giant steps. In fact, the old name for them, 'trap', comes from a Swedish word, trappa, for stairs. These steps are layers of black rock, one on top of another. They were made by a stack of lava flows, about 66 million years ago.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M10 60H110"
+       ],
+       [
+        "soft",
+        "M10 55H110L110 48H10Z"
+       ],
+       [
+        "fill",
+        "M10 48H100L100 40H10Z"
+       ],
+       [
+        "soft",
+        "M10 40H90L90 32H10Z"
+       ],
+       [
+        "fill",
+        "M10 32H80L80 24H10Z"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        22,
+        "each step is a lava flow"
+       ]
+      ],
+      "caption": "Layer after layer of black rock, each flow a little shorter than the one below, like steps."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Runny or sticky? Water, honey and toothpaste",
+     "need": "A tray, a book to tilt it, water, honey (or thick syrup), toothpaste, 3 spoons, a straw, a clock or phone for timing.",
+     "steps": [
+      {
+       "t": "Tilt the tray on the book. Put one spoonful of water at the top, and time how many seconds it takes to run to the bottom. Do the same with honey and toothpaste (wash the tray between each, or use three different trays)."
+      },
+      {
+       "t": "Which flows farthest, and which stays in a heap? Runny lava flows like the water. Sticky lava piles up like toothpaste."
+      },
+      {
+       "t": "Now blow bubbles through a straw: first in a cup of water, then in a cup of honey (blow out only, never suck up). Watch how the bubbles behave."
+      },
+      {
+       "t": "In honey the bubbles stay trapped, stretching until they burst. This is why sticky lava with gas in it explodes: the gas cannot escape easily."
+      }
+     ],
+     "record": [
+      {
+       "k": "water_s",
+       "label": "Seconds for water to reach the bottom",
+       "unit": "s"
+      },
+      {
+       "k": "honey_s",
+       "label": "Seconds for honey",
+       "unit": "s"
+      },
+      {
+       "k": "paste_s",
+       "label": "Seconds for toothpaste (0 if it did not move)",
+       "unit": "s"
+      }
+     ],
+     "safety": "Everything stays cold. Blow out through the straw, never in."
+    },
+    {
+     "type": "predict",
+     "q": "Which volcano is more likely to explode violently?",
+     "options": [
+      "One with runny lava and little gas",
+      "One with sticky lava and lots of gas",
+      "They are equally dangerous"
+     ],
+     "answer": 1,
+     "why": "The sticky one with lots of gas. The gas has trouble getting out, so pressure builds up and bursts, throwing ash and rock high into the air. Runny lava lets gas escape, so it pours out quietly, and spreads a long way."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How sticky the lava is",
+      "min": 0,
+      "max": 100,
+      "start": 10,
+      "unit": "stickiness",
+      "show": [
+       {
+        "at": [
+         0,
+         25
+        ],
+        "say": "Very runny lava, called basalt. It spreads far in sheets and builds wide, gentle hills or plateaus. The Deccan lava was like this."
+       },
+       {
+        "at": [
+         26,
+         60
+        ],
+        "say": "Medium. Builds steeper cones with both flows and ash."
+       },
+       {
+        "at": [
+         61,
+         100
+        ],
+        "say": "Very sticky lava. It piles up, traps gas and explodes into clouds of ash. Steep, tall cones."
+       }
+      ]
+     },
+     "do": "Slide the stickiness from 0 to 100. Read how the volcano behaves at each level.",
+     "see": "Stickiness decides the volcano's behaviour, together with how much gas is dissolved in the hot rock."
+    },
+    {
+     "type": "know",
+     "title": "Why rock melts, and where",
+     "text": "Rock deep in the Earth is very hot, but it does not melt because of the pressure from above. It melts when the pressure falls, as at a ridge where plates pull apart. It also melts when water enters it, as where one plate dives beneath another. It can also melt where a narrow column of extra hot rock rises from deep below; this is called a hot spot, and where there is one beneath a plate the plate may sit above a volcano for a while, then move on.\n\nMolten rock under the ground is magma; when it comes out it is lava. When lava cools it makes a rock like basalt (runny and dark) or rhyolite (sticky and pale). Volcanoes bring up ash and gases too, but they also build land and give the soils that farmers love.",
+     "unit": "sci.planet-earth.volcanoes-and-earthquakes"
+    },
+    {
+     "type": "history",
+     "title": "The Deccan Traps: a flood of lava",
+     "text": "About 66 million years ago, in what is now western and central India, lava poured out of cracks in the ground, again and again, over a long time, building piles of black basalt that in places are over a kilometre thick. A lot of it has worn away, but the remainder still covers hundreds of thousands of square kilometres of Maharashtra, Gujarat, Madhya Pradesh and Karnataka. Many geologists think the lava came from a hot spot that is now beneath the island of Réunion in the Indian Ocean: India moved north over it, then drifted away.\n\nThe lava is why the Deccan has black soil (Session 6), the Ajanta and Ellora caves are carved into it, and the Gateway of India in Mumbai is made of this kind of rock. Its eruptions happened at about the same time as the end of the dinosaurs, and how the two are connected is a big question.",
+     "when": "about 66 million years ago"
+    },
+    {
+     "type": "people",
+     "who": "Katia Krafft and Maurice Krafft",
+     "when": "Katia 1942 to 1991, Maurice 1946 to 1991",
+     "where": "France, and volcanoes all over the world",
+     "text": "The Krafts, a married pair of volcanologists, filmed and photographed eruptions from close up, to show people how volcanoes behave and to warn them. They made videos that helped governments understand risks. They died together in 1991 at Mount Unzen in Japan, when a flow of hot ash came down. Their films are still used to teach.",
+     "credit": "Katia was a geochemist as well as a filmmaker; the work was shared, but she is often named second."
+    },
+    {
+     "type": "know",
+     "title": "India's own volcano: Barren Island",
+     "text": "India has one volcano that has erupted in recent times, on Barren Island in the Andaman Sea, about 135 km north-east of Port Blair. It sits along the line where one plate dives under another, the same line that made the 2004 earthquake. It is uninhabited. Its first recorded eruption was in 1787. After a long quiet it erupted in 1991, and it has been active again in recent years, often only in small puffs of ash. Narcondam, another island nearby, is thought to be dormant, not active.\n\nIf you ever live near a volcano: follow local officials, keep a mask and torch, stay away from valleys that ash and hot flows follow, and never go near an eruption to look. India's mainland has no active volcano."
+    },
+    {
+     "type": "open",
+     "q": "Did the Deccan volcanoes help to end the dinosaurs?",
+     "views": [
+      {
+       "who": "Luis and Walter Alvarez (1980) and many others",
+       "view": "Argued that a huge asteroid hit the Earth at Chicxulub in Mexico, about 66 million years ago, and was the main cause."
+      },
+      {
+       "who": "Gerta Keller and others",
+       "view": "Argue the Deccan eruptions were a main cause, with the impact adding to them, or coming later than many think."
+      },
+      {
+       "who": "Many researchers today",
+       "view": "Think both mattered: the volcanoes stressed life, and the impact delivered the final blow. The exact order and share are still argued. See the Deep time lens, session 9."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw two volcanoes side by side: a wide, gentle one with runny lava and a steep one with sticky lava. Write one sentence under each saying why it behaves the way it does.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "rocks",
+   "n": 5,
+   "title": "Rocks keep diaries: three kinds, and the stones of India",
+   "question": "What is a rock made of, and what story is it telling?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pick up any stone from the road or the garden. Turn it in the light. Are there tiny sparkling bits? Layers like the pages of a book? Is it smooth, rough, heavy for its size? Every stone is a record of how it was made: from fire, from mud at the bottom of a sea, or from other rocks that were baked and squeezed. You are holding a page of a very old diary.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "soft",
+        "M10 50L30 20L50 50Z"
+       ],
+       [
+        "fill",
+        "M45 50L70 15L95 50Z"
+       ],
+       [
+        "dark",
+        "M90 50L105 30L118 50Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        56,
+        "fire"
+       ],
+       [
+        52,
+        56,
+        "layers"
+       ],
+       [
+        92,
+        56,
+        "squeezed"
+       ]
+      ],
+      "caption": "Three little stones standing for the three kinds of rock: igneous, made from cooled melted rock; sedimentary, made from layers; and metamorphic, changed by heat and pressure."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A home rock collection and its tests",
+     "need": "5 or more stones from your garden or street (not from temples, monuments, riverbeds or protected places), a coin, an iron nail, vinegar, a spoon, a magnifier or phone camera zoom, a bowl of water, a notebook.",
+     "steps": [
+      {
+       "t": "Collect at least five different stones. Wash them. Never taste or lick them, and wash your hands after."
+      },
+      {
+       "t": "Look closely. Do you see separate crystals or grains? Layers? Sparkly flakes? Draw the two most interesting."
+      },
+      {
+       "t": "Scratch test: try your fingernail first, then a coin, then the iron nail. Which stones does each one scratch? A stone that the nail scratches is softer than the nail."
+      },
+      {
+       "t": "Fizz test, with a grown-up: put one drop of vinegar on the stone. A stone that fizzes has calcium carbonate in it, like limestone, chalk or marble."
+      },
+      {
+       "t": "Float or sink: drop each one in the water. Most sink. Some very frothy volcanic stones (pumice) float if you have one."
+      },
+      {
+       "t": "Sort your stones into three groups: crystals that interlock (maybe igneous), grains or layers (maybe sedimentary), or banded and shiny (maybe metamorphic). It is fine to be unsure: geologists often are."
+      }
+     ],
+     "record": [
+      {
+       "k": "rocks_n",
+       "label": "How many stones did you collect?",
+       "unit": "stones"
+      },
+      {
+       "k": "fizz_n",
+       "label": "How many stones fizzed with vinegar?",
+       "unit": "stones"
+      },
+      {
+       "k": "nail_n",
+       "label": "How many stones did the iron nail scratch?",
+       "unit": "stones"
+      }
+     ],
+     "safety": "No tasting. Do not collect from monuments, temple grounds, riverbanks or cliffs, and never climb for stones."
+    },
+    {
+     "type": "predict",
+     "q": "Marble, the stone of the Taj Mahal, began as which rock?",
+     "options": [
+      "Cooled lava",
+      "Limestone, made from the shells and bodies of sea beings",
+      "Sand"
+     ],
+     "answer": 1,
+     "why": "Limestone. Over millions of years, heat and pressure deep in the Earth changed the limestone into marble, but the same chemical stuff remained. That is why a drop of vinegar fizzes on marble too."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Mohs hardness number (a ranking from soft to hard)",
+      "min": 1,
+      "max": 10,
+      "start": 3,
+      "unit": "hardness",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "1 and 2: talc and gypsum. A fingernail scratches them (a nail is about 2.5)."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3: calcite, the main mineral of marble and limestone. A copper coin scratches it."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "4 and 5: fluorite and apatite. An iron nail (about 5 or a little more) scratches these."
+       },
+       {
+        "at": [
+         6,
+         7
+        ],
+        "say": "6 and 7: feldspar and quartz. These are in granite. They will scratch glass, and steel will not scratch quartz."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "8, 9 and 10: topaz, corundum (ruby and sapphire) and diamond. Only another hard thing can scratch them."
+       }
+      ]
+     },
+     "do": "Slide along the ranking and think which of your stones fall where.",
+     "see": "The scale was made in 1812 by the German geologist Friedrich Mohs. It only ranks them: diamond (10) is far, far harder than corundum (9), not just a bit."
+    },
+    {
+     "type": "know",
+     "title": "The three kinds, and a cycle",
+     "text": "Igneous rocks are made when melted rock cools. If it cools slowly underground, crystals grow big (granite). If it cools fast on the surface, crystals are tiny (basalt). Sedimentary rocks are made when pieces of older rocks, shells and mud settle in layers and are squeezed to stone over a very long time (sandstone, limestone). Metamorphic rocks are made when heat and pressure change an existing rock without melting it (marble from limestone, slate from mud).\n\nThere is no end of the story: any kind can become any other. Rain and ice break rocks to sand, rivers carry it to the sea, it is buried and squeezed to sandstone, folded into mountains, and slowly lifted and broken again. This is the rock cycle. A mineral is a pure natural substance with a set crystal shape (quartz, mica); a rock is a mixture of minerals, like the grains in a cake.",
+     "unit": "sci.planet-earth.rocks"
+    },
+    {
+     "type": "know",
+     "title": "The stones of India",
+     "text": "The Deccan lava (Session 4) made basalt. The Kailasa temple at Ellora, in Maharashtra, was carved from the top down out of a single hill of this basalt, in the 700s CE, in the time of the Rashtrakuta kings, and it is not built up from pieces. The Brihadisvara temple in Thanjavur, Tamil Nadu, finished about 1010 CE under Rajaraja Chola, is made of granite blocks, some brought from some distance away; exactly how they were moved is still discussed.\n\nMakrana, in Rajasthan, gives a fine white marble, which is the stone of the Taj Mahal (finished in the 1600s) and many other buildings. In Kerala and along the west coast, people have long cut soft red laterite blocks and let them harden in the air for houses and walls. Some rocks of peninsular India, such as in Karnataka, are more than 3 billion years old, among the oldest on Earth.\n\nMost of the people who cut, carved and built with these stones were never named in the records."
+    },
+    {
+     "type": "people",
+     "who": "Shanti Pappu and Kumar Akhilesh",
+     "when": "2018 report",
+     "where": "Attirampakkam, near Chennai, Tamil Nadu",
+     "text": "Pappu, an archaeologist in Chennai, has led the digging at the site of Attirampakkam for many years. She and her colleagues, with Akhilesh and others, found layers of earth with stone tools, in a series of levels, and in 2018 reported that some of the tools were about 385,000 years old, of a more skilful kind than many people had expected at that age. The idea of when and how these ways of making tools reached India is argued.",
+     "credit": "The site was first reported by Robert Bruce Foote, a geologist, in the 1860s, and people had collected there for a long time. Local people knew the land long before."
+    },
+    {
+     "type": "math",
+     "title": "Density: heavy for its size",
+     "text": "Density is how much mass fits in a volume: density = mass ÷ volume. Water is 1 gram for every cubic centimetre (1 g/cm³). A stone that is more than 1 sinks; one that is less floats. Granite is roughly 2.7 g/cm³. To find the volume of a stone, fill a measuring jug with water, drop the stone in and see how much the level rises. One millilitre is one cubic centimetre.",
+     "worked": [
+      {
+       "t": "Mass of a stone on kitchen scales",
+       "eq": "270 g"
+      },
+      {
+       "t": "Volume: water rises from 200 to 300 mL",
+       "eq": "300 − 200 = 100 mL, so 100 cm³"
+      },
+      {
+       "t": "Density",
+       "eq": "270 ÷ 100 = 2.7 g/cm³"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A stone is 300 g and raises water by 120 mL. Its density?",
+       "a": "2.5 g/cm³",
+       "hint": "300 ÷ 120."
+      },
+      {
+       "q": "A rock of 50 g that floats can not be more than...",
+       "a": "1 g/cm³ at most",
+       "hint": "Floating means less dense than water."
+      },
+      {
+       "q": "You collected {rocks_n} stones. Make a tally chart of how many were soft enough to scratch with a nail, versus not.",
+       "a": "Child's own tally",
+       "hint": "Use {nail_n} and the rest."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "When did people first reach India, and who were they?",
+     "views": [
+      {
+       "who": "Shanti Pappu and Kumar Akhilesh",
+       "view": "The Attirampakkam tools, reported in 2018 as about 385,000 years old, may mean that tool traditions we link with later people appeared earlier in India. Other researchers question the dating or how to interpret the tools."
+      },
+      {
+       "who": "Michael Petraglia and colleagues",
+       "view": "Reported tools from before and after the Toba super-eruption, about 74,000 years ago (at Jwalapuram, Andhra Pradesh), and argued that people survived it in India."
+      },
+      {
+       "who": "Stanley Ambrose and others",
+       "view": "Argued that the Toba eruption was so large that it nearly wiped out human populations. The evidence from India has become one of the key tests."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a 'museum label' for each of your five best stones: name (your own if you do not know it), where found, what you saw, which tests it passed, and the kind of rock you think it is.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "soil",
+   "n": 6,
+   "title": "Soil: the thin living skin of the Earth",
+   "question": "What is soil made of, and why is it different across India?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pick up a handful of garden soil. Look carefully, and smell it. In a spoonful there can be more living beings than there are people in a city: tiny worms, fungi, and bacteria, insects and their eggs, roots. It smells of rain and leaves when it is alive. Soil is not just dirt. It is where the Earth's rock meets life.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M5 20H115V28H5Z"
+       ],
+       [
+        "fill",
+        "M5 28H115V42H5Z"
+       ],
+       [
+        "dark",
+        "M5 42H115V52H5Z"
+       ],
+       [
+        "thin",
+        "M5 52H115V66H5Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        18,
+        "humus and leaves"
+       ],
+       [
+        8,
+        38,
+        "topsoil"
+       ],
+       [
+        8,
+        50,
+        "subsoil"
+       ],
+       [
+        8,
+        64,
+        "broken rock"
+       ]
+      ],
+      "caption": "A slice of soil: dark topsoil rich in rotted leaves on top, lighter soil below, and broken rock at the bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The soil jar test",
+     "need": "A tall clear jar with a lid, three kinds of soil (garden, roadside, sandy), water, a spoon, a ruler, a bottle with a small hole in its cap, a cup.",
+     "steps": [
+      {
+       "t": "Fill the jar one third with soil. Add water until it is three quarters full. Put the lid on and shake it hard for a minute."
+      },
+      {
+       "t": "Stand the jar and watch. The heaviest bits, sand, settle first, in about a minute. Draw a line at the top of the sand layer."
+      },
+      {
+       "t": "After a few hours, the silt settles above the sand. Mark it. After a day, the finest clay settles on top. Mark that as well. Things that float on top are humus: rotted plants."
+      },
+      {
+       "t": "Measure the thickness of each layer in millimetres, and the total."
+      },
+      {
+       "t": "Squeeze test: roll a bit of damp soil between your fingers. A sandy soil will not hold shape; a clay soil makes a sticky ribbon."
+      },
+      {
+       "t": "Drainage test: make a funnel from a cut plastic bottle (a grown-up cuts it), put soil in, pour one cup of water in and time how long till the water comes out."
+      }
+     ],
+     "record": [
+      {
+       "k": "sand_mm",
+       "label": "Sand layer",
+       "unit": "mm"
+      },
+      {
+       "k": "silt_mm",
+       "label": "Silt layer",
+       "unit": "mm"
+      },
+      {
+       "k": "clay_mm",
+       "label": "Clay layer",
+       "unit": "mm"
+      },
+      {
+       "k": "total_mm",
+       "label": "All three layers added together",
+       "unit": "mm"
+      },
+      {
+       "k": "drain_s",
+       "label": "Seconds for the cup of water to drain through",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which soil holds the most water and gives it up slowest?",
+     "options": [
+      "Sandy soil",
+      "Clay soil",
+      "They are the same"
+     ],
+     "answer": 1,
+     "why": "Clay. Its particles are so tiny that they pack close, leaving very tiny gaps that hold water tightly. Sandy soil lets water run through quickly, and dries out fast. The best soil for most plants is loam, a mix of sand, silt and clay with plenty of humus."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Share of clay in the soil",
+      "min": 0,
+      "max": 60,
+      "start": 5,
+      "unit": "percent",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Almost no clay: it drains very fast and dries out. Plants may need more watering."
+       },
+       {
+        "at": [
+         11,
+         35
+        ],
+        "say": "A mix, called loam: holds water and also lets air in. Good for most crops."
+       },
+       {
+        "at": [
+         36,
+         60
+        ],
+        "say": "Heavy clay: holds water for a long time, swells when wet, cracks when dry. Black cotton soil of the Deccan is like this."
+       }
+      ]
+     },
+     "do": "Slide the clay share up and read how the soil behaves.",
+     "see": "The same soil can be a joy or a trouble, depending on its mix and on what you plant in it."
+    },
+    {
+     "type": "know",
+     "title": "What soil is",
+     "text": "Soil is made of five things. Tiny bits of broken rock (sand, silt and clay), humus (rotted leaves, roots and bodies), water, air, and living beings: earthworms, ants, fungi, bacteria and many more. Rock gets broken by rain, heat, cold, roots and ice, and living beings turn it into soil. This is slow: a centimetre of soil can take hundreds of years or more to form.\n\nCharles Darwin spent about forty years watching earthworms, and in 1881 wrote a whole book about them. He found that, over years, earthworms move and mix huge amounts of soil, pulling leaves down and bringing earth up. The worms are the farmers' helpers; so are the fungi whose thin threads link plant roots.",
+     "unit": "sci.planet-earth.soil-and-crops"
+    },
+    {
+     "type": "know",
+     "title": "The soils of India",
+     "text": "India's official soil survey uses groups, and the main ones are these. Alluvial soil is fine silt brought down by rivers, in the Indus, Ganga and Brahmaputra plains and in river deltas: fertile, with rice, wheat and sugarcane. Black soil (regur) formed on the Deccan lava; it is rich in clay, holds water, cracks in the summer, and is famous for cotton; it is also good for jowar, pulses and orange groves. Red soil is common in Tamil Nadu, Karnataka, Andhra Pradesh and Odisha: its colour comes from iron, and millets and groundnut grow well. Laterite forms in heavy rain, in Kerala, the Konkan, coastal Karnataka and the Northeast hills: the rain washes away most nutrients and leaves iron and aluminium. It is poor for many crops but good for cashew, coconut and rubber, and it makes building blocks. Desert soil in Rajasthan is sandy and holds little water, but bajra grows. Mountain soils vary with height.\n\nIn south India the old village tanks (eri in Tamil, kere in Kannada) caught the monsoon rain for the dry months, and farmers spread the silt that settled in them on their fields. Many are centuries old. Caring for soil and water has always been done together.",
+     "unit": "sci.ecology.cycles-and-decomposers"
+    },
+    {
+     "type": "people",
+     "who": "The women of the Deccan Development Society, and G. Nammalvar",
+     "when": "Women's sanghams since the 1980s; Nammalvar 1938 to 2013",
+     "where": "Zaheerabad, Telangana; and Tamil Nadu",
+     "text": "In villages around Zaheerabad, groups of women farmers, many of them Dalit women, have been growing a mix of millets and pulses on poor, dry soils, with seeds they save themselves. They work in groups called sanghams, supported by the Deccan Development Society. In Tamil Nadu, G. Nammalvar left a career in agriculture science to teach farmers to look after their soil without too many chemicals, and travelled from village to village for years.",
+     "credit": "Both worked from the knowledge of farmers who had grown these crops for generations, and the women's groups are the people who do the farming."
+    },
+    {
+     "type": "math",
+     "title": "Parts of a whole, in per cent",
+     "text": "Percent means 'out of 100'. To find the share of each layer, divide by the total, then multiply by 100. For an example jar: sand 12 mm, silt 8 mm, clay 5 mm, total 25 mm.",
+     "worked": [
+      {
+       "t": "Sand",
+       "eq": "12 ÷ 25 × 100 = 48%"
+      },
+      {
+       "t": "Silt",
+       "eq": "8 ÷ 25 × 100 = 32%"
+      },
+      {
+       "t": "Clay",
+       "eq": "5 ÷ 25 × 100 = 20%"
+      },
+      {
+       "t": "Check they add to 100",
+       "eq": "48 + 32 + 20 = 100"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your jar: how much is sand? ({sand_mm} ÷ {total_mm}, times 100)",
+       "a": "Child's own number",
+       "hint": "Divide, then multiply by 100."
+      },
+      {
+       "q": "Which of your three soils had the most clay?",
+       "a": "Child's own answer",
+       "hint": "Compare the clay layers."
+      },
+      {
+       "q": "A soil is 60% sand, 30% silt. What is the clay share?",
+       "a": "10%",
+       "hint": "100 − 60 − 30."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Did the Green Revolution help or harm the soil?",
+     "views": [
+      {
+       "who": "M. S. Swaminathan, Norman Borlaug and many others",
+       "view": "Argued that high-yielding wheat and rice, with fertiliser and irrigation, fed millions and helped India stop depending on food aid from the 1960s on."
+      },
+      {
+       "who": "Vandana Shiva and other critics",
+       "view": "Argue it cost the country a loss of old varieties, more chemicals and a heavy use of groundwater, harming soil and water in places like Punjab."
+      },
+      {
+       "who": "Many farmers and scientists today",
+       "view": "Look for ways to keep high yields while rebuilding soil: mixed crops, compost, millets, less chemical. The balance is argued, and every field is different."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your soil jar with its layers and label the sand, silt, clay and floating humus. Write the percent of each.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "rivers",
+   "n": 7,
+   "title": "Rivers: from a trickle to the sea",
+   "question": "Where does a river begin, and why does it bend?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch rainwater running down a street or a slope, after rain. It finds the low places. It joins other trickles, makes a little gully, carries mud and leaves. You are watching a river being born, the same way as the Ganga, the Kaveri and the Godavari began.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M10 10Q30 20 40 30T70 45T110 60"
+       ],
+       [
+        "dark",
+        "M5 66H115"
+       ],
+       [
+        "red",
+        "M110 60L110 66"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        8,
+        "source"
+       ],
+       [
+        88,
+        56,
+        "sea"
+       ]
+      ],
+      "caption": "A river's line from a high source to the sea, winding more as the land flattens."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A stream table in a tray",
+     "need": "A big baking tray or a plastic tub, wet sand or fine soil, a book, a bottle with a small hole in its cap (a grown-up makes the hole), water, small stones, twigs, a clock.",
+     "steps": [
+      {
+       "t": "Fill the tray with damp sand, a few centimetres deep, and smooth it. Prop one end on the book, so it slopes."
+      },
+      {
+       "t": "Make the bottle drip slowly at the high end. Watch where the water goes. Time how long it takes to reach the bottom."
+      },
+      {
+       "t": "Let it run for a few minutes. Where does it cut deepest? Where does it drop sand? Does it start to curve?"
+      },
+      {
+       "t": "Put a small stone in its path. Then make a small 'dam' of pebbles across it. What happens upstream and downstream?"
+      },
+      {
+       "t": "Raise the high end with one more book and try again. Is the river faster or slower, straighter or curvier?"
+      }
+     ],
+     "record": [
+      {
+       "k": "slope1_s",
+       "label": "Seconds for the water to reach the bottom, gentle slope",
+       "unit": "s"
+      },
+      {
+       "k": "slope2_s",
+       "label": "Seconds on the steeper slope",
+       "unit": "s"
+      }
+     ],
+     "safety": "Do it outside or in a tub. Never play at the edge of a real river or tank without a grown-up, and never go into floodwater."
+    },
+    {
+     "type": "predict",
+     "q": "On a steeper slope the water will...",
+     "options": [
+      "flow slower and spread wide",
+      "flow faster and cut deeper",
+      "flow at the same speed"
+     ],
+     "answer": 1,
+     "why": "Faster, and it cuts deeper, carrying more sand and stones. On gentle slopes it slows, curves into bends (called meanders), and drops what it carries. That is why rivers run straight and fast in the mountains and slow and winding on the plains."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How steep the tray is (cm of lift at one end)",
+      "min": 0,
+      "max": 20,
+      "start": 3,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Nearly flat: water spreads, bends into meanders, drops silt."
+       },
+       {
+        "at": [
+         3,
+         8
+        ],
+        "say": "A medium slope: a channel forms, with some bends."
+       },
+       {
+        "at": [
+         9,
+         20
+        ],
+        "say": "Steep: fast, straighter, cuts down, rolls stones along."
+       }
+      ]
+     },
+     "do": "Slide to change the slope.",
+     "see": "Faster water carries heavier stones; slow water drops them. This builds deltas where a river meets the sea."
+    },
+    {
+     "type": "know",
+     "title": "Four Indian rivers, source to sea",
+     "text": "The Ganga starts as the Bhagirathi from the snout of the Gangotri glacier (Gaumukh) in Uttarakhand, meets the Alaknanda at Devprayag, and goes on for about 2,500 km to the Bay of Bengal. With the Brahmaputra it makes the largest delta in the world, with the Sundarbans mangrove forest. The Brahmaputra begins in Tibet as the Yarlung Tsangpo, cuts a deep gorge round the Himalaya, enters India in Arunachal Pradesh, and flows across Assam, where Majuli, the world's largest river island, is slowly being worn away.\n\nThe Godavari, the 'Dakshina Ganga', begins near Trimbak in Maharashtra and flows about 1,450 km east to the Bay of Bengal, across the Deccan. The Kaveri begins at Talakaveri in the Kodagu hills in Karnataka, goes through Karnataka and Tamil Nadu and divides into many channels in its delta, a famous rice area, before reaching the Bay of Bengal.\n\nHimalayan rivers are fed by snow and glaciers as well as rain, so they flow all year. Peninsular rivers depend mainly on the monsoon.",
+     "unit": "sci.water.rivers"
+    },
+    {
+     "type": "history",
+     "title": "Kallanai: a dam older than almost anything in India",
+     "text": "About 2,000 years ago, the Tamil engineers of the Chola country built a long barrier of stone across the Kaveri near Tiruchirappalli, the Kallanai, also called the Grand Anicut. It splits the flood water into the many channels of the delta so that it spreads to the farms rather than rushing to the sea, and it is still in use. In the 1800s, the British engineer Arthur Cotton studied it and learned from it when he designed barrages on the Godavari and other rivers. The old builders, whose names are not kept, solved a problem we still study.",
+     "when": "about 2,000 years ago, and 1800s"
+    },
+    {
+     "type": "people",
+     "who": "Rajendra Singh, and the villagers of Alwar",
+     "when": "from the 1980s",
+     "where": "Alwar district, Rajasthan",
+     "text": "In a dry part of Rajasthan, villagers worked with Rajendra Singh and a group called Tarun Bharat Sangh to build small earthen dams, johads, that catch the monsoon rain so it soaks into the ground. After years of this, wells filled again, and a small river called the Arvari is said to have started to flow all year again. Singh was awarded the Stockholm Water Prize in 2015.",
+     "credit": "Most of the digging was done by the villagers, many of them women, who built the johads."
+    },
+    {
+     "type": "math",
+     "title": "Speed and flow of water",
+     "text": "The speed of a stream is distance ÷ time. Float a leaf along a measured stretch and time it. To work out how much water passes in a second, multiply width × depth × speed (a rough number only, since the middle of a river flows faster than the sides).",
+     "worked": [
+      {
+       "t": "Speed: a leaf goes 5 m in 20 s",
+       "eq": "5 ÷ 20 = 0.25 m/s"
+      },
+      {
+       "t": "A stream 2 m wide, 0.5 m deep, speed 0.5 m/s",
+       "eq": "2 × 0.5 × 0.5 = 0.5 m³ per second"
+      },
+      {
+       "t": "Change to litres (1 m³ = 1,000 L)",
+       "eq": "500 litres every second"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A leaf floats 6 m in 12 seconds. Speed?",
+       "a": "0.5 m/s",
+       "hint": "6 ÷ 12."
+      },
+      {
+       "q": "Your tray: a 40 cm tray took {slope1_s} seconds. Speed in cm per second?",
+       "a": "40 ÷ {slope1_s}",
+       "hint": "Distance over time."
+      },
+      {
+       "q": "A drain 0.3 m wide, 0.1 m deep, flowing at 1 m/s: how many litres per second?",
+       "a": "30 litres",
+       "hint": "0.3 × 0.1 × 1 = 0.03 m³."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Should we build big dams on rivers?",
+     "views": [
+      {
+       "who": "Governments, engineers and farmers who want water and power",
+       "view": "Say dams like Bhakra, Hirakud and Sardar Sarovar store the monsoon, bring irrigation, make electricity, and protect from floods."
+      },
+      {
+       "who": "Medha Patkar and the Narmada Bachao Andolan, from the 1980s",
+       "view": "Argued that large dams drown villages and forests and push out thousands of people, often farming and forest communities, who are not fairly helped. The Supreme Court allowed the Sardar Sarovar dam to go ahead, with conditions about rehabilitation."
+      },
+      {
+       "who": "Rajendra Singh and other water workers",
+       "view": "Argue for many small structures, tanks and johads, that spread water and give control to villages. Others say big dams and small ones both have a place. Fish, silt, the delta and the people downstream also matter."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw one river of your choice from source to sea on a map in your book: mark the source, two towns on its banks, and where it ends. Or draw the little stream that ran in your tray.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "ranges",
+   "n": 8,
+   "title": "Mountains and deserts: why one side of a hill is dry",
+   "question": "Why is one side of a mountain wet and the other side dry?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the Western Ghats, the coast of Kerala, Karnataka and the Konkan gets drenched in the monsoon, green and dripping. But go over the hills and east towards Pune, or to the plateau of Karnataka, and the rain thins out. The place at Mahabaleshwar gets several times more rain than Pune does, though they are not far apart. Hills do something to rain.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M10 60L60 15L110 60Z"
+       ],
+       [
+        "red",
+        "M5 40Q20 30 40 38"
+       ],
+       [
+        "dark",
+        "M5 40L15 40M12 37L15 40L12 43"
+       ],
+       [
+        "thin",
+        "M20 50V56M30 52V58M40 54V60"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        10,
+        "wind from sea"
+       ],
+       [
+        44,
+        66,
+        "wet side"
+       ],
+       [
+        84,
+        66,
+        "dry side"
+       ]
+      ],
+      "caption": "Wind carries wet air from the sea up a mountain; it rises, cools, and drops its rain on the near side. The far side stays dry. This is called a rain shadow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A rain shadow model, and a look at a real map",
+     "need": "A board or large book as a ridge, paper towels, a spray bottle of water, a table, a phone or newspaper weather page.",
+     "steps": [
+      {
+       "t": "Stand a thick book up like a ridge on a table. Lay a dry paper towel on each side of it, flat on the table."
+      },
+      {
+       "t": "From one side, aim the spray at an angle upward so the mist goes toward the ridge and over it. Spray for a count of 30."
+      },
+      {
+       "t": "Which paper towel is wetter? Count the wet patches."
+      },
+      {
+       "t": "This is only a model. It shows that a ridge can catch moisture, but it does not show how air cools as it rises. Real rain shadows come from air rising, cooling and losing its water as rain."
+      },
+      {
+       "t": "Look at a rain map or weather page for the places on either side of a mountain range (for example, the Konkan coast and Pune, or Kozhikode and Palakkad's east). Which side has more rain?"
+      }
+     ],
+     "record": [
+      {
+       "k": "wet_side",
+       "label": "Wet patches on the near side",
+       "unit": "patches"
+      },
+      {
+       "k": "dry_side",
+       "label": "Wet patches on the far side",
+       "unit": "patches"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Wind blows from the sea over a mountain range. Which side gets the most rain?",
+     "options": [
+      "The sea side (windward)",
+      "The far side (leeward)",
+      "Both the same"
+     ],
+     "answer": 0,
+     "why": "The sea side. As air is pushed up the slope, it cools, and cool air cannot hold as much water, so the water forms clouds and falls as rain. By the time the air gets over the top, it has lost most of its water and the far side is dry."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Height of the mountain range (metres)",
+      "min": 0,
+      "max": 5000,
+      "start": 500,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         0,
+         300
+        ],
+        "say": "A low hill: air goes over easily; little difference between the two sides."
+       },
+       {
+        "at": [
+         301,
+         1500
+        ],
+        "say": "A tall range like the Western Ghats: heavy rain on the coast, much less inland."
+       },
+       {
+        "at": [
+         1501,
+         5000
+        ],
+        "say": "A huge range like the Himalaya: it stops almost all the moist air; on the far side, as in Ladakh and Tibet, the land is a cold desert."
+       }
+      ]
+     },
+     "do": "Slide the height up and read how the weather changes on the far side.",
+     "see": "Taller means stronger contrast. It also means that where you live on a mountain can change the weather by an hour's walk."
+    },
+    {
+     "type": "know",
+     "title": "The ranges of India",
+     "text": "The Himalaya are the youngest high range, made where India pushed into Asia (see the Plates session, and the Deep time lens). They are still rising by a few millimetres a year, and Everest is about 8,849 metres high, as re-measured by Nepal and China in 2020. The Western Ghats (Sahyadri) run along the west coast: they are older and lower, and are a place of great wildlife and of heavy monsoon rain; they were declared a World Heritage site in 2012. The Aravallis, in Rajasthan and Haryana, are among the oldest fold mountains in the world, worn down by hundreds of millions of years. The Eastern Ghats are lower and broken by rivers.",
+     "unit": "sci.planet-earth.landforms"
+    },
+    {
+     "type": "know",
+     "title": "Deserts: hot and cold",
+     "text": "The Thar desert in Rajasthan is dry for several reasons: the monsoon winds that cross it have little to lift them, and the air above is often sinking. It is not empty. Khejri trees, camels, chinkara, desert foxes and thousands of people live there, with stone-cut water tanks called kunds and ponds called johads to save rain. In 1730, at Khejarli near Jodhpur, villagers of the Bishnoi community, led by a woman, Amrita Devi, held on to khejri trees to stop them from being cut for the king's builders. Reports say 363 people died. The Bishnoi still protect trees and animals.\n\nHigh in the north, Ladakh and Spiti are cold deserts: the Himalaya stop the monsoon, so they get little rain, but snow and glaciers feed the water for villages."
+    },
+    {
+     "type": "know",
+     "title": "The body in thin air",
+     "text": "As you climb higher, the air does not contain less oxygen as a share (it is still about one fifth), but the air is thinner, so each breath brings in fewer oxygen molecules. You breathe faster, the heart beats faster, and you can get a headache or feel sick. This is why people go up slowly, and rest, to give the body time to adapt.\n\nSome people have lived at height for thousands of years: the Sherpa, Tibetan and Ladakhi peoples. Studies, such as one reported in 2014 by Emilia Huerta-Sánchez and colleagues, found that many Tibetans carry a gene variant, in a gene called EPAS1, that helps the body cope with low oxygen, and that it may have come from an old human cousin, the Denisovans. This is still being studied. Do not climb or trek at height without an experienced guide and a grown-up.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "people",
+     "who": "Junko Tabei and Bachendri Pal",
+     "when": "Tabei 1975, Pal 1984",
+     "where": "Everest, in Nepal and Tibet",
+     "text": "Junko Tabei, from Japan, was the first woman to climb Everest, in 1975. Bachendri Pal, from Uttarakhand, was the first Indian woman to do so, in 1984, as part of an Indian expedition. She later led all-women expeditions.",
+     "credit": "They climbed with Sherpa guides and helpers, whose work often goes unnamed, and who carry the loads."
+    },
+    {
+     "type": "history",
+     "title": "Peak XV, and who measured it",
+     "text": "In the 1850s, the Great Trigonometrical Survey of India found that one peak was the highest on Earth, and it was first called Peak XV. Radhanath Sikdar, a Bengali mathematician who worked for the Survey, is often credited with the calculation. It was later named Everest after the Survey's former head, George Everest. Local peoples had their own names long before: Sagarmatha in Nepali, Chomolungma in Tibetan.",
+     "when": "1850s"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a mountain with the wind blowing from one side. Colour the wet side and the dry side. Write the names of two places in India, one on each side of a range.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "monsoon",
+   "n": 9,
+   "title": "The monsoon: how the sea sends the rain",
+   "question": "Why do the rains come every June, and how do we measure them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "The first rain on dry ground has a smell. Scientists have a name for it: petrichor, a word made in 1964 by two Australian scientists, Isabel Joy Bear and Richard Thomas. That smell is the sign that the monsoon, one of the biggest weather patterns on Earth, has come. Where does that rain come from, and why does it come back, year after year, nearly on time?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M60 40L60 78L100 78L110 40L90 30Z"
+       ],
+       [
+        "fill",
+        "M5 78H60V50H5Z"
+       ],
+       [
+        "red",
+        "M10 70L50 60M44 56L50 60L44 64"
+       ],
+       [
+        "dark",
+        "M70 10Q90 5 105 15"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        46,
+        "sea"
+       ],
+       [
+        70,
+        6,
+        "cloud"
+       ],
+       [
+        70,
+        52,
+        "land"
+       ]
+      ],
+      "caption": "In summer, wind blows from the cooler sea onto the hot land, carrying water in the air that then falls as rain."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A rain gauge and a wind sock",
+     "need": "A straight-sided plastic bottle (a grown-up cuts the top off), a ruler, tape, a funnel, a stick, a ribbon, the compass on a phone or from a lesson, a notebook.",
+     "steps": [
+      {
+       "t": "Stand the bottle upright, with the cut top turned over as a funnel. Fix a ruler strip down the side, 0 at the bottom of the straight part. Place it in the open, away from roofs and trees. Test it: pour exactly 100 mL in a cup of water and see how high it reaches: mark that."
+      },
+      {
+       "t": "Make a wind sock: tie a ribbon to a stick and stand it on the balcony. Use the compass to see which way the ribbon points. The wind direction is where it comes FROM, the opposite of where the ribbon points."
+      },
+      {
+       "t": "Each day at the same time for a week, write down the water level in the gauge (in mm), empty it, and write the wind direction."
+      },
+      {
+       "t": "If it does not rain this week, you can test with a watering can for the maths later."
+      }
+     ],
+     "record": [
+      {
+       "k": "rain_mm",
+       "label": "Total rain for the week",
+       "unit": "mm"
+      },
+      {
+       "k": "rain_days",
+       "label": "Number of days with rain",
+       "unit": "days"
+      },
+      {
+       "k": "wind_dir",
+       "label": "Wind direction most days (word)",
+       "unit": "word"
+      }
+     ],
+     "safety": "A grown-up cuts the bottle. Keep the gauge away from the edge of a roof or balcony railing."
+    },
+    {
+     "type": "predict",
+     "q": "In summer the land becomes hotter than the sea. What does the air over the land do?",
+     "options": [
+      "Rises, pulling in cooler, wetter air from the sea",
+      "Sinks, pushing air out to sea",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "It rises, because hot air is lighter. As it rises, cooler air from the sea rushes in to fill the gap. That air has picked up water from the sea. This is the basic idea, and it is why the word monsoon comes from the Arabic word mausim, meaning season."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How much hotter the land is than the sea",
+      "min": 0,
+      "max": 20,
+      "start": 2,
+      "unit": "degrees C",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Land and sea about the same: the pull is weak. No monsoon."
+       },
+       {
+        "at": [
+         3,
+         10
+        ],
+        "say": "Land warmer: moist sea air flows in. Clouds and rain."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "A strong difference: a strong flow. Heavy rain, as in the peak of the monsoon."
+       }
+      ]
+     },
+     "do": "Slide the difference up and watch what the air does.",
+     "see": "This is the simplest picture. The real monsoon also depends on the rain belt moving north with the Sun, on the heated Tibetan plateau, on the ocean's heat and on winds near the equator.",
+     "wish": "An animation of India and the Indian Ocean through the year: winds blowing from the north-east in winter and from the south-west in summer, with the rain belt sweeping north from the equator and back."
+    },
+    {
+     "type": "know",
+     "title": "Two monsoons",
+     "text": "In summer (June to September), the south-west monsoon blows from the Indian Ocean. It normally reaches Kerala around the start of June, a few days either side, and moves north over the country. In winter, the winds turn round and blow from the north-east. The north-east monsoon picks up water over the Bay of Bengal and brings most of Tamil Nadu's rain, from October to December.\n\nMonsoon rains do not fall evenly. There are wet spells and breaks. Rain varies with place, as you saw with the Ghats. Edmond Halley (of the comet) wrote in 1686 an early scientific explanation of the monsoon winds as a result of the sun's heating land and sea differently.\n\nFor at least 2,000 years, sailors from Tamil country, Kerala, Gujarat, Arabia and East Africa have used these winds to cross the Indian Ocean: out with the south-west winds, home with the north-east. Ships from Muziris on the Kerala coast traded pepper to the Roman world, and about 1025 CE the Chola king Rajendra I sent a fleet across the Bay of Bengal to Srivijaya. Greek and Roman writers wrote about the winds, but Indian and Arab sailors knew them long before.",
+     "unit": "sci.weather.monsoon-and-oceans"
+    },
+    {
+     "type": "people",
+     "who": "Anna Mani",
+     "when": "1918 to 2001",
+     "where": "Peermade, Kerala, and Pune",
+     "text": "Anna Mani studied physics in Madras, did research on the sparkle of diamonds and rubies, and then, in 1948, joined the India Meteorological Department in Pune. There she helped design and make instruments to measure sunshine, solar radiation and wind, so that India could build its own and not buy them all from abroad, and she helped set up a network of stations around the country. She later became one of the department's senior leaders and wrote about measuring the sun and wind to help in energy.",
+     "credit": "Reports say the university did not award her a doctorate because she did not hold a master's degree, though she had done the research. Her work still lies behind many Indian weather and solar measurements."
+    },
+    {
+     "type": "math",
+     "title": "Rain in millimetres and litres",
+     "text": "A rainfall of 1 mm over 1 square metre is exactly 1 litre of water (a square metre with a layer 1 mm deep: 1,000 mm × 1,000 mm × 1 mm = 1,000,000 mm³ = 1 litre). So the water falling on a roof is: area in m² × rain in mm = litres.",
+     "worked": [
+      {
+       "t": "A roof of 20 m², 50 mm rain",
+       "eq": "20 × 50 = 1,000 litres"
+      },
+      {
+       "t": "A big monsoon day: 100 mm on 20 m²",
+       "eq": "20 × 100 = 2,000 litres"
+      },
+      {
+       "t": "A bucket holds 15 litres. How many buckets?",
+       "eq": "2,000 ÷ 15 = about 133"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your week's rain was {rain_mm} mm. How many litres fell on a 25 m² roof?",
+       "a": "{rain_mm} × 25",
+       "hint": "Area × mm."
+      },
+      {
+       "q": "In July 2005, Mumbai had more than 900 mm in a day, the IMD recorded. How many litres on a 10 m² yard?",
+       "a": "About 9,000 litres or more",
+       "hint": "10 × 900."
+      },
+      {
+       "q": "The average of rain in four days is 12, 0, 8 and 20 mm. Mean?",
+       "a": "10 mm",
+       "hint": "Add: 40, divide by 4."
+      }
+     ]
+    },
+    {
+     "type": "know",
+     "title": "How good are the forecasts?",
+     "text": "The India Meteorological Department was set up in 1875 and has made monsoon forecasts since the 1880s. Scientists such as Sulochana Gadgil of the Indian Institute of Science have spent their lives on why rains vary from year to year. Today, forecasters use satellites, radar, thousands of rain gauges and computer models of the air and ocean. They are good at following cyclones several days ahead, and at forecasting rain for a region in the next few days. They are less sure about the exact spot where heavy rain falls, and a forecast for the whole season can miss. A forecast gives a chance, such as 70% of rain, and weather is chaotic, so small changes grow.",
+     "unit": "sci.weather.forecasting"
+    },
+    {
+     "type": "open",
+     "q": "Is the monsoon changing?",
+     "views": [
+      {
+       "who": "Roxy Mathew Koll and colleagues",
+       "view": "Have reported that rainfall over central India has become more extreme, with more heavy bursts, and that the warming Indian Ocean has affected the monsoon."
+      },
+      {
+       "who": "The Intergovernmental Panel on Climate Change (IPCC)",
+       "view": "Concludes that, with more warming, monsoon rainfall is likely to rise over the century, with more extreme days, though over recent decades dust and aerosol particles pulled it down in some places. Confidence is lower for local changes."
+      },
+      {
+       "who": "What is not settled",
+       "view": "How the totals will change in each region, and how much the winds and ocean cycles will shift. Forecasts have error."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table for the week: day, rain (mm), wind direction. Draw a bar graph of the rain. Write one sentence: what pattern did you see?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "n": 10,
+   "title": "Climate: what is changing, what we know, and what people say",
+   "question": "Is the Earth really getting warmer, how do we know, and what should we do about it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Weather is what you wear today. Climate is what is in your wardrobe: the kinds of days a place has, over thirty years or more. A single hot day tells us little about climate. Records from thousands of places over more than a century tell us a lot.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M10 60H110"
+       ],
+       [
+        "thin",
+        "M10 10V60"
+       ],
+       [
+        "dark",
+        "M10 45L22 38L32 46L44 34L56 40L68 30L80 36L92 25L104 28"
+       ],
+       [
+        "red",
+        "M10 48L104 24"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        8,
+        "temperature"
+       ],
+       [
+        84,
+        64,
+        "years"
+       ]
+      ],
+      "caption": "A wobbly line of yearly temperatures, going up and down, with a straight line through it that slopes upward: the trend."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ice on black and on white",
+     "need": "Two ice cubes the same size, a black sheet of paper and a white sheet, two plates, a sunny window or balcony spot, a clock.",
+     "steps": [
+      {
+       "t": "Put one ice cube on the black paper and one on the white, side by side in the sun, both on plates."
+      },
+      {
+       "t": "Check every 5 minutes. Which one melts first? Record the minute each was finished."
+      },
+      {
+       "t": "Repeat in the shade. Is the difference smaller?"
+      },
+      {
+       "t": "Think of the Earth's own snow and ice: white. Think of the ocean and forest: dark. What happens when ice melts and darker water or land appears?"
+      }
+     ],
+     "record": [
+      {
+       "k": "ice_white",
+       "label": "Minutes for the ice on white paper to melt",
+       "unit": "min"
+      },
+      {
+       "k": "ice_black",
+       "label": "Minutes for the ice on black paper to melt",
+       "unit": "min"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which melts first in the sun?",
+     "options": [
+      "The ice on white paper",
+      "The ice on black paper",
+      "They melt together"
+     ],
+     "answer": 1,
+     "why": "The black. Dark surfaces take in most of the sunlight and turn it into heat, while white surfaces bounce much of it back. When ice and snow melt, the darker sea or land underneath takes in more sunlight and warms further. This is one of the loops that scientists call a feedback."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How much sunlight a surface bounces back",
+      "min": 0,
+      "max": 100,
+      "start": 10,
+      "unit": "percent",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Dark ocean: it bounces back only a few out of 100 parts of sunlight and takes in the rest."
+       },
+       {
+        "at": [
+         11,
+         40
+        ],
+        "say": "Forest, fields, soil and desert sand: they bounce back a moderate amount."
+       },
+       {
+        "at": [
+         41,
+         100
+        ],
+        "say": "Fresh snow and ice: they bounce back most of the sunlight, which is why they stay cold and why losing them speeds warming."
+       }
+      ]
+     },
+     "do": "Slide from dark to bright and see where common surfaces fall.",
+     "see": "Numbers are roughly right; real surfaces vary."
+    },
+    {
+     "type": "know",
+     "title": "The greenhouse effect, and what is added",
+     "text": "Some gases in the air, such as carbon dioxide, methane and water vapour, let sunlight in but slow the heat that escapes. This is the greenhouse effect, and without it Earth would be freezing, about minus 18 degrees on average. Life needs it. The problem is that burning coal, oil and gas, clearing forests, and farming at large scale have added more of these gases. Carbon dioxide has gone from about 280 parts per million before the factories to over 420 today. The measurements started in 1958 at Mauna Loa, Hawaii, by Charles Keeling, and the rising line is called the Keeling curve.\n\nThe average temperature of the Earth's surface has risen by about 1.1 to 1.2 degrees since the late 1800s. We know this from thermometers, ocean temperatures, shrinking glaciers, rising seas and earlier springs, from thousands of independent measurements. Scientists have worked on this for a very long time, and the evidence is of many kinds.",
+     "unit": "sci.weather.climate-science"
+    },
+    {
+     "type": "people",
+     "who": "Eunice Foote",
+     "when": "1819 to 1888",
+     "where": "New York, USA",
+     "text": "In 1856 Foote filled glass cylinders with different gases, set them in the sun, and measured how warm each became. Carbon dioxide warmed most and cooled slowest. She suggested that more of it in the air would make the Earth warmer. Her paper was read to a scientific meeting by Joseph Henry, a man, as women were not expected to present.",
+     "credit": "Three years later, John Tyndall in Britain made similar, more exact measurements, and he is more often remembered. Foote's paper was largely forgotten until recent decades."
+    },
+    {
+     "type": "know",
+     "title": "India: what is changing here",
+     "text": "Scientists in India, including the India Meteorological Department and the Ministry of Earth Sciences, report that heatwaves are getting more frequent and longer, that heavy-rain events are increasing, and that sea level is rising along the coast. In the Sundarbans, islands such as Ghoramara are losing land to the sea. Himalayan glaciers are shrinking: a 2019 report by ICIMOD said that a third of the ice in the Hindu Kush Himalaya may go by 2100 even if warming is held to 1.5 degrees, and more if not.\n\nThe body feels it. In humid heat, sweat cannot evaporate well, so the body cannot cool itself. Elders, young children and outdoor workers are most at risk. Drink water, rest in shade, and look out for dizziness, confusion or no sweating, and then get help quickly."
+    },
+    {
+     "type": "math",
+     "title": "Percent change, and the average",
+     "text": "From 280 to 420 parts per million is an increase of 140. As a share of 280: 140 ÷ 280 = 0.5, which is a 50 per cent increase. The average (mean) of a list is the sum divided by the count.",
+     "worked": [
+      {
+       "t": "Increase",
+       "eq": "420 − 280 = 140 ppm"
+      },
+      {
+       "t": "As a share of the start",
+       "eq": "140 ÷ 280 = 0.5 = 50%"
+      },
+      {
+       "t": "Mean of 33, 35, 36, 34, 35, 37, 34",
+       "eq": "244 ÷ 7 = about 34.9"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A list of daily highs is 30, 32, 31, 33. Mean?",
+       "a": "31.5",
+       "hint": "126 ÷ 4."
+      },
+      {
+       "q": "If a glacier was 12 km long and is now 9 km, what percent did it shrink?",
+       "a": "25%",
+       "hint": "3 ÷ 12."
+      },
+      {
+       "q": "In your ice test, how much longer did black take to melt than white, or less? ({ice_white} and {ice_black})",
+       "a": "The difference",
+       "hint": "Subtract."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "What should be done about climate change?",
+     "views": [
+      {
+       "who": "The IPCC and most climate scientists",
+       "view": "Say it is unequivocal that human activity has warmed the planet, and that emissions must fall sharply and fast. The real debates are about how fast, how, and who pays."
+      },
+      {
+       "who": "The government of India",
+       "view": "Has said that India's emissions per person are well below the world average, and that rich countries which emitted for longer should do more. It has announced a goal of net zero by 2070, with a big push for solar and wind."
+      },
+      {
+       "who": "Sunita Narain and the Centre for Science and Environment, and others",
+       "view": "Argue for climate justice: those who caused least harm are hurt most, and have a right to develop. Others stress adaptation first: coasts, farms and cities must be ready now."
+      },
+      {
+       "who": "Chipko, from 1973",
+       "view": "Women of Garhwal, led by Gaura Devi in 1974 in the village of Reni, hugged trees to stop loggers. They remind us that protecting forests, which store carbon and hold water, has long been people's work."
+      },
+      {
+       "who": "Different people disagree about",
+       "view": "coal, nuclear power, big dams, carbon markets, how fast to change, and whether growth can continue as it is. Whether the Earth is warming because of us is settled by the evidence; what to do about it is where the real arguments are."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your 'My climate plan': one thing my family can change, and one thing our town or school could do. Or draw a poster of your ice test.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "ocean",
+   "n": 11,
+   "title": "The ocean: salt, tides and the people of the sea",
+   "question": "Why is the sea salty, what pulls the tides, and what is the sea doing to our coasts?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "The ocean covers about 7 parts in 10 of the Earth's surface. It stores heat, makes half our rain, carries ships and feeds millions. The Indian Ocean touches Kerala, Tamil Nadu and Odisha and many more. It is salty, it rises and falls twice a day, and it moves in great rivers. Who moves it?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M5 35Q30 25 60 35T115 35V68H5Z"
+       ],
+       [
+        "red",
+        "M60 5V30"
+       ],
+       [
+        "dark",
+        "M50 12L60 5L70 12"
+       ]
+      ],
+      "text": [
+       [
+        66,
+        12,
+        "tides pulled by the Moon"
+       ]
+      ],
+      "caption": "Sea level rising and falling under the pull of the Moon."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Does an egg float? The salt test",
+     "need": "A glass or jar, an egg, a spoon, salt, water. A cup measure.",
+     "steps": [
+      {
+       "t": "Half fill a tall glass with plain tap water. Gently lower the egg. Does it sink?"
+      },
+      {
+       "t": "Take the egg out. Stir in one spoon of salt until it vanishes. Try the egg again."
+      },
+      {
+       "t": "Keep adding a spoon at a time, stirring, until the egg floats. Count the spoons."
+      },
+      {
+       "t": "Remember: never drink or taste the salty water. The sea is about 3.5 per cent salt, which is 35 grams in each litre."
+      }
+     ],
+     "record": [
+      {
+       "k": "salt_spoons",
+       "label": "Spoons of salt before the egg floated",
+       "unit": "spoons"
+      }
+     ],
+     "safety": "Do not taste or drink the salty water."
+    },
+    {
+     "type": "predict",
+     "q": "High tides happen about...",
+     "options": [
+      "once a day",
+      "twice a day, about 12 hours apart",
+      "once a month"
+     ],
+     "answer": 1,
+     "why": "Twice a day, about 12 and a half hours apart. The Moon pulls the water on the side of Earth near it, and the Earth also swings round, so there is a bulge on both sides."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "float",
+      "dens": [
+       0.9,
+       1.2,
+       1.03
+      ],
+      "salt": [
+       0,
+       250,
+       0
+      ],
+      "what": "The egg: heavy for its size"
+     },
+     "do": "Slide the salt up from 0 and watch the egg.",
+     "see": "Salt makes the water heavier for its size, until the egg is lighter and floats. The Dead Sea, which is very salty, floats people."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Day of the Moon's cycle (0 is new moon)",
+      "min": 0,
+      "max": 29,
+      "start": 0,
+      "unit": "days",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "New Moon: Sun and Moon pull together. Spring tides, the biggest highs and lows."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "The tides begin to get smaller."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "First quarter Moon: neap tides, the smallest range."
+       },
+       {
+        "at": [
+         10,
+         12
+        ],
+        "say": "Tides grow again."
+       },
+       {
+        "at": [
+         13,
+         17
+        ],
+        "say": "Full Moon: Sun, Earth and Moon in a line again, spring tides."
+       },
+       {
+        "at": [
+         18,
+         24
+        ],
+        "say": "Last quarter: neap tides."
+       },
+       {
+        "at": [
+         25,
+         29
+        ],
+        "say": "Close to the new Moon: spring tides again."
+       }
+      ]
+     },
+     "do": "Slide through the month and notice the pattern.",
+     "see": "Big tides at new and full Moon; small tides in between."
+    },
+    {
+     "type": "know",
+     "title": "Salt, tides and currents",
+     "text": "The sea is salty because rain and rivers wash tiny amounts of salt out of rocks and carry it to the sea over millions of years, and because the sea's water evaporates but the salt stays. Tides are caused mostly by the Moon's pull, with the Sun's help; the Gulf of Khambhat in Gujarat has one of the biggest tidal ranges in India, several metres. A day for the Moon is 24 hours 50 minutes, so each tide comes about 50 minutes later each day.\n\nThe Indian Ocean has an unusual feature. Because of the monsoon, its surface currents change direction with the season, something the large oceans such as the Atlantic and Pacific do not do so strongly. Sailors have used that for centuries. Sea level is also rising: water expands as it warms, and melting land ice runs into the sea. The global average has risen by about 20 cm since 1900 and the rate is increasing. Locally it depends on the land rising or sinking, and on storms. For Mumbai, Chennai, Kolkata and the Sundarbans, this raises the risk from surges and floods.",
+     "unit": "sci.weather.monsoon-and-oceans"
+    },
+    {
+     "type": "people",
+     "who": "The fisher peoples of India, and Aditi Pant",
+     "when": "fishers: for centuries; Pant: 1983",
+     "where": "Coasts of Kerala, Tamil Nadu, Maharashtra, Odisha; Antarctica",
+     "text": "Fishing communities such as the Mukkuvar and Paravar of the south, and the Koli of Mumbai, know the winds, waves, birds and stars of their coast better than most scientists. Women of these communities often sell, dry and mend. The word catamaran comes from the Tamil kattumaram, 'tied logs'. Aditi Pant, an oceanographer at the National Institute of Oceanography in Goa, was the first Indian woman to go to Antarctica, in 1983.",
+     "credit": "Fishers' knowledge is rarely written in textbooks, but it has been used by scientists measuring fish and currents."
+    },
+    {
+     "type": "math",
+     "title": "Tides and clocks",
+     "text": "A tide comes about every 12 hours 25 minutes. Two tides make 24 hours 50 minutes. So if high tide is at 6:00 a.m. today, the next is at about 6:25 p.m., and tomorrow's morning high is about 6:50 a.m.",
+     "worked": [
+      {
+       "t": "12 h 25 min + 12 h 25 min",
+       "eq": "24 h 50 min"
+      },
+      {
+       "t": "High at 2:10 p.m. means the next high is",
+       "eq": "2:10 p.m. + 12 h 25 min = 2:35 a.m."
+      }
+     ],
+     "ask": [
+      {
+       "q": "High tide is at 7:00 a.m. When is the next one (about)?",
+       "a": "7:25 p.m.",
+       "hint": "Add 12 hours 25 minutes."
+      },
+      {
+       "q": "How many minutes later is each day's high tide?",
+       "a": "About 50",
+       "hint": "24 h 50 min is 50 minutes more than 24 hours."
+      },
+      {
+       "q": "You used {salt_spoons} spoons of salt. A litre of sea water has about 35 g of salt. A level spoon is about 6 g. How many spoons per litre?",
+       "a": "About 6",
+       "hint": "35 ÷ 6."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "How should coasts be protected?",
+     "views": [
+      {
+       "who": "Engineers and many governments",
+       "view": "Build sea walls and groynes to hold back waves and erosion, as along parts of Kerala and Tamil Nadu."
+      },
+      {
+       "who": "Many fishing communities, such as those at Chellanam in Kerala",
+       "view": "Say walls built in one place send the waves to the next village, and that their beaches are lost."
+      },
+      {
+       "who": "Scientists such as Finn Danielsen and colleagues, and others",
+       "view": "In 2005 reported that coastal trees and mangroves seemed to reduce tsunami damage in some places. Other scientists argued the evidence was weak, and that they do not stop a big tsunami. Mangroves still protect coasts from smaller waves and feed fish."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a tide chart: for one day, mark the high and low tides. If you live inland, imagine you live in a fishing village and write your day.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "n": 12,
+   "title": "Your place on Earth: a map and a model",
+   "question": "How do land, water, weather and people fit together where I live?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look out of a window. Where is the high ground? Where would water go in a heavy rain? What is the soil like, and what is the wind doing? Who lives here, and why here? Every place is where it is for a reason: the rock, the river, the sea and the rain made it, and people then chose it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M10 60Q40 50 60 55T110 50"
+       ],
+       [
+        "fill",
+        "M20 20L35 5L50 20Z"
+       ],
+       [
+        "dark",
+        "M70 25H100V45H70Z"
+       ],
+       [
+        "red",
+        "M5 66H115"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        22,
+        "hill"
+       ],
+       [
+        72,
+        23,
+        "town"
+       ],
+       [
+        30,
+        48,
+        "river"
+       ]
+      ],
+      "caption": "A little map: a hill, a river and a town beside it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Walk and map your place",
+     "need": "Paper, pencil, a compass (a phone will do), a ruler, coloured pencils, a measuring tape. A grown-up goes with you.",
+     "steps": [
+      {
+       "t": "Measure your pace: walk 10 normal steps and measure the distance, then divide by 10. This is the length of one pace."
+      },
+      {
+       "t": "Walk around your lane or village or a park. Count paces. Draw a simple map, with north marked."
+      },
+      {
+       "t": "On it mark: high and low ground (where do puddles and drains collect?), the soil colour, the biggest trees, the direction the wind comes from, any water: tank, pond, drain, river. Mark where people gather."
+      },
+      {
+       "t": "Choose a scale, such as 1 cm = 10 m. Check your map: is the distance from home to the nearest water about right?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pace_cm",
+       "label": "Length of one pace",
+       "unit": "cm"
+      },
+      {
+       "k": "scale_m",
+       "label": "Metres on the ground for 1 cm on your map",
+       "unit": "m"
+      }
+     ],
+     "safety": "Go with a grown-up, keep away from roads and open water, and do not enter anyone's land without asking."
+    },
+    {
+     "type": "predict",
+     "q": "Most big Indian cities grew up...",
+     "options": [
+      "by rivers, coasts and fertile land",
+      "only on high mountains",
+      "in random places"
+     ],
+     "answer": 0,
+     "why": "By rivers, coasts and fertile land. Delhi on the Yamuna, Varanasi on the Ganga, Madurai on the Vaigai, Kolkata and Chennai on the coast. Water, soil and trade routes drew people. Cities also grew near mountain passes and on routes where goods were exchanged."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Metres on the ground for 1 cm on the map",
+      "min": 1,
+      "max": 10000,
+      "start": 10,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         1,
+         50
+        ],
+        "say": "Very large scale: a room or a courtyard."
+       },
+       {
+        "at": [
+         51,
+         500
+        ],
+        "say": "A street or village."
+       },
+       {
+        "at": [
+         501,
+         5000
+        ],
+        "say": "A town."
+       },
+       {
+        "at": [
+         5001,
+         10000
+        ],
+        "say": "A district: a huge area is on one page, with few details."
+       }
+      ]
+     },
+     "do": "Slide the scale and imagine what you could draw.",
+     "see": "A map is a choice about what to show. A small scale shows more land with less detail."
+    },
+    {
+     "type": "know",
+     "title": "How land shapes lives",
+     "text": "The South has many kinds of land close together: the Kaveri delta, 'the rice bowl of Tamil Nadu', made by silt and the Kallanai; the black soils of the Deccan for cotton; the hills of the Western Ghats where cardamom, pepper, tea and coffee are grown (Kodagu for coffee); and a long coast of fishing communities and ports. The Northeast has heavy rain, hills and bamboo; people such as the Khasi and Garo are matrilineal, which means property and family names pass from mother to daughter. The Himalaya have terraced fields, apple orchards, and sheep and goat wool, and old houses of stone and wood. People in Kashmir and Himachal built with timber layers in the walls, a style reported to stand earthquakes well. The Thar has stone houses and water tanks. The great plains, with alluvial soil and water, have the most people.\n\nNone of these is fixed. People change the land, and the land changes people.",
+     "unit": "sci.habitats.lands-and-lives"
+    },
+    {
+     "type": "know",
+     "title": "People and numbers",
+     "text": "India has about 1.4 billion people living on about 3.3 million square kilometres. That is roughly 400 people for every square kilometre on average, but the numbers are very different: the Ganga plains have far more than the deserts and mountains. Cities grow as people move for work. A map with people on it also shows a map of land: the places with water and fertile soil. To practise drawing and reading maps, try the Maps stream in the app.",
+     "unit": "sci.planet-earth.maps-and-directions"
+    },
+    {
+     "type": "math",
+     "title": "Scale, pace and density",
+     "text": "If 1 cm on your map stands for 10 m, then a 100 m walk is 10 cm on paper. To turn paces into metres, multiply by the length of a pace. If a pace is 70 cm, 100 m is 100 ÷ 0.7 = about 143 paces. Density is people ÷ area.",
+     "worked": [
+      {
+       "t": "Pace = 70 cm = 0.7 m. How many paces for 100 m?",
+       "eq": "100 ÷ 0.7 = about 143"
+      },
+      {
+       "t": "A lane 60 paces long",
+       "eq": "60 × 0.7 = 42 m"
+      },
+      {
+       "t": "On a 1 cm = 10 m map",
+       "eq": "42 ÷ 10 = 4.2 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pace is {pace_cm} cm. About how many paces in 100 m?",
+       "a": "10,000 ÷ {pace_cm}",
+       "hint": "Change 100 m to cm."
+      },
+      {
+       "q": "On a map where 1 cm is {scale_m} m, how long on paper is 200 m?",
+       "a": "200 ÷ {scale_m} cm",
+       "hint": "Divide."
+      },
+      {
+       "q": "About 1,400,000,000 people live in about 3,300,000 km². Roughly how many per km²?",
+       "a": "About 420",
+       "hint": "Divide, round."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Nain Singh Rawat and the pundits",
+     "when": "1830 to 1895",
+     "where": "Kumaon, Uttarakhand, and Tibet",
+     "text": "In the 1800s, the British survey of India could not enter Tibet. Nain Singh Rawat, a teacher from Kumaon, trained by the Survey, walked into Tibet in disguise as a trader and a pilgrim. To count his steps he used a string of beads, like a rosary, but with 100 beads instead of 108, and he hid his notes in prayer wheels. He mapped Lhasa's position and the course of the Yarlung Tsangpo (the Brahmaputra's upper river) over years of walking.",
+     "credit": "The British gave the credit to the Survey. Several 'pundit' explorers from Kumaon, Ladakh and Sikkim, who took the risk, are only now being remembered in full. The Great Trigonometrical Survey, begun in 1802 near Chennai by William Lambton, also depended on many unnamed Indian surveyors."
+    },
+    {
+     "type": "open",
+     "q": "Should cities keep growing on floodplains and hills?",
+     "views": [
+      {
+       "who": "Madhav Gadgil and the Western Ghats Ecology Expert Panel (2011)",
+       "view": "Argued that most of the Western Ghats should be treated as ecologically sensitive, with limits on mining, quarrying and big projects, led by local village councils."
+      },
+      {
+       "who": "The Kasturirangan committee (2013)",
+       "view": "Proposed a smaller area of protection, balancing it with development. Many states and farmers were worried about restrictions. After the 2018 Kerala floods and landslides the debate came back."
+      },
+      {
+       "who": "Residents and planners in cities like Chennai",
+       "view": "After the floods of December 2015, many pointed to building on wetlands such as the Pallikaranai marsh as a reason the water had nowhere to go. Others point out that people need homes and work, and ask where they can live."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Build your place: in a tray, shape clay, sand and soil into your lane or village, with a hill, the water, the soil colours and a few small houses. Pour a little water on your model and see where it goes. Draw it or take a photo, then write: three things that make my place the way it is.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Earth Book",
+  "closing": "By the end the child has a book with a scale drawing of the Earth, a jigsaw of the continents, a home earthquake plan, a rock collection with labels, a soil jar, a river drawing, a rain gauge record, a climate plan, a tide chart, and a map and clay model of their own place, all made by their own hands."
+ }
+}

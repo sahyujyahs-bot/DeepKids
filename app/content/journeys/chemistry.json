@@ -1,0 +1,3770 @@
+{
+ "id": "chemistry",
+ "name": "Chemistry",
+ "for": [
+  "Chemistry"
+ ],
+ "match": [
+  "chemistry",
+  "chemical",
+  "chemicals",
+  "reaction",
+  "acid",
+  "base",
+  "element",
+  "elements",
+  "periodic table",
+  "molecule",
+  "experiment",
+  "mixture"
+ ],
+ "about": "A child who loves chemistry learns what everything is made of and how it changes: mixtures, solutions, elements, molecules, acids, reactions, rust, plastics, energy, enzymes and clean water. Every session has a safe kitchen experiment, with a grown-up doing any hot or fizzing step, and a story of the Indian and world chemists behind the idea.",
+ "sessions": [
+  {
+   "id": "mix",
+   "n": 1,
+   "title": "Is it one thing, or many things mixed?",
+   "question": "How can I tell if something is one pure stuff or a mix, and how do I pull a mix apart?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A glass of muddy rain water. A spoon of sugar stirred into tea. A handful of dal and rice tipped together. Some mixes you can see apart, and some look like one thing. A chemist's very first question about anything is: is this one stuff, or several stuffs mixed together? Today you make a mix and take it apart again, using only your kitchen.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 12H54V52H6Z"
+       ],
+       [
+        "thin",
+        "M66 12H114V52H66Z"
+       ],
+       [
+        "fill",
+        "M12 20A2 2 0 1 0 16 20A2 2 0 1 0 12 20Z"
+       ],
+       [
+        "soft",
+        "M28 22A2 2 0 1 0 32 22A2 2 0 1 0 28 22Z"
+       ],
+       [
+        "fill",
+        "M42 18A2 2 0 1 0 46 18A2 2 0 1 0 42 18Z"
+       ],
+       [
+        "soft",
+        "M18 34A2 2 0 1 0 22 34A2 2 0 1 0 18 34Z"
+       ],
+       [
+        "fill",
+        "M36 36A2 2 0 1 0 40 36A2 2 0 1 0 36 36Z"
+       ],
+       [
+        "soft",
+        "M46 44A2 2 0 1 0 50 44A2 2 0 1 0 46 44Z"
+       ],
+       [
+        "fill",
+        "M10 46A2 2 0 1 0 14 46A2 2 0 1 0 10 46Z"
+       ],
+       [
+        "soft",
+        "M26 46A2 2 0 1 0 30 46A2 2 0 1 0 26 46Z"
+       ],
+       [
+        "soft",
+        "M74 22A2 2 0 1 0 78 22A2 2 0 1 0 74 22Z"
+       ],
+       [
+        "soft",
+        "M88 22A2 2 0 1 0 92 22A2 2 0 1 0 88 22Z"
+       ],
+       [
+        "soft",
+        "M102 22A2 2 0 1 0 106 22A2 2 0 1 0 102 22Z"
+       ],
+       [
+        "soft",
+        "M74 34A2 2 0 1 0 78 34A2 2 0 1 0 74 34Z"
+       ],
+       [
+        "soft",
+        "M88 34A2 2 0 1 0 92 34A2 2 0 1 0 88 34Z"
+       ],
+       [
+        "soft",
+        "M102 34A2 2 0 1 0 106 34A2 2 0 1 0 102 34Z"
+       ],
+       [
+        "soft",
+        "M74 46A2 2 0 1 0 78 46A2 2 0 1 0 74 46Z"
+       ],
+       [
+        "soft",
+        "M88 46A2 2 0 1 0 92 46A2 2 0 1 0 88 46Z"
+       ],
+       [
+        "soft",
+        "M102 46A2 2 0 1 0 106 46A2 2 0 1 0 102 46Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        62,
+        "a mixture"
+       ],
+       [
+        68,
+        62,
+        "one substance"
+       ]
+      ],
+      "caption": "Two boxes. The left box holds two kinds of dots scattered at random: a mixture. The right box holds only one kind of dot: one pure substance."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Mix it, then pull it apart",
+     "need": "A teaspoon, a cup, a second cup, half a cup of water, one level teaspoon of table salt, one level teaspoon of fine dry soil or sand, a clean thin cotton cloth (or a paper coffee filter), a saucer, a torch if you have one. For the optional last step: a water-based black felt pen and a strip of coffee filter paper.",
+     "steps": [
+      {
+       "t": "Put the salt and the soil together in the first cup. Look closely, with the torch if you have one. Can you tell the two kinds of grain apart?"
+      },
+      {
+       "t": "Add the water and stir for one minute. Look again. Which stuff seems to have vanished, and which is still there?"
+      },
+      {
+       "t": "Hold the cloth over the second cup and pour the mix through it, slowly. What stays on the cloth is the residue. What goes through is the filtrate. A grown-up can hold the cloth steady."
+      },
+      {
+       "t": "Look at the filtrate. Is it clear? Pour it into the saucer and leave the saucer in a sunny window. Do not taste any of it."
+      },
+      {
+       "t": "Come back when the saucer is dry (a few hours, or the next day). Look closely at what is left. Is it the same as the white stuff you started with?"
+      },
+      {
+       "t": "Optional: make a dot of black water-based felt pen near the end of a strip of filter paper. Stand the end in a little water so the dot sits just above the water. Watch the colours climb. This is the same trick as the Split black ink into colours project."
+      }
+     ],
+     "record": [
+      {
+       "k": "clearWater",
+       "label": "Was the water that went through the cloth clear? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "saucerLeft",
+       "label": "What did you find in the saucer when it was dry? (a word or two)",
+       "unit": ""
+      },
+      {
+       "k": "inkColours",
+       "label": "Colours the black pen split into (if you tried)",
+       "unit": "colours"
+      }
+     ],
+     "safety": "Do not taste anything in this session. The muddy water is not for drinking, even after it looks clear."
+    },
+    {
+     "type": "predict",
+     "q": "You pour salty, muddy water through a cloth. Where does the salt go?",
+     "options": [
+      "It stays on the cloth with the mud",
+      "It goes through with the water, too small to see",
+      "It is destroyed when it meets the water"
+     ],
+     "answer": 1,
+     "why": "The salt dissolved: it broke up into pieces far too small for the gaps in the cloth, so it travelled through with the water. That is why the water looked clear and still tasted salty. You proved it was not destroyed when it came back in the saucer. Many people guess the cloth keeps it, because the mud stayed behind; that is a sensible guess about the mud, only not about the salt."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "float",
+      "dens": [
+       0.2,
+       2,
+       0.9
+      ],
+      "salt": [
+       0,
+       250,
+       0
+      ],
+      "what": "How heavy it is for its size"
+     },
+     "do": "Slide the heaviness up and down, and then add salt to the water. Find the point where the block just floats.",
+     "see": "Stuff that is lighter than the water around it floats, and heavier stuff sinks. This is one more difference we can use to pull a mix apart: poured into water, a mixture of sawdust and sand separates by itself, because the sawdust floats and the sand sinks. Salty water holds things up better, which is why swimming in the sea feels easier."
+    },
+    {
+     "type": "know",
+     "title": "One stuff or many, and how to tell them apart",
+     "text": "A pure substance is the same all the way through and has one set of properties, such as pure water or the iron of a nail. A mixture is two or more stuffs side by side, in any amounts you like: sea water, air, milk, brass (copper and zinc melted together), a bowl of dal and rice. You can make a mix with a little of this or a lot of that, which is how you know it is a mix. A substance has fixed makeup.\n\nTo pull a mixture apart you need a difference between its parts, and chemists have found many. Size: a sieve, a cloth or a filter holds back big bits and lets small bits through. Weight: farmers in India toss grain in a flat soop (winnowing tray) in the wind, and the light husk blows away while the heavy grain falls back. Dissolving: salt dissolves and sand does not, so water separates them, and evaporating the water takes the salt back. Magnets: iron filings leap out of a pile of sand. Climbing speed: in chromatography, a liquid creeps up paper and carries the different colours along at different speeds, so one black ink splits into its colours.\n\nTwo cautions. A clear liquid is not necessarily pure: your salty water was clear and still a mixture. And the sort of separating that works depends on what is in the mix, so choosing the method is the chemist's real skill. In the Cooking journey you have already used this idea whenever you strained tea or drained rice.",
+     "unit": "sci.materials.separating-mixtures"
+    },
+    {
+     "type": "math",
+     "title": "How much salt is in the sea?",
+     "text": "Sea water is a mixture, and a chemist wants to say how much of each part. The usual way is a share: grams of salt in each kilogram of sea water. In the open sea it is about 35 grams in every 1,000 grams. That is the same as 35 out of 1,000, or 3.5 out of 100, or 3.5 per cent. The number is about the same wherever you stand in the open ocean, though it is lower where big rivers pour in, and higher in very hot seas.",
+     "worked": [
+      {
+       "t": "1 kg of sea water has about this much salt:",
+       "eq": "35 g"
+      },
+      {
+       "t": "A salt pan holds 1,000 kg of sea water. The salt in it, when all the water has dried away, is about",
+       "eq": "1,000 × 35 ÷ 1,000 = 35 kg"
+      },
+      {
+       "t": "Your own mix: 1 level teaspoon of salt weighs about 6 g, and half a cup of water weighs about 120 g. The salt's share of the whole is about",
+       "eq": "6 ÷ (120 + 6) ≈ 0.05, or about 5 per cent"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A pan is filled with 4,000 kg of sea water. About how much salt can it give?",
+       "a": "About 140 kg (4 × 35 kg).",
+       "hint": "Work out one thousand first, then multiply."
+      },
+      {
+       "q": "Is your salty water saltier or less salty than the sea? Use 5 per cent for yours.",
+       "a": "Saltier. Yours is about 5 per cent and the sea is 3.5 per cent.",
+       "hint": "Compare the two per cents."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "The agariya salt-farming families of the Little Rann of Kutch, Gujarat, and the salt-pan workers of Thoothukudi, Tamil Nadu",
+     "when": "Today and for many centuries",
+     "where": "Gujarat and the Tamil coast",
+     "text": "In the Little Rann of Kutch, families called agariyas pump salty water from under the dry land into shallow pans and rake the salt as it dries in the sun, living in the desert for much of the year. On the coast at Thoothukudi, workers let sea water flow from pan to pan, until it is so salty that crystals form. Both are doing the chemistry of this session: evaporating a solution until the solid comes out. The salt on the family table came through their hands.",
+     "credit": "These workers are almost never named in the story of science. The way they judge when the water is ready, by eye and feel, is knowledge that took generations to build and is rarely written down."
+    },
+    {
+     "type": "history",
+     "title": "Salt, a law and a march",
+     "text": "In 1930 the British rulers of India taxed salt and made it a crime for Indians to make their own, even from sea water, in a country with a long coast. On 12 March 1930 Mohandas Gandhi began walking from Sabarmati towards the sea at Dandi in Gujarat, with a small band of followers, and on 6 April he picked up a lump of natural salt. At the same time, in the south, C. Rajagopalachari led a march from Tiruchirappalli to Vedaranyam on the Tamil coast to make salt there. In May, when Gandhi had been arrested, the poet and leader Sarojini Naidu led the raid on the Dharasana salt works. Many thousands of Indians, women and men, were arrested for making salt: a very ordinary chemical act became a very large protest.",
+     "when": "1930"
+    },
+    {
+     "type": "open",
+     "q": "Is anything ever perfectly pure?",
+     "views": [
+      {
+       "who": "Analytical chemists",
+       "view": "Chemists who make materials for medicines and tests write purity as a percentage, such as 99.9, and say that no real sample is 100. There is always a trace of something."
+      },
+      {
+       "who": "Materials scientists who make silicon for computer chips",
+       "view": "They purify silicon to be extremely close to one kind of atom, with only a few strangers in a billion. Even then they say 'purer', never 'perfect', and the few strangers matter a great deal."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your cloth experiment from start to finish: the mix, the cloth with the residue, the filtrate, and the saucer. Label each part and say which difference made it work (size, dissolving or something else).",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "dissolve",
+   "n": 2,
+   "title": "Where does the sugar go?",
+   "question": "When sugar vanishes in water, where does it go, and why does it stop dissolving?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stir a spoon of sugar into tea and it disappears. Every sip is sweet, so it has not gone anywhere. You cannot see it, yet you can taste it in every drop. Then keep adding sugar and a time comes when it just sits at the bottom. Yesterday you took a mix apart. Today you look at the most mixed-up mix there is: a solution, in which one stuff is spread through another so finely that it looks like one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 14L13 54H37L40 14"
+       ],
+       [
+        "fill",
+        "M18.5 50A1.5 1.5 0 1 0 21.5 50A1.5 1.5 0 1 0 18.5 50Z"
+       ],
+       [
+        "fill",
+        "M24.5 50A1.5 1.5 0 1 0 27.5 50A1.5 1.5 0 1 0 24.5 50Z"
+       ],
+       [
+        "fill",
+        "M30.5 50A1.5 1.5 0 1 0 33.5 50A1.5 1.5 0 1 0 30.5 50Z"
+       ],
+       [
+        "thin",
+        "M70 14L73 54H97L100 14"
+       ],
+       [
+        "soft",
+        "M74.5 22A1.5 1.5 0 1 0 77.5 22A1.5 1.5 0 1 0 74.5 22Z"
+       ],
+       [
+        "soft",
+        "M86.5 26A1.5 1.5 0 1 0 89.5 26A1.5 1.5 0 1 0 86.5 26Z"
+       ],
+       [
+        "soft",
+        "M78.5 34A1.5 1.5 0 1 0 81.5 34A1.5 1.5 0 1 0 78.5 34Z"
+       ],
+       [
+        "soft",
+        "M90.5 40A1.5 1.5 0 1 0 93.5 40A1.5 1.5 0 1 0 90.5 40Z"
+       ],
+       [
+        "soft",
+        "M76.5 46A1.5 1.5 0 1 0 79.5 46A1.5 1.5 0 1 0 76.5 46Z"
+       ],
+       [
+        "soft",
+        "M88.5 50A1.5 1.5 0 1 0 91.5 50A1.5 1.5 0 1 0 88.5 50Z"
+       ],
+       [
+        "thin",
+        "M46 34H64"
+       ],
+       [
+        "thin",
+        "M60 30L64 34L60 38"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        68,
+        "sugar at the bottom"
+       ],
+       [
+        66,
+        68,
+        "sugar spread out"
+       ]
+      ],
+      "caption": "Two glasses. On the left, sugar grains lie in a heap at the bottom. An arrow points to the right glass, where tiny dots of sugar are spread through all the water."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Race the salt and the sugar",
+     "need": "Two small glasses or katoris, 2 tablespoons of water for each (use a tablespoon, level), a teaspoon, salt, sugar, a clock. Ask a grown-up for some warm tap water (hand-warm, never hot) for the second round.",
+     "steps": [
+      {
+       "t": "Pour 2 level tablespoons of cool tap water into each glass. Label one salt and one sugar."
+      },
+      {
+       "t": "Add one level teaspoon of salt to the salt glass. Stir for 30 seconds. Look: do you still see grains? Keep adding level teaspoons, stirring for 30 seconds each time, until some grains stay at the bottom after stirring. Count the spoons that fully vanished."
+      },
+      {
+       "t": "Do the same in the sugar glass. This takes more spoons and more patience. Count the spoons that fully vanished."
+      },
+      {
+       "t": "Now repeat both with hand-warm water, again 2 tablespoons each. Does warm water take more salt? More sugar?"
+      },
+      {
+       "t": "Look at the bottom of each glass at the end. The grains that will not dissolve are the sign the solution is full."
+      }
+     ],
+     "record": [
+      {
+       "k": "saltCold",
+       "label": "Teaspoons of salt that vanished in cool water",
+       "unit": "spoons"
+      },
+      {
+       "k": "sugarCold",
+       "label": "Teaspoons of sugar that vanished in cool water",
+       "unit": "spoons"
+      },
+      {
+       "k": "saltWarm",
+       "label": "Teaspoons of salt that vanished in warm water",
+       "unit": "spoons"
+      },
+      {
+       "k": "sugarWarm",
+       "label": "Teaspoons of sugar that vanished in warm water",
+       "unit": "spoons"
+      }
+     ],
+     "safety": "Do not use hot water from a kettle yourself; only hand-warm tap water. Do not drink the solutions you make today."
+    },
+    {
+     "type": "predict",
+     "q": "Which one will fully dissolve in more teaspoons, in the same cool water: salt or sugar?",
+     "options": [
+      "Salt, because it is the saltiest-looking",
+      "Both about the same",
+      "Sugar, by a very big margin"
+     ],
+     "answer": 2,
+     "why": "Sugar wins by a long way. In 100 g of cool water, a little under 40 g of salt can dissolve, but more than 200 g of sugar. For your two tablespoons that works out to about 2 spoons of salt and about 15 of sugar. If you guessed about the same, you are in good company, because both are white grains that vanish. The surprise is that each stuff has its own limit."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Water temperature",
+      "min": 0,
+      "max": 100,
+      "start": 20,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Around 0 °C: sugar about 180 g in 100 g of water. Salt: about 36 g."
+       },
+       {
+        "at": [
+         11,
+         30
+        ],
+        "say": "Around 20 °C: sugar about 204 g in 100 g of water. Salt: about 36 g. Nearly six times as much sugar as salt."
+       },
+       {
+        "at": [
+         31,
+         50
+        ],
+        "say": "Around 40 °C: sugar about 238 g. Salt: about 36 to 37 g. The sugar number has grown by a sixth since 20 °C, the salt number has hardly moved."
+       },
+       {
+        "at": [
+         51,
+         70
+        ],
+        "say": "Around 60 °C: sugar about 287 g. Salt: about 37 to 38 g."
+       },
+       {
+        "at": [
+         71,
+         90
+        ],
+        "say": "Around 80 °C: sugar about 362 g. Salt: about 38 to 39 g."
+       },
+       {
+        "at": [
+         91,
+         100
+        ],
+        "say": "Around 100 °C (boiling): sugar about 487 g. Salt: about 39 g. Hot water can hold vastly more sugar, which is how syrup for sweets is made."
+       }
+      ]
+     },
+     "do": "Slide the temperature up from 0 to 100. Read the sugar and the salt numbers in each band.",
+     "see": "Warming the water makes a huge difference to how much sugar it can hold, and almost none to salt. There is no rule that hot always holds more of everything: for salt it barely helps, and for gases such as the fizz in a cold drink it goes the other way. A solution that cannot take more is called saturated. These numbers are standard tables rounded to whole grams.",
+     "wish": "A picture of the water and the sugar as moving dots: as the temperature slider goes up the dots move faster, and the dots of sugar leave a heap at the bottom, until none are left or the glass is full."
+    },
+    {
+     "type": "know",
+     "title": "What dissolving really is",
+     "text": "When sugar dissolves, the sugar does not melt and does not vanish. The sugar is made of molecules, each one a small group of atoms, which sit packed in a crystal. Water molecules crowd around the ones at the surface, pull them off one by one, and carry them away into the water. In the end the sugar molecules are spread evenly among the water molecules, each so tiny you cannot see it, even with a very good lens. That is why the water stays clear. Everything the sugar was is still there, so a glass of sugar water weighs exactly what the glass, the water and the sugar weighed apart. You can check that with a kitchen scale.\n\nIn a solution the stuff that dissolves is called the solute and the stuff doing the dissolving is the solvent. Water is a very good solvent for many things, which is why it carries food in your blood and nutrients up a plant. When the solvent is full of solute, we say the solution is saturated, and any extra settles out. Warm water usually makes a solid dissolve more, because the water molecules are moving faster, but, as the salt showed you, not always much.\n\nIf you let a hot, very sugary syrup cool slowly it can hold more sugar than it normally would, and crystals then grow on a thread: this is how mishri (rock sugar) is made, and it is also how many minerals form in the ground.",
+     "unit": "sci.states.properties-of-water"
+    },
+    {
+     "type": "math",
+     "title": "Grams per 100 grams, and what your spoons mean",
+     "text": "Chemists give how much dissolves as grams in 100 g of water. Then they can scale it up or down, which is just multiplying or dividing. Your 2 tablespoons of water weigh about 30 g, so you can turn your spoon count into a number to compare with the table. Level teaspoons: about 6 g of salt and about 4 g of sugar. These are good guesses, not exact, because spoons and grains differ.",
+     "worked": [
+      {
+       "t": "At 20 °C, sugar dissolves up to about 204 g in 100 g of water. For 30 g of water, divide 100 by 30 and the answer by that:",
+       "eq": "204 × 30 ÷ 100 = 61 g"
+      },
+      {
+       "t": "About how many teaspoons is that, at 4 g a teaspoon?",
+       "eq": "61 ÷ 4 ≈ 15 teaspoons"
+      },
+      {
+       "t": "Salt dissolves up to about 36 g in 100 g. For 30 g of water:",
+       "eq": "36 × 30 ÷ 100 ≈ 11 g, which is about 2 teaspoons of 6 g"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In your cool test, {sugarCold} teaspoons of sugar vanished. About how many grams is that, and is it more or less than the 61 g the table suggests?",
+       "a": "Multiply {sugarCold} by 4 g to get the grams, then compare with 61 g. If you are lower, it may be because the sugar kept dissolving more slowly and you stopped, or your spoons were not level.",
+       "hint": "Grams = spoons × 4."
+      },
+      {
+       "q": "A glass has 200 g of water at 20 °C. How much salt can it hold at most?",
+       "a": "About 72 g (36 × 2).",
+       "hint": "200 g is twice 100 g."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Janaki Ammal",
+     "when": "1897 to 1984",
+     "where": "Tellicherry (Thalassery), Kerala; Coimbatore; the UK and USA",
+     "text": "Janaki Ammal, born in Thalassery in Kerala, studied botany in Madras and in the USA, and in the 1930s worked at the Sugarcane Breeding Institute at Coimbatore, where she studied the cells of sugarcane and of the wild grasses related to sugarcane and helped breed canes that make sweeter juice and grow better in India. Today every sugar crystal and every piece of jaggery grown in India owes something to that careful work on how cane's cells are arranged. She later studied plants in Britain, and also returned to India to help survey its plant wealth. A magnolia has been named for her.",
+     "credit": "As a woman of the Thiyya community, from a country under foreign rule, she met barriers in both India and Britain, and her work on cane is much less told than the story of the sugar itself."
+    },
+    {
+     "type": "history",
+     "title": "Sugar began as an Indian craft",
+     "text": "The word 'sugar' comes through Arabic and Persian from the Sanskrit sharkara, and the word 'candy' from khanda, a lump of crystallised cane sugar. People in India learnt to boil cane juice down into jaggery (gur) and then to purify it into crystals, probably in the first centuries of the common era, and this craft travelled west by trade. Dissolving, heating, saturating and crystallising are exactly your sugar-glass lessons, used at the scale of a kingdom.",
+     "when": "about 2,000 years ago, in outline; dates debated"
+    },
+    {
+     "type": "open",
+     "q": "Can we predict how much of anything will dissolve in water, using only the shape of its molecules?",
+     "views": [
+      {
+       "who": "Researchers who run 'solubility challenges' (organised in 2008, and again in the 2010s)",
+       "view": "They gave computer-modelling teams a list of medicines and asked them to predict, before the answers were measured, how much would dissolve. The best methods did fairly well, but most still missed by a noticeable amount, and the exact reasons are not all understood."
+      },
+      {
+       "who": "Chemists who measure it in the lab",
+       "view": "For a new stuff the quickest way to know is still to measure, since water's pulling and pushing on a molecule is hard to work out in advance."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a graph or a table of your four results (salt and sugar, cool and warm). Underline the one that surprised you, and write why.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "elements",
+   "n": 3,
+   "title": "One hundred and eighteen kinds of stuff",
+   "question": "What is an element, and why is the periodic table shaped like that?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In this session you meet the building blocks of everything you have ever touched. Look at an aluminium foil, an iron nail, a copper wire or pot, the black 'lead' in a pencil. Each is one kind of stuff all the way through. A chemist calls each of these an element, and every other thing, from salt to sugar to you, is some mix or joining of elements. There are 118 known ones, and the chart on the wall of every chemistry class puts them all in order.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6.0 6.0H11.0V11.4H6.0Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 6.0H106.19999999999999V11.4H101.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M6.0 12.2H11.0V17.6H6.0Z"
+       ],
+       [
+        "thin",
+        "M11.6 12.2H16.6V17.6H11.6Z"
+       ],
+       [
+        "thin",
+        "M73.19999999999999 12.2H78.19999999999999V17.6H73.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M78.8 12.2H83.8V17.6H78.8Z"
+       ],
+       [
+        "thin",
+        "M84.39999999999999 12.2H89.39999999999999V17.6H84.39999999999999Z"
+       ],
+       [
+        "thin",
+        "M90.0 12.2H95.0V17.6H90.0Z"
+       ],
+       [
+        "thin",
+        "M95.6 12.2H100.6V17.6H95.6Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 12.2H106.19999999999999V17.6H101.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M6.0 18.4H11.0V23.799999999999997H6.0Z"
+       ],
+       [
+        "thin",
+        "M11.6 18.4H16.6V23.799999999999997H11.6Z"
+       ],
+       [
+        "thin",
+        "M73.19999999999999 18.4H78.19999999999999V23.799999999999997H73.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M78.8 18.4H83.8V23.799999999999997H78.8Z"
+       ],
+       [
+        "thin",
+        "M84.39999999999999 18.4H89.39999999999999V23.799999999999997H84.39999999999999Z"
+       ],
+       [
+        "thin",
+        "M90.0 18.4H95.0V23.799999999999997H90.0Z"
+       ],
+       [
+        "thin",
+        "M95.6 18.4H100.6V23.799999999999997H95.6Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 18.4H106.19999999999999V23.799999999999997H101.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M6.0 24.6H11.0V30.0H6.0Z"
+       ],
+       [
+        "thin",
+        "M11.6 24.6H16.6V30.0H11.6Z"
+       ],
+       [
+        "thin",
+        "M17.2 24.6H22.2V30.0H17.2Z"
+       ],
+       [
+        "thin",
+        "M22.799999999999997 24.6H27.799999999999997V30.0H22.799999999999997Z"
+       ],
+       [
+        "thin",
+        "M28.4 24.6H33.4V30.0H28.4Z"
+       ],
+       [
+        "thin",
+        "M34.0 24.6H39.0V30.0H34.0Z"
+       ],
+       [
+        "thin",
+        "M39.599999999999994 24.6H44.599999999999994V30.0H39.599999999999994Z"
+       ],
+       [
+        "thin",
+        "M45.199999999999996 24.6H50.199999999999996V30.0H45.199999999999996Z"
+       ],
+       [
+        "thin",
+        "M50.8 24.6H55.8V30.0H50.8Z"
+       ],
+       [
+        "thin",
+        "M56.4 24.6H61.4V30.0H56.4Z"
+       ],
+       [
+        "thin",
+        "M62.0 24.6H67.0V30.0H62.0Z"
+       ],
+       [
+        "thin",
+        "M67.6 24.6H72.6V30.0H67.6Z"
+       ],
+       [
+        "thin",
+        "M73.19999999999999 24.6H78.19999999999999V30.0H73.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M78.8 24.6H83.8V30.0H78.8Z"
+       ],
+       [
+        "thin",
+        "M84.39999999999999 24.6H89.39999999999999V30.0H84.39999999999999Z"
+       ],
+       [
+        "thin",
+        "M90.0 24.6H95.0V30.0H90.0Z"
+       ],
+       [
+        "thin",
+        "M95.6 24.6H100.6V30.0H95.6Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 24.6H106.19999999999999V30.0H101.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M6.0 30.8H11.0V36.2H6.0Z"
+       ],
+       [
+        "thin",
+        "M11.6 30.8H16.6V36.2H11.6Z"
+       ],
+       [
+        "thin",
+        "M17.2 30.8H22.2V36.2H17.2Z"
+       ],
+       [
+        "thin",
+        "M22.799999999999997 30.8H27.799999999999997V36.2H22.799999999999997Z"
+       ],
+       [
+        "thin",
+        "M28.4 30.8H33.4V36.2H28.4Z"
+       ],
+       [
+        "thin",
+        "M34.0 30.8H39.0V36.2H34.0Z"
+       ],
+       [
+        "thin",
+        "M39.599999999999994 30.8H44.599999999999994V36.2H39.599999999999994Z"
+       ],
+       [
+        "thin",
+        "M45.199999999999996 30.8H50.199999999999996V36.2H45.199999999999996Z"
+       ],
+       [
+        "thin",
+        "M50.8 30.8H55.8V36.2H50.8Z"
+       ],
+       [
+        "thin",
+        "M56.4 30.8H61.4V36.2H56.4Z"
+       ],
+       [
+        "thin",
+        "M62.0 30.8H67.0V36.2H62.0Z"
+       ],
+       [
+        "thin",
+        "M67.6 30.8H72.6V36.2H67.6Z"
+       ],
+       [
+        "thin",
+        "M73.19999999999999 30.8H78.19999999999999V36.2H73.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M78.8 30.8H83.8V36.2H78.8Z"
+       ],
+       [
+        "thin",
+        "M84.39999999999999 30.8H89.39999999999999V36.2H84.39999999999999Z"
+       ],
+       [
+        "thin",
+        "M90.0 30.8H95.0V36.2H90.0Z"
+       ],
+       [
+        "thin",
+        "M95.6 30.8H100.6V36.2H95.6Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 30.8H106.19999999999999V36.2H101.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M6.0 37.0H11.0V42.4H6.0Z"
+       ],
+       [
+        "thin",
+        "M11.6 37.0H16.6V42.4H11.6Z"
+       ],
+       [
+        "thin",
+        "M17.2 37.0H22.2V42.4H17.2Z"
+       ],
+       [
+        "thin",
+        "M22.799999999999997 37.0H27.799999999999997V42.4H22.799999999999997Z"
+       ],
+       [
+        "thin",
+        "M28.4 37.0H33.4V42.4H28.4Z"
+       ],
+       [
+        "thin",
+        "M34.0 37.0H39.0V42.4H34.0Z"
+       ],
+       [
+        "thin",
+        "M39.599999999999994 37.0H44.599999999999994V42.4H39.599999999999994Z"
+       ],
+       [
+        "thin",
+        "M45.199999999999996 37.0H50.199999999999996V42.4H45.199999999999996Z"
+       ],
+       [
+        "thin",
+        "M50.8 37.0H55.8V42.4H50.8Z"
+       ],
+       [
+        "thin",
+        "M56.4 37.0H61.4V42.4H56.4Z"
+       ],
+       [
+        "thin",
+        "M62.0 37.0H67.0V42.4H62.0Z"
+       ],
+       [
+        "thin",
+        "M67.6 37.0H72.6V42.4H67.6Z"
+       ],
+       [
+        "thin",
+        "M73.19999999999999 37.0H78.19999999999999V42.4H73.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M78.8 37.0H83.8V42.4H78.8Z"
+       ],
+       [
+        "thin",
+        "M84.39999999999999 37.0H89.39999999999999V42.4H84.39999999999999Z"
+       ],
+       [
+        "thin",
+        "M90.0 37.0H95.0V42.4H90.0Z"
+       ],
+       [
+        "thin",
+        "M95.6 37.0H100.6V42.4H95.6Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 37.0H106.19999999999999V42.4H101.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M6.0 43.2H11.0V48.6H6.0Z"
+       ],
+       [
+        "thin",
+        "M11.6 43.2H16.6V48.6H11.6Z"
+       ],
+       [
+        "thin",
+        "M17.2 43.2H22.2V48.6H17.2Z"
+       ],
+       [
+        "thin",
+        "M22.799999999999997 43.2H27.799999999999997V48.6H22.799999999999997Z"
+       ],
+       [
+        "thin",
+        "M28.4 43.2H33.4V48.6H28.4Z"
+       ],
+       [
+        "thin",
+        "M34.0 43.2H39.0V48.6H34.0Z"
+       ],
+       [
+        "thin",
+        "M39.599999999999994 43.2H44.599999999999994V48.6H39.599999999999994Z"
+       ],
+       [
+        "thin",
+        "M45.199999999999996 43.2H50.199999999999996V48.6H45.199999999999996Z"
+       ],
+       [
+        "thin",
+        "M50.8 43.2H55.8V48.6H50.8Z"
+       ],
+       [
+        "thin",
+        "M56.4 43.2H61.4V48.6H56.4Z"
+       ],
+       [
+        "thin",
+        "M62.0 43.2H67.0V48.6H62.0Z"
+       ],
+       [
+        "thin",
+        "M67.6 43.2H72.6V48.6H67.6Z"
+       ],
+       [
+        "thin",
+        "M73.19999999999999 43.2H78.19999999999999V48.6H73.19999999999999Z"
+       ],
+       [
+        "thin",
+        "M78.8 43.2H83.8V48.6H78.8Z"
+       ],
+       [
+        "thin",
+        "M84.39999999999999 43.2H89.39999999999999V48.6H84.39999999999999Z"
+       ],
+       [
+        "thin",
+        "M90.0 43.2H95.0V48.6H90.0Z"
+       ],
+       [
+        "thin",
+        "M95.6 43.2H100.6V48.6H95.6Z"
+       ],
+       [
+        "thin",
+        "M101.19999999999999 43.2H106.19999999999999V48.6H101.19999999999999Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        52,
+        "each box: one element"
+       ],
+       [
+        8,
+        62,
+        "rows and columns are families"
+       ]
+      ],
+      "caption": "A chart of small boxes in seven rows and eighteen columns, with gaps in the top rows: the periodic table, where each box is one element."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Element detective at home",
+     "need": "A magnet, six to ten small things from around the house: an iron nail or a steel spoon, aluminium foil, a copper wire or a brass lamp (brass is a mix), a pencil, a steel katori, a glass, salt, sugar, a plastic bottle, a gold or silver ornament (borrow carefully), a coin.",
+     "steps": [
+      {
+       "t": "Lay out your things on a table. For each one, ask: does it shine like a metal? Does the magnet pick it up? Does it bend without snapping? Write yes or no in your notebook."
+      },
+      {
+       "t": "Now sort them into two piles by your best guess: 'one element, all the way through' and 'a mix or a joining of elements'. Foil, a plain iron nail, the graphite in a pencil and a bare copper wire are good guesses for the first pile. Salt, sugar, glass, plastic, brass and steel are not."
+      },
+      {
+       "t": "Check your guesses with a grown-up using a book or a phone: salt is sodium and chlorine joined. Sugar is carbon, hydrogen and oxygen joined. Steel is iron mixed with a little carbon. Brass is copper mixed with zinc."
+      },
+      {
+       "t": "Count the things the magnet picked up. Is it every metal one? (It is not; most metals are not magnetic.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "magnetPicked",
+       "label": "Things the magnet picked up",
+       "unit": "things"
+      },
+      {
+       "k": "shiny",
+       "label": "Things that shine like a metal",
+       "unit": "things"
+      },
+      {
+       "k": "elementsFound",
+       "label": "Things you think are one element",
+       "unit": "things"
+      }
+     ],
+     "safety": "Do not taste unknown things. Use a magnet away from phones and bank cards."
+    },
+    {
+     "type": "predict",
+     "q": "In weight, which element makes up the biggest share of your body?",
+     "options": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon"
+     ],
+     "answer": 1,
+     "why": "About two thirds of your weight is oxygen, because most of you is water and oxygen atoms are heavy. Carbon comes next, then hydrogen. By the number of atoms, hydrogen wins, since each water molecule has two hydrogen atoms and they are so light. The answer depends on whether you count weight or count atoms, and good chemists say which one they mean."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Atomic number (place in the table)",
+      "min": 1,
+      "max": 92,
+      "start": 6,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 is hydrogen: the lightest, most plentiful atom in the Universe. It sits alone at the start."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 is helium: a gas so unwilling to join others it is called a noble gas. It was found in the Sun's light before it was found on Earth."
+       },
+       {
+        "at": [
+         3,
+         10
+        ],
+        "say": "3 to 10: the second row. Includes carbon (6), nitrogen (7), oxygen (8), fluorine (9) and neon (10). The atoms of life are mostly from this row and the one below."
+       },
+       {
+        "at": [
+         11,
+         18
+        ],
+        "say": "11 to 18: the third row. Includes sodium (11), magnesium (12), aluminium (13), silicon (14), phosphorus (15), sulphur (16), chlorine (17), argon (18)."
+       },
+       {
+        "at": [
+         19,
+         30
+        ],
+        "say": "19 to 30: the first long row. Includes calcium (20), iron (26), copper (29) and zinc (30)."
+       },
+       {
+        "at": [
+         31,
+         46
+        ],
+        "say": "31 to 46: more metals, and gaps filled by elements Mendeleev expected, such as gallium (31) and germanium (32)."
+       },
+       {
+        "at": [
+         47,
+         47
+        ],
+        "say": "47 is silver."
+       },
+       {
+        "at": [
+         48,
+         78
+        ],
+        "say": "48 to 78: includes tin (50) and platinum (78)."
+       },
+       {
+        "at": [
+         79,
+         79
+        ],
+        "say": "79 is gold."
+       },
+       {
+        "at": [
+         80,
+         92
+        ],
+        "say": "80 to 92: includes mercury (80), lead (82) and uranium (92). Beyond 92 almost nothing is found in nature; scientists make those in labs."
+       }
+      ]
+     },
+     "do": "Slide along the whole line, 1 to 92. Stop at carbon (6), oxygen (8), iron (26), copper (29) and gold (79). Say what each is used for at home.",
+     "see": "Each element's number is its place in the table, and it counts something real: how many protons sit in the middle of every atom of that element. Change the number of protons and you have changed the element. Neighbours in a column behave alike, which is why the table is not a plain list."
+    },
+    {
+     "type": "know",
+     "title": "What an element is, and why the table has columns",
+     "text": "An element is a kind of atom: every atom of carbon has 6 protons in its centre, every atom of oxygen has 8. A lump of pure iron is made of nothing but iron atoms. Everything else is made by joining or mixing them. There are 118 elements named so far. About ninety occur in nature, and the rest were first made in laboratories, and break apart quickly.\n\nThe table is laid out so that elements in the same column behave alike. Sodium and potassium are both soft, shiny metals that react fiercely with water: they sit in the same column. Helium, neon and argon are all gases that hardly react with anything: they sit together at the far right. The rows are called periods, and the pattern of the columns repeats row after row; that repeating is the reason for the name 'periodic'. Nowhere else in science can you look at one chart and predict how so many different stuffs will behave.\n\nBe careful with a word. In older Indian thought the five 'elements' (pancha mahabhuta) are earth, water, fire, air and space. This is a different, very old way of sorting the world, and the word 'element' there means something else than in chemistry: one is a picture of the world's kinds of things, and the other a list of the kinds of atom.",
+     "unit": "sci.chemistry.elements"
+    },
+    {
+     "type": "math",
+     "title": "The 2n² pattern in the rows",
+     "text": "The rows of the table have these lengths: 2, 8, 8, 18, 18, 32, 32. The numbers look odd at first. Look again: they are two times a square number, and each repeats. 2 = 2 × 1, 8 = 2 × 4, 18 = 2 × 9, 32 = 2 × 16. A pattern in numbers hidden in a chart of metals and gases was a clue that something deep was happening inside atoms, which turned out to be true. The explanation needs the rules of the very small, which you will meet in the Quantum lens.",
+     "worked": [
+      {
+       "t": "Add up the row lengths to get the number of elements:",
+       "eq": "2 + 8 + 8 + 18 + 18 + 32 + 32 = 118"
+      },
+      {
+       "t": "Each pair is the same square: 1², 2², 2², 3², 3², 4², 4², times 2. So the next square, 5² = 25, would give a row of:",
+       "eq": "2 × 25 = 50 (not seen yet)"
+      },
+      {
+       "t": "The last element of each row is a noble gas. Row 1 ends at 2, row 2 at 10, row 3 at 18. Add the row lengths as you go:",
+       "eq": "2, 2 + 8 = 10, 10 + 8 = 18, 18 + 18 = 36"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Which element ends the fourth row, at 36? Hint: it is a noble gas, like neon and argon.",
+       "a": "Krypton.",
+       "hint": "Look at the noble gases in the third column from the end."
+      },
+      {
+       "q": "What number comes at the end of the fifth row?",
+       "a": "54 (36 + 18).",
+       "hint": "Add 18 to 36."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Marie Curie (Maria Skłodowska), her daughter Irène Joliot-Curie, and Prafulla Chandra Ray",
+     "when": "Curie 1867 to 1934; Irène 1897 to 1956; Ray 1861 to 1944",
+     "where": "Warsaw, Paris; Raruli-Katipara (now in Bangladesh) and Kolkata",
+     "text": "Maria Skłodowska was born in Warsaw, when Poland was divided between empires and women could not go to the university. She learnt in a secret 'Flying University' and moved to Paris in 1891. With her husband Pierre she found two new elements in 1898 and named the first polonium, after her homeland; the other was radium. She coined the word 'radioactivity'. She won the Nobel Prize in Physics in 1903 and in Chemistry in 1911, and is still the only person to win in two different sciences. Her daughter Irène, with her husband Frédéric Joliot, shared the 1935 Nobel Prize in Chemistry for making new radioactive elements.\n\nIn India, Prafulla Chandra Ray, born in a Bengal village and trained in Edinburgh, taught at Presidency College in Calcutta. In 1896 he reported a new stable compound, mercurous nitrite. He wrote A History of Hindu Chemistry (1902, 1909), gathering what old Sanskrit texts say about metals, medicines and dyes, and in 1901 started the Bengal Chemical and Pharmaceutical Works so that India could make its own medicines. He taught a generation of Indian chemists and lived very simply.",
+     "credit": "In 1903 the Nobel committee at first thought of honouring only Pierre Curie and Henri Becquerel, and it was reported that Pierre insisted Marie be included; in 1911 the French Academy of Sciences refused her membership. Ray's workers and students, and the countless Indian metalworkers, dyers and physicians whose know-how he wrote about, are mostly unnamed."
+    },
+    {
+     "type": "history",
+     "title": "Putting the elements in order",
+     "text": "In 1829 Johann Döbereiner noticed 'triads', sets of three elements with similar behaviour, such as lithium, sodium and potassium. In 1864 and 1865 John Newlands in London noticed that every eighth element repeated, and called this the 'law of octaves'; the Chemical Society laughed at him. Julius Lothar Meyer in Germany drew a similar table around the same time. In 1869 Dmitri Mendeleev in St Petersburg published his table and, bravest of all, left gaps for elements nobody had found, predicting their weights and properties. Gallium (found 1875 by Lecoq de Boisbaudran), scandium (1879) and germanium (1886) fitted the gaps well, and the world believed him. Henry Moseley, in 1913, showed that atomic number, not weight, is the true order; he was killed in 1915 in the war, aged 27. In 1669 a German merchant, Hennig Brand, had boiled down a great deal of urine looking for gold and found phosphorus, a glowing white stuff.",
+     "when": "1829 to 1913; Brand 1669"
+    },
+    {
+     "type": "open",
+     "q": "Where does the table end, and where should hydrogen sit?",
+     "views": [
+      {
+       "who": "Glenn Seaborg and others",
+       "view": "Predicted in the 1960s that some very heavy elements might live much longer than their neighbours, an 'island of stability'. So far the longest-living ones made, around element 114 and beyond, last seconds or less, and whether the island exists is still unknown."
+      },
+      {
+       "who": "Teams at Dubna in Russia, Livermore in California and RIKEN in Japan",
+       "view": "They have made elements 113 to 118 (the names nihonium, moscovium, tennessine and oganesson were approved in 2016) and keep trying for 119 and 120. Some calculations suggest that around element 170 atoms may behave oddly enough that the table's pattern breaks. That has not been tested."
+      },
+      {
+       "who": "Chemists arguing about hydrogen",
+       "view": "Some tables put hydrogen at the top of the first column, because it has one outer electron like sodium. Others put it over fluorine or in the middle. Hydrogen is a loner, and the table has no one perfect place for it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make your own 'family' chart: draw ten things from your detective test, and sort them as 'one element', 'a mix' or 'a joining'. Add one question about an element you would like to know more about.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "molecules",
+   "n": 4,
+   "title": "A few atoms, endless things",
+   "question": "How can a few kinds of atoms make everything, and why is water so odd?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Water, sugar, the air you breathe out, a rubber band and a diamond. These look nothing alike, and yet each is built from only a few of the 118 elements, joined in different ways. Three elements (hydrogen, oxygen, carbon) are enough to make sugar. The way atoms join and how many of each is everything. This session, you build molecules with your hands, and look at why water, made of two of the commonest atoms, behaves so strangely.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M51 30A9 9 0 1 0 69 30A9 9 0 1 0 51 30Z"
+       ],
+       [
+        "soft",
+        "M37 48A5 5 0 1 0 47 48A5 5 0 1 0 37 48Z"
+       ],
+       [
+        "soft",
+        "M73 48A5 5 0 1 0 83 48A5 5 0 1 0 73 48Z"
+       ],
+       [
+        "thin",
+        "M55 36L45 44"
+       ],
+       [
+        "thin",
+        "M65 36L75 44"
+       ],
+       [
+        "dark",
+        "M59.5 70A0.5 0.5 0 1 0 60.5 70A0.5 0.5 0 1 0 59.5 70Z"
+       ]
+      ],
+      "text": [
+       [
+        54,
+        33,
+        "O"
+       ],
+       [
+        40,
+        51,
+        "H"
+       ],
+       [
+        76,
+        51,
+        "H"
+       ],
+       [
+        30,
+        74,
+        "a bent shape, about 104°"
+       ]
+      ],
+      "caption": "One water molecule: a big oxygen atom with two small hydrogen atoms joined to it, making a bent shape like a boomerang. The shape pulses gently.",
+      "moves": [],
+      "spins": [],
+      "pulses": [
+       {
+        "item": 0,
+        "dur": 2
+       },
+       {
+        "item": 1,
+        "dur": 2
+       },
+       {
+        "item": 2,
+        "dur": 2
+       }
+      ]
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build molecules, then make a water mountain",
+     "need": "Two colours of dough or clay, short pieces of dry spaghetti (blunt, a grown-up can break them), a coin (a 1 rupee or 5 rupee coin), a teaspoon, a small cup of water, a dropper or a straw (the drinking-straw trick: dip the end in water, close the top with your thumb, lift, and release a drop at a time).",
+     "steps": [
+      {
+       "t": "Make small balls from dough: one colour for oxygen (a bigger ball) and another for hydrogen (smaller). Join with spaghetti pieces. Build a water molecule (1 oxygen, 2 hydrogens). Notice that the two hydrogens are not in a straight line: the shape is bent."
+      },
+      {
+       "t": "Make carbon dioxide: one carbon ball in the middle, with an oxygen on each side, in a line. Count the balls."
+      },
+      {
+       "t": "Make methane, the gas in biogas and marsh gas: one carbon ball with four hydrogens around it. Carbon always has four joins. Count the balls."
+      },
+      {
+       "t": "Build the biggest molecule you can with the balls you have, with each carbon having exactly four joins and each hydrogen exactly one. You are building a hydrocarbon, like those in candle wax. Count your balls."
+      },
+      {
+       "t": "Now put the coin flat on a plate. Using the dropper, add water to the coin one drop at a time, counting, until it spills over the edge. Look from the side: the water stands in a dome above the coin's rim. Write how many drops."
+      }
+     ],
+     "record": [
+      {
+       "k": "balls",
+       "label": "Balls in the biggest molecule you built",
+       "unit": "balls"
+      },
+      {
+       "k": "drops",
+       "label": "Drops of water that fitted on the coin before it spilled",
+       "unit": "drops"
+      }
+     ],
+     "safety": "Do not eat the dough."
+    },
+    {
+     "type": "predict",
+     "q": "You put drops of water onto a coin. What happens when the coin is full?",
+     "options": [
+      "The water spills at the very edge, as soon as it is full",
+      "The water stands in a dome above the edge of the coin before it spills",
+      "The water spreads thin over the whole plate"
+     ],
+     "answer": 1,
+     "why": "The dome is the clue. Water molecules pull on each other, so the surface acts a bit like a stretched skin, and it holds a rounded heap above the rim. Most people expect the water to spill as soon as the coin is full. The coin is not smooth: there is also a thin edge that the water clings to."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M20 26A8 8 0 1 0 36 26A8 8 0 1 0 20 26Z"
+       ],
+       [
+        "soft",
+        "M9.5 38A4.5 4.5 0 1 0 18.5 38A4.5 4.5 0 1 0 9.5 38Z"
+       ],
+       [
+        "soft",
+        "M37.5 38A4.5 4.5 0 1 0 46.5 38A4.5 4.5 0 1 0 37.5 38Z"
+       ],
+       [
+        "fill",
+        "M80 52A8 8 0 1 0 96 52A8 8 0 1 0 80 52Z"
+       ],
+       [
+        "soft",
+        "M69.5 64A4.5 4.5 0 1 0 78.5 64A4.5 4.5 0 1 0 69.5 64Z"
+       ],
+       [
+        "soft",
+        "M97.5 64A4.5 4.5 0 1 0 106.5 64A4.5 4.5 0 1 0 97.5 64Z"
+       ],
+       [
+        "thin",
+        "M47 38L72 60"
+       ],
+       [
+        "cut",
+        "M47 38L72 60"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        10,
+        "water"
+       ],
+       [
+        76,
+        40,
+        "water"
+       ],
+       [
+        40,
+        78,
+        "the dotted pull"
+       ]
+      ],
+      "caption": "Two water molecules. A small hydrogen atom of the first is pulled towards the oxygen of the second. They gently rock together and apart.",
+      "moves": [
+       {
+        "item": 3,
+        "path": "M88 52 Q88 55 88 52",
+        "dur": 2,
+        "loop": true
+       }
+      ],
+      "spins": [],
+      "pulses": [
+       {
+        "item": 7,
+        "dur": 1.2
+       }
+      ]
+     },
+     "do": "Watch the two molecules pulse together. Find the dotted line that connects a hydrogen of one molecule to the oxygen of the other.",
+     "see": "In water, each molecule has a gentle pull on its neighbours: this is a hydrogen bond. The pull is much weaker than the bond that holds the atoms together inside a molecule, so molecules slide past each other and water flows. This pull is why water holds a dome, why it climbs up a thin tube, and why it needs so much heat to boil.",
+     "wish": "A picture of a drop of water as a swarm of bent molecules, each tugging on its neighbours, with the child's finger able to add heat so that the molecules move faster, break away from each other and escape as steam; and cool so they form a six-sided pattern of ice."
+    },
+    {
+     "type": "know",
+     "title": "Water the odd one, and carbon the chain-maker",
+     "text": "The water molecule is H2O: one oxygen atom joined to two hydrogen atoms, in a bent shape about 104 degrees across. Oxygen pulls the shared electrons a little harder than the hydrogens do, so the oxygen end is slightly negative and the hydrogen ends slightly positive. Opposite charges attract, so water molecules cling to one another. That cling is why water boils at 100 °C. A similar molecule without it, hydrogen sulphide, boils at about minus 60 °C. Ice is odd too: as water freezes, the molecules lock into an open six-sided pattern and take up about nine per cent more room, so ice floats and lakes freeze from the top, leaving the fish and frogs alive underneath.\n\nEach carbon atom can make four joins. It can join other carbons in long chains, rings and branches, and to hydrogen, oxygen, nitrogen and more, so the number of carbon molecules is vast. Sugar, fat, protein, DNA, petrol, wax, plastic, silk and the colour in a turmeric root are all carbon chains and rings.\n\nThe same atoms can pack in different ways. Pure carbon as diamond, each atom joined to four neighbours in a rigid frame, is the hardest natural stuff. Pure carbon as graphite, the 'lead' in your pencil, lies in flat sheets that slide over each other. A single sheet is called graphene; Andre Geim and Konstantin Novoselov won the 2010 Nobel Prize in Physics for it, after lifting graphene off graphite with sticky tape. Why carbon makes four joins is a question about the rules of the very small, and the Quantum lens takes it up.",
+     "unit": "sci.the-very-small.molecules"
+    },
+    {
+     "type": "math",
+     "title": "Counting atoms",
+     "text": "A formula says how many atoms of each kind a molecule has. H2O means 2 hydrogens and 1 oxygen. A little number after a symbol multiplies just that symbol. A big number in front multiplies the whole molecule. 3 H2O means 3 water molecules: 6 hydrogens and 3 oxygens, 9 atoms in all.",
+     "worked": [
+      {
+       "t": "Carbon dioxide is CO2. How many atoms are in 4 molecules?",
+       "eq": "4 × 3 = 12 atoms (4 carbon, 8 oxygen)"
+      },
+      {
+       "t": "Glucose, a simple sugar, is C6H12O6. Atoms in one molecule:",
+       "eq": "6 + 12 + 6 = 24"
+      },
+      {
+       "t": "Atoms in a teaspoon of water. A teaspoon of water is about 5 g, and 18 g of water holds about 6 × 10²³ molecules (a number chemists call a mole). So a teaspoon holds about",
+       "eq": "5 ÷ 18 × 6 × 10²³ ≈ 1.7 × 10²³ molecules, a 17 followed by 22 zeros"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many hydrogen atoms in 5 molecules of water?",
+       "a": "10.",
+       "hint": "Each has 2."
+      },
+      {
+       "q": "Your biggest molecule used {balls} balls. If each ball were one atom, how many would you need for 3 of that molecule?",
+       "a": "3 × {balls}.",
+       "hint": "Multiply."
+      }
+     ],
+     "unit": "sci.chemistry.counting-atoms"
+    },
+    {
+     "type": "people",
+     "who": "Dorothy Hodgkin",
+     "when": "1910 to 1994",
+     "where": "Cairo, Oxford",
+     "text": "Dorothy Crowfoot was born in Cairo and grew up in England and the Sudan, where her parents were archaeologists. She used X-rays shone through tiny crystals to find the position of every atom in a molecule. She worked out the structure of penicillin in 1945 (while the war was going on), vitamin B12 in 1956 and insulin in 1969, after 35 years of effort. She won the 1964 Nobel Prize in Chemistry. She worked in Oxford, with painful arthritis in her hands that grew worse as she aged. One of her students at Oxford was Margaret Thatcher, who studied chemistry before she became a politician.",
+     "credit": "Women in her field were rare, and she was often called 'the wife of' or 'the mother of' before her own name. She was Britain's third woman to win a science Nobel Prize (after Curie and her daughter). Her team included many students and assistants whose names rarely appear."
+    },
+    {
+     "type": "history",
+     "title": "Atoms were an Indian idea too",
+     "text": "About 2,500 years ago or somewhat later (scholars differ by several centuries), in India, the thinker Kanada, founder of the Vaisheshika school, argued that if you keep dividing a thing, you must at last reach a piece that can be divided no further, which he called a paramanu. The Jain thinkers also taught that matter is made of tiny units. In Greece, Leucippus and Democritus reasoned the same way. None could test their idea: it was an argument, not an experiment. John Dalton in England, in 1808, was the first to build a working scientific model, saying each element has its own atoms with their own weight, and that chemicals join in fixed numbers. Today we can see single atoms with special microscopes.",
+     "when": "about 600 to 200 BCE; Dalton 1808"
+    },
+    {
+     "type": "open",
+     "q": "Where did Earth's water come from?",
+     "views": [
+      {
+       "who": "Alessandro Morbidelli and colleagues (France)",
+       "view": "Argued in a paper in 2000 that much of Earth's water came on asteroids from the colder outer part of the early Solar System, partly based on how the hydrogen in Earth's water compares with water in some meteorites."
+      },
+      {
+       "who": "Other geochemist teams",
+       "view": "Argue that Earth may have held on to water in the rocks that built it, and some of the water may be native, or come from a mix of sources. The comparison of hydrogen in the oceans with that in space rocks does not settle the matter, and new measurements keep changing the picture."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw three of the molecules you built (water, carbon dioxide, methane) as circles joined by lines. Write how many atoms of each. Add a drawing of your coin with its dome of water.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "indicator",
+   "n": 5,
+   "title": "Cabbage that changes colour",
+   "question": "What are acids and bases, and how can a cabbage tell them apart?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Lemon, tamarind, curd and vinegar taste sour. Soap feels slippery and tastes bitter (do not test that!). Chemists have a name for the first group, acids, and for the second, bases. Neither group is bad: you need acid in your stomach to digest food and soap to wash. But strong ones can burn skin. You cannot tell by looking at a liquid, so you need a detector. A cabbage can be one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 40H112"
+       ],
+       [
+        "thin",
+        "M8.0 36V44"
+       ],
+       [
+        "thin",
+        "M15.4 36V44"
+       ],
+       [
+        "thin",
+        "M22.9 36V44"
+       ],
+       [
+        "thin",
+        "M30.3 36V44"
+       ],
+       [
+        "thin",
+        "M37.7 36V44"
+       ],
+       [
+        "thin",
+        "M45.1 36V44"
+       ],
+       [
+        "thin",
+        "M52.6 36V44"
+       ],
+       [
+        "thin",
+        "M60.0 36V44"
+       ],
+       [
+        "thin",
+        "M67.4 36V44"
+       ],
+       [
+        "thin",
+        "M74.9 36V44"
+       ],
+       [
+        "thin",
+        "M82.3 36V44"
+       ],
+       [
+        "thin",
+        "M89.7 36V44"
+       ],
+       [
+        "thin",
+        "M97.1 36V44"
+       ],
+       [
+        "thin",
+        "M104.6 36V44"
+       ],
+       [
+        "thin",
+        "M112.0 36V44"
+       ],
+       [
+        "fill",
+        "M8 20H60.0V28H8Z"
+       ],
+       [
+        "soft",
+        "M60.0 20H112.0V28H60.0Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        12,
+        "acid"
+       ],
+       [
+        44,
+        12,
+        "neutral 7"
+       ],
+       [
+        92,
+        12,
+        "base"
+       ],
+       [
+        8,
+        56,
+        "0"
+       ],
+       [
+        60,
+        56,
+        "7"
+       ],
+       [
+        106,
+        56,
+        "14"
+       ],
+       [
+        10,
+        68,
+        "the pH scale"
+       ]
+      ],
+      "caption": "A line numbered 0 to 14. The left half is shaded for acids, the middle is 7 for pure water, and the right half is for bases."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A cabbage that tells you what is in the cup",
+     "need": "Two or three leaves of red (purple) cabbage, a bowl, a grown-up with hot water, a tea strainer or cloth, six clear glasses, lemon juice, white vinegar, plain water, baking soda (a quarter teaspoon in half a cup of water), a little bar soap rubbed in water to make suds (not a cleaning liquid), a few drops from a spoon each time. For the turmeric test: a pinch of turmeric powder and a drop of water, white paper.",
+     "steps": [
+      {
+       "t": "Tear the cabbage leaves into small bits with your hands and put them in the bowl."
+      },
+      {
+       "t": "A grown-up pours in a cupful of very hot water. Wait 15 minutes, until the water is deep purple. Strain it into a jug."
+      },
+      {
+       "t": "Pour three tablespoons of the purple juice into each of four glasses. Keep one glass of just the juice to compare with."
+      },
+      {
+       "t": "Add a spoon of one liquid to each: lemon juice to the first, vinegar to the second, the baking soda water to the third, the soap water to the fourth. Stir gently and watch. Write the colours."
+      },
+      {
+       "t": "Turmeric test: mix a pinch of turmeric with a drop of water to make a yellow paste. Smear a stripe on white paper. Dab one end with soap water and one end with a drop of lemon juice. Look at what happens."
+      },
+      {
+       "t": "Put every used liquid down the sink with plenty of water. Never mix cleaning liquids from your house; some give off harmful gases."
+      }
+     ],
+     "record": [
+      {
+       "k": "lemonColour",
+       "label": "Colour of cabbage juice with lemon",
+       "unit": ""
+      },
+      {
+       "k": "sodaColour",
+       "label": "Colour with baking soda water",
+       "unit": ""
+      },
+      {
+       "k": "soapColour",
+       "label": "Colour with soap water",
+       "unit": ""
+      },
+      {
+       "k": "turmericSoap",
+       "label": "Colour of the turmeric stripe where you dabbed soap",
+       "unit": ""
+      }
+     ],
+     "safety": "Hot water is for the grown-up. Do not taste the experiment liquids. Keep clear of eyes. Never use a bathroom or toilet cleaner, bleach or any shop cleaning liquid in this test, and never mix them."
+    },
+    {
+     "type": "predict",
+     "q": "What colour will the purple cabbage juice turn when you add lemon juice?",
+     "options": [
+      "Pink or red",
+      "It stays purple",
+      "Green"
+     ],
+     "answer": 0,
+     "why": "Acids turn red cabbage juice pink or red. Bases turn it blue, then green. Water and things in the middle keep it purple. Did you guess green? That is the colour of a base, so you had the pair right and the order swapped."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "pH (how acid or basic)",
+      "min": 0,
+      "max": 14,
+      "start": 7,
+      "unit": "pH",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "pH 0 to 2: very strong acid. Stomach acid is about 1.5 to 2 and strong enough to dissolve metal. Cabbage juice goes red."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "pH 3 to 4: lemon juice and vinegar, around 2 to 3; tamarind and tomato near 4. Cabbage juice goes pink or red-purple."
+       },
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "pH 5 to 6: black coffee, and ordinary rain, which is slightly acid at about 5.6. Cabbage juice goes violet."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "pH 7: pure water, the middle. Cabbage juice stays purple."
+       },
+       {
+        "at": [
+         8,
+         9
+        ],
+        "say": "pH 8 to 9: baking soda water is about 8 to 8.5. Cabbage juice goes blue."
+       },
+       {
+        "at": [
+         10,
+         11
+        ],
+        "say": "pH 10 to 11: soap water. Cabbage juice goes blue-green to green."
+       },
+       {
+        "at": [
+         12,
+         14
+        ],
+        "say": "pH 12 to 14: strong bases like drain cleaners and bleach. These burn skin. Cabbage juice goes green to yellow. Never touch these."
+       }
+      ]
+     },
+     "do": "Slide the pH from 0 to 14 and read what lives at each point.",
+     "see": "Each step on the scale is a tenfold change, not a plain add-one. The colours in the words are the usual rough ones for cabbage juice; real colours depend on the cabbage, so use your own cups as the truth."
+    },
+    {
+     "type": "know",
+     "title": "Acids, bases and the pH scale",
+     "text": "In water, an acid lets go of hydrogen ions (H+), tiny charged bits of atoms; a base takes them up, or gives away hydroxide ions (OH−). The pH number tells you how many hydrogen ions are floating about: the lower the number, the more of them. Pure water sits at the middle, 7. When an acid meets a base they use each other up, a reaction called neutralisation, and make a salt and water. An antacid tablet does this to the extra acid in a stomach.\n\nAcids taste sour and bases taste bitter, but never taste an unknown liquid to find out. Everyday acids: the citric acid in lemon, the acetic acid in vinegar, the lactic acid that bacteria make in curd, the tartaric acid in tamarind. In kitchens in many parts of India, a paste of tamarind or lemon with salt is used to scour a tarnished brass lamp, because the acid dissolves the dark layer on the metal.\n\nThe word alkali comes from Arabic al-qali, the ashes of a plant, because wood and plant ashes give a base when mixed with water. Many of the medicines that plants make, such as quinine from the cinchona tree and the vinca drugs, are called alkaloids, 'alkali-like', because they are bases.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "math",
+     "title": "Ten times at every step",
+     "text": "The pH scale is a ten-times scale. Moving down one number means ten times more hydrogen ions. Moving down two means ten times ten, a hundred times. That is a very different thing to an ordinary ruler where each step adds the same. Because the numbers grow so fast, the scale squeezes huge differences into a short list.",
+     "worked": [
+      {
+       "t": "pH 4 compared with pH 5:",
+       "eq": "10 times more acid"
+      },
+      {
+       "t": "pH 3 compared with pH 5:",
+       "eq": "10 × 10 = 100 times more acid"
+      },
+      {
+       "t": "pH 2 compared with pH 6: four steps, so",
+       "eq": "10 × 10 × 10 × 10 = 10,000 times more acid"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A lemon at about pH 2 and coffee at about pH 5. How many times more hydrogen ions in the lemon?",
+       "a": "1,000 times (three steps).",
+       "hint": "Count the steps, then multiply by 10 each time."
+      },
+      {
+       "q": "Pure water is 7 and baking soda water is about 8. Which has more hydrogen ions, and by how many times?",
+       "a": "The pure water has about 10 times more.",
+       "hint": "Higher pH has fewer hydrogen ions."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Asima Chatterjee",
+     "when": "1917 to 2006",
+     "where": "Kolkata (Calcutta)",
+     "text": "Asima Chatterjee studied at Scottish Church College and the University of Calcutta, and in 1944 became the first Indian woman to receive a Doctor of Science from an Indian university, according to the usual accounts. She spent her life studying chemicals made by plants. She worked on vinca alkaloids from the periwinkle (sadabahar), a plant that grows in many Indian gardens and whose alkaloids led to important cancer medicines. She also studied plants used in Indian medicine, and her group developed medicines against epilepsy and malaria from them. She is reported to have been the first woman General President of the Indian Science Congress, in 1975, and was later nominated to the Rajya Sabha.",
+     "credit": "The vinca cancer drugs were first isolated in the 1950s by a group in Canada, and she worked on others of the plant's chemicals, but much of the world's attention went to the Canadian team. She worked with tight funds in a time when few women were in labs, and the plants and the traditional healers whose knowledge pointed to them are rarely named."
+    },
+    {
+     "type": "history",
+     "title": "From lichen to pH",
+     "text": "People long used plant colours as detectors. A dye from lichens, called litmus, was used by 1300 or so, and in the 1660s Robert Boyle in England described how syrup of violets turns green with a base and red with an acid. In India, kumkum was traditionally made from turmeric and slaked lime (chuna), and the yellow turns red, exactly the change in your turmeric stripe; many shop kumkums now use other dyes. The pH number was introduced in 1909 by the Danish chemist Søren Sørensen at the Carlsberg brewery laboratory, because brewers needed to control how acid their beer was. The oldest Ayurvedic surgery texts attributed to Sushruta describe 'kshara', an alkaline stuff made from plant ash, used on the skin by the doctor.",
+     "when": "1300s to 1909"
+    },
+    {
+     "type": "open",
+     "q": "What exactly is an acid?",
+     "views": [
+      {
+       "who": "Svante Arrhenius (1884)",
+       "view": "An acid is something that makes hydrogen ions in water. This works well for water-based cases, but not for acid-like behaviour in other liquids."
+      },
+      {
+       "who": "Johannes Brønsted and Thomas Lowry (both in 1923)",
+       "view": "An acid is any stuff that can pass on a hydrogen ion, and a base takes it. This covers many more cases."
+      },
+      {
+       "who": "Gilbert N. Lewis (also 1923)",
+       "view": "An acid is anything that can take a pair of electrons from another atom. This covers even more, including reactions with no hydrogen at all. Chemists today use all three, choosing the one that fits the question; none is wrong."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paint or dab six drops of cabbage juice with your six test liquids on a strip of white paper, label each one, and add a colour guide beside it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "reaction",
+   "n": 6,
+   "title": "Does anything ever disappear?",
+   "question": "When things react, does anything get lost?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A raw egg becomes a boiled one. Milk turns to curd. An iron nail turns to rust. Wood becomes smoke, ash and warm air. These are not like stirring sugar in water, where you can get the sugar back. They are chemical changes: new stuffs are made, and you can seldom get the old ones back. And in each case, it looks like something is lost, smoke into the air or a fizz into nothing. A great question of chemistry is: when a change happens, is anything truly lost? Remember the sugar that vanished in session 2, and that you got the salt back in session 1.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M9 24A5 5 0 1 0 19 24A5 5 0 1 0 9 24Z"
+       ],
+       [
+        "fill",
+        "M21 24A5 5 0 1 0 31 24A5 5 0 1 0 21 24Z"
+       ],
+       [
+        "soft",
+        "M9 56A5 5 0 1 0 19 56A5 5 0 1 0 9 56Z"
+       ],
+       [
+        "soft",
+        "M21 56A5 5 0 1 0 31 56A5 5 0 1 0 21 56Z"
+       ],
+       [
+        "thin",
+        "M19 24H21"
+       ],
+       [
+        "thin",
+        "M19 56H21"
+       ],
+       [
+        "fill",
+        "M89 24A5 5 0 1 0 99 24A5 5 0 1 0 89 24Z"
+       ],
+       [
+        "soft",
+        "M101 24A5 5 0 1 0 111 24A5 5 0 1 0 101 24Z"
+       ],
+       [
+        "fill",
+        "M89 56A5 5 0 1 0 99 56A5 5 0 1 0 89 56Z"
+       ],
+       [
+        "soft",
+        "M101 56A5 5 0 1 0 111 56A5 5 0 1 0 101 56Z"
+       ],
+       [
+        "thin",
+        "M44 40H76"
+       ],
+       [
+        "thin",
+        "M70 36L76 40L70 44"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        12,
+        "before"
+       ],
+       [
+        86,
+        12,
+        "after"
+       ],
+       [
+        34,
+        68,
+        "same atoms"
+       ]
+      ],
+      "caption": "Two dark and two pale atoms, in two joined pairs on the left. An arrow leads to the right, where the same four atoms are joined with different partners: each dark one now beside a pale one.",
+      "moves": [
+       {
+        "item": 1,
+        "path": "M26 24 Q60 10 94 24",
+        "dur": 4,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M14 56 Q55 70 94 56",
+        "dur": 4,
+        "loop": true
+       }
+      ],
+      "spins": [],
+      "pulses": []
+     }
+    },
+    {
+     "type": "try",
+     "title": "Weigh a fizz",
+     "need": "A kitchen scale (best if it shows single grams), a large strong zip-top freezer bag (about 3 litres), a small cup or katori that stands upright in it, half a teaspoon of baking soda, 3 tablespoons of white vinegar, a spoon.",
+     "steps": [
+      {
+       "t": "Put the baking soda in a corner of the bag. Pour the vinegar into the small cup and stand it upright inside the bag, next to the soda. Do not let them touch yet."
+      },
+      {
+       "t": "A grown-up squeezes most of the air out and seals the bag, leaving a little room to puff. Put the whole bag on the scale and write the weight: this is 'before'."
+      },
+      {
+       "t": "Without opening the bag, tip the cup from outside so the vinegar meets the baking soda. Watch the bag swell. Put it back on the scale, and write the weight: this is 'sealed after'."
+      },
+      {
+       "t": "Now a grown-up opens the bag over the sink and the gas comes out. Weigh the bag with the cup and the left-over liquid again: this is 'open after'."
+      },
+      {
+       "t": "Compare all three numbers. Do not worry if you are off by a gram: your scale cannot show smaller differences."
+      }
+     ],
+     "record": [
+      {
+       "k": "before",
+       "label": "Weight before",
+       "unit": "g"
+      },
+      {
+       "k": "sealedAfter",
+       "label": "Weight after, bag still sealed",
+       "unit": "g"
+      },
+      {
+       "k": "openAfter",
+       "label": "Weight after, bag opened",
+       "unit": "g"
+      }
+     ],
+     "safety": "A grown-up seals and opens the bag. Use only this small amount of soda and vinegar, as more may split the bag. Do not taste or play with the liquid."
+    },
+    {
+     "type": "predict",
+     "q": "You tip the vinegar onto the baking soda in a sealed bag. The bag swells with gas. What does the scale say now?",
+     "options": [
+      "Much lighter, because the fizz is gone",
+      "About the same, within a gram or so",
+      "Heavier, because of the gas"
+     ],
+     "answer": 1,
+     "why": "About the same. The gas is trapped in the bag, so nothing has left. If your reading was a gram lower, that is not the gas vanishing: the puffed-up bag is lifted a little by the air around it, just like a balloon, and a kitchen scale feels that. When the bag is opened and the gas escapes, the scale shows a real drop. Most people guess 'lighter' because gas feels like nothing, which was also what the ancient thinkers believed."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M9 24A5 5 0 1 0 19 24A5 5 0 1 0 9 24Z"
+       ],
+       [
+        "fill",
+        "M21 24A5 5 0 1 0 31 24A5 5 0 1 0 21 24Z"
+       ],
+       [
+        "soft",
+        "M9 56A5 5 0 1 0 19 56A5 5 0 1 0 9 56Z"
+       ],
+       [
+        "soft",
+        "M21 56A5 5 0 1 0 31 56A5 5 0 1 0 21 56Z"
+       ],
+       [
+        "thin",
+        "M19 24H21"
+       ],
+       [
+        "thin",
+        "M19 56H21"
+       ],
+       [
+        "fill",
+        "M89 24A5 5 0 1 0 99 24A5 5 0 1 0 89 24Z"
+       ],
+       [
+        "soft",
+        "M101 24A5 5 0 1 0 111 24A5 5 0 1 0 101 24Z"
+       ],
+       [
+        "fill",
+        "M89 56A5 5 0 1 0 99 56A5 5 0 1 0 89 56Z"
+       ],
+       [
+        "soft",
+        "M101 56A5 5 0 1 0 111 56A5 5 0 1 0 101 56Z"
+       ],
+       [
+        "thin",
+        "M44 40H76"
+       ],
+       [
+        "thin",
+        "M70 36L76 40L70 44"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        12,
+        "before"
+       ],
+       [
+        86,
+        12,
+        "after"
+       ],
+       [
+        34,
+        68,
+        "same atoms"
+       ]
+      ],
+      "caption": "Two dark and two pale atoms, in two joined pairs on the left. An arrow leads to the right, where the same four atoms are joined with different partners: each dark one now beside a pale one.",
+      "moves": [
+       {
+        "item": 1,
+        "path": "M26 24 Q60 10 94 24",
+        "dur": 4,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M14 56 Q55 70 94 56",
+        "dur": 4,
+        "loop": true
+       }
+      ],
+      "spins": [],
+      "pulses": []
+     },
+     "do": "Watch the atoms move. Count the dark ones and pale ones on each side.",
+     "see": "The same four atoms are on both sides: only the partners change. This is why chemists write reactions as sums that balance: nothing is made and nothing destroyed. Atoms are shuffled."
+    },
+    {
+     "type": "know",
+     "title": "Chemical change, and the law that nothing is lost",
+     "text": "In a chemical reaction the atoms stay and the joins between them change. Old joins break, and new joins form. The stuffs we start with are called reactants and the new ones, products. Baking soda and vinegar become sodium acetate (a salt), water and carbon dioxide, the gas that swelled your bag. We can say it in words: baking soda + vinegar gives sodium acetate + water + carbon dioxide. Count the atoms on each side: they are the same.\n\nThis is the law of conservation of mass: the total weight of all the stuff before equals the total after, if you keep everything in. In 1748 the Russian scholar Mikhail Lomonosov wrote about it, and in the 1770s and 1780s Antoine Lavoisier in France measured it with careful balances. Lavoisier named oxygen and showed that burning is a joining with oxygen, not the leaving of a 'fire stuff' (phlogiston).\n\nThere are signs that a chemical change has happened: new colour, fizz or gas, heat or cold, a solid appearing in a liquid, a new smell. None is perfect: boiling water makes bubbles too, and nothing new is made. That is why chemists test, and weigh.",
+     "unit": "sci.changes.chemical-reactions"
+    },
+    {
+     "type": "math",
+     "title": "Balancing, and the lift of the air",
+     "text": "A balanced sum has the same count of each atom on both sides. Hydrogen burning in oxygen: 2 H2 + O2 gives 2 H2O. Left: 4 hydrogens and 2 oxygens. Right: 4 hydrogens and 2 oxygens. It balances. Without the big 2 in front of the H2O, the right side would have two hydrogens and one oxygen, and a chemist would say it is not balanced.",
+     "worked": [
+      {
+       "t": "Count hydrogen and oxygen on the left of 2 H2 + O2:",
+       "eq": "H: 2 × 2 = 4 and O: 2"
+      },
+      {
+       "t": "On the right of 2 H2O:",
+       "eq": "H: 2 × 2 = 4 and O: 2 × 1 = 2"
+      },
+      {
+       "t": "A puffed bag gets about 0.7 litres bigger. Air lifts it by about 1.2 g for every litre it pushes aside, so the scale feels about",
+       "eq": "0.7 × 1.2 ≈ 0.8 g lighter even when nothing escaped"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the whole-number balance for CH4 + O2 gives CO2 + H2O? Hint: try 2 O2 and 2 H2O.",
+       "a": "CH4 + 2 O2 gives CO2 + 2 H2O. Left: 1 C, 4 H, 4 O. Right: 1 C, 4 H, 2 + 2 = 4 O.",
+       "hint": "Balance carbon, then hydrogen, then oxygen last."
+      },
+      {
+       "q": "Your 'before' was {before} and your 'sealedAfter' {sealedAfter}. By how many grams did it change? Could the air lifting the bag explain it?",
+       "a": "Subtract: {before} minus {sealedAfter}. A change of about a gram can be the lifting air; much more suggests the bag leaked.",
+       "hint": "Subtract the smaller from the bigger."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marie-Anne Paulze Lavoisier",
+     "when": "1758 to 1836",
+     "where": "Montbrison and Paris, France",
+     "text": "Marie-Anne Paulze married the chemist Antoine Lavoisier when she was a very young girl, as was then the custom in her class, and became his partner in the laboratory. She learnt English and translated papers by British chemists, adding her own notes, including one that argued against the phlogiston idea. She drew the apparatus and the experiments carefully, and her pictures were printed in Antoine's famous textbook of 1789. She kept the laboratory notes. When Antoine was put to death in the French Revolution in 1794, she saved his papers and published them, and later ran a salon where scientists gathered.",
+     "credit": "For two centuries she was described only as 'Lavoisier's wife'. Carl Scheele in Sweden and Joseph Priestley in England had also found oxygen before Antoine named it, and Lomonosov wrote of conserving mass before him, so the credit given to 'Lavoisier' alone hides the work of many."
+    },
+    {
+     "type": "history",
+     "title": "The fire stuff that was not there",
+     "text": "Before Lavoisier, from the early 1700s, chemists (led by Georg Stahl in Germany) believed that burning made things lose a 'fire stuff' called phlogiston. It was a sensible idea: a burning log gets lighter. The problem was that burnt metals got heavier. Joseph Priestley, who found a gas that made candles burn brighter, kept calling it 'dephlogisticated air' all his life. Lavoisier weighed everything, including the air, and saw that burning joins things with oxygen. The people who believed in phlogiston were not fools: they had an idea that fitted what they could see, and the better idea only came when someone weighed more carefully.",
+     "when": "1700s"
+    },
+    {
+     "type": "open",
+     "q": "How exactly does a reaction happen, atom by atom?",
+     "views": [
+      {
+       "who": "Ahmed Zewail (Egypt and the USA, Nobel Prize 1999)",
+       "view": "Used flashes of laser light lasting a few millionths of a billionth of a second to watch atoms as bonds break and form, in simple reactions. This showed that the moment of change can be filmed."
+      },
+      {
+       "who": "Chemists who study large molecules",
+       "view": "Say that for the reactions in a living cell or a factory, with thousands of atoms, we still cannot film or work out every step, and computers can predict only the simplest ones well."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a balanced reaction in words and then in atoms for your fizz. Add a drawing of the bag before and after, and write your three weights. Say whether you think anything was lost.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "rust",
+   "n": 7,
+   "title": "Why iron rusts, and what lasts 1,600 years",
+   "question": "Why does iron rust, which metals tell the longest stories, and what keeps a pillar standing?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "An iron gate, left in the rain, turns orange and flakes. A silver anklet turns dark. A copper pot turns green at the rim. A gold ring stays bright for a hundred years. Metals differ in how eager they are to join with oxygen and other things in the air. Today you set up a race, and look at one of the most famous pieces of metal in India, the iron pillar in Delhi, which has stood outdoors for about 1,600 years.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 10V70"
+       ],
+       [
+        "fill",
+        "M18 12.0A2 2 0 1 0 22 12.0A2 2 0 1 0 18 12.0Z"
+       ],
+       [
+        "fill",
+        "M18 18.4A2 2 0 1 0 22 18.4A2 2 0 1 0 18 18.4Z"
+       ],
+       [
+        "fill",
+        "M18 24.8A2 2 0 1 0 22 24.8A2 2 0 1 0 18 24.8Z"
+       ],
+       [
+        "fill",
+        "M18 31.200000000000003A2 2 0 1 0 22 31.200000000000003A2 2 0 1 0 18 31.200000000000003Z"
+       ],
+       [
+        "fill",
+        "M18 37.6A2 2 0 1 0 22 37.6A2 2 0 1 0 18 37.6Z"
+       ],
+       [
+        "fill",
+        "M18 44.0A2 2 0 1 0 22 44.0A2 2 0 1 0 18 44.0Z"
+       ],
+       [
+        "fill",
+        "M18 50.400000000000006A2 2 0 1 0 22 50.400000000000006A2 2 0 1 0 18 50.400000000000006Z"
+       ],
+       [
+        "fill",
+        "M18 56.800000000000004A2 2 0 1 0 22 56.800000000000004A2 2 0 1 0 18 56.800000000000004Z"
+       ],
+       [
+        "fill",
+        "M18 63.2A2 2 0 1 0 22 63.2A2 2 0 1 0 18 63.2Z"
+       ],
+       [
+        "fill",
+        "M18 69.6A2 2 0 1 0 22 69.6A2 2 0 1 0 18 69.6Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        14,
+        "potassium"
+       ],
+       [
+        28,
+        20,
+        "sodium"
+       ],
+       [
+        28,
+        27,
+        "calcium"
+       ],
+       [
+        28,
+        33,
+        "magnesium"
+       ],
+       [
+        28,
+        40,
+        "aluminium"
+       ],
+       [
+        28,
+        46,
+        "zinc"
+       ],
+       [
+        28,
+        52,
+        "iron"
+       ],
+       [
+        28,
+        59,
+        "copper"
+       ],
+       [
+        28,
+        65,
+        "silver"
+       ],
+       [
+        28,
+        72,
+        "gold"
+       ],
+       [
+        80,
+        14,
+        "fiercest"
+       ],
+       [
+        80,
+        72,
+        "calmest"
+       ]
+      ],
+      "caption": "A column of ten metals from the most eager to react at the top (potassium) to the least at the bottom (gold)."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The rusting race",
+     "need": "Five clear jars or glasses, five plain iron nails (not shiny coated ones: if a nail looks silvery it has a zinc coat), tap water, salt, cooking oil, vinegar, a lid or a plate.",
+     "steps": [
+      {
+       "t": "Label the jars: dry, water, salt water, oil, vinegar. Put one nail in each."
+      },
+      {
+       "t": "Dry: nothing added; keep it covered by a plate. Water: cover the nail halfway with tap water. Salt water: dissolve a teaspoon of salt in half a cup of water and cover the nail halfway. Oil: rub the nail with cooking oil, then cover halfway with water. Vinegar: cover halfway with white vinegar (a grown-up pours)."
+      },
+      {
+       "t": "Look at them each day for a week at the same time. Write when each nail first shows an orange-brown patch."
+      },
+      {
+       "t": "At the end, look at the half of each nail that was in the air and the half in the liquid. Which part rusted most? A grown-up can help you wipe off a nail to see."
+      },
+      {
+       "t": "Optional: a grown-up cleans a dark brass lamp or an old copper coin with a paste of tamarind and salt, as many homes do. Watch the dark layer disappear."
+      }
+     ],
+     "record": [
+      {
+       "k": "firstWater",
+       "label": "Days until the nail in plain water first showed rust",
+       "unit": "days"
+      },
+      {
+       "k": "firstSalt",
+       "label": "Days until the nail in salt water first showed rust",
+       "unit": "days"
+      },
+      {
+       "k": "firstOil",
+       "label": "Days until the oiled nail first showed rust (write 0 if it never did)",
+       "unit": "days"
+      }
+     ],
+     "safety": "Nails have a sharp end: keep them in the jar and let a grown-up take them out. Wash your hands afterwards. Do not play with nail jars."
+    },
+    {
+     "type": "predict",
+     "q": "Which nail will start to rust first?",
+     "options": [
+      "The one in plain tap water",
+      "The one in salt water",
+      "The one coated in oil"
+     ],
+     "answer": 1,
+     "why": "The salted one usually leads, because dissolved salt helps electric charge move between spots on the metal, which speeds up the rusting. Rust needs both oxygen and water; the oiled nail is shut off from both. Many people guess plain water, which is a natural guess and it comes a close second."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Place on the reactivity ladder, 0 (gold) to 9 (potassium)",
+      "min": 0,
+      "max": 9,
+      "start": 3,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Gold: so unwilling to react that it is found as nuggets and stays shiny for thousands of years."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Silver: stays bright unless there is sulphur in the air, when it darkens: tarnish."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Copper: slowly turns green in air and rain, as on old bells and statues."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Iron: rusts when both water and oxygen are there."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Zinc: more eager than iron. A coat of zinc (galvanising) protects iron because the zinc rusts first, even if scratched."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Aluminium: very eager, but a thin skin of aluminium oxide forms at once and seals the rest from the air, so it lasts."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Magnesium: burns with a dazzling white flame when lit. A grown-up job, never a child's."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Calcium: reacts with water, and is a main part of bones and shells."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Sodium: soft enough to cut with a knife, and bursts into flame in water. Kept under oil in labs. Never at home."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Potassium: even fiercer than sodium. Never at home."
+       }
+      ]
+     },
+     "do": "Slide from gold up to potassium. Notice that iron, the metal most used in the world, is in the middle.",
+     "see": "The higher the metal, the more eagerly it gives up its electrons to oxygen and water. That order, the reactivity series, tells you how metals can be got out of rocks: gold can be picked up, iron needs a furnace, and aluminium needs electricity. It also tells you which metal will protect which."
+    },
+    {
+     "type": "know",
+     "title": "What rust is, and how metals protect themselves",
+     "text": "Rust is iron joined with oxygen and water. It needs both. Iron gives up its outermost electrons, which travel through the metal and through the wet salty film to a spot where oxygen takes them; that is why this is called an electrochemical process, and why salt, which carries charge, makes it faster. The rust that forms is crumbly and flakes off, so more and more of the iron is exposed until nothing is left.\n\nSome metals protect themselves. Aluminium and chromium form a skin of oxide that is thin, tight and does not flake. Stainless steel is iron with chromium (about a tenth or more), a recipe made in Sheffield, England, around 1913 by the metallurgist Harry Brearley. Zinc coating, called galvanising, protects iron because zinc is more eager and 'sacrifices' itself. Paint, oil and grease keep out water and air. In the world as a whole, rust costs a huge amount, in money and in broken bridges and pipes.",
+     "unit": "sci.chemistry.electrochemistry"
+    },
+    {
+     "type": "math",
+     "title": "Rust is heavier than the iron",
+     "text": "Your rusting nails get heavier, not lighter. Iron joins oxygen from the air and so the new stuff weighs more than the old. The simplest rust is iron oxide, Fe2O3. Two iron atoms weigh about 112 units and three oxygen atoms weigh 48 units, so the two together weigh 160. The numbers are in the ratio 112 to 48 to 160, or 7 to 3 to 10, with no weight lost.",
+     "worked": [
+      {
+       "t": "Rust has iron and oxygen in the ratio 7 to 3, so 7 of the 10 parts are iron. 10 kg of rust holds",
+       "eq": "10 × 7 ÷ 10 = 7 kg of iron"
+      },
+      {
+       "t": "To make 10 kg of rust you need 7 kg of iron and so this much oxygen from the air:",
+       "eq": "10 − 7 = 3 kg"
+      },
+      {
+       "t": "A rusting bridge has 700 kg of iron that all turns to this simple rust. The rust weighs",
+       "eq": "700 × 10 ÷ 7 = 1,000 kg"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A gate has 35 kg of iron. If it all rusted into simple rust, how heavy would the rust be?",
+       "a": "50 kg (35 × 10 ÷ 7).",
+       "hint": "Multiply by 10 and divide by 7."
+      },
+      {
+       "q": "Where did the extra weight come from?",
+       "a": "From oxygen in the air, which joined the iron.",
+       "hint": "Look at the ratio 7 to 3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The metalworkers of Zawar, Rajasthan, and the crucible steel makers of South India",
+     "when": "from about 2,000 years ago in the south (Kodumanal, Tamil Nadu); zinc at Zawar from about the twelfth century or earlier (dates debated)",
+     "where": "Zawar near Udaipur, Rajasthan; Kodumanal in Tamil Nadu; Konasamudram in Telangana",
+     "text": "Zinc is hard to make. Its ore must be heated beyond the point where zinc boils, so the metal turns to a gas and burns away as soon as it meets air. At Zawar, in Rajasthan, workers found a way: they heated the ore in sealed clay pots set up with a cool collecting tube pointing downward, so the zinc vapour could run into a cooler pot and turn to liquid metal. Archaeologists have found the furnaces, the broken retorts and huge heaps of waste, which show that zinc was made here on a large scale. In the south, in places such as Kodumanal in Tamil Nadu and later at Konasamudram in Telangana, smiths packed iron and plant material in sealed clay crucibles and heated them, so the iron took in a little carbon and became steel; the result was called wootz in the English texts, ukku in Telugu and Kannada, and urukku in Tamil. Blades made from this steel were famous across the world, and were sold to Persia and then made into the famed swords of Damascus.",
+     "credit": "The smiths are unnamed. Europe's own zinc smelting began in Bristol in the 1730s, and some historians think the Indian method influenced it, though this is debated. Michael Faraday and others in Britain tried to copy wootz in the early 1800s, and for a long time European metallurgists could not match it."
+    },
+    {
+     "type": "history",
+     "title": "The Delhi iron pillar",
+     "text": "In the Qutb complex at Mehrauli, in Delhi, stands an iron pillar about seven metres tall and weighing more than six tonnes. It is made of wrought iron, welded from many lumps, and has stood outdoors for about 1,600 years with only a little rust. A Sanskrit inscription in Gupta-period letters praises a king called Chandra, whom most scholars identify with Chandragupta II, who ruled about 375 to 415 CE. Where the pillar stood at first, and who moved it to Delhi and when, are debated. In 1997 a fence was put round it, to stop people from leaning against it with their arms behind, a custom said to bring luck, because it was slowly wearing the surface.",
+     "when": "about 400 CE"
+    },
+    {
+     "type": "open",
+     "q": "Why has the Delhi pillar rusted so little?",
+     "views": [
+      {
+       "who": "R. Balasubramaniam and colleagues (IIT Kanpur)",
+       "view": "The iron has a lot of phosphorus and little sulphur or manganese. They found that a thin film of an iron phosphate compound forms on the surface, which slows further rusting, and that it took time to build up."
+      },
+      {
+       "who": "Other metallurgists",
+       "view": "Say Delhi's weather is not very damp, so rust spreads slowly, and some suggest the oil and rubbing from centuries of visitors' hands also helped. They point out that the pillar does have rust patches and is not a miracle. Many such arguments are still open, and iron from other times and places has rusted away."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your five nail jars at the end of the week and write which rusted first. Add a line about how you would protect an iron gate at home or at a temple.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "plastic",
+   "n": 8,
+   "title": "A plastic made from milk",
+   "question": "What is a plastic, and how can milk become one?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A carry bag, a rubber band, a cotton shirt, a lac bangle, a strand of silk, a milk packet. All of them are made of very long molecules, thousands of small pieces joined end to end like a chain. Chemists call a long chain a polymer, from the Greek for 'many parts'. Some polymers grow in nature and some are made in factories. Today you make one from milk.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M9 40A3 3 0 1 0 15 40A3 3 0 1 0 9 40Z"
+       ],
+       [
+        "fill",
+        "M23 40A3 3 0 1 0 29 40A3 3 0 1 0 23 40Z"
+       ],
+       [
+        "fill",
+        "M37 40A3 3 0 1 0 43 40A3 3 0 1 0 37 40Z"
+       ],
+       [
+        "fill",
+        "M51 40A3 3 0 1 0 57 40A3 3 0 1 0 51 40Z"
+       ],
+       [
+        "fill",
+        "M65 40A3 3 0 1 0 71 40A3 3 0 1 0 65 40Z"
+       ],
+       [
+        "fill",
+        "M79 40A3 3 0 1 0 85 40A3 3 0 1 0 79 40Z"
+       ],
+       [
+        "fill",
+        "M93 40A3 3 0 1 0 99 40A3 3 0 1 0 93 40Z"
+       ],
+       [
+        "fill",
+        "M107 40A3 3 0 1 0 113 40A3 3 0 1 0 107 40Z"
+       ],
+       [
+        "thin",
+        "M15 40H23"
+       ],
+       [
+        "thin",
+        "M29 40H37"
+       ],
+       [
+        "thin",
+        "M43 40H51"
+       ],
+       [
+        "thin",
+        "M57 40H65"
+       ],
+       [
+        "thin",
+        "M71 40H79"
+       ],
+       [
+        "thin",
+        "M85 40H93"
+       ],
+       [
+        "thin",
+        "M99 40H107"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        24,
+        "one link = one small molecule"
+       ],
+       [
+        10,
+        60,
+        "join thousands: a polymer"
+       ]
+      ],
+      "caption": "A chain of small circles joined by lines, from left to right. Each circle is one small molecule, and the chain is the long molecule called a polymer.",
+      "moves": [],
+      "spins": [],
+      "pulses": [
+       {
+        "item": 0,
+        "dur": 1.0
+       },
+       {
+        "item": 1,
+        "dur": 1.1
+       },
+       {
+        "item": 2,
+        "dur": 1.2
+       },
+       {
+        "item": 3,
+        "dur": 1.3
+       },
+       {
+        "item": 4,
+        "dur": 1.4
+       },
+       {
+        "item": 5,
+        "dur": 1.5
+       },
+       {
+        "item": 6,
+        "dur": 1.6
+       },
+       {
+        "item": 7,
+        "dur": 1.7000000000000002
+       }
+      ]
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a plastic from milk",
+     "need": "One cup (about 240 mL) of whole milk, 4 teaspoons of white vinegar, a pan or microwave-safe bowl, a spoon, a clean cotton cloth or a tea strainer, a bowl, paper towels, a cutter or small lid to shape, a kitchen scale if possible.",
+     "steps": [
+      {
+       "t": "A grown-up warms the milk until steam rises but it is not boiling, and pours it into a bowl. You carry nothing hot."
+      },
+      {
+       "t": "You add the vinegar, 4 level teaspoons, and stir slowly for a minute. Watch: white lumps (curds) form and a thin watery liquid (whey) is left. Which is the plastic-to-be?"
+      },
+      {
+       "t": "A grown-up pours the mix through the cloth or strainer over a second bowl. The lumps stay on the cloth. Rinse them under cool water."
+      },
+      {
+       "t": "Squeeze the lumps in a paper towel until almost no liquid drips out. Weigh the wet lump if you can. Knead it like dough, press it into a small shape, and leave it on a plate somewhere dry and airy for 2 to 3 days."
+      },
+      {
+       "t": "Weigh the dried shape again. Test it: is it hard? Does it bend? Does it float on water? Never eat it."
+      }
+     ],
+     "record": [
+      {
+       "k": "wetG",
+       "label": "Weight of the wet lump",
+       "unit": "g"
+      },
+      {
+       "k": "dryG",
+       "label": "Weight of the dried shape",
+       "unit": "g"
+      },
+      {
+       "k": "days",
+       "label": "Days until it felt hard",
+       "unit": "days"
+      }
+     ],
+     "safety": "A grown-up does the hot milk. Do not taste or eat the curds or the dried plastic. If it grows mould in a damp place, throw it away."
+    },
+    {
+     "type": "predict",
+     "q": "What are the white lumps that form when the vinegar meets the warm milk?",
+     "options": [
+      "Fat from the milk",
+      "Protein from the milk that has clumped together",
+      "Salt from the vinegar"
+     ],
+     "answer": 1,
+     "why": "They are mostly a milk protein called casein, which clumps when the acid reaches it. The fat is caught in the lumps and the rest of the liquid, mostly water with milk sugar, is the whey. Many people guess fat, and some fat is indeed trapped in there, but the part that gives the 'plastic' its hold is protein."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Links in the chain",
+      "min": 1,
+      "max": 200,
+      "start": 1,
+      "unit": "links",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 link: the gas ethene (ethylene), which ripens fruit. Small and light."
+       },
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "2 to 4 links: gases like those in cooking gas (propane and butane)."
+       },
+       {
+        "at": [
+         5,
+         16
+        ],
+        "say": "5 to 16 links: liquids, such as petrol and kerosene."
+       },
+       {
+        "at": [
+         17,
+         60
+        ],
+        "say": "17 to 60 links: soft waxes, such as candle wax."
+       },
+       {
+        "at": [
+         61,
+         200
+        ],
+        "say": "61 to 200 and far beyond: tough solid plastic. Real polyethylene, in carry bags and bottles, has chains of thousands of links."
+       }
+      ]
+     },
+     "do": "Slide the chain length from one link up to 200 and read what the stuff is like.",
+     "see": "The same link, repeated, goes from a gas to a liquid to a wax to a plastic, only by being longer. Longer chains tangle more and hold on to each other, so they are stronger and melt at higher heat. That is a general idea, with exceptions in real plastics."
+    },
+    {
+     "type": "know",
+     "title": "Polymers, natural and made",
+     "text": "A polymer is a molecule built from many repeats of a smaller one, called a monomer. Nature makes many. Cotton and the wood of trees are cellulose, a chain of sugar units. Silk, wool and your own hair are proteins. Rubber is made from the milky sap (latex) of the rubber tree, which was planted for the first time on a commercial scale in India, in Kerala, in about 1902. Lac bangles are made of a resin made by tiny lac insects that live on trees: the insects make it for their own protection, and people have collected it in India for centuries, to make bangles, seals and shellac for wood.\n\nPeople learnt to make polymers too. In 1897 two Germans, Wilhelm Krische and Adolf Spitteler, made a hard stuff from milk casein and formaldehyde, called galalith, used for buttons. Leo Baekeland's Bakelite (1907) was the first fully man-made plastic. Polyethylene was first made in England in 1933, and nylon at the DuPont company in the USA in the 1930s, from the work of Wallace Carothers's team. Most plastics today come from oil. They are very useful, and they last for a very long time, which is the problem when they are thrown away.",
+     "unit": "sci.chemistry.polymers"
+    },
+    {
+     "type": "math",
+     "title": "How big is a long molecule?",
+     "text": "A chain's weight is the weight of one link times the number of links. The link of polyethylene is ethene, C2H4. Carbon atoms weigh 12 units and hydrogen atoms 1, so one link weighs 2 × 12 + 4 × 1 = 28 units. A chain of a thousand links is 28 × 1,000 = 28,000 units. A real plastic bag is made of chains of a few thousand links.",
+     "worked": [
+      {
+       "t": "One link, C2H4:",
+       "eq": "2 × 12 + 4 × 1 = 28"
+      },
+      {
+       "t": "A chain of 1,000 links:",
+       "eq": "28 × 1,000 = 28,000"
+      },
+      {
+       "t": "Your milk plastic lost water while it dried. If the wet lump was 40 g and the dried shape 20 g (made-up numbers), the share of weight lost is",
+       "eq": "(40 − 20) ÷ 40 = 0.5, or 50 per cent"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A chain of 5,000 links of ethene. How many units does it weigh?",
+       "a": "28 × 5,000 = 140,000.",
+       "hint": "Multiply the link weight by the number."
+      },
+      {
+       "q": "Your wet lump was {wetG} g and the dry shape {dryG} g. How much weight, as a share of the wet lump, was lost?",
+       "a": "({wetG} − {dryG}) ÷ {wetG}. This tells you the share that was water.",
+       "hint": "Subtract, then divide by the wet weight."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Stephanie Kwolek and Rajagopalan Vasudevan",
+     "when": "Kwolek 1923 to 2014; Vasudevan, active from the early 2000s",
+     "where": "Pennsylvania, USA; Madurai, Tamil Nadu",
+     "text": "In 1965 the American chemist Stephanie Kwolek, working at the DuPont company, found a thin cloudy liquid made of a polymer when she was looking for a strong light fibre. The story is told that others thought it was a failure, but she persuaded the technician to spin it, and it made a fibre stronger, weight for weight, than steel: Kevlar. It is used in bullet-resistant vests, ropes and sports gear. In Madurai, in Tamil Nadu, the chemistry professor Rajagopalan Vasudevan of the Thiagarajar College of Engineering found that waste plastic, shredded and melted into the hot stone and tar used for road-making, makes roads stronger and puts the waste to work. Many kilometres of roads in India have been built this way, and he was honoured with the Padma Shri in 2018.",
+     "credit": "The people who collect, sort and sell most of India's waste plastic are waste pickers, mostly poor and often women and children, and they are seldom named as part of the story of recycling."
+    },
+    {
+     "type": "history",
+     "title": "Four early plastics",
+     "text": "In 1862 Alexander Parkes in Britain showed 'Parkesine', made from cellulose. In 1869 John Wesley Hyatt in the USA made celluloid, which was first used as a replacement for ivory in billiard balls. Bakelite arrived in 1907, and was the first plastic that would not melt again once set. In India, the much older lac craft is why the word 'lac' shows up in 'shellac'. Each started as a search for a stuff to replace a scarce natural thing.",
+     "when": "1862 to 1907"
+    },
+    {
+     "type": "open",
+     "q": "What should we do about plastic waste?",
+     "views": [
+      {
+       "who": "Researchers such as Heather Leslie (the Netherlands)",
+       "view": "In 2022 her team reported tiny plastic particles in the blood of most of the people they tested. What this means for health is not yet known."
+      },
+      {
+       "who": "Groups that say reduce first",
+       "view": "India banned a list of single-use plastic items from 1 July 2022, and many groups say the first step is to make and use far less, and to reuse."
+      },
+      {
+       "who": "Plastics makers' groups and recyclers",
+       "view": "They point out that plastic keeps food and medicines safe and is light for transport, and argue for better collection and recycling. Research on plastics that rot, and on 'chemical recycling' that breaks plastic back to its links, is under way, and whether they can work at scale is still open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a recipe card for your milk plastic with your numbers and a drawing. Add one thing in your home you could use or reuse in place of a throw-away plastic one.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "n": 9,
+   "title": "Packs that go warm and packs that go cold",
+   "question": "Why do some reactions make heat and others take it in?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A hand warmer from the first-aid box. A cold pack for a bruise. A rice meal that keeps you warm from inside. All use reactions, and what is different is the energy that goes in or comes out. Breaking the joins between atoms takes energy, making new joins gives energy out, and the difference is what you feel as heat or cold. Last session you weighed a fizz; today you feel one with your own hand.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 60H112"
+       ],
+       [
+        "fill",
+        "M10 30H40"
+       ],
+       [
+        "fill",
+        "M80 50H110"
+       ],
+       [
+        "thin",
+        "M40 30Q60 10 80 50"
+       ],
+       [
+        "thin",
+        "M24 28V32"
+       ],
+       [
+        "red",
+        "M95 50V58"
+       ],
+       [
+        "thin",
+        "M70 20H86"
+       ],
+       [
+        "thin",
+        "M80 14L86 20L80 26"
+       ],
+       [
+        "soft",
+        "M25 52V32"
+       ],
+       [
+        "soft",
+        "M25 32L22 38"
+       ],
+       [
+        "soft",
+        "M25 32L28 38"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        24,
+        "start"
+       ],
+       [
+        86,
+        46,
+        "end"
+       ],
+       [
+        30,
+        70,
+        "give out more than put in: warm"
+       ],
+       [
+        30,
+        78,
+        "put in more: cold"
+       ]
+      ],
+      "caption": "A path over a hill from a high start to a lower end, showing a reaction that gives out energy and gets warm. If the end were higher than the start it would take in energy and feel cold."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A cold reaction and a warm reaction",
+     "need": "A thermometer for the kitchen or a clean digital one (or your finger), two clean glass jars or cups, baking soda, white vinegar (or citric acid, sold as nimbu ke phool, if you have it), a pad of plain fine steel wool with no soap, salt, a pair of kitchen gloves, a clock, a spoon, a plate.",
+     "steps": [
+      {
+       "t": "Cold: put half a cup of cool water in a jar and write the starting temperature. A grown-up adds 3 tablespoons of vinegar, and you add 1 teaspoon of baking soda, stir, and watch the fizz. Take the lowest temperature you see in the next minutes. If you have citric acid, try a teaspoon of it in the water plus a teaspoon of baking soda instead."
+      },
+      {
+       "t": "Warm: a grown-up wearing gloves tears a small piece of steel wool (the size of a plum), dips it in vinegar for one minute and squeezes it dry. This takes off the coating that stops rust. Put the steel wool around the thermometer's tip in the second jar, add a pinch of salt, cover with a plate, and wait."
+      },
+      {
+       "t": "Read the temperature after 5 minutes, 10 minutes and 15 minutes. Write the highest."
+      },
+      {
+       "t": "Feel the outside of each jar with the back of your hand: which feels colder and which warmer than the room?"
+      },
+      {
+       "t": "A grown-up throws away the steel wool and rinses the jars. Do not use the pad for dishes."
+      }
+     ],
+     "record": [
+      {
+       "k": "startC",
+       "label": "Starting temperature of the cold test",
+       "unit": "°C"
+      },
+      {
+       "k": "coldC",
+       "label": "Lowest temperature of the cold test",
+       "unit": "°C"
+      },
+      {
+       "k": "warmC",
+       "label": "Highest temperature of the steel wool test",
+       "unit": "°C"
+      }
+     ],
+     "safety": "A grown-up handles the steel wool, wearing gloves, as the fibres can prick. Do not touch eyes. The fizzing is for the grown-up to pour. The changes in temperature can be small, a few degrees, so a good thermometer helps."
+    },
+    {
+     "type": "predict",
+     "q": "Rusting is a slow reaction. Does it give out any heat?",
+     "options": [
+      "Yes, but so slowly you do not usually notice",
+      "No, rusting needs heat to be put in",
+      "It gets very hot, like fire"
+     ],
+     "answer": 0,
+     "why": "It does give out heat, but slowly, so the iron stays about the same temperature as the air. When rusting is made faster, as in steel wool dipped in vinegar, or in the iron powder inside a hand-warmer packet, you can feel the warmth. Burning is the same joining of iron or carbon with oxygen, only much faster. Most people say no, because we only think of fire as the thing that makes heat."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Energy given out minus energy taken in (made-up units)",
+      "min": -10,
+      "max": 10,
+      "start": 0,
+      "unit": "units",
+      "show": [
+       {
+        "at": [
+         -10,
+         -1
+        ],
+        "say": "Less than zero: the reaction took in more energy than it gave out, so it took heat from its surroundings and the surroundings felt cold. Chemists call this endothermic. Your baking soda and vinegar was like this."
+       },
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Zero: no energy left over, no change in temperature."
+       },
+       {
+        "at": [
+         1,
+         10
+        ],
+        "say": "More than zero: the reaction gave out more than it took in, and the extra goes into the surroundings as heat. Chemists call this exothermic. Your steel wool was like this, and so are burning and rusting."
+       }
+      ]
+     },
+     "do": "Slide from the cold end to the warm end and read what is said.",
+     "see": "The numbers are only to show the idea. Every reaction has its own number, and it can be measured, which is how a hand-warmer is designed to give out a chosen amount of heat. Energy is not made or lost: it moves from the stuff to its surroundings, or the other way."
+    },
+    {
+     "type": "know",
+     "title": "Where the heat comes from",
+     "text": "To start a reaction you must break old joins, and that takes energy. When new joins form, energy comes out. If more comes out than went in, the extra warms the surroundings: that is an exothermic reaction. Burning, rusting, and the slow burning of food in the cells of your body, called respiration, are all exothermic. Respiration is why you stay at about 37 °C. If less comes out than went in, energy is taken from the surroundings and things feel cold: that is endothermic. Cold packs in first-aid boxes usually dissolve a salt such as ammonium nitrate in water, which takes in energy. Baking, plant photosynthesis, and the reaction of your baking soda in vinegar all take in energy.\n\nEven a reaction that gives out energy often needs a small push to start, like a match for a fire. This starting push is called the activation energy, and it is why paper does not burst into flame by itself in the air even though it is ready to burn. The next session is about helpers that lower that push. Energy is never created or destroyed, only moved, which is the law of conservation of energy. Notice it sits beside the law of conservation of mass from session 6. In the Cooking journey you saw heat at work in food.",
+     "unit": "sci.chemistry.reaction-energy"
+    },
+    {
+     "type": "math",
+     "title": "How much energy is that?",
+     "text": "The heat taken in or given out by water is: mass of water in grams, times 4.2, times the change in temperature in °C. The 4.2 is the number of joules needed to warm one gram of water by one degree. A joule is a small unit of energy. A kilocalorie (what food labels call a 'calorie') is about 4,200 joules.",
+     "worked": [
+      {
+       "t": "100 g of water cooled by 5 °C has given up energy of about",
+       "eq": "100 × 4.2 × 5 = 2,100 joules"
+      },
+      {
+       "t": "In kilocalories, divide by 4,200:",
+       "eq": "2,100 ÷ 4,200 = 0.5 kilocalorie"
+      },
+      {
+       "t": "A banana holds about 100 kilocalories (it varies). That is about this many times the energy of your cold pack:",
+       "eq": "100 ÷ 0.5 = 200 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Half a cup is about 120 g of water. Your cold test went from {startC} to {coldC} °C. About how many joules were taken in?",
+       "a": "120 × 4.2 × ({startC} − {coldC}). The cold-pack water, remember, is only part of the story, as the soda and the vinegar are also in the jar; a rough answer is fine.",
+       "hint": "Find the change in temperature first."
+      },
+      {
+       "q": "200 g of water warms from 25 to 35 °C. About how many joules went in?",
+       "a": "200 × 4.2 × 10 = 8,400 joules.",
+       "hint": "The change is 10 °C."
+      }
+     ],
+     "unit": "sci.energy.heat"
+    },
+    {
+     "type": "people",
+     "who": "Émilie du Châtelet",
+     "when": "1706 to 1749",
+     "where": "Paris and Cirey, France",
+     "text": "Émilie du Châtelet studied mathematics and physics in a time when women were barred from the scientific academies. She translated Isaac Newton's great book, the Principia, into French, with her own explanations and corrections, and her translation, published after her death, is still the French standard. She also wrote a book of physics lessons for her son. She argued, from experiments by Willem 's Gravesande in which brass balls were dropped into soft clay, that the energy of a moving thing grows with the square of its speed: double the speed and the energy is four times as big, the idea that later became kinetic energy and the law of conservation of energy.",
+     "credit": "Her ideas were mostly credited to the men whose experiments she explained, and for a long time she was remembered as the friend of the writer Voltaire. Voltaire is said to have called her a great man whose only fault was being a woman, which shows what he thought of her mind and what he thought of women."
+    },
+    {
+     "type": "history",
+     "title": "Joule and the honeymoon waterfall",
+     "text": "James Joule, the son of a brewer in Salford, England, spent the 1840s showing in careful experiments that work, heat and electricity are forms of one thing, and that when one goes, the same amount of another appears. He turned paddles in water and measured how much it warmed. It was reported that on his honeymoon in 1847 he took a thermometer to a waterfall in the Alps, to see if the water was warmer at the bottom. The unit of energy is named the joule. Others, such as Julius von Mayer and Hermann Helmholtz, reached the idea at the same time, and who should get the credit was argued about.",
+     "when": "1840s"
+    },
+    {
+     "type": "open",
+     "q": "What is the best way to store energy so that we can use solar power at night?",
+     "views": [
+      {
+       "who": "Makers of batteries such as the lithium-ion type",
+       "view": "The lithium-ion battery won the 2019 Nobel Prize in Chemistry for John Goodenough, Stanley Whittingham and Akira Yoshino. Batteries are good for small and medium amounts, but costly in the amounts a country would need, and they use mined metals."
+      },
+      {
+       "who": "Builders of pumped-storage hydro plants",
+       "view": "Pump water uphill when power is cheap, and let it fall back through turbines when it is needed. India has such plants, one at Kadamparai in Tamil Nadu. They need the right hills and valleys."
+      },
+      {
+       "who": "Researchers on fuels made from sunlight and water, such as hydrogen",
+       "view": "Can store huge amounts of energy for long times, but making, storing and using hydrogen currently wastes a lot of energy, and the best methods are still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two thermometer readings as a little graph with time across and temperature up. Write which jar was cold and which warm, and where the energy went.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "enzymes",
+   "n": 10,
+   "title": "Helpers that make slow things fast",
+   "question": "How do catalysts and enzymes make slow things quick, and how does your body use them?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Chew a piece of plain rice or roti for a few minutes and it starts to taste sweet. Nothing sweet was added. Something in your spit is turning the starch into sugar, and without it you would take weeks to digest your food. Reactions happen at a speed. A catalyst is a helper that makes a reaction faster without being used up, and the catalysts that living beings make are called enzymes. Last session you met the energy hill; helpers lower that hill.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 60H112"
+       ],
+       [
+        "fill",
+        "M10 34H36"
+       ],
+       [
+        "fill",
+        "M84 50H110"
+       ],
+       [
+        "thin",
+        "M36 34Q60 6 84 50"
+       ],
+       [
+        "thin",
+        "M36 34Q60 18 84 50"
+       ],
+       [
+        "dark",
+        "M59.5 20A0.5 0.5 0 1 0 60.5 20A0.5 0.5 0 1 0 59.5 20Z"
+       ],
+       [
+        "red",
+        "M58 14A2 2 0 1 0 62 14A2 2 0 1 0 58 14Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        24,
+        "start"
+       ],
+       [
+        80,
+        44,
+        "end"
+       ],
+       [
+        34,
+        70,
+        "a catalyst lowers the hill"
+       ]
+      ],
+      "caption": "Two paths from a high start to a lower end. The top path goes over a high hill. A lower, second path shows a catalyst making the hill smaller. A small dot rolls over the lower path.",
+      "moves": [
+       {
+        "item": 6,
+        "path": "M36 34Q60 18 84 50",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "spins": [],
+      "pulses": []
+     }
+    },
+    {
+     "type": "try",
+     "title": "Bubbling potato and sweet rice",
+     "need": "3 per cent hydrogen peroxide from a chemist (a small brown bottle; a grown-up handles it), a raw potato, a boiled potato (cold), two clear cups, a small spoon, a clock, and a piece of plain cooked rice or a small bit of plain roti.",
+     "steps": [
+      {
+       "t": "A grown-up pours 2 tablespoons of hydrogen peroxide into each of two cups. Never mix it with vinegar or any cleaner."
+      },
+      {
+       "t": "Drop a thumbnail-sized piece of raw potato into the first cup, and a piece of boiled potato into the second. Watch for bubbles for one minute. Write how many bubbles you see and how fast."
+      },
+      {
+       "t": "Raw potato holds many enzymes called catalase, that break hydrogen peroxide into water and oxygen gas; the bubbles are the oxygen. Heating changes the shape of enzymes so that they stop working."
+      },
+      {
+       "t": "Now chew a small piece of plain rice or roti, slowly, for three minutes without swallowing it early. At what moment does the taste change, if at all? (If you do not notice, try three minutes more.)"
+      },
+      {
+       "t": "A grown-up pours the peroxide down the sink with lots of water, and rinses the cups."
+      }
+     ],
+     "record": [
+      {
+       "k": "rawBubbles",
+       "label": "Bubbles from the raw potato (none, a few, lots)",
+       "unit": ""
+      },
+      {
+       "k": "boiledBubbles",
+       "label": "Bubbles from the boiled potato (none, a few, lots)",
+       "unit": ""
+      },
+      {
+       "k": "riceMin",
+       "label": "Minutes until the rice began to taste sweet (write 0 if you did not notice)",
+       "unit": "min"
+      }
+     ],
+     "safety": "Hydrogen peroxide is for the grown-up to pour. Keep it away from eyes and wash splashes off straight away. Do not taste it. Never mix it with vinegar or with any cleaning liquid. Eat only the plain rice or roti."
+    },
+    {
+     "type": "predict",
+     "q": "A piece of potato that has been boiled goes into the hydrogen peroxide. What happens compared to raw potato?",
+     "options": [
+      "More bubbles",
+      "The same",
+      "Few or no bubbles"
+     ],
+     "answer": 2,
+     "why": "Few or none. Boiling changes the shape of the enzymes in the potato, and an enzyme with the wrong shape cannot do the work. It is like a key that has been bent. Nothing about the potato's atoms changed; the enzymes' fold did."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature of the cell or test tube",
+      "min": 0,
+      "max": 80,
+      "start": 37,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Cold: the molecules move slowly and meet slowly, so enzymes work slowly. Food in the fridge keeps because of this."
+       },
+       {
+        "at": [
+         11,
+         30
+        ],
+        "say": "Cool: the work speeds up as it warms. For many ordinary reactions, speed roughly doubles with each 10 °C."
+       },
+       {
+        "at": [
+         31,
+         42
+        ],
+        "say": "Around 37 °C: the temperature of your body and about the best for most human enzymes."
+       },
+       {
+        "at": [
+         43,
+         60
+        ],
+        "say": "Hot: most human enzymes lose their shape here. Fever above 41 °C is dangerous partly for this reason."
+       },
+       {
+        "at": [
+         61,
+         80
+        ],
+        "say": "Very hot: the enzymes of most animals and plants have folded apart. But some bacteria in hot springs have enzymes that work best at 70 °C and above."
+       }
+      ]
+     },
+     "do": "Move from 0 to 80 and notice the peak.",
+     "see": "Warmer helps up to a point, then the enzymes lose their folded shape and the reaction stops. That peak is why a fever matters, why we cook food and why cold slows decay. The bands are rough: different enzymes have different best temperatures."
+    },
+    {
+     "type": "know",
+     "title": "Catalysts and enzymes",
+     "text": "A catalyst is a stuff that makes a reaction faster by giving it an easier route, a lower hill, and is left unchanged at the end, so a little can work many times. Platinum and palladium in a car's exhaust pipe turn poisonous gases into less harmful ones. Iron helps nitrogen from the air join with hydrogen to make ammonia for fertiliser, in a process worked out by Fritz Haber and Carl Bosch in the early 1900s. It feeds many people, yet Haber also led the development of poison gas in the First World War, and the fertiliser it makes can pollute water.\n\nLiving things make their own catalysts, called enzymes, which are proteins folded into shapes with a pocket that fits the stuff to be changed. Each enzyme usually does one job, but does that job millions of times faster than it would happen alone. Amylase in your spit and your gut breaks starch into sugars. Pepsin in the stomach cuts proteins, working in acid. Lactase splits milk sugar; most adults in the world make less lactase than children do, which is why many people feel unwell on drinking a lot of fresh milk, while curd, in which bacteria have already used up part of the milk sugar, is often easier. Papaya's papain is the reason raw papaya has long been used to tenderise meat, and pineapple's bromelain is why fresh pineapple stops jelly from setting.",
+     "unit": "sci.life-chemistry.enzymes"
+    },
+    {
+     "type": "math",
+     "title": "Doubling for each ten degrees",
+     "text": "For many reactions, the speed roughly doubles for each 10 °C of warming, though some triple. This is a rule of thumb, and it stops working for enzymes once they fold apart. Doubling again and again is a multiplication by 2 each time, which is how things can grow very fast.",
+     "worked": [
+      {
+       "t": "From 20 °C to 30 °C: one doubling, so",
+       "eq": "2 times as fast"
+      },
+      {
+       "t": "From 20 °C to 40 °C: two doublings, so",
+       "eq": "2 × 2 = 4 times as fast"
+      },
+      {
+       "t": "From 20 °C to 60 °C: four doublings, so",
+       "eq": "2 × 2 × 2 × 2 = 16 times as fast (for a plain reaction, not for enzymes)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A reaction takes 64 minutes at 20 °C. Using the doubling rule, how long at 40 °C?",
+       "a": "16 minutes (64 ÷ 4).",
+       "hint": "Two doublings halve the time twice."
+      },
+      {
+       "q": "Why would the doubling rule fail for the amylase in your spit at 70 °C?",
+       "a": "Because the enzyme's shape comes apart and the enzyme stops working.",
+       "hint": "Think of the boiled potato."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Kamala Sohonie and Maud Menten",
+     "when": "Sohonie 1911 to 1998; Menten 1879 to 1960",
+     "where": "Indore, Bangalore and Cambridge; Ontario, Berlin and Pittsburgh",
+     "text": "Kamala Sohonie studied chemistry at Bombay and applied to the Indian Institute of Science in Bangalore, where, it is reported, the director C. V. Raman at first refused to take her because she was a woman. She did not give up: she asked again and was taken on, on probation. She went on to Cambridge, where in 1939 she earned a PhD for work on enzymes in plants, including a cell enzyme found in all plants she tested. Back in India she studied the nutrition of everyday food; one of her projects was neera, the sweet sap from palm trees, which she showed is rich in vitamins and can help children who do not get enough food. Maud Menten, a Canadian doctor and scientist, worked in Berlin in 1913 with Leonor Michaelis, and the Michaelis–Menten equation they gave still describes how the speed of an enzyme changes with how much of its food is around. She later made important findings on the kidney and the blood.",
+     "credit": "Kamala Sohonie is said to have been the first Indian woman to earn a doctorate in a science subject; she had to protest to be allowed in. Menten spent much of her life teaching and working in jobs with lower rank and pay than her ability deserved, and the equation carries Michaelis's name first. Alice Chien, a scientist in the USA, in 1976 isolated the heat-proof enzyme from hot-spring bacteria that later made the PCR test possible, and her name is less known than the test's inventor's."
+    },
+    {
+     "type": "history",
+     "title": "Chemistry without a cell",
+     "text": "In the 1800s many scientists, including Louis Pasteur, held that fermentation, the turning of sugar to alcohol by yeast, could only happen inside living cells. In 1897 the German chemist Eduard Buchner ground up yeast, strained out every cell, added a lot of sugar to the juice to keep it from going bad, and found that it still fermented. Something in the juice, an enzyme, did the work without life being present. He won the Nobel Prize in Chemistry in 1907. The word 'enzyme', 'in yeast', had been used since 1877. The yeast cells, of course, still had to make the enzymes in the first place: the someones were working all along.",
+     "when": "1877 to 1907"
+    },
+    {
+     "type": "open",
+     "q": "What came first: the helpers, or the instructions for making them?",
+     "views": [
+      {
+       "who": "Researchers of the 'RNA world' idea (such as Walter Gilbert, who gave it the name in 1986, and Jack Szostak)",
+       "view": "Since Thomas Cech and Sidney Altman found in the 1980s that RNA can be a catalyst too, it is possible that early life began with RNA doing both jobs: holding information and speeding up reactions."
+      },
+      {
+       "who": "Researchers who think metabolism came first (such as Günter Wächtershäuser and Nick Lane)",
+       "view": "Argue that small reactions on mineral surfaces, perhaps at vents in the sea floor, got going first, and that the molecules for information came later."
+      },
+      {
+       "who": "Everyone",
+       "view": "Nobody was there, and no group has made a living cell from scratch. The question is open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a test you could do to see how temperature changes how fast potato bubbles (what you would change, what you would measure and what must stay the same).",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "n": 11,
+   "title": "Dirty water and clean water",
+   "question": "What chemistry cleans water, and what chemistry spoils it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In many Indian homes water is kept in a clay matka, and its surface is cool because water slowly seeps through the clay and cools it as it dries. Some homes also keep water in a copper pot or put a cloth over the mouth of a vessel. All this knowledge is chemistry: filtering, settling, killing germs and keeping them out. Water can look clear and still be unsafe; it can look dirty and be nearly safe. You need the science to know which.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M44 8L40 62H80L76 62"
+       ],
+       [
+        "thin",
+        "M44 8H76"
+       ],
+       [
+        "soft",
+        "M42 26H78V34H42Z"
+       ],
+       [
+        "fill",
+        "M41 36H79V46H41Z"
+       ],
+       [
+        "dark",
+        "M40 48H80V56H40Z"
+       ],
+       [
+        "thin",
+        "M60 62V72"
+       ],
+       [
+        "thin",
+        "M56 68L60 72L64 68"
+       ]
+      ],
+      "text": [
+       [
+        86,
+        24,
+        "cloth"
+       ],
+       [
+        86,
+        36,
+        "sand"
+       ],
+       [
+        86,
+        44,
+        "charcoal"
+       ],
+       [
+        86,
+        53,
+        "gravel"
+       ],
+       [
+        10,
+        14,
+        "muddy water"
+       ],
+       [
+        10,
+        72,
+        "clear water"
+       ]
+      ],
+      "caption": "A funnel filled in layers: cloth on top, then sand, charcoal and gravel. Muddy water goes in the top and clearer water comes out of the bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Settle it, then filter it",
+     "need": "Two jars of the same size, muddy water (stir a few spoons of garden soil into a bucket of tap water), a pinch of phitkari (alum), a clock, a plastic bottle with the bottom cut off by a grown-up, a clean cloth, clean sand, small gravel, crushed charcoal (a grown-up can crush it; the black charcoal from a stove, not barbecue lighter blocks), a cup.",
+     "steps": [
+      {
+       "t": "Fill both jars with the same amount of muddy water. Stir each. Put a pinch of phitkari powder in the second only, and stir slowly for one minute."
+      },
+      {
+       "t": "Stand both jars still. Look at them every 10 minutes. Write down the time when each jar first looks clear."
+      },
+      {
+       "t": "Make a filter: stand the cut bottle upside down in a cup, with its neck pointing down. Put the cloth in the neck, then layers: charcoal, then sand, then gravel (gravel on top). Rinse it first with clean water."
+      },
+      {
+       "t": "Pour some of the muddy water through slowly. How does the water that comes out compare with what went in?"
+      },
+      {
+       "t": "Do not drink any of it. A grown-up should boil any water for drinking, and the filter is only a model."
+      }
+     ],
+     "record": [
+      {
+       "k": "settleMin",
+       "label": "Minutes before the plain muddy jar looked clear (write 120 if it was still cloudy at 2 hours)",
+       "unit": "min"
+      },
+      {
+       "k": "alumMin",
+       "label": "Minutes before the phitkari jar looked clear",
+       "unit": "min"
+      },
+      {
+       "k": "filterClear",
+       "label": "Did the filtered water look clear? (yes, a little, no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not drink the water you made, even if it looks clear: it can still carry germs and dissolved chemicals. A grown-up cuts the bottle. A grown-up crushes the charcoal."
+    },
+    {
+     "type": "predict",
+     "q": "You clean muddy water until it looks perfectly clear. Is it safe to drink?",
+     "options": [
+      "Yes, clear water is clean water",
+      "Not necessarily: germs and dissolved chemicals can be there",
+      "No, because filters make water poison"
+     ],
+     "answer": 1,
+     "why": "Clear is not the same as safe. Germs are too small to see, and some harmful chemicals (like fluoride and arsenic, found in groundwater in parts of India) dissolve and give no colour or taste. A filter removes only what is bigger than its gaps, and the sand, charcoal and cloth in your bottle take out only some of the rest. Most people are surprised that dirty is not the opposite of clean."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Cleaning steps taken",
+      "min": 0,
+      "max": 4,
+      "start": 0,
+      "unit": "steps",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Step 0: muddy river or tank water. Mud, leaves, germs, maybe dissolved chemicals."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Step 1: let it settle, or use alum. The specks of clay carry a negative charge and push each other apart. The aluminium in alum has a positive charge and cancels it, so the specks stick together in clumps and sink."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Step 2: filter through sand. Takes out the finer bits. Many germs are still there."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Step 3: charcoal. The huge surface inside charcoal holds some smelly and coloured molecules (this is called adsorption). It does not take out all dissolved chemicals."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Step 4: kill the germs: boil for a rolling minute, or add chlorine, or put water in clear bottles in strong sunlight for many hours (the Swiss institute Eawag developed this for places without fuel). Dissolved poisons such as arsenic still need special treatment."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 4 and read what each step does and what it leaves behind.",
+     "see": "Each step takes out a different thing. Settling and filtering remove specks, charcoal removes some smells and colours, and killing germs needs boiling, chlorine or strong sunlight. No one step does everything, which is why cities use all of them in turn."
+    },
+    {
+     "type": "know",
+     "title": "The chemistry of clean water",
+     "text": "Clay specks in water carry an electric charge that keeps them apart, so they hang there for days. Alum, phitkari (potassium aluminium sulphate), carries the opposite charge and joins them into clumps called floc, which sink. Cities use a form of this on huge scales. A traditional way in India, still used in villages in the south, was to rub the seed of the nirmali tree (Strychnos potatorum, called thetran kottai in Tamil) inside a clay pot. Studies suggest proteins in the seed help clay specks stick together, in a similar way.\n\nBoiling kills most germs, and chlorine, added to city water since the early 1900s, keeps killing them as the water travels. In 1854 in London, the doctor John Snow showed that a cholera outbreak was spread by water from a single pump, which helped to end the old belief that the disease came from bad air.\n\nSome of the worst dangers are dissolved and invisible. In parts of West Bengal and Bangladesh, and some other states, groundwater has arsenic that came out of the rocks, and long drinking of it harms health. Keeping water safe means testing, not just looking. And the chemicals we release can travel far: in 1974 Mario Molina and Sherwood Rowland showed that gases called CFCs from old fridges and sprays could destroy ozone high in the air, which blocks harmful sunlight. The world agreed in 1987 to stop making them, in the Montreal Protocol, and the ozone layer has begun to mend. It is a rare story of chemistry harming and then healing.",
+     "unit": "sci.water.water-at-home"
+    },
+    {
+     "type": "math",
+     "title": "Very small amounts",
+     "text": "Chemists measure very small amounts of harmful stuff in water: milligrams (thousandths of a gram) or micrograms (millionths of a gram) per litre. A common limit for arsenic in drinking water, used by the World Health Organization and by India's standards, is 10 micrograms per litre. 1,000 micrograms make one milligram.",
+     "worked": [
+      {
+       "t": "10 micrograms per litre. How many litres have 1,000 micrograms (1 milligram) at that level?",
+       "eq": "1,000 ÷ 10 = 100 litres"
+      },
+      {
+       "t": "A matka holds about 20 litres. How many matkas is that?",
+       "eq": "100 ÷ 20 = 5 matkas"
+      },
+      {
+       "t": "A 1,000 litre tank at exactly the limit holds this much arsenic:",
+       "eq": "1,000 × 10 = 10,000 micrograms = 10 milligrams"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The phitkari jar cleared in {alumMin} minutes and the plain jar in {settleMin}. How many times faster was it?",
+       "a": "{settleMin} ÷ {alumMin}.",
+       "hint": "Divide the longer time by the shorter."
+      },
+      {
+       "q": "A 200 litre drum at 10 micrograms per litre holds how many milligrams?",
+       "a": "200 × 10 = 2,000 micrograms = 2 milligrams.",
+       "hint": "Multiply, then convert."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "people",
+     "who": "Susan Solomon, and Dipankar Chakraborti",
+     "when": "Solomon born 1956; Chakraborti active from the 1980s",
+     "where": "Antarctica and the USA; Kolkata, West Bengal",
+     "text": "In 1986 the American chemist Susan Solomon, who had led a team to Antarctica to measure, worked out how the chlorine from CFCs, on the surfaces of icy clouds in the freezing polar night, turns into forms that destroy ozone in the spring sunlight, and explained the 'ozone hole' the British Antarctic Survey team of Joe Farman, Brian Gardiner and Jonathan Shanklin had found in 1985. Her explanation was later confirmed by measurements. In West Bengal, the doctor K. C. Saha reported people with arsenic skin sores from tube-well water in the 1980s, and the chemist Dipankar Chakraborti of Jadavpur University in Kolkata led years of testing of wells across Bengal and neighbouring areas, finding arsenic in huge numbers of wells and showing how many people were drinking it.",
+     "credit": "In both cases the first signs were found by people far from the scientists: the Japanese researcher Shigeru Chubachi had also seen low ozone in Antarctica in 1984, and villagers and local doctors in Bengal saw the sores before the cause was known. Their names are not as well known as the later prizes."
+    },
+    {
+     "type": "history",
+     "title": "Indian water wisdom",
+     "text": "Old Indian texts, among them those attributed to the physician Sushruta, are said to describe ways to make water fit to drink: boil it, heat it in sunlight, dip a heated piece of iron or a hot stone in it, filter it through sand and gravel, and use the nirmali seed to settle it. Stepwells (baoli, vav) kept water cool in dry lands, and tank-building, including the great eris (tanks) of Tamil Nadu, collected rain and let silt settle. These are often described, but how widely each was used and how well it worked is not always known from the records.",
+     "when": "ancient and medieval; texts are hard to date"
+    },
+    {
+     "type": "open",
+     "q": "Should every home use an RO water purifier?",
+     "views": [
+      {
+       "who": "The National Green Tribunal of India (2019)",
+       "view": "Told the government to stop the use of RO (reverse osmosis) purifiers in places where the dissolved salts in the supply are below 500 milligrams in a litre, because RO wastes a lot of water, and it takes away useful minerals along with the harmful ones."
+      },
+      {
+       "who": "Public health researchers and RO supporters",
+       "view": "Say that in places where groundwater has too much arsenic, fluoride or salt, RO may be one of the few ways to make water safe, and that cheap, safe supply for everyone is what matters. How to balance waste and safety is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your filter and label the layers. Write a rule you would teach a younger child: three things that make water safe, and one thing a clear glass cannot tell you.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "invent",
+   "n": 12,
+   "title": "My chemistry notebook and a safe invention",
+   "question": "What can I invent with what I have learned, and how do I know it works?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have separated a mix, filled a glass to saturation, built molecules from dough, coloured a cabbage, weighed a fizz, raced rusting nails, made plastic from milk, felt a cold and a warm reaction, tried a potato and a rice grain, and cleaned muddy water. Now the final job of a chemist: to turn what you know into something that works, and to prove it with a fair test. Each of the boxes below is a tool you now own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 8H32V26H6Z"
+       ],
+       [
+        "thin",
+        "M34 8H60V26H34Z"
+       ],
+       [
+        "thin",
+        "M62 8H88V26H62Z"
+       ],
+       [
+        "thin",
+        "M90 8H116V26H90Z"
+       ],
+       [
+        "thin",
+        "M6 30H32V48H6Z"
+       ],
+       [
+        "thin",
+        "M34 30H60V48H34Z"
+       ],
+       [
+        "thin",
+        "M62 30H88V48H62Z"
+       ],
+       [
+        "thin",
+        "M90 30H116V48H90Z"
+       ],
+       [
+        "thin",
+        "M6 52H32V70H6Z"
+       ],
+       [
+        "thin",
+        "M34 52H60V70H34Z"
+       ],
+       [
+        "thin",
+        "M62 52H88V70H62Z"
+       ],
+       [
+        "thin",
+        "M90 52H116V70H90Z"
+       ]
+      ],
+      "text": [
+       [
+        9,
+        19,
+        "mixtures"
+       ],
+       [
+        37,
+        19,
+        "solutions"
+       ],
+       [
+        65,
+        19,
+        "elements"
+       ],
+       [
+        93,
+        19,
+        "molecules"
+       ],
+       [
+        9,
+        41,
+        "acids"
+       ],
+       [
+        37,
+        41,
+        "reactions"
+       ],
+       [
+        65,
+        41,
+        "rust"
+       ],
+       [
+        93,
+        41,
+        "plastic"
+       ],
+       [
+        9,
+        63,
+        "energy"
+       ],
+       [
+        37,
+        63,
+        "enzymes"
+       ],
+       [
+        65,
+        63,
+        "water"
+       ],
+       [
+        93,
+        63,
+        "you"
+       ]
+      ],
+      "caption": "Twelve boxes in three rows: mixtures, solutions, elements, molecules, acids, reactions, rust, plastic, energy, enzymes, water, and a last box for you."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Invent, test, repeat",
+     "need": "Pick ONE of four ideas and gather its things. A: cabbage-juice test strips (strips of coffee filter paper soaked in strong cabbage juice and dried in the sun, round-ended scissors, six home liquids). B: a better water filter (your cut bottle, with a layer you change). C: a coloured milk plastic (add a pinch of turmeric or a spoon of beetroot juice, using last time's recipe, and compare). D: a longer-lasting cold pack (change the amount of baking soda or the vinegar and measure the temperature).",
+     "steps": [
+      {
+       "t": "Write your question in one line, such as: does a thicker sand layer make the water clearer? Write what you think will happen."
+      },
+      {
+       "t": "Choose ONE thing to change and keep everything else the same. This is called a fair test. Write what you will change, what you will measure and what you will keep the same."
+      },
+      {
+       "t": "Run your test three times, with a grown-up for any hot, fizzing or cutting step, and write down each number. Do it again rather than rubbing out a number that looks odd."
+      },
+      {
+       "t": "Find the average of your three numbers, and the biggest and smallest."
+      },
+      {
+       "t": "Show someone at home your invention and tell them what you found, including what did not work."
+      }
+     ],
+     "record": [
+      {
+       "k": "inventionName",
+       "label": "Name of your invention (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "run1",
+       "label": "Result of run 1 (a number)",
+       "unit": ""
+      },
+      {
+       "k": "run2",
+       "label": "Result of run 2 (a number)",
+       "unit": ""
+      },
+      {
+       "k": "run3",
+       "label": "Result of run 3 (a number)",
+       "unit": ""
+      }
+     ],
+     "safety": "Only mild kitchen stuff: no flame, no mains electricity, no sharp tools by the child, no cleaning products. A grown-up does the hot, fizzing and cutting steps and gives you the measuring and the recording."
+    },
+    {
+     "type": "predict",
+     "q": "You run your test three times, exactly the same way. Will you get exactly the same number each time?",
+     "options": [
+      "Yes, if you are careful enough",
+      "Almost never exactly: tiny differences in spoons, timing and temperature add up",
+      "Only if you use a computer"
+     ],
+     "answer": 1,
+     "why": "Real tests almost always give slightly different numbers. A spoon is a little fuller, a room is a little warmer, a minute is a few seconds off. That is why scientists repeat a test and report an average and a range, rather than trusting one run. If two of your runs are close and one is very different, look for a reason before you decide."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of times you repeat your test",
+      "min": 1,
+      "max": 10,
+      "start": 1,
+      "unit": "times",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One run: you cannot tell luck from a real effect."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Two runs: you can see whether they agree. If they differ a lot, you do not know which to trust."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Three to five runs: the average begins to be steady, and you can see the spread. This is the usual choice for a home test."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "Six to ten runs: more and more trustworthy, but each run costs time. Chemists decide how much proof they need, and for a medicine they need very much more."
+       }
+      ]
+     },
+     "do": "Slide the number of runs up and read what you can say.",
+     "see": "Repeating a test is how scientists protect themselves from fooling themselves. A good result is one that someone else can get too."
+    },
+    {
+     "type": "know",
+     "title": "How chemists work, and how to invent kindly",
+     "text": "Chemists ask a question, guess an answer (a hypothesis), test it fairly and change one thing at a time, measure, repeat, and write down everything, including what failed, in a lab notebook. A good notebook lets someone else repeat what you did. They also think about safety first: what is in this, what could it do, and where will it go afterwards? In India the old rasayana and rasashastra texts, with recipes for metals and medicines, already kept careful records of recipes; the scientists of today add measurement and repeatable tests.\n\nA movement called green chemistry, set out by Paul Anastas and John Warner in the 1990s, asks chemists to design stuffs and ways of making them that make less waste, use safer ingredients and break down after use. Its twelve ideas include: prevent waste instead of cleaning it up, use less harmful stuff, use renewable starting materials, and design products that rot away safely. Your milk plastic, which comes from a food and rots, and your cabbage detector, which is a plant, are small examples.",
+     "unit": "sci.chemistry.chemistry-in-industry"
+    },
+    {
+     "type": "math",
+     "title": "Average and spread",
+     "text": "The average (mean) of some numbers is their total divided by how many there are. The range is the biggest minus the smallest. A small range, compared with the average, tells you the test is steady.",
+     "worked": [
+      {
+       "t": "Three runs of a made-up cold-pack test, lowest temperatures in °C:",
+       "eq": "12, 14, 13"
+      },
+      {
+       "t": "Average:",
+       "eq": "(12 + 14 + 13) ÷ 3 = 39 ÷ 3 = 13 °C"
+      },
+      {
+       "t": "Range:",
+       "eq": "14 − 12 = 2 °C, about 15 per cent of the average (2 ÷ 13)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Find the average and range of your own three runs: {run1}, {run2}, {run3}.",
+       "a": "Add them, divide by 3; then big minus small.",
+       "hint": "Write them in order first."
+      },
+      {
+       "q": "Runs of 8, 8, 20. Which would you check again, and what would you do?",
+       "a": "The 20: it is far from the others. Repeat the test and look for a reason, not just throw it away.",
+       "hint": "Look for the odd one out."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ellen Swallow Richards and Shanti Swarup Bhatnagar",
+     "when": "Richards 1842 to 1911; Bhatnagar 1894 to 1955",
+     "where": "Massachusetts, USA; Bhera (now in Pakistan), Lahore and Delhi",
+     "text": "Ellen Swallow Richards was the first woman admitted to the Massachusetts Institute of Technology, in 1871, as a chemistry student. She turned her skill to everyday life: she led a survey of the water of Massachusetts in the 1880s, testing huge numbers of samples, which led to some of the first water quality rules in the USA, and she taught people to look at food, air and homes with a chemist's eyes. In India, Shanti Swarup Bhatnagar, born in Bhera in the Punjab, studied in Lahore and London and became a leading chemist, with work on the magnetism of chemicals. He was the first Director of the Council of Scientific and Industrial Research, set up in 1942, and helped found its national laboratories, among them the National Chemical Laboratory in Pune, so that chemistry would serve farms, factories and homes.",
+     "credit": "Richards worked for years without pay at MIT, and her work on the home was called 'home economics' and treated as less than science. Bhatnagar's many co-workers and the staff of the new laboratories built what he started."
+    },
+    {
+     "type": "history",
+     "title": "Chemistry for the people",
+     "text": "The story of chemistry is also the story of people using what they find in their homes: Indian cooks, dyers and ironsmiths who knew acid from alkali, who made indigo, kumkum, steel and zinc; and later city engineers and doctors who tested water and food. Every one of those people is, in some sense, a chemist. What you have done in these twelve sessions, with spoons, cabbage and nails, is the same kind of work, only with a record and a fair test.",
+     "when": "through all of history"
+    },
+    {
+     "type": "open",
+     "q": "What should chemists invent next?",
+     "views": [
+      {
+       "who": "Green chemists such as the followers of Paul Anastas and John Warner",
+       "view": "Stuffs that do their job and then break down safely, and ways to make things with no waste."
+      },
+      {
+       "who": "Some environment groups",
+       "view": "Warn that making more new stuffs may add to pollution, and push for using and wasting less first."
+      },
+      {
+       "who": "Researchers on capturing carbon dioxide and on recycling plastics back to their links",
+       "view": "Think these may help, though some doubt that they can work cheaply enough at the scale needed. Which of these will matter most is open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Put your Chemistry Book together: a contents page, your best drawing or table from each session, your invention page with its three runs and the average, and one question from this journey that you cannot answer yet.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Chemistry Book",
+  "closing": "By the end your child has a book in their own hand: a cloth experiment that pulled salt, mud and ink apart, a table of how much salt and sugar dissolve in warm and cool water, a sorted list of elements found at home, molecules built from dough and a coin dome of water, a cabbage colour chart, three weights of a fizzing bag, five rusting nails, a plastic made from milk, a cold and a warm reaction with thermometer readings, a bubbling potato, a filter for muddy water, and an invention tested three times with an average. They also have a list of questions chemistry has not yet answered."
+ }
+}
