@@ -1,5 +1,5 @@
 <!doctype html><meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700;800&family=Caveat:wght@500;700&display=swap">
 <style>
 :root{--night:#1e1436;--paper:#fcfcf8;--ink:#1f2440;--red:#d7372b;--sun:#e8a317;--rule:#dce0ea}
 *{box-sizing:border-box;margin:0}
@@ -104,11 +104,29 @@ html,body{width:1080px;height:1920px;overflow:clip;background:var(--night);font-
 @keyframes pulse{to{transform:scale(1.06)}}
 #end .url{position:absolute;top:1575px;left:0;right:0;text-align:center;font-family:"Rozha One",Georgia,serif;font-size:86px;color:var(--sun);opacity:0}
 #end.on .url{animation:rise .6s 2.5s both}
+
+#note{position:absolute;left:250px;top:470px;width:580px;height:760px;background:#fcfcf8;border-radius:10px;box-shadow:0 40px 80px -20px #000c;transform:translate(1300px,-200px) rotate(18deg);opacity:0;z-index:20;transition:transform .7s cubic-bezier(.2,1,.3,1),opacity .4s;overflow:hidden;
+ background-image:repeating-linear-gradient(transparent 0 61px,#9db8e0 61px 63px);background-position:0 50px;font-family:"Caveat",cursive;color:#1d2a6b}
+#note::before{content:"";position:absolute;left:78px;top:0;bottom:0;width:3px;background:#d7372b99}
+#note.on{transform:translate(0,0) rotate(-4deg);opacity:1}
+#note.off{transform:translate(-120px,640px) rotate(-12deg) scale(.15);opacity:0;transition-duration:.6s}
+#note .tape{position:absolute;left:50%;top:-14px;width:150px;height:46px;margin-left:-75px;background:#e8a31788;transform:rotate(-3deg)}
+#note p{position:absolute;left:104px;right:30px;font-size:46px;font-weight:500;line-height:63px;white-space:nowrap}
+#note p.t{font-size:60px;font-weight:700;text-decoration:underline;text-decoration-thickness:3px}
+#note .bad{position:relative;white-space:normal}
+#note .bad::after{content:"";position:absolute;left:-10px;right:-10px;top:-6px;bottom:-4px;border:5px solid #d7372b;border-radius:40px 60px 50px 70px / 50px 40px 60px 50px;clip-path:inset(0 100% 0 0);transition:clip-path .8s ease-out}
+#note.marked .bad::after{clip-path:inset(0 0 0 0)}
+#note.marked .bad+.bad::after{transition-delay:.9s}
+#note .scan{position:absolute;left:0;right:0;height:90px;top:-100px;background:linear-gradient(#e8a31700,#e8a31799,#e8a31700);opacity:0}
+#note.scan .scan{animation:scan 1.5s ease-in-out 2}
+@keyframes scan{0%{top:-100px;opacity:1}100%{top:760px;opacity:1}}
+#end .chips b.hi{background:var(--sun);border-color:var(--sun);color:var(--ink)}
 </style>
 <div style="position:absolute;inset:0;overflow:hidden"><div id="o1" class="orb"></div><div id="o2" class="orb"></div><div id="stars"></div></div>
 <div id="cap" class="out"></div>
 <div id="pg" class="pre"><div id="phone"><iframe id="app" src="app.html"></iframe></div></div>
 <div id="stks"></div>
+<div id="note"><i class="tape"></i><span class="scan"></span><p class="t" style="top:30px">Photosynthesis</p><p style="top:106px">Plants make their own food.</p><p style="top:169px;white-space:normal;line-height:63px">They use sunlight, water and <span class="bad">oxygen</span> from the air.</p><p style="top:295px;white-space:normal">Leaves are green because of chlorophyll.</p><p style="top:421px;white-space:normal"><span class="bad">Chlorophyll is the red substance in leaves</span> that catches sunlight.</p><p style="top:547px;white-space:normal">The leaf makes sugar and gives out oxygen. Roots take in water.</p></div>
 <div id="tap"></div>
 <div id="wipe"><i></i><i></i><i></i><div id="iris"></div></div>
 <canvas id="fx" width="1080" height="1920"></canvas>
@@ -132,7 +150,10 @@ function caption(h){const c=document.getElementById("cap");c.classList.add("out"
  else if(ch.nodeType===1&&ch.classList.contains("cnt")){ch.classList.add("w");ch.style.animationDelay=(i++*70)+"ms";countUp(ch)}else if(ch.nodeType===1)walk(ch)})})(root);c.append(root)},260)}
 function tapAt(x,y){const t=document.getElementById("tap");t.style.left=x+"px";t.style.top=y+"px";t.classList.remove("go");void t.offsetWidth;t.classList.add("go")}
 function wipe(){const w=document.getElementById("wipe");w.classList.remove("go");void w.offsetWidth;w.classList.add("go")}
-function sticker(html,x,y,rot,cls,delay){const d=document.createElement("div");d.className="stk "+(cls||"");d.style.cssText=`left:${x}px;top:${y}px;--r:${rot||0}deg;animation-delay:${delay||0}ms`;d.innerHTML=html;document.getElementById("stks").append(d);return d}
+function sticker(html,x,y,rot,cls,delay){const d=document.createElement("div");d.className="stk "+(cls||"");d.style.cssText=`left:${x}px;top:${y}px;--r:${rot||0}deg;animation-delay:${delay||0}ms`;d.innerHTML=html;document.getElementById("stks").append(d);d.querySelectorAll(".cnt").forEach(e=>setTimeout(()=>countUp(e),(delay||0)+250));return d}
+function note(c){const n=document.getElementById("note");n.className=c||""}
+function kb(){const a=document.getElementById("app");a.classList.remove("kb");void a.offsetWidth;a.classList.add("kb")}
+function setEnd(chips,hi,cta){document.querySelector("#end .chips").innerHTML=chips.map((c,i)=>`<b class="${i===hi?"hi":""}" style="--i:${i}">${c}</b>`).join("");document.querySelector("#end .cta b").textContent=cta}
 function meter(level){return `Level ${level}<span class="meter">${[1,2,3,4,5].map(k=>`<i class="${k<=level?"on":""}" style="height:${12+k*9}px;--k:${k}"></i>`).join("")}</span>`}
 function clearStickers(){document.querySelectorAll("#stks .stk").forEach(s=>{s.classList.add("gone");setTimeout(()=>s.remove(),300)})}
 function pgState(c){document.getElementById("pg").className=c}
