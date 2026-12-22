@@ -1532,62 +1532,24 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "fall",
       "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "fill",
-        "M54 40A6 6 0 1 0 66 40A6 6 0 1 0 54 40Z"
-       ],
-       [
-        "thin",
-        "M60 24A16 16 0 1 1 60 56A16 16 0 1 1 60 24"
-       ],
-       [
-        "thin",
-        "M60 12A28 28 0 1 1 60 68A28 28 0 1 1 60 12"
-       ],
-       [
-        "fill",
-        "M58 24A2 2 0 1 0 62 24A2 2 0 1 0 58 24Z"
-       ],
-       [
-        "fill",
-        "M57.5 12A2.5 2.5 0 1 0 62.5 12A2.5 2.5 0 1 0 57.5 12Z"
-       ]
+      "h": 84,
+      "speed": [
+       0,
+       12,
+       5,
+       0.1
       ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M60 24A16 16 0 1 1 60 56A16 16 0 1 1 60 24",
-        "dur": 5,
-        "loop": true
-       },
-       {
-        "item": 4,
-        "path": "M60 12A28 28 0 1 1 60 68A28 28 0 1 1 60 12",
-        "dur": 12,
-        "loop": true
-       }
-      ],
-      "caption": "A planet in the middle and two moons going round it. The inner moon goes round much faster than the outer one.",
-      "text": [
-       [
-        66,
-        38,
-        "planet"
-       ],
-       [
-        4,
-        76,
-        "near moon: fast. far moon: slow"
-       ]
+      "height": [
+       400,
+       36000,
+       400,
+       100
       ]
      },
-     "wish": "A real orbit simulator: a launch-speed slider from 0 to very fast. At slow speeds the thing falls back to the planet; at one speed it goes round in a circle; a bit faster gives a long oval; faster still and it flies away. A dotted trail shows each try, and a counter shows the time for one round.",
-     "do": "Watch the two moons. Count how many times the near one goes round while the far one goes round once.",
-     "see": "Closer in, gravity is stronger, so a moon must move faster to avoid falling in, and it takes less time to go round. For the Moon, 384,000 km away, one trip takes a month; for the International Space Station, about 400 km above us, it takes about an hour and a half. This was worked out by Johannes Kepler about 1619, and later explained by Newton."
+     "do": "Launch from 400 km up and raise the speed a little at a time. Find the speed that makes a circle, then press Keep to leave a dotted trail and try again. Then raise the launch height and find the circle again: does the round trip take longer or shorter?",
+     "see": "Too slow, and it falls back. At about 7.7 km/s from 400 km up it goes round in a circle, in about an hour and a half: the International Space Station does this. A little faster gives an oval, and above about 10.9 km/s it never comes back. Higher up, gravity is weaker, so a circle needs less speed and a round trip takes longer: for the Moon, 384,000 km away, one trip takes a month. This pattern was worked out by Johannes Kepler about 1619, and later explained by Newton. The picture leaves out the air and the Earth's spin."
     },
     {
      "type": "know",

@@ -84,3 +84,8 @@ Script checks: JSON parses; every `unit` id exists as `units/*/<id>.L*.json`; ev
 - Any record or world-best figure beyond Bolt 2009 (changes with time).
 - Exact weights and dates for temple stones.
 - Any named Indian name for the water-lift pole, and any hand-recipe for akhara soil.
+
+## Moving pictures built from wishes (motion group)
+- Session speed, block 6 (`runplot`): a runner on a 100 m track beside a distance-time line that the speed slider draws (25 s on the graph, played about 4 times faster than real life); km/h, the distance in 10 s and the time for 100 m are computed in the code (4 m/s: 14.4 km/h, 40 m, 25 s, as in the worked sums). Keep leaves a line to compare.
+- Session bump, block 4 (`bump`): two hard trolleys with sliders for each mass and speed and a Go button; the speeds after are the textbook elastic-collision formulas, and mass × speed before and after is printed (equal in every case). Simplified: bouncy hard trolleys only, one direction, no friction.
+- Session orbit, block 4 (`fall`): Newton's cannon drawn from gravity alone (launched 400 km up, the mountain drawn far taller than real ones; no air, no spin of the Earth). Computed: the circle speed at 400 km is 7.67 km/s (the text says about 7.7), escape speed 10.85 km/s (the text says about 10.9), one round about 1 h 32 min.

@@ -102,3 +102,7 @@ Script checks: JSON parses; 12 sessions of 10 blocks each; every `unit` id exist
 - Pendulum and ghati activities and the hot-cup spiral and balloon were not run by me.
 - The sessions say "see the Hardware, Building and Coding journeys and the Systems stream" as light pointers only; session 1 also points to a Forces journey; a forces.json is in the folder, so that pointer is fine.
 - Wishes: 2 (gears meshing, real crank).
+
+## Moving pictures built from wishes (motion group)
+- Session gears, block 5 (`gears`): three gears whose teeth are placed so that a tooth always meets a gap (turns checked for 12, 8, 6: 1.5 and 2 turns while the first turns once); a slider changes the middle gear from 6 to 16 teeth. Simplified: teeth are plain blocks, not the curved profile of real gears.
+- Session engines, block 4 (`crank`): a real crank and slider: the piston is where the rod (length 36) reaches from the pin on the wheel (crank 11), so the piston and the wheel move together; the rod swings. A slider stops it and another turns the wheel by hand. Simplified: no valves, no flywheel weight.

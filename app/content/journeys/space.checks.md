@@ -31,3 +31,6 @@ S12: Rakesh Sharma (born Patiala) 3 April 1984, Soyuz T-11, "Saare Jahan Se Achh
 - Interactive sims: `slider` ranges were worked by hand (tan, parallax and Hubble sums). The orbit simulator is a wish (S6); an `anim` of two moons is used meanwhile.
 - Sims needing the app: `grow` with steps up to 21 (S9) and `bits` n=6 (S11) assume the app can show these values.
 - Bibha Chowdhuri was not included because no source was checked this session.
+
+## Moving pictures built from wishes (motion group)
+- Session orbits, block 4 (`fall`): the same orbit picture as Newton's cannon in the forces journey, from a launch point 400 km up, with a launch-speed slider and a launch-height slider (400 to 36,000 km). Computed from gravity (GM 398,600 km³/s², Earth radius 6,371 km): circle at 400 km is 7.67 km/s with a round trip of about 1 h 32 min, escape 10.85 km/s, and at about 35,800 km a circle takes about a day. Simplified: no air, no spin of the Earth, one planet only. The old "two moons" picture (near moon fast, far moon slow) is replaced by the height slider, which shows the same pattern.

@@ -731,46 +731,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Speed of a new ball, seam turned a little to the left",
-      "min": 40,
-      "max": 160,
-      "start": 100,
-      "unit": "km/h",
-      "show": [
-       {
-        "at": [
-         40,
-         60
-        ],
-        "say": "Slow. The air slides smoothly round both sides and leaves evenly. Little or no swing."
-       },
-       {
-        "at": [
-         61,
-         125
-        ],
-        "say": "Ordinary swing, to the left, the way the seam points. On the seam side the air is stirred up and clings on longer. In wind-tunnel tests this swing was strongest at roughly 110 km/h."
-       },
-       {
-        "at": [
-         126,
-         140
-        ],
-        "say": "The swing fades. The air on the smooth side is starting to stir itself up without any help from a seam, so the two sides become alike."
-       },
-       {
-        "at": [
-         141,
-         160
-        ],
-        "say": "Reverse swing: the ball now bends to the right, away from the seam. Few bowlers are this fast. With an old ball that is rough on one side, the same switch happens at much lower speeds."
-       }
-      ]
+      "k": "swing",
+      "w": 120,
+      "h": 84
      },
-     "do": "Slide the speed up slowly and watch for the moment the ball changes its mind.",
-     "see": "The same ball, held the same way, swings one way at medium pace and the other way when very fast. The speeds here are rough guides from tests on a few balls. Every ball is a little different, and that is part of why bowlers and scientists still argue about swing.",
-     "wish": "A ball seen from above with air streaming past it. Sliders for speed, for the angle of the seam and for how rough one half is. The air is drawn as lines that stay close to the ball and then peel away; the point where they peel away moves as the sliders change, the wake behind the ball tilts, and the ball drifts to the opposite side from the tilted wake."
+     "do": "Slide the speed up slowly and watch for the moment the ball changes its mind. Then turn the seam straight, and make one half of the ball rough, and see what changes.",
+     "see": "The same ball, held the same way, swings one way at medium pace and the other way when very fast. The speeds here are rough guides from tests on a few balls. Every ball is a little different, and that is part of why bowlers and scientists still argue about swing."
     },
     {
      "type": "know",
@@ -2532,81 +2498,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Direction of the hit, turning clockwise from straight back past the bowler (for a right-handed batter, seen from above)",
-      "min": 0,
-      "max": 360,
-      "start": 0,
-      "unit": "degrees",
-      "show": [
-       {
-        "at": [
-         0,
-         22
-        ],
-        "say": "Straight, past the bowler. The fielder here on the off side is called mid-off."
-       },
-       {
-        "at": [
-         23,
-         67
-        ],
-        "say": "Through the covers, on the off side: the side the batter's chest faces. Many batters' favourite drive goes here."
-       },
-       {
-        "at": [
-         68,
-         112
-        ],
-        "say": "Square on the off side, level with the batter. The fielder is called point."
-       },
-       {
-        "at": [
-         113,
-         157
-        ],
-        "say": "Behind square on the off side: gully and third man. Edges and late cuts go here."
-       },
-       {
-        "at": [
-         158,
-         202
-        ],
-        "say": "Straight behind, where the wicketkeeper and the slips wait."
-       },
-       {
-        "at": [
-         203,
-         247
-        ],
-        "say": "Behind square on the leg side: fine leg. Glances off the pads go here."
-       },
-       {
-        "at": [
-         248,
-         292
-        ],
-        "say": "Square leg, level with the batter on the leg side. Pulls and sweeps."
-       },
-       {
-        "at": [
-         293,
-         337
-        ],
-        "say": "Mid-wicket, on the leg side in front of the batter."
-       },
-       {
-        "at": [
-         338,
-         360
-        ],
-        "say": "Almost straight again, on the leg side: mid-on. You have come the full turn."
-       }
-      ]
+      "k": "field",
+      "w": 120,
+      "h": 84
      },
-     "do": "Turn the slider through the whole circle and say each name aloud. Then shut your eyes, ask someone to call a number, and guess the region.",
-     "see": "The odd old names (point, gully, fine leg, mid-wicket) are a map of angles. Half the circle, 180 degrees, is the off side and the other half is the leg side. For a left-handed batter the whole map flips over like a reflection in a mirror.",
-     "wish": "A field seen from above with the batter at the centre. The child taps anywhere to draw a line for a hit (a 'wagon wheel'); each line shows its angle and the name of the region, and a tally counts hits in each eighth of the circle. A switch flips the names for a left-handed batter."
+     "do": "Tap the field to hit the ball that way, and say the name aloud. Then shut your eyes, ask someone to call a number from 0 to 360, and guess the region before you tap there. Flip to left-handed and tap the same spot.",
+     "see": "The odd old names (point, gully, fine leg, mid-wicket) are a map of angles. Half the circle, 180 degrees, is the off side and the other half is the leg side. For a left-handed batter the whole map flips over like a reflection in a mirror."
     },
     {
      "type": "know",
@@ -2828,7 +2725,12 @@
       "More than half: the coin is on a run"
      ],
      "answer": 1,
-     "why": "Half. The coin has no memory of what it did before. Four heads in a row is unusual (it happens once in 16 tries), but once it has happened, the fifth toss starts fresh. If you felt that tails was 'due', you are in very large company: the feeling is so common that it has a name, the gambler's mistake. Look at your own line of tosses. Your real runs were probably longer than the runs you made up, because people expect chance to be tidier than it is."
+     "why": "Half. The coin has no memory of what it did before. Four heads in a row is unusual (it happens once in 16 tries), but once it has happened, the fifth toss starts fresh. If you felt that tails was 'due', you are in very large company: the feeling is so common that it has a name, the gambler's mistake. Look at your own line of tosses. Your real runs were probably longer than the runs you made up, because people expect chance to be tidier than it is. Try it in the coin machine above: press Toss 100 and look for the boxed run.",
+     "pic": {
+      "k": "coin",
+      "w": 120,
+      "h": 72
+     }
     },
     {
      "type": "play",
@@ -2885,8 +2787,7 @@
       ]
      },
      "do": "Slide from 50 overs down to none. Before you read each number, guess it.",
-     "see": "Overs are not all worth the same. The first ten overs of a fifty-over innings are worth about 11 per cent, and the last ten about 32 per cent. These figures are from the published table for the first form of the Duckworth-Lewis method. With wickets lost the numbers fall: 20 overs left with five wickets down is 38.6 per cent, not 56.6.",
-     "wish": "A coin-toss machine: one button tosses once, another tosses 100 times fast. A row of H and T builds up with the longest run lit, and a bar shows the share of heads creeping towards one half as the tosses pile up."
+     "see": "Overs are not all worth the same. The first ten overs of a fifty-over innings are worth about 11 per cent, and the last ten about 32 per cent. These figures are from the published table for the first form of the Duckworth-Lewis method. With wickets lost the numbers fall: 20 overs left with five wickets down is 38.6 per cent, not 56.6."
     },
     {
      "type": "know",

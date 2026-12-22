@@ -692,11 +692,17 @@ function motionSim(p, says) {
     sl = M.sliders(p),
     rows = sl
       .map(
-        ([n, lab, [lo, hi, st], u]) =>
-          `<label class="morow"><span>${esc(lab)}</span><input type="range" name="${n}" min="${lo}" max="${hi}" step="${Number.isInteger(lo) && Number.isInteger(hi) ? 1 : (hi - lo) / 40}" value="${st}"><b>${st}${u}</b></label>`,
+        ([n, lab, [lo, hi, st, step], u]) =>
+          `<label class="morow"><span>${esc(lab)}</span><input type="range" name="${n}" min="${lo}" max="${hi}" step="${step || (Number.isInteger(lo) && Number.isInteger(hi) ? 1 : (hi - lo) / 40)}" value="${st}"><b>${st}${u}</b></label>`,
       )
       .join("");
-  return `<div class="mosim" data-p="${esc(JSON.stringify(p))}"><svg class="cdsvg" viewBox="-2 -2 ${(p.w || 120) + 4} ${(p.h || 80) + 4}" role="img" aria-label="${esc(says || "")}"></svg>${rows}<p class="mosay" aria-live="polite"></p>${M.keep ? `<button class="btn soft sm" data-act="mokeep">Keep this path to compare</button>` : ""}</div>`;
+  return `<div class="mosim" data-p="${esc(JSON.stringify(p))}"><svg class="cdsvg" viewBox="-2 -2 ${(p.w || 120) + 4} ${(p.h || 80) + 4}" role="img" aria-label="${esc(says || "")}"></svg>${rows}<p class="mosay" aria-live="polite"></p>${
+    M.btns
+      ? `<div class="row">${M.btns(p)
+          .map(([d, lab]) => `<button class="btn soft sm" data-act="mopress" data-do="${d}">${esc(lab)}</button>`)
+          .join("")}</div>`
+      : ""
+  }${M.keep ? `<button class="btn soft sm" data-act="mokeep">Keep this path to compare</button>` : ""}</div>`;
 }
 function motionButtons(p, says) {
   const M = MOBTN[p.k];

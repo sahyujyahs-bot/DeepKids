@@ -414,46 +414,22 @@
     {
      "type": "know",
      "title": "Gears, belts and chains",
-     "text": "A gear is a wheel with teeth. When two gears mesh, one pushes the other round, and they turn in opposite directions. A small gear turns faster than a big gear it meshes with, but it has less turning force. A big gear turns slower but has more. This is why a bicycle has gears. A small back gear is fast and hard to push. A bigger back gear is slower and easy to push uphill.\n\nA chain or a belt joins two wheels that are not touching. A chain has the same direction on both gears. A belt that is twisted into a figure of eight reverses the direction. The old spinning wheel, the charkha, uses a belt of string between a large wheel and a small spindle. Each turn of the big wheel makes the spindle spin many times.\n\nThe bargain from last time is still here: fast turning needs less force but gives more speed, and more turning force gives a slower turn. Gears do not make energy. They trade between force and speed.\n\nIn the picture, three gears of 12, 8 and 6 teeth turn in a row. While the biggest goes round once, the middle one goes round one and a half times and the smallest goes round twice. Neighbours turn opposite ways.",
+     "text": "A gear is a wheel with teeth. When two gears mesh, one pushes the other round, and they turn in opposite directions. A small gear turns faster than a big gear it meshes with, but it has less turning force. A big gear turns slower but has more. This is why a bicycle has gears. A small back gear is fast and hard to push. A bigger back gear is slower and easy to push uphill.\n\nA chain or a belt joins two wheels that are not touching. A chain has the same direction on both gears. A belt that is twisted into a figure of eight reverses the direction. The old spinning wheel, the charkha, uses a belt of string between a large wheel and a small spindle. Each turn of the big wheel makes the spindle spin many times.\n\nThe bargain from last time is still here: fast turning needs less force but gives more speed, and more turning force gives a slower turn. Gears do not make energy. They trade between force and speed.\n\nIn the picture, three gears of 12, 8 and 6 teeth turn in a row. While the biggest goes round once, the middle one goes round one and a half times and the smallest goes round twice. Neighbours turn opposite ways.\n\nSlide the teeth of the middle gear and watch the numbers change. The teeth are drawn as simple blocks; real gear teeth are curved so that they roll smoothly against each other.",
      "unit": "sci.forces.simple-machines",
      "pic": {
-      "k": "anim",
-      "w": 130,
+      "k": "gears",
+      "w": 120,
       "h": 70,
-      "items": [
-       [
-        "dark",
-        "M54 35 L56.4 36.6 L55.8 40.3 L53 41 L51.6 44 L52.9 46.6 L50.5 49.5 L47.7 48.7 L45 50.6 L44.8 53.5 L41.3 54.8 L39.3 52.7 L36 53 L34.4 55.4 L30.7 54.8 L30 52 L27 50.6 L24.4 51.9 L21.5 49.5 L22.3 46.7 L20.4 44 L17.5 43.8 L16.2 40.3 L18.3 38.3 L18 35 L15.6 33.4 L16.2 29.7 L19 29 L20.4 26 L19.1 23.4 L21.5 20.5 L24.3 21.3 L27 19.4 L27.2 16.5 L30.7 15.2 L32.7 17.3 L36 17 L37.6 14.6 L41.3 15.2 L42 18 L45 19.4 L47.6 18.1 L50.5 20.5 L49.7 23.3 L51.6 26 L54.5 26.2 L55.8 29.7 L53.7 31.7Z"
-       ],
-       [
-        "fill",
-        "M81.8 37.4 L83.8 39.5 L82 43.1 L79.1 42.8 L76.6 45 L76.5 47.9 L72.8 49.2 L70.9 47 L67.6 46.8 L65.5 48.8 L61.9 47 L62.2 44.1 L60 41.6 L57.1 41.5 L55.8 37.8 L58 35.9 L58.2 32.6 L56.2 30.5 L58 26.9 L60.9 27.2 L63.4 25 L63.5 22.1 L67.2 20.8 L69.1 23 L72.4 23.2 L74.5 21.2 L78.1 23 L77.8 25.9 L80 28.4 L82.9 28.5 L84.2 32.2 L82 34.1Z"
-       ],
-       [
-        "red",
-        "M107.6 37.4 L109.4 39.6 L107.1 42.7 L104.5 41.6 L101.8 42.8 L100.7 45.5 L96.9 45 L96.5 42.2 L94.1 40.4 L91.3 40.8 L89.8 37.3 L92 35.5 L92.4 32.6 L90.6 30.4 L92.9 27.3 L95.5 28.4 L98.2 27.2 L99.3 24.5 L103.1 25 L103.5 27.8 L105.9 29.6 L108.7 29.2 L110.2 32.7 L108 34.5Z"
-       ]
+      "ends": [
+       12,
+       6
       ],
-      "caption": "Three gears of 12, 8 and 6 teeth in a row. The small gear turns the fastest. Each gear turns the opposite way to its neighbour.",
-      "spins": [
-       {
-        "item": 0,
-        "deg": 360,
-        "dur": 8
-       },
-       {
-        "item": 1,
-        "deg": -360,
-        "dur": 5.33
-       },
-       {
-        "item": 2,
-        "deg": 360,
-        "dur": 4
-       }
+      "middle": [
+       6,
+       16,
+       8
       ]
-     },
-     "wish": "Three gears whose teeth really mesh and turn, in a row, with a slider to change the number of teeth on the middle gear. The closest kind is used for now."
+     }
     },
     {
      "type": "math",
@@ -1133,64 +1109,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 130,
-      "h": 70,
-      "items": [
-       [
-        "dark",
-        "M11 35A15 15 0 1 0 41 35A15 15 0 1 0 11 35Z"
-       ],
-       [
-        "fold",
-        "M11 35H41M26 20V50"
-       ],
-       [
-        "thin",
-        "M62 25H114V45H62Z"
-       ],
-       [
-        "red",
-        "M66 35A4 4 0 1 0 74 35A4 4 0 1 0 66 35Z"
-       ]
-      ],
-      "caption": "A flywheel turning once while a piston moves out and back once. In a real engine a rod joins them, so each push of the piston becomes a turn of the wheel. This picture is simplified: the rod is not drawn.",
-      "text": [
-       [
-        10,
-        66,
-        "flywheel"
-       ],
-       [
-        70,
-        66,
-        "piston goes in and out"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M70 35H104H70",
-        "dur": 2,
-        "loop": true
-       }
-      ],
-      "spins": [
-       {
-        "item": 0,
-        "deg": 360,
-        "dur": 2
-       },
-       {
-        "item": 1,
-        "deg": 360,
-        "dur": 2
-       }
-      ]
+      "k": "crank",
+      "w": 120,
+      "h": 76
      },
-     "do": "Watch the piston go out and in while the wheel goes round. Count a full turn of the wheel and a full out-and-back of the piston.",
-     "see": "One out-and-back of the piston gives one turn of the wheel. A crank is the bend that turns a straight push and pull into a turn. A petrol engine in a scooter has a piston, a crank and a flywheel much like this.",
-     "wish": "A real crank: the piston joined to the wheel by a rod that swings, so the piston and the wheel move together as in a real engine."
+     "do": "Watch the piston go out and in while the wheel goes round. Count a full turn of the wheel and a full out-and-back of the piston. Then stop it with the first slider and turn the wheel yourself with the second.",
+     "see": "One out-and-back of the piston gives one turn of the wheel. The rod between them swings as it goes. A crank is the bend that turns a straight push and pull into a turn. A petrol engine in a scooter has a piston, a crank and a flywheel much like this. (A real engine has more parts, such as valves; this shows only the piston, rod and crank.)"
     },
     {
      "type": "know",

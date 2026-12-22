@@ -34,3 +34,7 @@
 - Dhajji dewari and kath-kuni earthquake behaviour (stated as "reported").
 - Aditi Pant dates and details; Sulochana Gadgil's details (kept very general).
 - Two `wish` animations: India's northward drift (session 2) and the monsoon winds through the year (session 9).
+
+## Moving pictures built from wishes (motion group)
+- Session plates, block 4 (`plates`): a schematic map; India moves north from beside Madagascar and Antarctica between 100 and 50 million years ago, meets Asia, and the Himalaya rise after. Facts used: parting from Madagascar about 88 million years ago, meeting Asia about 50 million years ago (the text says studies range from about 55 to 40), about 15 cm a year at the fastest (hedged "very roughly"), about 5 cm a year now (50 km per million years), the Himalaya still rising by a few millimetres a year. Shapes and speeds are rough and the picture says so. **Worth one look:** the 15 cm a year figure.
+- Session monsoon, block 4 (`monsoon`): a schematic map through the twelve months; winds from the north-east in winter and the south-west in summer, the rain belt moving north and back. Facts used: onset over Kerala about 1 June, the whole country by about 8 July, withdrawal from the north-west from about mid-September, the north-east monsoon rain of Tamil Nadu in October to December. The belt's latitudes by month (about 5 degrees south in January to 22 degrees north in July) and wind strengths are rough round values drawn by hand, not measured data. **Worth one look.**
