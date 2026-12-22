@@ -1,0 +1,2839 @@
+{
+ "id": "machines",
+ "name": "How Things Work",
+ "for": [
+  "How Things Work"
+ ],
+ "match": [
+  "how things work",
+  "machine",
+  "machines",
+  "engine",
+  "motor",
+  "gear",
+  "gears",
+  "pulley",
+  "pump",
+  "battery",
+  "invention",
+  "inventor",
+  "engineering",
+  "mechanism"
+ ],
+ "about": "Twelve sittings that take a child who loves to know how things work from a machine hunt around the house through gears, pumps, the pressure cooker, engines and motors, batteries, switches and feedback, the bicycle, clocks and printing, to the people who fix things and invent for ordinary lives. Each sitting has something real to try with things from home, never from the wall socket, with the history and the people behind each machine (al-Jazari, Bertha Benz, J. C. Bose, Mansukhbhai Prajapati and many more), and a page for a book the child keeps.",
+ "sessions": [
+  {
+   "id": "hunt",
+   "n": 1,
+   "title": "The machine hunt: what makes a thing a machine?",
+   "question": "Is a door a machine? What do scissors, a tap and a bottle opener have in common?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look around the room you are in. Find something that swings, turns or slides: a door, a tap, a pair of scissors, a lid. Open the door slowly and watch its edge swing around the hinges. Now push the door close to the hinges, then close to the handle. One feels much easier. There is no motor and no battery, and still the door helps your push do its job.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 10H120V70H10Z"
+       ],
+       [
+        "dark",
+        "M10 34H14V46H10Z"
+       ],
+       [
+        "soft",
+        "M14 40A55 55 0 0 1 60 14"
+       ],
+       [
+        "red",
+        "M11.8 40A2.2 2.2 0 1 0 16.2 40A2.2 2.2 0 1 0 11.8 40Z"
+       ],
+       [
+        "fill",
+        "M97.5 40A2.5 2.5 0 1 0 102.5 40A2.5 2.5 0 1 0 97.5 40Z"
+       ],
+       [
+        "dark",
+        "M14 40H100"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        8,
+        "hinge"
+       ],
+       [
+        84,
+        32,
+        "handle"
+       ],
+       [
+        40,
+        52,
+        "door seen from above"
+       ]
+      ],
+      "caption": "A door seen from above. The hinge is the fixed point. The handle is far from the hinge, so a small push there swings the door."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Hunt for ten machines",
+     "need": "Paper and a pencil, a door, a pair of blunt scissors, a bottle opener or a strong spoon, a tap, a jar lid, a ruler, a piece of thick card. Walk through your home with a grown-up.",
+     "steps": [
+      {
+       "t": "Walk through your home and find ten things that help hands do a push, pull or turn job. Write each name on your paper. Scissors, a door, a tap and a bottle opener count."
+      },
+      {
+       "t": "For each thing, write one word for what it does: makes my push STRONGER, changes the DIRECTION, makes a small move BIGGER, or HOLDS something."
+      },
+      {
+       "t": "Door test: push the door with one finger close to the hinges, then at the edge by the handle. Give each push a number from 1 (very easy) to 10 (very hard)."
+      },
+      {
+       "t": "Scissors test: cut a strip of thick card with the part of the blades close to the screw where they cross. Then cut another strip with the tips only. Give each a number from 1 to 10."
+      },
+      {
+       "t": "Find at least one wheel, one slope (a ramp or a slide), and one screw (a bottle cap or a real screw in a wall). Mark them in your list."
+      }
+     ],
+     "record": [
+      {
+       "k": "found",
+       "label": "How many machines you found",
+       "unit": ""
+      },
+      {
+       "k": "hinge",
+       "label": "Effort pushing near the hinges (1 to 10)",
+       "unit": ""
+      },
+      {
+       "k": "handle",
+       "label": "Effort pushing at the handle (1 to 10)",
+       "unit": ""
+      },
+      {
+       "k": "sc_pivot",
+       "label": "Effort cutting near the scissors' screw (1 to 10)",
+       "unit": ""
+      },
+      {
+       "k": "sc_tip",
+       "label": "Effort cutting with the tips (1 to 10)",
+       "unit": ""
+      }
+     ],
+     "safety": "Keep fingers out of door hinges and gaps. Use blunt scissors and cut only card, not anything that bends away from you."
+    },
+    {
+     "type": "predict",
+     "q": "Where on a pair of scissors is it easiest to cut thick card?",
+     "options": [
+      "With the tips",
+      "Close to the screw where the blades cross",
+      "It is the same everywhere along the blades"
+     ],
+     "answer": 1,
+     "why": "Close to the screw. The blades turn about the screw, and your hand is far from it. A thing close to the turning point is moved by a big push far away, just like the door near its hinges. Your numbers: {sc_pivot} near the screw and {sc_tip} at the tips. Did the card feel easier near the screw?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M20 10 L100 55"
+       ],
+       [
+        "thin",
+        "M20 55 L100 10"
+       ],
+       [
+        "red",
+        "M57.5 32A2.5 2.5 0 1 0 62.5 32A2.5 2.5 0 1 0 57.5 32Z"
+       ],
+       [
+        "fill",
+        "M8 6H22V16H8Z"
+       ],
+       [
+        "fill",
+        "M8 50H22V60H8Z"
+       ]
+      ],
+      "text": [
+       [
+        48,
+        50,
+        "screw"
+       ],
+       [
+        100,
+        6,
+        "tips"
+       ],
+       [
+        2,
+        36,
+        "hand"
+       ]
+      ],
+      "caption": "Scissors seen flat. The screw is the pivot. Cutting near the screw puts the card close to the pivot, far from your hand."
+     }
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       5
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Put a heavy load on the lever. Slide the pivot close to the load and watch how much push is needed. Then slide it away.",
+     "see": "The closer the pivot is to the load, the smaller the push. But your end of the lever then has to move further. That is the bargain of a lever: less push, more distance. Scissors, the door and a bottle opener all make that same bargain."
+    },
+    {
+     "type": "know",
+     "title": "What is a machine?",
+     "text": "A machine is a thing that helps a push or a pull do a job. It can make a force bigger. It can change the direction of a force: a pulley lets you pull down to lift up. It can change how far or how fast something moves. A machine does not have to have a motor. Your door is a machine, and so is a ramp.\n\nPeople long ago found six simple machines: the lever, the wheel and axle, the pulley, the slope (inclined plane), the wedge and the screw. Scissors are two levers with a wedge at the edge. A bottle opener is a lever. A tap is a screw and a wheel. A jar lid is a screw. The wheel on your bicycle is a wheel and axle. Big machines, a crane or a car, are made by joining many simple machines.\n\nOne rule never changes. A machine can make your push smaller, but then you must push further. It cannot give you more work than you put in. You will use that rule again and again in this journey.\n\nIn other journeys you can go deeper into one side of it: the Hardware journey is about electricity, the Building journey about structures and the Forces journey about pushes and pulls. This one is about the machines that fill an ordinary day.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "The balance rule: load times distance",
+     "text": "A lever balances when the load times its distance from the pivot equals the push times its distance from the pivot. Weights in kg and distances in cm work together, as long as you use the same units on both sides.",
+     "worked": [
+      {
+       "t": "A 6 kg load sits 20 cm from the pivot. You push 40 cm from the pivot. How big is the push to balance?",
+       "eq": "6 × 20 = x × 40"
+      },
+      {
+       "t": "The left side is 120. So x is 120 ÷ 40.",
+       "eq": "x = 3 kg"
+      },
+      {
+       "t": "You pushed half as hard, but your end moves twice as far. Same bargain as before."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A 9 kg load is 10 cm from the pivot. How much push do you need at 30 cm from the pivot?",
+       "a": "9 × 10 = 90, and 90 ÷ 30 = 3 kg.",
+       "hint": "Multiply load and its distance first."
+      },
+      {
+       "q": "A 20 kg child sits 1.5 m from the middle of a seesaw. Where must a 30 kg friend sit to balance?",
+       "a": "20 × 1.5 = 30, and 30 ÷ 30 = 1 m from the middle. The heavier friend sits closer.",
+       "hint": "Load times distance must match on both sides."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Archimedes of Syracuse, and the many makers whose names were not kept",
+     "when": "about 287 to 212 BCE",
+     "where": "Syracuse, on the island of Sicily",
+     "text": "Archimedes wrote one of the first known explanations of why a lever balances: loads balance when they are in proportion to their distances from the pivot. Later writers say he boasted that with a place to stand he could move the Earth. That story was written down long after his life, so take it as a story. What is certain is that people used levers, ramps and wheels for thousands of years before anyone wrote a rule for them.",
+     "credit": "The builders of the Egyptian, Mesopotamian, Indus, Chinese and many other cities moved huge loads with levers and ramps long before Archimedes, and almost none of their names survive. A rule is written by one person, but a machine is worked out by a crowd of makers."
+    },
+    {
+     "type": "history",
+     "title": "Wheels of the Indus cities",
+     "text": "At Indus cities such as Harappa and Mohenjo-daro, archaeologists have found clay toy carts with round wheels, and flat model wheels, from about 4,500 years ago. Real carts pulled by oxen carried goods and people through the cities. The oldest wheels for vehicles that archaeologists have found so far are older still, from about 5,500 years ago in the region of Mesopotamia and in parts of Europe. The date may move back if older ones are found. Potters' wheels came earlier or about the same time, and turned clay into pots, one of the first machines that spun.",
+     "when": "about 3500 BCE to 1900 BCE"
+    },
+    {
+     "type": "open",
+     "q": "Is a living body a machine?",
+     "views": [
+      {
+       "who": "René Descartes (France, 1600s)",
+       "view": "Animals are like clockwork: parts that move in the right way, with no feelings inside. Few people who live with animals believe this now."
+      },
+      {
+       "who": "Many biologists and animal researchers today, including Jane Goodall's long study of chimpanzees",
+       "view": "Machine pictures are useful for parts: the heart pumps, an arm is a lever. But a living being is also a someone, who feels, learns and chooses, and no machine we have built does that in the same way."
+      },
+      {
+       "who": "Philosophers and scientists who study minds",
+       "view": "They still disagree on what it takes to feel anything, and on whether any machine could ever do it. Nobody has settled it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table of your ten machines. In one column write the name, in the next what it does (stronger, direction, bigger move, holds) and in the last which of the six simple machines it is made of. Draw the one you liked best.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "gears",
+   "n": 2,
+   "title": "A small turn made big: gears, belts and the bicycle chain",
+   "question": "How can one turn of the pedal make the wheel turn three times?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you found machines at home. Now look at one that turns: a bicycle. Turn the pedal once and watch the back wheel. Look closely at the chain. It joins a big toothed wheel at the pedals to a small toothed wheel at the back. Two wheels, a loop of metal links, and the pedal turn becomes a wheel turn.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M105 40 L107.5 40.9 L107.1 43 L104.5 43 L103.8 44.5 L105.5 46.5 L104.1 48.1 L101.8 46.8 L100.5 47.8 L101 50.4 L99 51.1 L97.6 48.8 L96 49 L95.1 51.5 L93 51.1 L93 48.5 L91.5 47.8 L89.5 49.5 L87.9 48.1 L89.2 45.8 L88.2 44.5 L85.6 45 L84.9 43 L87.2 41.6 L87 40 L84.5 39.1 L84.9 37 L87.5 37 L88.2 35.5 L86.5 33.5 L87.9 31.9 L90.2 33.2 L91.5 32.2 L91 29.6 L93 28.9 L94.4 31.2 L96 31 L96.9 28.5 L99 28.9 L99 31.5 L100.5 32.2 L102.5 30.5 L104.1 31.9 L102.8 34.2 L103.8 35.5 L106.4 35 L107.1 37 L104.8 38.4Z"
+       ],
+       [
+        "dark",
+        "M52 44 L54.5 45 L54.3 47.5 L51.6 48.1 L51.1 50.2 L53.2 51.9 L52.3 54.2 L49.6 54 L48.5 55.9 L50 58.1 L48.5 60 L46 59.1 L44.4 60.6 L45.2 63.2 L43.2 64.6 L41.1 63 L39.1 64 L39.2 66.7 L36.9 67.5 L35.3 65.4 L33.1 65.8 L32.4 68.4 L30 68.5 L29.1 66 L26.9 65.8 L25.5 68.1 L23.1 67.5 L22.9 64.8 L20.9 64 L18.9 65.8 L16.8 64.6 L17.3 62 L15.6 60.6 L13.2 61.8 L11.5 60 L12.8 57.7 L11.5 55.9 L8.8 56.4 L7.7 54.2 L9.6 52.3 L8.9 50.2 L6.2 49.9 L5.7 47.5 L8.1 46.2 L8 44 L5.5 43 L5.7 40.5 L8.4 39.9 L8.9 37.8 L6.8 36.1 L7.7 33.8 L10.4 34 L11.5 32.1 L10 29.9 L11.5 28 L14 28.9 L15.6 27.4 L14.8 24.8 L16.8 23.4 L18.9 25 L20.9 24 L20.8 21.3 L23.1 20.5 L24.7 22.6 L26.9 22.2 L27.6 19.6 L30 19.5 L30.9 22 L33.1 22.2 L34.5 19.9 L36.9 20.5 L37.1 23.2 L39.1 24 L41.1 22.2 L43.2 23.4 L42.7 26 L44.4 27.4 L46.8 26.2 L48.5 28 L47.2 30.3 L48.5 32.1 L51.2 31.6 L52.3 33.8 L50.4 35.7 L51.1 37.8 L53.8 38.1 L54.3 40.5 L51.9 41.8Z"
+       ],
+       [
+        "fold",
+        "M30 22L96 31"
+       ],
+       [
+        "fold",
+        "M30 66L96 49"
+       ],
+       [
+        "red",
+        "M28 44A2 2 0 1 0 32 44A2 2 0 1 0 28 44Z"
+       ],
+       [
+        "red",
+        "M94 40A2 2 0 1 0 98 40A2 2 0 1 0 94 40Z"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        12,
+        "pedal gear"
+       ],
+       [
+        84,
+        64,
+        "small gear"
+       ],
+       [
+        2,
+        76,
+        "chain loop joins them"
+       ]
+      ],
+      "caption": "A big gear at the pedals and a small gear at the back wheel, joined by a chain. The big gear has many more teeth than the small one."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count the teeth and the turns",
+     "need": "A bicycle (with a grown-up, turn it upside down on its seat and handlebars or use a stand), a piece of coloured tape, a pencil and paper. If you have no bicycle: two jar lids of different sizes, a thick rubber band and some tape.",
+     "steps": [
+      {
+       "t": "Put a piece of tape on the back tyre so you can see one full turn of the back wheel."
+      },
+      {
+       "t": "Count the teeth on the big front gear (the chainring). Then count the teeth on the small gear at the back wheel that the chain is on. Mark where you began so you do not count twice."
+      },
+      {
+       "t": "Turn the pedal by hand exactly one full turn, slowly. Count how many times the tape goes round. Do it three times and write your best number."
+      },
+      {
+       "t": "No bicycle? Stick the two lids on a board with tape, or just hold them upright. Loop the rubber band around both like a belt. Turn the big lid one full turn. How many turns does the small lid make? Count by watching a mark of tape."
+      },
+      {
+       "t": "Now twist the rubber band into a figure of eight and turn again. Which way does the second lid turn now?"
+      }
+     ],
+     "record": [
+      {
+       "k": "front",
+       "label": "Teeth on the front gear (or lid width)",
+       "unit": "teeth"
+      },
+      {
+       "k": "back",
+       "label": "Teeth on the back gear (or small lid width)",
+       "unit": "teeth"
+      },
+      {
+       "k": "turns",
+       "label": "Wheel turns for one pedal turn (or small lid turns)",
+       "unit": "turns"
+      }
+     ],
+     "safety": "Keep hair and fingers away from the chain and gears while turning. Do not turn the pedal fast."
+    },
+    {
+     "type": "predict",
+     "q": "A front gear has 48 teeth and the back gear has 16. How many times does the back wheel turn for one turn of the pedal?",
+     "options": [
+      "One third of a turn",
+      "Three turns",
+      "Thirty-two turns"
+     ],
+     "answer": 1,
+     "why": "Three turns. Each tooth that passes pulls one tooth over the small gear. 48 teeth pass the chain, and the small gear has only 16 teeth, so it goes round 48 ÷ 16 = 3 times. Check: your {front} teeth and {back} teeth give {turns} turns."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wheel",
+      "a": [
+       3,
+       16,
+       8
+      ],
+      "b": [
+       3,
+       16,
+       10
+      ],
+      "beat": 0.4
+     },
+     "do": "Think of each beat as one tooth. Make one ring 8 teeth and the other 10. Watch both hands go round. Wait until they point to the start together.",
+     "see": "With 8 teeth and 10 teeth, the two hands are back at the start together only after 40 teeth have passed. That is 5 turns of the small gear and 4 turns of the bigger one. Gear makers use this to spread wear: if the teeth counts share no common factor, each tooth meets every other tooth."
+    },
+    {
+     "type": "know",
+     "title": "Gears, belts and chains",
+     "text": "A gear is a wheel with teeth. When two gears mesh, one pushes the other round, and they turn in opposite directions. A small gear turns faster than a big gear it meshes with, but it has less turning force. A big gear turns slower but has more. This is why a bicycle has gears. A small back gear is fast and hard to push. A bigger back gear is slower and easy to push uphill.\n\nA chain or a belt joins two wheels that are not touching. A chain has the same direction on both gears. A belt that is twisted into a figure of eight reverses the direction. The old spinning wheel, the charkha, uses a belt of string between a large wheel and a small spindle. Each turn of the big wheel makes the spindle spin many times.\n\nThe bargain from last time is still here: fast turning needs less force but gives more speed, and more turning force gives a slower turn. Gears do not make energy. They trade between force and speed.\n\nIn the picture, three gears of 12, 8 and 6 teeth turn in a row. While the biggest goes round once, the middle one goes round one and a half times and the smallest goes round twice. Neighbours turn opposite ways.",
+     "unit": "sci.forces.simple-machines",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M54 35 L56.4 36.6 L55.8 40.3 L53 41 L51.6 44 L52.9 46.6 L50.5 49.5 L47.7 48.7 L45 50.6 L44.8 53.5 L41.3 54.8 L39.3 52.7 L36 53 L34.4 55.4 L30.7 54.8 L30 52 L27 50.6 L24.4 51.9 L21.5 49.5 L22.3 46.7 L20.4 44 L17.5 43.8 L16.2 40.3 L18.3 38.3 L18 35 L15.6 33.4 L16.2 29.7 L19 29 L20.4 26 L19.1 23.4 L21.5 20.5 L24.3 21.3 L27 19.4 L27.2 16.5 L30.7 15.2 L32.7 17.3 L36 17 L37.6 14.6 L41.3 15.2 L42 18 L45 19.4 L47.6 18.1 L50.5 20.5 L49.7 23.3 L51.6 26 L54.5 26.2 L55.8 29.7 L53.7 31.7Z"
+       ],
+       [
+        "fill",
+        "M81.8 37.4 L83.8 39.5 L82 43.1 L79.1 42.8 L76.6 45 L76.5 47.9 L72.8 49.2 L70.9 47 L67.6 46.8 L65.5 48.8 L61.9 47 L62.2 44.1 L60 41.6 L57.1 41.5 L55.8 37.8 L58 35.9 L58.2 32.6 L56.2 30.5 L58 26.9 L60.9 27.2 L63.4 25 L63.5 22.1 L67.2 20.8 L69.1 23 L72.4 23.2 L74.5 21.2 L78.1 23 L77.8 25.9 L80 28.4 L82.9 28.5 L84.2 32.2 L82 34.1Z"
+       ],
+       [
+        "red",
+        "M107.6 37.4 L109.4 39.6 L107.1 42.7 L104.5 41.6 L101.8 42.8 L100.7 45.5 L96.9 45 L96.5 42.2 L94.1 40.4 L91.3 40.8 L89.8 37.3 L92 35.5 L92.4 32.6 L90.6 30.4 L92.9 27.3 L95.5 28.4 L98.2 27.2 L99.3 24.5 L103.1 25 L103.5 27.8 L105.9 29.6 L108.7 29.2 L110.2 32.7 L108 34.5Z"
+       ]
+      ],
+      "caption": "Three gears of 12, 8 and 6 teeth in a row. The small gear turns the fastest. Each gear turns the opposite way to its neighbour.",
+      "spins": [
+       {
+        "item": 0,
+        "deg": 360,
+        "dur": 8
+       },
+       {
+        "item": 1,
+        "deg": -360,
+        "dur": 5.33
+       },
+       {
+        "item": 2,
+        "deg": 360,
+        "dur": 4
+       }
+      ]
+     },
+     "wish": "Three gears whose teeth really mesh and turn, in a row, with a slider to change the number of teeth on the middle gear. The closest kind is used for now."
+    },
+    {
+     "type": "math",
+     "title": "Ratios: how many turns for how many teeth",
+     "text": "The gear ratio is the number of teeth on the driving gear divided by the number of teeth on the driven gear. It says how many times the small gear goes round for one turn of the big one.",
+     "worked": [
+      {
+       "t": "Front gear 48 teeth, back gear 16 teeth.",
+       "eq": "48 ÷ 16 = 3 turns"
+      },
+      {
+       "t": "Now an easier hill gear: front 30 teeth, back 24 teeth.",
+       "eq": "30 ÷ 24 = 1.25 turns"
+      },
+      {
+       "t": "The hill gear gives fewer turns of the wheel for each pedal turn, so it is easier on your legs but your bicycle goes slower for the same pedalling."
+      },
+      {
+       "t": "When will two gears with 8 and 10 teeth meet at the same teeth again? Find the first number both 8 and 10 divide into.",
+       "eq": "40 teeth, which is 5 turns and 4 turns"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Front gear 44 teeth, back gear 22 teeth. How many wheel turns for one pedal turn?",
+       "a": "44 ÷ 22 = 2 turns.",
+       "hint": "Front divided by back."
+      },
+      {
+       "q": "Gears with 6 and 9 teeth start together. After how many teeth do they point to the start together again?",
+       "a": "18 teeth. That is 3 turns of the 6-tooth gear and 2 turns of the 9-tooth gear.",
+       "hint": "The smallest number both 6 and 9 divide into."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ismail al-Jazari",
+     "when": "1136 to 1206 CE",
+     "where": "Cizre, in what is now Turkey, and the Artuqid court nearby",
+     "text": "Al-Jazari was an engineer who wrote the Book of Knowledge of Ingenious Mechanical Devices in 1206. It describes and draws about fifty machines, among them water clocks, hand-washing machines and water-raising pumps, using gears, cams, cranks and floats. Many of his ideas for moving parts are still the basis of what engines do.",
+     "credit": "Engineers in many lands, among them the Greek writers of Alexandria and craftspeople in China and India, had worked on gears and cranks before him, and his book carried those ideas forward in careful drawings. It is thought that he also knew the earlier Book of Ingenious Devices by the Banu Musa brothers of Baghdad, from the 800s."
+    },
+    {
+     "type": "history",
+     "title": "Old gears and belts: Antikythera and the charkha",
+     "text": "In 1900 sponge divers found a ship that sank off the Greek island of Antikythera about 2,000 years ago. Among its cargo was a lump of corroded bronze. Soon after, people saw gears in it, and in our own time scientists used X-rays to see about thirty gears inside, in a machine we call the Antikythera mechanism. Turned by a hand crank, it showed where the Sun and Moon would be, and may have predicted eclipses. We do not know who built it. It is the oldest known machine of its kind, and nothing so complicated appears again for many centuries. Whether other such machines were made and lost, nobody knows.\n\nThe spinning wheel, the charkha, joins a large wheel to a small spindle with a loop of cord, a belt. One slow turn of the large wheel turns the spindle many times, which twists cotton fibres into thread. Historians still debate when the spinning wheel reached India, with dates anywhere from about a thousand to seven hundred years ago suggested. What is certain is that for centuries it was worked mostly by women, who spun the thread for India's famous cloth. In the 1900s it became a sign of self-rule, and it is still used today.",
+     "when": "made about 100 BCE (debated), found 1900 to 1902 and about 1000 CE to now (debated)"
+    },
+    {
+     "type": "open",
+     "q": "Who invented the gear?",
+     "views": [
+      {
+       "who": "Historians of Greek science",
+       "view": "The Antikythera machine shows that skilled Greek-speaking makers had advanced gears by about 100 BCE."
+      },
+      {
+       "who": "Historians of Chinese and Indian technology",
+       "view": "Gears and cranks appeared in many places, and craftspeople could have found them separately. Records are thin, and many machines were made of wood and lost."
+      },
+      {
+       "who": "Archaeologists",
+       "view": "Nobody can name a single inventor. New finds could change the story."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your bicycle's two gears and write their teeth and your turn count. Show the sum that gives the gear ratio. Draw the two lids with the belt and say which way each turned.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "pumps",
+   "n": 3,
+   "title": "How water climbs: siphons, pumps and the well",
+   "question": "How can water go uphill when it wants to run down?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Water at the tap at home came from somewhere lower, or far away. Water in a village hand pump comes from under the ground. Water in a well is down in the dark. Yet it reaches you. Something lifts it. Next time you drink, think of the lifting that brought each sip to your hand.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 62H125"
+       ],
+       [
+        "fill",
+        "M10 62V74H50V62Z"
+       ],
+       [
+        "dark",
+        "M80 14V60"
+       ],
+       [
+        "dark",
+        "M90 14V60"
+       ],
+       [
+        "red",
+        "M80 14Q85 6 90 14"
+       ],
+       [
+        "fold",
+        "M30 60V14H80"
+       ],
+       [
+        "soft",
+        "M10 62Q30 66 50 62"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        78,
+        "water below"
+       ],
+       [
+        60,
+        10,
+        "pipe"
+       ],
+       [
+        92,
+        40,
+        "tap"
+       ]
+      ],
+      "caption": "A pipe lifting water from below the ground up to a tap. Something has to push it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three ways to lift water",
+     "need": "A clear plastic tube about 1 to 1.5 metres long (an aquarium tube or a clear hose from a hardware shop), two buckets or large bowls, a plastic straw, a pump bottle (a soap or hand-wash dispenser), a plastic syringe without a needle (from a pharmacy), a measuring jug, a timer.",
+     "steps": [
+      {
+       "t": "Straw trick: dip a straw in a glass of water. Close the top with your finger. Lift the straw out. The water stays inside. Take your finger off. What happens? Do it again with a longer straw."
+      },
+      {
+       "t": "Pump trick: fill a pump bottle with water (soap and water is fine) and push the top down. Watch the water rise up the thin tube. What is a pump pushing, and what is it pulling?"
+      },
+      {
+       "t": "Syringe: pull the plunger back with the nozzle in water and see the water fill. Push it out. Which way does the plunger have to move to fill, and why?"
+      },
+      {
+       "t": "Siphon: put a full bucket on a table or chair and an empty bucket on the floor. Fill the tube with water and close both ends with your thumbs. Hold one end in the full bucket and the other lower, in the empty bucket. Open both ends. The water should run on its own."
+      },
+      {
+       "t": "Measure how high the full bucket is above the empty one. Measure how many seconds it takes to move one litre. Then lift the empty bucket higher and time one litre again."
+      }
+     ],
+     "record": [
+      {
+       "k": "drop1",
+       "label": "How far the full bucket is above the empty bucket (first time)",
+       "unit": "cm"
+      },
+      {
+       "k": "time1",
+       "label": "Seconds to move 1 litre",
+       "unit": "s"
+      },
+      {
+       "k": "drop2",
+       "label": "Height difference after lifting the empty bucket",
+       "unit": "cm"
+      },
+      {
+       "k": "time2",
+       "label": "Seconds to move 1 litre (second time)",
+       "unit": "s"
+      }
+     ],
+     "safety": "Do this on a floor you can mop or outside. Never put the free end of the tube in your mouth to start it: use the thumb trick, since dirty water can make you sick."
+    },
+    {
+     "type": "predict",
+     "q": "You lift the empty bucket so that the two buckets are nearly level. What happens to the flow in the siphon?",
+     "options": [
+      "It runs faster",
+      "It runs slower and may stop",
+      "It runs at the same speed"
+     ],
+     "answer": 1,
+     "why": "It slows down and stops when the water levels match. A siphon is driven by the difference in height. The longer column of water on the low side pulls the water behind it over the top. Compare your {time1} seconds at {drop1} cm with {time2} seconds at {drop2} cm."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the full bucket is above the empty one",
+      "min": 0,
+      "max": 100,
+      "start": 40,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Same level. Nothing flows. The water has no reason to go either way."
+       },
+       {
+        "at": [
+         1,
+         20
+        ],
+        "say": "A small drop. A gentle trickle."
+       },
+       {
+        "at": [
+         21,
+         60
+        ],
+        "say": "A bigger drop and a bigger flow. Your siphon in the experiment sat somewhere here."
+       },
+       {
+        "at": [
+         61,
+         100
+        ],
+        "say": "A big drop. Strong flow, though the speed does not grow in a straight line. Doubling the drop does not double the flow."
+       }
+      ]
+     },
+     "do": "Slide the height from 0 upward and read the words.",
+     "see": "Water in a siphon moves because of a difference in height, which is a difference in pressure. No difference, no flow. More difference gives more flow."
+    },
+    {
+     "type": "know",
+     "title": "Pressure, pumps and the well",
+     "text": "Water has weight, so deep water presses harder than shallow water. A pump makes a difference in pressure and the water goes from high pressure to low. A hand pump has a piston that goes up and down in a pipe, with two one-way flaps called valves. On the way up the piston lifts water and pulls more in from below. On the way down it lets water slip past. The water comes up in steps.\n\nWhen you pull water up a pipe by suction, what really pushes it is the weight of the air around us. Air presses on the surface of the water in the well and pushes it up the pipe where suction has made a gap. That push can raise water by only about ten metres, however good the pump. For deeper wells the pump has to be down in the water, pushing from below, which is why village hand pumps have a long rod going down into the ground.\n\nA siphon works because the longer column of water on the low side pulls the water behind it. The pipe must stay full of water and the top must not be more than about ten metres above the first bucket.",
+     "unit": "sci.water.water-at-home"
+    },
+    {
+     "type": "math",
+     "title": "Litres, minutes and a day of water",
+     "text": "The flow of a tap or a pump is measured in litres per minute. You can find it by timing how long it takes to fill a bucket of known size.",
+     "worked": [
+      {
+       "t": "A bucket holds 10 litres. A hand pump fills it in 40 seconds. How many litres a minute?",
+       "eq": "10 litres ÷ 40 s = 0.25 litres a second"
+      },
+      {
+       "t": "There are 60 seconds in a minute.",
+       "eq": "0.25 × 60 = 15 litres a minute"
+      },
+      {
+       "t": "Suppose a family needs 120 litres in a day for drinking, cooking and washing. How many minutes of pumping?",
+       "eq": "120 ÷ 15 = 8 minutes"
+      },
+      {
+       "t": "Now think of one pump for a neighbourhood of 30 families at 120 litres a day each.",
+       "eq": "30 × 120 = 3600 litres, and 3600 ÷ 15 = 240 minutes, or 4 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your siphon moved 1 litre in 30 seconds. How many litres in a minute? How long for a 20-litre bucket?",
+       "a": "2 litres a minute. 20 ÷ 2 = 10 minutes.",
+       "hint": "Double 30 seconds to make 60."
+      },
+      {
+       "q": "Measure your own tap with a bucket. How many litres a minute does it give? How many litres would flow in 5 minutes left running?",
+       "a": "Check: litres per minute × 5. A tap left running wastes a lot of water, so close it while you brush your teeth.",
+       "hint": "Time to fill 1 litre first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Queen Udayamati and the sculptors of Rani ki Vav",
+     "when": "11th century CE",
+     "where": "Patan, Gujarat",
+     "text": "Rani ki Vav, the Queen's Stepwell at Patan in Gujarat, is an inverted temple: people walk down steps and carved halls to reach the water, which fills the deepest part. It has seven levels of stairs and hundreds of carved figures. It is traditionally said to have been commissioned by Queen Udayamati of the Chaulukya (Solanki) dynasty in memory of her husband, King Bhima I, though scholars disagree on whether she was already a widow. UNESCO put it on the World Heritage List in 2014. A stepwell does not pump water. People walk down to it, and the carved steps rise and fall with the water.",
+     "credit": "The names of the stonemasons and sculptors are not recorded. The Archaeological Survey of India worked on digging out and restoring it during the 1900s after it was found silted up."
+    },
+    {
+     "type": "history",
+     "title": "The wheel that lifts water, and the pump that fed millions",
+     "text": "In many parts of India, farmers raised water from wells with a rope and bucket wheel, the Persian wheel, in Sanskrit texts called an araghatta. A bullock walks in a circle, a horizontal wheel turns a vertical wheel through gears, and a loop of pots comes up full and goes down empty. Historians do not agree where or when the wheel began. Versions of it were used from Egypt to India, and Indian texts mention araghatta from long ago. In the 1970s, the Government of India, with UNICEF, worked on a hand pump simple enough to be made in many small workshops. It became the India Mark II, and its design is now shared around the world. The Building journey visits stepwells, tanks and dams, so here we stay with lifting.",
+     "when": "ancient times to the 1970s"
+    },
+    {
+     "type": "open",
+     "q": "Who should decide how much groundwater can be pumped out?",
+     "views": [
+      {
+       "who": "Farmers with borewells and pump sets",
+       "view": "Water under their land is what keeps their crop alive, and pumps give them a way to water when rains fail."
+      },
+      {
+       "who": "Groundwater scientists",
+       "view": "In many places in India they report that water is taken out faster than rain refills it, and the water table has been falling. Others who share a well may go dry."
+      },
+      {
+       "who": "Community groups and water-rights campaigners",
+       "view": "Water is a common good. Rules should be made with the people who live near the water, including women who walk to fetch it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your siphon with the two buckets and write the height difference and the time for a litre. Then write how many litres a minute that is. Where does your own drinking water come from, and what lifts it?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "cooker",
+   "n": 4,
+   "title": "The cooker that whistles: pressure, steam and hot water",
+   "question": "Why does a pressure cooker cook so much faster than an open pot?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Listen to the kitchen at lunch time. The pressure cooker hisses, then it whistles. The weight on top starts to jiggle. Dal that would take most of an hour in an open pan is soft in a few whistles. Nothing is added. The lid is simply locked and the steam cannot escape. How can a closed lid make the cooking quicker?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M30 34H80V68H30Z"
+       ],
+       [
+        "fill",
+        "M30 26H80V34H30Z"
+       ],
+       [
+        "red",
+        "M51 22A4 4 0 1 0 59 22A4 4 0 1 0 51 22Z"
+       ],
+       [
+        "thin",
+        "M45 40Q50 36 45 32M62 42Q67 38 62 34"
+       ],
+       [
+        "soft",
+        "M42 44Q55 50 68 44"
+       ],
+       [
+        "fold",
+        "M92 30L116 30M92 40L116 40"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        34,
+        "steam"
+       ],
+       [
+        40,
+        12,
+        "weight"
+       ],
+       [
+        34,
+        62,
+        "pot"
+       ],
+       [
+        30,
+        76,
+        "locked lid"
+       ]
+      ],
+      "caption": "A pressure cooker: a strong pot with a locked lid. Steam collects inside, and a weight on the vent lifts to let a little out."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Open pot or cooker: race two pots",
+     "need": "A pressure cooker and an open pan (with a grown-up cooking), the same amount of the same food in each: a potato cut in equal chunks or a cup of soaked dal, a timer, a bicycle pump (optional).",
+     "steps": [
+      {
+       "t": "Ask the grown-up to cook equal amounts of the same food in an open pan and in the cooker on the same kind of flame. You are the timer: start when the water starts to boil in each."
+      },
+      {
+       "t": "At the cooker, count the whistles from a safe distance, at least a metre away. Write the number. Write the time at which the grown-up switches off."
+      },
+      {
+       "t": "Write how long the open pan took until the food was soft all through. Ask the grown-up to test by pressing with a fork."
+      },
+      {
+       "t": "Do not open the cooker until the grown-up says the pressure has gone. Notice how long you have to wait. That wait is part of the cooking time too."
+      },
+      {
+       "t": "Warm trick: pump up a bicycle tyre or a ball using a hand pump, then touch the metal near the nozzle gently. Is it warm? Squeezing air makes it warmer."
+      }
+     ],
+     "record": [
+      {
+       "k": "opent",
+       "label": "Minutes in the open pan",
+       "unit": "min"
+      },
+      {
+       "k": "cookt",
+       "label": "Minutes in the cooker",
+       "unit": "min"
+      },
+      {
+       "k": "whistles",
+       "label": "Whistles counted",
+       "unit": ""
+      }
+     ],
+     "safety": "Only a grown-up opens, lifts or carries the cooker. Stay a metre away from the steam. Never touch the weight or the vent. Do not open the lid until the steam has gone and the grown-up says it is safe."
+    },
+    {
+     "type": "predict",
+     "q": "Water in a sealed cooker is heated well past 100 degrees. What happens?",
+     "options": [
+      "The water stays at 100 degrees because that is as hot as water gets",
+      "The water gets hotter than 100 degrees because the steam pressure cannot escape",
+      "The water gets colder because of the pressure"
+     ],
+     "answer": 1,
+     "why": "Hotter than 100 degrees. In an open pot the water turns to steam at 100 degrees at sea level and takes the extra heat away, so it never gets hotter. In a closed cooker the steam builds up and pushes back on the water, and water must be hotter to boil against that push. Food in water at about 120 degrees cooks much faster than at 100."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Pressure on the water (tenths of the air's pressure at sea level)",
+      "min": 5,
+      "max": 20,
+      "start": 10,
+      "unit": "tenths",
+      "show": [
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "Half to six-tenths of the air pressure, like a camp at about 5,500 metres. Water boils at about 81 to 86 degrees Celsius, too cool to cook rice quickly."
+       },
+       {
+        "at": [
+         7,
+         9
+        ],
+        "say": "Seven to nine-tenths of sea level pressure, like places about 1,000 to 3,000 metres up. Water boils at about 90 to 97 degrees. In Leh, at about 3,500 metres, it boils at about 88, and dal takes much longer."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Sea level, an open pot. Water boils at 100 degrees."
+       },
+       {
+        "at": [
+         11,
+         16
+        ],
+        "say": "A little pressure above the air. Boiling point climbs to about 102 to 113 degrees."
+       },
+       {
+        "at": [
+         17,
+         20
+        ],
+        "say": "About double the air's pressure inside, like a cooker at full whistle. Water boils at about 115 to 120 degrees."
+       }
+      ]
+     },
+     "do": "Slide from half pressure to double pressure and read each boiling point.",
+     "see": "Boiling point is not fixed. It goes up with pressure and down when pressure falls. That is why dal takes much longer in high hills and why a cooker is a gift there."
+    },
+    {
+     "type": "know",
+     "title": "Why hotter water cooks faster",
+     "text": "A hot pot has water turning to steam all the time. In an open pot, steam escapes into the room and takes heat with it, so the water cannot get hotter than its boiling point. At sea level that is 100 degrees Celsius.\n\nIn a pressure cooker the lid locks. Steam builds up inside and the pressure rises. A weight or a spring valve on the vent opens when the pressure reaches a set value, and lets a little steam out with a whistle. That keeps the cooker from bursting, and it also holds the pressure steady. Water at that pressure boils at about 115 to 120 degrees, so the food sits in hotter water.\n\nHeat makes the changes in food go faster. Starch grains in dal and rice soak up water and swell, and tough bits soften. At a higher temperature these happen much faster. The same food in a cooker can cook in about a third of the time and use less fuel.\n\nThis is the same idea as mountain cooking in reverse: up in Leh, where air pressure is lower, water boils at a lower temperature. Cooking is slower, and a pressure cooker brings it back.",
+     "unit": "sci.states.gas-laws"
+    },
+    {
+     "type": "math",
+     "title": "Time saved",
+     "text": "Compare two times with a ratio, and a fraction of the time saved.",
+     "worked": [
+      {
+       "t": "Open pan 45 minutes. Cooker 15 minutes. The cooker needs what fraction of the time?",
+       "eq": "15 ÷ 45 = 1/3"
+      },
+      {
+       "t": "How much time is saved?",
+       "eq": "45 − 15 = 30 minutes"
+      },
+      {
+       "t": "What fraction of the time is saved?",
+       "eq": "30 ÷ 45 = 2/3"
+      },
+      {
+       "t": "If a flame burns the same amount of gas each minute, what fraction of the gas is used by the cooker compared with the pan?",
+       "eq": "1/3, if the flame is the same (a real cooker also uses a smaller flame after the first whistle)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own numbers: {opent} minutes in the open pan and {cookt} minutes in the cooker. What fraction of the pan time did the cooker take?",
+       "a": "cooker time ÷ pan time. For example 12 ÷ 40 = 3/10.",
+       "hint": "Cooker on top, pan on the bottom."
+      },
+      {
+       "q": "A family cooks twice a day, 300 days a year. If the cooker saves 30 minutes each time, how many hours are saved in a year?",
+       "a": "2 × 300 = 600 times. 600 × 30 = 18,000 minutes, which is 300 hours.",
+       "hint": "Multiply, then divide minutes by 60."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Denis Papin, and the home cooks who read the whistles",
+     "when": "1679 CE",
+     "where": "London, and kitchens across India",
+     "text": "Denis Papin, a French physicist working in London with the Royal Society, built a strong closed pot he called the steam digester in 1679. It cooked bones until they were soft and had a safety valve that let steam out when the pressure grew too high. That valve was one of the first. Cooks in India learnt to read their own cookers: the number of whistles, the sound, the smell, the pause. Home cooks, most of them women, have tested these cookers every day for decades.",
+     "credit": "The cooks' reading of whistles, timing and quantities was never written down as science, but it is real, measured knowledge, handed from mother to daughter and son. For centuries before cookers, Indian kitchens also cooked in sealed pots: in dum cooking, a lid is sealed with dough so steam stays in."
+    },
+    {
+     "type": "history",
+     "title": "From the steam digester to the whistle",
+     "text": "After Papin, cooking with pressure stayed a rare thing for a long time. Cookers for homes were made in the 1900s, and over the 1900s they spread to kitchens in many countries, India among them. The spring and weight valves on a modern cooker are safety machines. Newer cookers have more than one safety valve, and a rubber ring that blows out first if everything else fails. Every cooker has a ring that must be checked and replaced when old.",
+     "when": "1679 to now"
+    },
+    {
+     "type": "open",
+     "q": "Is faster cooking always better?",
+     "views": [
+      {
+       "who": "Busy families and fuel savers",
+       "view": "A cooker saves time and gas, and gives a softer dal and a fast meal. In places short of fuel it is a big help."
+      },
+      {
+       "who": "Cooks of slow dishes such as dum biryani and long-simmered curries",
+       "view": "Some tastes and textures come from slow, gentle heat that a cooker cannot give."
+      },
+      {
+       "who": "Nutrition researchers",
+       "view": "Studies compare how much of each vitamin survives in different cooking methods, and the answers differ by food and method. There is no single answer for all foods."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a cooker and label the lid, the weight, the steam and the water. Write your open pan and cooker times and the fraction. Ask a grown-up how many whistles they give each food and why.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "engines",
+   "n": 5,
+   "title": "Heat and wire become motion: engines, motors and the fan",
+   "question": "How does a flame or a wire make a thing move?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A fan turns. A train pulls. A scooter hums down the lane. None of them is pushed by a hand. Something inside takes energy from a fuel or from the wall or from a battery, and turns it into a spin. Remember the wheel and gears from last time. They pass a turn along. An engine or a motor makes the turn in the first place.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M14 40A16 16 0 1 0 46 40A16 16 0 1 0 14 40Z"
+       ],
+       [
+        "fold",
+        "M14 40H46M30 24V56"
+       ],
+       [
+        "dark",
+        "M60 28H104V52H60Z"
+       ],
+       [
+        "fill",
+        "M66 34H76V46H66Z"
+       ],
+       [
+        "fold",
+        "M78 40H100"
+       ],
+       [
+        "red",
+        "M8 12L22 22"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        70,
+        "turns"
+       ],
+       [
+        62,
+        66,
+        "pushes a piston"
+       ],
+       [
+        8,
+        10,
+        "heat or wire"
+       ]
+      ],
+      "caption": "A turning wheel on the left and a cylinder with a piston on the right. An engine turns a push into a turn."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Gas pushes, warm air lifts, a fan is studied",
+     "need": "A small plastic bottle, a balloon, baking soda, vinegar, a spoon, a funnel or a paper cone, a piece of paper, scissors, thread, a mug, hot water poured by a grown-up, a fan that is switched off and has stopped.",
+     "steps": [
+      {
+       "t": "Bottle push: put two spoons of baking soda into the balloon using the paper cone. Pour vinegar into the bottle until it is a quarter full. Stretch the balloon over the neck, lifting the balloon so the soda falls in. The fizz is a gas, and it pushes the balloon up. Measure around the balloon with string when the fizz stops."
+      },
+      {
+       "t": "Spiral: cut a circle of paper about 10 cm across. Cut a spiral from the edge inwards, like a snake. Tie a thread at the centre. Ask a grown-up to pour hot water into a mug. Hold the spiral by its thread about 15 cm above the mug, never in the steam. Watch it. Count how many times it turns in 10 seconds."
+      },
+      {
+       "t": "Fan study: ask a grown-up to switch the fan off at the wall and wait until the blades have stopped completely. Look at it. Count the blades. Find the motor, the round or drum-shaped box in the middle. Find the switch and count the speeds. Find the label with its watts."
+      },
+      {
+       "t": "Do NOT open the fan, touch the blades or put anything through the guard."
+      }
+     ],
+     "record": [
+      {
+       "k": "bal",
+       "label": "Distance around the balloon",
+       "unit": "cm"
+      },
+      {
+       "k": "spin",
+       "label": "Turns of the spiral in 10 seconds",
+       "unit": "turns"
+      },
+      {
+       "k": "blades",
+       "label": "Blades on the fan",
+       "unit": ""
+      },
+      {
+       "k": "watts",
+       "label": "Watts on the fan's label",
+       "unit": "W"
+      }
+     ],
+     "safety": "Hot water only poured by a grown-up. Do not close the bottle with a cap or cork, since gas can pop it. Do the fan study only when it is off at the wall and the blades have stopped. Never open any plugged-in thing."
+    },
+    {
+     "type": "predict",
+     "q": "A fan motor takes electricity in. What comes out?",
+     "options": [
+      "Only moving air",
+      "Moving air, and also some warmth and a hum",
+      "More electricity than went in"
+     ],
+     "answer": 1,
+     "why": "Moving air, and some warmth and noise too. No machine turns all the energy it is given into the job we want. Some always leaves as heat and sound. Feel a fan's motor after it has run for an hour: it is warm. And nothing can give out more energy than it takes in."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M11 35A15 15 0 1 0 41 35A15 15 0 1 0 11 35Z"
+       ],
+       [
+        "fold",
+        "M11 35H41M26 20V50"
+       ],
+       [
+        "thin",
+        "M62 25H114V45H62Z"
+       ],
+       [
+        "red",
+        "M66 35A4 4 0 1 0 74 35A4 4 0 1 0 66 35Z"
+       ]
+      ],
+      "caption": "A flywheel turning once while a piston moves out and back once. In a real engine a rod joins them, so each push of the piston becomes a turn of the wheel. This picture is simplified: the rod is not drawn.",
+      "text": [
+       [
+        10,
+        66,
+        "flywheel"
+       ],
+       [
+        70,
+        66,
+        "piston goes in and out"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M70 35H104H70",
+        "dur": 2,
+        "loop": true
+       }
+      ],
+      "spins": [
+       {
+        "item": 0,
+        "deg": 360,
+        "dur": 2
+       },
+       {
+        "item": 1,
+        "deg": 360,
+        "dur": 2
+       }
+      ]
+     },
+     "do": "Watch the piston go out and in while the wheel goes round. Count a full turn of the wheel and a full out-and-back of the piston.",
+     "see": "One out-and-back of the piston gives one turn of the wheel. A crank is the bend that turns a straight push and pull into a turn. A petrol engine in a scooter has a piston, a crank and a flywheel much like this.",
+     "wish": "A real crank: the piston joined to the wheel by a rod that swings, so the piston and the wheel move together as in a real engine."
+    },
+    {
+     "type": "know",
+     "title": "Two ways to make a turn",
+     "text": "A heat engine uses a hot gas to push. In a steam engine, boiling water makes steam that pushes a piston. In a petrol or diesel engine, fuel burns inside a cylinder and the hot gas pushes the piston. The piston turns a crankshaft. Most heat engines lose more than half the energy of their fuel as heat. A good diesel engine is a little better than a petrol one. The part that turns is only a fraction of the energy.\n\nAn electric motor uses a push between a magnet and a wire carrying a current. Wires wound into a coil become a magnet while current flows. They are pushed round by other magnets, and the push is kept going by flipping the current at the right moment. A motor turns most of the electrical energy into motion, though some always escapes as heat and noise. A fan, a mixer and a washing machine all use motors. A generator is a motor run backwards: turn it, and it makes electricity. You can go deeper into magnets and motors in the Hardware journey.\n\nBoth kinds need energy from somewhere. A fuel is stored energy from old plants. The wall plug gets its energy from a power station, which might burn coal, use falling water, wind, sun or atoms.",
+     "unit": "sci.energy.engines-and-fridges"
+    },
+    {
+     "type": "math",
+     "title": "Where does the energy go?",
+     "text": "Efficiency is the part of the energy that does the job, divided by all the energy put in, usually written as a fraction or a percentage.",
+     "worked": [
+      {
+       "t": "A petrol engine takes in 100 units of energy from fuel. Suppose 30 turn the wheels. What is its efficiency?",
+       "eq": "30 ÷ 100 = 0.3, or 30%"
+      },
+      {
+       "t": "How many units leave as heat and noise?",
+       "eq": "100 − 30 = 70 units"
+      },
+      {
+       "t": "This is an example. Real engines vary, but most heat engines turn less than half of their fuel's energy into motion."
+      },
+      {
+       "t": "A fan label says 60 W. If a motor is 60% efficient, how much of the 60 W is motion?",
+       "eq": "60 × 0.6 = 36 W of motion, and 24 W of heat"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A machine takes in 200 units and gives out 50 units of useful motion. What is its efficiency?",
+       "a": "50 ÷ 200 = 0.25, which is 25%.",
+       "hint": "Useful divided by input."
+      },
+      {
+       "q": "Use your fan's {watts} W label. If it were 50% efficient, how many watts would become motion?",
+       "a": "Half of {watts}. For example half of 60 is 30 W.",
+       "hint": "Multiply by 0.5."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Bertha Benz",
+     "when": "1888 CE",
+     "where": "Mannheim to Pforzheim, Germany",
+     "text": "Bertha Benz was the business partner and wife of Karl Benz, the maker of a petrol-engine carriage. Accounts of the trip say that in August 1888 she drove it, with her two sons, about 100 kilometres from Mannheim to Pforzheim and back, without telling her husband. It was the first long road trip by motor car. The stories of the trip say she bought fuel from a chemist's shop, cleaned a blocked pipe with a hairpin and used a garter as insulation. She also asked a cobbler to nail leather onto the brakes, which is one of the first brake linings. The journey proved that cars could go far, and her notes helped make the design better.",
+     "credit": "For many years the credit for the car went to Karl Benz alone. Bertha Benz's money helped start the company, and her test drive showed the world that the car worked."
+    },
+    {
+     "type": "history",
+     "title": "The first train in India",
+     "text": "On 16 April 1853 India's first passenger train ran from Bori Bunder in Bombay to Thane, about 34 kilometres, pulled by steam locomotives. The engines burned coal or wood to boil water and used the steam to push pistons. Great numbers of Indian workers laid the track and built the bridges and tunnels. Before that, Thomas Newcomen's steam engine in 1712 pumped water out of English mines, and James Watt's later engine, from the 1760s on, wasted much less fuel. Their engines were first built to pump out water, a link with our lifting session.",
+     "when": "1712 to 1853 CE"
+    },
+    {
+     "type": "open",
+     "q": "What should move our vehicles in the future?",
+     "views": [
+      {
+       "who": "Electric-vehicle makers and many climate scientists",
+       "view": "Electric motors waste less energy than petrol engines, and they make no smoke where they run. The gain depends on how the electricity is made."
+      },
+      {
+       "who": "Public-transport and cycling advocates",
+       "view": "The best saving is fewer private vehicles: more buses, trains and bicycles for everyone."
+      },
+      {
+       "who": "Farmers and truck drivers",
+       "view": "Diesel pumps and trucks do hard work today. Electric versions must be cheap and easy to charge and repair before they can replace them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your fan with its blades, motor and label. Write what energy goes in and what comes out (motion, warmth, sound). Add a sentence on your balloon: where did the gas come from, and what did it push?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "electric",
+   "n": 6,
+   "title": "Where the push in a battery comes from: and what a unit of electricity is",
+   "question": "What does a battery do, and why is a battery safe to hold but the wall socket is not?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A torch has no cord and no socket, yet it lights up. In the torch there are cells, a switch and a bulb, joined in a loop. If the loop is broken anywhere, it goes dark. Look at your torch with the switch off and think: where is the loop, and where does it break?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 22H110V58H20Z"
+       ],
+       [
+        "fill",
+        "M30 32H38V48H30Z"
+       ],
+       [
+        "fill",
+        "M40 36H42V44H40Z"
+       ],
+       [
+        "dark",
+        "M92 40A6 6 0 1 0 104 40A6 6 0 1 0 92 40Z"
+       ],
+       [
+        "fold",
+        "M20 40H30M42 40H60"
+       ],
+       [
+        "red",
+        "M60 40L72 34"
+       ],
+       [
+        "fold",
+        "M72 34H92"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        64,
+        "cell"
+       ],
+       [
+        56,
+        16,
+        "switch"
+       ],
+       [
+        88,
+        60,
+        "bulb"
+       ],
+       [
+        20,
+        78,
+        "the loop must be closed"
+       ]
+      ],
+      "caption": "A loop: cell, switch and bulb. The switch is open, so the loop is broken and the bulb is off."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Open a torch (never the wall)",
+     "need": "A working torch that uses AA or AAA cells, a strip of paper, a strip of kitchen foil, a pen and paper. With a grown-up: look at labels on a fan, an LED bulb, and a TV or mixer.",
+     "steps": [
+      {
+       "t": "Ask a grown-up to unscrew the torch and take out the cells. Look at each cell. Which end is flat and which end has a bump? Note which way they sit. Count the cells."
+      },
+      {
+       "t": "Put the cells back the right way and switch on to check. Now draw the loop on paper: cell, switch, bulb, and the metal strip or spring that joins them."
+      },
+      {
+       "t": "Break the loop on purpose: with the grown-up's help take out the cells, and put a small piece of dry paper between one cell's end and the metal piece that touches it. Close the torch and switch on. Does it light? Now swap the paper for a strip of foil. What now? Write which is a conductor and which is an insulator."
+      },
+      {
+       "t": "Watt hunt (with a grown-up, looking only at labels, never opening anything): find the watts (W) on a fan and on an LED bulb. Guess how many hours a day each one runs."
+      }
+     ],
+     "record": [
+      {
+       "k": "cells",
+       "label": "Number of cells in the torch",
+       "unit": ""
+      },
+      {
+       "k": "fanw",
+       "label": "Watts on the fan's label",
+       "unit": "W"
+      },
+      {
+       "k": "fanh",
+       "label": "Hours a day the fan runs",
+       "unit": "h"
+      },
+      {
+       "k": "bulbw",
+       "label": "Watts on the LED bulb's label",
+       "unit": "W"
+      },
+      {
+       "k": "bulbh",
+       "label": "Hours a day the bulb is on",
+       "unit": "h"
+      }
+     ],
+     "safety": "Never open a plugged-in thing and never touch sockets or wires. Never join the two ends of a cell with a wire or a coin: it gets hot. Swollen, hot, leaking or old batteries go to a grown-up and are never taken apart. Do not mix old and new cells."
+    },
+    {
+     "type": "predict",
+     "q": "Which uses more electricity in a day: a 9 W LED bulb on for 10 hours, or a 60 W fan on for 3 hours?",
+     "options": [
+      "The bulb",
+      "The fan",
+      "They use the same"
+     ],
+     "answer": 1,
+     "why": "The fan. Energy used is the watts times the hours: the bulb is 9 × 10 = 90 watt-hours, and the fan is 60 × 3 = 180 watt-hours. The fan uses twice as much, even though it runs for fewer hours. Now try your own: {fanw} W for {fanh} hours against {bulbw} W for {bulbh} hours."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Hours a 60 W fan runs in a day",
+      "min": 0,
+      "max": 24,
+      "start": 3,
+      "unit": "hours",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Off. No electricity used."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "1 to 3 hours: from 0.06 to 0.18 units (a unit is one kilowatt-hour, 1000 watt-hours)."
+       },
+       {
+        "at": [
+         4,
+         8
+        ],
+        "say": "4 to 8 hours: 0.24 to 0.48 units."
+       },
+       {
+        "at": [
+         9,
+         16
+        ],
+        "say": "9 to 16 hours: 0.54 to 0.96 units."
+       },
+       {
+        "at": [
+         17,
+         24
+        ],
+        "say": "17 to 24 hours: 1.02 to 1.44 units. On for the whole day, a 60 W fan still uses less than one and a half units."
+       }
+      ]
+     },
+     "do": "Slide the hours and read how many units a 60 W fan uses.",
+     "see": "Units on an electricity bill are watts times hours divided by 1000. A small thing on for a long time can use more than a big thing for a short time."
+    },
+    {
+     "type": "know",
+     "title": "What a cell does",
+     "text": "A cell holds chemicals that want to react. Inside there are two different materials with a wet or paste-like chemical between them. When you close the loop outside, the reaction happens and pushes charge round the loop. The push is measured in volts. An AA cell gives about 1.5 volts. Join cells end to end and their pushes add. When the chemicals have changed, the cell is flat. Rechargeable cells can have the reaction run backwards by pushing charge back in.\n\nThe wall socket gives about 230 volts in India, which is about 150 times the push of one cell. It is made by a generator in a power station and sent along thick wires. That push can send a dangerous current through a body, which is why the wall is never touched, never poked with a pin and never played with, and why you never take apart anything that is plugged in. A torch cell cannot push enough current through your skin to harm you, but a wire across both ends can overheat, so never do it.\n\nHow does the push turn into light? The electrical push forces charge through a thin wire or crystal. In an old bulb the wire gets so hot that it glows. An LED lights up a crystal and wastes much less as heat. The Hardware journey follows that in detail, from the lamp to the quiz board.",
+     "unit": "sci.electricity.simple-circuits"
+    },
+    {
+     "type": "math",
+     "title": "Units on the bill",
+     "text": "Electricity is sold in units. One unit is 1 kilowatt-hour: 1000 watts used for 1 hour. Watt-hours = watts × hours. Divide by 1000 to get units.",
+     "worked": [
+      {
+       "t": "A 60 W fan runs 8 hours a day.",
+       "eq": "60 × 8 = 480 watt-hours = 0.48 units"
+      },
+      {
+       "t": "For a month of 30 days:",
+       "eq": "0.48 × 30 = 14.4 units"
+      },
+      {
+       "t": "Suppose a unit costs ₹6 (this is only an example; prices differ by state and change). The cost is",
+       "eq": "14.4 × 6 = ₹86.4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A 9 W LED bulb is on 5 hours a day for 30 days. How many units? At ₹6 a unit, what is the cost?",
+       "a": "9 × 5 = 45 Wh a day. 45 × 30 = 1350 Wh = 1.35 units. 1.35 × 6 = ₹8.10.",
+       "hint": "Watts times hours, then divide by 1000."
+      },
+      {
+       "q": "Use your own fan and bulb: work out the units each uses in a day from {fanw} W × {fanh} h and {bulbw} W × {bulbh} h.",
+       "a": "Fan: watts × hours ÷ 1000. Bulb: the same.",
+       "hint": "Do each one on its own."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Lucia Galeazzi Galvani, Luigi Galvani and Alessandro Volta",
+     "when": "1780s to 1800 CE",
+     "where": "Bologna and Pavia, Italy",
+     "text": "Luigi Galvani, with his wife Lucia Galeazzi Galvani, who was a scientist's daughter and is thought to have worked beside him, saw that the legs of a dead frog twitched when touched with two different metals. He thought the animal made a special electricity. Alessandro Volta disagreed and showed that the two metals were doing it, with the wet frog only the conductor. In 1800 Volta stacked discs of silver and zinc with wet cloth between them, the first battery. It gave steady electricity for the first time, and every later battery grew from it.",
+     "credit": "Lucia Galvani's part is not well recorded, and the experiments were published under her husband's name. Galvani's frog and Volta's pile began a long argument that both men helped move forward."
+    },
+    {
+     "type": "history",
+     "title": "Light from the river: Shivanasamudra",
+     "text": "In 1902 power from the Cauvery falls at Shivanasamudra, in the princely state of Mysore, began flowing along a line of about 147 kilometres to the Kolar Gold Fields. It was one of the first big hydroelectric plants in Asia, and the line was among the longest of its day. The Dewan of Mysore, K. Seshadri Iyer, backed it, and accounts also credit the engineer Visvesvaraya, though the sources differ on who designed what. The plant used falling river water to turn turbines. The turbines turned generators, which are motors running backwards. Today, India's electricity comes from many sources: coal, water, sun, wind, gas and atoms.",
+     "when": "1899 to 1902"
+    },
+    {
+     "type": "open",
+     "q": "Where should our electricity come from?",
+     "views": [
+      {
+       "who": "Power companies and many state governments",
+       "view": "Coal is cheap and available in India, and the country needs a lot of power quickly for growth."
+      },
+      {
+       "who": "Climate scientists and renewable-energy supporters",
+       "view": "Burning coal adds to global warming and air pollution. Sun and wind are falling in price and should supply more of the future."
+      },
+      {
+       "who": "Communities displaced by big dams and plants",
+       "view": "Large projects can drown villages and take away the livelihoods of people who live there, so who gains and who pays matters as much as the kind of power."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your torch's loop with the cells, switch and bulb. Write which things you tested were conductors and which insulators. Work out the units your own fan used in one day.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "logic",
+   "n": 7,
+   "title": "Machines that decide: switches, logic and feedback",
+   "question": "How can a machine decide something, like when to open a door or stop heating?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At a supermarket the door opens as you walk up. A fridge hums, then goes quiet, then hums again. The tank on the roof stops filling before it overflows. Nobody is watching any of them. Each has a way to sense what is happening and a way to act. Look for one at home or on your street today.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 14H56V66H20Z"
+       ],
+       [
+        "fill",
+        "M67 40A3 3 0 1 0 73 40A3 3 0 1 0 67 40Z"
+       ],
+       [
+        "fold",
+        "M73 40H100"
+       ],
+       [
+        "dark",
+        "M100 14H108V66H100Z"
+       ],
+       [
+        "dark",
+        "M110 14H118V66H110Z"
+       ],
+       [
+        "red",
+        "M58 20L58 60"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        74,
+        "sensor sees you"
+       ],
+       [
+        66,
+        28,
+        "decides"
+       ],
+       [
+        96,
+        74,
+        "door slides open"
+       ]
+      ],
+      "caption": "An automatic door: a sensor, a decision, and a door that moves. Sense, decide, act."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three switches, a staircase and a steady hand",
+     "need": "Three coins, paper and pencil, a ruler or a long pencil, a grown-up to show you the two light switches that control one light (on stairs or in a long hall), and a toilet cistern if the grown-up will lift the lid.",
+     "steps": [
+      {
+       "t": "Switch game: the three coins are switches A, B and C. Heads is ON, tails is OFF. The rule: the light is on only if at least two switches are on. Write every way the three coins can land (there are 8) in a table, and for each write ON or OFF for the light. Count the rows where the light is ON."
+      },
+      {
+       "t": "Staircase: ask a grown-up to show a light with a switch at both ends of a hall. Flip each switch alone. Does flipping either one change the light every time? Write what you see."
+      },
+      {
+       "t": "Feedback test: stand up and balance a ruler upright on your fingertip with your eyes open. Time how long you can keep it up. Do it again with your eyes shut, sitting on a bed or a soft place."
+      },
+      {
+       "t": "Cistern (optional): ask a grown-up to lift the lid. Flush and watch the water refill. See the floating ball rise. What happens to the water when the ball is high? A grown-up lifts the ball by hand to show what happens."
+      }
+     ],
+     "record": [
+      {
+       "k": "on_rows",
+       "label": "Rows of your table where the light is ON",
+       "unit": ""
+      },
+      {
+       "k": "eyes_open",
+       "label": "Seconds balancing the ruler, eyes open",
+       "unit": "s"
+      },
+      {
+       "k": "eyes_shut",
+       "label": "Seconds balancing the ruler, eyes shut",
+       "unit": "s"
+      }
+     ],
+     "safety": "Flip switches by the switch plate only. Never touch wires, open a switch plate or touch an appliance with wet hands. The cistern lid is heavy: a grown-up lifts it."
+    },
+    {
+     "type": "predict",
+     "q": "How many different on and off patterns can three switches make?",
+     "options": [
+      "3",
+      "6",
+      "8"
+     ],
+     "answer": 2,
+     "why": "Eight. Each switch has two choices, so for three switches it is 2 × 2 × 2 = 8. Your table should have 8 rows. With four switches it would be 16, and every extra switch doubles the number."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Room temperature, with a cooler set to come on at 28 and switch off at 26",
+      "min": 20,
+      "max": 36,
+      "start": 28,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         20,
+         25
+        ],
+        "say": "Cool enough. The cooling stays off."
+       },
+       {
+        "at": [
+         26,
+         27
+        ],
+        "say": "Inside the gap between 26 and 28. The cooler keeps doing whatever it was already doing. The gap stops it from clicking on and off every few seconds."
+       },
+       {
+        "at": [
+         28,
+         36
+        ],
+        "say": "Too warm. The cooling switches on and the room cools, until it comes back down to 26."
+       }
+      ]
+     },
+     "do": "Slide the room temperature up and down and watch which part of the range the cooler is on.",
+     "see": "A thermostat is a loop: sense the temperature, decide, act, and the action changes the temperature that is sensed next. It holds the room steady without anyone watching."
+    },
+    {
+     "type": "know",
+     "title": "Logic, and loops that keep things steady",
+     "text": "A switch has two states, on and off. Put two switches in a row on one wire and the light comes on only if both are on: that is AND. Put them on two separate branches and the light comes on if either is on: that is OR. A switch that opens when you press it gives NOT. Staircase lights use two special switches so that either one can change the light. Everything a computer does is built from millions of these little decisions, written as ones (on) and zeros (off). You can make your own in the Coding journey.\n\nA feedback loop makes a machine look after itself. It has a sensor, a decision and an action, and the action changes what the sensor sees. A cistern float ball rises with the water and closes the tap when the tank is full. A fridge thermostat clicks the motor on above a set temperature and off below another. A pressure cooker's weight lifts when the steam is too strong. These are negative feedback: they push back, and hold a thing steady.\n\nOther loops push the same way again and grow. A microphone near its own speaker picks up the sound, makes it louder and picks it up again until it squeals. That is positive feedback.\n\nYour body is full of loops, too. When you balance the ruler, your eyes see which way it tips, your brain decides, and your hand moves under it. When you shut your eyes, the loop has lost its sensor. Your body also holds its temperature steady with sweat and shivering. The Systems stream in the app shows these loops in other places.",
+     "unit": "sci.electricity.switches"
+    },
+    {
+     "type": "math",
+     "title": "Doubling: how many patterns?",
+     "text": "With n switches, each on or off, the number of patterns is 2 multiplied by itself n times.",
+     "worked": [
+      {
+       "t": "One switch.",
+       "eq": "2"
+      },
+      {
+       "t": "Two switches.",
+       "eq": "2 × 2 = 4"
+      },
+      {
+       "t": "Three switches.",
+       "eq": "2 × 2 × 2 = 8"
+      },
+      {
+       "t": "Ten switches.",
+       "eq": "2 multiplied ten times = 1024"
+      },
+      {
+       "t": "The AND rule: the light is on only if both A and B are on. Of the 4 patterns for two switches, how many light the lamp?",
+       "eq": "1 (both on)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many patterns for 5 switches?",
+       "a": "2 × 2 × 2 × 2 × 2 = 32.",
+       "hint": "Double five times."
+      },
+      {
+       "q": "The OR rule: the light is on if A or B or both are on. Of the 4 patterns for two switches, how many light the lamp?",
+       "a": "3. Only the pattern with both off is dark.",
+       "hint": "List all four: off-off, off-on, on-off, on-on."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ada Lovelace and Grace Hopper",
+     "when": "1843 CE and 1950s CE",
+     "where": "England; the United States",
+     "text": "Ada Lovelace, in notes published in 1843 about Charles Babbage's planned Analytical Engine, wrote out a step-by-step method for the machine to work out a series of numbers. Many historians call this the first published computer program. She also saw that such a machine could work with symbols, not only numbers. Grace Hopper, a United States Navy officer and mathematician, built an early compiler in the early 1950s, a program that turns instructions written in words into the ones and zeros a machine understands. She argued that computers should be programmed in words close to everyday English.",
+     "credit": "Babbage's Engine was never finished in his lifetime, so Lovelace's method was never run on it. Her notes were mostly overlooked for about a century. Hopper worked with teams, among them many women who programmed early computers."
+    },
+    {
+     "type": "history",
+     "title": "Pingala, Boole and Shannon: ones and zeros",
+     "text": "The Sanskrit scholar Pingala, in a book on poetic metre of uncertain date, perhaps about two thousand years ago or more, wrote the patterns of long and short sounds as a list that works much like counting in twos. In 1854 the English mathematician George Boole wrote a book of laws of thought, showing that true and false can be worked on like numbers. In 1937 Claude Shannon, then a student, showed that Boole's rules describe switches and relays exactly, so a circuit could do logic. The thermostat has its own history: Watt added a spinning governor to a steam engine, around the 1780s, which cut the steam when it ran too fast. The word cybernetics, the study of such loops, came from Norbert Wiener in 1948.",
+     "when": "about 200 BCE (uncertain) to 1948 CE"
+    },
+    {
+     "type": "open",
+     "q": "Can a machine really decide?",
+     "views": [
+      {
+       "who": "Alan Turing (1950)",
+       "view": "If a machine's answers cannot be told apart from a person's, it makes little sense to say it is not thinking."
+      },
+      {
+       "who": "John Searle (1980)",
+       "view": "A program that follows rules does not understand anything. Moving symbols is not the same as meaning something."
+      },
+      {
+       "who": "Researchers who study animal minds",
+       "view": "Living beings decide with feelings, learning and care for others. Even a bee or a crow does this in ways no thermostat does, and whether machines could ever do the same is still not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your eight-row switch table. Draw one feedback loop you found at home, with arrows for sensor, decision, action and what changes. Write your two balance times and say what the second one tells you.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "cycle",
+   "n": 8,
+   "title": "Why a bicycle stays up, and the people who keep India rolling",
+   "question": "Why can a moving bicycle balance, and how far does one pedal turn take you?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Try to balance a bicycle that is standing still, and it falls. Let it roll and it can go on its own for a while, wobbling a little, straight. Watch a cycle rickshaw or a cyclist at the corner of your lane. The rider leans and turns the handlebar a tiny bit, all the time, without thinking. Something in the machine, and something in the rider, keeps catching the fall.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M14 52A16 16 0 1 0 46 52A16 16 0 1 0 14 52Z"
+       ],
+       [
+        "dark",
+        "M82 52A16 16 0 1 0 114 52A16 16 0 1 0 82 52Z"
+       ],
+       [
+        "dark",
+        "M30 52L58 24L86 24L98 52M58 24L66 52L30 52M66 52L86 24M86 24L90 14M82 14H98"
+       ],
+       [
+        "fold",
+        "M58 24V16M54 16H64"
+       ],
+       [
+        "red",
+        "M63 52A3 3 0 1 0 69 52A3 3 0 1 0 63 52Z"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        76,
+        "back wheel"
+       ],
+       [
+        84,
+        76,
+        "front wheel"
+       ],
+       [
+        48,
+        10,
+        "seat"
+       ]
+      ],
+      "caption": "A bicycle seen from the side: two wheels, a frame, handlebars, pedals and a chain."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure a wheel, a pedal turn and your own balance",
+     "need": "A bicycle, a piece of tape or chalk, string, a tape measure or ruler, a coin, a bottle cap, a timer. A grown-up for the bicycle.",
+     "steps": [
+      {
+       "t": "Put a small piece of tape on the tyre where it touches the floor. Roll the bicycle forward until the tape touches the floor again after one full turn. Measure how far the bicycle moved. That is the wheel's circumference."
+      },
+      {
+       "t": "Now turn the pedal by exactly one full turn while the bicycle is held up so it can roll on the ground, and see how far it moves forward. Measure that distance from a mark."
+      },
+      {
+       "t": "Roll a coin on a flat table or floor. Watch it. Does it go straight? What does it do as it slows? Roll a bottle cap on its edge too, and draw its path."
+      },
+      {
+       "t": "Body balance: stand on one foot for as long as you can with your eyes open, next to a wall in case you wobble. Write the time. Now do it with your eyes shut. Which is harder?"
+      },
+      {
+       "t": "With a grown-up, outside, push the bicycle (no rider) fast along flat ground and let go. Does it keep upright for a while? How far does it roll before it falls?"
+      }
+     ],
+     "record": [
+      {
+       "k": "circ",
+       "label": "Distance for one wheel turn (circumference)",
+       "unit": "cm"
+      },
+      {
+       "k": "pedal",
+       "label": "Distance for one pedal turn",
+       "unit": "cm"
+      },
+      {
+       "k": "foot_open",
+       "label": "Seconds on one foot, eyes open",
+       "unit": "s"
+      },
+      {
+       "k": "foot_shut",
+       "label": "Seconds on one foot, eyes shut",
+       "unit": "s"
+      }
+     ],
+     "safety": "Do the pedal turn with the bicycle held steady by a grown-up. Never ride on a road without a grown-up and a helmet. Stand on one foot only beside a wall, with nothing sharp near you."
+    },
+    {
+     "type": "predict",
+     "q": "Why does a moving bicycle stay up?",
+     "options": [
+      "Only because the spinning wheels hold it up like a top",
+      "The rider and the bicycle together keep catching the fall, because the front wheel steers into the lean",
+      "Because of its gears"
+     ],
+     "answer": 1,
+     "why": "The second answer is the closest. When the bicycle leans, the front wheel turns the same way, which brings the wheels back under the weight. The rider adds small turns too. Spinning wheels help a little, but in 2011 a team of researchers (Kooijman and colleagues) built a bicycle with extra wheels that cancelled the spinning effect, and it still balanced by itself when pushed. Gears are not involved."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Teeth on the back gear (front gear 44 teeth, wheel about 2.1 m round)",
+      "min": 12,
+      "max": 28,
+      "start": 18,
+      "unit": "teeth",
+      "show": [
+       {
+        "at": [
+         12,
+         14
+        ],
+        "say": "About 7.7 to 6.6 metres for each pedal turn. Fast, but hard on the legs."
+       },
+       {
+        "at": [
+         15,
+         18
+        ],
+        "say": "About 6.2 to 5.1 metres per pedal turn. A common everyday gear."
+       },
+       {
+        "at": [
+         19,
+         23
+        ],
+        "say": "About 4.9 to 4.0 metres per pedal turn. Easier to push."
+       },
+       {
+        "at": [
+         24,
+         28
+        ],
+        "say": "About 3.85 to 3.3 metres per pedal turn. Very easy, good for hills and heavy loads, but you pedal a lot to go far."
+       }
+      ]
+     },
+     "do": "Slide the back gear from 12 to 28 teeth and read how far one pedal turn takes you.",
+     "see": "A bigger back gear means a shorter ride for each pedal turn, and an easier push. This is the force and distance bargain of Session 1 again, with the gears of Session 2."
+    },
+    {
+     "type": "know",
+     "title": "The balance of a bicycle and of you",
+     "text": "A rider balances by steering. If the bicycle starts to fall to the left, the rider steers a little to the left. The wheels move under the body and bring it upright again. People learning to ride find this by trying, over and over, until the loop of sensing and moving is automatic. A bicycle is easy to balance at speed because the steering has more effect, and it is hard to balance when slow.\n\nYour own balance is a machine with feedback, too. Each inner ear has three tiny fluid-filled loops that tell your brain when your head turns or tilts. Your eyes see the horizon. The skin of your feet and the muscles of your legs report pressure and stretch. Your brain compares all of them and sends small corrections to your muscles many times a second. Close your eyes and you take away one report, so the balance gets harder. That is why you wobbled more on one foot with your eyes shut.\n\nA bicycle is also a pile of the machines you have met: wheels and axles, a chain and gears, levers in the brakes, a screw in each bolt and a wedge in each brake pad. Cycle repair workers know how every part wears.",
+     "unit": "sci.motion.spinning"
+    },
+    {
+     "type": "math",
+     "title": "How far for one pedal turn, and how fast",
+     "text": "The distance round a wheel is its circumference: about 3.14 times its diameter. The distance travelled for one pedal turn is the gear ratio times the circumference.",
+     "worked": [
+      {
+       "t": "A wheel is about 66 cm across (a common size for a 26-inch wheel). Its circumference:",
+       "eq": "3.14 × 66 = 207 cm, about 2.1 m"
+      },
+      {
+       "t": "Front gear 44 teeth, back gear 18 teeth. The ratio:",
+       "eq": "44 ÷ 18 = 2.44"
+      },
+      {
+       "t": "One pedal turn takes you:",
+       "eq": "2.44 × 2.1 = 5.1 m"
+      },
+      {
+       "t": "Pedal 60 turns a minute. Distance in a minute and in an hour:",
+       "eq": "5.1 × 60 = 306 m a minute, which is 18.4 km in an hour"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A wheel is 70 cm across. What is its circumference?",
+       "a": "3.14 × 70 = 220 cm, which is 2.2 m.",
+       "hint": "Multiply 3.14 by the diameter."
+      },
+      {
+       "q": "On a hill gear, one pedal turn takes you 4 m. You pedal 40 turns a minute. What is your speed in km an hour?",
+       "a": "4 × 40 = 160 m a minute. 160 × 60 = 9600 m an hour, which is 9.6 km an hour.",
+       "hint": "Metres a minute, then times 60, then divide by 1000."
+      },
+      {
+       "q": "Use your own measurement: if one pedal turn took your bicycle {pedal} cm, how many pedal turns would take you 100 m (10,000 cm)?",
+       "a": "10,000 ÷ {pedal}.",
+       "hint": "Distance divided by distance per turn."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sheela Rani Chunkath, Kannammal and the women of Pudukkottai",
+     "when": "1991 to 1993 CE",
+     "where": "Pudukkottai district, Tamil Nadu",
+     "text": "In the early 1990s, women in Pudukkottai district were being taught to read in a literacy drive, the Arivoli Iyakkam (Light of Knowledge). Few women came, partly because they had no easy way to travel. The district collector Sheela Rani Chunkath backed the idea of teaching women to ride bicycles. Women such as Kannammal, one of the leaders of the movement, helped. Reports say more than a hundred thousand women learned, though the exact number is uncertain. Many said that a bicycle let them reach work, markets and classes by themselves, and that it was a feeling of freedom.",
+     "credit": "Many women in Pudukkottai did the real work of learning to ride and teaching others, against the grumbling of neighbours. The cycle repair workers who kept their machines running were part of the change, too, though their names are rarely recorded."
+    },
+    {
+     "type": "history",
+     "title": "Wheels that carry a country",
+     "text": "Karl Drais of Germany made a two-wheeled running machine without pedals in 1817. Pedals, then a chain and wheels of the same size, the safety bicycle, came in the 1880s. In India bicycles became everyday things in the 1900s. In Bihar a state scheme begun in 2006 gave girls bicycles to go to secondary school, and a study of it reported that more girls stayed in school. Cycle rickshaws carry passengers and goods in many cities and towns, and are pedalled by workers whose strength and skill carry people and goods. Across India, the small roadside cycle shop, with its pump, patch kit and spanner, mends the machines for a few rupees and keeps them going for decades.",
+     "when": "1817 to now"
+    },
+    {
+     "type": "open",
+     "q": "How does a bicycle balance itself?",
+     "views": [
+      {
+       "who": "Many textbooks over the years",
+       "view": "The spinning wheels act like a gyroscope and keep it upright, and the way the front wheel trails behind its steering line helps."
+      },
+      {
+       "who": "Kooijman, Meijaard, Papadopoulos, Schwab and colleagues (2011)",
+       "view": "A bicycle with the spinning and trailing effects cancelled could still balance itself. Neither is needed, so what keeps a bicycle upright is more subtle."
+      },
+      {
+       "who": "Cyclists and cycle mechanics",
+       "view": "Weight, speed, tyre pressure and the shape of the frame all change how a bicycle feels. Scientists are still working to explain it fully."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the path of your rolling coin. Write your wheel circumference, your pedal-turn distance and the gear ratio. Say how far you would go in 10 pedal turns. Write who in your neighbourhood mends cycles, and ask them one question about the work.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "n": 9,
+   "title": "Keeping time: ghati, pendulum and crystal",
+   "question": "How does a clock keep the same time every second, and how did people measure time with a bowl of water?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A clock does one thing: it counts something that repeats at an even pace. Look at a wall clock, a watch or a phone. Something inside is repeating. A swinging weight? A tiny crystal? Before any of those, people counted the drip of water, the shadow of a stick and the fall of sand. In this session you will build two of the slowest clocks and see how a quicker one works.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M33 40A32 32 0 1 0 97 40A32 32 0 1 0 33 40Z"
+       ],
+       [
+        "dark",
+        "M65 40V16"
+       ],
+       [
+        "red",
+        "M65 40L82 48"
+       ],
+       [
+        "fold",
+        "M65 8V12M65 68V72M33 40H37M93 40H97"
+       ]
+      ],
+      "text": [
+       [
+        48,
+        78,
+        "a clock repeats"
+       ]
+      ],
+      "caption": "A clock face: two hands that go round at an even pace. Everything in a clock exists to keep that pace steady."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A pendulum and a sinking cup",
+     "need": "String, a washer, key or heavy coin, tape, a doorframe or chair to hang from, a phone or watch with a seconds timer, a plastic cup, a pin for a grown-up to use, a big bowl or bucket of water, a ruler.",
+     "steps": [
+      {
+       "t": "Tie the washer to a string 25 cm long (measure from the hanging point to the middle of the washer). Hang it so it swings freely."
+      },
+      {
+       "t": "Pull the washer to one side a little (about 10 cm) and let go. Count 10 full swings (out and back is one) and time them. Do it three times and take the middle time."
+      },
+      {
+       "t": "Now make the string 100 cm long and do the same. Does it take the same time? How many times longer?"
+      },
+      {
+       "t": "Add a second washer or a heavier weight to the same string. Does the time for 10 swings change?"
+      },
+      {
+       "t": "Ghati: ask a grown-up to make a very small hole in the bottom of a plastic cup with a pin. Float the cup in a big bowl or a bucket of water so it fills slowly through the hole. Time how long it takes to sink. Do it again and see whether you get the same time."
+      }
+     ],
+     "record": [
+      {
+       "k": "t25",
+       "label": "Seconds for 10 swings, 25 cm string",
+       "unit": "s"
+      },
+      {
+       "k": "t100",
+       "label": "Seconds for 10 swings, 100 cm string",
+       "unit": "s"
+      },
+      {
+       "k": "heavy",
+       "label": "Did a heavier weight change the time? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "sink",
+       "label": "Seconds for the cup to sink",
+       "unit": "s"
+      }
+     ],
+     "safety": "A grown-up uses the pin. Do the swinging in a space with no one standing near and nothing breakable. Wipe up spilled water."
+    },
+    {
+     "type": "predict",
+     "q": "The long string is 4 times as long as the short one. How much longer does one swing take?",
+     "options": [
+      "4 times longer",
+      "2 times longer",
+      "The same time"
+     ],
+     "answer": 1,
+     "why": "Two times longer. The time of one swing grows with the square root of the length, so four times the length takes twice as long. That is why a pendulum with a 1 m string takes about 2 seconds and one with a 25 cm string takes about 1 second. Your times: {t25} seconds against {t100} seconds for 10 swings."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "swing",
+      "length": [
+       0.2,
+       2,
+       1
+      ]
+     },
+     "do": "Slide the pendulum's length, and count how many swings it makes in a time. Find the length that swings once a second.",
+     "see": "A short pendulum swings quickly and a long one slowly, and its swing barely changes with the size of the swing. A length of about 25 cm swings back and forth in about one second. That is why a pendulum can keep time."
+    },
+    {
+     "type": "know",
+     "title": "Counting a steady repeat",
+     "text": "Every clock needs a thing that repeats at the same pace, and something to count. A pendulum swings at a pace set by its length. A clock with a pendulum has a weight or spring that gives the pendulum a small push each swing, and a set of gears that counts the swings and turns the hands. A watch has a balance wheel that swings to and fro on a tiny spring instead of a pendulum.\n\nMost watches and phones today use a tiny quartz crystal, which vibrates 32,768 times a second when an electric push is put across it. A small chip counts the vibrations and halves the number 15 times to get one tick a second. The most exact clocks are atomic clocks, which count the regular vibrations of atoms; since 1967 a second has been defined by such a count.\n\nWater clocks use a steady drip or the slow fall of a water level. India has one clock time for the whole country, but the Sun is not at the same place everywhere. A stick's shadow in Gujarat reaches its shortest nearly two hours after one in Arunachal. The Light journey has the shadow stick.",
+     "unit": "sci.motion.swings-and-pendulums"
+    },
+    {
+     "type": "math",
+     "title": "Pendulum sums, ghatis and halving",
+     "text": "The time of one swing of a pendulum, in seconds, is about 2 times 3.14 times the square root of its length in metres divided by 9.8.",
+     "worked": [
+      {
+       "t": "A pendulum 1 metre long: 1 ÷ 9.8 is about 0.102. The square root is about 0.32.",
+       "eq": "2 × 3.14 × 0.32 = 2.0 seconds"
+      },
+      {
+       "t": "A pendulum 25 cm (0.25 m) long: 0.25 ÷ 9.8 = 0.0255. Square root about 0.16.",
+       "eq": "6.28 × 0.16 = 1.0 seconds"
+      },
+      {
+       "t": "The old Indian day was divided into 60 ghatis. One ghati is about 24 minutes.",
+       "eq": "60 × 24 = 1440 minutes = 24 hours"
+      },
+      {
+       "t": "How many ghatis in one hour?",
+       "eq": "60 ÷ 24 = 2.5 ghatis"
+      },
+      {
+       "t": "Quartz: a crystal does 32,768 vibrations a second. Halving 15 times gets down to 1.",
+       "eq": "32,768 = 2 multiplied by itself 15 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A pendulum is 4 m long. How long is one swing?",
+       "a": "4 ÷ 9.8 = 0.408. Square root 0.64. 6.28 × 0.64 = about 4 seconds.",
+       "hint": "Four times the length gives twice the time of a 1 m pendulum."
+      },
+      {
+       "q": "How many ghatis are in 6 hours?",
+       "a": "6 hours = 360 minutes. 360 ÷ 24 = 15 ghatis.",
+       "hint": "Change hours to minutes first."
+      },
+      {
+       "q": "Use your result: {t100} seconds for 10 swings. How long was one swing?",
+       "a": "Divide by 10. For example 20 seconds gives 2 seconds each.",
+       "hint": "Ten swings, so divide by ten."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Christiaan Huygens, with Galileo Galilei before him",
+     "when": "1581 and 1656 CE",
+     "where": "Pisa; The Hague",
+     "text": "The story is told that the young Galileo noticed in 1581 that a lamp swinging in the cathedral at Pisa took the same time for a big and a small swing, and timed it with his pulse. In 1656 the Dutch scientist Christiaan Huygens built the first pendulum clock that worked well, with an error of less than a minute a day, and later added a better swing path. Before then, clocks often drifted by many minutes a day. The pendulum clock was the most accurate way to keep time for about three hundred years.",
+     "credit": "Clocks driven by water or by falling weights came long before the pendulum clock, built by engineers in China, the Arab world, India and Europe. Clockmakers in many lands improved the machine over time, and most of their names are lost."
+    },
+    {
+     "type": "history",
+     "title": "The sinking bowl, and the crystal clock",
+     "text": "For many centuries in India, time was measured by a ghati yantra, a water clock: a small bowl with a tiny hole in its base, floated in a larger vessel of water. Water seeped in through the hole until the bowl sank. The time that took was one ghati, about 24 minutes, and sixty ghatis made a day and a night. The bowl's size and hole were set so that the time was the same each time. Keepers counted the sinkings, and gongs were struck to tell the hour. Texts of the Vedanga Jyotisha and later astronomers describe such water clocks, and the dating of the earliest ones is debated. At Jaipur in the 1700s, Maharaja Sawai Jai Singh II built the Jantar Mantar, whose huge stone sundial, the Samrat Yantra, is said to read time to within a couple of seconds. In China from 1088, Su Song's team built a water-driven clock tower in Kaifeng.\n\nIn 1927 Warren Marrison of Bell Laboratories in the United States built the first quartz clock. It was more steady than any pendulum clock. Quartz clocks became cheap and now sit inside almost every watch, phone and computer. Your phone also checks its time with signals from satellites, whose clocks are atomic clocks.",
+     "when": "ancient times to the 1700s CE and 1927 CE"
+    },
+    {
+     "type": "open",
+     "q": "What is time?",
+     "views": [
+      {
+       "who": "Isaac Newton (1600s)",
+       "view": "Time flows evenly everywhere, the same for everything, whether or not anything changes."
+      },
+      {
+       "who": "Albert Einstein (1905 and 1915)",
+       "view": "Time is not the same everywhere. A clock runs a little slower when it moves fast or sits where gravity is stronger. Satellite clocks must be corrected for this."
+      },
+      {
+       "who": "Some physicists today, such as Carlo Rovelli",
+       "view": "The flow of time may not be a basic fact of nature, but something that comes from how we, who are part of a world of change, see it. This is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your pendulum and write both times for 10 swings. Work out one swing for each. Draw your ghati cup and write how long it took to sink. How many ghatis is that? Which clock would you trust to time a race?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "n": 10,
+   "title": "Words that travel: paper, print, wires and waves",
+   "question": "How can a message get from me to someone far away, in a book, in a wire, or through the air?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You can read what a person wrote hundreds of years ago, and talk to a cousin in another city this minute. Both are machines for sending words. Look at a printed book and at your phone. One copies words on paper. The other sends them as signals. In this session you will make a printer's trick and a string telephone, and meet the waves that carry a phone call.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M20 24H50V52H20Z"
+       ],
+       [
+        "thin",
+        "M26 32H44M26 38H44M26 44H44"
+       ],
+       [
+        "dark",
+        "M80 24H110V52H80Z"
+       ],
+       [
+        "fold",
+        "M50 38C60 28 70 28 80 38"
+       ],
+       [
+        "red",
+        "M96 20L96 24"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        66,
+        "printed page"
+       ],
+       [
+        76,
+        66,
+        "phone"
+       ],
+       [
+        56,
+        24,
+        "signal"
+       ]
+      ],
+      "caption": "A printed page on the left and a phone on the right, joined by a curved line for a signal. Words can be copied or sent."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A printer's trick and a string phone",
+     "need": "Thin card, scissors, glue, a pencil, paper, a crayon or soft pencil, two paper or plastic cups, 5 to 10 metres of strong string or thread, a mirror, a grown-up to make a small hole in each cup with a pin.",
+     "steps": [
+      {
+       "t": "Letters: cut small squares of thin card. On each square glue a letter cut from card, thick and simple, or draw a thick letter with glue and let it set. Make enough to spell your name."
+      },
+      {
+       "t": "Arrange the letters on the table in your name's order, letters facing up. Lay a sheet of paper over them and rub the side of a crayon on the paper. Your name appears. Now rearrange the letters to spell another word and print again. That is movable type: the same letters used again and again."
+      },
+      {
+       "t": "Write your name on paper and hold it up to a mirror. Real printers' metal letters are cut backwards, as the mirror shows, so that they print the right way round."
+      },
+      {
+       "t": "String phone: ask a grown-up to make a small hole in the bottom of each cup. Thread the string through both holes and tie a knot inside each cup. Walk apart until the string is tight. One person talks into a cup, and the other puts the cup to an ear. Try with a loose string. Try touching the string with your finger while someone talks."
+      },
+      {
+       "t": "Find the longest distance at which the phone still works."
+      }
+     ],
+     "record": [
+      {
+       "k": "letters",
+       "label": "Letters in your name set",
+       "unit": ""
+      },
+      {
+       "k": "dist",
+       "label": "Longest distance the string phone worked",
+       "unit": "m"
+      },
+      {
+       "k": "loose",
+       "label": "Did it work with the string loose? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up makes the holes. Do not walk backwards where you may trip. Keep the string out of the way of other people."
+    },
+    {
+     "type": "predict",
+     "q": "Your string phone: does it work better with a tight string or a loose string?",
+     "options": [
+      "A loose string",
+      "A tight string",
+      "It is the same"
+     ],
+     "answer": 1,
+     "why": "A tight string. Your voice makes the bottom of the cup shake. The shaking runs along the string as a wave and shakes the other cup, which shakes the air in front of an ear. A loose string cannot pass the shaking on, and a finger pressed on the string stops the wave. Did yours work with a loose string? You wrote {loose}."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Slide the frequency up and down. Count the humps along the string. Then change the height of the wave.",
+     "see": "A higher frequency squeezes more humps into the same length, so each hump is shorter. The height of the wave is its strength, not its speed. A wave carries a message by changing: its height, or its pace, in a pattern that someone knows how to read."
+    },
+    {
+     "type": "know",
+     "title": "Print, wire and wave",
+     "text": "Printing copies a page by pressing it from letters, so one writing can reach thousands of readers. Paper is the material that made it cheap. In movable type each letter is a separate piece. They can be set into any word, printed, and then taken apart and used again. In wood-block printing, one block carries a whole page and cannot be reused.\n\nA telephone turns your voice's shaking into a changing electric current. The current runs along a wire, and at the other end it shakes a thin sheet in the earpiece, which makes your voice again. A radio does something similar without a wire. A transmitter makes electric currents in an aerial that send out radio waves, which spread out at the speed of light. These are waves of the same family as light, but with much longer waves. The waves carry the message in a pattern of small changes. A receiver picks up the waves and turns them back into sound.\n\nA mobile phone is a radio that talks to the nearest tower. The land is divided into cells, each with its own tower, and your call is passed from one to the next as you move. Because the waves are weak, the same few radio frequencies can be used again in cells far apart. The sound goes along fibres or wires between towers.",
+     "unit": "sci.light.light-carries-messages"
+    },
+    {
+     "type": "math",
+     "title": "Speed = frequency × wavelength",
+     "text": "For any wave, the speed equals how many waves pass each second (the frequency, in hertz) times the length of one wave. Radio waves move at about 300,000,000 metres a second. Sound in air moves at about 343 metres a second.",
+     "worked": [
+      {
+       "t": "An FM radio station at 100 MHz is 100,000,000 waves a second. The wavelength is speed ÷ frequency.",
+       "eq": "300,000,000 ÷ 100,000,000 = 3 metres"
+      },
+      {
+       "t": "Bose used waves about 5 mm long (0.005 m). Their frequency:",
+       "eq": "300,000,000 ÷ 0.005 = 60,000,000,000 Hz = 60 GHz"
+      },
+      {
+       "t": "A note of 440 Hz in air:",
+       "eq": "343 ÷ 440 = 0.78 metres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A radio station at 90 MHz. What is its wavelength?",
+       "a": "300,000,000 ÷ 90,000,000 = about 3.3 metres.",
+       "hint": "Write 90 MHz as 90,000,000."
+      },
+      {
+       "q": "A sound of 686 Hz moves at 343 m/s. What is its wavelength?",
+       "a": "343 ÷ 686 = 0.5 m.",
+       "hint": "Speed divided by frequency."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jagadish Chandra Bose and Guglielmo Marconi",
+     "when": "1895 to 1901 CE",
+     "where": "Calcutta (Kolkata); Italy, England and Newfoundland",
+     "text": "Jagadish Chandra Bose, a physicist at Presidency College in Calcutta, made and studied very short radio waves, about 5 millimetres long, in the middle of the 1890s. In 1895 he is reported to have sent waves through walls to ring a bell and fire gunpowder, in front of an audience; accounts differ on whether it was at the college or at the Town Hall. He built his own detectors, among them a mercury coherer with a telephone earpiece around 1899. The IEEE has listed his 1894 to 1896 experiments as a milestone. Marconi in Italy and then England sent radio signals over longer and longer distances from 1895 on, and in December 1901 he reported receiving a signal sent across the Atlantic. Some historians say Marconi used a detector based on Bose's design without naming it. Others hold that this is exaggerated. Bose was reluctant to patent his work, though he did take out one patent, about 1904.",
+     "credit": "Credit for the invention of radio is shared and still argued over: Bose, Marconi, Nikola Tesla, Oliver Lodge and Alexander Popov all have supporters. Bose kept his work open and did not seek money from it, which some historians suggest is one reason his name was lost for so long."
+    },
+    {
+     "type": "history",
+     "title": "Print, telephone and mobile",
+     "text": "Paper was made in China long ago. Movable type was first made there in clay by Bi Sheng about 1040 CE. In Korea metal type was in use in the 1200s and the oldest surviving book printed with it, the Jikji, dates from 1377. Johannes Gutenberg began printing in Germany about 1450. In India, a printing press was set up in Goa at the Jesuit St Paul's College in 1556. The story is told that it was on its way to Ethiopia and stayed in Goa. João de Bustamante, with an Indian assistant whose name I could not find, is credited with starting the printing. Historians disagree about which book came first. The first Tamil book printed in Tamil script in India was the Thambiran Vanakkam, printed in 1578 at Kollam by Henrique Henriques, a Jesuit. It is generally counted as the first book printed in an Indian language and script. A Tamil book had been printed earlier, in 1554 in Lisbon, but in Roman letters. The scholar Anant Priolkar wrote the best-known history of the first presses in India, in 1958.\n\nIn 1876 Alexander Graham Bell was granted the first United States patent for a telephone. Elisha Gray filed for a similar device on the same day, and the Italian Antonio Meucci had built an earlier voice device. In 2002 the United States House of Representatives passed a resolution honouring Meucci's work. Hedy Lamarr, the film star, and the composer George Antheil patented a way to hop between radio frequencies in 1942. The idea of hopping later found its way into ideas used in modern wireless. Martin Cooper of Motorola made the first handheld mobile phone call in April 1973. In India the first mobile phone call is recorded on 31 July 1995, between Kolkata and Delhi.",
+     "when": "about 1040 CE to 1578 CE and 1876 to 1995 CE"
+    },
+    {
+     "type": "open",
+     "q": "Who should be free to copy and share knowledge?",
+     "views": [
+      {
+       "who": "Writers, musicians and publishers",
+       "view": "Copyright lets creators be paid for their work, and lets them earn a living from making things."
+      },
+      {
+       "who": "Libraries, teachers and open-knowledge groups",
+       "view": "Books and science that everyone can copy and read help all children learn, especially those who cannot pay."
+      },
+      {
+       "who": "Communities holding traditional knowledge, such as healers, weavers and farmers",
+       "view": "Their knowledge has often been taken and used by others without credit or payment. Rules should protect it, but they are hard to write."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your letter print. Write the two words you printed. Draw your string phone with the wave on the string, and write the greatest distance it worked.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "n": 11,
+   "title": "Fixers and inventors nobody put on a stamp",
+   "question": "Who mends the things we use, and who invented the machines that help ordinary people?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last time something at home broke: a chappal strap, a cycle tyre, a fan, a bag zip, a mobile screen. Who mended it? Probably someone near your home: a cobbler, a cycle shop, a tailor, a mechanic, a neighbour. These people know machines from the inside. Most do not have their names in a book. Today you will meet their work, and some Indian inventors who started with a problem near them.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M20 60L50 30"
+       ],
+       [
+        "fill",
+        "M14 58H30V66H14Z"
+       ],
+       [
+        "thin",
+        "M64 40A22 22 0 1 0 108 40A22 22 0 1 0 64 40Z"
+       ],
+       [
+        "fold",
+        "M86 18V62M64 40H108"
+       ],
+       [
+        "red",
+        "M82 40A4 4 0 1 0 90 40A4 4 0 1 0 82 40Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        76,
+        "spanner"
+       ],
+       [
+        64,
+        74,
+        "a wheel to mend"
+       ]
+      ],
+      "caption": "A spanner and a wheel with a loose spoke: the tools and the thing to mend."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Mend something, and ask the mender",
+     "need": "Something broken at home that a grown-up says is safe to mend: a wobbly chair or stool, a loose cupboard hinge, a torn book page, a button off a shirt, or a flat cycle tube with a patch kit and a bowl of water. Tools only with a grown-up. Paper and pencil.",
+     "steps": [
+      {
+       "t": "With a grown-up, choose one thing that is broken. It must NOT be anything with a plug, a mains charger or a battery that is hot or swollen. Write what is wrong and what you think caused it."
+      },
+      {
+       "t": "Look closely and write three clues about how it was made: screws, glue, stitches, a pin? Which part is meant to wear out?"
+      },
+      {
+       "t": "Mend it. A grown-up holds any tool. For a cycle tube: pump it up and put it slowly under water in a big bowl, a section at a time. A stream of tiny bubbles shows the hole. Mark it, dry it, rough the spot, glue a patch on."
+      },
+      {
+       "t": "Test it. Did it work? Write how long it took, and what you would do differently."
+      },
+      {
+       "t": "Ask a person near you who mends things for a living (a cycle, tailor, cobbler, phone, tyre, or electrician's shop) three questions: How did you learn? What do you mend the most? What can no longer be mended, and why? Write how many years they have been doing it."
+      }
+     ],
+     "record": [
+      {
+       "k": "what",
+       "label": "What you mended (a word)",
+       "unit": ""
+      },
+      {
+       "k": "mins",
+       "label": "Minutes it took",
+       "unit": "min"
+      },
+      {
+       "k": "years",
+       "label": "Years the repair person has worked",
+       "unit": "years"
+      }
+     ],
+     "safety": "Never open anything that plugs into the wall or any charger, TV, cooker or battery. Swollen, hot or leaking batteries go to a grown-up. Take apart only a dead toy or old item a grown-up has made safe, or make a cardboard model instead. Tools are held by a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "A cycle tyre goes flat. What is the best first thing to do?",
+     "options": [
+      "Buy a new tyre",
+      "Pump it up and listen or look for the leak, for example with water bubbles",
+      "Throw the cycle away"
+     ],
+     "answer": 1,
+     "why": "Pump it up and find the leak. Most flat tyres have a tiny hole in the tube, which costs a patch to mend, not a new tube or tyre. Finding a problem, then doing the smallest fix that works, is the way of every good repairer."
+    },
+    {
+     "type": "know",
+     "title": "Repair is a skill, and for many people a right",
+     "text": "A repairer works like a detective. First find where the trouble is, then find out why, then mend only what is needed. That takes knowing how the thing works inside. A machine is easy to mend if its parts can be taken off with plain tools, if its parts can be bought, and if its design is shared. A machine is hard to mend if it is glued shut, uses special screws, locks its software, or has no parts sold.\n\nRepair saves money, and it saves the metal, water and energy that went into making a new one. Very large amounts of broken electrical and electronic things are thrown away each year around the world, and much of it is not recycled properly. In India, repair workers are all around: cycle and tyre shops, tailors and cobblers, mobile repair shops, and the people who rebuild pumps and fans. Mending is real work and real knowledge.\n\nThe idea called the right to repair says that if you own something, you should be allowed to mend it or have someone you choose mend it, with parts and information made available. Some makers say it is unsafe or risks their designs being copied. India's government set up a group in 2022 to look at the idea and a website for it, and the European Union passed a right-to-repair law in 2024. Rules are changing, so check what is current.",
+     "unit": "sci.forces.how-toys-work"
+    },
+    {
+     "type": "math",
+     "title": "The cost per year",
+     "text": "To compare buying new and mending, divide the cost by the years the thing lasts. The numbers below are only an example, not real prices.",
+     "worked": [
+      {
+       "t": "A bag costs ₹600 and lasts 2 years.",
+       "eq": "600 ÷ 2 = ₹300 a year"
+      },
+      {
+       "t": "Instead, a zip repair costs ₹100 and the bag lasts 3 more years.",
+       "eq": "100 ÷ 3 = about ₹33 a year"
+      },
+      {
+       "t": "How much is saved over those 3 years compared with buying new bags at ₹300 a year?",
+       "eq": "3 × 300 − 100 = ₹800"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A cycle costs ₹4,000 and lasts 8 years. A repair of ₹200 now adds 2 more years. What is the cost per year of the whole life?",
+       "a": "(4,000 + 200) ÷ 10 = ₹420 a year, compared to 4,000 ÷ 8 = ₹500 a year without the repair.",
+       "hint": "Add the repair to the cost, and add the years."
+      },
+      {
+       "q": "Your mending took {mins} minutes. If a repair person charged ₹60 an hour, what would your {mins} minutes be worth?",
+       "a": "₹60 an hour is ₹1 a minute, so your minutes are worth that many rupees. For example 30 minutes is ₹30.",
+       "hint": "₹60 an hour is ₹1 a minute."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mansukhbhai Prajapati, Arunachalam Muruganantham and Chintakindi Mallesham",
+     "when": "1990s to 2010s CE",
+     "where": "Morbi in Gujarat; Coimbatore in Tamil Nadu; Telangana",
+     "text": "Mansukhbhai Prajapati, from a family of potters near Morbi in Gujarat, made a refrigerator out of clay, called Mitticool, after the 2001 earthquake. Water seeping through the clay evaporates and takes heat away, so what is inside stays cooler than the room, without electricity. Sources differ on the dates. Arunachalam Muruganantham of Coimbatore, Tamil Nadu, saw that many women could not afford sanitary pads. He built a small low-cost machine that makes pads, now used by women's groups across India. He received a Padma Shri in 2016. Chintakindi Mallesham, a weaver's son of Telangana, made the Laxmi Asu machine to wind yarn for Pochampally weaving, cutting hours from a task that his mother, as the story is told, did by hand. He named it after her and received a Padma Shri in 2017.",
+     "credit": "The National Innovation Foundation, set up in 2000 from the Honey Bee Network begun by Anil Gupta, has recognised and supported many ordinary people's inventions. Muruganantham's work began with women who told him what they needed, and women's groups run most of his machines. Prajapati's cooling idea builds on the knowledge of centuries of potters who knew how clay keeps water cool."
+    },
+    {
+     "type": "history",
+     "title": "Women whose machines we use",
+     "text": "Josephine Cochrane, an American, patented a dishwasher in 1886 after she wanted a way to stop her fine china chipping. Margaret Knight invented a paper-bag machine in 1871 and won a court case against a man who tried to claim it. Mary Anderson patented a windscreen wiper in 1903. Hedy Lamarr, with George Antheil, patented frequency hopping in 1942. Stephanie Kwolek, a chemist, discovered the fibre now used for bullet-resistant vests and strong ropes, Kevlar, in 1965. Many other women's inventions went to their husbands, fathers or employers, because the law or custom did not give them the credit. Looking for the woman behind a machine is a useful habit.",
+     "when": "1871 to 1965 CE"
+    },
+    {
+     "type": "history",
+     "title": "The right to repair",
+     "text": "Every machine used to come with a way to mend it, and shops that sold its parts. As products grew more complex, some makers stopped selling parts and manuals. Campaigns in the United States and Europe pushed for laws that make repair possible. In India, the Department of Consumer Affairs formed a committee in 2022 and a right to repair portal, with a focus on farm equipment, phones and household goods. The European Union passed a law in 2024. At the time of writing, rules are still being made, and they differ from place to place.",
+     "when": "2000s to now"
+    },
+    {
+     "type": "open",
+     "q": "Should anyone be able to mend what they own?",
+     "views": [
+      {
+       "who": "Repair shops, farmers and consumer groups",
+       "view": "If you own it you should be able to mend it, and shops should be able to get parts, tools and manuals. This keeps money in local hands and keeps things out of the bin."
+      },
+      {
+       "who": "Some manufacturers",
+       "view": "Untrained repair can be unsafe, and sharing designs can leak their secrets. They say they offer repair themselves."
+      },
+      {
+       "who": "Environmental groups",
+       "view": "Throwing away machines that could be mended wastes materials and energy and fills landfills with electronic waste, so repair should be easy and cheap."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the story of your repair: what was wrong, the clues, the fix, the test. Then write what the repair person told you, and one question you still have for them.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "invent",
+   "n": 12,
+   "title": "Invent it or mend it: and write how it works",
+   "question": "Can I build a small machine of my own, or mend a real one, and explain how it works?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Over eleven sessions you met levers, gears, pumps, pressure, engines, batteries, switches, bicycles, clocks and printing. Every one began as someone's problem and someone's try. A maker looked at something heavy, slow, far or broken and asked: what can I build from what I have? Look around your home and find a small job that is hard: lifting a bucket, sorting beads, closing a gate, moving a toy up a slope. Pick one.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 70H120"
+       ],
+       [
+        "dark",
+        "M30 70V24H90"
+       ],
+       [
+        "fold",
+        "M90 24V54"
+       ],
+       [
+        "fill",
+        "M84 54H96V64H84Z"
+       ],
+       [
+        "soft",
+        "M30 50L60 70"
+       ],
+       [
+        "red",
+        "M26 24A4 4 0 1 0 34 24A4 4 0 1 0 26 24Z"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        12,
+        "your idea"
+       ],
+       [
+        94,
+        52,
+        "load"
+       ]
+      ],
+      "caption": "A frame with a rope over a top wheel lifting a small load. A small machine made from simple parts."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build and test your own machine (or mend a real one)",
+     "need": "Cardboard, empty bottles or caps, straws, string, rubber bands, spools or bottle caps for wheels, a pencil for an axle, tape, blunt scissors, small stones or coins as loads, a cup, paper and pencil. Hot glue only by a grown-up.",
+     "steps": [
+      {
+       "t": "Choose a job: lift a small load, move it across the table, sort two kinds of things, or close a gate by itself. Or choose something to mend with a grown-up, as in the last session."
+      },
+      {
+       "t": "Draw three different ideas. Next to each, write which simple machines it uses: lever, wheel and axle, pulley, slope, wedge, screw, or gears."
+      },
+      {
+       "t": "Choose one and build it. A pulley can be a spool or bottle cap on a pencil held between two chairs, with string over it. A lever can be a ruler on a pencil. A gear pair can be cardboard circles with teeth cut round the edge."
+      },
+      {
+       "t": "Test it three times with a small load (a cup with small stones, counted). Count how many stones it lifts or how far it moves a load. Write the results."
+      },
+      {
+       "t": "Improve one thing, then test again. Write what you changed and what happened."
+      },
+      {
+       "t": "Write how it works as if you were teaching a friend: parts, what each does, what you push and what comes out."
+      }
+     ],
+     "record": [
+      {
+       "k": "nm",
+       "label": "Name of your machine (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "parts",
+       "label": "How many simple machines it uses",
+       "unit": ""
+      },
+      {
+       "k": "t1",
+       "label": "First test (stones lifted or cm moved)",
+       "unit": ""
+      },
+      {
+       "k": "t2",
+       "label": "Second test",
+       "unit": ""
+      },
+      {
+       "k": "t3",
+       "label": "Third test",
+       "unit": ""
+      },
+      {
+       "k": "better",
+       "label": "Test after your improvement",
+       "unit": ""
+      }
+     ],
+     "safety": "Use blunt scissors. No flame, no mains electricity, no sharp tools alone, no taking apart plugged-in or battery-swollen things. A grown-up does any hot-glue or cutting of hard materials."
+    },
+    {
+     "type": "predict",
+     "q": "A rope goes round a movable pulley so that 2 strands of rope hold up a 6 kg load. About how hard must you pull (ignoring friction)?",
+     "options": [
+      "6 kg",
+      "3 kg",
+      "12 kg"
+     ],
+     "answer": 1,
+     "why": "About 3 kg. With two strands holding the load, each carries half. But you must pull the rope twice as far as the load rises. Real pulleys need a little more because of friction. It is the same bargain as the lever: less push, more distance."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Strands of rope holding a 12 kg load",
+      "min": 1,
+      "max": 6,
+      "start": 2,
+      "unit": "strands",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 strand: pull 12 kg. The rope moves 1 m for every 1 m the load rises."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 strands: pull about 6 kg. Pull 2 m of rope to lift the load 1 m."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 strands: pull about 4 kg. Pull 3 m of rope for 1 m."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 strands: pull about 3 kg. Pull 4 m of rope for 1 m."
+       },
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "5 to 6 strands: pull about 2.4 to 2 kg. Pull 5 to 6 m of rope for each 1 m. Friction in a real set of pulleys grows with every wheel."
+       }
+      ]
+     },
+     "do": "Slide the number of strands and read the pull and the length of rope.",
+     "see": "The pull shrinks as the strands grow, but the length of rope you pull grows to match. The work you do stays the same. That is the bargain of every machine in this journey."
+    },
+    {
+     "type": "know",
+     "title": "How to explain a machine",
+     "text": "To explain how a machine works, answer five questions. What is the job? What goes in (a push, a turn, heat, electricity)? What are the parts, and what does each one do? What comes out? And what does it trade: does it give up distance for force, or speed for strength, or waste some energy as heat?\n\nGood makers test fairly. They change one thing at a time and keep the rest the same, so they know what made the difference. They test more than once, because one try can be luck. They write down what failed, because that is where the learning is. Many famous machines failed many times before they worked, and the failures are part of how we know what they do.\n\nYou can make a pulley, a lever, a wheel and gears. You have seen how a pump lifts water, why a cooker whistles, how a fan turns, what a battery is, how a switch decides, how a bicycle stays up, how a clock counts and how words travel. You can now look at nearly any machine and ask: what goes in, what comes out, and what does it trade?",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "math",
+     "title": "Ideal pulleys and your own average",
+     "text": "For an ideal pulley system, the pull is the load divided by the number of strands holding it. The rope you pull is the lift times the strands.",
+     "worked": [
+      {
+       "t": "A 12 kg load on 4 strands.",
+       "eq": "12 ÷ 4 = 3 kg pull"
+      },
+      {
+       "t": "To raise it 1 metre:",
+       "eq": "4 × 1 = 4 metres of rope"
+      },
+      {
+       "t": "Check the work: load times lift, and pull times rope.",
+       "eq": "12 × 1 = 12 and 3 × 4 = 12"
+      },
+      {
+       "t": "The average of three tests: add them and divide by 3. For tests of 4, 5 and 6 stones:",
+       "eq": "(4 + 5 + 6) ÷ 3 = 5"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You want to lift a 20 kg bag with a pull of only 5 kg. How many strands do you need?",
+       "a": "20 ÷ 5 = 4 strands.",
+       "hint": "Load divided by pull."
+      },
+      {
+       "q": "Work out the average of your three tests: {t1}, {t2}, {t3}. Is it better than your {better} after your change?",
+       "a": "Add the three and divide by 3, then compare.",
+       "hint": "Be fair: three tests against three tests if you can."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Margaret Knight",
+     "when": "1838 to 1914 CE",
+     "where": "Maine and Massachusetts, United States",
+     "text": "Margaret Knight worked in a paper-bag factory in the 1860s and wanted a machine that could fold and glue flat-bottomed bags, the kind we still use. She built a wooden model and then a metal one, and applied for a patent in 1870. A man who had seen her machine in a workshop tried to patent it first, and is said to have argued that a woman could not have invented it. She took him to court and showed her notebooks and drawings, and won. It is told that as a child of about twelve she invented a stop for a loom after seeing a worker hurt in a cotton mill.",
+     "credit": "She received the patent in 1871. Her notebooks of drawings were the proof that the idea was hers. This is why makers keep notebooks and why yours matters."
+    },
+    {
+     "type": "history",
+     "title": "Jugaad: making do, and making new",
+     "text": "In many Indian languages there is a word for a clever fix made from what you have: in Hindi and Punjabi, jugaad. In Punjab, a vehicle people call a jugaad is a diesel pump engine fixed to a wooden frame on wheels, used to carry people and loads. Jugaad can be a quick patch, or the start of a real invention. India's National Innovation Foundation collects and helps ordinary makers such as farmers, weavers and potters, and tries to give them credit and a chance to share the benefit. The best of them test carefully and improve, as you did.",
+     "when": "now and for as long as people have mended"
+    },
+    {
+     "type": "open",
+     "q": "Is jugaad a good way to make things?",
+     "views": [
+      {
+       "who": "Grassroots innovators and the people who support them",
+       "view": "It brings clever, cheap solutions from people who know the problem best, and it shows that you do not need a big lab to invent."
+      },
+      {
+       "who": "Safety experts and engineers",
+       "view": "Some jugaad machines are dangerous, such as overloaded vehicles or unsafe wiring. Quick fixes need testing before they carry people."
+      },
+      {
+       "who": "Writers on innovation",
+       "view": "Jugaad can be a start for something better, but the best results come when makers get tools, training, fair credit and a way to make many copies."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "This is the last page of your book. Write the name of your machine or repair, draw it with its parts labelled, and write how it works in steps. Write your tests and what you changed. Finish with one machine you would like to make next, and who you would ask for help.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Machines Book",
+  "closing": "By the end your child has a book in their own hand: a hunt of ten machines sorted into the simple machines, gear and pedal-turn measurements with a gear ratio, a siphon and a pump measured in litres a minute, a race between an open pot and a pressure cooker, a study of a fan and a warm-air spiral, a torch circuit and a unit-by-unit electricity sum, a three-switch table and a feedback loop, a bicycle's wheel, pedal turn and balance times, a pendulum and a sinking-cup clock, a letter print and a string phone, a real repair with a repair person's answers, and a machine of their own, built, tested three times, improved and explained step by step. They also have a list of questions that people have not yet settled."
+ }
+}

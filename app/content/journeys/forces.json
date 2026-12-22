@@ -1,0 +1,2932 @@
+{
+ "id": "forces",
+ "name": "Forces, Motion & Speed",
+ "for": [
+  "Forces, Motion & Speed"
+ ],
+ "match": [
+  "force",
+  "forces",
+  "motion",
+  "speed",
+  "velocity",
+  "gravity",
+  "friction",
+  "push",
+  "pull",
+  "momentum",
+  "inertia",
+  "newton",
+  "acceleration"
+ ],
+ "about": "Twelve sittings that take a child from a rubber-band force meter through falling, friction, speed, Newton's laws, collisions, spinning, levers, air drag, flight and rockets to designing and testing their own car. Each sitting has something real to try from home, a sum or a graph, and real people behind the idea (Galileo, Brahmagupta, Émilie du Châtelet, Emmy Noether, P. T. Usha, ISRO's scientists and more).",
+ "sessions": [
+  {
+   "id": "pull",
+   "n": 1,
+   "title": "How hard is a pull? Make a force meter",
+   "question": "What is a force, and can I measure one with a rubber band from home?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Everything that starts moving, stops moving, speeds up, slows down or turns has been pushed or pulled by something. Open a door. Squeeze a ball of dough. Lift your school bag. Which of these was a push and which was a pull? Sometimes you cannot see what is pushing: a leaf falls, and nothing touches it. Today you find out how to put a number on a push or pull.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 62H125"
+       ],
+       [
+        "fill",
+        "M50 40h30v22h-30Z"
+       ],
+       [
+        "fold",
+        "M82 50H118M114 46L118 50L114 54"
+       ],
+       [
+        "red",
+        "M48 50H12M16 46L12 50L16 54"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        40,
+        "pull"
+       ],
+       [
+        12,
+        40,
+        "push"
+       ],
+       [
+        52,
+        74,
+        "a box on the floor"
+       ]
+      ],
+      "caption": "A box on the floor. A pull to the right and a push to the left are both drawn as arrows. A force has a size and a direction, so we draw it as an arrow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A rubber-band force meter",
+     "need": "A strong rubber band, a paper clip, a small paper cup or bag, a ruler or a strip of paper marked in centimetres, tape, and 8 identical small things (for example 8 coins of the same kind, or 8 marbles). A table with an edge, or a door handle.",
+     "steps": [
+      {
+       "t": "Tape the ruler to the side of the table, with zero at the top. Loop the rubber band over a pencil or a pen that lies across the table edge, or over a door handle, so that it hangs down beside the ruler."
+      },
+      {
+       "t": "Bend the paper clip into a hook and hang the cup from the bottom of the band. Write down where the bottom of the band sits on the ruler. This is your zero. (Let it settle for a few seconds.)"
+      },
+      {
+       "t": "Put 2 coins in the cup. Wait for the band to stop bouncing, then read how far it has stretched from zero. Write it down."
+      },
+      {
+       "t": "Add 2 more coins at a time, always waiting and reading: 4 coins, 6 coins, 8 coins."
+      },
+      {
+       "t": "Now hang something unknown in the cup, such as a pencil case, instead of coins. Read the stretch and use your numbers to guess how many coins it weighs as much as. Check by weighing it against coins in your hand."
+      }
+     ],
+     "record": [
+      {
+       "k": "s2",
+       "label": "Stretch with 2 coins",
+       "unit": "cm"
+      },
+      {
+       "k": "s4",
+       "label": "Stretch with 4 coins",
+       "unit": "cm"
+      },
+      {
+       "k": "s6",
+       "label": "Stretch with 6 coins",
+       "unit": "cm"
+      },
+      {
+       "k": "s8",
+       "label": "Stretch with 8 coins",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Keep the rubber band low, away from faces. Do not stretch it by hand and let go."
+    },
+    {
+     "type": "predict",
+     "q": "Your band stretched 2 cm with 4 coins. What will it stretch with 8 coins?",
+     "options": [
+      "About 3 cm",
+      "About 4 cm",
+      "About 8 cm"
+     ],
+     "answer": 1,
+     "why": "About 4 cm. Twice the pull gives about twice the stretch. Look at your own numbers: was {s8} cm about double {s4} cm? If it was a little less, that is real: a rubber band does not stay exactly in step when it is stretched a lot, and your meter has just shown you that."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Pull on a spring",
+      "min": 0,
+      "max": 10,
+      "start": 3,
+      "unit": "N",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No pull. The spring has its natural length."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "A small pull of 1 to 3 newtons (about the weight of 100 to 300 grams). The spring stretches a little, in step with the pull."
+       },
+       {
+        "at": [
+         4,
+         7
+        ],
+        "say": "A medium pull. Double the pull gives double the stretch: 6 newtons stretches it twice as far as 3 newtons."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "A big pull. A real spring made for measuring would be built so that it still stretches in step here. A rubber band might start to give more than the pull it was given."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 10 and notice that the stretch grows in even steps. Stop at 3 and at 6.",
+     "see": "A steady pull that doubles gives a stretch that doubles. That steady step is why a spring can be a scale: if you mark the stretches for known pulls, you can read any unknown pull. Your rubber band did the same for your coins."
+    },
+    {
+     "type": "know",
+     "title": "A force is a push or a pull, and it has a size",
+     "text": "A force is a push or a pull on something. It has a size and a direction, and it is measured in newtons (N). One newton is roughly the pull of Earth on a 100 gram thing, such as a small apple. Your school bag of 3 kilograms is pulled down by about 30 newtons.\n\nForces come in two kinds of action. Some need touching: your hand pushing a door, a rope pulling a cart, the ground pushing up on your feet. Some work across a gap: gravity pulling a mango to the ground, a magnet pulling a pin.\n\nWhen forces on a thing are balanced, nothing changes: a book on a table is pulled down by gravity and pushed up by the table by the same amount. When they are not balanced, the thing speeds up, slows down or turns. That one idea runs through all twelve of our sessions.\n\nA force meter works by a spring. The longer the stretch, the bigger the force. Shops use the same idea, in different forms, when they weigh a bag of rice on a spring balance.",
+     "unit": "sci.forces.measuring-forces"
+    },
+    {
+     "type": "math",
+     "title": "A graph of your pulls",
+     "text": "Put the number of coins on the line going across and the stretch on the line going up. Each of your readings is one dot. If the dots lie on a straight line that begins at zero, the stretch is in step with the pull.",
+     "worked": [
+      {
+       "t": "2 coins stretched the band 1 cm, 4 coins stretched it 2 cm, 6 coins 3 cm. Stretch per coin:",
+       "eq": "1 ÷ 2 = 0.5 cm for each coin"
+      },
+      {
+       "t": "So for 10 coins we expect:",
+       "eq": "10 × 0.5 = 5 cm"
+      },
+      {
+       "t": "If a mystery thing stretched the band 2.5 cm, it is as heavy as:",
+       "eq": "2.5 ÷ 0.5 = 5 coins"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M18 10V66H120"
+       ],
+       [
+        "fold",
+        "M18 66L112 16"
+       ],
+       [
+        "fill",
+        "M35 56A2 2 0 1 0 39 56A2 2 0 1 0 35 56Z"
+       ],
+       [
+        "fill",
+        "M54 46A2 2 0 1 0 58 46A2 2 0 1 0 54 46Z"
+       ],
+       [
+        "fill",
+        "M73 36A2 2 0 1 0 77 36A2 2 0 1 0 73 36Z"
+       ],
+       [
+        "fill",
+        "M92 26A2 2 0 1 0 96 26A2 2 0 1 0 92 26Z"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        10,
+        "stretch"
+       ],
+       [
+        76,
+        78,
+        "number of coins"
+       ],
+       [
+        96,
+        16,
+        "dots in a line"
+       ]
+      ],
+      "caption": "A graph with number of coins across and stretch up. Four dots sit near a straight sloping line that starts at the corner."
+     },
+     "ask": [
+      {
+       "q": "Use your own readings. How many centimetres of stretch does each coin give? (Divide {s8} by 8.)",
+       "a": "Your {s8} cm divided by 8. For example 4 cm gives 0.5 cm per coin.",
+       "hint": "Total stretch divided by the number of coins."
+      },
+      {
+       "q": "A band stretches 0.5 cm for each coin. A cup of rice stretches it 6 cm. As heavy as how many coins?",
+       "a": "6 ÷ 0.5 = 12 coins.",
+       "hint": "How many 0.5s fit into 6?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Robert Hooke",
+     "when": "1635 to 1703",
+     "where": "England (London)",
+     "text": "Hooke worked with springs, watches and microscopes. In 1676 he published the rule in a hidden form, as a puzzle in Latin letters, and in 1678 he gave the answer: ut tensio, sic vis, which means 'as the stretch, so the force'. This is the rule you saw: double the pull, double the stretch. It is now called Hooke's law. He was also the first person to use the word 'cell' for the tiny boxes he saw in cork under a microscope.",
+     "credit": "Hooke was Robert Boyle's paid assistant and later the Royal Society's curator of experiments, and he argued bitterly with Newton and Huygens about who had thought of what first. Many of his ideas were not credited to him for a long time."
+    },
+    {
+     "type": "history",
+     "title": "Weighing in the Indus cities",
+     "when": "about 2600 to 1900 BCE",
+     "text": "Long before springs, people weighed things by balancing. In the cities of the Indus (Harappan) civilisation, archaeologists have found many small stone weights, mostly cubes, made in a fixed pattern so that bigger weights are neat multiples of smaller ones, and used with balance pans. Traders in the same region could trust each other's weights because they were made to a shared standard. Today a vegetable seller's tarazu is a balance in the same family: it compares one weight against another. A spring scale, by contrast, measures a pull by its stretch."
+    },
+    {
+     "type": "open",
+     "q": "What is a force, deep down?",
+     "views": [
+      {
+       "who": "Isaac Newton (1687)",
+       "view": "A force is whatever changes the motion of a thing, and he did not claim to know what gravity is made of. He said plainly he could not explain how a pull could reach across empty space."
+      },
+      {
+       "who": "Albert Einstein (1915)",
+       "view": "Gravity is not a pull across space: heavy things curve space and time, and other things follow the curves. This view has passed every test so far."
+      },
+      {
+       "who": "Many physicists today",
+       "view": "The other forces (the push of magnets, the grip of atoms, the pull inside atoms) are explained by fields, and whether gravity can be told in the same way is still unsolved. Groups working on this include string theory and loop quantum gravity, and neither has been confirmed."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your rubber-band meter, with its ruler. Draw your graph of coins and stretch, and write one sentence on what the dots show. Then list three pushes and three pulls you did today.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "n": 2,
+   "title": "Does a heavy thing fall faster?",
+   "question": "Why does everything fall, and do heavy things really fall faster than light ones?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you saw that a pull can reach across a gap. Drop a pen and a sheet of paper from the same height, and watch. The pen falls faster. Now drop a paper and a heavy book. The book wins again. Everyone used to say: heavier things fall faster. Hold that thought, and do not trust it yet.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 72H125"
+       ],
+       [
+        "fill",
+        "M30 30h10v20h-10Z"
+       ],
+       [
+        "soft",
+        "M80 30h28v1h-28Z"
+       ],
+       [
+        "fold",
+        "M35 54V70M31 66L35 70L39 66"
+       ],
+       [
+        "fold",
+        "M94 36V70M90 66L94 70L98 66"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        24,
+        "pen"
+       ],
+       [
+        80,
+        24,
+        "paper"
+       ],
+       [
+        40,
+        70,
+        "which lands first?"
+       ]
+      ],
+      "caption": "A pen and a flat sheet of paper, both held at the same height, with arrows pointing down to the floor."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Paper against a book",
+     "need": "A hardcover book, two sheets of paper of the same size, and a clear floor. Only drop things from the height of your own chest, never from a balcony, stair or window.",
+     "steps": [
+      {
+       "t": "Hold the book and one flat sheet of paper side by side at chest height. Let go together. Which lands first? Repeat 3 times."
+      },
+      {
+       "t": "Crumple the second sheet into a tight ball. Drop the ball and the flat sheet together. Then the ball and the book. Same size paper, different shape: what changed?"
+      },
+      {
+       "t": "Put the flat sheet on top of the book, so that the paper lies on the cover and the book is flat below it. Drop them together. Does the paper stay on the book or float off?"
+      },
+      {
+       "t": "Now try the sheet UNDER the book, with the book flat above it, held together. Did it matter? Write what you saw."
+      }
+     ],
+     "record": [
+      {
+       "k": "flat",
+       "label": "Flat paper against book: which landed first? (book / paper / same)",
+       "unit": ""
+      },
+      {
+       "k": "ball",
+       "label": "Paper ball against book: which landed first? (book / ball / same)",
+       "unit": ""
+      },
+      {
+       "k": "onbook",
+       "label": "Paper lying on the book: did it stay on? (yes / no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Keep feet clear of the book as it lands."
+    },
+    {
+     "type": "predict",
+     "q": "On the Moon there is no air. An astronaut drops a hammer and a feather together. What happens?",
+     "options": [
+      "The hammer lands first, as on Earth",
+      "They land at the same moment",
+      "The feather lands first"
+     ],
+     "answer": 1,
+     "why": "At the same moment. Your flat paper fell slowly because the air was pushing back on its wide flat face. When the paper was a ball, or lay on the book, the air could not slow it as much, and it fell nearly together with the book: you saw {ball} for the ball and {onbook} for the paper on the book. Take the air away and everything falls the same way."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       20
+      ],
+      "drag": true
+     },
+     "do": "Throw at 45 degrees and keep the dotted trail. Then switch on the air drag and throw again. Then try 70 degrees and 20 degrees at the same speed.",
+     "see": "With no drag, the path is a smooth arch: gravity pulls it down at the same steady rate whatever the throw. With drag, the arch is shorter and steeper at the end, as the air takes away speed. Gravity is the same in both. What changed is the air."
+    },
+    {
+     "type": "know",
+     "title": "Gravity: all things fall together once the air is out of the way",
+     "text": "Gravity is a pull between things that have mass. Earth is so big that its pull on you and on every thing near you is big. Near Earth's surface, a thing in free fall speeds up by about 10 metres per second, every second (to be exact, about 9.8). This number is the same for a pen, a coconut and a marble. It does not depend on the mass, because a heavier thing is pulled harder but also harder to get moving, and the two exactly cancel.\n\nThe air gets in the way. A sheet of paper has a lot of face and little weight, so air slows it a lot. That is why a parachute works (session 9).\n\nMass and weight are not the same. Mass is how much stuff there is. Weight is the pull of gravity on that stuff. On the Moon, gravity is about a sixth of Earth's, so you would have the same mass and a weight of one sixth. This is why astronauts there jump so high.",
+     "unit": "sci.gravity.falling"
+    },
+    {
+     "type": "math",
+     "title": "Falling, second by second",
+     "text": "If things speed up by about 10 m/s each second, then after 1 second they move at 10 m/s, after 2 seconds at 20 m/s. The distance fallen is not 10, 20, 30. It grows faster. It follows a pattern of square numbers: the distance after t seconds is about 5 × t × t metres, if there is no air to slow it.",
+     "worked": [
+      {
+       "t": "After 1 second:",
+       "eq": "5 × 1 × 1 = 5 m"
+      },
+      {
+       "t": "After 2 seconds:",
+       "eq": "5 × 2 × 2 = 20 m"
+      },
+      {
+       "t": "After 3 seconds:",
+       "eq": "5 × 3 × 3 = 45 m"
+      },
+      {
+       "t": "Look at the pattern: twice the time gave four times the distance (5 then 20). Three times the time gave nine times the distance (5 then 45)."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 8V72"
+       ],
+       [
+        "fold",
+        "M20 14H60"
+       ],
+       [
+        "fold",
+        "M20 28H60"
+       ],
+       [
+        "fold",
+        "M20 52H60"
+       ],
+       [
+        "fill",
+        "M72 14A3 3 0 1 0 78 14A3 3 0 1 0 72 14Z"
+       ],
+       [
+        "fill",
+        "M72 28A3 3 0 1 0 78 28A3 3 0 1 0 72 28Z"
+       ],
+       [
+        "fill",
+        "M72 52A3 3 0 1 0 78 52A3 3 0 1 0 72 52Z"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        14,
+        "0"
+       ],
+       [
+        84,
+        14,
+        "start"
+       ],
+       [
+        84,
+        28,
+        "1 s: 5 m"
+       ],
+       [
+        84,
+        52,
+        "2 s: 20 m"
+       ]
+      ],
+      "caption": "A ball seen at three moments. After 1 second it has fallen 5 metres; after 2 seconds it has fallen 20 metres. The gaps grow larger as it speeds up."
+     },
+     "ask": [
+      {
+       "q": "A coconut falls from a palm 20 metres up. About how long does it take (ignore air)?",
+       "a": "About 2 seconds, because 5 × 2 × 2 = 20.",
+       "hint": "Which time gives 20 when you do 5 × t × t?"
+      },
+      {
+       "q": "How far does a stone fall in 4 seconds?",
+       "a": "5 × 4 × 4 = 80 metres.",
+       "hint": "Use the pattern 5 × t × t."
+      }
+     ],
+     "unit": "sci.gravity.weight-and-mass"
+    },
+    {
+     "type": "people",
+     "who": "Galileo Galilei and Brahmagupta",
+     "when": "Galileo 1564 to 1642; Brahmagupta born 598 CE",
+     "where": "Italy; India (Bhillamala, in present Rajasthan)",
+     "text": "Galileo rolled balls down gentle slopes so that he could time them with a water clock, and found that the distance grows with the square of the time, the pattern you just used. He argued in his book of 1638 that, with air out of the way, all things would fall alike. Brahmagupta wrote his astronomy book, the Brahmasphutasiddhanta, in 628 CE. In it, he wrote that things fall toward the Earth because it is the nature of the Earth to attract them, like it is the nature of water to flow. Translators word this differently, so the exact wording needs care, but the idea is clear: a pull that belongs to the Earth itself.",
+     "credit": "The tale that Galileo dropped balls from the Leaning Tower of Pisa is probably a story told after his death. His real work was the slopes. Brahmagupta's pull of the Earth is far older than Newton's book, and Bhaskara II (born 1114) later also wrote of Earth's power to draw things to itself."
+    },
+    {
+     "type": "history",
+     "title": "A wrong idea that lasted nearly two thousand years",
+     "when": "about 350 BCE to 1600s",
+     "text": "Aristotle, in Greece, taught that heavy things fall faster. It matches what you see with a book and paper, and many people found no reason to doubt it. In the 500s CE, John Philoponus in Alexandria argued that this did not fit what he had seen: two unequal weights dropped together land almost together. It took Galileo and then the pumps that made vacuums, in the 1600s, to show the whole picture. On 2 August 1971, the Apollo 15 astronaut David Scott dropped a hammer and a falcon feather on the Moon, in front of a camera, and they landed together.",
+     "unit": "sci.sky.history-of-astronomy"
+    },
+    {
+     "type": "open",
+     "q": "What is gravity, and is Newton's or Einstein's view the final one?",
+     "views": [
+      {
+       "who": "Albert Einstein (1915)",
+       "view": "Gravity is the bending of space and time by mass. This has been tested very well, including by the waves in space that the LIGO machines first caught in 2015."
+      },
+      {
+       "who": "Mordehai Milgrom and others (since 1983)",
+       "view": "Some galaxies spin as if there is more mass than we see. Most scientists think this is hidden 'dark matter'. Milgrom's group says gravity itself may change at very faint pulls. The question is open."
+      },
+      {
+       "who": "Researchers on quantum gravity",
+       "view": "Gravity and the quantum world do not yet fit in one theory. String theory and loop quantum gravity are two attempts, and neither has been tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three drops (flat paper, paper ball, paper on the book) and write which landed first. Then write, in your own words, why a paper ball and a book fall almost together but a flat sheet does not.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "slide",
+   "n": 3,
+   "title": "The ramp test: what grips and what slides?",
+   "question": "Why do some things slide easily and some do not, and how can I test it fairly?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Push a steel plate on the floor, then push a rubber slipper on the same floor. Walk on a wet tile and then on a dry mat. Your feet stay on the ground because the ground grips back. That grip is friction: a force that acts where two things touch and goes against sliding. Today you build a test for it that is truly fair.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 66H125"
+       ],
+       [
+        "fill",
+        "M45 46h40v20h-40Z"
+       ],
+       [
+        "fold",
+        "M88 56H118M114 52L118 56L114 60"
+       ],
+       [
+        "red",
+        "M43 56H15M19 52L15 56L19 60"
+       ]
+      ],
+      "text": [
+       [
+        90,
+        46,
+        "pull"
+       ],
+       [
+        6,
+        44,
+        "friction"
+       ],
+       [
+        48,
+        40,
+        "a block"
+       ]
+      ],
+      "caption": "A block on a floor. A pull goes right, and friction, drawn as an arrow, goes left against it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How steep before it slips?",
+     "need": "A smooth board or a large stiff tray lid (about 40 cm long), several books to prop it, a ruler, and one small block (a matchbox, an eraser or a small box of cards). Pieces to cover the board in turn: a cloth, a sheet of paper, foil, a rough rug or sandpaper.",
+     "steps": [
+      {
+       "t": "Lay the board flat with one end resting on a book. Put the block near the high end. Write down the surface (plain board)."
+      },
+      {
+       "t": "Slowly, with your hand, lift the high end a little at a time. Stop the moment the block starts to slide. Hold. Measure the height of the lifted end above the table (h). Measure the distance along the table from the foot of the board to the point under the lifted end (b)."
+      },
+      {
+       "t": "Do this three times for the same surface. They will not all be the same: average them (add and divide by 3)."
+      },
+      {
+       "t": "A fair test changes ONE thing only. Keep the block, the board, the way you lift it and the place you start the same, and change only the surface laid on the board. Do the three surfaces in turn."
+      },
+      {
+       "t": "Write your results in the table in your book, with the surface name beside each height."
+      }
+     ],
+     "record": [
+      {
+       "k": "b",
+       "label": "Distance along the table (b)",
+       "unit": "cm"
+      },
+      {
+       "k": "h1",
+       "label": "Height at which the block slid on the plain board (h)",
+       "unit": "cm"
+      },
+      {
+       "k": "h2",
+       "label": "Height on the second surface (cloth or paper)",
+       "unit": "cm"
+      },
+      {
+       "k": "h3",
+       "label": "Height on the third surface (the roughest)",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Keep fingers away from the block's path and do not let it drop on toes."
+    },
+    {
+     "type": "predict",
+     "q": "You press the block down with a heavy book on top, and tilt the board again. What happens?",
+     "options": [
+      "It slides sooner, because it is heavier",
+      "It slides at about the same steepness",
+      "It never slides"
+     ],
+     "answer": 1,
+     "why": "About the same steepness. A heavier block is pulled down the slope harder, but the surface also grips it harder, and the two grow together. Try it and see if your {h1} cm changes much. It is a real puzzle: friction depends on how hard things are pressed together, but the tilt at which something slips does not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Tilt of the ramp",
+      "min": 0,
+      "max": 50,
+      "start": 15,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         9
+        ],
+        "say": "A very gentle tilt. About 10 degrees means the height is about 0.18 times the base (h ÷ b = 0.18). Only the slipperiest things would slide here."
+       },
+       {
+        "at": [
+         10,
+         19
+        ],
+        "say": "Between 10 and 20 degrees, h ÷ b is between 0.18 and 0.36. A smooth plastic block on a smooth board may let go in this range."
+       },
+       {
+        "at": [
+         20,
+         34
+        ],
+        "say": "Between 20 and 34 degrees, h ÷ b is between 0.36 and 0.67. Many dry surfaces still hold here."
+       },
+       {
+        "at": [
+         35,
+         45
+        ],
+        "say": "At 45 degrees, h ÷ b is exactly 1. Anything that has not slipped by now has a grip number of 1 or more, as rubber can have on rough ground."
+       },
+       {
+        "at": [
+         46,
+         50
+        ],
+        "say": "Steeper than 45 degrees: only very grippy things stay."
+       }
+      ]
+     },
+     "do": "Slide the ramp from flat to steep. At each range, read the number h ÷ b.",
+     "see": "The tilt at which a block lets go is a number for how grippy that pair of surfaces is. Your three surfaces each gave an h ÷ b number. A bigger number means a grippier pair."
+    },
+    {
+     "type": "know",
+     "title": "Friction: the force that resists sliding",
+     "text": "Friction acts where two surfaces touch, and it pushes against the direction one would slide on the other. Without it you could not walk, a tyre could not grip, and a nail could not stay in wood. With it, a brake slows a cycle and a hot wheel can burn a rubber.\n\nFriction depends on what the two surfaces are made of, and on how hard they are pressed together. For simple dry surfaces it hardly depends on how much area touches. Oil, water or powder between the surfaces makes them slide more easily. Oiling the axle of a bullock cart or a bicycle chain is an old and a modern use of this.\n\nOur bodies use friction too. The tiny ridges on your fingertips help you hold a glass. Kushti wrestlers in the akhara train on soft, specially prepared soil, and rub dry soil on their hands to get a better grip. When you start a block sliding, it takes a slightly bigger pull than keeping it sliding: sticking friction is a little bigger than sliding friction.",
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "math",
+     "title": "A grip number from two lengths",
+     "text": "On a ramp, the block just starts to slide when the height divided by the base equals the grip number of the surfaces. Maths people call this number the friction coefficient and it is the tangent of the tilt angle. You do not need the word. You only need to divide.",
+     "worked": [
+      {
+       "t": "A block slid when the ramp was lifted 12 cm over a base of 40 cm:",
+       "eq": "12 ÷ 40 = 0.3"
+      },
+      {
+       "t": "On a rougher cloth it slid at 20 cm over the same base:",
+       "eq": "20 ÷ 40 = 0.5"
+      },
+      {
+       "t": "The cloth gives a grip number of 0.5 and the board 0.3. The cloth grips more."
+      },
+      {
+       "t": "To make a fair test, repeat it three times and average them. Heights 11, 12, 13:",
+       "eq": "(11 + 12 + 13) ÷ 3 = 12"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own numbers. What is the grip number of the plain board? (Divide {h1} by {b}.)",
+       "a": "{h1} ÷ {b}. For example, 12 ÷ 40 = 0.3.",
+       "hint": "Height divided by base."
+      },
+      {
+       "q": "Which of your three surfaces had the biggest grip number, and why might it be?",
+       "a": "The one needing the highest lift. It is likely the roughest or softest, because tiny bumps and soft touching grip harder.",
+       "hint": "Compare {h1}, {h2} and {h3}."
+      }
+     ],
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "people",
+     "who": "Leonardo da Vinci and Guillaume Amontons",
+     "when": "Leonardo 1452 to 1519; Amontons 1663 to 1705",
+     "where": "Italy; France",
+     "text": "Leonardo drew sloping boards with blocks and wrote down that friction does not seem to depend on how wide the touching area is, and that it grows with the load: nearly the same as what you found. Amontons tested the same things in 1699 and published them. They are now often called Amontons' laws. Later, Charles-Augustin de Coulomb (1785) added that sliding friction is smaller than sticking friction.",
+     "credit": "Leonardo's notebooks were not published for centuries, so his findings were unknown to the people who came next. Amontons found the same results again without knowing that someone had found them first."
+    },
+    {
+     "type": "history",
+     "title": "Wet sand and giant statues",
+     "when": "about 1900 BCE (a tomb painting); studies in 2014",
+     "text": "In an Egyptian tomb painting from about 1900 BCE, a man is shown pouring liquid in front of a sledge dragging a huge statue. In 2014, a team of physicists led by Daniel Bonn, in Amsterdam, tested wet and dry sand and found that a little water in the sand makes it stiffer, so a sledge slides much more easily on damp sand than on dry. The painting may well be showing exactly this. Indian builders also moved big stones with sledges, rollers and ramps, though how each great temple was built is still studied."
+    },
+    {
+     "type": "open",
+     "q": "Why is ice slippery, and why does friction happen at all?",
+     "views": [
+      {
+       "who": "Frank Bowden and David Tabor (Cambridge, 1950)",
+       "view": "Two surfaces touch only at tiny high points, and at those points the materials stick to each other; friction is the force to break these small joins. This is the account found in most books."
+      },
+      {
+       "who": "Physicists who study ice",
+       "view": "Pressure melting (suggested by James Thomson in 1850), a thin watery layer on ice that is always there (Michael Faraday's idea), and heat from sliding itself have each been put forward. They are still argued over."
+      },
+      {
+       "who": "Researchers in tribology today",
+       "view": "Friction at the level of atoms is being studied with machines that can feel single atoms. The picture is still being filled in."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your ramp and a table of your three surfaces with their heights and grip numbers (h ÷ b). Write one sentence about what you kept the same to make it a fair test.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "speed",
+   "n": 4,
+   "title": "How fast can I run? A measured track",
+   "question": "What is speed, and how fast do I really go?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Which is faster: a bus, a bicycle, a cheetah, you? 'Faster' means more distance in the same time, or the same distance in less time. To compare, you need two things: how far, and how long. Today you will measure both and find your own speed.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 50H120"
+       ],
+       [
+        "dark",
+        "M14 44V56"
+       ],
+       [
+        "dark",
+        "M114 44V56"
+       ],
+       [
+        "fill",
+        "M30 38A4 4 0 1 0 38 38A4 4 0 1 0 30 38Z"
+       ],
+       [
+        "fold",
+        "M40 38H78M74 34L78 38L74 42"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        70,
+        "start"
+       ],
+       [
+        100,
+        70,
+        "finish"
+       ],
+       [
+        52,
+        28,
+        "10 m"
+       ]
+      ],
+      "caption": "A runner on a straight measured track, from a start line to a finish line 10 metres away."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A measured track and a phone timer",
+     "need": "A flat, clear, dry space such as a school ground, a terrace or a quiet lane with no traffic, a tape or string and a ruler, two things for markers (chalk, shoes, bottles), a phone with a timer and a helper to time.",
+     "steps": [
+      {
+       "t": "Measure a straight track of 10 metres. A tape is best. Or measure out string of 1 metre several times. Mark the start and the finish."
+      },
+      {
+       "t": "Your helper stands at the finish with the timer. On 'go' you walk at your usual pace. The timer starts when you start and stops when you cross the finish."
+      },
+      {
+       "t": "Now jog the same track, and then run as fast as you can. Rest in between. Do the fast run 3 times and write down all three."
+      },
+      {
+       "t": "Now time a family member, a friend or a young sibling (their own pace only) and compare. Do not race anyone close to a wall, a road or stairs."
+      },
+      {
+       "t": "Take your pulse (two fingers on your wrist, count for 15 seconds, times 4) at rest, and again 1 minute after the fast run."
+      }
+     ],
+     "record": [
+      {
+       "k": "dist",
+       "label": "Length of your track",
+       "unit": "m"
+      },
+      {
+       "k": "walk",
+       "label": "Time to walk it",
+       "unit": "s"
+      },
+      {
+       "k": "run",
+       "label": "Time to run it (your best)",
+       "unit": "s"
+      },
+      {
+       "k": "pulse",
+       "label": "Pulse a minute after the run",
+       "unit": "beats a minute"
+      }
+     ],
+     "safety": "Run only on dry, clear ground, well away from roads, steps and walls, with shoes on. Stop if you feel dizzy or sick."
+    },
+    {
+     "type": "predict",
+     "q": "Your run took 2.5 seconds for 10 metres. How long would 100 metres take if you kept the same speed all the way?",
+     "options": [
+      "About 12 seconds",
+      "About 25 seconds",
+      "About 250 seconds"
+     ],
+     "answer": 1,
+     "why": "About 25 seconds: ten times the distance at the same speed takes ten times the time. In real life you will probably be slower over 100 metres, because you tire and because a runner starts from still, which is why a track race is slower per metre at the start. Check: did your {run} s for {dist} m allow it?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Speed of a runner",
+      "min": 1,
+      "max": 12,
+      "start": 4,
+      "unit": "m/s",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "A slow walk: 1 to 2 m/s. The 100 metres would take a minute or more, and you can still chat."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "A steady jog: 3 to 5 m/s. A 100 metres takes between 20 and 33 seconds."
+       },
+       {
+        "at": [
+         6,
+         8
+        ],
+        "say": "A strong run for a fit young person: 6 to 8 m/s. 100 metres takes between 12.5 and 17 seconds."
+       },
+       {
+        "at": [
+         9,
+         12
+        ],
+        "say": "World-class sprinters reach about 10 to 12 m/s for a short stretch. At 10 m/s the 100 metres takes 10 seconds, if all of it were at top speed."
+       }
+      ]
+     },
+     "do": "Slide the speed to your own speed from the maths below. Then slide to a sprinter's speed.",
+     "see": "A small difference in speed becomes a large difference in time when the distance is long. Your own speed is in the bar."
+    },
+    {
+     "type": "know",
+     "title": "Speed is distance divided by time",
+     "text": "Speed tells us how much distance is covered in each unit of time. For a steady movement, speed = distance ÷ time. We write it as metres per second (m/s) or kilometres per hour (km/h). To change m/s to km/h, multiply by 3.6, because an hour has 3600 seconds and a kilometre has 1000 metres.\n\nSpeed and velocity are not the same. Velocity says the direction too. A car going round a bend at a steady speed has a changing velocity, because its direction keeps changing. That change, even without a change of speed, is a kind of acceleration (next session).\n\nA cheetah can reach around 100 km/h in a short chase, but cannot keep it up for long. A walking person is at about 5 km/h. A train in India runs at between 50 and 130 km/h on many routes. Light travels at about 300,000 kilometres in one second, a speed so great that it takes about 8 minutes to reach us from the Sun.",
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "math",
+     "title": "Distance, time and the speed graph",
+     "text": "If you know two of the three (distance, time, speed) you can find the third. A graph shows it as a picture: time goes across, distance goes up. A steeper line means a faster mover.",
+     "worked": [
+      {
+       "t": "You ran 10 metres in 2.5 seconds:",
+       "eq": "10 ÷ 2.5 = 4 m/s"
+      },
+      {
+       "t": "Change to km/h by multiplying by 3.6:",
+       "eq": "4 × 3.6 = 14.4 km/h"
+      },
+      {
+       "t": "How far would you go in 20 seconds at that speed?",
+       "eq": "4 × 20 = 80 m"
+      },
+      {
+       "t": "How long for 100 metres?",
+       "eq": "100 ÷ 4 = 25 s"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M18 10V66H120"
+       ],
+       [
+        "fold",
+        "M18 66L112 14"
+       ],
+       [
+        "red",
+        "M18 66L112 38"
+       ],
+       [
+        "fill",
+        "M16 66A2 2 0 1 0 20 66A2 2 0 1 0 16 66Z"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        10,
+        "distance"
+       ],
+       [
+        86,
+        78,
+        "time"
+       ],
+       [
+        78,
+        14,
+        "fast"
+       ],
+       [
+        86,
+        36,
+        "slow"
+       ]
+      ],
+      "caption": "A distance-time graph. Two lines start at the corner. The steeper line is the faster runner. The shallower line is the slower."
+     },
+     "ask": [
+      {
+       "q": "Use your own run. What was your speed in m/s? (Divide {dist} by {run}.)",
+       "a": "{dist} ÷ {run}. For example, 10 ÷ 2.5 = 4 m/s.",
+       "hint": "Distance ÷ time."
+      },
+      {
+       "q": "Multiply by 3.6 to give your speed in km/h. Is it faster than a person walking, at about 5 km/h?",
+       "a": "Take your m/s and multiply by 3.6. A run of 4 m/s is 14.4 km/h, about three times a walk.",
+       "hint": "m/s × 3.6 = km/h"
+      },
+      {
+       "q": "A 100 m sprint was won in 9.58 seconds (Usain Bolt, 2009). What was his average speed in m/s?",
+       "a": "100 ÷ 9.58 is about 10.4 m/s, which is about 37.6 km/h.",
+       "hint": "Divide 100 by 9.58."
+      }
+     ],
+     "wish": "A live speed graph: as the child changes a speed slider, a distance-against-time line is drawn on a graph beside a small runner crossing a track. For now, the slider shows the numbers."
+    },
+    {
+     "type": "people",
+     "who": "P. T. Usha and Hima Das",
+     "when": "Usha: 1984 Olympics; Das: 2018",
+     "where": "Kerala; Assam",
+     "text": "P. T. Usha, from Payyoli in Kerala, ran the 400 metres hurdles at the 1984 Olympic Games in Los Angeles and finished fourth, missing a bronze medal by one hundredth of a second. She trained with her coach O. M. Nambiar, and she is remembered as one of India's greatest athletes. In July 2018, Hima Das, from Dhing in Assam, won the 400 metres at the IAAF World Under-20 Championships in Finland, a first for an Indian on the track at that level. She had grown up in a farming family and played football in the fields before running.",
+     "credit": "Neither began with fine facilities: Das ran on rough fields near her home. Many fast runners in India are found in schools and villages, and their first coaches are rarely famous."
+    },
+    {
+     "type": "history",
+     "title": "Measuring time to measure speed",
+     "when": "old times to 1600s",
+     "text": "To find a speed you need a clock. In India, time was told with a sun stick, or with a small copper bowl with a hole that sank in a larger bowl of water. One such sinking took about a ghati (24 minutes). Sailors measured the speed of ships by throwing out a log tied to a rope with knots at equal gaps, and counting how many knots ran out in a fixed time. That is why a ship's speed is still given in knots (one nautical mile in an hour). Galileo timed rolling balls with a water clock, because there were no watches fine enough to catch such short times."
+    },
+    {
+     "type": "open",
+     "q": "Is there a limit to how fast a human can run?",
+     "views": [
+      {
+       "who": "Some sport scientists",
+       "view": "Bodies have limits from the strength of muscles and the speed at which signals travel in nerves, so a final limit exists. Where it is, they do not agree."
+      },
+      {
+       "who": "Statisticians who study records",
+       "view": "Records improve slowly and the curve flattens, but better tracks, shoes and training keep nudging it up, so the limit is far from clear."
+      },
+      {
+       "who": "Some athletes and coaches",
+       "view": "Many people never get a chance to train, so the real human limit could be higher than the records of those who did. Whoever has the best chance may not yet have been found."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your measured track with its length. Write your walk and run times and your speed in m/s and km/h. Draw a distance-time line for your run on a graph.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "n": 5,
+   "title": "Newton's three rules, with a rubber-band cart",
+   "question": "Why does a bigger push make a faster start, and what are Newton's three laws of motion?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Roll a ball along the floor. It slows and stops. Then ask: why does it stop? Most people say 'because it runs out of push'. But look again at the floor. Rough floors stop it quickly, smooth ones slowly. What would a ball do on ice, or in space, with nothing to rub on? You met friction in session 3. Today we put it together with force, from session 1, and speed, from session 4.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 62H125"
+       ],
+       [
+        "fill",
+        "M20 48h36v14h-36Z"
+       ],
+       [
+        "dark",
+        "M24 62A4 4 0 1 0 32 62A4 4 0 1 0 24 62Z"
+       ],
+       [
+        "dark",
+        "M44 62A4 4 0 1 0 52 62A4 4 0 1 0 44 62Z"
+       ],
+       [
+        "fold",
+        "M58 54H100M96 50L100 54L96 58"
+       ],
+       [
+        "thin",
+        "M104 56V68"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        44,
+        "push"
+       ],
+       [
+        26,
+        42,
+        "cart"
+       ],
+       [
+        90,
+        78,
+        "how far?"
+       ]
+      ],
+      "caption": "A little cart is pushed by a stretched band to the right. A mark on the floor shows how far it travels."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A rubber-band launcher cart",
+     "need": "A toy car or a small box on 4 bottle-cap wheels, a rubber band, tape, a ruler, a long clear floor (at least 2 metres, with a wall or a box to stop the car), and 6 identical coins.",
+     "steps": [
+      {
+       "t": "Stretch the rubber band between two heavy books, one on each side of the floor, taped down, like a goal line. The car will be pushed by the band, along the floor, away from people."
+      },
+      {
+       "t": "Put the back of the car against the middle of the band and push the car back 5 cm (use the ruler), then let go. Mark where it stops and measure how far it rolled from where you let go. This is the first push."
+      },
+      {
+       "t": "Now push back 10 cm, a bigger stretch, so a bigger push. Mark and measure again. Do each one 3 times and use the middle value."
+      },
+      {
+       "t": "Keep the 10 cm stretch. Tape 6 coins on top of the car, to make it heavier, and launch it again. Measure."
+      },
+      {
+       "t": "A coin trick to show the first law: lay a card on top of a glass and a coin on top of the card. Flick the card away sharply sideways. The coin drops straight down into the glass. Why?"
+      }
+     ],
+     "record": [
+      {
+       "k": "d5",
+       "label": "Distance with a 5 cm stretch",
+       "unit": "cm"
+      },
+      {
+       "k": "d10",
+       "label": "Distance with a 10 cm stretch",
+       "unit": "cm"
+      },
+      {
+       "k": "d10load",
+       "label": "Distance with a 10 cm stretch and 6 coins on the car",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Aim the car along the floor and away from people. Keep faces away from the stretched band."
+    },
+    {
+     "type": "predict",
+     "q": "You made the car heavier with the same pull. What will happen to how far it goes?",
+     "options": [
+      "It goes further, because it has more weight to carry",
+      "It goes less far",
+      "It goes the same"
+     ],
+     "answer": 1,
+     "why": "Less far. The same push moves a heavier thing with a smaller speed up, so it leaves the band slower. Compare your {d10} cm and {d10load} cm. (Friction also grows with weight, which is a second reason it goes less far, so your numbers show both together.)"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Force pulling a 2 kg trolley",
+      "min": 0,
+      "max": 10,
+      "start": 4,
+      "unit": "N",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No unbalanced force: the trolley stays as it is, still or moving at a steady speed."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "A force of 1 to 3 newtons on 2 kilograms gives an acceleration of 0.5 to 1.5 m/s². After 4 seconds it has a speed of 2 to 6 m/s."
+       },
+       {
+        "at": [
+         4,
+         7
+        ],
+        "say": "A force of 4 to 7 N gives 2 to 3.5 m/s². After 4 seconds it moves at 8 to 14 m/s."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "A force of 8 to 10 N gives 4 to 5 m/s². After 4 seconds it is moving at 16 to 20 m/s. (No friction in this picture.)"
+       }
+      ]
+     },
+     "do": "Slide the force up. Read how quickly the trolley picks up speed. Double the force and check the number is double.",
+     "see": "Twice the push means twice the acceleration. A bigger mass would share the push and speed up less: that is what the coins did to your car."
+    },
+    {
+     "type": "know",
+     "title": "Newton's three laws of motion",
+     "text": "First law: a thing keeps still, or keeps moving in a straight line at a steady speed, unless a push or pull that is not balanced acts on it. Your ball did not 'run out of push'. Friction stopped it. This idea is called inertia: things go on as they are. The coin fell into the glass because it had no reason to move sideways.\n\nSecond law: the speed of a thing changes (it accelerates) in proportion to the unbalanced force and in inverse proportion to its mass. In a formula: acceleration = force ÷ mass. Acceleration is how much the speed changes each second, in metres per second per second (m/s²). A bigger push gives a bigger change, and a heavier thing changes less.\n\nThird law: when A pushes B, B pushes back on A with an equal force in the opposite direction. The two forces act on different things, so they do not cancel. When you step off a boat onto a jetty, the boat moves back. When you walk, you push the ground backward and the ground pushes you forward.",
+     "unit": "sci.motion.newtons-laws"
+    },
+    {
+     "type": "math",
+     "title": "Acceleration = force ÷ mass",
+     "text": "Acceleration is how fast the speed grows. A thing that starts still and speeds up steadily has a speed equal to acceleration × time. All you need is the force and the mass.",
+     "worked": [
+      {
+       "t": "A 6 N force pulls a 2 kg trolley. Its acceleration is:",
+       "eq": "6 ÷ 2 = 3 m/s²"
+      },
+      {
+       "t": "After 4 seconds, its speed is:",
+       "eq": "3 × 4 = 12 m/s"
+      },
+      {
+       "t": "Put 1 kg more on the trolley, 3 kg in all, and pull with the same 6 N:",
+       "eq": "6 ÷ 3 = 2 m/s²"
+      },
+      {
+       "t": "A heavier trolley speeds up less with the same pull."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A 10 N force pushes a 5 kg box (no friction). What is the acceleration?",
+       "a": "10 ÷ 5 = 2 m/s².",
+       "hint": "Force divided by mass."
+      },
+      {
+       "q": "A car goes from still to 28 m/s (about 100 km/h) in 10 seconds. What is its acceleration?",
+       "a": "28 ÷ 10 = 2.8 m/s².",
+       "hint": "Change in speed divided by time."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 62H125"
+       ],
+       [
+        "fill",
+        "M20 44h30v18h-30Z"
+       ],
+       [
+        "fold",
+        "M52 53H84M79 48L84 53L79 58"
+       ],
+       [
+        "fill",
+        "M82 36h40v26h-40Z"
+       ],
+       [
+        "red",
+        "M80 49H62M66 45L62 49L66 53"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        38,
+        "2 kg"
+       ],
+       [
+        90,
+        30,
+        "4 kg"
+       ],
+       [
+        54,
+        46,
+        "6 N"
+       ]
+      ],
+      "caption": "A small trolley and a larger trolley, each pulled by a force arrow. The same size of arrow gives the smaller trolley a bigger acceleration."
+     },
+     "unit": "sci.forces.changing-motion"
+    },
+    {
+     "type": "people",
+     "who": "Émilie du Châtelet and Isaac Newton",
+     "when": "du Châtelet 1706 to 1749; Newton 1642 to 1727",
+     "where": "France; England",
+     "text": "Isaac Newton published his three laws in the Principia in 1687, in Latin. Émilie du Châtelet, a French mathematician and physicist, translated the Principia into French and added her own explanations and mathematics. She finished it just before she died in September 1749 after the birth of her daughter, and it was printed in 1756. It was for a long time the main French version. In her 1740 book on physics she also took up the argument about energy: the energy of a moving thing grows with its mass times the square of its speed (not just its speed). She supported this with experiments by Willem 's Gravesande, who dropped brass balls into soft clay and measured the dents: a ball going twice as fast made a dent four times as deep.",
+     "credit": "Du Châtelet studied physics at a time when women were not allowed into scientific societies or universities. She learned by working with tutors and by reading, and part of her reputation was long overshadowed by that of Voltaire, her friend, who told the world about Newton in simpler words."
+    },
+    {
+     "type": "history",
+     "title": "Before Newton: what moves needs a mover?",
+     "when": "about 350 BCE to 1687",
+     "text": "Aristotle taught that a thing needs to be pushed all the time to keep moving. Galileo and Descartes in the 1600s said that a thing in motion keeps going in a straight line unless something stops it. Indian thinkers also wrote early on about what keeps things moving. In the Vaisheshika school of philosophy, whose old text is credited to Kanada, motion was said to come from effort or impact, and a thing keeps a 'vega' (a quality of speed) until something such as friction stops it. Some historians read this as an early idea close to inertia, and others say the two should not be placed side by side, as the old words belong to a different way of thinking."
+    },
+    {
+     "type": "open",
+     "q": "Why does mass resist being pushed (what is inertia)?",
+     "views": [
+      {
+       "who": "Ernst Mach (1883) and some followers",
+       "view": "A thing resists a change of motion because of the pull of all the other matter in the universe. This 'Mach's principle' inspired Einstein, but physicists still disagree about whether it is part of our best theory."
+      },
+      {
+       "who": "Particle physicists",
+       "view": "The Higgs field gives mass to some basic particles, a finding confirmed in 2012. But most of the mass of a rock comes from the energy that holds its protons and neutrons together, and why mass should resist pushing is still said to be a question about the deeper theory."
+      },
+      {
+       "who": "Many teachers",
+       "view": "In everyday physics, inertia is simply what mass means, and the first two laws describe it very well. The deeper why is still open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your rubber-band car and write the three distances. Write each of Newton's three laws in your own words, with one example from your day.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "bump",
+   "n": 6,
+   "title": "Collisions: marbles, carrom and cricket",
+   "question": "What happens to the push when two things crash, and why does a heavy thing hit harder?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A carrom striker hits a coin, and the coin shoots off while the striker nearly stops. A cricket ball hits the bat and flies back. Two trucks crash in a film and one flies away. Something is passed from one thing to the other. This 'something' has a name: momentum. In session 5 you saw that a force changes motion. Today we follow the push from one thing into another.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 56H125"
+       ],
+       [
+        "fill",
+        "M20 48A8 8 0 1 0 36 48A8 8 0 1 0 20 48Z"
+       ],
+       [
+        "fold",
+        "M54 48A8 8 0 1 0 70 48A8 8 0 1 0 54 48Z"
+       ],
+       [
+        "fold",
+        "M38 30H52M48 26L52 30L48 34"
+       ],
+       [
+        "red",
+        "M72 30H100M96 26L100 30L96 34"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        70,
+        "moving marble"
+       ],
+       [
+        64,
+        70,
+        "still marble"
+       ],
+       [
+        60,
+        24,
+        "push on"
+       ]
+      ],
+      "caption": "A moving marble on the left about to hit a still marble. After the hit, the first nearly stops and the second moves on."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Marble and carrom collisions",
+     "need": "Marbles (one large and a few small ones of equal size), or carrom coins and a striker, a smooth table or floor, two rulers that make a groove, a measuring tape. Keep marbles away from small children, who may put them in their mouth.",
+     "steps": [
+      {
+       "t": "Make a straight track with two rulers or a groove between books. Put a small marble in the middle and flick another small marble of the same size at it. What does each one do? Write it down."
+      },
+      {
+       "t": "Put four small marbles in a line, touching each other. Shoot a fifth at the end of the line. How many marbles move? Which one(s)?"
+      },
+      {
+       "t": "Roll a big marble at a small one. Then a small marble at a big one. Measure how far the target moved each time and use the same starting push (same roll start point)."
+      },
+      {
+       "t": "With carrom: place a coin in the middle and strike it straight. Does the striker stop? Does the coin go straight?"
+      }
+     ],
+     "record": [
+      {
+       "k": "moved",
+       "label": "How many marbles moved in the line of four after the hit?",
+       "unit": ""
+      },
+      {
+       "k": "big",
+       "label": "Distance the small marble moved when the BIG marble hit it",
+       "unit": "cm"
+      },
+      {
+       "k": "small",
+       "label": "Distance the big marble moved when the SMALL marble hit it",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Pick up marbles from the floor so nobody slips, and do not flick them toward faces."
+    },
+    {
+     "type": "predict",
+     "q": "A moving marble hits a line of three touching marbles. What do you expect?",
+     "options": [
+      "All four move off together slowly",
+      "The first stops and the last one shoots off",
+      "The first bounces back and nothing else moves"
+     ],
+     "answer": 1,
+     "why": "The first marble stops and the last in the line goes on. The push is passed along the line, marble to marble. Did your {moved} marbles match that? With smooth, hard marbles of the same size, it nearly always does."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M5 40H125"
+       ],
+       [
+        "fill",
+        "M12 32A8 8 0 1 0 28 32A8 8 0 1 0 12 32Z"
+       ],
+       [
+        "fold",
+        "M62 32A8 8 0 1 0 78 32A8 8 0 1 0 62 32Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M20 32H60",
+        "dur": 2,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M70 32H115",
+        "dur": 2.5,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        10,
+        56,
+        "goes, then stops"
+       ],
+       [
+        80,
+        56,
+        "starts to move"
+       ]
+      ],
+      "caption": "A moving marble goes toward a resting marble. In a real collision of two equal hard marbles, the first stops and the second moves off with the first one's speed."
+     },
+     "do": "Watch the loop and picture it with your marbles. Then repeat it on your track and try sending a big marble at a small one.",
+     "see": "Equal marbles swap: the first stops and the second goes. A big marble does not stop at the hit: it keeps going on with the small one rushing ahead. The push was shared out, but nothing was lost.",
+     "wish": "Two trolleys on a track with sliders for each one's mass and speed; the child presses go and sees the speeds afterward and the totals of mass × speed before and after."
+    },
+    {
+     "type": "know",
+     "title": "Momentum: mass times speed, and it is kept",
+     "text": "Momentum is mass × velocity. A heavy truck going slowly can have the same momentum as a light scooter going fast. When two things bump into each other with nothing else pushing them, the total momentum before the crash equals the total after. This is called the conservation of momentum, and it holds for marbles, carrom coins, cars and galaxies.\n\nWhen two equal marbles collide head-on, they swap their motion. When a big thing hits a small one, the big one slows only a little and the small one is sent flying. When things stick, the combined thing moves slower than the one that was going, because the push is spread over more mass.\n\nThis is also why a bat follows through, a footballer's boot stays on the ball for a moment, and a carrom striker is heavier than the coins. Bat, boot and striker give a longer, firmer push, which hands over more momentum to the ball.",
+     "unit": "sci.motion.momentum"
+    },
+    {
+     "type": "math",
+     "title": "Counting the push before and after",
+     "text": "To check that momentum is kept, work out mass × speed for each thing, add them before the hit and add them after.",
+     "worked": [
+      {
+       "t": "A 2 kg cart goes at 3 m/s. A 1 kg cart is still. Total momentum before:",
+       "eq": "2 × 3 + 1 × 0 = 6"
+      },
+      {
+       "t": "They stick together. Mass is now 3 kg. Their speed is:",
+       "eq": "6 ÷ 3 = 2 m/s"
+      },
+      {
+       "t": "Check after the hit:",
+       "eq": "3 × 2 = 6"
+      },
+      {
+       "t": "The total is the same, 6. The speed dropped because the same push now moves more mass."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A 4 kg cart at 2 m/s hits a still 4 kg cart and they stick. How fast do they go?",
+       "a": "Momentum before: 4 × 2 = 8. Mass after 8 kg. Speed is 8 ÷ 8 = 1 m/s.",
+       "hint": "Find the total momentum, then divide by the total mass."
+      },
+      {
+       "q": "A 0.16 kg cricket ball (about that mass) moves at 30 m/s. What is its momentum?",
+       "a": "0.16 × 30 = 4.8 (kilogram metres per second).",
+       "hint": "Mass times speed."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Emmy Noether and Christiaan Huygens",
+     "when": "Noether 1882 to 1935; Huygens 1629 to 1695",
+     "where": "Germany; the Netherlands",
+     "text": "Emmy Noether, a German mathematician, proved in 1915 (published 1918) a deep result now called Noether's theorem: every law that says 'this quantity is kept' comes from a sameness in nature. Momentum is kept because space is the same everywhere. Energy is kept because the laws do not change as time goes by. In 1668 the Royal Society in London asked people for the rules of collisions, and Christiaan Huygens, John Wallis and Christopher Wren each answered. Huygens' answer was the most complete, and he thought it out by imagining a collision seen from a moving boat and from the bank.",
+     "credit": "Noether worked for years at the university in Göttingen without a salary, because women were not allowed to hold posts there, and some of her lectures were announced under a male colleague's name. Albert Einstein and others wrote in praise of her after her death."
+    },
+    {
+     "type": "history",
+     "title": "Carrom, kabaddi and the sports of colliding",
+     "when": "modern times",
+     "text": "Carrom is played all over India, and is widely thought to have begun here, though its early history is not well recorded. Every shot is a collision, and good players learn without numbers what momentum means: striker, angle, speed. A cricket batter and a bowler use it too: a bat swung through the ball hands over more momentum than a bat just held out. In football, a goalkeeper stops a ball by lengthening the time of the stop, drawing the hands back as the ball arrives, so the push on the hands is gentler. This is the same idea as a cricket fielder drawing the hands back on a hard catch."
+    },
+    {
+     "type": "open",
+     "q": "Do the rules of colliding hold inside an atom?",
+     "views": [
+      {
+       "who": "Quantum physicists (Werner Heisenberg and others, from 1927)",
+       "view": "Momentum is still kept in every test so far, but the position and the momentum of a tiny thing cannot both be sharp at once. The old picture of tiny hard balls is only a rough guide."
+      },
+      {
+       "who": "Cosmologists",
+       "view": "In the whole expanding universe, 'total momentum' is trickier to define than in a room, and how to do it is discussed."
+      },
+      {
+       "who": "Teachers",
+       "view": "For everything in your room, marbles included, conservation of momentum works so well that engineers use it every day."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a collision you tried (the line of marbles or a big and a small marble) with arrows showing who moved. Write what stayed the same and what changed.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "n": 7,
+   "title": "Spinning tops and why spinning things stay up",
+   "question": "Why does a spinning top stand when a still top falls, and what makes things go round?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A still top lies on its side. Spin it, and it stands on one point. A cycle is hard to balance when it is still and easy when it moves. A fan, a potter's wheel, a bangle spun on a table: all are things in rounds. Look at what is spinning near you, and ask: what keeps it turning, and what makes it stand?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 70H125"
+       ],
+       [
+        "fill",
+        "M50 28h30l-10 36h-10Z"
+       ],
+       [
+        "dark",
+        "M65 64V70"
+       ],
+       [
+        "fold",
+        "M40 22Q65 12 90 22"
+       ],
+       [
+        "fold",
+        "M86 16L90 22L82 24"
+       ]
+      ],
+      "text": [
+       [
+        80,
+        14,
+        "spin"
+       ],
+       [
+        32,
+        76,
+        "stands on a point"
+       ]
+      ],
+      "caption": "A spinning top that stands on a single point on the floor, with a curved arrow above it for the spin."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Boiled egg, raw egg and a spinning top",
+     "need": "One hard-boiled egg (cooled, boiled by a grown-up) and one raw egg, a smooth plate or table, a coin or a button, and, if you have one, a traditional top (a lattu or bambaram) with its string. Wash your hands after touching the raw egg and do not eat it.",
+     "steps": [
+      {
+       "t": "Spin the boiled egg on its side on a smooth plate. Count the seconds until it stops, and watch what it does. Does it stand up on its end? Try 3 times."
+      },
+      {
+       "t": "Spin the raw egg in the same way. Put a finger on it for a moment so it stops, and take the finger away. What does it do?"
+      },
+      {
+       "t": "Spin a coin or a button on its edge. Write down whether it goes faster or slower as it falls over."
+      },
+      {
+       "t": "If you have a lattu, ask a grown-up to show you how to wind the string and throw it, on open ground. Does it stay on one place or wander? What happens near the end?"
+      }
+     ],
+     "record": [
+      {
+       "k": "boil",
+       "label": "Seconds the boiled egg spun",
+       "unit": "s"
+      },
+      {
+       "k": "raw",
+       "label": "Seconds the raw egg spun",
+       "unit": "s"
+      },
+      {
+       "k": "after",
+       "label": "After a finger tap on the raw egg, did it start spinning again? (yes / no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do the spins on a plate on a table, away from edges. Spin tops on open ground, away from people."
+    },
+    {
+     "type": "predict",
+     "q": "You stop a raw egg for a moment with your finger and let go. What happens?",
+     "options": [
+      "It stays still",
+      "It starts to turn again by itself",
+      "It rolls away"
+     ],
+     "answer": 1,
+     "why": "It turns again. The shell stopped, but the liquid inside kept spinning, and it drags the shell round with it. A boiled egg, solid all through, stops and stays stopped. The raw egg is a good picture of how a thing keeps its spin, which is the very idea behind a top. Did your own {after} agree?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "spin",
+      "reach": [
+       0,
+       10,
+       10
+      ]
+     },
+     "do": "Slide the arms in and out. Watch how the turning speed changes.",
+     "see": "When the arms come in, the same spin is shared by less spread-out mass, so the turn speeds up. This is how an ice skater or a diver speeds up a spin by tucking in. Nothing pushed the spinner. The 'amount of spin' is kept, as momentum was in session 6."
+    },
+    {
+     "type": "know",
+     "title": "Going round needs a pull to the middle",
+     "text": "Moving in a circle means that your direction keeps changing, so a force must keep turning you. This force points to the middle of the circle. A stone on a string is pulled in by the string. The Moon is pulled in by gravity. A cycle on a bend is pulled in by friction at the tyres. If the string snaps, the stone does not fly outward from the centre. It flies off straight, along the direction it was going at that moment (the first law again).\n\nThe 'outward pull' you feel on a turning bus is you wanting to go straight while the bus turns. People call it centrifugal force, but it is not a push on you from outside. It is the first law, felt from inside a turning thing.\n\nA spinning thing also keeps its 'spin' unless it is twisted: this is called angular momentum. A top has a lot of it. A pull from gravity tilts the top a little, which makes the top lean sideways in a slow circle (precession) instead of falling over. When friction slows the spin, the top finally wobbles and falls.",
+     "unit": "sci.motion.spinning"
+    },
+    {
+     "type": "math",
+     "title": "How fast does the edge go?",
+     "text": "A point on the edge of a turning wheel goes around once for each turn. The distance round a circle is 2 × π × radius, where π (pi) is about 3.14. If you know how long one turn takes, you can find the speed of the edge.",
+     "worked": [
+      {
+       "t": "A merry-go-round has a radius of 2 m. One turn is:",
+       "eq": "2 × 3.14 × 2 = 12.56 m"
+      },
+      {
+       "t": "One turn takes 6 seconds. The speed of the edge is:",
+       "eq": "12.56 ÷ 6 = about 2.1 m/s"
+      },
+      {
+       "t": "Earth is about 40,000 km round at the equator and turns once in about 24 hours:",
+       "eq": "40,000 ÷ 24 = about 1,670 km/h"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A wheel of radius 3 m takes 10 seconds for a turn. What is the speed of its edge?",
+       "a": "Round is 2 × 3.14 × 3 = 18.84 m. Speed 18.84 ÷ 10 = about 1.9 m/s.",
+       "hint": "Distance round, divided by time."
+      },
+      {
+       "q": "You stand in Chennai, far from the equator, at a place near 13° north. Is your speed due to Earth's turning more or less than 1,670 km/h?",
+       "a": "Less. At higher latitudes the circle you travel in is smaller, so you cover less distance in 24 hours. In Chennai it is about 1,630 km/h.",
+       "hint": "A smaller circle in the same time."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Aryabhata and Léon Foucault",
+     "when": "Aryabhata born 476 CE; Foucault 1819 to 1868",
+     "where": "India (the Aryabhatiya was written in about 499 CE; Kusumapura, near modern Patna); France",
+     "text": "Aryabhata wrote in the Aryabhatiya that Earth turns on its own axis and that the stars only seem to rise and set. He gave the comparison of a person in a boat who sees the banks move backward. At the Panthéon in Paris, in 1851, Léon Foucault hung a heavy pendulum, 67 metres long, from the dome and let people watch its swing slowly change direction on the floor through the hours. It was a public way of showing that the floor turns while the swing keeps its direction.",
+     "credit": "Aryabhata's idea was not accepted by every astronomer of his time, and some later Indian writers argued against it. A few historians discuss how far his words should be read as plain turning. The idea was not the common view across the world until much later."
+    },
+    {
+     "type": "history",
+     "title": "The lattu, the bambaram and the Channapatna toys",
+     "when": "old toys, many centuries",
+     "text": "Spinning tops are found all over the world, and in India they are known in many forms: lattu in Hindi and other northern languages and bambaram in Tamil are common names, and string-wound wooden tops are thrown in villages in many states. In Channapatna, a town near Bengaluru in Karnataka, craftspeople make wooden toys on a lathe and colour them with lac, a resin made by tiny insects (lac insects) and melted with natural dyes. The toys and the town are protected as a regional craft, and today many women in the town work in the trade. The lathe itself is the same idea as a spin: the wood turns while the maker presses a tool against it, and the spin does the cutting."
+    },
+    {
+     "type": "open",
+     "q": "Why does Venus spin backwards?",
+     "views": [
+      {
+       "who": "Many planetary scientists",
+       "view": "A giant crash early in Venus's history may have knocked its spin round. There is no direct proof."
+      },
+      {
+       "who": "Alexandre Correia and Jacques Laskar (2001)",
+       "view": "The thick air of Venus, pulled by the Sun like tides, together with friction between its core and its rocky layer, may have slowly turned its spin over, without any crash. This is a calculation, not an observation."
+      },
+      {
+       "who": "Others",
+       "view": "A mix of the two, or something not yet thought of. The question is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your spinning egg and top. Write the spin times for the two eggs and what you think made the difference. Add one thing at home that spins and say what keeps it going.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "lever",
+   "n": 8,
+   "title": "Levers: your body is full of them",
+   "question": "How can a small push move a big load, and where are levers in my own body?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A see-saw. A crowbar. A bottle opener. A pair of scissors. The handle of a tap, a door, a hand pump. A broom. All are levers: a stiff bar that turns around one point. Now feel your own body. Hold a heavy book in your hand with your elbow bent. The muscle on top of your arm is pulling up very close to your elbow. Your arm is a lever too.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 66H125"
+       ],
+       [
+        "dark",
+        "M65 56L55 66H75Z"
+       ],
+       [
+        "fold",
+        "M15 52H115"
+       ],
+       [
+        "fill",
+        "M20 40h16v12h-16Z"
+       ],
+       [
+        "red",
+        "M104 28V46M100 42L104 46L108 42"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        34,
+        "load"
+       ],
+       [
+        86,
+        22,
+        "push"
+       ],
+       [
+        52,
+        78,
+        "pivot"
+       ]
+      ],
+      "caption": "A lever: a bar resting on a pivot. A load sits on the left, a push goes down on the right, far from the pivot."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Balance on a pencil",
+     "need": "A 30 cm ruler, a round pencil, 10 identical coins (or 10 marbles), tape. For the body part: a bag with a few books or a tin of rice, and a helper to measure.",
+     "steps": [
+      {
+       "t": "Lay the pencil on a table and put the ruler across it, so that the ruler balances at the 15 cm mark. This is the pivot."
+      },
+      {
+       "t": "Stack 4 coins 3 cm from the pivot (the 12 cm mark). Now find where 1 coin must stand on the other side to balance. Measure its distance from the pivot."
+      },
+      {
+       "t": "Then try 2 coins and find where they must go. Write both distances."
+      },
+      {
+       "t": "Now the body: hold your upper arm against your side with the elbow bent at a right angle, and a bag of rice in your hand. A helper measures from your elbow to your hand (the load's distance) and from your elbow to where the muscle joins your forearm (about 4 or 5 cm). Write both."
+      },
+      {
+       "t": "Feel the muscle on the front of your upper arm (the biceps) tighten as you lift. Does it feel small or big for the job?"
+      }
+     ],
+     "record": [
+      {
+       "k": "d1",
+       "label": "Distance of 1 coin from the pivot when it balanced 4 coins at 3 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "d2",
+       "label": "Distance of 2 coins from the pivot when it balanced 4 coins at 3 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "hand",
+       "label": "Distance from elbow to hand",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Keep the ruler low on the table. For the arm test use a light bag, and stop if anything hurts."
+    },
+    {
+     "type": "predict",
+     "q": "4 coins sit 3 cm from the pivot. Where must 1 coin sit to balance them?",
+     "options": [
+      "3 cm on the other side",
+      "12 cm on the other side",
+      "6 cm on the other side"
+     ],
+     "answer": 1,
+     "why": "12 cm on the other side. 4 coins × 3 cm = 12, so 1 coin must be 12 cm out to make the same turning effect. Then 2 coins should balance at 6 cm. Your measured {d1} cm for one coin should be near 12, and {d2} cm for two coins near 6."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       5
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Slide the pivot close to the load. See how hard you need to push. Then slide it away.",
+     "see": "The closer the pivot is to the load, the smaller the push you need, but the further your hand travels. A lever does not make the work less. It trades push for distance: a small push over a long way balances a big push over a short way."
+    },
+    {
+     "type": "know",
+     "title": "A lever trades push for distance, and your body does the opposite",
+     "text": "A lever is a bar that turns around a pivot. It balances when load × its distance from the pivot equals effort × its distance from the pivot. A long arm on the effort side gives a big gain: that is why a crowbar is long and a see-saw balances a small child against a larger one that sits closer in.\n\nThere are three kinds. In the first, the pivot is in the middle (see-saw, scissors, crowbar). In the second, the load is in the middle (wheelbarrow, nutcracker, a door on hinges). In the third, the effort is in the middle (a broom, tweezers, your forearm).\n\nYour forearm is the third kind. The biceps joins the bone very close to the elbow, so it must pull much harder than the weight it lifts. What you lose in strength you gain in speed and reach, which is why your hand moves fast and far with a small muscle movement. Your jaw is a lever too: you bite harder with your back teeth, nearer the hinge, than with your front teeth.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "The lever sum",
+     "text": "A lever balances when load × its distance equals effort × its distance. Use it to find the missing number.",
+     "worked": [
+      {
+       "t": "4 coins at 5 cm from the pivot give a turning effect of:",
+       "eq": "4 × 5 = 20"
+      },
+      {
+       "t": "How far must 1 coin be to balance?",
+       "eq": "20 ÷ 1 = 20 cm"
+      },
+      {
+       "t": "The arm: a 2 kg bag is held 30 cm from the elbow. The muscle pulls at 5 cm. The muscle must pull:",
+       "eq": "2 × 30 ÷ 5 = 12 kg-force"
+      },
+      {
+       "t": "So the muscle pulls six times harder than the bag weighs (an approximate picture that ignores the arm's own weight)."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A crowbar is 1 m long and the pivot is 10 cm from the stone. How much does it help?",
+       "a": "The long side is 90 cm and the short side is 10 cm, so the push needed is about one ninth of the stone's weight (90 ÷ 10 = 9).",
+       "hint": "Compare the two distances."
+      },
+      {
+       "q": "Use your hand measure {hand} cm and a muscle at 5 cm. How many times harder does the muscle pull than the weight in your hand?",
+       "a": "{hand} ÷ 5. For example, 30 ÷ 5 = 6 times.",
+       "hint": "Hand distance divided by muscle distance."
+      }
+     ],
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "people",
+     "who": "Archimedes and the well-lifters of India",
+     "when": "Archimedes about 287 to 212 BCE",
+     "where": "Syracuse (Sicily); villages across India",
+     "text": "Archimedes worked out the law of the lever, 'load × distance = effort × distance', with proofs in geometry. A saying is given to him: 'give me a place to stand and I will move the Earth', but it is told by later writers. In India and other lands farmers have long drawn water with a long pole on a post, a bucket on one end and a stone on the other, which a person pulls down to raise a full bucket. The stone on the far end does the heaviest part of the job. The names differ by language and region: ask in your own family or village.",
+     "credit": "Many of the best simple machines were made by farmers and craft workers whose names were not written down."
+    },
+    {
+     "type": "history",
+     "title": "Great stones and a great temple",
+     "when": "1010 CE and before",
+     "text": "The Brihadisvara Temple in Thanjavur was completed in about 1010 CE, in the time of the Chola king Rajaraja I. It has a tall tower built of stone, and a huge capstone at the top. How the builders raised stones so high is still discussed. A popular story tells of a very long ramp, but it is a local tale, not a record, and some scholars doubt it. Others point out that many hands, ropes, rollers and levers, and ramps built from earth in layers, were common methods of the time. The work itself shows how well builders could use simple machines on a very big scale."
+    },
+    {
+     "type": "open",
+     "q": "How were the biggest stones of the ancient world lifted?",
+     "views": [
+      {
+       "who": "Many archaeologists",
+       "view": "Ramps made of earth, brick or rubble, with sledges, ropes and levers, and thousands of people working together. Experiments with real stone have worked."
+      },
+      {
+       "who": "Some engineers and historians",
+       "view": "For some sites, other methods, such as water, wet sand or counterweights, may have played a part. The evidence differs from site to site."
+      },
+      {
+       "who": "Local traditions in many places",
+       "view": "Stories of ramps and teams are told by the communities who live beside the buildings, and these stories are part of the evidence that historians weigh up."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your ruler lever with the coins and their distances. Draw your arm as a lever with the elbow, the muscle and the weight, and write how many times harder the muscle pulls than the weight.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "n": 9,
+   "title": "Parachutes: a fair test of the air's push",
+   "question": "Why does a wide thing fall slowly, and how do I test that fairly?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 2 a flat paper fell slowly and a paper ball fell fast, though both were the same paper. The air was pushing back. You can feel it: wave a flat book fast through the air, then edge-on. Do the same with a flat tray or a piece of card. Air is stuff, and moving through it takes a push.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 74H125"
+       ],
+       [
+        "fill",
+        "M50 16Q65 4 80 16Z"
+       ],
+       [
+        "thin",
+        "M50 16L65 44M80 16L65 44"
+       ],
+       [
+        "fill",
+        "M59 44h12v8h-12Z"
+       ],
+       [
+        "fold",
+        "M65 56V70M61 66L65 70L69 66"
+       ],
+       [
+        "red",
+        "M40 40V22M36 26L40 22L44 26"
+       ],
+       [
+        "red",
+        "M90 40V22M86 26L90 22L94 26"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        34,
+        "air pushes up"
+       ],
+       [
+        76,
+        64,
+        "weight pulls down"
+       ]
+      ],
+      "caption": "A small parachute with a load. Gravity pulls the load down and the air pushes up on the wide canopy."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Which parachute lands last?",
+     "need": "A light cloth or thin plastic bag, scissors (grown-up cuts), string, tape, and small identical loads (a coin, a nut or a lump of clay of the same size each time). Two squares of the cloth: one 20 cm wide and one 30 cm wide. A helper.",
+     "steps": [
+      {
+       "t": "A grown-up cuts the two squares. Tie a string to each corner (four strings of the same length, about 25 cm) and tie the strings together under the canopy. Tie a load there. Make sure both loads weigh the same."
+      },
+      {
+       "t": "Stand on the floor. Hold one parachute in each raised hand. Let go of both at the same moment (a helper counts 3, 2, 1). Watch which lands first. Do it 5 times, swapping hands each time."
+      },
+      {
+       "t": "Count how many times out of 5 the big one landed last. Note how it falls: straight, swinging, or tumbling."
+      },
+      {
+       "t": "A fair test: what is kept the same? (Load, string length, height, the way you drop.) What is the one thing that changed? (The size.) Make a small hole in the top of the big one. Does it change?"
+      },
+      {
+       "t": "Time one of the drops using the phone video, or count one-thousand-one, one-thousand-two."
+      }
+     ],
+     "record": [
+      {
+       "k": "big",
+       "label": "Times out of 5 that the big parachute landed last",
+       "unit": ""
+      },
+      {
+       "k": "tfall",
+       "label": "Seconds the big one took to land",
+       "unit": "s"
+      },
+      {
+       "k": "tsmall",
+       "label": "Seconds the small one took to land",
+       "unit": "s"
+      }
+     ],
+     "safety": "Drop from your own raised hand while standing on the floor. Never from a stair, chair, balcony or window."
+    },
+    {
+     "type": "predict",
+     "q": "The big canopy has a side 1.5 times as long as the small one. How many times larger is its area?",
+     "options": [
+      "1.5 times",
+      "About 2.25 times",
+      "3 times"
+     ],
+     "answer": 1,
+     "why": "About 2.25 times, because area uses the side twice: 1.5 × 1.5 = 2.25. Areas grow faster than sides. A canopy with more than twice the area catches more than twice the air. That is why your big one landed last in {big} of the 5 drops."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       20
+      ],
+      "drag": true
+     },
+     "do": "Throw at 40 m/s with the drag slider at the bottom and then at the top. Keep the trails.",
+     "see": "More drag means a shorter, steeper path. The faster something goes, the more the air pushes back, so very fast things lose a lot of their speed. A falling parachute speeds up until the air's push equals its weight, and then it falls at a steady speed (its terminal speed)."
+    },
+    {
+     "type": "know",
+     "title": "Drag: moving through air or water takes a push",
+     "text": "Anything moving through air or water is pushed back by it. This force is called air resistance or drag (in water, water resistance). Drag grows with how wide the thing is across its path, with the shape (a sharp nose or rounded back end lets the air slip past more easily), and a lot with speed: twice as fast gives about four times the drag.\n\nA falling thing speeds up until the drag equals its weight. Then the forces balance, and it falls at a steady speed. A raindrop reaches about 9 m/s at most, so rain does not hurt: without air it would fall like a bullet. A person in a stretched-out fall reaches about 55 m/s (200 km/h). A parachute makes the drag larger and the steady speed smaller.\n\nStreamlined shapes cut drag. Fish, dolphins, kingfishers and swifts have shapes that slip through water or air. Cyclists crouch and trains have rounded noses for the same reason.",
+     "unit": "sci.forces.air-water-resistance"
+    },
+    {
+     "type": "math",
+     "title": "Area, fair tests and the middle value",
+     "text": "To compare two things fairly, change one thing and measure the same way each time. To tame the little random differences, repeat the test and take the middle value (the median) or an average.",
+     "worked": [
+      {
+       "t": "Small canopy: side 20 cm, area:",
+       "eq": "20 × 20 = 400 cm²"
+      },
+      {
+       "t": "Big canopy: side 30 cm, area:",
+       "eq": "30 × 30 = 900 cm²"
+      },
+      {
+       "t": "How many times bigger?",
+       "eq": "900 ÷ 400 = 2.25"
+      },
+      {
+       "t": "Five fall times of the big one: 2.1, 2.4, 2.2, 2.3, 2.2 s. The middle value, putting them in order (2.1, 2.2, 2.2, 2.3, 2.4):",
+       "eq": "middle = 2.2 s"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own times. By how many seconds did the big one stay up longer? (Subtract {tsmall} from {tfall}.)",
+       "a": "{tfall} − {tsmall}. For example 2.4 − 1.6 = 0.8 s.",
+       "hint": "Big time minus small time."
+      },
+      {
+       "q": "A 40 cm canopy has what area?",
+       "a": "40 × 40 = 1,600 cm².",
+       "hint": "Side times side."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jeanne Labrosse and André-Jacques Garnerin",
+     "when": "about 1797 to 1798",
+     "where": "Paris, France",
+     "text": "André-Jacques Garnerin made one of the first parachute descents from a balloon, over Paris in 1797, using a frameless silk canopy. His pupil Jeanne Labrosse, who later became his wife, is recorded as the first woman to make a parachute descent, about 1798, and she went on to make many more. Long before, in about 1485, Leonardo da Vinci drew a pyramid-shaped cloth parachute; its design was tested in 2000 by Adrian Nicholas in southern Africa, who descended under a copy.",
+     "credit": "Labrosse is far less known than the man who taught her, but she carried out the descents herself."
+    },
+    {
+     "type": "history",
+     "title": "Seeds that fly, and the cricket ball that swings",
+     "when": "always; and about 2005",
+     "text": "Plants have used drag for much longer than people. The silk-cotton (semal) tree sends out its seeds on white fluff that carries them far on the wind. Maple seeds spin down like tiny helicopters. A seed that drifts away from the parent tree finds new ground. In cricket, a ball's seam and the air flowing round it make it curve in flight, which bowlers use. Rabindra Mehta, an aerodynamicist who worked at NASA, studied how a cricket ball swings, including the 'reverse swing' of an old, rough ball, in wind tunnels."
+    },
+    {
+     "type": "open",
+     "q": "Exactly how does a cricket ball swing, and why does an old ball swing the other way?",
+     "views": [
+      {
+       "who": "Most aerodynamicists",
+       "view": "A ball with a smooth side and a rough side makes the air on the two sides leave the ball at different points, and the ball is pushed toward one side. This account fits many experiments."
+      },
+      {
+       "who": "Researchers working on reverse swing (including Rabindra Mehta's work)",
+       "view": "When the ball is old and fast, the air on the smooth side may switch to a different flow, and the swing goes the other way. The details are still debated, and different tests give slightly different answers."
+      },
+      {
+       "who": "Bowlers and coaches",
+       "view": "Many fast bowlers in India and Pakistan learnt to use reverse swing from practice before there was a science of it, and the science is still catching up."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your parachute with its size and the strings. Write how many times out of 5 the big one landed last and the two fall times. Write what you kept the same.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "n": 10,
+   "title": "How a plane, a bird and a kite stay up",
+   "question": "What holds a plane up, and why can a bird or a kite stay in the sky?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A black kite (the bird) circles over the city with hardly a wingbeat. A paper kite on a string rises when the wind blows. A plane as heavy as a building lifts off a runway. Gravity pulls them all down. Something pushes them up. Look for a bird or a kite today and watch how the wings are held: flat or tilted?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 74H125"
+       ],
+       [
+        "fill",
+        "M40 38Q65 28 90 38Q65 44 40 38Z"
+       ],
+       [
+        "fold",
+        "M65 36V12M61 16L65 12L69 16"
+       ],
+       [
+        "red",
+        "M65 42V62M61 58L65 62L69 58"
+       ],
+       [
+        "fold",
+        "M38 38H10M14 34L10 38L14 42"
+       ],
+       [
+        "dark",
+        "M92 38H120M116 34L120 38L116 42"
+       ]
+      ],
+      "text": [
+       [
+        70,
+        14,
+        "lift"
+       ],
+       [
+        70,
+        64,
+        "weight"
+       ],
+       [
+        96,
+        32,
+        "thrust"
+       ],
+       [
+        14,
+        32,
+        "drag"
+       ]
+      ],
+      "caption": "A plane with four arrows: lift up, weight down, thrust forward and drag backward."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Paper gliders: change one thing",
+     "need": "Five sheets of the same paper, a paper clip, a tape or string for measuring distance, and a long clear room or open ground. If you have a paper-folding book, a glider from our Paper stream is fine.",
+     "steps": [
+      {
+       "t": "Fold a simple dart plane. Fly it gently forward from standing height, away from people, 3 times. Measure how far it travelled each time and write the middle one."
+      },
+      {
+       "t": "Make a second plane exactly the same, and add a paper clip on the nose. Fly it 3 times. Is the middle distance greater or smaller?"
+      },
+      {
+       "t": "Make a third plane exactly the same as the first. Bend up the back edges of the wings a little (like flaps). Fly it 3 times."
+      },
+      {
+       "t": "A fair test changes ONE thing at a time. Write down what changed in each plane. If you also changed how hard you threw, the test is not fair: throw the same way each time."
+      },
+      {
+       "t": "If you have a kite and a safe open place far from roads and wires, notice how the wind lifts it when the string is held at a slant."
+      }
+     ],
+     "record": [
+      {
+       "k": "plain",
+       "label": "Middle distance of the plain plane",
+       "unit": "m"
+      },
+      {
+       "k": "clip",
+       "label": "Middle distance with a clip on the nose",
+       "unit": "m"
+      },
+      {
+       "k": "flap",
+       "label": "Middle distance with bent-up back edges",
+       "unit": "m"
+      }
+     ],
+     "safety": "Never throw a plane toward anyone's face. Fly kites away from roads, power lines and rooftops, and never in rain or a thunderstorm."
+    },
+    {
+     "type": "predict",
+     "q": "You tip the wing of a glider up steeply, so it meets the air at a big angle. What happens?",
+     "options": [
+      "It gets more lift without limit",
+      "At first more lift, then the air breaks away and it drops (a stall)",
+      "It flies the same"
+     ],
+     "answer": 1,
+     "why": "More lift at first, then a stall. A wing tilted a little pushes the air down, and gets a push up in return. Tilted too much, the air cannot follow the top of the wing, the smooth flow breaks up and the lift falls suddenly. That is why a paper plane with a nose too high drops and a kite pulled too steeply flops. Did your bent flaps in {flap} m make it rise or dive?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Tilt of the wing to the airflow",
+      "min": 0,
+      "max": 25,
+      "start": 5,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Almost no tilt: a wing with a curved top still lifts a little, but a flat one lifts nothing."
+       },
+       {
+        "at": [
+         3,
+         10
+        ],
+        "say": "A small tilt: the air is bent downward, and the lift grows steadily."
+       },
+       {
+        "at": [
+         11,
+         16
+        ],
+        "say": "Close to the best tilt for a simple wing. Lift is large. Details vary with wing shape."
+       },
+       {
+        "at": [
+         17,
+         25
+        ],
+        "say": "Too steep for most simple wings. The air cannot follow the top, the flow breaks away and the lift falls (a stall). The drag also rises a lot."
+       }
+      ]
+     },
+     "do": "Slide the wing's tilt from 0 to 25 degrees and read each range.",
+     "see": "Lift rises with a small tilt, peaks, and then falls away when it is too steep. Pilots, birds and paper-plane folders all learn to find the right tilt."
+    },
+    {
+     "type": "know",
+     "title": "Lift: a wing pushes air down and the air pushes back up",
+     "text": "A wing, held at a small tilt in moving air, bends the air downward. By Newton's third law, as the wing pushes the air down, the air pushes the wing up. The curved top of the wing also makes the air above it move faster and its pressure lower, so the pressure below is higher than the pressure above. These are two ways of describing the same push, and both are true. A popular claim that the air above must 'catch up' with the air below in the same time is wrong.\n\nFour forces act on a plane: weight (down), lift (up), thrust (forward, from engines or from flapping) and drag (back). In steady flight they balance in pairs. To climb, lift must be more than weight. To speed up, thrust must be more than drag.\n\nBirds do the same with their wings, and also use rising warm air. Black kites, eagles and vultures circle in warm updraughts (thermals) and rise without a wingbeat. Bar-headed geese cross the Himalaya on their migration, among the highest flights known. Bats and insects fly with different wing shapes and many details of insect flight are still being worked out.",
+     "unit": "sci.forces.flight"
+    },
+    {
+     "type": "math",
+     "title": "Gliding ratio and graphing your three planes",
+     "text": "A glider's gliding ratio is how far it goes forward for each unit it drops. A bar graph of your three results is a quick way to see which design flew farthest. Remember to keep the height the same.",
+     "worked": [
+      {
+       "t": "A plane thrown from 1.5 m height flew 6 m before landing. Its gliding ratio:",
+       "eq": "6 ÷ 1.5 = 4"
+      },
+      {
+       "t": "It moves 4 m forward for each 1 m it falls."
+      },
+      {
+       "t": "A modern sailplane can glide about 40 m forward for each 1 m down in still air, though the figure depends on the plane. How far could it glide from 300 m up?",
+       "eq": "300 × 40 = 12,000 m"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Which of your three planes went farthest? By how many metres more than the plain one?",
+       "a": "Compare {plain}, {clip} and {flap}. Subtract the plain plane's distance from the best one.",
+       "hint": "Look for the biggest number."
+      },
+      {
+       "q": "A glider with a ratio of 5 is launched from 2 m height. How far does it fly?",
+       "a": "5 × 2 = 10 m.",
+       "hint": "Multiply the ratio by the height."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarla Thakral, the Wright brothers and Charlie Taylor",
+     "when": "Thakral 1936; Wrights 1903",
+     "where": "Lahore (then in British India); Kitty Hawk, USA",
+     "text": "In 1936, Sarla Thakral, then 21 years old, flew a Gipsy Moth biplane solo at the Lahore Flying Club and is recorded as the first Indian woman to earn a pilot's licence. She later became a painter and designer. On 17 December 1903, Orville and Wilbur Wright made the first powered, controlled flights at Kitty Hawk. Their mechanic, Charlie Taylor, built the engine that made it possible.",
+     "credit": "Charlie Taylor's engine is often missing from the story. The Wrights also owed much to years of kite and glider experiments, and to others such as Otto Lilienthal, who made many glider flights in the 1890s."
+    },
+    {
+     "type": "history",
+     "title": "Kites, the oldest flying machines",
+     "when": "over 2,000 years",
+     "text": "Kites were flown in China more than two thousand years ago, and they came to India across many routes and became a part of festivals. On Makar Sankranti (Uttarayan in Gujarat), the sky of Ahmedabad and Jaipur fills with patang. In many places the string is coated with powdered glass for kite fights, which has hurt birds and people, and is banned in many states. Glass-coated or metal-coated string is dangerous, so use only plain cotton thread, and keep kites away from power lines."
+    },
+    {
+     "type": "open",
+     "q": "Did anyone in India fly an aircraft long before the Wright brothers?",
+     "views": [
+      {
+       "who": "Some writers and groups in India",
+       "view": "Shivkar Bapuji Talpade of Mumbai is said to have flown a model craft in 1895, driven by a mercury engine as described in old Sanskrit texts. His supporters say this should be recognised."
+      },
+      {
+       "who": "Most historians of science and aviation",
+       "view": "There is no record from the time that can be checked, no surviving craft and no evidence that such a machine could fly, so they do not accept the claim. Old stories of 'vimanas' are stories, not designs."
+      },
+      {
+       "who": "Many teachers",
+       "view": "A good habit is to ask what we can check: dates, witnesses and a craft that can be built again. If someone wants to test an old claim, they must try it and publish what happened."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three paper planes and a bar graph of their middle distances. Write which change helped most and one sentence on why, using the words lift, weight, thrust or drag.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "n": 11,
+   "title": "Rockets and orbits: falling around the Earth",
+   "question": "How does a rocket go up with nothing to push on, and why does a satellite not fall down?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Throw a ball far, and it lands far away. Throw it harder, and it lands even farther away. Gravity pulls it down all the time, but the Earth is round. If you could throw it fast enough, the ground would curve away as fast as the ball falls. What would the ball do then? Today you build a rocket from a balloon and then think about satellites.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M-35 140A100 100 0 1 0 165 140A100 100 0 1 0 -35 140Z"
+       ],
+       [
+        "fold",
+        "M65 40Q95 36 112 54"
+       ],
+       [
+        "fold",
+        "M65 40Q105 28 124 58"
+       ],
+       [
+        "red",
+        "M63 40A2 2 0 1 0 67 40A2 2 0 1 0 63 40Z"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        34,
+        "thrown from a hill"
+       ]
+      ],
+      "caption": "The curved Earth below. Three throws from a high place go farther each time. A fast enough throw would curve around with the Earth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A balloon rocket on a string",
+     "need": "A long balloon, a drinking straw, a long piece of string (3 to 4 metres), tape, a clothes peg, two chairs or hooks to tie the string between, and a ruler. A grown-up inflates the balloon if it is hard for you.",
+     "steps": [
+      {
+       "t": "Thread the string through the straw. Tie the string tight between two chairs about 3 metres apart, at the height of your waist, so that the line is level."
+      },
+      {
+       "t": "Blow up the balloon with 2 breaths and pinch it shut with the peg. Tape the balloon to the straw. Pull the straw to the start end."
+      },
+      {
+       "t": "Take the peg off. The air rushes out backward and the balloon goes forward. Measure how far it went along the string."
+      },
+      {
+       "t": "Repeat with 4 breaths. Then 6 breaths. Does it go farther? Do each 3 times and use the middle result."
+      },
+      {
+       "t": "Pick up all the broken balloon pieces afterward. A burst balloon can be a choking danger for small children."
+      }
+     ],
+     "record": [
+      {
+       "k": "b2",
+       "label": "Distance with 2 breaths",
+       "unit": "cm"
+      },
+      {
+       "k": "b4",
+       "label": "Distance with 4 breaths",
+       "unit": "cm"
+      },
+      {
+       "k": "b6",
+       "label": "Distance with 6 breaths",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Do not put a balloon in your mouth after it has been blown. Keep the string below face height. Check for latex allergy in your family."
+    },
+    {
+     "type": "predict",
+     "q": "A rocket in empty space has no air to push against. Will its engine work?",
+     "options": [
+      "No, it needs air to push on",
+      "Yes, because it pushes its own gas backward and the gas pushes it forward",
+      "Only if there is a planet nearby"
+     ],
+     "answer": 1,
+     "why": "Yes. The rocket pushes hot gas backward, and the gas pushes the rocket forward, which is Newton's third law from session 5. It needs no air to push on. Your balloon did the same and would work even better with no air to slow it. How far did {b6} cm with 6 breaths compare to {b2} cm?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M49 40A16 16 0 1 0 81 40A16 16 0 1 0 49 40Z"
+       ],
+       [
+        "fold",
+        "M35 40A30 30 0 1 0 95 40A30 30 0 1 0 35 40Z"
+       ],
+       [
+        "red",
+        "M62 10A3 3 0 1 0 68 10A3 3 0 1 0 62 10Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M65 10A30 30 0 1 1 64.9 10",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        78,
+        44,
+        "Earth"
+       ],
+       [
+        92,
+        12,
+        "satellite"
+       ]
+      ],
+      "caption": "A satellite goes round the Earth along a circle. It is falling toward the Earth all the time, but it also moves sideways so fast that it keeps missing."
+     },
+     "do": "Watch the satellite go round. Imagine a cannon on a high mountain, firing faster and faster. Where does the ball land each time?",
+     "see": "A satellite does not 'escape gravity'. It falls toward the Earth, and moves sideways so fast that the Earth's curve keeps falling away beneath it. At a height of 400 km this takes a speed of about 7.7 kilometres each second.",
+     "wish": "Newton's cannon: a mountain top, a cannon with a speed slider. As the child raises the speed the ball lands farther each time, until it goes right round the Earth and passes the cannon again."
+    },
+    {
+     "type": "know",
+     "title": "Rockets, orbits and weightlessness",
+     "text": "A rocket throws burnt fuel out backward at high speed, and the third law pushes the rocket the other way. It does not need air. A rocket's mass falls as the fuel is used, so in the second law (a = F ÷ m) the same push gives a bigger acceleration. This is why rockets are built in stages: when one tank is empty it is dropped, so there is less mass to push.\n\nTo orbit near Earth, a satellite must travel sideways at about 7.7 km/s. To leave Earth altogether takes about 11.2 km/s (the escape speed). At 400 kilometres, where the International Space Station flies, gravity is still about nine tenths as strong as on the ground. The astronauts float because the station and they are falling together around the Earth, with the floor falling at the same rate as they do.\n\nThe same physics sends a rocket to the Moon, to Mars or on a long track round the Sun. In a longer journey, the planned path is calculated step by step from Newton's laws, using the pull of each nearby world.",
+     "unit": "sci.gravity.orbits"
+    },
+    {
+     "type": "math",
+     "title": "How long is one orbit?",
+     "text": "To find the time of a trip, divide the distance by the speed. A satellite flying at 400 km above the Earth moves round a circle whose radius is the Earth's radius (about 6,371 km) plus its height.",
+     "worked": [
+      {
+       "t": "Radius of the orbit:",
+       "eq": "6,371 + 400 = 6,771 km"
+      },
+      {
+       "t": "Distance round the circle (2 × 3.14 × radius):",
+       "eq": "2 × 3.14 × 6,771 = about 42,500 km"
+      },
+      {
+       "t": "Speed about 7.7 km/s. Time for one orbit:",
+       "eq": "42,500 ÷ 7.7 = about 5,520 s"
+      },
+      {
+       "t": "In minutes:",
+       "eq": "5,520 ÷ 60 = about 92 minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "About how many times does the space station go round the Earth in one day (24 hours = 1,440 minutes)?",
+       "a": "1,440 ÷ 92 = about 15.6, so about 15 or 16 times.",
+       "hint": "Minutes in a day divided by minutes per orbit."
+      },
+      {
+       "q": "Your balloon went farthest with {b6} cm for 6 breaths. What was the extra distance over 2 breaths? (Subtract {b2}.)",
+       "a": "{b6} − {b2}.",
+       "hint": "Subtract."
+      }
+     ],
+     "unit": "sci.sky.exploring-space"
+    },
+    {
+     "type": "people",
+     "who": "Ritu Karidhal, Nandini Harinath, Vikram Sarabhai and Katherine Johnson",
+     "when": "Sarabhai 1919 to 1971; Mangalyaan 2013 to 2014; Johnson 1962",
+     "where": "Bengaluru and Ahmedabad (India); Virginia (USA)",
+     "text": "Ritu Karidhal and Nandini Harinath were two of the senior ISRO scientists on India's Mars Orbiter Mission, Mangalyaan, which entered orbit around Mars on 24 September 2014. India was the first country in Asia to reach Mars orbit, and the first in the world to do so on its first try. Karidhal later was mission director of Chandrayaan-2 (M. Vanitha was its project director), whose lander was lost in its landing in 2019. On 23 August 2023 Chandrayaan-3, with P. Veeramuthuvel as project director, landed near the Moon's south polar region. Vikram Sarabhai, from Ahmedabad, started India's space work in the 1960s, picking Thumba, in Kerala, near the magnetic equator, as the place to launch the first rockets, on 21 November 1963. In 1962, Katherine Johnson, a Black mathematician at NASA, did the orbit sums for John Glenn's flight; Glenn asked her to check the computer's numbers before he would go.",
+     "credit": "The Mangalyaan team was several hundred people across ISRO. Press stories name some women, and different sources list the others differently. Johnson's work, like that of many Black women mathematicians at NASA, went unnoticed for decades."
+    },
+    {
+     "type": "history",
+     "title": "From a bicycle to Mars",
+     "when": "1963 to 2023",
+     "text": "The first rocket from Thumba, a small one made abroad, was put together in a church and nearby buildings, and the parts were carried on a bicycle and a bullock cart, as famous photographs show. ISRO was formed in 1969. India's first satellite, Aryabhata, was launched in April 1975 from the Soviet Union. In 1980, a rocket called SLV-3, a project led by A. P. J. Abdul Kalam, put India's Rohini satellite into orbit from India's own soil. India's rockets have since carried hundreds of satellites for farming, weather, maps and phones. Rockets that carry satellites share their physics with missiles. Tessy Thomas, a DRDO scientist from Kerala, led the long-range Agni-V missile project, tested in 2012. Many people see the same science used for space, for defence, or for both, and argue about which is wiser."
+    },
+    {
+     "type": "open",
+     "q": "What should we do with rockets and space?",
+     "views": [
+      {
+       "who": "Vikram Sarabhai and ISRO's early leaders",
+       "view": "India should use space to help ordinary people: weather forecasts for farmers, schooling by satellite, and maps. Space should be for people's needs, not to compete in a race."
+      },
+      {
+       "who": "People who ask about priorities",
+       "view": "Some in India and abroad ask whether money for missions to Mars and the Moon could instead go to hospitals or schools. Others reply that space tools already serve both."
+      },
+      {
+       "who": "Scientists who track space debris",
+       "view": "Thousands of dead satellites and fragments orbit Earth and can wreck working ones. How to clear them, and who should pay, is still being argued."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your balloon rocket on its string with the three distances. Write why a rocket needs no air. Then draw a mountain and a cannon firing three shots: one that lands, one that lands far, and one that goes round the Earth.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "n": 12,
+   "title": "Design a car and test it fairly",
+   "question": "Can I use everything I now know about forces to design a car that goes farther, and prove it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "For eleven sessions you have measured forces, falls, grip, speed, pushes, crashes, spins, levers, drag, lift and orbits. Now think of a toy car. What will make it go farther? A bigger push? Less weight? Less friction at the wheels? A smoother body that slips through air? You can only be sure by testing one thing at a time. Today you design, build and test your own.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 66H125"
+       ],
+       [
+        "fill",
+        "M30 42h60v16h-60Z"
+       ],
+       [
+        "dark",
+        "M36 62A6 6 0 1 0 48 62A6 6 0 1 0 36 62Z"
+       ],
+       [
+        "dark",
+        "M72 62A6 6 0 1 0 84 62A6 6 0 1 0 72 62Z"
+       ],
+       [
+        "fold",
+        "M88 44Q108 44 108 52"
+       ],
+       [
+        "thin",
+        "M10 72V68M110 72V68"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        36,
+        "your car"
+       ],
+       [
+        100,
+        38,
+        "thrust"
+       ],
+       [
+        6,
+        78,
+        "start"
+       ]
+      ],
+      "caption": "A simple balloon car on a floor with a start line, to be tested across a measured distance."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A balloon car, tested for distance",
+     "need": "A small plastic bottle or a card box, four bottle caps for wheels, two straws and two thin round sticks or pencils for axles (a grown-up makes the holes), tape, a balloon, a drinking straw for the nozzle, a measuring tape and chalk for a start line.",
+     "steps": [
+      {
+       "t": "A grown-up makes the axle holes. Build a car: two axles through two straws taped under the body, caps on the ends. Check that the wheels spin freely. Does it roll a metre on a push?"
+      },
+      {
+       "t": "Fix the balloon's neck on a straw nozzle taped along the car pointing backward. The air will push backward and the car forward."
+      },
+      {
+       "t": "Choose ONE thing to change: for example the number of breaths in the balloon (2, 4, 6). Everything else stays the same: start line, floor, the same car."
+      },
+      {
+       "t": "For each setting, run the car 3 times and measure how far it went from the start line. Write all three, then the middle one."
+      },
+      {
+       "t": "Make a graph with the setting on the line going across and the middle distance up. Does the line go up in a steady way, or does it level off?"
+      }
+     ],
+     "record": [
+      {
+       "k": "p2",
+       "label": "Middle distance with 2 breaths",
+       "unit": "cm"
+      },
+      {
+       "k": "p4",
+       "label": "Middle distance with 4 breaths",
+       "unit": "cm"
+      },
+      {
+       "k": "p6",
+       "label": "Middle distance with 6 breaths",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Run the car along a clear floor, away from people. A grown-up does the holes in the bottle or box. Pick up pieces of any burst balloon."
+    },
+    {
+     "type": "predict",
+     "q": "You double the breaths from 2 to 4. Will the car go exactly twice as far?",
+     "options": [
+      "Yes, exactly twice",
+      "Probably not exactly: the extra air also adds some weight and friction, and a bigger balloon sags",
+      "It will go less than with 2 breaths"
+     ],
+     "answer": 1,
+     "why": "Probably not exactly twice. More air pushes longer and harder, but there are other forces too, such as friction in the axles and drag from the air. Look at your {p2}, {p4} and {p6}: if they are not in neat steps, that is real and a good thing to write about. Real graphs are not always straight lines."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Push on a 0.5 kg car",
+      "min": 0,
+      "max": 5,
+      "start": 2,
+      "unit": "N",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No push: the car stays still."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "A push of 1 to 2 newtons on 0.5 kg gives an acceleration of 2 to 4 m/s² (with no friction). Real cars lose some to friction."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "A push of 3 to 4 N gives 6 to 8 m/s². The push of a balloon is much smaller than this, and it lasts only a second or two."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 N gives 10 m/s², as fast a gain in speed as a falling stone. Real toy cars get nowhere near this on a floor with friction."
+       }
+      ]
+     },
+     "do": "Change the push. Read how fast the speed grows. Then think of a car with half the mass: what would happen to each number?",
+     "see": "Acceleration = force ÷ mass. To go farther, make the push bigger or the mass smaller, and also keep the friction and drag small. Your car's best design may mix all of these."
+    },
+    {
+     "type": "know",
+     "title": "Putting it all together: a design is a set of forces",
+     "text": "Every moving thing, a car, a runner, a bird or a rocket, is a mix of forces: a push that moves it, and pulls that stop it. To go farther or faster, push harder (more thrust), carry less (less mass), grip less where you slide (smooth axles) or grip more where you push off (tyres), and slip through the air (a smooth shape).\n\nA good test changes only one thing at a time, is repeated, and records the numbers. This is how the first engineers and scientists learnt. If two things are changed together, you cannot say which one made the difference.\n\nA graph is the best way to see what you found. A straight line says the effect is steady. A curve that flattens says there is a limit. A scatter of dots says the test is not yet fair, or that it needs more runs.",
+     "unit": "sci.making-things.design-and-build"
+    },
+    {
+     "type": "math",
+     "title": "Your results as a graph",
+     "text": "Put the number of breaths across and the middle distance up. Join the dots. Look at the shape.",
+     "worked": [
+      {
+       "t": "Three runs with 4 breaths: 180 cm, 210 cm, 195 cm. In order: 180, 195, 210. Middle:",
+       "eq": "195 cm"
+      },
+      {
+       "t": "Average of the three:",
+       "eq": "(180 + 210 + 195) ÷ 3 = 195 cm"
+      },
+      {
+       "t": "If 2 breaths gave 100 cm and 4 gave 195 cm, the gain per breath from 2 to 4 is:",
+       "eq": "(195 − 100) ÷ 2 = 47.5 cm per breath"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own numbers. How much farther did the car go with 6 breaths than with 2? (Subtract {p2} from {p6}.)",
+       "a": "{p6} − {p2}.",
+       "hint": "Take the smaller from the bigger."
+      },
+      {
+       "q": "Did the extra distance for each extra breath stay the same, grow or shrink? What forces might explain it?",
+       "a": "Compare ({p4} − {p2}) with ({p6} − {p4}). If the second is smaller, the balloon may be sagging, or friction and drag grow with speed.",
+       "hint": "Subtract in two steps."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M18 10V66H120"
+       ],
+       [
+        "fold",
+        "M18 66Q50 30 112 16"
+       ],
+       [
+        "fill",
+        "M40 54A2 2 0 1 0 44 54A2 2 0 1 0 40 54Z"
+       ],
+       [
+        "fill",
+        "M76 30A2 2 0 1 0 80 30A2 2 0 1 0 76 30Z"
+       ],
+       [
+        "fill",
+        "M106 18A2 2 0 1 0 110 18A2 2 0 1 0 106 18Z"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        10,
+        "distance"
+       ],
+       [
+        60,
+        78,
+        "breaths"
+       ]
+      ],
+      "caption": "A graph with number of breaths across and distance up. The dots rise quickly at first and then flatten."
+     }
+    },
+    {
+     "type": "people",
+     "who": "Kalpana Chawla and A. P. J. Abdul Kalam",
+     "when": "Chawla 1962 to 2003; Kalam 1931 to 2015",
+     "where": "Karnal (Haryana); Rameswaram (Tamil Nadu)",
+     "text": "Kalpana Chawla, born in Karnal, studied aeronautical engineering in Chandigarh, then in the United States. In 1997 she flew on the space shuttle Columbia and was the first woman of Indian origin in space. She died in 2003, with her six crewmates, when Columbia broke up on its return. A. P. J. Abdul Kalam, born in Rameswaram, studied aeronautical engineering and worked on rockets at ISRO and DRDO, including the SLV-3 project, and later became India's President (2002 to 2007). He liked to speak with school children and often said that a good scientist is one who keeps asking questions.",
+     "credit": "Both grew up far from any space centre, in ordinary families. Kalam helped his family in his boyhood by delivering newspapers."
+    },
+    {
+     "type": "history",
+     "title": "The wheel and the toy cart",
+     "when": "about 3500 BCE and after",
+     "text": "Wheeled vehicles appear in several regions about 5,500 years ago, and where the wheel was first made is still debated. In the Indus cities, makers shaped small clay carts with wheels, some of which have been dug up, along with toy animals. Children there seem to have played with wheeled toys, as you do now. Friction and drag, which you tested, have been engineering problems ever since. Every cart-maker since has fought them, and the roads of India are still shared by cars, cycles, carts and walkers."
+    },
+    {
+     "type": "open",
+     "q": "Could a spaceship ever travel close to the speed of light?",
+     "views": [
+      {
+       "who": "Albert Einstein (1905) and relativity",
+       "view": "Nothing with mass can reach the speed of light, and the nearer you get, the more push it takes. This has been tested in particle accelerators."
+      },
+      {
+       "who": "Breakthrough Starshot (announced in 2016 by Yuri Milner and others, including Stephen Hawking)",
+       "view": "A tiny sail pushed by a giant ground laser might reach a fifth of the speed of light and visit another star in a few decades. Many details are unsolved."
+      },
+      {
+       "who": "Sceptical engineers",
+       "view": "The sail, the laser, the dust in space and the signal home all pose very difficult problems, and the plan may be far out of reach."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your car and describe the one thing you changed. Draw your graph. Write what you found, what surprised you, and one thing you would test next. Then add a title page: 'My Forces Book'.",
+     "kind": "measure"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Forces Book",
+  "closing": "By the end your child has a book in their own hand: a home-made rubber-band force meter with its graph, three drops with a paper ball and book, a ramp table of grip numbers for three surfaces, a measured track with their own speed in m/s and km/h, a rubber-band car and the three laws of motion in their own words, a record of marble collisions and a momentum sum, a spinning egg and top with the speed of a turning edge, a ruler lever and a measure of their own arm, a parachute fair test with fall times, three paper planes on a bar graph, a balloon rocket with an orbit sum, and a balloon car designed and tested with a graph. They also keep a list of questions that physics has not yet settled, from what gravity is to why mass resists a push."
+ }
+}

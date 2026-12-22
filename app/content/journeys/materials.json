@@ -1,0 +1,3236 @@
+{
+ "id": "materials",
+ "name": "Materials",
+ "for": [
+  "Material Science"
+ ],
+ "match": [
+  "material",
+  "materials",
+  "metal",
+  "plastic",
+  "glass",
+  "fabric",
+  "rubber",
+  "wood",
+  "ceramic",
+  "strong",
+  "strength",
+  "steel",
+  "alloy"
+ ],
+ "about": "Twelve sittings that take a child through everything about what things are made of: how to test a material fairly, how metals, clay, glass, cloth, paper, bamboo, rubber and plastic are made, why mixtures and shapes make things strong, how heat and electricity pass, where materials go when we are done, and the new materials in the news. Every sitting has something to test with things from an ordinary home, and the history and people include many Indian makers, craftswomen and scientists.",
+ "sessions": [
+  {
+   "id": "feel",
+   "n": 1,
+   "title": "What is it made of, and why that?",
+   "question": "Why is a spoon made of steel, a cup of glass and a plate of banana leaf?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look round the room you are in and pick up five things. Feel each one: hard or soft, bendy or stiff, rough or smooth, cold or warm. Everything you touch is made of a material, and someone chose that material for a reason. A spoon could have been made of paper. Why was it not?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M8 18a6 6 0 1 0 12 0a6 6 0 1 0 -12 0z"
+       ],
+       [
+        "dark",
+        "M14 24L14 50"
+       ],
+       [
+        "soft",
+        "M38 10h16v36h-16z"
+       ],
+       [
+        "dark",
+        "M38 10h16v36h-16z"
+       ],
+       [
+        "thin",
+        "M70 20q6 -8 12 0t12 0t12 0"
+       ],
+       [
+        "thin",
+        "M70 30q6 -8 12 0t12 0t12 0"
+       ],
+       [
+        "fill",
+        "M110 20q8 14 -4 28q-12 -14 4 -28z"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        58,
+        "metal"
+       ],
+       [
+        36,
+        58,
+        "glass"
+       ],
+       [
+        72,
+        58,
+        "cloth"
+       ],
+       [
+        100,
+        58,
+        "leaf"
+       ]
+      ],
+      "caption": "Four kinds of material you can find at home: a metal spoon, a glass, a piece of cloth and a leaf."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Sort, scratch, float and drip",
+     "need": "Eight small things from home (a steel spoon, a glass or glass bangle, a plastic lid, a rubber band, a coin, a pencil, a cloth scrap, a leaf), an iron nail, a bowl of water, a flat tray, a paper napkin, aluminium foil, a piece of plastic bag, a banana or other big leaf, cloth, a teaspoon, tissues and a clock.",
+     "steps": [
+      {
+       "t": "Bend each of your eight things a little with your hands, gently. Sort them into three heaps: bends easily, bends a bit, will not bend. Do not force the glass or the pencil."
+      },
+      {
+       "t": "Put each one in the bowl of water. Which float and which sink? Count how many float."
+      },
+      {
+       "t": "Now the waterproof test, done fairly. Fold a dry tissue and put a flat sheet of the material over it. The sheets must all be about the same size. Pour exactly one teaspoon of water on top and start the clock."
+      },
+      {
+       "t": "Lift a corner every minute and look at the tissue. Write the minutes it took for the tissue to turn damp. If it is still dry after 5 minutes, write 5."
+      },
+      {
+       "t": "Test the cloth three times with a fresh tissue each time, because one go can fool you. Test the leaf, plastic, foil and napkin once each."
+      }
+     ],
+     "record": [
+      {
+       "k": "floats",
+       "label": "How many of your eight things floated",
+       "unit": "things"
+      },
+      {
+       "k": "cloth1",
+       "label": "Cloth, first go: minutes until damp",
+       "unit": "min"
+      },
+      {
+       "k": "cloth2",
+       "label": "Cloth, second go",
+       "unit": "min"
+      },
+      {
+       "k": "cloth3",
+       "label": "Cloth, third go",
+       "unit": "min"
+      },
+      {
+       "k": "napkin",
+       "label": "Paper napkin: minutes until damp",
+       "unit": "min"
+      },
+      {
+       "k": "leaf",
+       "label": "Leaf: minutes until damp",
+       "unit": "min"
+      },
+      {
+       "k": "plastic",
+       "label": "Plastic bag: minutes until damp",
+       "unit": "min"
+      },
+      {
+       "k": "foil",
+       "label": "Foil: minutes until damp",
+       "unit": "min"
+      }
+     ],
+     "safety": "Water and tissues only. Dry any spilt water so nobody slips."
+    },
+    {
+     "type": "predict",
+     "q": "Before you look: a steel nail and a wooden pencil are put in water. Which floats?",
+     "options": [
+      "Both float",
+      "Only the pencil floats",
+      "Only the nail floats"
+     ],
+     "answer": 1,
+     "why": "The pencil floats and the nail sinks. Now a puzzle for later: a huge steel ship floats. Steel is heavier than water for its size, so how? The shape changes everything, and you will see how in the play block."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "float",
+      "dens": [
+       0.2,
+       2,
+       0.9
+      ],
+      "what": "How heavy it is for its size"
+     },
+     "do": "Slide how heavy the block is for its size. Water is 1. Try a wood-like 0.6, then a stone-like 1.8. Stop at 1, the same as water.",
+     "see": "The block floats when it is lighter than water for its size and sinks when it is heavier. It is not 'light things float'. A big log floats and a small pebble sinks. A ship is mostly air inside its steel walls, so the whole ship, steel and air together, is lighter than the same size of water."
+    },
+    {
+     "type": "know",
+     "title": "Properties: the words for what a material does",
+     "text": "Scientists do not just say 'strong'. They split it into properties you can test. Hard: it resists being scratched. Flexible: it bends and comes back. Strong: it takes a big pull or push before it breaks. Tough: it takes a hit without cracking. Waterproof: water cannot get through. Each is a different test, and one material can be good at one and bad at another. Glass is hard but cracks when hit. Rubber is soft but very tough.\n\nA good choice of material is a match between what the thing must do and what the material can do. A raincoat must keep water out and bend; a pot must take heat and not crack.\n\nThere are also properties you cannot feel: how well it passes heat, whether electricity can flow through, whether a magnet pulls it. Later sessions test those.",
+     "unit": "sci.materials.properties"
+    },
+    {
+     "type": "math",
+     "title": "A fair test, and why you do it three times",
+     "text": "Your cloth test gave three numbers. One number can be a fluke: maybe the spoon of water ran off. Taking the average of several goes gives a fairer answer. You also kept things the same each time: the same amount of water, the same sheet size, the same kind of tissue. Only one thing changed, the material. That is what 'fair' means.",
+     "worked": [
+      {
+       "t": "Add up your three cloth times.",
+       "eq": "{cloth1} + {cloth2} + {cloth3} = total"
+      },
+      {
+       "t": "Divide the total by 3, the number of goes.",
+       "eq": "total ÷ 3 = average"
+      },
+      {
+       "t": "Compare the average with the leaf, plastic, foil and napkin. Draw a bar for each, one square for each minute."
+      }
+     ],
+     "ask": [
+      {
+       "q": "If three goes took 2, 3 and 4 minutes, what is the average?",
+       "a": "3 minutes.",
+       "hint": "Add them, then divide by 3."
+      },
+      {
+       "q": "Why is it unfair to test cloth with a big spoonful of water and plastic with a small drop?",
+       "a": "Then two things changed at once, the material and the amount of water, so you would not know which caused the result.",
+       "hint": "Change only one thing at a time."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "The women of Odisha, Jharkhand and other parts of India who stitch leaf plates",
+     "when": "today, and for many generations",
+     "where": "villages in eastern and central India (such as Odisha and Jharkhand) and elsewhere",
+     "text": "Plates and bowls made of sal or siali leaves pinned together with thin sticks are a waterproof, light and compostable answer to the question you started with. In many villages, women gather the leaves, dry them and stitch the plates, often by hand or with a small press. A banana leaf, used as a plate across Tamil Nadu, Kerala and Karnataka, does the same job with no stitching at all. The leaf has a waxy skin that water cannot get through, which is why your leaf test took so long.",
+     "credit": "This work is done in large numbers by women who are paid very little for each plate, and the materials-science knowledge in it (which leaf, how long to dry, how to fold) is rarely named. The people who hold that knowledge deserve to be named and paid fairly."
+    },
+    {
+     "type": "history",
+     "title": "The first scale of hardness",
+     "text": "In 1812 a German mineral expert, Friedrich Mohs, made a ladder of ten minerals from soft talc (1) to diamond (10). A mineral scratches the ones below it on the ladder and is scratched by the ones above. It is a ranking, not equal steps. People had long judged hardness by scratching, and this made it a shared way. In your house a fingernail scratches the softest minerals, and an iron nail scratches many more.",
+     "when": "1812"
+    },
+    {
+     "type": "open",
+     "q": "Is a natural material always better than a made one?",
+     "views": [
+      {
+       "who": "Many craft makers",
+       "view": "Leaf, clay, cotton and bamboo have worked for ages, break down in the soil, and can be mended locally."
+      },
+      {
+       "who": "Many materials scientists",
+       "view": "Natural does not mean harmless. Cotton takes a lot of water, and some natural things can poison. Made materials like steel and plastic can do jobs nothing natural can, such as holding an aeroplane up or keeping medicine clean."
+      },
+      {
+       "who": "Many researchers who compare lifetimes",
+       "view": "The answer depends on the job, how long the thing lasts and what happens when it is thrown away, and scientists still argue over how to count all of that fairly."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table of your tests: each thing's name, bendy or not, floats or sinks, and its waterproof minutes. Then write which property matters most for a spoon, a raincoat and a window.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "iron",
+   "n": 2,
+   "title": "Rock to iron to steel, and the pillar that does not rust",
+   "question": "How do people get metal out of rock, and why is steel not the same as iron?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the Qutb complex in Delhi stands an iron pillar about seven metres tall, made more than 1,500 years ago. It has stood in sun, rain and monsoon for all that time and has not rusted away. Now think of an iron nail left in a wet garden: in a few weeks it is orange and flaking. What did the makers know that we have to work hard to understand?",
+     "pic": {
+      "k": "draw",
+      "w": 80,
+      "h": 110,
+      "items": [
+       [
+        "dark",
+        "M28 96h24v8h-24z"
+       ],
+       [
+        "soft",
+        "M32 24h16v72h-16z"
+       ],
+       [
+        "dark",
+        "M32 24h16v72h-16z"
+       ],
+       [
+        "dark",
+        "M28 16h24v8h-24z"
+       ],
+       [
+        "fold",
+        "M30 24H50"
+       ],
+       [
+        "thin",
+        "M60 24V96"
+       ],
+       [
+        "thin",
+        "M56 24H64"
+       ],
+       [
+        "thin",
+        "M56 96H64"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        12,
+        "Delhi pillar"
+       ],
+       [
+        62,
+        62,
+        "about 7 m"
+       ]
+      ],
+      "caption": "A drawing of the Delhi iron pillar with its base, tall shaft and carved top, about seven metres high, standing in the open air."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Start a rust race, then bend a clip",
+     "need": "Four plain iron nails (shiny grey, not silver-coloured zinc-coated ones), four small jars or cups, water, salt, a little cooking oil, a paper clip, a strip of aluminium foil, and a magnet if you have one.",
+     "steps": [
+      {
+       "t": "Set up four jars. Jar 1: a nail, dry, in the air. Jar 2: a nail half covered by plain water. Jar 3: a nail half covered by salty water (two teaspoons of salt in a cup). Jar 4: a nail under water with a spoon of cooking oil floating on top."
+      },
+      {
+       "t": "Leave them where nothing will knock them. Look every day for three days, then write which jar rusted most and which least. Come back to this note."
+      },
+      {
+       "t": "Now bend a paper clip straight, then bend it back and forth at the same spot, counting each bend, until it breaks. A grown-up should hold the clip, and mind the sharp snapped ends."
+      },
+      {
+       "t": "Do the same with a strip of foil, folded to be about as wide as the clip. Count the bends to tear it. Which survived more bends? Both get warm at the bend. Touch the spot."
+      },
+      {
+       "t": "If you have a magnet, see which of your metal things it pulls: nail, clip, foil, coin."
+      }
+     ],
+     "record": [
+      {
+       "k": "rust_dry",
+       "label": "Rust on dry nail after 3 days (0 none to 3 lots)",
+       "unit": "0 to 3"
+      },
+      {
+       "k": "rust_water",
+       "label": "Rust on plain water nail (0 to 3)",
+       "unit": "0 to 3"
+      },
+      {
+       "k": "rust_salt",
+       "label": "Rust on salty water nail (0 to 3)",
+       "unit": "0 to 3"
+      },
+      {
+       "k": "rust_oil",
+       "label": "Rust on oil-covered nail (0 to 3)",
+       "unit": "0 to 3"
+      },
+      {
+       "k": "bends_clip",
+       "label": "Bends before the paper clip broke",
+       "unit": "bends"
+      },
+      {
+       "k": "bends_foil",
+       "label": "Bends before the foil tore",
+       "unit": "bends"
+      }
+     ],
+     "safety": "Keep the salty water away from little ones and wash hands after touching rusty nails."
+    },
+    {
+     "type": "predict",
+     "q": "Your nails were left three days. Which do you think rusted fastest?",
+     "options": [
+      "The dry one in the air",
+      "The one in plain water",
+      "The one in salty water",
+      "The one under oil"
+     ],
+     "answer": 2,
+     "why": "Salty water usually wins the race, which is why iron boats and bridges near the sea rust faster. Rust needs both water and oxygen from the air, and salt helps the changes happen faster. The oil keeps oxygen out, which is why old-time cooks oil an iron pan. If your result differs, look at your numbers and think what else changed."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Carbon mixed into iron (hundredths of a percent, so 100 = 1 percent)",
+      "min": 0,
+      "max": 400,
+      "start": 20,
+      "unit": "hundredths of a percent",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Almost pure iron. Soft, easy to bend and hammer. Smiths long ago made wrought iron like this."
+       },
+       {
+        "at": [
+         11,
+         60
+        ],
+        "say": "Mild steel. A little carbon makes the iron stronger and still bendy. Many bridge beams and bolts today are like this."
+       },
+       {
+        "at": [
+         61,
+         150
+        ],
+        "say": "Harder steel. More carbon gives a hard edge that can be sharpened, but it cracks more easily if hit. Knives and springs live in this range."
+       },
+       {
+        "at": [
+         151,
+         200
+        ],
+        "say": "Very hard, high-carbon steel, the range of the best crucible steels of old. Careful smiths were needed to shape it."
+       },
+       {
+        "at": [
+         201,
+         400
+        ],
+        "say": "Past about two percent the metal is cast iron. It pours into moulds easily, but it is brittle: it can snap if you hit it."
+       }
+      ]
+     },
+     "do": "Slide the carbon up from nothing to 4 percent and read each range.",
+     "see": "A tiny change in what the metal is made of changes everything about how it behaves. Steel is iron with a little carbon locked in between the iron atoms. Not too little, not too much.",
+     "wish": "Two rows of round iron atoms in layers. With only iron, one layer slides easily over the next when pushed (arrows). A slider adds a few small black carbon atoms squeezed between the layers; the more there are, the harder the layers are to slide, until the rows lock. A second slider heats the picture so the atoms shake."
+    },
+    {
+     "type": "know",
+     "title": "Getting iron from rock",
+     "text": "Iron is in the ground, but locked in rock as ore, joined with oxygen. To get iron out, the oxygen must be taken away. People heated the ore in a clay furnace with charcoal, which is almost pure carbon. The hot carbon grabs the oxygen from the iron and goes off as gas. What is left, if the heat is high enough, is a spongy lump of iron mixed with bits of stone. A smith hammers it again and again to squeeze out the stone and join the iron. This is called forge welding, and it is how the Delhi pillar is thought to have been made, from lumps joined and hammered together.\n\nSmiths found by trial that how long the iron sat in hot charcoal changed it. Charcoal gave the iron some carbon, and that made steel. They did not know the word carbon. Chemistry did not have names for it yet, but their hands knew the difference between soft, hard and brittle.\n\nIndia was a centre for iron and steel for many centuries. Different regions made different kinds, and one famous kind from the south, called wootz in Europe, was made by sealing iron and plant material in a small clay pot, a crucible, and heating it until the metal soaked up carbon and melted.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M30 20h50v50h-50z"
+       ],
+       [
+        "fill",
+        "M34 50h42v18h-42z"
+       ],
+       [
+        "thin",
+        "M20 28H30"
+       ],
+       [
+        "thin",
+        "M20 40H30"
+       ],
+       [
+        "red",
+        "M92 62H80"
+       ],
+       [
+        "thin",
+        "M55 20V8"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        24,
+        "ore"
+       ],
+       [
+        2,
+        36,
+        "charcoal"
+       ],
+       [
+        84,
+        56,
+        "iron"
+       ],
+       [
+        44,
+        6,
+        "gas out"
+       ],
+       [
+        38,
+        62,
+        "fire"
+       ]
+      ],
+      "caption": "A drawing of a clay furnace: ore and charcoal go in at the top, air is blown in, gas goes up and a lump of iron collects at the bottom."
+     },
+     "unit": "sci.chemistry.metals-and-colours"
+    },
+    {
+     "type": "math",
+     "title": "Carbon: how little makes how much difference",
+     "text": "The percent sign means 'out of every 100'. Mild steel has about 0.2 percent carbon, which is 0.2 out of 100.",
+     "worked": [
+      {
+       "t": "A steel bar weighs 1,000 g and holds 0.2 percent carbon. First turn the percent into a share of 1.",
+       "eq": "0.2 ÷ 100 = 0.002"
+      },
+      {
+       "t": "Multiply by the weight.",
+       "eq": "0.002 × 1000 = 2 g"
+      },
+      {
+       "t": "So in a whole kilogram of steel only 2 grams are carbon. The other 998 g is iron. A small share changes the whole metal."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A 500 g steel hammer head holds 0.5 percent carbon. How many grams of carbon?",
+       "a": "2.5 g.",
+       "hint": "0.5 ÷ 100 = 0.005, then times 500."
+      },
+      {
+       "q": "Cast iron has about 3 percent carbon. In a 2 kg pot, how many grams?",
+       "a": "60 g.",
+       "hint": "2 kg is 2,000 g. 3 ÷ 100 = 0.03, then 0.03 × 2000."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Sharada Srinivasan",
+     "when": "her work is from the 1990s to now",
+     "where": "National Institute of Advanced Studies, Bengaluru, and sites in Tamil Nadu and Karnataka",
+     "text": "Sharada Srinivasan is an archaeometallurgist, someone who studies old metal objects with a microscope and chemistry to see how they were made. She has studied crucible steel and ancient steel making in south India, including crucible fragments from sites such as Mel-Siruvalur in Tamil Nadu, where the metal inside showed the high carbon of a true steel. Her work helps show that southern India had its own steel-making tradition, backed by evidence from the ground and not only by stories.",
+     "credit": "Most of the smiths who made this steel are unnamed. Europeans who studied it in the 1800s, including the English scientist Michael Faraday, are better known than the Indian workers whose skill made it."
+    },
+    {
+     "type": "history",
+     "title": "Wootz, zinc and the long Indian lead in metals",
+     "text": "Indian crucible steel was traded far across Asia, and Europeans, who saw blades from Damascus made from it, called the steel wootz. Michael Faraday and the cutler James Stodart studied it in London around 1820. A hoard of about 60 steel ingots was found at Konasamudram in Telangana and published in 2021. The ingots look alike, so they seem to have come from one big making. Evidence from Kodumanal in Tamil Nadu also hints at steel made in the south early on, but the dates are argued over.\n\nAt Zawar, in the Aravalli hills of Rajasthan, workers made zinc metal on a big scale by distillation, a hard trick: zinc boils away as vapour at the heat of the furnace, so it escapes unless it is caught. They put the ore in sealed clay tubes (retorts) in a furnace, and the zinc vapour dripped down into a cooler pot. The big phase of this at Zawar is dated to roughly the 1300s to the 1700s, with earlier mining there. Archaeologist Paul Craddock and Indian colleagues, including Hegde and Sonavane, studied the site.",
+     "when": "from about 2,000 years ago to the 1700s"
+    },
+    {
+     "type": "open",
+     "q": "Why has the Delhi pillar not rusted away?",
+     "views": [
+      {
+       "who": "Prof. R. Balasubramaniam of IIT Kanpur, and others",
+       "view": "The iron has a lot of phosphorus, about one percent, and the surface formed a thin, tight layer of iron compounds with phosphorus that protects the metal below. Rusting was fast in the first few years until the layer formed."
+      },
+      {
+       "who": "Researchers who stress weather",
+       "view": "Delhi's dry air helps. The protection works for the part above ground, and iron buried in damp soil or put in water would rust like other iron."
+      },
+      {
+       "who": "Many scholars",
+       "view": "Most agree phosphorus matters. They still argue about how much comes from the iron itself, how much from the climate and how much from later care and handling, so the story is not finished."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write what you found in the rust race: which jar rusted most and why you think so. Add a drawing of your paper clip and foil bends. Then write one sentence that tells why steel is not the same as iron.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "n": 3,
+   "title": "Mud that turns to stone, and sand that turns to glass",
+   "question": "What does fire do to clay and to sand that water and time cannot undo?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A clay pot from the market keeps water in. A lump of the same clay, dried in the sun, would turn back to mud in water. The only difference is that the pot has been in a fire. And a glass is made from sand, which you can pour through your fingers. Fire changed both. What did it change?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M14 24q-4 30 6 38h30q10 -8 6 -38z"
+       ],
+       [
+        "dark",
+        "M14 24q-4 30 6 38h30q10 -8 6 -38z"
+       ],
+       [
+        "dark",
+        "M12 24h46"
+       ],
+       [
+        "soft",
+        "M80 14h18v48h-18z"
+       ],
+       [
+        "dark",
+        "M80 14h18v48h-18z"
+       ],
+       [
+        "thin",
+        "M72 66h34"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        70,
+        "fired pot"
+       ],
+       [
+        78,
+        70,
+        "glass"
+       ]
+      ],
+      "caption": "A fired clay pot and a drinking glass side by side. Both began as something soft or loose: mud and sand."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Mud against pot, and tap sounds",
+     "need": "A lump of clay or clay-rich soil (from a riverbank or a potter, or a bit of air-dry clay), a piece of a broken earthen pot, diya or flowerpot (terracotta), a glass tumbler, a ceramic cup, a plastic cup, a steel glass or spoon, a wooden spoon, a bowl of water.",
+     "steps": [
+      {
+       "t": "Make a lump of clay as big as a walnut. Press it flat into a small tile. Set it in the sun to dry for a few hours. While it dries, do the tap test."
+      },
+      {
+       "t": "Tap each thing lightly with a spoon or finger: glass, ceramic cup, plastic cup, steel, wood. Listen: a clear ringing sound or a dull thud?"
+      },
+      {
+       "t": "Put the dried clay lump in the bowl of water. Beside it, put the piece of fired pot. Wait ten minutes."
+      },
+      {
+       "t": "Look at both. What happened to the dried lump? What happened to the fired piece? Dry the pot piece and look at it again. Rub it between your fingers."
+      },
+      {
+       "t": "Hold the glass up to the window. Can you see through it? Look at the pot piece. Can light get through it?"
+      }
+     ],
+     "record": [
+      {
+       "k": "ring_glass",
+       "label": "Glass: ring or thud",
+       "unit": "word"
+      },
+      {
+       "k": "ring_cup",
+       "label": "Ceramic cup: ring or thud",
+       "unit": "word"
+      },
+      {
+       "k": "ring_plastic",
+       "label": "Plastic cup: ring or thud",
+       "unit": "word"
+      },
+      {
+       "k": "lump_after",
+       "label": "Dried clay lump in water, ten minutes later",
+       "unit": "words"
+      },
+      {
+       "k": "shard_after",
+       "label": "Fired pot piece in water, ten minutes later",
+       "unit": "words"
+      }
+     ],
+     "safety": "Tap gently. Do not drop glass, and put away any chipped glass or ceramics."
+    },
+    {
+     "type": "predict",
+     "q": "Both the dried clay lump and the broken pot piece were made from clay. In water for ten minutes, which falls apart?",
+     "options": [
+      "Both",
+      "Only the dried lump",
+      "Only the pot piece",
+      "Neither"
+     ],
+     "answer": 1,
+     "why": "Only the dried lump goes soft and crumbles. The fired pot stays whole. Firing did not just dry the clay. It changed it for good. Water that sat between the tiny clay plates is gone from the dried lump, and water can come back and push them apart. In the fired clay, much has been locked into a new hard stuff that water cannot undo."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Furnace temperature",
+      "min": 0,
+      "max": 1800,
+      "start": 25,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         100
+        ],
+        "say": "Clay dries as the water between the tiny plates leaves. It shrinks a little as it does. Put it back in water and it turns to mud again."
+       },
+       {
+        "at": [
+         101,
+         450
+        ],
+        "say": "Dry clay is still just clay. Water can soak it back to mud."
+       },
+       {
+        "at": [
+         451,
+         700
+        ],
+        "say": "Around 500 to 600 degrees water that is part of the clay's own makeup leaves, and the clay changes for good. It can never turn back to mud. It is now a ceramic."
+       },
+       {
+        "at": [
+         701,
+         1100
+        ],
+        "say": "The range where earthen pots and diyas are fired, roughly 800 to 1,100 degrees. The pot is hard but still has tiny holes, so it can seep water."
+       },
+       {
+        "at": [
+         1101,
+         1400
+        ],
+        "say": "Stoneware and porcelain are fired near and above 1,200 degrees. Parts of the clay melt and fuse, which closes the holes and makes it tough and waterproof."
+       },
+       {
+        "at": [
+         1401,
+         1650
+        ],
+        "say": "Glassmakers add soda ash and lime to sand, which helps it melt in furnaces at these heats."
+       },
+       {
+        "at": [
+         1651,
+         1800
+        ],
+        "say": "Pure sand, silica, melts at around 1,700 degrees, which is why glass was hard to make until people learned to add helpers like soda ash."
+       }
+      ]
+     },
+     "do": "Slide the temperature up from cold and stop at each range.",
+     "see": "Heat does not only dry or soften clay. At some temperature clay changes into something different, a change that cannot be undone, and past a much higher one, sand melts and becomes glass."
+    },
+    {
+     "type": "know",
+     "title": "Clay: tiny plates, water and fire",
+     "text": "Clay is made of extremely small flat plates, so small that a pinch holds more than you can count. Water between the plates lets them slide over each other, which is why wet clay can be shaped. When the water leaves, the plates grip one another and the clay is stiff but fragile. Fire does more than dry it. It drives out the water that is part of the clay's own structure and joins the plates in a new tight network. Fired clay is called ceramic, from a Greek word for potter's clay.\n\nIn India, clay work is old and many-sided. Harappan potters made fired pots, bricks and tiny figures more than 4,000 years ago. Today the matka and the diya, the red terracotta of Bengal and Tamil Nadu, the black pottery of Longpi in Manipur, the blue pottery of Jaipur and the glazed pots of Khurja and Kutch each have their own way of making. Jaipur blue pottery is often described as made without common clay, using quartz powder and glass powder instead.\n\nIf you want to shape and fire your own, the Clay stream in this app shows how, with a grown-up for the fire.",
+     "unit": "sci.materials.natural-and-made"
+    },
+    {
+     "type": "know",
+     "title": "Glass: sand that melted and froze without lining up",
+     "text": "Sand is mostly silica, made of silicon and oxygen. Melted and cooled slowly, silica atoms can line up in neat rows, like quartz. Cooled fast enough, they get stuck jumbled, like a frozen picture of a liquid. That jumbled solid is glass. It is clear because light passes through with nothing to scatter it, and brittle because there are no layers that can slide, so a crack runs through.\n\nA common myth says old window glass is thicker at the bottom because glass is a slow liquid that sags over centuries. That is not so. Old panes are uneven mostly because of how they were made by hand, and fitters often put the heavy edge at the bottom. Glass does not flow at room temperature in any time humans have seen.\n\nTap glass and it rings, because it is stiff and the sound carries a long way. Plastic is soft and soaks up the knock, so it thuds.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M10 12L22 8L34 14L46 10L58 16"
+       ],
+       [
+        "thin",
+        "M10 24L22 20L34 26L46 22L58 28"
+       ],
+       [
+        "thin",
+        "M10 36L22 32L34 38L46 34L58 40"
+       ],
+       [
+        "fold",
+        "M78 10l8 6l-6 10l10 6l-6 10l10 4l-6 10"
+       ],
+       [
+        "fold",
+        "M104 8l-6 12l8 8l-8 10l8 10"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        58,
+        "quartz: rows"
+       ],
+       [
+        74,
+        58,
+        "glass: jumbled"
+       ]
+      ],
+      "caption": "Left: atoms lined up in neat rows, like quartz. Right: atoms jumbled in no pattern, like glass."
+     },
+     "unit": "sci.states.crystals"
+    },
+    {
+     "type": "people",
+     "who": "The potters of Longpi, Manipur, and Katharine Blodgett",
+     "when": "Longpi pottery: generations old; Blodgett: 1898 to 1979",
+     "where": "Longpi village in Manipur, and the General Electric laboratory in New York, USA",
+     "text": "Longpi pottery, is made by Tangkhul Naga potters near Ukhrul in Manipur and is traditionally said to be women's work. The pots are black, shaped by hand without a wheel, and made from local clay mixed with a ground stone, which is said to help the pot take heat without cracking. Katharine Blodgett, the first woman to earn a physics doctorate at Cambridge, worked at General Electric. In 1938 she showed that glass covered with very thin layers of a soap-like film stopped glare: 'invisible' glass, a first non-reflective coating. Today's camera lenses and spectacle glasses work with the same idea.",
+     "credit": "The Longpi potters' knowledge was passed down by hand, and few outsiders have written down the potters' own names or understanding. Blodgett worked beside the chemist Irving Langmuir. The film method carries both their names, but he won a Nobel prize (in 1932) and she did not."
+    },
+    {
+     "type": "history",
+     "title": "Bangles, beads and the glass of Firozabad",
+     "text": "Glass beads have been found at sites across the Indian subcontinent that are thousands of years old, and small glass beads made in India were traded widely across Asia and Africa. Pondicherry's old port site of Arikamedu is known for bead making, though dates there are still studied. In Firozabad in Uttar Pradesh, the best-known bangle town in India, glass is melted in furnaces and drawn out by hand into coloured bangles. Much of the work is done by families, in heat and fumes that are hard on the body. People who work to make that work safer say the makers deserve safer rooms, better pay and credit for their skill.",
+     "when": "thousands of years ago to today"
+    },
+    {
+     "type": "open",
+     "q": "What exactly is glass, deep down?",
+     "views": [
+      {
+       "who": "Many physicists",
+       "view": "Glass is a solid, but when it cools it does not make an ordered crystal. Computer pictures and experiments show the atoms are jumbled."
+      },
+      {
+       "who": "The physicist Philip Anderson",
+       "view": "He wrote in 1995 that the deepest unsolved problem in solid physics may be how glass forms. How a runny liquid gets stuck as it cools is still under study."
+      },
+      {
+       "who": "Many glassmakers",
+       "view": "They do not need the deep answer to work. Recipes tested over thousands of years tell them how to make glass clear, coloured, strong or heat-proof."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your dried clay lump and the fired piece, with what happened in water. Beneath, write the order: loose sand or soft clay, then fire, then what it became.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "fibre",
+   "n": 4,
+   "title": "From fluff to thread to cloth to paper",
+   "question": "How does a puff of cotton, too weak to hold a coin, turn into a thread that can?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pull a tiny tuft off a cotton wool ball. It tears with almost no effort. Yet a cotton shirt is made of the same stuff and it lasts years. Look closely at the edge of a cloth, a hanky or a dupatta, and pull one thread out. Is it one long strand, or many short ones twisted together?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M8 10q10 -6 18 2t14 -4"
+       ],
+       [
+        "thin",
+        "M6 20q12 6 20 -2t16 4"
+       ],
+       [
+        "thin",
+        "M10 30q8 -6 18 2t14 -2"
+       ],
+       [
+        "thin",
+        "M6 40q10 4 16 -2t18 2"
+       ],
+       [
+        "dark",
+        "M70 8q10 8 0 14t0 14t0 14"
+       ],
+       [
+        "dark",
+        "M76 8q-10 8 0 14t0 14t0 14"
+       ],
+       [
+        "thin",
+        "M100 10V50"
+       ],
+       [
+        "thin",
+        "M92 18H110"
+       ],
+       [
+        "thin",
+        "M92 30H110"
+       ],
+       [
+        "thin",
+        "M92 42H110"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        56,
+        "loose fibres"
+       ],
+       [
+        62,
+        58,
+        "twisted thread"
+       ],
+       [
+        92,
+        58,
+        "cloth"
+       ]
+      ],
+      "caption": "Loose short fibres side by side, then the same fibres twisted into a thread, then threads crossed into a cloth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Twist makes it strong",
+     "need": "Cotton wool (a ball or two), a cup or small bag with a string loop, coins, tape, a pencil, a table edge, a ruler.",
+     "steps": [
+      {
+       "t": "Pull three equal tufts of cotton wool, each as long as your finger and as thick as a pencil. Pull them out into thin, fairly even strands. Try to keep the three the same size."
+      },
+      {
+       "t": "Tuft one: do not twist it at all. Tuft two: roll it between your thumb and finger to make about 10 twists. Tuft three: twist it about 30 times, until it is a firm thread. Count as you go."
+      },
+      {
+       "t": "Tape the top of each strand to the edge of a table. Tie the cup to the bottom of one strand. Put coins in one at a time, and count how many it holds before it breaks. Do all three the same way, with the same cup and the same coins."
+      },
+      {
+       "t": "Now try a different material. Take a sheet of newspaper. Tear it from top to bottom, then side to side. In which direction does the tear go straight? Newspaper paper is made so that its fibres lie mostly one way."
+      },
+      {
+       "t": "Look at the torn edge in both directions. Can you see small hairs, the fibres?"
+      }
+     ],
+     "record": [
+      {
+       "k": "coins_0",
+       "label": "Coins held with no twist",
+       "unit": "coins"
+      },
+      {
+       "k": "coins_10",
+       "label": "Coins held with 10 twists",
+       "unit": "coins"
+      },
+      {
+       "k": "coins_30",
+       "label": "Coins held with 30 twists",
+       "unit": "coins"
+      },
+      {
+       "k": "tear",
+       "label": "Which tear went straighter: top to bottom or side to side",
+       "unit": "words"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You twist the thread more and more. What do you think happens to its strength?",
+     "options": [
+      "It gets stronger every time you twist",
+      "It gets stronger, then weaker if you twist far too much",
+      "Twisting makes no difference"
+     ],
+     "answer": 1,
+     "why": "For most yarns, a little twist makes a big difference and a lot more starts to hurt. Twist presses the fibres together so friction grips them. Too much twist makes the fibres pull tight against each other and weakens the thread. See if you can find that point with cotton wool, and watch what the slider says."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Twists in a 10 cm length of cotton thread",
+      "min": 0,
+      "max": 60,
+      "start": 0,
+      "unit": "twists",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Almost no twist. The short fibres slide past one another and the thread comes apart in your hand."
+       },
+       {
+        "at": [
+         3,
+         20
+        ],
+        "say": "Twisting squeezes the fibres together. Friction between them grows, so each short fibre is held by its neighbours and the strength climbs fast."
+       },
+       {
+        "at": [
+         21,
+         40
+        ],
+        "say": "A good middle range for many cotton yarns: strong and still soft. The exact best number depends on how long and fine the fibres are."
+       },
+       {
+        "at": [
+         41,
+         60
+        ],
+        "say": "Too much twist. The fibres on the outside are stretched tight and the thread is under strain before you pull it. It gets weaker, kinks and curls."
+       }
+      ]
+     },
+     "do": "Slide the twists from none to 60 and watch what is said.",
+     "see": "Friction is why short fibres can make a long strong thread. Spinning is the old art of using it."
+    },
+    {
+     "type": "know",
+     "title": "Fibres: where cloth comes from",
+     "text": "Cloth starts as fibres. Some come from plants: cotton, which is a puff of hairs around the seeds of the cotton plant; jute and flax, from stems; coir, from coconut husks; banana fibre. Some come from animals: wool from sheep, goats and others, and silk from cocoons that silkworm caterpillars spin. Some are made in factories: rayon is pulled from plant material and nylon and polyester are plastics spun into threads.\n\nShort fibres, like cotton, have to be spun: drawn out, twisted and wound into yarn. Long ones, like silk, can be reeled off in one piece. Yarn is then made into cloth, mostly by weaving (threads crossing at right angles, the long warp and the cross weft) or knitting (loops in loops). The way threads are arranged changes the cloth: tight weaves are strong and stiff, loose weaves and knits stretch and breathe.\n\nCotton is one of the oldest cloth fibres. It was grown, and made into cloth, in the Indus valley thousands of years ago, and was also grown separately in the Americas. The Cloth stream in this app lets you try spinning and weaving yourself.\n\nPaper is made of fibres too. Plant fibres are soaked and beaten in water until they separate, spread thin on a screen and pressed, and as they dry they lock together. Newspaper tears straighter one way because its fibres lie mostly one way. Paper-making is credited in Chinese records to a court official, Cai Lun, in the year 105, but older pieces of paper have been found, so many people before him were part of the story. Handmade paper from cotton rags has long been made in India, in places such as Sanganer in Rajasthan, and the Paper stream in this app shows you how to make some.",
+     "pic": {
+      "k": "draw",
+      "w": 90,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M10 10V50"
+       ],
+       [
+        "dark",
+        "M22 10V50"
+       ],
+       [
+        "dark",
+        "M34 10V50"
+       ],
+       [
+        "dark",
+        "M46 10V50"
+       ],
+       [
+        "thin",
+        "M6 16H56"
+       ],
+       [
+        "thin",
+        "M6 28H56"
+       ],
+       [
+        "thin",
+        "M6 40H56"
+       ],
+       [
+        "red",
+        "M70 16h14l-4 8h-10z"
+       ],
+       [
+        "fold",
+        "M72 34q8 -8 14 0"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        58,
+        "warp up, weft across"
+       ]
+      ],
+      "caption": "Weaving: long warp threads run top to bottom and the weft thread passes over and under them."
+     },
+     "unit": "sci.making-things.cloth"
+    },
+    {
+     "type": "math",
+     "title": "How long is the thread in a cloth?",
+     "text": "A cloth has two sets of threads. If there are 20 threads in every centimetre, then in a small square the numbers add up fast.",
+     "worked": [
+      {
+       "t": "A piece 10 cm wide and 10 cm long. How many warp threads run across its width of 10 cm?",
+       "eq": "10 × 20 = 200 threads"
+      },
+      {
+       "t": "Each warp thread is as long as the piece, 10 cm.",
+       "eq": "200 × 10 = 2,000 cm = 20 m"
+      },
+      {
+       "t": "The weft threads are the same number and length.",
+       "eq": "20 m + 20 m = 40 m"
+      },
+      {
+       "t": "So a square of cloth the size of your palm holds about 40 metres of thread."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How much thread in a piece 20 cm by 20 cm at 20 threads a cm?",
+       "a": "160 m.",
+       "hint": "Twice as wide and twice as long: four times as much."
+      },
+      {
+       "q": "What about 1 metre by 1 metre?",
+       "a": "4,000 m, which is 4 km.",
+       "hint": "1 m is 100 cm. Use the same steps."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "people",
+     "who": "Kamaladevi Chattopadhyay",
+     "when": "1903 to 1988",
+     "where": "Mangaluru (Karnataka), Delhi and across India",
+     "text": "Kamaladevi Chattopadhyay was a freedom fighter and the leader who worked to save India's hand crafts after independence. In the early 1950s she led the All India Handicrafts Board and helped build the Indian Cooperative Union. She travelled to weavers, potters and dyers, many of whom had lost their markets and homes, and helped them to find work, fair pay and customers. Craft traditions such as Kalamkari, Pochampally weaving and Toda embroidery are linked to her efforts.",
+     "credit": "She is sometimes credited with the whole revival of handloom in India. In fact many others took part, including Pupul Jayakar, and the weavers, spinners and dyers themselves. The credit belongs to them as well."
+    },
+    {
+     "type": "history",
+     "title": "Khadi, muslin and silk",
+     "text": "In the 1800s, cheap factory cloth shipped from Britain hurt India's many handloom weavers. In the 1900s, hand-spinning on the charkha and wearing khadi became a way of saying no to that trade. Mahatma Gandhi promoted it, and women across India took up the spinning wheel. Khadi is still made by hand-spinners and weavers, many of them women.\n\nDhaka muslin was a cloth so fine that people called it woven air. Records and old traveller's tales praise it, but the full method was lost. A kind of cotton, a skilled hand and the damp air of the river towns are all mentioned in accounts. In Assam, the muga silk moth gives a golden silk that is famous as native to Assam, and the eri silk moth gives a silk spun after the moth leaves the cocoon, so the moth lives. Most of the world's silk, in contrast, comes from cocoons that are boiled with the silkworm inside. Silkworms are beings with their own lives, and many people think about that when they choose cloth.",
+     "when": "1800s to today"
+    },
+    {
+     "type": "open",
+     "q": "Could the Dhaka muslin ever be made again?",
+     "views": [
+      {
+       "who": "Weavers and revival teams in Bangladesh and India",
+       "view": "They are trying with old records and a rare cotton, and some fine cloths have been made. Whether anyone has matched the old cloth is argued over."
+      },
+      {
+       "who": "Textile historians",
+       "view": "Without a full written method and samples that match, it is hard to say exactly how fine the old cloth was or how it was spun."
+      },
+      {
+       "who": "Spinners",
+       "view": "They point out that the skill lived in the hands of women spinners, and when the market ended, the skill was not handed on."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three threads and write how many coins each held. Then write what spinning does and why short fibres can make a long thread.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "bamboo",
+   "n": 5,
+   "title": "The grass that holds up a house",
+   "question": "Why is a hollow bamboo stem so strong, and how do we compare strength fairly?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold a bamboo stick, perhaps a chopstick, a basket strip or a broom handle. It is light, yet it is hard to snap. Bamboo is not a tree. It is a giant grass, in the same big family as rice and wheat. Look at a whole stem if you can: it has rings called nodes and is empty in between. Why would a plant grow like that?",
+     "pic": {
+      "k": "draw",
+      "w": 60,
+      "h": 110,
+      "items": [
+       [
+        "soft",
+        "M20 8h20v30h-20z"
+       ],
+       [
+        "dark",
+        "M20 8h20v30h-20z"
+       ],
+       [
+        "dark",
+        "M18 38h24"
+       ],
+       [
+        "soft",
+        "M20 42h20v30h-20z"
+       ],
+       [
+        "dark",
+        "M20 42h20v30h-20z"
+       ],
+       [
+        "dark",
+        "M18 72h24"
+       ],
+       [
+        "soft",
+        "M20 76h20v30h-20z"
+       ],
+       [
+        "dark",
+        "M20 76h20v30h-20z"
+       ],
+       [
+        "fold",
+        "M26 12V34"
+       ]
+      ],
+      "text": [
+       [
+        44,
+        38,
+        "node"
+       ],
+       [
+        44,
+        14,
+        "hollow"
+       ]
+      ],
+      "caption": "A bamboo stem: hollow sections separated by solid rings called nodes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Beam test: strength for its weight",
+     "need": "Three thin strips about 25 cm long and about as wide as each other: one bamboo (a bamboo chopstick or a flat strip from an old bamboo mat or basket), one of wood (a wooden lolly stick or chopstick), one of plastic (a plastic ruler or a strip cut from a plastic folder, cut by a grown-up). Two books, a small cup or bag with a thread loop, coins, a kitchen scale or a ruler balance, a pencil.",
+     "steps": [
+      {
+       "t": "Weigh each strip in grams and write it down. If you have no scale, balance each against a pile of coins on a ruler balanced on a pencil."
+      },
+      {
+       "t": "Lay the first strip across two books set 15 cm apart. Hang the cup at the exact middle.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "fill",
+          "M6 36h30v16h-30z"
+         ],
+         [
+          "dark",
+          "M6 36h30v16h-30z"
+         ],
+         [
+          "fill",
+          "M84 36h30v16h-30z"
+         ],
+         [
+          "dark",
+          "M84 36h30v16h-30z"
+         ],
+         [
+          "dark",
+          "M30 34Q60 44 90 34"
+         ],
+         [
+          "thin",
+          "M60 40V50"
+         ],
+         [
+          "dark",
+          "M52 50h16v8h-16z"
+         ]
+        ],
+        "text": [
+         [
+          4,
+          12,
+          "book"
+         ],
+         [
+          44,
+          24,
+          "stick"
+         ],
+         [
+          96,
+          12,
+          "book"
+         ],
+         [
+          50,
+          58,
+          "cup"
+         ]
+        ],
+        "caption": "A stick laid across two books with a cup of coins hanging from the middle. It sags as coins go in."
+       }
+      },
+      {
+       "t": "Add coins one at a time, gently. Count the coins when the strip sags enough that the cup touches the table, or when it snaps. Mind your fingers and keep your face back from snapping strips."
+      },
+      {
+       "t": "Do the same with the other two strips. Keep the gap the same, the same cup and the same coins."
+      },
+      {
+       "t": "Add up: how many coins did each hold, and how many grams did each weigh?"
+      }
+     ],
+     "record": [
+      {
+       "k": "g_bamboo",
+       "label": "Bamboo strip weight",
+       "unit": "g"
+      },
+      {
+       "k": "g_wood",
+       "label": "Wood strip weight",
+       "unit": "g"
+      },
+      {
+       "k": "g_plastic",
+       "label": "Plastic strip weight",
+       "unit": "g"
+      },
+      {
+       "k": "c_bamboo",
+       "label": "Coins the bamboo held",
+       "unit": "coins"
+      },
+      {
+       "k": "c_wood",
+       "label": "Coins the wood held",
+       "unit": "coins"
+      },
+      {
+       "k": "c_plastic",
+       "label": "Coins the plastic held",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Strips can snap and fly. Keep your face back, and have a grown-up cut any plastic."
+    },
+    {
+     "type": "predict",
+     "q": "Now the books are moved to 30 cm apart, twice as far, with the same load on the same stick. How much more does it sag?",
+     "options": [
+      "Twice as much",
+      "Four times as much",
+      "About eight times as much"
+     ],
+     "answer": 2,
+     "why": "About eight times. For a thin beam under a light load, doubling the span makes the sag about eight times bigger (two times two times two). This is why long beams need to be much deeper, and why a bamboo bridge uses short spans. Try it with your strip."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance between the supports",
+      "min": 10,
+      "max": 40,
+      "start": 10,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         12
+        ],
+        "say": "A short span. The sag is small, about one to two times the 10 cm sag."
+       },
+       {
+        "at": [
+         13,
+         17
+        ],
+        "say": "The sag climbs fast, about two to five times the 10 cm sag."
+       },
+       {
+        "at": [
+         18,
+         22
+        ],
+        "say": "At double the span (20 cm) the same beam under the same load sags about eight times as much."
+       },
+       {
+        "at": [
+         23,
+         30
+        ],
+        "say": "At 30 cm, three times the span, the sag is about 27 times. This is for thin beams under a light load, as in your test."
+       },
+       {
+        "at": [
+         31,
+         40
+        ],
+        "say": "At 40 cm the sag is about 64 times the 10 cm sag. Long, thin beams are very floppy, so engineers use short spans or deep shapes."
+       }
+      ]
+     },
+     "do": "Slide the gap from 10 to 40 cm and watch what is said about the sag.",
+     "see": "Strength is not just the material. The shape and the length matter very much. A long, thin stick is floppy. The same stick on a short span is stiff."
+    },
+    {
+     "type": "know",
+     "title": "Wood and bamboo: strong fibres, held together",
+     "text": "Wood is made of long thin tubes of cellulose fibre glued together by a natural stuff called lignin. Trees make wood as their own building material. Fibres run along the trunk, so wood is strong along the grain and splits easily across it. Growth rings are a year's growth each.\n\nBamboo works the same way but is built differently. The strong fibres are packed more thickly towards the outer skin, where bending pulls and pushes the hardest. The hollow centre saves weight, and the solid nodes act like rings in a tube, stopping it from squashing flat. Many bamboos grow tall in a few months and are ready to cut in a few years, while many trees need decades. Some studies report that bamboo fibres can pull as hard per weight as some steels, but numbers vary a lot with the kind of bamboo and its age, so we trust our own tests.\n\nBamboo is used in India for scaffolding, houses, baskets, mats, fishing traps, musical instruments such as flutes, and much more.",
+     "unit": "sci.plants.inside-plants"
+    },
+    {
+     "type": "math",
+     "title": "Strength for its weight",
+     "text": "The strongest stick is not always the best. A heavy stick that holds 20 coins may be no better than a light one that holds 15. Engineers divide the load by the weight to compare fairly. This is called strength for its weight.",
+     "worked": [
+      {
+       "t": "Suppose a bamboo strip weighs 4 g and holds 24 coins.",
+       "eq": "24 ÷ 4 = 6 coins for every gram"
+      },
+      {
+       "t": "A wooden strip weighs 5 g and holds 20 coins.",
+       "eq": "20 ÷ 5 = 4 coins for every gram"
+      },
+      {
+       "t": "The bamboo is better for its weight, even though the numbers of coins were close. Now do it with your own numbers: {c_bamboo} ÷ {g_bamboo}."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A plastic strip weighs 6 g and holds 12 coins. Coins per gram?",
+       "a": "2 coins per gram.",
+       "hint": "12 ÷ 6."
+      },
+      {
+       "q": "Which is best for its weight: strip A with 18 coins at 3 g, or strip B with 30 coins at 6 g?",
+       "a": "A: 6 coins per gram. B: 5 coins per gram.",
+       "hint": "Divide each."
+      }
+     ],
+     "unit": "math.weight-capacity.weight"
+    },
+    {
+     "type": "people",
+     "who": "The bamboo and cane workers of Northeast India, and communities such as the Burud and Basod of central India",
+     "when": "long before records, and today",
+     "where": "Assam, Tripura, Manipur, Nagaland, Meghalaya, and central and western India",
+     "text": "In the Northeast, women and men weave bamboo and cane into baskets, mats, hats like the Assamese japi, fish traps and carrying bags. Women are often the main weavers in many homes, and the skill is passed on from mothers and grandmothers. Across central and western India, communities such as the Burud and the Basod have long been the bamboo workers.",
+     "credit": "In many parts of India, bamboo work was given to communities that were treated unfairly by caste. They kept the craft alive, yet were paid little and rarely named. When bamboo goods become fashionable in cities, the name that gets printed is often a designer's, not the maker's."
+    },
+    {
+     "type": "history",
+     "title": "Living bridges, a famous famine and a light bulb",
+     "text": "In the Khasi and Jaintia hills of Meghalaya, people have grown bridges from the roots of rubber figs (Ficus elastica). They guide the roots across a river, often with bamboo or areca palm trunks as a frame, and over years the roots thicken and fuse. Some are said to be hundreds of years old. The trees keep growing and mending the bridge themselves. Khasi and Jaintia farmers have also used long bamboo pipes for a drip irrigation system to carry water to plants, a method told of as around 200 years old.\n\nBamboo has a hidden cycle. Many kinds flower together only once in decades and then die. In Mizoram a bamboo flowering, called mautam, comes about every 48 years. Bamboo seed feeds rats, which multiply, and then eat the farmers' crops. The mautam of 1958 to 1959 brought a famine, and some historians link the anger about slow government help to the rise of the Mizo movement that followed.\n\nIn 1879 and 1880, Thomas Edison's team found that a thread of carbonised bamboo made a long-lasting filament for his light bulb.",
+     "when": "1800s to 1958"
+    },
+    {
+     "type": "open",
+     "q": "Is bamboo the green answer to steel and concrete?",
+     "views": [
+      {
+       "who": "Bamboo growers and many designers",
+       "view": "It grows back fast, stores carbon as it grows, and needs little energy to turn into poles and boards."
+      },
+      {
+       "who": "Engineers",
+       "view": "Untreated bamboo can rot and be eaten by insects, and each pole is different. We still need good testing, treatment and building rules before many buildings can use it safely."
+      },
+      {
+       "who": "Ecologists and forest communities",
+       "view": "If bamboo is planted in huge plantations that replace forests, wildlife loses out. Fair pay and sharing the gains with the people who know the craft matter too."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your beam test, and write the coins per gram for the bamboo, wood and plastic. Put them in order from best to worst for their weight.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "chain",
+   "n": 6,
+   "title": "Long chains: rubber, plastic and a paneer surprise",
+   "question": "Why can a rubber band stretch and spring back, and why are there so many plastics?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stretch a rubber band slowly. It gets longer and then, when you let go, it snaps back to its old size. A steel wire or a stick of chalk would not do that. Next, look around for plastic: a bottle, a bag, a toy, a pen. There are many kinds. Are they all the same stuff?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M6 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M18 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M30 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M42 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M54 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "thin",
+        "M14 14h4M26 14h4M38 14h4M50 14h4"
+       ],
+       [
+        "dark",
+        "M70 40q10 -16 20 0t20 0"
+       ],
+       [
+        "dark",
+        "M70 50q10 -16 20 0t20 0"
+       ],
+       [
+        "red",
+        "M70 30q10 -12 20 0t20 0"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        34,
+        "small units joined"
+       ],
+       [
+        70,
+        58,
+        "tangled chains"
+       ]
+      ],
+      "caption": "Left: many small units joined in a row, a polymer. Right: long chains tangled like cooked noodles."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The stretch test, and a milk plastic",
+     "need": "A rubber band (a fat one, not a thin hair tie), a cup or bag with a string, coins, a hook, nail or table edge to hang from, a ruler; for part two with a grown-up: 500 mL of milk, 2 spoons of lemon juice or vinegar, a pan, a strainer or clean cloth, a small mould or cap, a stove used by the grown-up.",
+     "steps": [
+      {
+       "t": "Loop the rubber band over a hook or tape it to a table edge so it hangs down. Measure its length with nothing on it."
+      },
+      {
+       "t": "Hang the cup from the band. Measure the length again. Add 5 coins and measure. Add 5 more and measure again, then 5 more. Take care that the band does not snap towards your face."
+      },
+      {
+       "t": "Stretch another rubber band fast, and quickly touch it to your lip or the inside of your wrist. Feel the warmth? Let it go back and touch again. Is it a little cooler?"
+      },
+      {
+       "t": "Part two, with a grown-up: the grown-up warms the milk in a pan until it is hot but not boiling and stirs in the lemon juice or vinegar. White curds separate from the watery whey. This is how paneer is made."
+      },
+      {
+       "t": "Strain the curds in a cloth, let them cool, and squeeze out the water. Press the curd hard into a small mould and leave it in a dry spot for three to five days. Look and feel it on day one and day five."
+      }
+     ],
+     "record": [
+      {
+       "k": "len0",
+       "label": "Length with no load",
+       "unit": "cm"
+      },
+      {
+       "k": "len5",
+       "label": "Length with the cup and 5 coins",
+       "unit": "cm"
+      },
+      {
+       "k": "len10",
+       "label": "Length with 10 coins",
+       "unit": "cm"
+      },
+      {
+       "k": "len15",
+       "label": "Length with 15 coins",
+       "unit": "cm"
+      },
+      {
+       "k": "paneer_day5",
+       "label": "How the pressed curd felt on day five",
+       "unit": "words"
+      }
+     ],
+     "safety": "Rubber bands can snap back at your eyes. Hold them below your face. A grown-up does all the hot milk work."
+    },
+    {
+     "type": "predict",
+     "q": "Does a rubber band stretch twice as far with twice the load?",
+     "options": [
+      "Yes, always exactly twice",
+      "It stretches easily at first, then gets stiffer",
+      "It stretches less at first, then more and more easily"
+     ],
+     "answer": 1,
+     "why": "For a typical rubber band the first part stretches easily, then it gets stiffer as it gets longer. A steel spring behaves differently: its stretch grows evenly with the load. Look at your four lengths and see which sort of material your band is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the rubber band is stretched",
+      "min": 0,
+      "max": 500,
+      "start": 0,
+      "unit": "percent longer",
+      "show": [
+       {
+        "at": [
+         0,
+         50
+        ],
+        "say": "Barely stretched. The long chains inside are curled and tangled, so a small pull straightens them out a little."
+       },
+       {
+        "at": [
+         51,
+         300
+        ],
+        "say": "The middle. The chains are being uncurled and lined up, which takes a gentle pull. They also give out a little heat as they line up, which you felt on your lip."
+       },
+       {
+        "at": [
+         301,
+         500
+        ],
+        "say": "The chains are almost straight, so there is nothing left to uncurl. It is stiffer now, and a bit more pull can break the band. Let go and the chains tangle up again and the band springs back, and takes in the heat it gave out."
+       }
+      ]
+     },
+     "do": "Slide the stretch from nothing to 500 percent, and read each part.",
+     "see": "Rubber springs back because its chains like to be tangled. Stretching is a pull against that. It is not like metal, where the atoms are pulled apart.",
+     "wish": "A close picture of long wiggly chains inside a rubber band. A slider stretches the band: the chains straighten and line up; at 500 percent they are nearly straight. Letting go, they curl up and tangle again. A second slider turns on cross-links, small bridges between chains, and the band springs back more strongly."
+    },
+    {
+     "type": "know",
+     "title": "Polymers: poly means many",
+     "text": "A polymer is a very long molecule made of small units joined in a row, like beads on a string or paper clips in a chain. 'Poly' means many and 'mer' means part. Nature makes polymers all the time. Cellulose in cotton and wood is one. Proteins in your hair and nails, and silk, are polymers. Rubber, which a tree makes as latex, is a polymer. So are DNA and RNA, the long molecules that carry instructions in every cell.\n\nPlastics are made polymers. The word plastic means it can be moulded. Each plastic has its own units. Polythene, in most carrier bags, is one kind. The clear bottle plastic is another. Because chains can be short or long, straight or branched, and tied together or not, plastics can be soft, hard, stretchy or tough.\n\nSome plastics soften every time you heat them and can be melted and shaped again (thermoplastics). Others are tied together by bridges between chains and set hard for good (thermosets), such as Bakelite, the first fully man-made plastic, invented in 1907 by Leo Baekeland. Rubber is tied with a few bridges so that it can stretch and still spring back.\n\nYour paneer was a polymer too: milk protein called casein. Mixed with acid, it clumps, and dried it becomes hard. Casein plastic was made for buttons and combs in the early 1900s.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M6 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M18 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M30 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M42 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "dark",
+        "M54 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"
+       ],
+       [
+        "thin",
+        "M14 14h4M26 14h4M38 14h4M50 14h4"
+       ],
+       [
+        "dark",
+        "M70 40q10 -16 20 0t20 0"
+       ],
+       [
+        "dark",
+        "M70 50q10 -16 20 0t20 0"
+       ],
+       [
+        "red",
+        "M70 30q10 -12 20 0t20 0"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        34,
+        "small units joined"
+       ],
+       [
+        70,
+        58,
+        "tangled chains"
+       ]
+      ],
+      "caption": "Left: many small units joined in a row, a polymer. Right: long chains tangled like cooked noodles."
+     },
+     "unit": "sci.chemistry.polymers"
+    },
+    {
+     "type": "math",
+     "title": "A graph that tells the kind of material",
+     "text": "Now use your four lengths. The extra length each time is the stretch.",
+     "worked": [
+      {
+       "t": "Take away the starting length from each reading. If your band started at 10 cm and was 14 cm with 5 coins:",
+       "eq": "14 − 10 = 4 cm of stretch"
+      },
+      {
+       "t": "If with 10 coins it was 20 cm:",
+       "eq": "20 − 10 = 10 cm of stretch"
+      },
+      {
+       "t": "Divide the stretch by the number of coins for each reading.",
+       "eq": "4 ÷ 5 = 0.8 cm a coin, then 10 ÷ 10 = 1 cm a coin"
+      },
+      {
+       "t": "If the number a coin grows, the band is getting easier to stretch. If it shrinks, the band is getting stiffer. Do this with your own readings: {len5} − {len0}."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A band is 8 cm to start and 11 cm with 5 coins. How many cm of stretch?",
+       "a": "3 cm.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "It is 15 cm with 10 coins. Stretch a coin?",
+       "a": "0.7 cm a coin.",
+       "hint": "15 − 8 = 7, then 7 ÷ 10."
+      }
+     ],
+     "unit": "sci.forces.stretching-springs"
+    },
+    {
+     "type": "people",
+     "who": "Stephanie Kwolek and Dorothy Hosler",
+     "when": "Kwolek: 1923 to 2014; Hosler's rubber paper: 1999",
+     "where": "Delaware, USA, and Massachusetts, USA, studying work from ancient Mesoamerica",
+     "text": "Stephanie Kwolek was a chemist at DuPont. In 1965 she noticed a cloudy, watery mixture of long polymer chains that others would have thrown away. She insisted on spinning it into fibre, and it turned out to be extremely strong. This became Kevlar, used in bulletproof vests, tyres and ropes. Dorothy Hosler, a materials scientist at MIT, led a team that reported in 1999 how the ancient peoples of Mesoamerica made bouncy rubber, mixing the white latex of a tree with the juice of a morning glory vine.",
+     "credit": "Mesoamerican people made rubber balls and other things more than 3,000 years ago and tuned the mixture by trial. Charles Goodyear is famous for 'inventing' rubber, but people knew the stuff for thousands of years before him."
+    },
+    {
+     "type": "history",
+     "title": "Rubber comes to Kerala",
+     "text": "The rubber tree, Hevea brasiliensis, is native to the Amazon rainforest. In the 1800s its seeds were taken to Asia by the British. Rubber plantations began in Kerala in the early 1900s, and today Kerala grows most of India's natural rubber. Trees are tapped by cutting a thin strip of bark so that the white latex drips into a cup. Tappers work before dawn, mostly, because latex runs better in cool hours. The Rubber Board, set up in the 1940s in Kottayam, supports growers and research.\n\nIn 1839 Charles Goodyear found that heating rubber with sulphur makes it tough and springy, a process called vulcanising. Before this, rubber went sticky in summer and stiff in winter.",
+     "when": "1839 and the early 1900s"
+    },
+    {
+     "type": "open",
+     "q": "Are 'biodegradable' and plant-based plastics the answer to plastic waste?",
+     "views": [
+      {
+       "who": "Makers of bioplastics",
+       "view": "Plastics from plant starch or sugar can come from renewable crops, and some can break down in industrial composting."
+      },
+      {
+       "who": "Many scientists",
+       "view": "Many 'biodegradable' plastics break down only in hot, controlled compost plants. In soil or the sea some last for a long time, so the label can be misleading."
+      },
+      {
+       "who": "Waste pickers and city workers",
+       "view": "Mixing new plastics into the stream makes sorting harder. They ask for fewer single-use things, not just different ones."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write or draw a graph of your four lengths against the coins. Then write why a rubber band springs back, in your own words, and where in your house you found a polymer made by nature and one made by people.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "mix",
+   "n": 7,
+   "title": "Mixing materials: straw in mud, steel in concrete",
+   "question": "Why do builders put straw in mud and steel in concrete, and why is bone not just stone?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Many old Indian houses have walls of mud mixed with straw, or with a smear of cow dung. Many new buildings use concrete with steel bars inside. Your own bones are not solid stone either. Why do so many strong things turn out to be mixtures?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "soft",
+        "M8 10h40v40h-40z"
+       ],
+       [
+        "dark",
+        "M8 10h40v40h-40z"
+       ],
+       [
+        "thin",
+        "M12 18l14 4M30 28l14 -4M14 38l16 4M32 44l12 -4"
+       ],
+       [
+        "soft",
+        "M66 10h46v40h-46z"
+       ],
+       [
+        "dark",
+        "M66 10h46v40h-46z"
+       ],
+       [
+        "red",
+        "M70 20H108"
+       ],
+       [
+        "red",
+        "M70 40H108"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        58,
+        "mud and straw"
+       ],
+       [
+        68,
+        58,
+        "concrete and steel"
+       ]
+      ],
+      "caption": "Two mixed materials: mud with bits of straw in it, and concrete with steel bars in it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Straw or no straw, and a cardboard test",
+     "need": "Garden soil with some clay in it (the sticky kind), water, dry straw or dry grass torn into 2 to 3 cm bits, two small shallow boxes or lids as moulds (about 8 cm long), two books, a cup or bag, coins, a piece of corrugated cardboard (a box), a sheet of plain paper.",
+     "steps": [
+      {
+       "t": "Today: make two mud mixtures. Mix soil with a little water into a thick, sticky paste. Put half in mould one, pressed flat, about 2 cm thick. Mix a big handful of torn straw into the other half and press it into mould two, the same size. Put both in the sun to dry for two or three days."
+      },
+      {
+       "t": "While you wait, do the cardboard test. Bend the corrugated cardboard along its wavy ridges, then across them. Which is easier? Then bend a plain paper sheet of the same size."
+      },
+      {
+       "t": "Tear the cardboard's top paper layer a little. You can see the wavy middle layer and the flat layers on each side. Three layers glued together make something stiffer than any one layer alone."
+      },
+      {
+       "t": "Day three: take the blocks out. Lay each across two books set 6 cm apart. Hang the cup in the middle and add coins slowly until the block cracks. Count the coins. Stand back a little as it breaks."
+      },
+      {
+       "t": "Look at the broken pieces. Does the straw block stay in one piece, or does it fall apart? Pull one broken edge and see the straw."
+      }
+     ],
+     "record": [
+      {
+       "k": "board_along",
+       "label": "Cardboard bent along or across the ridges was easier",
+       "unit": "words"
+      },
+      {
+       "k": "plain_load",
+       "label": "Coins before the plain mud block cracked",
+       "unit": "coins"
+      },
+      {
+       "k": "straw_load",
+       "label": "Coins before the straw block cracked",
+       "unit": "coins"
+      },
+      {
+       "k": "straw_break",
+       "label": "What the straw block did when it broke",
+       "unit": "words"
+      }
+     ],
+     "safety": "Wash hands after handling soil. Do not use manure unless a grown-up does and washes up."
+    },
+    {
+     "type": "predict",
+     "q": "Concrete is strong when squeezed and weak when pulled. Steel bars are strong when pulled. In a beam held at both ends, with a load on top, where should the steel bars go?",
+     "options": [
+      "Near the top",
+      "Near the bottom",
+      "Right in the middle"
+     ],
+     "answer": 1,
+     "why": "Near the bottom. When a beam bends, the bottom gets stretched and the top gets squeezed. Concrete takes the squeeze at the top. Steel takes the stretch at the bottom. This is why engineers put steel where the pull is, and why a crack in concrete often starts at the bottom of a beam."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Share of a bone that is mineral (percent of its weight)",
+      "min": 0,
+      "max": 100,
+      "start": 65,
+      "unit": "percent",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Mostly collagen, the same springy protein as in skin and tendon. This bone would bend like a thick rubber rod. It would be tough but far too floppy to hold you up."
+       },
+       {
+        "at": [
+         21,
+         50
+        ],
+        "say": "More mineral, so it is stiffer, but still bends."
+       },
+       {
+        "at": [
+         51,
+         80
+        ],
+        "say": "Close to a healthy adult's bone, which is often said to be roughly two-thirds mineral by weight. Collagen bends a little, mineral resists squeezing. Together bone is stiff, strong and a little springy."
+       },
+       {
+        "at": [
+         81,
+         100
+        ],
+        "say": "Nearly all mineral. Hard like chalk, but brittle. It would snap in a fall instead of bending."
+       }
+      ]
+     },
+     "do": "Slide the mineral from 0 to 100 and see which end is bendy and which end is brittle.",
+     "see": "The best thing is often a mixture: a flexible partner and a hard partner, each fixing the other's weakness."
+    },
+    {
+     "type": "know",
+     "title": "Composites: two materials, each doing its own job",
+     "text": "A composite is a mixture of two or more materials, where each keeps its own nature, and together they do better than either alone. A good composite often has fibres or bars (strong in a pull) held in a filler (strong in a squeeze, and spreading the load).\n\nMud and straw (adobe, and in India mud walls with straw or husks) works the same way. Mud is hard when squeezed but cracks easily. Straw fibres bridge the cracks, and your test shows it. Plywood is thin layers of wood glued with the grain of each layer turned at right angles, so it does not split along one direction. Fibreglass is glass fibres in plastic. Wood is itself a composite of cellulose fibres and lignin. Bone is collagen fibres and mineral.\n\nConcrete is cement, sand and stones mixed with water. It does not just dry: the cement reacts with water to make a stone-like glue, so concrete can set even under water. Cement-making gives off a lot of carbon dioxide, often given as roughly 8 percent of the world's total, which is why people are looking for less cement-hungry building.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M10 16h100v28h-100z"
+       ],
+       [
+        "dark",
+        "M10 16h100v28h-100z"
+       ],
+       [
+        "red",
+        "M14 40H106"
+       ],
+       [
+        "thin",
+        "M20 10L60 14L100 10"
+       ],
+       [
+        "thin",
+        "M30 54H90"
+       ],
+       [
+        "thin",
+        "M30 50l-6 4l6 4"
+       ],
+       [
+        "thin",
+        "M90 50l6 4l-6 4"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        8,
+        "load pushes down"
+       ],
+       [
+        28,
+        48,
+        "steel at the bottom"
+       ],
+       [
+        40,
+        62,
+        "concrete"
+       ]
+      ],
+      "caption": "A concrete beam resting on two ends, with a load on top. The bottom of the beam is stretched, so the steel bar sits near the bottom."
+     },
+     "unit": "sci.materials.using-materials"
+    },
+    {
+     "type": "math",
+     "title": "Mixing by parts",
+     "text": "A common concrete mix is 1 part cement, 2 parts sand and 4 parts gravel, measured by buckets. That is 7 parts in all.",
+     "worked": [
+      {
+       "t": "To make 14 buckets of mix, first divide the total by the 7 parts.",
+       "eq": "14 ÷ 7 = 2 buckets in each part"
+      },
+      {
+       "t": "Cement is 1 part, sand 2 parts, gravel 4 parts.",
+       "eq": "cement 2, sand 4, gravel 8"
+      },
+      {
+       "t": "Check by adding.",
+       "eq": "2 + 4 + 8 = 14"
+      },
+      {
+       "t": "The cement share is 1 out of 7 parts, so about one seventh of the mix is cement."
+      }
+     ],
+     "ask": [
+      {
+       "q": "With 3 buckets of cement and the same 1:2:4 mix, how much sand and gravel?",
+       "a": "6 buckets of sand and 12 of gravel.",
+       "hint": "Multiply each part by 3."
+      },
+      {
+       "q": "What fraction of the mix is gravel?",
+       "a": "4 out of 7.",
+       "hint": "Gravel is 4 parts out of 7."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "The Rabari and Mutwa women of Kutch, Gujarat",
+     "when": "for generations",
+     "where": "villages of Kutch, Gujarat",
+     "text": "In Kutch, the round mud houses called bhungas have thick walls that stay cool in the desert heat. Women of the Rabari and Mutwa communities are known for plastering and decorating them. They make a mud and dung plaster and press patterns in it, sometimes with tiny mirrors, in a craft called lippan work. Plaster is the layer that keeps rain and wind off the wall, and who makes it matters as much as the brick.",
+     "credit": "This is women's work, but the building traditions are often told as the tale of the men who raised the walls. Many Kutch houses were damaged in the 2001 earthquake, and some people have since studied what in the old methods worked and what did not."
+    },
+    {
+     "type": "history",
+     "title": "Bricks, lime, laterite and Laurie Baker",
+     "text": "The Harappans, more than 4,000 years ago, made baked bricks of a regular shape. In Kerala and the Konkan coast, a reddish rock called laterite is cut soft from the ground and hardens in the air, and has been used for walls for centuries. Old forts and temples across India used lime mortar, a mix of lime, sand and brick dust, and some recipes also mention jaggery and plant juices.\n\nLaurie Baker (1917 to 2007), a British-born architect who made his home in Kerala, built low-cost houses of local brick and tile with thin walls and a 'filler slab', where cheaper fillers such as clay tiles replace concrete that is not needed, which cuts cement use. His work with the doctor Elizabeth Jacob, his wife, and with local masons brought attention to simple, local building.",
+     "when": "over 4,000 years to the 1900s"
+    },
+    {
+     "type": "open",
+     "q": "Do the old lime mortar recipes with jaggery or plant juices really work better?",
+     "views": [
+      {
+       "who": "Heritage builders and conservators",
+       "view": "Many say old lime-and-brick-dust mortar is flexible and kinder to old walls than cement, and that natural additives help it work."
+      },
+      {
+       "who": "Some materials researchers",
+       "view": "Lab tests of some additives show benefits in how the mortar holds together, but results differ by recipe and by place, so claims need testing case by case."
+      },
+      {
+       "who": "Sceptical engineers",
+       "view": "Do not copy a recipe because it is old. Test it for the wall you have."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two blocks and what each did when it broke. Write the sentence: Straw helps mud because... and one other mixture you know of that is stronger than its parts.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "shape",
+   "n": 8,
+   "title": "Arches, triangles and tubes",
+   "question": "Why are bridges made of triangles, towers of tubes and gateways of arches?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a bridge, a cycle frame, an electricity pylon or a crane. Count the triangles. Look at a pillar, a pipe, a chimney or a cycle tube: they are tubes. Look at an old gate or a window of an old fort: arches. Shape matters as much as the material. The same sheet of paper can hold almost nothing, or a lot, depending on how it is bent.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M20 60V34Q60 -4 100 34V60"
+       ],
+       [
+        "soft",
+        "M20 60V34Q60 -4 100 34V60z"
+       ],
+       [
+        "red",
+        "M60 6V16"
+       ],
+       [
+        "thin",
+        "M14 60h92"
+       ],
+       [
+        "red",
+        "M20 54l-10 0"
+       ],
+       [
+        "red",
+        "M100 54l10 0"
+       ]
+      ],
+      "text": [
+       [
+        44,
+        4,
+        "keystone"
+       ],
+       [
+        2,
+        50,
+        "pushes out"
+       ],
+       [
+        88,
+        50,
+        "pushes out"
+       ]
+      ],
+      "caption": "An arch: the stones squeeze together, the top stone is the keystone, and each foot pushes outward, so it needs strong support at the sides."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Same paper, different shapes",
+     "need": "Six sheets of the same paper (the same size), tape, a thin flat board or tray, about 15 books or boxes of the same kind, two books for a gap, coins, a cup or bag.",
+     "steps": [
+      {
+       "t": "Make three tubes from three sheets, all the same height. Roll one into a round tube, fold one into a square tube with four sides, and one into a triangular tube. Tape each seam. All three must use one whole sheet and be the same height."
+      },
+      {
+       "t": "Stand the round tube on the table. Lay the board on top. Add books one at a time, in the middle. Count how many books it holds before it crumples."
+      },
+      {
+       "t": "Do the same for the square tube and then the triangular tube."
+      },
+      {
+       "t": "Now a bridge. Lay a flat sheet across two books 15 cm apart. Hang the cup in the middle, and add coins until it sags to the table. Count them."
+      },
+      {
+       "t": "Take a new sheet. Fold it into a zigzag, like a fan, with folds about 1 cm wide. Put it across the same gap and add coins. Count again."
+      }
+     ],
+     "record": [
+      {
+       "k": "round",
+       "label": "Books the round tube held",
+       "unit": "books"
+      },
+      {
+       "k": "square",
+       "label": "Books the square tube held",
+       "unit": "books"
+      },
+      {
+       "k": "tri",
+       "label": "Books the triangle tube held",
+       "unit": "books"
+      },
+      {
+       "k": "flat",
+       "label": "Coins the flat sheet held",
+       "unit": "coins"
+      },
+      {
+       "k": "fold",
+       "label": "Coins the folded sheet held",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Stand back from falling books and keep toes out of the way."
+    },
+    {
+     "type": "predict",
+     "q": "Three paper tubes use the same sheet: round, square and triangular. Which do you think holds the most weight on top?",
+     "options": [
+      "The round one",
+      "The square one",
+      "The triangular one"
+     ],
+     "answer": 0,
+     "why": "Usually the round one, because it has no sharp corners where it can start to crumple, and the weight spreads all round. If your result is different, look for loose tape or a crooked seam. Tests like this are why we repeat them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "triangle",
+      "sides": [
+       [
+        1,
+        20,
+        3
+       ],
+       [
+        1,
+        20,
+        4
+       ],
+       [
+        1,
+        20,
+        5
+       ]
+      ],
+      "unit": "cm"
+     },
+     "do": "Slide the three sides. Try 3, 4 and 5. Then try 2, 2 and 8. Try 5, 5 and 5.",
+     "see": "A triangle with sides of fixed length cannot change shape unless a side stretches or breaks. A square can lean over like a shaky box. This is why frames, cranes and bridges use triangles. And the 3, 4, 5 triangle makes a perfect square corner, which builders have used for thousands of years."
+    },
+    {
+     "type": "know",
+     "title": "Squeeze, pull and the shapes that handle them",
+     "text": "When a bridge or beam takes a load, parts of it are squeezed (compression) and parts are pulled (tension). Stone and brick are good at squeezing and poor at pulling, so builders use arches, which turn a load into a squeeze all along the curve. Look at the picture: the stones press together and the arch pushes outward at its feet, so it needs thick walls or a heavy mass on each side to hold it. In a true arch the top stone, the keystone, locks the rest. Older builders in India often used another way, stepping stones inward, called a corbel arch, and true arches became common in India in the Delhi Sultanate period.\n\nA triangle is stiff. A frame of triangles, a truss, makes some bars pull and some squeeze, with each bar doing one job. A tube is a very good shape for its weight: when you bend a rod, the material along the middle does little, and the material at the outside does most of the work, so a hollow tube is nearly as stiff as a solid rod and much lighter. Bones, bamboo, bird bones, stems of grasses and cycle frames all use tubes. A zigzag fold in paper is a way of putting its material away from the middle.",
+     "unit": "sci.forces.balanced-forces"
+    },
+    {
+     "type": "math",
+     "title": "Why a bigger animal needs fatter legs",
+     "text": "Make a cube twice as big on every side. Its length, width and height all double. But strength depends on the area of the bone's cross-section (a flat slice), while weight depends on the whole volume. Compare them.",
+     "worked": [
+      {
+       "t": "A cube with sides 1 unit has faces of area 1 and a volume of 1.",
+       "eq": "1 × 1 = 1 and 1 × 1 × 1 = 1"
+      },
+      {
+       "t": "Double every side to 2 units. The slice area is 2 × 2 and the volume is 2 × 2 × 2.",
+       "eq": "2 × 2 = 4 and 2 × 2 × 2 = 8"
+      },
+      {
+       "t": "Strength went up 4 times but weight went up 8 times. So each unit of strength must carry twice the weight.",
+       "eq": "8 ÷ 4 = 2"
+      },
+      {
+       "t": "Triple the sides to 3: area 9, volume 27, so weight per unit of strength is 3 times as much. This is why an elephant needs thick legs, and why a tiny ant is strong for its size."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Make the sides 4 times as long. How many times more slice area and volume?",
+       "a": "16 times the area and 64 times the volume.",
+       "hint": "4 × 4 and 4 × 4 × 4."
+      },
+      {
+       "q": "So how many times more weight must each bit of strength carry?",
+       "a": "4 times.",
+       "hint": "64 ÷ 16."
+      }
+     ],
+     "unit": "math.shapes-3d.solid-shapes"
+    },
+    {
+     "type": "people",
+     "who": "Emily Warren Roebling and A. Lalitha",
+     "when": "Roebling: 1842 to 1903; Lalitha: 1919 to 1979",
+     "where": "Brooklyn, New York, and Chennai (then Madras), India",
+     "text": "When the engineer Washington Roebling fell sick building the Brooklyn Bridge, his wife Emily Warren Roebling studied bridge building and carried messages and orders for years until the bridge opened in 1883. A. Lalitha from Madras was among the first women engineers in India. She trained at the College of Engineering, Guindy, and worked in electrical engineering, and she is reported to have worked on a generator project for the Bhakra Nangal dam.",
+     "credit": "Emily Roebling's part is often missed. Her husband's name is on the bridge, while she ran much of the work when he could not. A. Lalitha's story is little told, and records about her are thin."
+    },
+    {
+     "type": "history",
+     "title": "The dam that still works",
+     "text": "On the river Kaveri in Tamil Nadu stands the Kallanai, also called the Grand Anicut. It is a long stone-and-brick dam and is commonly said to be about 2,000 years old, linked to the Chola king Karikalan. It spreads river water into channels that irrigate the delta. Some of it has been repaired many times, and parts are still in use. Its builders found by trial how to set stones in a flowing river so that the flow held them down instead of pushing them away.",
+     "when": "about 2,000 years ago to today"
+    },
+    {
+     "type": "open",
+     "q": "Why do old stone buildings seem to last when new concrete ones crack?",
+     "views": [
+      {
+       "who": "Engineers",
+       "view": "Partly it is a trick of memory. We see the old buildings that survived, not the many that fell. Old stone is good in squeezing, and thick walls carry big loads."
+      },
+      {
+       "who": "Conservators",
+       "view": "Old buildings are repaired again and again by people who know them, and the lime mortar lets walls move a little."
+      },
+      {
+       "who": "Concrete researchers",
+       "view": "Concrete with steel can rust inside when water gets to the bars, which expands and splits the concrete. Better mixes and care can last a long time, but not if nobody looks after them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three tubes with the books each held. Under it, write which shape did the best, and one place near you where you see a triangle, a tube and an arch.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "n": 9,
+   "title": "Why does metal feel cold?",
+   "question": "Why does a steel spoon feel colder than a wooden spoon, when both are the same temperature?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Touch the steel tap, then a wooden door, then a woollen blanket in the same room. The steel feels coldest, the blanket warmest. Yet if you measured them with a thermometer, all three would show the same number. Your fingers are telling you something, but not what you thought.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M8 36h44v6h-44z"
+       ],
+       [
+        "dark",
+        "M8 36h44v6h-44z"
+       ],
+       [
+        "soft",
+        "M24 26h12v10h-12z"
+       ],
+       [
+        "dark",
+        "M24 26h12v10h-12z"
+       ],
+       [
+        "fill",
+        "M68 36h44v6h-44z"
+       ],
+       [
+        "dark",
+        "M68 36h44v6h-44z"
+       ],
+       [
+        "soft",
+        "M84 26h12v10h-12z"
+       ],
+       [
+        "dark",
+        "M84 26h12v10h-12z"
+       ],
+       [
+        "red",
+        "M30 54V46"
+       ],
+       [
+        "red",
+        "M26 50l4 -4l4 4"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        14,
+        "steel tray"
+       ],
+       [
+        70,
+        14,
+        "plastic tray"
+       ],
+       [
+        10,
+        60,
+        "heat flows into the ice"
+       ]
+      ],
+      "caption": "An ice cube on a steel tray and one on a plastic tray, both at room temperature. Heat flows from the room and the tray into each ice cube."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ice race and the touch test",
+     "need": "Two or three ice cubes of the same size (a tray of cubes from the freezer), a steel plate or tray, a plastic plate, a wooden board, a steel spoon, a wooden spoon, a plastic spoon, a woollen cloth, a clock.",
+     "steps": [
+      {
+       "t": "Leave the steel plate, plastic plate and wooden board in the same room for ten minutes so all are the same temperature."
+      },
+      {
+       "t": "Touch each in turn with your whole hand flat, for a few seconds. Rank them from coldest-feeling (1) to warmest-feeling. Also try the spoons and the woollen cloth."
+      },
+      {
+       "t": "Put one ice cube of the same size on each plate at the same moment. Start the clock. Do not touch them or breathe on them."
+      },
+      {
+       "t": "Look every minute. Write down the minute when the cube on each has melted to a puddle with no solid lump left."
+      },
+      {
+       "t": "Now touch the plates again. Compare what you found with the melting."
+      }
+     ],
+     "record": [
+      {
+       "k": "feel_steel",
+       "label": "How cold the steel felt (1 coldest to 5 warmest)",
+       "unit": "1 to 5"
+      },
+      {
+       "k": "feel_wood",
+       "label": "How cold the wood felt",
+       "unit": "1 to 5"
+      },
+      {
+       "k": "melt_steel",
+       "label": "Minutes for the cube on steel to melt",
+       "unit": "min"
+      },
+      {
+       "k": "melt_plastic",
+       "label": "Minutes for the cube on plastic to melt",
+       "unit": "min"
+      },
+      {
+       "k": "melt_wood",
+       "label": "Minutes for the cube on wood to melt",
+       "unit": "min"
+      }
+     ],
+     "safety": "Ice only. No hot water on glass or plastic. Dry any puddles so no one slips."
+    },
+    {
+     "type": "predict",
+     "q": "The steel plate and the wooden board are at the same room temperature. Which melts the ice cube faster?",
+     "options": [
+      "The steel plate",
+      "The wooden board",
+      "They melt it at the same speed"
+     ],
+     "answer": 0,
+     "why": "The steel plate. Heat moves from warmer things to colder things, and steel carries it away quickly, so the steel brings heat from the room, the table and the air into the ice fast. Wood hands heat over slowly. The same thing happens when you touch steel: heat runs out of your hand fast, and your skin reports a cold feeling."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Material (0 foam, 1 wood, 2 plastic, 3 glass, 4 stone, 5 steel, 6 aluminium, 7 copper)",
+      "min": 0,
+      "max": 7,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Foam, wool, down and other fluffy things trap air, and air is a very poor carrier of heat. This is why a quilt keeps you warm. The quilt is not making heat. It is slowing down how your heat leaves."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Wood passes heat slowly. It feels warm to touch, and wooden handles are put on pans for this reason."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Plastics pass heat slowly, like wood, and electricity not at all, so wires wear plastic coats."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Glass passes heat a bit better than wood or plastic, but still slowly compared with a metal."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Stone and tiles pass heat moderately. A tiled floor feels cooler under bare feet than a wooden floor in the same room."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Steel passes heat far faster than wood, tens of times. A steel spoon in a hot dal warms up quickly."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Aluminium is even better. Pans of aluminium heat fast and evenly."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Copper is among the best common metals at passing heat, hundreds or thousands of times better than wood. Copper pans and vessels have been prized for this for thousands of years."
+       }
+      ]
+     },
+     "do": "Slide from foam to copper and read how fast each passes heat.",
+     "see": "Your skin feels how fast heat is leaving your hand, not the temperature of the object. A good carrier of heat feels cold when it is cooler than you and hot when it is hotter than you."
+    },
+    {
+     "type": "know",
+     "title": "Conductors and insulators",
+     "text": "A material that passes heat easily is a conductor of heat, and one that passes it slowly is an insulator. In metals, some electrons are free to roam among the atoms. Those electrons carry heat quickly and can carry electricity too, so most metals are good at both. Wood, plastic, rubber and air do not have free electrons, so they are poor at both. They are insulators.\n\nThe best insulators are often mostly trapped air: wool, down, foam, a quilt, a thick mud wall with hollow spaces, a double-glazed window. Air trapped in tiny pockets cannot move much, so it cannot carry heat away. That is why a woollen jersey keeps you warm even though the wool is not hot.\n\nEnergy counts too. Heat does not 'flow in cold'. It flows from hot to cold. When you touch ice, heat runs out of your hand. Your skin senses that loss and sends a cold message.\n\nWith electricity, the same families apply: metals carry it, plastics block it. The pencil lead (graphite) is an odd one, a non-metal that also carries electricity. Never test things on mains electricity. A small torch battery and bulb is the safe way, and the Electricity lens shows how.",
+     "unit": "sci.electricity.conductors-and-insulators"
+    },
+    {
+     "type": "math",
+     "title": "How many times faster?",
+     "text": "You timed three cubes. Compare them with one number: how many times faster?",
+     "worked": [
+      {
+       "t": "Suppose the cube on steel took 4 minutes and the cube on wood took 12.",
+       "eq": "12 ÷ 4 = 3"
+      },
+      {
+       "t": "So the steel was 3 times as fast as the wood. Do yours: {melt_wood} ÷ {melt_steel}."
+      },
+      {
+       "t": "A ratio like this is better than saying 'faster'. It says how much faster."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A cube melts in 5 minutes on one plate and 20 on another. How many times faster is the first?",
+       "a": "4 times.",
+       "hint": "20 ÷ 5."
+      },
+      {
+       "q": "If a plate melts the cube twice as fast, how long does it take if the slower one took 18 minutes?",
+       "a": "9 minutes.",
+       "hint": "18 ÷ 2."
+      }
+     ],
+     "unit": "math.number-sense.comparing-ordering"
+    },
+    {
+     "type": "people",
+     "who": "Potter families of Gujarat and Rajasthan, and Mansukhbhai Prajapati",
+     "when": "clay coolers for centuries; Prajapati's Mitticool from the 2000s",
+     "where": "Wankaner, Morbi district, Gujarat",
+     "text": "A matka cools water without electricity. Clay is full of tiny holes, so a little water seeps to the outside and evaporates, and evaporating takes heat from the water inside, cooling it. Mansukhbhai Prajapati, a village potter from Wankaner, built on that old knowledge to make Mitticool, a clay refrigerator that keeps vegetables and fruit cooler with no electricity, in the years after the 2001 Gujarat earthquake, which is often told as the spark for his work. A standard was written for such clay cooling cabinets in 2022, the first Indian standard based on a grassroots invention.",
+     "credit": "The matka itself comes from generations of potter families, women and men, who found out through use what clay and fire can do. They are rarely named in the story of cooling."
+    },
+    {
+     "type": "history",
+     "title": "The flask and the matka",
+     "text": "In 1892 the Scottish scientist James Dewar made a double-walled glass bottle with the air pumped out between the walls, so there was almost nothing to carry heat across. He used it to hold very cold liquid gases. A German firm later sold such flasks to keep tea hot, under the name Thermos. The silvery coating inside bounces heat back as well. The Keep-it-warm cup stream in this app lets you test insulation by yourself.",
+     "when": "1892 to today"
+    },
+    {
+     "type": "open",
+     "q": "Are traditional mud houses cooler than concrete ones?",
+     "views": [
+      {
+       "who": "Many architects and researchers",
+       "view": "Thick mud or stone walls slow the heat of the day, so inside stays cooler in hot, dry places. They can also stay warm at night."
+      },
+      {
+       "who": "Engineers who have measured homes",
+       "view": "The answer depends on the wall thickness, the roof, the shade and the climate. In a damp, hot place the picture can be different."
+      },
+      {
+       "who": "People who live in them",
+       "view": "Many say mud homes feel cooler, but they also need yearly repair, so who has the time and money to look after them matters."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your two rankings, coldest-feeling and slowest-melting, and what you notice about them. Then write your own words for why a metal spoon feels cold and a quilt feels warm.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "n": 10,
+   "title": "Where does it all go?",
+   "question": "What happens to a bottle, a tin, a plastic bag, a glass or a shirt after we are done with it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last thing you threw away. A chip packet, a juice carton, a torn sock. It left your hand and seemed to vanish. But materials do not vanish. Where did it go, and who touched it next?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 50,
+      "items": [
+       [
+        "fill",
+        "M10 12h9v20h-9z"
+       ],
+       [
+        "red",
+        "M19 12h19v20h-19z"
+       ],
+       [
+        "dark",
+        "M38 12h50v20h-50z"
+       ],
+       [
+        "soft",
+        "M88 12h22v20h-22z"
+       ],
+       [
+        "thin",
+        "M10 36H110"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        8,
+        "9"
+       ],
+       [
+        22,
+        8,
+        "19"
+       ],
+       [
+        58,
+        8,
+        "50"
+       ],
+       [
+        94,
+        8,
+        "22"
+       ],
+       [
+        10,
+        48,
+        "recycled / burnt / landfill / lost to the land and water"
+       ]
+      ],
+      "caption": "A bar of 100 squares showing where the world's plastic waste went around 2019: about 9 recycled, 19 burnt, 50 in landfills and 22 not managed."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A day of dry waste",
+     "need": "A box or bag, paper, a pencil, a grown-up to help; clean dry waste only.",
+     "steps": [
+      {
+       "t": "Today, collect the dry waste from your home for one day, only clean, dry things that are safe to touch: paper, cardboard, plastic packets and bottles, steel or aluminium tins, cloth. A grown-up handles broken glass and sharp tin edges and keeps food waste out."
+      },
+      {
+       "t": "Spread it on a sheet of newspaper and sort it into five heaps: paper and card, plastic, metal, glass, and cloth or other."
+      },
+      {
+       "t": "Count the items in each heap and write them down. Count the total too."
+      },
+      {
+       "t": "Look at the plastic things. Turn them over. Many have a small triangle of arrows with a number inside. Write down the numbers you see. That number says what sort of plastic it is. It does not mean the plastic will be recycled."
+      },
+      {
+       "t": "Ask a grown-up: who takes our dry waste away, and where does it go? Is there a kabadiwala, a waste picker, a municipal truck? Write down what you learn."
+      },
+      {
+       "t": "Wash your hands well when you finish."
+      }
+     ],
+     "record": [
+      {
+       "k": "n_paper",
+       "label": "Paper and card items",
+       "unit": "items"
+      },
+      {
+       "k": "n_plastic",
+       "label": "Plastic items",
+       "unit": "items"
+      },
+      {
+       "k": "n_metal",
+       "label": "Metal items",
+       "unit": "items"
+      },
+      {
+       "k": "n_glass",
+       "label": "Glass items",
+       "unit": "items"
+      },
+      {
+       "k": "n_other",
+       "label": "Cloth and other items",
+       "unit": "items"
+      },
+      {
+       "k": "n_total",
+       "label": "All items together",
+       "unit": "items"
+      },
+      {
+       "k": "who_takes",
+       "label": "Who takes your dry waste away",
+       "unit": "words"
+      }
+     ],
+     "safety": "Never touch broken glass, open tin edges, medical waste or food waste. Wash hands afterwards."
+    },
+    {
+     "type": "predict",
+     "q": "Around the world, about how much of all the plastic waste made in a year is recycled?",
+     "options": [
+      "About 9 out of every 100",
+      "About 30 out of every 100",
+      "About 60 out of every 100"
+     ],
+     "answer": 0,
+     "why": "About 9 out of 100, in a 2022 report from the OECD, a group of countries that studies such things, about waste in 2019. Another 19 or so were burnt, around 50 were buried in landfills, and about 22 were not managed at all, left in the open or burnt in the open. Figures change, and they differ from place to place."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🧴",
+      "total": 24,
+      "pick": "the plastic things in a day of waste"
+     },
+     "do": "Tap each bottle to count it, as you did with your own heap. Imagine each tap is one thing you used for a few minutes and threw away.",
+     "see": "Counting makes a pile into a number you can compare, week by week. Many families find that the plastic they use most was used once and kept for minutes."
+    },
+    {
+     "type": "know",
+     "title": "Materials have afterlives",
+     "text": "Metals are the easiest to recycle. Steel and aluminium can be melted and made again many times without getting worse. Making aluminium from old tins takes much less energy than making it from ore, often said to save most of the energy. Glass can be melted again and again too, though colours must be sorted and it is heavy to carry. Paper can be recycled, but the fibres get shorter each time, so after several rounds they are too short to hold together.\n\nPlastic is hardest. There are many kinds, with different chains, and mixing them gives a poor material. Colours, dirt and food spoil a batch. Often plastic is 'downcycled', turned into something less valuable, such as a bench or a bag, and not into a new bottle. The triangle number on a plastic tells which family it is in. It is not a promise it can be recycled where you live.\n\nIn many Indian cities, much of the sorting and recycling is done by people who collect and sort waste for a living: kabadiwalas who buy old paper and metal, and waste pickers who walk the streets and the dumps. Researchers who study cities often say that these workers recycle a large share of what is recycled, though the exact share is hard to measure.\n\nThe other way is to need less: use again, mend, share, and refuse things that are made to be thrown away.",
+     "unit": "sci.waste.reduce-reuse-recycle"
+    },
+    {
+     "type": "math",
+     "title": "Percentages from your own pile",
+     "text": "A percentage says how many out of every 100. The world's plastic waste, out of 100 parts, went 9 to recycling, 19 to burning, 50 to landfill and 22 to being lost on land and water. These add to 100.",
+     "worked": [
+      {
+       "t": "Add to check: 9 + 19 + 50 + 22.",
+       "eq": "9 + 19 + 50 + 22 = 100"
+      },
+      {
+       "t": "If a city made 2,000 tonnes of plastic waste, 9 out of every 100 is recycled.",
+       "eq": "2000 ÷ 100 × 9 = 180 tonnes"
+      },
+      {
+       "t": "Now your own pile. Of {n_total} things, {n_plastic} were plastic.",
+       "eq": "{n_plastic} ÷ {n_total} × 100 = percent plastic"
+      },
+      {
+       "t": "So that many in every 100 of your things were plastic."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Out of 40 things, 12 are plastic. What percent?",
+       "a": "30 percent.",
+       "hint": "12 ÷ 40 = 0.3, and 0.3 × 100."
+      },
+      {
+       "q": "How many tonnes are not managed out of 2,000 tonnes if 22 out of 100 are?",
+       "a": "440 tonnes.",
+       "hint": "2000 ÷ 100 × 22."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "The waste pickers of Pune, and Lakshmi Narayan and Poornima Chikarmane",
+     "when": "union founded in 1993; cooperative from the 2000s",
+     "where": "Pune, Maharashtra",
+     "text": "In Pune, waste pickers, many of them women, built a union of their own, the Kagad Kach Patra Kashtakari Panchayat (KKPKP), and later a cooperative called SWaCH that collects waste door to door. News reports and studies name the Pune activists Lakshmi Narayan and Poornima Chikarmane as founders of the union with the waste pickers. The idea is that people who do this work, often rejected by others, should be paid and respected for the service they give the city.",
+     "credit": "Waste pickers do large parts of the recycling work without being named in the 'we recycled' stories of companies and cities. The union members themselves are the ones who built and run the work."
+    },
+    {
+     "type": "history",
+     "title": "From the kabadiwala to bins in the street",
+     "text": "For a long time, India's households sold old newspapers, tins and bottles to the kabadiwala, who weighed them and paid a few rupees. Things were repaired and passed on. Mass-produced plastic packaging, sold in small packets, grew from the late 1900s, and with it came waste that nobody bought back. Cities then began to ban some single-use plastics and ask for new schemes. People still argue about what works.",
+     "when": "1900s to today"
+    },
+    {
+     "type": "open",
+     "q": "Is recycling plastic really the answer to plastic waste?",
+     "views": [
+      {
+       "who": "Plastic makers and many city planners",
+       "view": "Better collection and sorting, and rules that make companies pay for taking back their packaging, can raise recycling. Some say chemical recycling can help."
+      },
+      {
+       "who": "Many scientists and environment groups",
+       "view": "Recycling alone can not keep up with how much plastic is being made. Making less, reusing and redesigning packaging matters most."
+      },
+      {
+       "who": "Waste pickers' groups",
+       "view": "Any plan has to include and pay the people who already do the sorting, or it will take their living away."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a bar chart of your five heaps, and write: what was the biggest heap, who takes it away, and one thing your home could use less of.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "new",
+   "n": 11,
+   "title": "New materials, old skills, and who makes them",
+   "question": "What are 'smart' and 'wonder' materials, which claims are real, and who in India works with materials?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have seen a lot of old, trusted materials: clay, cotton, bamboo, iron, glass, rubber. But today's news is full of 'wonder materials' that will change everything. Which ones are real, which are mostly hope, and what do the people who make them actually do? Start with something odd you can make in your kitchen.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M14 6l7 4v8l-7 4l-7 -4v-8zM34 6l7 4v8l-7 4l-7 -4v-8zM54 6l7 4v8l-7 4l-7 -4v-8zM74 6l7 4v8l-7 4l-7 -4v-8zM24 23l7 4v8l-7 4l-7 -4v-8zM44 23l7 4v8l-7 4l-7 -4v-8zM64 23l7 4v8l-7 4l-7 -4v-8zM84 23l7 4v8l-7 4l-7 -4v-8zM14 40l7 4v8l-7 4l-7 -4v-8zM34 40l7 4v8l-7 4l-7 -4v-8zM54 40l7 4v8l-7 4l-7 -4v-8zM74 40l7 4v8l-7 4l-7 -4v-8z"
+       ],
+       [
+        "thin",
+        "M4 56H106"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        58,
+        "graphene: a honeycomb of carbon atoms"
+       ]
+      ],
+      "caption": "A flat honeycomb of six-sided rings. Each corner is a carbon atom. This is the pattern of graphene, a sheet one atom thick."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Cornflour goo: runny and solid",
+     "need": "Cornflour (cornstarch), water, a bowl or tray, a spoon, a cup, newspaper.",
+     "steps": [
+      {
+       "t": "Put 2 cups of cornflour in a bowl and slowly add 1 cup of water, stirring. Add a little more of either until it is thick like honey but still pours."
+      },
+      {
+       "t": "Slowly slide a finger or spoon into it. It is runny and gives way. Now punch the surface with a quick poke. What happens?"
+      },
+      {
+       "t": "Scoop some into your palms and roll it quickly into a ball. Then stop and hold your hand open. What does the ball do?"
+      },
+      {
+       "t": "Try pouring it from a spoon in a thin stream, then tapping it hard. Where does it behave like a solid, where like a liquid?"
+      },
+      {
+       "t": "When you finish, put the goo in the bin. Do not wash large amounts down the sink, because it sets and can block the drain."
+      }
+     ],
+     "record": [
+      {
+       "k": "ratio",
+       "label": "Cups of cornflour to cups of water in your best mix",
+       "unit": "cups"
+      },
+      {
+       "k": "slow",
+       "label": "What it did when you pushed in slowly",
+       "unit": "words"
+      },
+      {
+       "k": "fast",
+       "label": "What it did when you hit it fast",
+       "unit": "words"
+      },
+      {
+       "k": "ball",
+       "label": "What the ball did when you stopped rolling it",
+       "unit": "words"
+      }
+     ],
+     "safety": "Safe to touch. Wash hands, and keep it out of mouths."
+    },
+    {
+     "type": "predict",
+     "q": "A lot of these 'wonder materials' are not new. Graphene is one layer of what everyday material?",
+     "options": [
+      "The carbon in pencil lead (graphite)",
+      "The sand in glass",
+      "The iron in a nail"
+     ],
+     "answer": 0,
+     "why": "Pencil lead, graphite. It is made of stacked sheets of carbon atoms that slide off onto paper when you write. Graphene is one single sheet of them. Two scientists at Manchester, Andre Geim and Konstantin Novoselov, peeled sheets off graphite with sticky tape in 2004 until they got single layers, and won a Nobel prize for physics in 2010."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Layers of graphene stacked (thousands)",
+      "min": 0,
+      "max": 3000,
+      "start": 0,
+      "unit": "thousand layers",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "One layer of graphene is about a third of a billionth of a metre thick. You cannot see it by eye, and thousands of them would be far thinner than anything you can touch."
+       },
+       {
+        "at": [
+         1,
+         99
+        ],
+        "say": "Up to about 34 millionths of a metre: still much thinner than a hair."
+       },
+       {
+        "at": [
+         100,
+         299
+        ],
+        "say": "Around the width of a human hair up to a sheet of paper."
+       },
+       {
+        "at": [
+         300,
+         1000
+        ],
+        "say": "From about a sheet of paper to a thin card. It takes around a million layers to be as thick as a few sheets of paper."
+       },
+       {
+        "at": [
+         1001,
+         3000
+        ],
+        "say": "About a millimetre thick at 3 million layers, which is graphite, the same material as your pencil."
+       }
+      ]
+     },
+     "do": "Slide the pile of layers from none to three million and read the thickness.",
+     "see": "A pencil mark is a pile of millions of sheets of carbon. A single sheet is incredibly thin. Thickness is a big part of why it behaves so differently."
+    },
+    {
+     "type": "know",
+     "title": "Smart and new materials: what is real",
+     "text": "Graphene is a sheet of carbon atoms one atom thick, arranged in a honeycomb. In tests it is very strong for its thinness and carries electricity well, and since 2004 many labs have studied it. But it is hard to make big, perfect, cheap sheets, and not every headline promise has come true. At the time of writing, it is mostly used as a small addition in some paints, batteries and sports gear, and is still mostly studied in laboratories. Earlier scientists had named the idea and studied thin flakes of graphite, so the 2004 work built on theirs.\n\nAerogel is a solid in which most of the space is gas. It was first made by Samuel Kistler in 1931. It is extremely light, and a very good insulator. NASA's Stardust mission used aerogel to catch dust from a comet. It is still costly, and breaks easily.\n\nShape-memory metals, such as nitinol, an alloy of nickel and titanium found at a US Navy lab in the early 1960s, bend, then spring back to their first shape when warmed. They are used in some spectacle frames and in tiny tubes called stents that hold open blood vessels.\n\nThe pattern: a real, remarkable property, a long road to making it cheap and reliable, and many headlines that run ahead of the lab.",
+     "unit": "sci.electricity.special-materials"
+    },
+    {
+     "type": "know",
+     "title": "Making a material on purpose",
+     "text": "Old smiths changed a material by trial: more charcoal, longer heating, a different clay. Materials scientists try to understand why. They look at the tiny structure of a material with powerful microscopes, find which atoms sit where, and then try to change them to get a wanted result: harder, lighter, stretchier, or better at passing electricity.\n\nToday some metal parts are made by building them up layer by layer with a laser that melts fine metal powder, a method called additive manufacturing, or metal 3D printing. A part with a hollow inside, which was impossible to cast, can be built this way.\n\nSome of the best new ideas come from studying old ones. Studying the structure of an Indian crucible steel or a Delhi pillar rust layer is materials science too. And many ideas come from living beings. A lotus leaf sheds water and dirt because of its tiny bumps, and people copy it for paints. The biomimicry unit shows more.",
+     "unit": "sci.making-things.biomimicry"
+    },
+    {
+     "type": "people",
+     "who": "Rosalind Franklin, Dheepa Srinivasan and C. N. R. Rao",
+     "when": "Franklin: 1920 to 1958; Srinivasan: today; Rao: born 1934",
+     "where": "Paris and London; the Indian Institute of Science, Bengaluru, and industry",
+     "text": "Rosalind Franklin is best known for her X-ray pictures of DNA. Before that, in Paris in the late 1940s, she studied carbon and coal and showed there are two kinds of carbon, one that turns into graphite when heated and one that does not. Dheepa Srinivasan studied metallurgy at the Indian Institute of Science in Bengaluru and works on metal additive manufacturing in industry, and she was named the 2020 Woman Engineer of the Year (industry category) by the Indian National Academy of Engineering. C. N. R. Rao, a chemist born in Bengaluru, has spent a lifetime on solid materials such as metal oxides and tiny particles, and was given the Bharat Ratna in 2013.",
+     "credit": "Franklin's DNA photograph was shown to others without her knowledge, and her carbon work is less known. In Indian science, women materials engineers are few, and many are still told they do not belong in the foundry or the lab. Their numbers are growing."
+    },
+    {
+     "type": "history",
+     "title": "Craft metals of India",
+     "text": "In Aranmula in Kerala, families make a mirror of metal, not glass, from a mix of copper and tin, a secret recipe held by the family, which reflects from the front surface with no glass layer. In Bidar in Karnataka, craftspeople make Bidri: an alloy that is mostly zinc with a little copper is cast, inlaid with silver and darkened with a special soil, said to come from the fort walls, which turns the metal black and leaves the silver shining. Dhokra, made by tribal craftspeople in Odisha, West Bengal, Chhattisgarh and other states, is cast by the lost-wax method: a wax model is covered in clay, the wax melts out and metal is poured in, which a grown-up must do with great care. A small bronze figure from Mohenjo-daro, often called the Dancing Girl, is thought to have been made this way over 4,000 years ago.",
+     "when": "over 4,000 years ago to today"
+    },
+    {
+     "type": "open",
+     "q": "Will graphene and other 'wonder materials' change everyday life?",
+     "views": [
+      {
+       "who": "Many graphene researchers",
+       "view": "The properties are real and remarkable. Making large, clean sheets cheaply is the hard part, and may take many years."
+      },
+      {
+       "who": "Companies selling new materials",
+       "view": "They show gadgets and say big change is close. Some products are real, others are marketing."
+      },
+      {
+       "who": "Sceptical scientists and journalists",
+       "view": "They point to many past 'miracle' materials that took decades or never arrived, and ask people to check what is made, how much and at what price."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write what the cornflour goo did when you pushed slowly and when you hit it fast. Then pick one 'wonder material' and write what is real about it and what is still hope.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "n": 12,
+   "title": "Design and test something from three materials",
+   "question": "Can I choose three materials well, build a thing, and prove with a fair test that my design works?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You now know how to look at a material: is it hard, strong, bendy, waterproof, a good carrier of heat? You know how shape, mixing and fibres can make weak things strong. Today you are the designer. Pick one job, choose three materials, and make a thing. Then see if it really works, with a test no one can argue with.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M10 50H110"
+       ],
+       [
+        "dark",
+        "M10 50h18v14h-18z"
+       ],
+       [
+        "dark",
+        "M92 50h18v14h-18z"
+       ],
+       [
+        "fill",
+        "M28 38h64v5h-64z"
+       ],
+       [
+        "dark",
+        "M28 38h64v5h-64z"
+       ],
+       [
+        "red",
+        "M28 36L60 18L92 36"
+       ],
+       [
+        "thin",
+        "M60 18V38"
+       ],
+       [
+        "fold",
+        "M44 43V37M76 43V37"
+       ]
+      ],
+      "text": [
+       [
+        2,
+        12,
+        "three materials, one job"
+       ],
+       [
+        6,
+        68,
+        "gap"
+       ],
+       [
+        40,
+        66,
+        "flat deck: card"
+       ],
+       [
+        44,
+        10,
+        "frame: bamboo"
+       ]
+      ],
+      "caption": "A plan for a bridge with a flat deck, a triangle frame above it and two ends. Three materials are used: card for the deck, bamboo sticks for the frame and string for the ties."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design, build, test, change one thing",
+     "need": "For your own choice of job, three or more materials from home: card, paper, bamboo or wooden sticks, cloth, string, foil, plastic, clay or dry mud, cotton wool, a rubber band. Tape or paste, books, coins, a cup or bag, a kitchen scale, a pencil and paper. Job A, a bridge: two books 20 cm apart. Job B, keep a toy dry: a toy and a tablespoon of water. Job C, keep a cup warm: a cup of warm (not hot) water, a clock, a grown-up to pour.",
+     "steps": [
+      {
+       "t": "Pick one job: A) a bridge across a 20 cm gap that holds the most coins for its weight; B) a cover that keeps a small toy dry for the longest time under one tablespoon of water; C) a wrap that keeps a cup of warm water warm for the longest. Write the job."
+      },
+      {
+       "t": "Choose three materials and write for each why, using what you know: strong in a pull? stiff? waterproof? a good insulator? Draw your plan."
+      },
+      {
+       "t": "Build Design A. Keep it about the size you decided. Weigh it and write the weight in grams."
+      },
+      {
+       "t": "Build Design B the same way but change exactly one material, for example bamboo instead of card. Weigh it. If you changed more than one thing, you cannot tell which change mattered."
+      },
+      {
+       "t": "Test both in the same way: the same coins in the same order, the same water, the same room. Do each test twice."
+      },
+      {
+       "t": "Write the results, the weights and, for the bridge, the coins for every gram."
+      }
+     ],
+     "record": [
+      {
+       "k": "job",
+       "label": "Your job: bridge, dry or warm",
+       "unit": "word"
+      },
+      {
+       "k": "mats",
+       "label": "Your three materials",
+       "unit": "words"
+      },
+      {
+       "k": "mass_a",
+       "label": "Weight of Design A",
+       "unit": "g"
+      },
+      {
+       "k": "mass_b",
+       "label": "Weight of Design B",
+       "unit": "g"
+      },
+      {
+       "k": "score_a",
+       "label": "Design A's score, best of two tests (coins, or minutes)",
+       "unit": "number"
+      },
+      {
+       "k": "score_b",
+       "label": "Design B's score, best of two tests",
+       "unit": "number"
+      },
+      {
+       "k": "changed",
+       "label": "The one thing you changed",
+       "unit": "words"
+      }
+     ],
+     "safety": "Warm water only, poured by a grown-up. Stand back when loads fall or snap. Keep scissors and tools to a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "Design A held 12 coins in one test and Design B held 11. You tested each once. Do you know A is better?",
+     "options": [
+      "Yes, 12 is more than 11",
+      "No. Test again, since a difference of one could be chance",
+      "No, because 12 is an odd number"
+     ],
+     "answer": 1,
+     "why": "No. One go each can fool you, as in your first session. Repeat each test, keep the best or the average, and see whether the same design wins every time. A real difference shows up again and again."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 3,
+      "depth": [
+       1,
+       6,
+       3
+      ],
+      "what": "Parts, each chosen from 3 materials"
+     },
+     "do": "Slide the number of parts from 1 to 6 and watch how many different designs there could be.",
+     "see": "With three materials for each of three parts, there are 27 designs. With six parts, 729. No one can test them all. So designers change one thing at a time, and keep what works."
+    },
+    {
+     "type": "know",
+     "title": "How designers and makers think",
+     "text": "A good design starts with the job, not the material. What must it do? Hold a load, keep out water, keep heat in, last long? Then the properties you have tested tell you what to try: stiff and light for a beam, waterproof for a cover, trapped air for warmth. Then the shape: a tube, a triangle, a fold or an arch. Then the mix: a fibre with a filler, a strong core and a soft skin.\n\nThen you test it fairly, learn, and change one thing. Then you think about where it ends up: can it be mended, reused, composted or recycled? A thing that is made to last and be mended is often kinder to the world than a thing that is made of a 'green' material but thrown away.\n\nThe people who made wootz, the Aranmula mirror, bamboo bridges and clay fridges worked like this for years: looking, trying, changing one thing, and handing on what they found.",
+     "unit": "sci.making-things.design-and-build"
+    },
+    {
+     "type": "math",
+     "title": "Counting designs, and strength for weight",
+     "text": "You can count designs with multiplication. And you can compare your designs with one fair number.",
+     "worked": [
+      {
+       "t": "Three parts, each chosen from 3 materials: how many different designs?",
+       "eq": "3 × 3 × 3 = 27"
+      },
+      {
+       "t": "Now compare two designs. Design A weighs 20 g and holds 40 coins. Design B weighs 30 g and holds 45 coins.",
+       "eq": "A: 40 ÷ 20 = 2 coins a gram; B: 45 ÷ 30 = 1.5 coins a gram"
+      },
+      {
+       "t": "B holds more coins but A is better for its weight. Now yours: {score_a} ÷ {mass_a}, and {score_b} ÷ {mass_b}."
+      }
+     ],
+     "ask": [
+      {
+       "q": "With 4 parts and 3 materials each, how many designs?",
+       "a": "81.",
+       "hint": "3 × 3 × 3 × 3."
+      },
+      {
+       "q": "Design C weighs 10 g and holds 25 coins. Coins per gram?",
+       "a": "2.5 coins a gram.",
+       "hint": "25 ÷ 10."
+      }
+     ],
+     "unit": "sci.order-chaos.counting-ways"
+    },
+    {
+     "type": "people",
+     "who": "Ela Bhatt and the women of SEWA",
+     "when": "SEWA founded in 1972; Ela Bhatt 1933 to 2022",
+     "where": "Ahmedabad, Gujarat, and across India",
+     "text": "Ela Bhatt, a lawyer from Ahmedabad, founded the Self Employed Women's Association (SEWA) in 1972. Its members are women who earn their living on their own: weavers, embroiderers, bamboo and cane workers, potters, vendors and waste collectors. SEWA helped them get fair pay, credit, training and a voice. Many of the materials you tested are in their hands every day.",
+     "credit": "The women who spin, weave, embroider and plait are the ones who know materials best through their work. For a long time they were not counted as workers at all."
+    },
+    {
+     "type": "history",
+     "title": "The ages we name, and the ages we missed",
+     "text": "Schoolbooks speak of a Stone Age, a Bronze Age and an Iron Age. These names came from digs in Europe, and they can hide other stories. India made zinc by distillation at Zawar and crucible steel in the south, and Indian craftspeople made bronze by the lost-wax method thousands of years ago. Some recent excavations in Tamil Nadu have been reported to push the dates of early iron in the south earlier than many books say, and scientists are still checking and arguing about the dates. History of materials is still being written, and you can be one of those who write it.",
+     "when": "thousands of years ago to today"
+    },
+    {
+     "type": "open",
+     "q": "Is it better to use traditional local materials or the strongest modern ones?",
+     "views": [
+      {
+       "who": "Many craft communities and architects",
+       "view": "Local materials such as mud, bamboo, lime and cotton are easy to mend with local skill and can leave less carbon behind."
+      },
+      {
+       "who": "Many engineers",
+       "view": "Some jobs, such as tall buildings, aircraft and medical implants, need the strength and reliability of steel, special plastics and concrete."
+      },
+      {
+       "who": "Many researchers who study lifetimes",
+       "view": "The honest answer depends on the job, how long the thing lasts and what happens at the end. It is worth testing and counting rather than choosing by liking."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for your Materials Book: your plan, your two designs with their weights and scores, what you changed, who won, and one change you would test next.",
+     "kind": "measure"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Materials Book",
+  "closing": "By the end the child has a book of their own: a table of home materials with fair-test results and averages, a rust race and a bend count, a clay-and-glass drawing, a twist-strength chart, a coins-per-gram bamboo test, a rubber stretch graph and a paneer plastic, a mud-and-straw test, a paper-tube strength chart, an ice-race on metal, wood and plastic, a one-day waste audit with percentages, notes on new materials, and the plan, build and fair test of a thing they designed from three materials."
+ }
+}
