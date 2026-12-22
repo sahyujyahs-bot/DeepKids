@@ -296,7 +296,7 @@
     "kind": "history",
     "t": "Listing and Möbius",
     "when": "1858",
-    "text": "In 1858 two mathematicians, Johann Benedict Listing and August Ferdinand Möbius, each found this one-sided shape on their own, so that the strip carries the name of only one of them. People had made it before: it appears in Roman mosaics and in other art, so the shape is older than the mathematics about it. Mathematicians went on to study it,."
+    "text": "In 1858 two mathematicians, Johann Benedict Listing and August Ferdinand Möbius, each found this one-sided shape on their own, so that the strip carries the name of only one of them. People had made it before: it appears in Roman mosaics and in other art, so the shape is older than the mathematics about it. Mathematicians went on to study it."
    },
    {
     "kind": "people",
@@ -624,7 +624,7 @@
     "kind": "history",
     "t": "The Indian rope trick: a legend, and what the evidence is",
     "when": "before 1890 to today",
-    "text": "The Indian rope trick is said to be a street trick in which a magician throws a rope in the air, a boy climbs it and vanishes. Some writers say it appears in very old stories, such as a juggler who climbs a thread in a text linked to Adi Shankara in the ninth century, and in accounts by Ibn Battuta in the fourteenth century and by Emperor Jahangir in the seventeenth. A researcher, Peter Lamont, argues that the version people know began in 1890, when a Chicago newspaper printed a story that the paper itself said, some months later, was a hoax. His view is disputed by others. Prizes were offered for a real performance in the open air in 1911, 1927, 1934, 1936 and 1950, and none was claimed. A study by Richard Wiseman and Peter Lamont in 1996 found about 50 eyewitness accounts from the late 1800s and early 1900s, and none described the boy vanishing and being cut up. The most dramatic accounts were written down many years after the event. Some explanations have been suggested, such as a stiff pole, glare, and the skill of misdirection, but nobody has shown a full performance in the open air. Honest answer: we do not know if anyone ever did it, and the best evidence points to a legend that grew."
+    "text": "The Indian rope trick is said to be a street trick in which a magician throws a rope in the air, a boy climbs it and vanishes. Some writers say it appears in very old stories, such as a juggler who climbs a thread in a text linked to Adi Shankara in the ninth century, and in accounts by Ibn Battuta in the fourteenth century and by Emperor Jahangir in the seventeenth, though those describe a thong and a chain, not the rope of the later story. A researcher, Peter Lamont, argues that the version people know began in 1890, when a Chicago newspaper printed a story that the paper itself said, some months later, was a hoax. His view is disputed by others. Prizes were offered for a real performance in the open air in 1911, 1922, 1927, 1934, 1936 and 1950, and none was claimed. A study by Richard Wiseman and Peter Lamont in 1996 found about 50 eyewitness accounts from the late 1800s and early 1900s, and none described the boy being cut up. The most dramatic accounts were written down many years after the event. Some explanations have been suggested, such as a stiff pole, glare, and the skill of misdirection, but nobody has shown a full performance in the open air. Honest answer: we do not know if anyone ever did it, and the best evidence points to a legend that grew."
    },
    {
     "kind": "people",
@@ -903,7 +903,7 @@
    {
     "kind": "maths",
     "t": "Counting turns, and a fair test",
-    "text": "One count can mislead you: the air may puff just then, or you may blink. So count three times and find the middle of the counts. To do that, add the three counts and divide by 3. If the counts for two snakes are close, say so and do not pretend one is better. If they are far apart, you have learned something, and you can try again to see if it holds.",
+    "text": "One count can mislead you: the air may puff just then, or you may blink. So count three times and find the average of the counts. To do that, add the three counts and divide by 3. If the counts for two snakes are close, say so and do not pretend one is better. If they are far apart, you have learned something, and you can try again to see if it holds.",
     "unit": "math.data.sorting-and-tallies",
     "worked": [
      {
@@ -921,7 +921,7 @@
     ],
     "ask": [
      {
-      "q": "A narrow snake turns 6, 7 and 8 times in 10 seconds. What is the middle number of turns?",
+      "q": "A narrow snake turns 6, 7 and 8 times in 10 seconds. What is the average number of turns?",
       "a": "7 turns: 6 + 7 + 8 = 21, and 21 ÷ 3 = 7.",
       "hint": "Add, then divide by 3."
      },
@@ -1109,7 +1109,7 @@
     }
    },
    {
-    "t": "Harder way: the vanishing coin. Stand a clear glass with a hollow in its base on a plain table, over a coin that lies under the hollow, so that a thin film of air lies between the coin and the glass. Fill the glass with water. Look down through the top, and you see the coin. Slowly lower your head until your eyes are only a little above the table, and look through the side of the glass at the base. At some height the base turns silver like a mirror and the coin disappears. Come up, and it returns.",
+    "t": "Harder way: the vanishing coin. Stand a clear glass with a hollow in its base on a plain table, over a coin that lies under the hollow, so that a thin film of air lies between the coin and the glass. Fill the glass with water. Look down through the top, and you see the coin. Use a sturdy glass and hold it with care. Slowly lower your head until your eyes are only a little above the table, and look through the side of the glass at the base. At some height the base turns silver like a mirror and the coin disappears. Come up, and it returns.",
     "pic": {
      "k": "draw",
      "w": 200,

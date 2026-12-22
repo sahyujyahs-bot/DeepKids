@@ -249,7 +249,7 @@
     {
      "type": "history",
      "title": "Salt, a law and a march",
-     "text": "In 1930 the British rulers of India taxed salt and made it a crime for Indians to make their own, even from sea water, in a country with a long coast. On 12 March 1930 Mohandas Gandhi began walking from Sabarmati towards the sea at Dandi in Gujarat, with a small band of followers, and on 6 April he picked up a lump of natural salt. At the same time, in the south, C. Rajagopalachari led a march from Tiruchirappalli to Vedaranyam on the Tamil coast to make salt there. In May, when Gandhi had been arrested, the poet and leader Sarojini Naidu led the raid on the Dharasana salt works. Many thousands of Indians, women and men, were arrested for making salt: a very ordinary chemical act became a very large protest.",
+     "text": "In 1930 the British rulers of India taxed salt and made it a crime for Indians to make their own, even from sea water, in a country with a long coast. On 12 March 1930 Mohandas Gandhi began walking from Sabarmati towards the sea at Dandi in Gujarat, with a small band of followers, and on 6 April he picked up a lump of natural salt. In April, in the south, C. Rajagopalachari led a march from Tiruchirappalli to Vedaranyam on the Tamil coast to make salt there. In May, when Gandhi had been arrested, the poet and leader Sarojini Naidu led the raid on the Dharasana salt works. Many thousands of Indians, women and men, were arrested for making salt: a very ordinary chemical act became a very large protest.",
      "when": "1930"
     },
     {
@@ -472,7 +472,7 @@
      "who": "Janaki Ammal",
      "when": "1897 to 1984",
      "where": "Tellicherry (Thalassery), Kerala; Coimbatore; the UK and USA",
-     "text": "Janaki Ammal, born in Thalassery in Kerala, studied botany in Madras and in the USA, and in the 1930s worked at the Sugarcane Breeding Institute at Coimbatore, where she studied the cells of sugarcane and of the wild grasses related to sugarcane and helped breed canes that make sweeter juice and grow better in India. Today every sugar crystal and every piece of jaggery grown in India owes something to that careful work on how cane's cells are arranged. She later studied plants in Britain, and also returned to India to help survey its plant wealth. A magnolia has been named for her.",
+     "text": "Janaki Ammal, born in Thalassery in Kerala, studied botany in Madras and in the USA, and in the 1930s worked at the Sugarcane Breeding Institute at Coimbatore, where she studied the cells of sugarcane and of the wild grasses related to sugarcane and helped breed canes that make sweeter juice and grow better in India. Her careful work on how cane's cells are arranged helped the people who breed Indian cane. She later studied plants in Britain, and also returned to India to help survey its plant wealth. A magnolia has been named for her.",
      "credit": "As a woman of the Thiyya community, from a country under foreign rule, she met barriers in both India and Britain, and her work on cane is much less told than the story of the sugar itself."
     },
     {
@@ -486,7 +486,7 @@
      "q": "Can we predict how much of anything will dissolve in water, using only the shape of its molecules?",
      "views": [
       {
-       "who": "Researchers who run 'solubility challenges' (organised in 2008, and again in the 2010s)",
+       "who": "Researchers who run 'solubility challenges' (organised in 2008, and again in 2019)",
        "view": "They gave computer-modelling teams a list of medicines and asked them to predict, before the answers were measured, how much would dissolve. The best methods did fairly well, but most still missed by a noticeable amount, and the exact reasons are not all understood."
       },
       {
@@ -1282,7 +1282,7 @@
      "when": "1910 to 1994",
      "where": "Cairo, Oxford",
      "text": "Dorothy Crowfoot was born in Cairo and grew up in England and the Sudan, where her parents were archaeologists. She used X-rays shone through tiny crystals to find the position of every atom in a molecule. She worked out the structure of penicillin in 1945 (while the war was going on), vitamin B12 in 1956 and insulin in 1969, after 35 years of effort. She won the 1964 Nobel Prize in Chemistry. She worked in Oxford, with painful arthritis in her hands that grew worse as she aged. One of her students at Oxford was Margaret Thatcher, who studied chemistry before she became a politician.",
-     "credit": "Women in her field were rare, and she was often called 'the wife of' or 'the mother of' before her own name. She was Britain's third woman to win a science Nobel Prize (after Curie and her daughter). Her team included many students and assistants whose names rarely appear."
+     "credit": "Women in her field were rare, and she was often called 'the wife of' or 'the mother of' before her own name. She was the third woman to win the Nobel Prize in Chemistry (after Marie Curie and her daughter Irène Joliot-Curie), and the first British woman to win it. Her team included many students and assistants whose names rarely appear."
     },
     {
      "type": "history",
@@ -1513,14 +1513,14 @@
          0,
          2
         ],
-        "say": "pH 0 to 2: very strong acid. Stomach acid is about 1.5 to 2 and strong enough to dissolve metal. Cabbage juice goes red."
+        "say": "pH 0 to 2: very strong acid. Stomach acid is about 1.5 to 2 and strong enough to dissolve some metals. Cabbage juice goes red."
        },
        {
         "at": [
          3,
          4
         ],
-        "say": "pH 3 to 4: lemon juice and vinegar, around 2 to 3; tamarind and tomato near 4. Cabbage juice goes pink or red-purple."
+        "say": "pH 3 to 4: lemon juice, vinegar and tamarind, around 2 to 3; tomato near 4. Cabbage juice goes pink or red-purple."
        },
        {
         "at": [
@@ -1940,7 +1940,7 @@
      "views": [
       {
        "who": "Ahmed Zewail (Egypt and the USA, Nobel Prize 1999)",
-       "view": "Used flashes of laser light lasting a few millionths of a billionth of a second to watch atoms as bonds break and form, in simple reactions. This showed that the moment of change can be filmed."
+       "view": "Used flashes of laser light lasting tens of millionths of a billionth of a second to watch atoms as bonds break and form, in simple reactions. This showed that the moment of change can be filmed."
       },
       {
        "who": "Chemists who study large molecules",
@@ -2258,7 +2258,7 @@
      "who": "The metalworkers of Zawar, Rajasthan, and the crucible steel makers of South India",
      "when": "from about 2,000 years ago in the south (Kodumanal, Tamil Nadu); zinc at Zawar from about the twelfth century or earlier (dates debated)",
      "where": "Zawar near Udaipur, Rajasthan; Kodumanal in Tamil Nadu; Konasamudram in Telangana",
-     "text": "Zinc is hard to make. Its ore must be heated beyond the point where zinc boils, so the metal turns to a gas and burns away as soon as it meets air. At Zawar, in Rajasthan, workers found a way: they heated the ore in sealed clay pots set up with a cool collecting tube pointing downward, so the zinc vapour could run into a cooler pot and turn to liquid metal. Archaeologists have found the furnaces, the broken retorts and huge heaps of waste, which show that zinc was made here on a large scale. In the south, in places such as Kodumanal in Tamil Nadu and later at Konasamudram in Telangana, smiths packed iron and plant material in sealed clay crucibles and heated them, so the iron took in a little carbon and became steel; the result was called wootz in the English texts, ukku in Telugu and Kannada, and urukku in Tamil. Blades made from this steel were famous across the world, and were sold to Persia and then made into the famed swords of Damascus.",
+     "text": "Zinc is hard to make. Its ore must be heated beyond the point where zinc boils, so the metal turns to a gas and burns away as soon as it meets air. At Zawar, in Rajasthan, workers found a way: they heated the ore in sealed clay pots set up with a cool collecting tube pointing downward, so the zinc vapour could run into a cooler pot and turn to liquid metal. Archaeologists have found the furnaces, the broken retorts and huge heaps of waste, which show that zinc was made here on a large scale. In the south, evidence from places such as Kodumanal in Tamil Nadu (dated by different scholars to between about the third century BCE and the second century CE) and, much later, Konasamudram in Telangana shows smiths packing iron and plant material into sealed clay crucibles and heating them, so the iron took in a little carbon and became steel; the result was called wootz in the English texts, ukku in Telugu and Kannada, and urukku in Tamil. Blades made from this steel were famous across the world, and were sold to Persia and then made into the famed swords of Damascus.",
      "credit": "The smiths are unnamed. Europe's own zinc smelting began in Bristol in the 1730s, and some historians think the Indian method influenced it, though this is debated. Michael Faraday and others in Britain tried to copy wootz in the early 1800s, and for a long time European metallurgists could not match it."
     },
     {
@@ -2558,7 +2558,7 @@
      "type": "people",
      "who": "Stephanie Kwolek and Rajagopalan Vasudevan",
      "when": "Kwolek 1923 to 2014; Vasudevan, active from the early 2000s",
-     "where": "Pennsylvania, USA; Madurai, Tamil Nadu",
+     "where": "Delaware, USA; Madurai, Tamil Nadu",
      "text": "In 1965 the American chemist Stephanie Kwolek, working at the DuPont company, found a thin cloudy liquid made of a polymer when she was looking for a strong light fibre. The story is told that others thought it was a failure, but she persuaded the technician to spin it, and it made a fibre stronger, weight for weight, than steel: Kevlar. It is used in bullet-resistant vests, ropes and sports gear. In Madurai, in Tamil Nadu, the chemistry professor Rajagopalan Vasudevan of the Thiagarajar College of Engineering found that waste plastic, shredded and melted into the hot stone and tar used for road-making, makes roads stronger and puts the waste to work. Many kilometres of roads in India have been built this way, and he was honoured with the Padma Shri in 2018.",
      "credit": "The people who collect, sort and sell most of India's waste plastic are waste pickers, mostly poor and often women and children, and they are seldom named as part of the story of recycling."
     },
@@ -3061,7 +3061,7 @@
      "when": "Sohonie 1911 to 1998; Menten 1879 to 1960",
      "where": "Indore, Bangalore and Cambridge; Ontario, Berlin and Pittsburgh",
      "text": "Kamala Sohonie studied chemistry at Bombay and applied to the Indian Institute of Science in Bangalore, where, it is reported, the director C. V. Raman at first refused to take her because she was a woman. She did not give up: she asked again and was taken on, on probation. She went on to Cambridge, where in 1939 she earned a PhD for work on enzymes in plants, including a cell enzyme found in all plants she tested. Back in India she studied the nutrition of everyday food; one of her projects was neera, the sweet sap from palm trees, which she showed is rich in vitamins and can help children who do not get enough food. Maud Menten, a Canadian doctor and scientist, worked in Berlin in 1913 with Leonor Michaelis, and the Michaelis–Menten equation they gave still describes how the speed of an enzyme changes with how much of its food is around. She later made important findings on the kidney and the blood.",
-     "credit": "Kamala Sohonie is said to have been the first Indian woman to earn a doctorate in a science subject; she had to protest to be allowed in. Menten spent much of her life teaching and working in jobs with lower rank and pay than her ability deserved, and the equation carries Michaelis's name first. Alice Chien, a scientist in the USA, in 1976 isolated the heat-proof enzyme from hot-spring bacteria that later made the PCR test possible, and her name is less known than the test's inventor's."
+     "credit": "Kamala Sohonie is often described as the first Indian woman to earn a PhD in a science subject (sources differ: Janaki Ammal took a doctorate in the USA in 1931); she had to protest to be allowed in. Menten spent much of her life teaching and working in jobs with lower rank and pay than her ability deserved, and the equation carries Michaelis's name first. Alice Chien, a scientist in the USA, in 1976 isolated the heat-proof enzyme from hot-spring bacteria that later made the PCR test possible, and her name is less known than the test's inventor's."
     },
     {
      "type": "history",
@@ -3283,7 +3283,7 @@
     {
      "type": "math",
      "title": "Very small amounts",
-     "text": "Chemists measure very small amounts of harmful stuff in water: milligrams (thousandths of a gram) or micrograms (millionths of a gram) per litre. A common limit for arsenic in drinking water, used by the World Health Organization and by India's standards, is 10 micrograms per litre. 1,000 micrograms make one milligram.",
+     "text": "Chemists measure very small amounts of harmful stuff in water: milligrams (thousandths of a gram) or micrograms (millionths of a gram) per litre. A common limit for arsenic in drinking water, used by the World Health Organization and named as the acceptable limit in India's standard, is 10 micrograms per litre. 1,000 micrograms make one milligram.",
      "worked": [
       {
        "t": "10 micrograms per litre. How many litres have 1,000 micrograms (1 milligram) at that level?",

@@ -386,7 +386,7 @@
       "eq": "0.002 × 5,000 = 10 mm"
      },
      {
-      "t": "So a bean (about 15 mm) is a little too big. A lentil is nearer",
+      "t": "So a bean (about 15 mm) is a little too big. A chickpea is nearer",
       "eq": "10 mm"
      }
     ],
@@ -1253,7 +1253,7 @@
    {
     "kind": "science",
     "t": "Blood groups and the Bombay group",
-    "text": "Red blood cells carry small sugar chains on their skin, like flags. Group A has one kind of flag, group B another, group AB both, and group O only the plain base, called H. The H base is made first, by a gene. The A and B flags are built on top of the H base. In 1952 Dr Y. M. Bhende and his colleagues in Bombay (now Mumbai) found people who cannot make the H base at all. They can carry the genes for A or B and still have no A or B flags, so a usual test says 'O'. They are called the Bombay group, and they can receive blood only from another person of the Bombay group. The group is found most often in India and nearby countries, and in Mumbai about 1 person in 10,000 has it. People and hospitals keep lists of volunteer donors who may travel far when a patient needs them.\n\nThis is why blood groups cannot be used to question a parent: there are exceptions, and tests can also be wrong. It is also why a donor card is worth keeping."
+    "text": "Red blood cells carry small sugar chains on their skin, like flags. Group A has one kind of flag, group B another, group AB both, and group O only the plain base, called H. The H base is made first, by a gene. The A and B flags are built on top of the H base. In 1952 Dr Y. M. Bhende and his colleagues in Bombay (now Mumbai) found people who cannot make the H base at all. They can carry the genes for A or B and still have no A or B flags, so a usual test says 'O'. They are called the Bombay group, and they can receive blood only from another person of the Bombay group. The group is found most often in India and nearby countries, and in India about 1 person in 10,000 has it (studies in Mumbai give figures from about 1 in 7,600 to 1 in 13,000). People and hospitals keep lists of volunteer donors who may travel far when a patient needs them.\n\nThis is why blood groups cannot be used to question a parent: there are exceptions, and tests can also be wrong. It is also why a donor card is worth keeping."
    },
    {
     "kind": "maths",
@@ -1341,7 +1341,7 @@
   "level": 3,
   "idea": "DNA is so thin that nobody can see one molecule. But when a very great number of them are pulled out of a fruit and clump together, you can see the clump with your eyes. You will break open the cells, free the DNA, and make her appear.",
   "need": "3 ripe strawberries, or half a ripe banana; about 100 ml (half a cup) of water; 1 teaspoon of dish-washing liquid; a pinch of salt; a zip bag or a bowl and a fork; a coffee filter, a clean thin cotton cloth or a tea strainer; two narrow clear glasses; a wooden stick or toothpick; a small amount (about 50 ml) of rubbing alcohol (isopropyl) or surgical spirit from a chemist, kept in the freezer for at least an hour; a ruler and a notebook",
-  "about": "You will pull the DNA out of a strawberry, with a grown-up. It takes about 30 minutes. The easy way is to do it once and watch what appears. The harder way is a fair test: do it three times, changing only one thing each time (a cold or a warm spirit, a strawberry or a banana), and measure the white layer with a ruler. The spirit catches fire very easily and is harmful to swallow or breathe for long, so a grown-up pours it, far from any flame, stove, candle or incense. Nobody tastes anything in this project.",
+  "about": "You will pull the DNA out of a strawberry, with a grown-up. It takes about 30 minutes. The easy way is to do it once and watch what appears. The harder way is a fair test: do it three times, changing only one thing each time (a cold or a warm spirit, a strawberry or a banana), and measure the white layer with a ruler. The spirit catches fire very easily and is harmful to swallow or breathe for long, so a grown-up pours it, far from any flame, stove, candle or incense, in an airy room. Nobody tastes anything in this project, and anyone who is allergic to strawberries or bananas should not handle that fruit.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -2104,7 +2104,7 @@
   },
   "steps": [
    {
-    "t": "Choose two lines and describe them. A line is seeds of one kind. Use whole dried peas, rajma or lobia, or tomato seeds, of two kinds that look different: for example a red and a speckled rajma, or two kinds of tomato. Get them from a farmer, a seed-keeper, a neighbour or a grain shop. Look at the label: seeds called 'hybrid' or 'F1' are a mix of two parent lines, and their children will not come true. They are good fun to grow, but not for this project. For each line, write the colour, the shape, the length of 10 seeds in millimetres, and who grew them.",
+    "t": "Choose two lines and describe them. A line is seeds of one kind. Use whole dried peas, rajma or lobia, or tomato seeds, of two kinds that look different: for example a red and a speckled rajma, or two kinds of tomato. Get them from a farmer, a seed-keeper, a neighbour or a grain shop. Look at the label: seeds called 'hybrid' or 'F1' are a mix of two parent lines, and their children will not come true. They are good fun to grow, but not for this project. Seed sold for sowing is sometimes coated with a pink or blue chemical, and raw rajma and other beans are not safe to eat, so nobody eats or tastes these seeds, and everybody washes their hands after handling them. For each line, write the colour, the shape, the length of 10 seeds in millimetres, and who grew them.",
     "pic": {
      "k": "draw",
      "w": 200,

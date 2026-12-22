@@ -389,7 +389,7 @@ Object.assign(MOSIM, {
           ago >= 95
             ? `${ago} million years ago: India sits in the far south, beside Madagascar and Antarctica.`
             : ago > 50
-              ? `${ago} million years ago: ${ago >= 88 ? "India is about to part from Madagascar (that happened about 88 million years ago)." : "India has parted from Madagascar and travels north across the ocean, far faster than a plate moves today (very roughly 15 cm a year at its fastest)."}`
+              ? `${ago} million years ago: ${ago >= 88 ? "India is about to part from Madagascar (that happened about 88 million years ago)." : "India has parted from Madagascar and travels north across the ocean, far faster than a plate moves today (sources differ: very roughly 15 to 18 cm a year at its fastest)."}`
               : ago === 50
                 ? "About 50 million years ago India meets Asia. (Studies put the first touch anywhere from about 55 to 40 million years ago.)"
                 : ago > 0

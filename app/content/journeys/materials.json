@@ -542,7 +542,7 @@
     {
      "type": "history",
      "title": "Wootz, zinc and the long Indian lead in metals",
-     "text": "Indian crucible steel was traded far across Asia, and Europeans, who saw blades from Damascus made from it, called the steel wootz. Michael Faraday and the cutler James Stodart studied it in London around 1820. A hoard of about 60 steel ingots was found at Konasamudram in Telangana and published in 2021. The ingots look alike, so they seem to have come from one big making. Evidence from Kodumanal in Tamil Nadu also hints at steel made in the south early on, but the dates are argued over.\n\nAt Zawar, in the Aravalli hills of Rajasthan, workers made zinc metal on a big scale by distillation, a hard trick: zinc boils away as vapour at the heat of the furnace, so it escapes unless it is caught. They put the ore in sealed clay tubes (retorts) in a furnace, and the zinc vapour dripped down into a cooler pot. The big phase of this at Zawar is dated to roughly the 1300s to the 1700s, with earlier mining there. Archaeologist Paul Craddock and Indian colleagues, including Hegde and Sonavane, studied the site.",
+     "text": "Indian crucible steel was traded far across Asia, and Europeans, who saw blades from Damascus made from it, called the steel wootz. Michael Faraday and the cutler James Stodart studied it in London around 1820. A hoard of about 60 steel ingots was found at Konasamudram in Telangana and published in 2021. The ingots look alike, so they seem to have come from one big making. Evidence from Kodumanal in Tamil Nadu also hints at steel made in the south early on, but the dates are argued over.\n\nAt Zawar, in the Aravalli hills of Rajasthan, workers made zinc metal on a big scale by distillation, a hard trick: zinc boils away as vapour at the heat of the furnace, so it escapes unless it is caught. They put the ore in sealed clay tubes (retorts) in a furnace, and the zinc vapour dripped down into a cooler pot. The big phase of this at Zawar is dated from roughly the 1100s to 1300s (sources differ) to the 1700s, with earlier mining there. Archaeologist Paul Craddock and Indian colleagues, including Hegde and Sonavane, studied the site.",
      "when": "from about 2,000 years ago to the 1700s"
     },
     {
@@ -551,7 +551,7 @@
      "views": [
       {
        "who": "Prof. R. Balasubramaniam of IIT Kanpur, and others",
-       "view": "The iron has a lot of phosphorus, about one percent, and the surface formed a thin, tight layer of iron compounds with phosphorus that protects the metal below. Rusting was fast in the first few years until the layer formed."
+       "view": "The iron has more phosphorus than most modern iron (analyses often give about a quarter of one percent), and the surface formed a thin, tight layer of iron compounds with phosphorus that protects the metal below. Rusting was fast in the first few years until the layer formed."
       },
       {
        "who": "Researchers who stress weather",
@@ -754,7 +754,7 @@
     {
      "type": "know",
      "title": "Clay: tiny plates, water and fire",
-     "text": "Clay is made of extremely small flat plates, so small that a pinch holds more than you can count. Water between the plates lets them slide over each other, which is why wet clay can be shaped. When the water leaves, the plates grip one another and the clay is stiff but fragile. Fire does more than dry it. It drives out the water that is part of the clay's own structure and joins the plates in a new tight network. Fired clay is called ceramic, from a Greek word for potter's clay.\n\nIn India, clay work is old and many-sided. Harappan potters made fired pots, bricks and tiny figures more than 4,000 years ago. Today the matka and the diya, the red terracotta of Bengal and Tamil Nadu, the black pottery of Longpi in Manipur, the blue pottery of Jaipur and the glazed pots of Khurja and Kutch each have their own way of making. Jaipur blue pottery is often described as made without common clay, using quartz powder and glass powder instead.\n\nIf you want to shape and fire your own, the Clay stream in this app shows how, with a grown-up for the fire.",
+     "text": "Clay is made of extremely small flat plates, so small that a pinch holds more than you can count. Water between the plates lets them slide over each other, which is why wet clay can be shaped. When the water leaves, the plates grip one another and the clay is stiff but fragile. Fire does more than dry it. It drives out the water that is part of the clay's own structure and joins the plates in a new tight network. Fired clay is called ceramic, from a Greek word for potter's clay.\n\nIn India, clay work is old and many-sided. Harappan potters made fired pots, bricks and tiny figures more than 4,000 years ago. Today the matka and the diya, the red terracotta of Bengal and Tamil Nadu, the black pottery of Longpi in Manipur, the blue pottery of Jaipur and the glazed pots of Khurja and Kutch each have their own way of making. Jaipur blue pottery is often described as made without the usual clay body, mostly from quartz powder and glass powder with only a little fuller's earth (multani mitti).\n\nIf you want to shape and fire your own, the Clay stream in this app shows how, with a grown-up for the fire.",
      "unit": "sci.materials.natural-and-made"
     },
     {
@@ -808,7 +808,7 @@
      "who": "The potters of Longpi, Manipur, and Katharine Blodgett",
      "when": "Longpi pottery: generations old; Blodgett: 1898 to 1979",
      "where": "Longpi village in Manipur, and the General Electric laboratory in New York, USA",
-     "text": "Longpi pottery, is made by Tangkhul Naga potters near Ukhrul in Manipur and is traditionally said to be women's work. The pots are black, shaped by hand without a wheel, and made from local clay mixed with a ground stone, which is said to help the pot take heat without cracking. Katharine Blodgett, the first woman to earn a physics doctorate at Cambridge, worked at General Electric. In 1938 she showed that glass covered with very thin layers of a soap-like film stopped glare: 'invisible' glass, a first non-reflective coating. Today's camera lenses and spectacle glasses work with the same idea.",
+     "text": "Longpi pottery is made by Tangkhul Naga potters near Ukhrul in Manipur, women and men (sources differ on who traditionally did it). The pots are black, shaped by hand without a wheel, and made from local clay mixed with a ground stone, which is said to help the pot take heat without cracking. Katharine Blodgett, the first woman to earn a physics doctorate at Cambridge, worked at General Electric. In 1938 she showed that glass covered with very thin layers of a soap-like film stopped glare: 'invisible' glass, a first non-reflective coating. Today's camera lenses and spectacle glasses work with the same idea.",
      "credit": "The Longpi potters' knowledge was passed down by hand, and few outsiders have written down the potters' own names or understanding. Blodgett worked beside the chemist Irving Langmuir. The film method carries both their names, but he won a Nobel prize (in 1932) and she did not."
     },
     {
@@ -1113,7 +1113,7 @@
      "who": "Kamaladevi Chattopadhyay",
      "when": "1903 to 1988",
      "where": "Mangaluru (Karnataka), Delhi and across India",
-     "text": "Kamaladevi Chattopadhyay was a freedom fighter and the leader who worked to save India's hand crafts after independence. In the early 1950s she led the All India Handicrafts Board and helped build the Indian Cooperative Union. She travelled to weavers, potters and dyers, many of whom had lost their markets and homes, and helped them to find work, fair pay and customers. Craft traditions such as Kalamkari, Pochampally weaving and Toda embroidery are linked to her efforts.",
+     "text": "Kamaladevi Chattopadhyay was a freedom fighter and the leader who worked to save India's hand crafts after independence. In the early 1950s she led the All India Handicrafts Board and helped build the Indian Cooperative Union. She travelled to weavers, potters and dyers, many of whom had lost their markets and homes, and helped them to find work, fair pay and customers. Craft traditions such as Kalamkari are linked to her efforts.",
      "credit": "She is sometimes credited with the whole revival of handloom in India. In fact many others took part, including Pupul Jayakar, and the weavers, spinners and dyers themselves. The credit belongs to them as well."
     },
     {
@@ -1436,7 +1436,7 @@
     {
      "type": "history",
      "title": "Living bridges, a famous famine and a light bulb",
-     "text": "In the Khasi and Jaintia hills of Meghalaya, people have grown bridges from the roots of rubber figs (Ficus elastica). They guide the roots across a river, often with bamboo or areca palm trunks as a frame, and over years the roots thicken and fuse. Some are said to be hundreds of years old. The trees keep growing and mending the bridge themselves. Khasi and Jaintia farmers have also used long bamboo pipes for a drip irrigation system to carry water to plants, a method told of as around 200 years old.\n\nBamboo has a hidden cycle. Many kinds flower together only once in decades and then die. In Mizoram a bamboo flowering, called mautam, comes about every 48 years. Bamboo seed feeds rats, which multiply, and then eat the farmers' crops. The mautam of 1958 to 1959 brought a famine, and some historians link the anger about slow government help to the rise of the Mizo movement that followed.\n\nIn 1879 and 1880, Thomas Edison's team found that a thread of carbonised bamboo made a long-lasting filament for his light bulb.",
+     "text": "In the Khasi and Jaintia hills of Meghalaya, people have grown bridges from the roots of rubber figs (Ficus elastica). They guide the roots across a river, often with bamboo or areca palm trunks as a frame, and over years the roots thicken and fuse. Some are said to be hundreds of years old. The trees keep growing and mending the bridge themselves. Khasi and Jaintia farmers have also used long bamboo pipes for a drip irrigation system to carry water to plants, a method told of as around 200 years old.\n\nBamboo has a hidden cycle. Many kinds flower together only once in decades and then die. In Mizoram a bamboo flowering, called mautam, comes about every 48 years. Bamboo seed feeds rats, which multiply, and then eat the farmers' crops. The mautam of 1958 to 1959 brought a famine, and some historians link the anger about slow government help to the rise of the Mizo movement that followed.\n\nIn 1879 and 1880, after testing many plant fibres, Thomas Edison's team found that a thread of carbonised bamboo made a long-lasting filament for his light bulb.",
      "when": "1800s to 1958"
     },
     {
@@ -1579,7 +1579,7 @@
        "unit": "words"
       }
      ],
-     "safety": "Rubber bands can snap back at your eyes. Hold them below your face. A grown-up does all the hot milk work."
+     "safety": "Rubber bands can snap back at your eyes. Hold them below your face. A grown-up does all the hot milk work. Do not eat the pressed curd, and throw it away if it smells or grows mould."
     },
     {
      "type": "predict",
@@ -2468,7 +2468,7 @@
          5,
          5
         ],
-        "say": "Steel passes heat far faster than wood, tens of times. A steel spoon in a hot dal warms up quickly."
+        "say": "Steel passes heat far faster than wood, hundreds of times. A steel spoon in a hot dal warms up quickly."
        },
        {
         "at": [
@@ -2933,7 +2933,7 @@
       ]
      },
      "do": "Slide the pile of layers from none to three million and read the thickness.",
-     "see": "A pencil mark is a pile of millions of sheets of carbon. A single sheet is incredibly thin. Thickness is a big part of why it behaves so differently."
+     "see": "A pencil lead is a pile of millions of sheets of carbon. A single sheet is incredibly thin. Thickness is a big part of why it behaves so differently."
     },
     {
      "type": "know",
@@ -2952,7 +2952,7 @@
      "who": "Rosalind Franklin, Dheepa Srinivasan and C. N. R. Rao",
      "when": "Franklin: 1920 to 1958; Srinivasan: today; Rao: born 1934",
      "where": "Paris and London; the Indian Institute of Science, Bengaluru, and industry",
-     "text": "Rosalind Franklin is best known for her X-ray pictures of DNA. Before that, in Paris in the late 1940s, she studied carbon and coal and showed there are two kinds of carbon, one that turns into graphite when heated and one that does not. Dheepa Srinivasan studied metallurgy at the Indian Institute of Science in Bengaluru and works on metal additive manufacturing in industry, and she was named the 2020 Woman Engineer of the Year (industry category) by the Indian National Academy of Engineering. C. N. R. Rao, a chemist born in Bengaluru, has spent a lifetime on solid materials such as metal oxides and tiny particles, and was given the Bharat Ratna in 2013.",
+     "text": "Rosalind Franklin is best known for her X-ray pictures of DNA. Before that, in Paris in the late 1940s, she studied carbon and coal and showed there are two kinds of carbon, one that turns into graphite when heated and one that does not. Dheepa Srinivasan studied metallurgy at the Indian Institute of Science in Bengaluru and works on metal additive manufacturing in industry, and she was named the 2020 Woman Engineer of the Year (industry category) by the Indian National Academy of Engineering. C. N. R. Rao, a chemist born in Bengaluru, has spent a lifetime on solid materials such as metal oxides and tiny particles, and was named for the Bharat Ratna in 2013.",
      "credit": "Franklin's DNA photograph was shown to others without her knowledge, and her carbon work is less known. In Indian science, women materials engineers are few, and many are still told they do not belong in the foundry or the lab. Their numbers are growing."
     },
     {

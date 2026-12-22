@@ -435,7 +435,7 @@
     "kind": "science",
     "t": "What Rutherford's helpers saw, and what it showed",
     "unit": "sci.the-very-small.inside-the-atom",
-    "text": "In 1909 Hans Geiger and Ernest Marsden, in Manchester, aimed fast, positively charged pieces called alpha particles at a very thin sheet of gold. They counted tiny flashes on a screen in a dark room. Nearly all the alpha particles went straight through, bent only a little. A very few, roughly one in eight thousand in the first tests, came right back. Ernest Rutherford worked out in 1911 what this means. If most go through but a very few bounce back hard, then almost all of each atom is not in the way, and a very tiny, heavy, positively charged centre is. We call that centre the nucleus.\n\nThis is what you did with marbles. Most lanes went straight. A few turned. The few that turned told you where the hidden thing was. The size of the hidden thing came from counting how often marbles hit it, and the shape from the angles they bounced.\n\nA model is a help, not the real thing. Marbles bounce by touching. An alpha particle and a nucleus both carry positive charge, so they push each other apart without touching, like two magnets turned the wrong way round. The idea of the game is right: send something in, watch what comes out, work out what must be there. The picture of billiard balls is only a way to hold the idea."
+    "text": "In 1909 Hans Geiger and Ernest Marsden, in Manchester, aimed fast, positively charged pieces called alpha particles at very thin metal sheets, gold among them. They counted tiny flashes on a screen in a dark room. Nearly all the alpha particles went straight through, bent only a little. A very few, roughly one in eight thousand in the first tests (with platinum), came right back. Ernest Rutherford worked out in 1911 what this means. If most go through but a very few bounce back hard, then almost all of each atom is not in the way, and a very tiny, heavy, positively charged centre is. We call that centre the nucleus.\n\nThis is what you did with marbles. Most lanes went straight. A few turned. The few that turned told you where the hidden thing was. The size of the hidden thing came from counting how often marbles hit it, and the shape from the angles they bounced.\n\nA model is a help, not the real thing. Marbles bounce by touching. An alpha particle and a nucleus both carry positive charge, so they push each other apart without touching, like two magnets turned the wrong way round. The idea of the game is right: send something in, watch what comes out, work out what must be there. The picture of billiard balls is only a way to hold the idea."
    },
    {
     "kind": "science",
@@ -479,14 +479,14 @@
     "kind": "people",
     "who": "Ernest Marsden and Hans Geiger",
     "t": "The counters in the dark room",
-    "text": "Ernest Marsden was 20 years old and had not yet finished his degree. Rutherford wanted to give him a small project to learn on, and suggested he check whether any alpha particles came backwards off a metal sheet. Nobody thought any would. Marsden looked, and found them. He and Geiger then counted carefully and published the result in 1909 under their two names.\n\nRutherford said later that it was the most incredible thing that had happened to him in his life, as if you fired a huge shell at a sheet of tissue paper and it came back and hit you. Marsden later moved to New Zealand and worked in science there for the rest of his life.",
+    "text": "Ernest Marsden was about 20 years old and had not yet finished his degree. Rutherford wanted to give him a small project to learn on, and suggested he check whether any alpha particles came backwards off a metal sheet. Nobody thought any would. Marsden looked, and found them. He and Geiger then counted carefully and published the result in 1909 under their two names.\n\nRutherford said later that it was the most incredible thing that had happened to him in his life, as if you fired a huge shell at a sheet of tissue paper and it came back and hit you. Marsden later moved to New Zealand and worked in science there for the rest of his life.",
     "credit": "This is nearly always called 'Rutherford's gold foil experiment'. Rutherford asked the question and explained the answer; the watching and counting, flash by flash in the dark, were done by Geiger and Marsden."
    },
    {
     "kind": "people",
     "who": "Marietta Blau and Bibha Chowdhuri",
     "t": "Two women who read the tracks of particles nobody can see",
-    "text": "A fast particle passing through a photographic plate leaves a faint line of dark grains. Marietta Blau, in Vienna, with Hertha Wambacher, developed this plate method. Blau was Jewish and had to flee in 1938, and she lost her place in research.\n\nBibha Chowdhuri was the only woman in her master's class in physics at Calcutta University. With D. M. Bose she carried plates up to Darjeeling and higher to Sandakphu, left them for months, and then studied the tracks under a microscope. From the tracks they worked out the mass of a new kind of particle, about 200 times the mass of an electron, and published the results in the journal Nature in 1941 and 1942. They could not go further, because in the Second World War none of the more sensitive plates could be had in India. In England Cecil Powell used the same method with better plates and in 1947 found the particle called the pion. He received the Nobel Prize in 1950.\n\nChowdhuri later took her PhD in Manchester and in 1949 became the first woman researcher at the Tata Institute of Fundamental Research. She received no major award. In 2019 a star was named Bibha after her.",
+    "text": "A fast particle passing through a photographic plate leaves a faint line of dark grains. Marietta Blau, in Vienna, with Hertha Wambacher, developed this plate method. Blau was Jewish and had to flee in 1938, and she lost her place in research.\n\nBibha Chowdhuri was the only woman in her master's class in physics at Calcutta University. With D. M. Bose she carried plates up to Darjeeling and higher to Sandakphu, left them for months, and then studied the tracks under a microscope. From the tracks they worked out the mass of a new kind of particle, a few hundred times the mass of an electron (their estimates ran from roughly 200 to 340), and published the results in the journal Nature in 1941 and 1942. They could not go further, because in the Second World War none of the more sensitive plates could be had in India. In England Cecil Powell used the same method with better plates and in 1947 found the particle called the pion. He received the Nobel Prize in 1950.\n\nChowdhuri later took her PhD in Manchester and in 1949 became the first woman researcher at the Tata Institute of Fundamental Research. She received no major award. In 2019 a star was named Bibha after her.",
     "credit": "Powell named Bose and Chowdhuri's work in his own book, but his prize was not shared with them. Schrödinger proposed Marietta Blau for the Nobel Prize, and she never received it."
    },
    {
@@ -1211,7 +1211,7 @@
     }
    },
    {
-    "t": "The last rung is a question mark. For a quark, and for an electron, nobody has measured a size. Experiments say that if a quark has any size at all, it is smaller than about 10⁻¹⁸ m, a thousand times smaller again than a proton. Write: 'no size found yet' on the bottom of your ladder, with 'smaller than 10⁻¹⁸ m'. Colour the whole ladder and put it where you will see it.",
+    "t": "The last rung is a question mark. For a quark, and for an electron, nobody has measured a size. Experiments say that if a quark has any size at all, it is smaller than about 10⁻¹⁸ m (newer collider results push the limit lower still), about a thousand times smaller than a proton. Write: 'no size found yet' on the bottom of your ladder, with 'smaller than 10⁻¹⁸ m'. Colour the whole ladder and put it where you will see it.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -1561,7 +1561,7 @@
     }
    },
    {
-    "t": "Look through the window. Point the slit at a lamp, an LED torch or the bright sky, but not at the Sun: never look at the Sun, with this tube or anything else. Look through the window and move the tube a little until you see a band of colours beside the slit. That band is a spectrum. Draw it with your coloured pencils, from the red end to the violet end.",
+    "t": "Look through the window. Point the slit at a lamp, an LED torch or the bright sky, but not at the Sun: never look at the Sun, with this tube or anything else, and never point it at a laser. Look through the window and move the tube a little until you see a band of colours beside the slit. That band is a spectrum. Draw it with your coloured pencils, from the red end to the violet end.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -1608,7 +1608,7 @@
     }
    },
    {
-    "t": "Compare the lights. Look at a window with the bright sky, a warm lamp, an LED bulb, a tube-light or a phone screen. Do not touch hot bulbs. Which ones give a smooth band with every colour? Which give a band with gaps, or only a few bright lines? Draw each and label it. A tube-light or a small energy-saving bulb should show a few bright lines, not a smooth band.",
+    "t": "Compare the lights. Look at a window with the bright sky, a warm lamp, an LED bulb, a tube-light or a phone screen. Do not touch hot bulbs. Which ones give a smooth band with every colour? Which give a band with gaps, or only a few bright lines? Draw each and label it. An old-style glass tube-light or a small energy-saving bulb (CFL) should show a few bright lines, not a smooth band. A flat LED tube-light will give a smooth band, like an LED bulb.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1687,7 +1687,7 @@
     "kind": "maths",
     "t": "How far does each colour bend?",
     "unit": "sci.light.colour",
-    "text": "For a grating, the sine of the bending angle equals the wavelength divided by the gap between lines. The gap is 1.6 micrometres, which is 1,600 nanometres. Sine is the number your calculator gives with the sin key. To find the angle from the sine, press inverse sin, written sin⁻¹ or asin.",
+    "text": "For a grating, the sine of the bending angle equals the wavelength divided by the gap between lines. The gap is 1.6 micrometres, which is 1,600 nanometres, for a CD. (A DVD's gap is 0.74 micrometres, so its rainbow spreads wider: use a CD for these sums.) Sine is the number your calculator gives with the sin key. To find the angle from the sine, press inverse sin, written sin⁻¹ or asin.",
     "worked": [
      {
       "t": "Red light of 700 nm: sine of the angle",
@@ -1698,7 +1698,7 @@
       "eq": "about 26 degrees"
      },
      {
-      "t": "Violet of 450 nm: sine",
+      "t": "Blue-violet of 450 nm: sine",
       "eq": "450 ÷ 1,600 = 0.28 → about 16 degrees"
      }
     ],
@@ -2168,7 +2168,7 @@
     ],
     "ask": [
      {
-      "q": "A torch sends a thousandth of this, a tenth of a watt. How many packets each second?",
+      "q": "A torch sends a tenth of this, a tenth of a watt. How many packets each second?",
       "a": "About 2.8 × 10¹⁷.",
       "hint": "Divide by 10."
      },
@@ -2189,7 +2189,7 @@
     "kind": "people",
     "who": "Satyendra Nath Bose",
     "t": "The lecturer whose counting Einstein sent to print",
-    "text": "S. N. Bose was a 30-year-old lecturer. While preparing to teach his students Planck's law of glowing things, he grew unhappy with every proof in the books, because each one mixed the new idea of packets with the old idea of smooth waves. He found a proof that used photons alone. The key was a new way of counting: he treated photons of the same colour as so completely alike that it makes no sense to ask which one is which.\n\nA leading British journal turned his paper down. So in June 1924 Bose posted it to Einstein, whom he had never met, and asked whether, if Einstein thought it worth printing, he would arrange for it to appear in a German journal. Einstein saw at once what it was. He translated it into German himself, sent it in under Bose's name, and added a note saying that it was an important step forward. Every particle that follows Bose's counting is now called a boson, in his honour. Bose taught in Bengali as well as English, and argued all his life that science should be taught in the language a child speaks at home.",
+    "text": "S. N. Bose was a 30-year-old lecturer. While preparing to teach his students Planck's law of glowing things, he grew unhappy with every proof in the books, because each one mixed the new idea of packets with the old idea of smooth waves. He found a proof that used photons alone. The key was a new way of counting: he treated photons of the same colour as so completely alike that it makes no sense to ask which one is which.\n\nBy the usual account, a leading British journal turned his paper down. So in June 1924 Bose posted it to Einstein, whom he had never met, and asked whether, if Einstein thought it worth printing, he would arrange for it to appear in a German journal. Einstein saw at once what it was. He translated it into German himself, sent it in under Bose's name, and added a note saying that it was an important step forward. Every particle that follows Bose's counting is now called a boson, in his honour. Bose taught in Bengali as well as English, and argued all his life that science should be taught in the language a child speaks at home.",
     "credit": "Bose was proposed for the Nobel Prize several times and never received it, though several prizes have gone to work that rests on his."
    },
    {
@@ -2635,7 +2635,7 @@
     "kind": "people",
     "who": "Chien-Shiung Wu",
     "t": "The most careful experimenter on radioactive decay",
-    "text": "Wu's father had founded a school for girls at a time when few girls in China were sent to school, and she was one of its first pupils. By the 1950s she was known as the most careful experimenter in the world on the kind of radioactive decay in which a nucleus throws out an electron.\n\nIn 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, asked a question everyone thought was already settled. If you watch any process in a mirror, does the mirror version also obey the laws of nature? She designed the test and, with a team in Washington, cooled radioactive cobalt to a few thousandths of a degree above the coldest temperature possible, lined up its nuclei with a magnet, and counted the electrons flying out along the magnet and against it. If nature could not tell left from right, the two counts would be equal. They were not.",
+    "text": "Wu's father had founded a school for girls at a time when few girls in China were sent to school, and she was one of its first pupils. By the 1950s she was known as the most careful experimenter in the world on the kind of radioactive decay in which a nucleus throws out an electron.\n\nIn 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, asked a question everyone thought was already settled. If you watch any process in a mirror, does the mirror version also obey the laws of nature? She designed the test and, with a team in Washington, cooled radioactive cobalt to about a hundredth of a degree or less above the coldest temperature possible, lined up its nuclei with a magnet, and counted the electrons flying out along the magnet and against it. If nature could not tell left from right, the two counts would be equal. They were not.",
     "credit": "Lee and Yang received the Nobel Prize in 1957. Wu, whose experiment proved them right, was not included. In 1978 she was given the first Wolf Prize in Physics."
    },
    {

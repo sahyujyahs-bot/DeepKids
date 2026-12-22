@@ -5,7 +5,7 @@
   "level": 1,
   "idea": "Wind is moving air, and moving air pushes. A paper blade set at a slant takes that straight push and turns it into a spin.",
   "need": "one square of paper 15 cm by 15 cm (gift paper or an old calendar page is stiff enough), a pencil with an eraser on the end, one pin or a brass paper fastener, a bead or a button, a ruler, scissors, a pen, a clock or phone with seconds, a notebook",
-  "about": "You will make a paper pinwheel, the kind sold at fairs, and find out what turns it. It takes 30 minutes to make, and the tests spread over three days. The easy way is to make one pinwheel and watch it turn in a breeze. The harder way is to make two and count the turns, so that you can say which is better. A grown-up pushes the pin in. The pin is the only sharp thing.",
+  "about": "You will make a paper pinwheel, the kind sold at fairs, and find out what turns it. It takes 30 minutes to make, and the tests spread over three days. The easy way is to make one pinwheel and watch it turn in a breeze. The harder way is to make two and count the turns, so that you can say which is better. A grown-up pushes the pin in. Take care with the pin and the scissors: they are the sharp things.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -168,7 +168,7 @@
     }
    },
    {
-    "t": "Pin it. A grown-up pushes the pin through the four bent corners and the middle, then through the bead, and into the pencil's eraser. Leave a little room so that the pinwheel can turn: if it grips the pin it will not spin. Hold the pencil and puff on the blades. If it does not turn, back the pin out a little.",
+    "t": "Pin it. A grown-up pushes the pin through the four bent corners and the middle, then through the bead, and into the pencil's eraser. Keep the pin and the bead away from mouths and from small children. Leave a little room so that the pinwheel can turn: if it grips the pin it will not spin. Hold the pencil and puff on the blades. If it does not turn, back the pin out a little.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -376,7 +376,7 @@
     "kind": "history",
     "t": "People have used the wind for a very long time",
     "when": "dates uncertain",
-    "text": "Sailors had been using the wind for thousands of years before anyone built a windmill. A wheel that the wind turns, to do work on land, is harder to date. The earliest windmills that we have records for stood in the east of Iran and the west of Afghanistan, in the region called Khorasan. They turned on a straight pole standing upright, with sails around it. A writer of the time mentioned them in the 9th century CE. People who study the question say the invention was somewhere around 700 to 900 CE, and that no one knows who first made one.\n\nWindmills with sails like a pinwheel, turning on a horizontal pole, appear in northern Europe in the 12th century. It is not settled whether that idea travelled from Persia or was worked out again by someone else. A Greek writer, Hero of Alexandria, described a wind-turned wheel in the first century CE, but historians are not sure whether it was a working machine or a toy."
+    "text": "Sailors had been using the wind for thousands of years before anyone built a windmill. A wheel that the wind turns, to do work on land, is harder to date. The earliest windmills that we have records for stood in the east of Iran and the west of Afghanistan, in the region called Khorasan. They turned on a straight pole standing upright, with sails around it. Writers of the 10th century, such as al-Masudi, described them there, and some sources place them in the region as early as the 9th century CE. People who study the question say the invention was somewhere around 700 to 900 CE, and that no one knows who first made one.\n\nWindmills with sails like a pinwheel, turning on a horizontal pole, appear in northern Europe in the 12th century. It is not settled whether that idea travelled from Persia or was worked out again by someone else. A Greek writer, Hero of Alexandria, described a wind-turned wheel in the first century CE, but historians are not sure whether it was a working machine or a toy."
    },
    {
     "kind": "people",
@@ -503,7 +503,7 @@
     }
    },
    {
-    "t": "Add weight to the wing tips. Tape one coin to the tip of each wing, one on each side, on the back. Use the same coin on both sides. Coins that are not the same would tip the bird over. Press the tape down well.",
+    "t": "Add weight to the wing tips. Tape one coin to the tip of each wing, one on each side, on the back. Use the same coin on both sides. Coins that are not the same would tip the bird over. Keep coins out of mouths and away from small children. Press the tape down well.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -695,7 +695,7 @@
    {
     "kind": "science",
     "t": "Balance point, and why the bird stays up",
-    "text": "Every thing has a balance point. Scientists call it the centre of mass. It is the one point where all of the thing seems to sit, as if all its weight were gathered in a tiny dot. For an even, flat card shape, the point is in the middle of the shape. For your bird, the coins on the wings pull the point far forward, and a little below the beak.\n\nWhen the balance point hangs below the place a thing rests, the thing is steady. Tip the bird a little, and her balance point swings up on one side. Gravity then pulls the point back down, past the middle, and she rocks to and fro until the rocking dies away. If the balance point were above the beak, the same tip would make her fall.\n\nA tall thing on a small base, like a stack of coins, topples because its balance point is high. A wide, heavy base keeps the point low and the thing stays up. The same idea works for a cyclist on a bicycle and for a person on one leg.",
+    "text": "Every thing has a balance point. Scientists call it the centre of mass. It is the one point where all of the thing seems to sit, as if all its weight were gathered in a tiny dot. For an even, flat card shape such as a circle or a rectangle, the point is in the middle of the shape. For your bird, the coins on the wings pull the point far forward, and a little below the beak.\n\nWhen the balance point hangs below the place a thing rests, the thing is steady. Tip the bird a little, and her balance point swings up on one side. Gravity then pulls the point back down, past the middle, and she rocks to and fro until the rocking dies away. If the balance point were above the beak, the same tip would make her fall.\n\nA tall thing on a small base, like a stack of coins, topples because its balance point is high. A wide, heavy base keeps the point low and the thing stays up. The same idea works for a cyclist on a bicycle and for a person on one leg.",
     "unit": "sci.forces.balanced-forces",
     "pic": {
      "k": "draw",
@@ -1477,13 +1477,13 @@
     "kind": "history",
     "t": "Calder and the name 'mobile'",
     "when": "1926 to 1976",
-    "text": "Alexander Calder was born in Philadelphia in 1898 into a family of artists: his mother, Nanette Lederer, was a painter and his father, Alexander Stirling Calder, was a sculptor. In 1926 he began a tiny circus in Paris, made of wire, cloth, string and cork, which he could carry in suitcases and perform. After a visit to the studio of the painter Piet Mondrian in 1930 he turned to abstract art. In 1931 the artist Marcel Duchamp suggested the word 'mobile' for his early moving pieces. Calder's hanging sculptures made of shapes and wire became what most people mean by a mobile today. He died in New York in 1976."
+    "text": "Alexander Calder was born in 1898 in Pennsylvania, near Philadelphia, into a family of artists: his mother, Nanette Lederer, was a painter and his father, Alexander Stirling Calder, was a sculptor. In 1926 he began a tiny circus in Paris, made of wire, cloth, string and cork, which he could carry in suitcases and perform. After a visit to the studio of the painter Piet Mondrian in 1930 he turned to abstract art. In 1931 the artist Marcel Duchamp suggested the word 'mobile' for his early moving pieces. Calder's hanging sculptures made of shapes and wire became what most people mean by a mobile today. He died in New York in 1976."
    },
    {
     "kind": "people",
     "who": "Alexander Calder (1898 to 1976), and makers of hanging toys",
     "t": "Moving art that hangs from a thread",
-    "text": "Calder made a small brass duck, around 1907 as a child, with a curved base that let it rock. Some people call that duck his first mobile. As a grown man he made mobiles from wire and metal shapes that move with the air, and sometimes with a motor.",
+    "text": "Calder made a small brass duck in 1909, when he was a boy, with a curved base that let it rock. Some people call that duck his first mobile. As a grown man he made mobiles from wire and metal shapes that move with the air, and sometimes with a motor.",
     "credit": "People have hung balanced, turning ornaments in many places for much longer than the word 'mobile' has existed. Their makers are mostly not named. Calder is remembered because his work gave the idea its name."
    }
   ],
@@ -2283,7 +2283,7 @@
     "kind": "people",
     "who": "Hugh Blackburn, James Dean and Nathaniel Bowditch",
     "t": "The first V pendulum",
-    "text": "Hugh Blackburn was a professor of mathematics at the University of Glasgow. In 1844 he described the pendulum that hangs from a V of strings, now called the Blackburn pendulum. It draws curves with sand and belongs to the family of harmonograph machines. Nobody can say for certain who invented the harmonograph, and Blackburn is only the person most often named. The pendulum with two strings was first written about in 1815 by James Dean, and Nathaniel Bowditch worked out the maths of it in the same year.",
+    "text": "Hugh Blackburn, who later became a professor of mathematics at the University of Glasgow, was a student at Cambridge when, around 1844, he built the pendulum that hangs from a V of strings, now called the Blackburn pendulum. It draws curves with sand and belongs to the family of harmonograph machines. Nobody can say for certain who invented the harmonograph, and Blackburn is only the person most often named. The pendulum with two strings was first written about in 1815 by James Dean, and Nathaniel Bowditch worked out the maths of it in the same year.",
     "credit": "James Dean and Nathaniel Bowditch, who studied the V pendulum nearly thirty years before the name 'Blackburn' was put to it."
    },
    {
@@ -2432,7 +2432,7 @@
     }
    },
    {
-    "t": "Cut the shapes. Cut six shapes from the card, each about as big as your palm: circles, diamonds and triangles. Make some flat and some a little curved. Cover each shape with foil, shiny side out. Smooth the foil gently with the back of a spoon, so that it has no wrinkles. A smooth shape gives a clear spot. Crumple the foil on one of them, on purpose.",
+    "t": "Cut the shapes. Cut six shapes from the card, each about as big as your palm: circles, diamonds and triangles. Make some flat and some a little curved (a curved shiny shape can gather sunlight into a hot spot, so keep it away from curtains, paper and skin). Cover each shape with foil, shiny side out. Smooth the foil gently with the back of a spoon, so that it has no wrinkles. A smooth shape gives a clear spot. Crumple the foil on one of them, on purpose.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -3205,7 +3205,7 @@
     "kind": "history",
     "t": "Cams in machines and in toys",
     "when": "about 2,200 years ago to 1206",
-    "text": "Cams are old. Han-dynasty makers in China used them to lift the hammers of water-driven machines, more than 2,000 years ago, in the years between about 206 BCE and 8 CE. In the Greek-speaking world, makers built automata, figures that moved by themselves, run by water and by turning cams, from about the 3rd century BCE. In 1206 Al-Jazari, an engineer who worked in the north of Mesopotamia, wrote a book on clever machines that describes cams and camshafts in his automata. The date for each place is the earliest record we have, and earlier cams may have been made."
+    "text": "Cams are old. In China, tomb models and old texts show water-driven hammers from the Han dynasty, more than 2,000 years ago, and hammers like these are lifted by cams. In the Greek-speaking world, makers built automata, figures that moved by themselves, run by water and by turning cams, from about the 3rd century BCE. In 1206 Al-Jazari, an engineer who worked in the north of Mesopotamia, wrote a book on clever machines that describes cams and camshafts in his automata. The date for each place is the earliest record we have, and earlier cams may have been made."
    },
    {
     "kind": "people",

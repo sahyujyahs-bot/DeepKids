@@ -1013,7 +1013,7 @@
      "type": "history",
      "title": "Working backwards in old Indian books",
      "text": "Old Indian mathematics books have a name for working backwards: the rule of inversion. You are told what a character did to a number, such as 'multiplied by three, added three quarters of it, divided by seven…', and the answer, and you undo the steps from the end. Bhaskara II's Lilavati has problems like this, in verse. The verse puzzles speak to the reader in a friendly, teasing voice. To solve one you undo the steps from the end, one by one: exactly what you did today.",
-     "when": "in books from about 1,000 to 1,500 years ago"
+     "when": "in books from about 800 to 1,500 years ago"
     },
     {
      "type": "open",
@@ -1021,7 +1021,7 @@
      "views": [
       {
        "who": "Christian Goldbach and Leonhard Euler (letter, 1742)",
-       "view": "Goldbach wrote to Euler that he believed every even number above 2 is the sum of two primes. People have tested it by computer for a huge number of cases and it has held every time."
+       "view": "In 1742 Goldbach wrote to Euler with a guess about sums of primes, and Euler's reply gave it the form we use now: every even number above 2 is the sum of two primes. People have tested it by computer for a huge number of cases and it has held every time."
       },
       {
        "who": "Mathematicians today",
@@ -1147,7 +1147,7 @@
       "₹300"
      ],
      "answer": 1,
-     "why": "₹110. The 5 km cost 5 × 12 = 60, and the starting charge of 50 is added once: 60 + 50 = 110. If you said 300 you multiplied 50 and 12 and 5 all together; the starting charge only happens once, it does not grow with the distance. (These prices are made up for the lesson. Real taxis and auto-rickshaws have their own rules, which change from city to city.)"
+     "why": "₹110. The 5 km cost 5 × 12 = 60, and the starting charge of 50 is added once: 60 + 50 = 110. If you said 3000 you multiplied 50 and 12 and 5 all together; the starting charge only happens once, it does not grow with the distance. (These prices are made up for the lesson. Real taxis and auto-rickshaws have their own rules, which change from city to city.)"
     },
     {
      "type": "play",
@@ -1521,12 +1521,12 @@
      "when": "1820 to 1910; her famous diagrams were made in the late 1850s",
      "where": "England; she nursed soldiers in the Crimean War (1854 to 1856)",
      "text": "Florence Nightingale was a nurse who was also very good at statistics. She collected figures on how many soldiers died of disease in army hospitals, and she turned the numbers into pictures that anyone could read. Her pictures helped to persuade people in power to clean up the hospitals. A picture of numbers changed what the rulers did. She is a good example of why we draw graphs: a table does not change minds as quickly as a picture.",
-     "credit": "Nightingale worked with a statistician, William Farr, and she is said to have been the first woman elected to the Royal Statistical Society; her skill as a mathematician is often forgotten behind the lamp of the story."
+     "credit": "Nightingale worked with a statistician, William Farr, and she was the first woman elected to the Royal Statistical Society, in 1858; her skill as a mathematician is often forgotten behind the lamp of the story."
     },
     {
      "type": "history",
      "title": "Where graphs came from",
-     "text": "The idea of placing a rule on a grid is often credited to René Descartes (a book in 1637), and, separately, to Pierre de Fermat. Their grids are why we still say 'Cartesian'. Earlier, a French scholar called Nicole Oresme (about 600 years ago) had drawn lines to show how a speed changes in time. The idea of a picture of a rule grew over a long time, with many people adding to it.",
+     "text": "The idea of placing a rule on a grid is often credited to René Descartes (a book in 1637), and, separately, to Pierre de Fermat. Their grids are why we still say 'Cartesian'. Earlier, a French scholar called Nicole Oresme (about 650 years ago) had drawn lines to show how a speed changes in time. The idea of a picture of a rule grew over a long time, with many people adding to it.",
      "when": "1350 to 1650"
     },
     {
