@@ -45,3 +45,7 @@ File: `materials.json`. Twelve sessions (feel, iron, fire, fibre, bamboo, chain,
 
 ## Open (stated honestly in the text)
 Why the Delhi pillar resists rust; what glass is deep down (Anderson 1995); Dhaka muslin; bamboo as "green steel"; bioplastics; old lime mortar additives; why old stone lasts; mud versus concrete houses; plastic recycling; graphene hype; local versus modern materials.
+
+## Wish animations (matter)
+- Iron (session 3, `steelatoms`): at most 13 carbon atoms are drawn, the printed ratio is calculated from the weight per cent. A simple picture; the sentence says real steel also depends on heating and cooling.
+- Chain (session 3, `rubberchains`): six chains in a flat picture; the pull is in made-up units from the inverse-Langevin rule.

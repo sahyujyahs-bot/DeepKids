@@ -101,3 +101,8 @@ Script checks: JSON parses; all unit links exist; every `{record}` reference mat
 ## Left open
 - No facts were looked up online. Everything marked M should be checked once by a person if exact figures matter.
 - The pictures were drawn by hand as path data and not viewed in the app. Please look at them once in the app.
+
+## Wish animations (matter)
+- Rainbow (session 3, `raindrop`): the five colours bend by their true amounts (red leaves at about 42.4°, violet about 40.5°). The bow top is Sun height taken from 42°. Calculated. A simple picture of one drop.
+- Colour (session 3, `lightmix`): light adds, paint takes away; screen and multiply blends. The words name each overlap.
+- Eclipse (session 3, `eclipseline`): the top view is a cartoon, not to scale; the lower view and the two bars are true to scale. Hit and miss are calculated from the tilt and the Moon's place (the shadow is about 6.7 thousand km wide at the tilt of 1°).

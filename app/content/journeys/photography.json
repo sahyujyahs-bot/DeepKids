@@ -1768,12 +1768,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "pixelsensor",
       "label": "Squares across a square picture",
       "min": 4,
       "max": 400,
       "start": 32,
-      "unit": "squares",
       "show": [
        {
         "at": [
@@ -1805,9 +1804,8 @@
        }
       ]
      },
-     "do": "Slide from a few squares to many squares and watch what the picture can show.",
-     "see": "More squares means more detail, but there is a limit to what your eye can tell apart. Past that limit, extra squares make the file bigger without changing how it looks to you.",
-     "wish": "A sensor close-up. The child taps one square of a coloured grid, and sees its number of counted light particles, then watches the photograph made from all the numbers. The grid shows the red, green and blue filters laid over the squares."
+     "do": "Tap one square in the close-up, or a place on the photograph, to see what that square counted. Then slide from a few squares to many squares and watch what the picture can show.",
+     "see": "More squares means more detail, but there is a limit to what your eye can tell apart. Past that limit, extra squares make the file bigger without changing how it looks to you."
     },
     {
      "type": "know",

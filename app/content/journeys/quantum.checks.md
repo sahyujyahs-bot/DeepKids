@@ -48,3 +48,8 @@ Mainly maths: 1 (halving), 6 (Balmer's rule), 8 (chance, half-life, Bose's count
 - `grow` in session 1 counts in nanometres (300,000,000 at the start) because the sim shows only three decimal places, so centimetres would read 0 after about 15 halvings.
 - Wishes (3): session 5 `play` (two-gap pattern building dot by dot, with a detector switch); session 6 `know` (hydrogen energy ladder giving off coloured photons); session 9 `play` (a wave meeting a wall, with thickness and height sliders).
 - `unit` is also set on four `math` blocks (fractions, probability, number patterns, place value); if the app shows unit links only on `know` blocks these are simply ignored.
+
+## Wish animations (matter)
+- Slits (session 3, `twogaps`): dots come from the true two-slit pattern; the detector two-heap picture is a cartoon, said so on the page. Up to 5,000 dots, drawn in about a quarter of a second.
+- Colours (session 4, `hladder`): wavelengths from the Rydberg rule (656, 486, 434, 410 nm; 122 nm is ultraviolet and shown as invisible). Rung gaps are not to scale, said so.
+- Tunnel (session 3, `barrier`): the wall is made up (one in ten per layer at the middle setting). Fire 1,000 draws random counts, so the numbers change each time.

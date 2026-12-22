@@ -75,3 +75,7 @@ No flame, mains electricity, sharp tool or strong chemical handled by a child. H
 
 ## Left open
 The milk-plastic and cold-pack numbers (weights, drop in temperature) were not measured in a test run; the text asks the child to record their own. The sealed-bag test may show a gram lower because of air lift, and the text says so.
+
+## Wish animations (matter)
+- Dissolve (session 3, `sugarglass`): solubility tables for sugar and salt at 0 to 100 °C; dot speed is exaggerated and the sentence says so.
+- Molecules (session 3, `waterswarm`): flat 2-D picture of 24 molecules; hydrogen bonds drawn by distance. The sentence says a real drop has billions in three dimensions.

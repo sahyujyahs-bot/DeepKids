@@ -415,60 +415,19 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Water temperature",
-      "min": 0,
-      "max": 100,
-      "start": 20,
-      "unit": "°C",
+      "k": "sugarglass",
       "show": [
-       {
-        "at": [
-         0,
-         10
-        ],
-        "say": "Around 0 °C: sugar about 180 g in 100 g of water. Salt: about 36 g."
-       },
-       {
-        "at": [
-         11,
-         30
-        ],
-        "say": "Around 20 °C: sugar about 204 g in 100 g of water. Salt: about 36 g. Nearly six times as much sugar as salt."
-       },
-       {
-        "at": [
-         31,
-         50
-        ],
-        "say": "Around 40 °C: sugar about 238 g. Salt: about 36 to 37 g. The sugar number has grown by a sixth since 20 °C, the salt number has hardly moved."
-       },
-       {
-        "at": [
-         51,
-         70
-        ],
-        "say": "Around 60 °C: sugar about 287 g. Salt: about 37 to 38 g."
-       },
-       {
-        "at": [
-         71,
-         90
-        ],
-        "say": "Around 80 °C: sugar about 362 g. Salt: about 38 to 39 g."
-       },
        {
         "at": [
          91,
          100
         ],
-        "say": "Around 100 °C (boiling): sugar about 487 g. Salt: about 39 g. Hot water can hold vastly more sugar, which is how syrup for sweets is made."
+        "say": "Hot water can hold vastly more sugar, which is how syrup for sweets is made."
        }
       ]
      },
-     "do": "Slide the temperature up from 0 to 100. Read the sugar and the salt numbers in each band.",
-     "see": "Warming the water makes a huge difference to how much sugar it can hold, and almost none to salt. There is no rule that hot always holds more of everything: for salt it barely helps, and for gases such as the fizz in a cold drink it goes the other way. A solution that cannot take more is called saturated. These numbers are standard tables rounded to whole grams.",
-     "wish": "A picture of the water and the sugar as moving dots: as the temperature slider goes up the dots move faster, and the dots of sugar leave a heap at the bottom, until none are left or the glass is full."
+     "do": "Slide the temperature up from 0 to 100. Watch the dots move and the heap of sugar shrink while the heap of salt stays. Read the sugar and the salt numbers.",
+     "see": "Warming the water makes a huge difference to how much sugar it can hold, and almost none to salt. There is no rule that hot always holds more of everything: for salt it barely helps, and for gases such as the fizz in a cold drink it goes the other way. A solution that cannot take more is called saturated. These numbers are standard tables rounded to whole grams."
     },
     {
      "type": "know",
@@ -1274,80 +1233,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "fill",
-        "M20 26A8 8 0 1 0 36 26A8 8 0 1 0 20 26Z"
-       ],
-       [
-        "soft",
-        "M9.5 38A4.5 4.5 0 1 0 18.5 38A4.5 4.5 0 1 0 9.5 38Z"
-       ],
-       [
-        "soft",
-        "M37.5 38A4.5 4.5 0 1 0 46.5 38A4.5 4.5 0 1 0 37.5 38Z"
-       ],
-       [
-        "fill",
-        "M80 52A8 8 0 1 0 96 52A8 8 0 1 0 80 52Z"
-       ],
-       [
-        "soft",
-        "M69.5 64A4.5 4.5 0 1 0 78.5 64A4.5 4.5 0 1 0 69.5 64Z"
-       ],
-       [
-        "soft",
-        "M97.5 64A4.5 4.5 0 1 0 106.5 64A4.5 4.5 0 1 0 97.5 64Z"
-       ],
-       [
-        "thin",
-        "M47 38L72 60"
-       ],
-       [
-        "cut",
-        "M47 38L72 60"
-       ]
-      ],
-      "text": [
-       [
-        8,
-        10,
-        "water"
-       ],
-       [
-        76,
-        40,
-        "water"
-       ],
-       [
-        40,
-        78,
-        "the dotted pull"
-       ]
-      ],
-      "caption": "Two water molecules. A small hydrogen atom of the first is pulled towards the oxygen of the second. They gently rock together and apart.",
-      "moves": [
-       {
-        "item": 3,
-        "path": "M88 52 Q88 55 88 52",
-        "dur": 2,
-        "loop": true
-       }
-      ],
-      "spins": [],
-      "pulses": [
-       {
-        "item": 7,
-        "dur": 1.2
-       }
-      ]
+      "k": "waterswarm"
      },
-     "do": "Watch the two molecules pulse together. Find the dotted line that connects a hydrogen of one molecule to the oxygen of the other.",
-     "see": "In water, each molecule has a gentle pull on its neighbours: this is a hydrogen bond. The pull is much weaker than the bond that holds the atoms together inside a molecule, so molecules slide past each other and water flows. This pull is why water holds a dome, why it climbs up a thin tube, and why it needs so much heat to boil.",
-     "wish": "A picture of a drop of water as a swarm of bent molecules, each tugging on its neighbours, with the child's finger able to add heat so that the molecules move faster, break away from each other and escape as steam; and cool so they form a six-sided pattern of ice."
+     "do": "Find a dotted line that joins a hydrogen of one molecule to the oxygen of the next. Then slide the temperature up past 100 and down below 0: what happens to the molecules and to the dotted lines?",
+     "see": "In water, each molecule has a gentle pull on its neighbours: this is a hydrogen bond. The pull is much weaker than the bond that holds the atoms together inside a molecule, so molecules slide past each other and water flows. This pull is why water holds a dome, why it climbs up a thin tube, and why it needs so much heat to boil."
     },
     {
      "type": "know",

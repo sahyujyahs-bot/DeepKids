@@ -389,12 +389,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "steelatoms",
       "label": "Carbon mixed into iron (hundredths of a percent, so 100 = 1 percent)",
       "min": 0,
       "max": 400,
       "start": 20,
-      "unit": "hundredths of a percent",
       "show": [
        {
         "at": [
@@ -433,9 +432,8 @@
        }
       ]
      },
-     "do": "Slide the carbon up from nothing to 4 percent and read each range.",
-     "see": "A tiny change in what the metal is made of changes everything about how it behaves. Steel is iron with a little carbon locked in between the iron atoms. Not too little, not too much.",
-     "wish": "Two rows of round iron atoms in layers. With only iron, one layer slides easily over the next when pushed (arrows). A slider adds a few small black carbon atoms squeezed between the layers; the more there are, the harder the layers are to slide, until the rows lock. A second slider heats the picture so the atoms shake."
+     "do": "Slide the carbon up from nothing to 4 percent. Watch the top layer of atoms slide when it is pushed, and read each range. Then turn up the heat.",
+     "see": "A tiny change in what the metal is made of changes everything about how it behaves. Steel is iron with a little carbon locked in between the iron atoms. Not too little, not too much."
     },
     {
      "type": "know",
@@ -1597,12 +1595,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
+      "k": "rubberchains",
       "label": "How far the rubber band is stretched",
       "min": 0,
       "max": 500,
       "start": 0,
-      "unit": "percent longer",
       "show": [
        {
         "at": [
@@ -1627,9 +1624,8 @@
        }
       ]
      },
-     "do": "Slide the stretch from nothing to 500 percent, and read each part.",
-     "see": "Rubber springs back because its chains like to be tangled. Stretching is a pull against that. It is not like metal, where the atoms are pulled apart.",
-     "wish": "A close picture of long wiggly chains inside a rubber band. A slider stretches the band: the chains straighten and line up; at 500 percent they are nearly straight. Letting go, they curl up and tangle again. A second slider turns on cross-links, small bridges between chains, and the band springs back more strongly."
+     "do": "Slide the stretch from nothing to 500 percent, and read each part. Then take the cross-links down to nothing and up to many, and see what the pull does.",
+     "see": "Rubber springs back because its chains like to be tangled. Stretching is a pull against that. It is not like metal, where the atoms are pulled apart."
     },
     {
      "type": "know",
