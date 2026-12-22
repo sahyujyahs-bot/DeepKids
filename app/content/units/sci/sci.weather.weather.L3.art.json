@@ -444,6 +444,17 @@
    0.85
   ]
  },
+ "spot.6": {
+  "src": "media/img/sci.weather.weather.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 0.526,
+  "crop": [
+   0.32,
+   0.06,
+   0.36,
+   0.9133
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.weather.weather.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

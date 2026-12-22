@@ -683,6 +683,17 @@
    0.45
   ]
  },
+ "spot.6": {
+  "src": "media/img/sci.body.body-parts.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 0.942,
+  "crop": [
+   0.1525,
+   0.0217,
+   0.6712,
+   0.95
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.body.body-parts.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -332,6 +332,17 @@
    0.8117
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.587,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.7433
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.e1.0.webp",
   "drawn": true,

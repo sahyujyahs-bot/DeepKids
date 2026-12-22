@@ -272,6 +272,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.g1.1": {
+  "src": "media/img/sci.energy.transfers.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.006,
+  "crop": [
+   0.17,
+   0.0133,
+   0.66,
+   0.875
+  ]
+ },
  "setup.p1.1": {
   "src": "media/img/sci.energy.transfers.L5/setup.p1.1.webp",
   "drawn": true,

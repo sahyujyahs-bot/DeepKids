@@ -602,6 +602,17 @@
    0.7615
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.045,
+   0.0217,
+   0.91,
+   0.9483
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/spot.3.webp",
   "drawn": true,

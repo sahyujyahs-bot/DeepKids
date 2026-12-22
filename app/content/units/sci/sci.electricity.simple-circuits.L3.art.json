@@ -496,6 +496,17 @@
    0.88
   ]
  },
+ "spot.6": {
+  "src": "media/img/sci.electricity.simple-circuits.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.092,
+  "crop": [
+   0.07,
+   0.0217,
+   0.755,
+   0.9217
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.electricity.simple-circuits.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

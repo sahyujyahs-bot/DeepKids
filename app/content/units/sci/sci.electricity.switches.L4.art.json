@@ -272,6 +272,28 @@
    0.913
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.electricity.switches.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.198,
+  "crop": [
+   0.1188,
+   0.0133,
+   0.7625,
+   0.8483
+  ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.electricity.switches.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.409,
+  "crop": [
+   0.02,
+   0.0133,
+   0.96,
+   0.9083
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.switches.L4/setup.e1.0.webp",
   "drawn": true,

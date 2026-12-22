@@ -579,6 +579,17 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.0": {
+  "src": "media/img/sci.water.water-cycle.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.2,
+  "crop": [
+   0.1062,
+   0.02,
+   0.7875,
+   0.875
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.water.water-cycle.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

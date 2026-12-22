@@ -637,6 +637,17 @@
   "credit": "Subash Jeyan, CC0, via iNaturalist",
   "ar": 1.498
  },
+ "spot.5": {
+  "src": "media/img/sci.sound.sources-of-sound.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.0362,
+   0.015,
+   0.9062,
+   0.88
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.sound.sources-of-sound.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

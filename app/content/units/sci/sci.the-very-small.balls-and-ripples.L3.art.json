@@ -303,6 +303,17 @@
    0.7833
   ]
  },
+ "spot.4": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 0.94,
+  "crop": [
+   0.165,
+   0.02,
+   0.67,
+   0.95
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

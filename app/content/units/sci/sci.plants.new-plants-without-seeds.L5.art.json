@@ -250,6 +250,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.ch2.1": {
+  "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.ch2.1.webp",
+  "drawn": true,
+  "ar": 1.071,
+  "crop": [
+   0.17,
+   0.0933,
+   0.6575,
+   0.8183
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.plants.new-plants-without-seeds.L5/setup.e1.0.webp",
   "drawn": true,

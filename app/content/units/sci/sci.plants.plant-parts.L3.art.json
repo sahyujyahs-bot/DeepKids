@@ -531,6 +531,22 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.5": {
+  "src": "media/img/sci.plants.plant-parts.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 0.897,
+  "crop": [
+   0.1688,
+   0.015,
+   0.6625,
+   0.985
+  ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.plants.plant-parts.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.plants.plant-parts.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -233,6 +233,17 @@
    0.8217
   ]
  },
+ "spot.4": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.068,
+  "crop": [
+   0.06,
+   0.0183,
+   0.77,
+   0.9617
+  ]
+ },
  "story.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/story.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

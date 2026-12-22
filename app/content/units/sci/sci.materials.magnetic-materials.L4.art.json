@@ -535,6 +535,11 @@
    0.8833
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.materials.magnetic-materials.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.materials.magnetic-materials.L4/spot.3.webp",
   "drawn": true,
@@ -544,6 +549,17 @@
    0.1733,
    1.0,
    0.8267
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.materials.magnetic-materials.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 0.942,
+  "crop": [
+   0.1888,
+   0.02,
+   0.6712,
+   0.95
   ]
  },
  "story.0": {

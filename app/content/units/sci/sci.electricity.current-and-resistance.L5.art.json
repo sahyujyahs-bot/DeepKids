@@ -241,6 +241,17 @@
    0.8849
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.electricity.current-and-resistance.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.1188,
+   0.0133,
+   0.7625,
+   0.8567
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.current-and-resistance.L5/setup.e1.0.webp",
   "drawn": true,

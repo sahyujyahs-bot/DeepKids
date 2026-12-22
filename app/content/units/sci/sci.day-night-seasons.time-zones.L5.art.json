@@ -221,6 +221,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.011,
+  "crop": [
+   0.1438,
+   0.0133,
+   0.7125,
+   0.94
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e1.0.webp",
   "drawn": true,

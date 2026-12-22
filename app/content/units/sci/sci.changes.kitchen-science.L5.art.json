@@ -253,6 +253,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.changes.kitchen-science.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.1": {
   "src": "media/img/sci.changes.kitchen-science.L5/setup.a2.1.webp",
   "drawn": true,
@@ -328,6 +333,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.changes.kitchen-science.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.367,
+  "crop": [
+   0.0575,
+   0.02,
+   0.9225,
+   0.9
+  ]
+ },
  "spot.0": {
   "src": "media/img/sci.changes.kitchen-science.L5/spot.0.webp",
   "drawn": true,
@@ -353,6 +369,17 @@
    0.1583,
    0.905,
    0.83
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.changes.kitchen-science.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 0.825,
+  "crop": [
+   0.1938,
+   0.01,
+   0.6125,
+   0.99
   ]
  },
  "story.0": {

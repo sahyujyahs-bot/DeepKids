@@ -501,6 +501,11 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.0": {
+  "src": "media/img/sci.classification.sorting-living-things.L4/spot.0.webp",
+  "credit": "avocat, CC BY, via iNaturalist",
+  "ar": 1.218
+ },
  "spot.1": {
   "src": "media/img/sci.classification.sorting-living-things.L4/spot.1.webp",
   "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
