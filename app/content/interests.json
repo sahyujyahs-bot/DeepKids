@@ -32,6 +32,9 @@
   ],
   "w": [
    "evolution"
+  ],
+  "st": [
+   "fossils"
   ]
  },
  "Prehistoric Life": {
@@ -41,6 +44,9 @@
    "fossil",
    "prehistoric",
    "extinct"
+  ],
+  "st": [
+   "fossils"
   ]
  },
  "Genetics": {
@@ -51,6 +57,9 @@
    "gene",
    "dna",
    "inherit"
+  ],
+  "st": [
+   "heredity"
   ]
  },
  "Microorganisms": {
@@ -71,6 +80,9 @@
   ],
   "w": [
    "life"
+  ],
+  "st": [
+   "heredity"
   ]
  },
  "Body": {
@@ -590,7 +602,10 @@
   "a": [
    "dance"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "dance"
+  ]
  },
  "Drama & Theatre": {
   "t": [],
@@ -619,7 +634,10 @@
    "magic",
    "illusion"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "magic"
+  ]
  },
  "Chess": {
   "t": [],
@@ -663,7 +681,8 @@
   ],
   "via": "science",
   "st": [
-   "trivia"
+   "trivia",
+   "quiz"
   ]
  },
  "Debates": {
@@ -675,7 +694,10 @@
   "a": [
    "debate"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "debate"
+  ]
  },
  "Sports & Movement": {
   "t": [
