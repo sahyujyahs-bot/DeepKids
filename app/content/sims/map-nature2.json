@@ -1,0 +1,114 @@
+{
+  "sci.animal-behaviour.animal-learning": [
+    {
+      "id": "crow-tube",
+      "title": "The crow and the tube of water",
+      "why": "Drop stones, corks or stones on sand into a tube and see which of them lifts the floating worm up to the crow's beak."
+    }
+  ],
+  "sci.animal-behaviour.born-knowing": [
+    {
+      "id": "turtle-run",
+      "title": "Which way to the sea?",
+      "why": "Turn a street lamp up, down or hood it, and watch which way newly hatched turtles crawl."
+    }
+  ],
+  "sci.animal-behaviour.foraging-and-survival": [
+    {
+      "id": "hide-the-caterpillar",
+      "title": "Hide the caterpillar",
+      "why": "Change a caterpillar's colour, the place and whether the caterpillar wriggles, and count how many a bird finds."
+    }
+  ],
+  "sci.animals.animal-minds": [
+    {
+      "id": "brain-line-up",
+      "title": "Brain line-up: is bigger cleverer?",
+      "why": "Zoom from an elephant's brain down to a bee's, all drawn true to size, and see that a small brain can still do a lot."
+    }
+  ],
+  "sci.animals.animals-around-us": [
+    {
+      "id": "burrow-cool",
+      "title": "A burrow on a hot day",
+      "why": "Slide through a summer day and compare the burning open ground with the steady cool of a burrow below."
+    }
+  ],
+  "sci.animals.courtship-and-mates": [
+    {
+      "id": "long-tail-flight",
+      "title": "The cost of a long tail",
+      "why": "Lengthen a male widowbird's tail and see the two sides: he is chosen more often, and flying gets harder."
+    }
+  ],
+  "sci.classification.keys-and-kingdoms": [
+    {
+      "id": "hidden-tree",
+      "title": "The hidden family tree",
+      "why": "Count the letters that differ between four copied messages, guess who the sisters are, then show the hidden tree."
+    }
+  ],
+  "sci.classification.sorting-living-things": [
+    {
+      "id": "looks-or-family",
+      "title": "Looks alike, or is family?",
+      "why": "Sort a shark, a dolphin and a hippo by looks and then by family, and check the clues that show who is related."
+    }
+  ],
+  "sci.ecology.levels-of-life": [
+    {
+      "id": "crow-five-levels",
+      "title": "From one crow to the whole living Earth",
+      "why": "Zoom out in five steps from one crow to her flock, her neighbours, their surroundings and the whole Earth, and see what each level adds."
+    }
+  ],
+  "sci.habitats.local-environments": [
+    {
+      "id": "lift-the-stone",
+      "title": "Who lives under a stone?",
+      "why": "Lift a stone a little at a time, meet who lives in the dark, damp ground below, and see why the stone must go back."
+    }
+  ],
+  "sci.habitats.where-life-lives": [
+    {
+      "id": "far-island",
+      "title": "Near island, far island",
+      "why": "Send seeds, coconuts and frogs across the sea and count how many reach a near island and a far one."
+    }
+  ],
+  "sci.plants.plant-variety": [
+    {
+      "id": "five-kinds-of-plant",
+      "title": "Five kinds of plant, sorted by their stems",
+      "why": "Look closely at a tree, shrub, herb, climber and creeper, blow wind on them, and meet a banana that does not fit."
+    }
+  ],
+  "sci.plants.plants-near-me": [
+    {
+      "id": "drops-on-leaves",
+      "title": "Drops on leaves",
+      "why": "Tip a lotus leaf, a cabbage leaf and a palak leaf and see which drops roll off, which take the dust with them, and why."
+    }
+  ],
+  "sci.evolution.closest-cousins": [
+    {
+      "id": "ape-measures",
+      "title": "Same body plan, different measures",
+      "why": "Change the arm and leg lengths of one ape body to make a human, a chimpanzee or a hoolock gibbon, standing or hanging from a branch."
+    }
+  ],
+  "sci.what-is-life.edge-of-life": [
+    {
+      "id": "soap-and-coat",
+      "title": "Soap and a virus's coat of fat",
+      "why": "Add soap and watch a flu virus's coat of fat come apart, then try a virus that has no such coat."
+    }
+  ],
+  "sci.what-is-life.signs-of-life": [
+    {
+      "id": "plant-day",
+      "title": "A plant's day, speeded up",
+      "why": "Slide through a day and night and watch a plant's leaves open, fold and lean to the light, too slowly to notice in real life."
+    }
+  ]
+}
