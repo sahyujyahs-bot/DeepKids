@@ -335,16 +335,11 @@ p {
 nav.nav {
   position: fixed;
   z-index: 25;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: calc(12px + env(safe-area-inset-bottom, 0));
+  inset: auto 0 0;
   display: flex;
   gap: 2px;
-  padding: 7px 4px;
-  border-radius: 26px;
-  background: var(--surface);
-  box-shadow: 0 14px 34px -12px rgba(43, 35, 64, 0.45);
-  width: min(440px, calc(100% - 32px));
+  /* the bar reaches both edges and the bottom of the screen; on a tablet its buttons keep together in the middle */
+  padding: 6px max(8px, calc((100% - 560px) / 2)) calc(6px + env(safe-area-inset-bottom, 0));
 }
 nav.nav button {
   flex: 1;
@@ -373,6 +368,12 @@ nav.nav button[aria-current="page"] {
   background: var(--sun);
   color: #2b2340;
 }
+/* a line of reading stays short enough to follow on a wide screen (a note is a filled strip, so it keeps its width) */
+@media (min-width: 1000px) {
+  :is(main, dialog) :is(p, li):not(.note) {
+    max-width: 88ch;
+  }
+}
 /* room at the end for the bottom bar and IAm's button above it, so the last row can scroll clear of both */
 main {
   padding-bottom: calc(200px + env(safe-area-inset-bottom, 0));
@@ -381,6 +382,21 @@ main {
   nav.nav button {
     padding: 0;
     font: var(--t-tag) !important;
+  }
+}
+/* a phone turned sideways has little height: the header scrolls away, and the bar and IAm take less */
+@media (max-height: 480px) {
+  header.top {
+    position: static;
+  }
+}
+@media (max-height: 480px) and (max-width: 899px) {
+  nav.nav button {
+    height: 44px;
+    grid-auto-flow: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
   }
 }
 .plain {
@@ -2844,6 +2860,7 @@ dialog.mini::backdrop {
 }
 .readbtn {
   margin-left: auto;
+  min-height: var(--tap);
   padding: 6px 10px;
   border-radius: 99px;
   background: var(--surface);
@@ -4885,6 +4902,11 @@ input.fxin {
 .fxfab.lift {
   cursor: grabbing;
 }
+@media (max-height: 480px) and (max-width: 899px) {
+  .fxfab .iam {
+    width: 52px;
+  }
+}
 /* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
 .fxfab.min .iam {
   width: 46px;
@@ -5938,6 +5960,17 @@ body.ai-locked [data-fx="photo"]::after {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* small things to tap take a finger a little above and below what is drawn */
+.link,
+.wdayh,
+.subjtick {
+  position: relative;
+}
+:is(.link, .wdayh, .subjtick, .tt.compact .ck)::after {
+  content: "";
+  position: absolute;
+  inset: -8px -4px;
+}
 /* a chip is one choice among several: a round pill, the chosen one is ink */
 .chip {
   display: inline-flex;
@@ -6572,6 +6605,18 @@ header.top .wrap {
     display: none;
   }
 }
+/* the smallest phones: only the first word, and the buttons close up so it shows whole */
+@media (max-width: 359px) {
+  header.top .wrap {
+    gap: 0;
+  }
+  #fxlogo {
+    padding-inline: 0;
+  }
+  #fxlogo small {
+    display: none;
+  }
+}
 #fxcrumb {
   margin: 0 0 0 var(--rail, 0); /* the same left edge and width as the page below (a wide screen's side bar takes the left) */
   padding-top: 10px;
@@ -6598,7 +6643,8 @@ header.top .wrap {
 .fxcr {
   border: 0;
   background: 0 0;
-  padding: 0;
+  padding: 10px 0;
+  margin-block: -10px; /* a taller place to tap, the same place on the page */
   font: inherit;
   color: var(--aqua);
   text-decoration: underline;
@@ -8570,10 +8616,7 @@ header.top #backTop {
     padding-bottom: calc(250px + env(safe-area-inset-bottom, 0));
   }
   nav.nav {
-    left: 0;
-    top: 0;
-    bottom: 0;
-    transform: none;
+    inset: 0 auto 0 0;
     width: var(--rail);
     flex-direction: column;
     justify-content: flex-start;
@@ -8584,8 +8627,7 @@ header.top #backTop {
     border-right: 1.5px solid var(--rule);
   }
   nav.nav button {
-    flex: 0 0 auto;
-    height: 68px;
+    flex: 0 1 68px; /* on a phone turned sideways the five share the height */
     border-radius: 14px !important;
   }
   nav.nav button[aria-current="page"] {
@@ -27992,7 +28034,7 @@ Object.assign(MOSIM, {
           6: "3 to 1: Pa, in the octave above",
           7: "7 to 2: not one of the usual twelve notes, so it may sound a little off",
           8: "4 to 1: Sa, two octaves above",
-          9: "9 to 2: Ri, in the octave above",
+          9: "9 to 2: Ri, two octaves above",
         };
       KITCHEN_SOUND.vals = v;
       if (el.dataset.hum) kitchenHumTune(v);
@@ -28012,11 +28054,11 @@ Object.assign(MOSIM, {
   bow: {
     sliders: () => [
       ["press", "Bow pressure", [0, 100, 45], ""],
-      ["near", "From the bridge", [4, 30, 15], " %"],
+      ["near", "From the bridge", [5, 30, 15], " %"],
     ],
     draw(p, v) {
-      const lo = 300 / v.near,
-        hi = 15750 / v.near ** 2,
+      const lo = 4500 / v.near ** 2,
+        hi = 1050 / v.near,
         mode = v.press < lo ? "light" : v.press > hi ? "heavy" : "good",
         ub = 1 - v.near / 100,
         xb = kitNum(10 + 100 * ub),
@@ -30005,7 +30047,7 @@ const PAD_COPIES = {
 const PAD_SAYS = {
   m1: "One mirror line down the middle: every stitch has one twin across it.",
   m2: "Two mirror lines: every stitch has three more, one across each line and one across both.",
-  m4: "Four mirror lines, the two straight ones and the two corner to corner: up to eight copies of each stitch.",
+  m4: "Four mirror lines, the two straight ones and the two corner to corner: up to seven more copies of each stitch, eight in all.",
   h: "A half turn is 180 degrees: turn the cloth half way round and it looks the same, so every stitch has one copy.",
   q: "A quarter turn is 90 degrees, and 360 ÷ 90 = 4, so every stitch has three copies.",
 };
@@ -31657,7 +31699,7 @@ Object.assign(MOSIM, {
           ago >= 95
             ? `${ago} million years ago: India sits in the far south, beside Madagascar and Antarctica.`
             : ago > 50
-              ? `${ago} million years ago: ${ago >= 88 ? "India is about to part from Madagascar (that happened about 88 million years ago)." : "India has parted from Madagascar and travels north across the ocean, far faster than a plate moves today (very roughly 15 cm a year at its fastest)."}`
+              ? `${ago} million years ago: ${ago >= 88 ? "India is about to part from Madagascar (that happened about 88 million years ago)." : "India has parted from Madagascar and travels north across the ocean, far faster than a plate moves today (sources differ: very roughly 15 to 18 cm a year at its fastest)."}`
               : ago === 50
                 ? "About 50 million years ago India meets Asia. (Studies put the first touch anywhere from about 55 to 40 million years ago.)"
                 : ago > 0
@@ -33292,7 +33334,7 @@ Object.assign(MOSIM, {
               ),
             )
             .join(""),
-        say: `${SWMONTHS[v.m - 1]}. ${stage} ${SWDOING[v.m]}${SWSHIP[v.m] > 0 && SWSHIP[v.m] < 1 ? " (In the picture the voyage is stretched over the months so you can watch it. A real crossing took about forty days.)" : ""}`,
+        say: `${SWMONTHS[v.m - 1]}. ${stage} ${SWDOING[v.m]}${SWSHIP[v.m] > 0 && SWSHIP[v.m] < 1 ? " (In the picture the voyage is stretched over the months so you can watch it. A real crossing took weeks, a month or more.)" : ""}`,
       };
     },
   },
@@ -36242,10 +36284,7 @@ function queuesView() {
   const all = plannedUnits(s).filter((u) => rank[statusOf(u.k)] < 2).length;
   if (all > 12)
     h += `<button class="btn soft sm self-start" data-act="qall">${ui.qall ? "Show only the next 12" : `Show the whole year · ${all - L.length} more`}</button>`;
-  return (
-    h +
-    `<button class="link self-start" data-act="lt2">Find more chapters and topics in the Library →</button></section>`
-  );
+  return h + `<button class="link self-start" data-act="lt2">Find more in the Library →</button></section>`;
 }
 function qzsView() {
   const P = ui.sheet,
@@ -45356,7 +45395,7 @@ function renderMain() {
   const sx = [...m.querySelectorAll(".hs")].map((x) => x.scrollLeft);
   const banner =
     !ob && nightDue()
-      ? `<button class="nightbar" data-act="night">${blob("var(--peri)", 17, "sleepy", "", 'width="34" height="34"')}<span><b>Get ready for tomorrow</b><br><span class="xs">${nightItems().filter((p) => !prepGot(p)).length} things to set up tonight for tomorrow's lessons · tap to see them</span></span>${icon("next")}</button>`
+      ? `<button class="nightbar" data-act="night">${blob("var(--sun)", 17, "sleepy", "", 'width="34" height="34"')}<span><b>Get ready for tomorrow</b><br><span class="xs">${nightItems().filter((p) => !prepGot(p)).length} things to set up tonight for tomorrow's lessons · tap to see them</span></span>${icon("next")}</button>`
       : "";
   const vk = ob ? "ob" : tab,
     kept = ui.lastView === vk ? keepInputs(m) : null,

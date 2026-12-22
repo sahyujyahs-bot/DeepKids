@@ -1,18 +1,18 @@
 /* 3D scenes about caring for the Earth, waste, water, weather and climate, and a few on electricity, light and sound
    (group "planet3"; lists: app/content/3d_sims/batch*.md). Engine and the way a scene is written: 12-sim-engine.js.
-   Reuses esMat, esGlass (12-sims-earthsound.js), evBox (12-sims-everyday.js), mechText (12-sims-mechanics.js),
-   motArrow (12-sims-motion.js), waveDots, waveCurve, waveBeep (12-sims-waves.js) and earthSkin (12-sims-seasons.js).
+   Reuses simMat, esGlass (12-sims-earthsound.js), evBox (12-sims-everyday.js), mechText (12-sims-mechanics.js),
+   simArrow (12-sims-motion.js), waveDots, waveCurve, waveBeep (12-sims-waves.js) and earthSkin (12-sims-seasons.js).
    The small helpers `p3*` are shared by the scenes in this file. Sizes in the pictures are drawn for the screen, and
    each scene says so. */
 // a round post, tank or disc with its centre at [x, y, z]
 const p3Cyl = (T, [top, bottom, h], color, [x, y, z], parent, mat) => {
-  const m = new T.Mesh(new T.CylinderGeometry(top, bottom, h, 24), mat || esMat(T, color));
+  const m = new T.Mesh(new T.CylinderGeometry(top, bottom, h, 24), mat || simMat(T, color));
   m.position.set(x, y, z);
   parent?.add(m);
   return m;
 };
 const p3Ball = (T, r, color, [x, y, z], parent, mat) => {
-  const m = new T.Mesh(new T.SphereGeometry(r, 24, 16), mat || esMat(T, color));
+  const m = new T.Mesh(new T.SphereGeometry(r, 24, 16), mat || simMat(T, color));
   m.position.set(x, y, z);
   parent?.add(m);
   return m;
@@ -25,7 +25,7 @@ const p3Pipe = (T, pts, r, color, parent) => {
       "catmullrom",
       0.1,
     ),
-    m = new T.Mesh(new T.TubeGeometry(curve, pts.length * 12, r, 8), esMat(T, color));
+    m = new T.Mesh(new T.TubeGeometry(curve, pts.length * 12, r, 8), simMat(T, color));
   m.userData.curve = curve;
   parent?.add(m);
   return m;
@@ -161,11 +161,11 @@ SIMS["twin-pit-toilet"] = {
       fresh = new T.Color(0x7a6a35),
       manure = new T.Color(0x33251a),
       soak = waveDots(T, 28, 0x6fb7ff, 0.07),
-      heap = new T.Mesh(new T.ConeGeometry(0.55, 0.5, 16), esMat(T, 0x33251a, 0.95)),
+      heap = new T.Mesh(new T.ConeGeometry(0.55, 0.5, 16), simMat(T, 0x33251a, 0.95)),
       pits = [-1.7, 1.7].map((x, i) => {
         p3Cyl(T, [0.9, 0.9, 2.2], 0, [x, -1.3, 0], scene, esGlass(T, 0.22));
         for (let k = 0; k < 5; k++) {
-          const ring = new T.Mesh(new T.TorusGeometry(0.9, 0.045, 8, 28, 5.6), esMat(T, 0xb5553a, 0.9));
+          const ring = new T.Mesh(new T.TorusGeometry(0.9, 0.045, 8, 28, 5.6), simMat(T, 0xb5553a, 0.9));
           ring.rotation.set(Math.PI / 2, 0, k * 0.7);
           ring.position.set(x, -0.35 - k * 0.47, 0);
           scene.add(ring);
@@ -478,7 +478,7 @@ SIMS["water-to-the-home"] = {
     evBox(T, [11, 0.6, 0.04], 0x3d93e0, [0, -1.45, FRONT + 0.02], scene);
     S.label("groundwater", [2.6, -1.45, FRONT + 0.1], 0.55);
     // hill, cloud, lake
-    const hill = new T.Mesh(new T.ConeGeometry(1.6, 2.2, 24), esMat(T, 0x4f8a4a, 0.95));
+    const hill = new T.Mesh(new T.ConeGeometry(1.6, 2.2, 24), simMat(T, 0x4f8a4a, 0.95));
     hill.position.set(-4.4, 1.1, -0.6);
     scene.add(hill);
     for (const [dx, r] of [
@@ -622,11 +622,11 @@ SIMS["ice-sunlight-loop"] = {
         scene,
         new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 }),
       ),
-      capMat = esMat(T, 0xffffff, 0.5),
+      capMat = simMat(T, 0xffffff, 0.5),
       cap = new T.Mesh(new T.BufferGeometry(), capMat),
       rays = RAYS.map(() => ({
-        sun: motArrow(S, 0xffd24a, 0.05),
-        back: motArrow(S, 0xffffff, 0.05),
+        sun: simArrow(S, 0xffd24a, 0.05),
+        back: simArrow(S, 0xffffff, 0.05),
         warm: p3Ball(T, 0.17, 0xff7a3a, [0, 0, 0], scene),
       })),
       bars = [
@@ -785,7 +785,7 @@ SIMS["weather-station"] = {
       MM = 0.032, // drawn height of one millimetre of rain in a gauge
       vane = new T.Group(),
       cups = new T.Group(),
-      gusts = [0, 1, 2].map(() => motArrow(S, 0xbfe6ff, 0.08)),
+      gusts = [0, 1, 2].map(() => simArrow(S, 0xbfe6ff, 0.08)),
       gauges = [
         [1.5, 0.28],
         [3.1, 0.75],
@@ -805,7 +805,7 @@ SIMS["weather-station"] = {
     // the wind vane: its arrow points to where the wind comes from
     p3Cyl(T, [0.06, 0.06, 2.6], 0x8d949e, [-2.2, 1.3, 0], scene);
     evBox(T, [0.07, 0.07, 1.7], 0xe04a3a, [0, 0, 0.1], vane);
-    const tip = new T.Mesh(new T.ConeGeometry(0.17, 0.45, 14).rotateX(-Math.PI / 2), esMat(T, 0xe04a3a));
+    const tip = new T.Mesh(new T.ConeGeometry(0.17, 0.45, 14).rotateX(-Math.PI / 2), simMat(T, 0xe04a3a));
     tip.position.z = -0.95;
     evBox(T, [0.04, 0.55, 0.6], 0xe04a3a, [0, 0, 0.85], vane);
     vane.add(tip);
@@ -948,7 +948,7 @@ SIMS["sleeping-leaves-clock"] = {
           lasts = (b - a + 24) % 24;
         return since < lasts ? p3Part(Math.min(since, lasts - since) / 1.5) : 0;
       },
-      leafMat = esMat(T, 0x4fa34a, 0.8),
+      leafMat = simMat(T, 0x4fa34a, 0.8),
       leaves = [
         [1.3, 0],
         [1.3, Math.PI],
@@ -1062,7 +1062,7 @@ SIMS["washing-machine-list"] = {
     for (let i = 0; i < 3; i++) evBox(T, [1.5, 0.07, 0.02], 0x9aa3ad, [0, 0, 0], drum).rotation.z = (i * Math.PI) / 3;
     drum.position.set(X, 1.6, 1.02);
     water.position.set(X, 1.6, 1.04);
-    const ring = new T.Mesh(new T.TorusGeometry(R + 0.08, 0.08, 10, 40), esMat(T, 0x8d949e, 0.4));
+    const ring = new T.Mesh(new T.TorusGeometry(R + 0.08, 0.08, 10, 40), simMat(T, 0x8d949e, 0.4));
     ring.position.x = R + 0.1;
     door.add(ring);
     p3Cyl(T, [R, R, 0.02], 0, [R + 0.1, 0, 0], door, esGlass(T, 0.25)).rotation.x = Math.PI / 2;

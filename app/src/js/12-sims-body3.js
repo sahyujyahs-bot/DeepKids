@@ -1,7 +1,7 @@
 /* 3D scenes about the body, food, health and medicine (list: app/content/3d_sims/batch*.md: body.body-parts, body.growing-old,
    body.gut-and-bladder-health, food.*, health.*, genetics.reading-genomes, frontiers.medicine-of-tomorrow). Engine and the
    way a scene is written: 12-sim-engine.js. Helpers from 12-sims-life.js (lifeMat, lifeMesh), 12-sims-body.js (bodyDots,
-   bodyTube, bodyRandom) and 12-sims-mechanics.js (mechText) are used. */
+   bodyTube, simRandom) and 12-sims-mechanics.js (mechText) are used. */
 
 // a flat board whose picture is drawn in code (a graph, a page of letters): body3Board(S, width, height, [x, y, z]) gives
 // { mesh, g (the 2D drawing context), W, H (its size in pixels), done() (call after drawing) }
@@ -255,7 +255,7 @@ SIMS["bladder-balloon"] = {
   title: "The bladder: a bag that stretches",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(11),
+      rnd = simRandom(11),
       kidneyMat = lifeMat(T, 0x8f3b3b),
       pipeMat = lifeMat(T, 0xe9b0a0),
       wall = lifeMesh(T, new T.SphereGeometry(1, 32, 20), lifeMat(T, 0xf2a0a8, 0.4, { depthWrite: false }), [0, 0, 0]),
@@ -488,7 +488,7 @@ SIMS["spit-cuts-starch"] = {
     const { T, scene, camera } = S,
       N = 24,
       BREAKS = [11, 4, 18, 7, 22, 13, 2, 16, 9, 20], // the links break in this order (link k joins unit k - 1 to unit k)
-      rnd = bodyRandom(3),
+      rnd = simRandom(3),
       // the chain at the start: three rows that snake left, right, left
       home = Array.from({ length: N }, (_, i) => {
         const row = Math.floor(i / 8),
@@ -603,7 +603,7 @@ SIMS["winnowing-wind"] = {
   title: "Winnowing: wind sorts grain from husk",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(5),
+      rnd = simRandom(5),
       PULL = 6, // how hard the Earth pulls, in the picture's units
       DROP = 4.6,
       TOP = 2.4,
@@ -818,7 +818,7 @@ SIMS["sugar-and-insulin"] = {
   title: "Sugar, insulin and the cell's doors",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(9),
+      rnd = simRandom(9),
       MEAL = 36, // glucose balls that one meal brings; 5 are in the blood before the meal
       DOORS = 6,
       inBlood = Array.from(
@@ -930,7 +930,7 @@ SIMS["settling-bottle"] = {
   title: "The settling bottle",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(21),
+      rnd = simRandom(21),
       N = 280,
       BASE = -2.1,
       KINDS = {
@@ -1268,7 +1268,7 @@ SIMS["read-through-pore"] = {
       BASES = { A: [0x4caf50, 0.82], C: [0x4a90e2, 0.6], G: [0xf2c14e, 0.38], T: [0xe5534b, 0.16] },
       X = -2.9,
       STEP = 0.56,
-      rnd = bodyRandom(17),
+      rnd = simRandom(17),
       noise = Array.from({ length: 400 }, () => rnd() - 0.5),
       board = body3Board(S, 5, 4.2, [1.9, 0.2, 0]),
       letterMat = Object.fromEntries(
@@ -1380,7 +1380,7 @@ SIMS["body-remembers"] = {
   title: "The body remembers a germ",
   run(S) {
     const { T, scene, camera } = S,
-      rnd = bodyRandom(13),
+      rnd = simRandom(13),
       SPAN = 14,
       ILL = 35, // above this many germs (out of 100 at the worst) the person feels ill, in this model
       spot = () => new T.Vector3(-4.7 + rnd() * 3.9, -2.6 + rnd() * 4.9, (rnd() - 0.5) * 1.6),
