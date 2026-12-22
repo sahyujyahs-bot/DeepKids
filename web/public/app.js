@@ -14001,6 +14001,7 @@ function mbCard(b) {
                     }</div>`,
                 )
                 .join(""),
+              true, // the lessons are what was asked for: open until the family closes them
             )
           : ""
       }
@@ -14200,19 +14201,22 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which part","summ
   );
   const L = (out?.lessons || []).slice(0, MB_MAX_LESSONS).filter((x) => x?.title),
     valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
-  if (!L.length) throw new Error("no lessons");
+  if (!L.length) throw new Error("the list of lessons was empty");
   book.lessons = [];
+  const skipped = [];
   try {
     for (let i = 0; i < L.length; i++) {
       ui.mbBusy = `Writing lesson ${i + 1} of ${L.length}…`;
       ui.mbPlan = { id: book.id, titles: L.map((x) => x.title), at: i };
       render();
-      const p = await mbAsk(mbPackPrompt(L[i], who, title) + mbSource(book), opts).catch((e) => {
-        if (!mbSoft(e)) throw e; // a plan or consent problem stops everything; an unreadable lesson is skipped
-        return null;
-      });
-      const pack = mbPack(p, L[i]);
-      if (!pack) continue;
+      let pack;
+      try {
+        pack = mbPack(await mbAsk(mbPackPrompt(L[i], who, title) + mbSource(book), opts), L[i]);
+      } catch (e) {
+        if (!mbSoft(e)) throw e; // a plan or consent problem stops everything
+        skipped.push(e.code || e.message); // an unreadable lesson is skipped, and the reason kept
+        continue;
+      }
       book.lessons.push({
         k: `mine|${book.id}|${i + 1}`,
         board: "mine",
@@ -14242,7 +14246,7 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which part","summ
     toast(`Made ${book.lessons.length} lessons from ${title}. The rest could not be made.`, 6000);
     return;
   }
-  if (!book.lessons.length) throw new Error("no lessons");
+  if (!book.lessons.length) throw new Error(`no lesson could be written: ${[...new Set(skipped)].join(", ")}`);
   book.err = "";
   toast(`${book.lessons.length} lessons made from ${title}. Add them to the plan, or open one to start.`, 6000);
 }
@@ -14258,7 +14262,7 @@ Return JSON only, in this shape:
 }
 // keep only well-formed parts of the AI's lesson, so every screen can rely on them
 function mbPack(p, l) {
-  if (!p || typeof p !== "object") return null;
+  if (!p || typeof p !== "object") throw new Error("not a lesson");
   const str = (x) => (typeof x === "string" ? x.trim() : ""),
     arr = (x) => (Array.isArray(x) ? x : []);
   const days = arr(p.days)
@@ -14295,18 +14299,22 @@ function mbPack(p, l) {
         .filter((s) => s[1].length),
     }))
     .filter((w) => w.sections.length);
-  const check = arr(p.check)
-    .filter((c) => str(c?.q) && str(c?.a))
-    .map((c) => ({ q: str(c.q), a: str(c.a) }));
-  if (!days.length || !check.length) return null;
+  const words = arr(p.words)
+      .filter((w) => str(w?.[0]) && str(w?.[1]))
+      .map((w) => [str(w[0]), str(w[1])]),
+    asked = arr(p.check)
+      .filter((c) => str(c?.q) && str(c?.a))
+      .map((c) => ({ q: str(c.q), a: str(c.a) })),
+    // no questions of its own: ask what the words mean
+    check = asked.length ? asked : words.slice(0, 6).map(([w, m]) => ({ q: `What does "${w}" mean?`, a: m }));
+  if (!days.length) throw new Error("no days");
+  if (!check.length) throw new Error("no questions");
   return {
     title: str(p.title) || l.title,
     source: str(l.pages),
     summary: str(p.summary) || str(l.summary),
     goals: arr(p.goals).map(str).filter(Boolean),
-    words: arr(p.words)
-      .filter((w) => str(w?.[0]) && str(w?.[1]))
-      .map((w) => [str(w[0]), str(w[1])]),
+    words,
     day_mins: Math.round(days.reduce((a, d) => a + d.steps.reduce((b, s) => b + s.mins, 0), 0) / days.length),
     days,
     worksheets,
