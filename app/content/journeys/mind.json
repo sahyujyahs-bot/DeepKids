@@ -1,0 +1,3353 @@
+{
+ "id": "mind",
+ "name": "Brain & Mind",
+ "for": [
+  "Brain",
+  "Mind",
+  "Consciousness"
+ ],
+ "match": [
+  "brain",
+  "mind",
+  "consciousness",
+  "conscious",
+  "memory",
+  "dream",
+  "dreams",
+  "thinking",
+  "psychology",
+  "emotion",
+  "sleep",
+  "attention",
+  "neuron"
+ ],
+ "about": "Twelve sittings in which a child studies the one mind they can always reach, their own: how nerve cells pass signals, how memory, attention, sleep, feelings and habits work, how minds differ between people and between species, how anyone measures a mind, and why consciousness is still an open question. Every sitting has a real experiment with things from an ordinary home, the maths to read the results, and the people in India and around the world who found things out; it gives no medical advice, and it ends with the child holding a Mind Fair for family and neighbours.",
+ "sessions": [
+  {
+   "id": "where",
+   "n": 1,
+   "title": "Where is your mind?",
+   "question": "I think, feel and remember. Where in me does that happen, and how did anyone find out?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Close your eyes and say your own name silently, inside. Where did that silent voice seem to be? Now remember the taste of a ripe mango. Where did the taste seem to happen? Most people today point to their head. For thousands of years, in India, Egypt, Greece and China, most people pointed to their chest. Nobody can see a thought, so this question needed clever tests. In these twelve sessions you will run many of those tests on the one mind you can always reach: your own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M53.7 12A6.3 6.3 0 1 0 66.3 12A6.3 6.3 0 1 0 53.7 12Z"
+       ],
+       [
+        "paper",
+        "M52.6 20.4H67.3L69.5 47.7H50.5Z"
+       ],
+       [
+        "thin",
+        "M52.6 22.5L45.3 41.4M67.3 22.5L74.7 41.4M55.8 47.7L54.8 66.6M64.2 47.7L65.2 66.6"
+       ],
+       [
+        "red",
+        "M51 12A9 9 0 1 0 69 12A9 9 0 1 0 51 12Z"
+       ],
+       [
+        "red",
+        "M54 30A6 6 0 1 0 66 30A6 6 0 1 0 54 30Z"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        12,
+        "here?"
+       ],
+       [
+        96,
+        30,
+        "or here?"
+       ],
+       [
+        60,
+        76,
+        "where does thinking happen?"
+       ]
+      ],
+      "caption": "A person standing. One red ring is drawn around the head and another around the chest, with the words 'here?' and 'or here?'."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One touch or two?",
+     "need": "Two pencils with blunt, unsharpened ends (or two cotton buds), a ruler, and one helper.",
+     "steps": [
+      {
+       "t": "Sit down, rest your arm on a table and close your eyes. Your helper holds the two blunt ends 4 cm apart and touches both gently, at the same moment, on the inside of your forearm. Say 'one' or 'two'."
+      },
+      {
+       "t": "Sometimes your helper touches with only one pencil, without telling you. This keeps you honest: you cannot just say 'two' every time."
+      },
+      {
+       "t": "Your helper brings the two ends closer, a little at a time (3 cm, 2 cm, 1 cm, half a cm), until you feel them as one touch. Measure the smallest gap that you still feel as two. Write it down for the forearm.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M14 46H106V60H14Z"
+         ],
+         [
+          "thin",
+          "M52 46L46 14M68 46L74 14"
+         ],
+         [
+          "dark",
+          "M50.5 46A1.5 1.5 0 1 0 53.5 46A1.5 1.5 0 1 0 50.5 46Z"
+         ],
+         [
+          "dark",
+          "M66.5 46A1.5 1.5 0 1 0 69.5 46A1.5 1.5 0 1 0 66.5 46Z"
+         ],
+         [
+          "fold",
+          "M52 66L68 66"
+         ],
+         [
+          "cut",
+          "M52 63L52 69M68 63L68 69"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "the gap"
+         ],
+         [
+          60,
+          10,
+          "two blunt ends"
+         ],
+         [
+          100,
+          42,
+          "forearm"
+         ]
+        ],
+        "caption": "Two pencils touch a forearm at two points. A dashed line under the arm marks the gap between the two points."
+       }
+      },
+      {
+       "t": "Do the same on the tip of your first finger, on your palm, and on your upper back near the shoulder. Find the smallest gap for each place."
+      },
+      {
+       "t": "Swap. Now you are the tester and your helper is the one with closed eyes. Are their gaps the same as yours?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tipGap",
+       "label": "Smallest gap felt as two on my fingertip",
+       "unit": "cm"
+      },
+      {
+       "k": "armGap",
+       "label": "Smallest gap felt as two on my forearm",
+       "unit": "cm"
+      },
+      {
+       "k": "backGap",
+       "label": "Smallest gap felt as two on my back",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Blunt ends only, and a gentle touch. Never near the eyes or face."
+    },
+    {
+     "type": "predict",
+     "q": "Before you look at your numbers: where on the body can two touches be told apart at the smallest gap?",
+     "options": [
+      "On the back, because it is the biggest area",
+      "On the fingertip",
+      "The same everywhere, because skin is skin"
+     ],
+     "answer": 1,
+     "why": "The fingertip wins by a long way. A fingertip is packed with the endings of touch nerve cells, and each of them reports on a very small patch of skin. On the back the endings are far apart, so two touches often land in the patch of the same cell and are reported as one. If you guessed the back, your reasoning was sensible: more skin could have meant more feeling. What matters is not how much skin there is, but how much of the brain listens to it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Gap between the two touches",
+      "min": 1,
+      "max": 50,
+      "start": 20,
+      "unit": "mm",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Felt as one touch almost everywhere on the body. Only the tip of the tongue may tell two apart."
+       },
+       {
+        "at": [
+         2,
+         5
+        ],
+        "say": "Fingertips and lips usually feel two touches now. Palm, arm and back still feel one."
+       },
+       {
+        "at": [
+         6,
+         12
+        ],
+        "say": "The palm begins to feel two touches (for many adults, at about 10 mm). Forearm and back still feel one."
+       },
+       {
+        "at": [
+         13,
+         34
+        ],
+        "say": "Fingertip, lips and palm feel two. For most people the forearm and the back still feel one touch."
+       },
+       {
+        "at": [
+         35,
+         50
+        ],
+        "say": "At about 35 to 45 mm many people begin to feel two touches on the forearm, the back, the upper arm and the thigh."
+       }
+      ]
+     },
+     "do": "Slide the gap from small to large and read which parts of the body can feel two touches at each gap. Compare with your own numbers: fingertip {tipGap} cm, forearm {armGap} cm, back {backGap} cm (1 cm is 10 mm).",
+     "see": "These are rough figures from tests on many adults, and people differ, so your numbers may not match exactly. The pattern is what matters: fingertips and lips are many times finer than the arm or the back. Your skin is not one even sheet of feeling. Some places are listened to closely and others only roughly."
+    },
+    {
+     "type": "know",
+     "title": "A map of your body lies across your brain",
+     "text": "Your skin holds the endings of touch nerve cells. When something presses on the skin, these cells send signals up the arm, into the spinal cord in your backbone, and on to a strip across the top of the brain. On that strip the body is laid out in order: toes, leg, back, arm, hand, fingers, face, lips, tongue. Touch on your thumb always arrives at the thumb's place on the strip.\n\nThe map is not drawn to scale. Fingers, lips and tongue get large stretches of the strip. The whole back gets a small one. That is what your two pencils measured: the fingertip's gap is small because many cells, and a large piece of brain, attend to it.\n\nThe brain itself is soft and weighs about 1.2 to 1.4 kg in an adult. Make two fists and hold them together, knuckles touching: your brain is roughly that size. Inside are about 86 billion nerve cells, called neurons, and about as many helper cells, called glia. At rest, the brain uses about a fifth of all the energy the body uses, though it is only about a fiftieth of the body's weight.\n\nHere is what we know so far: every thought, feeling and memory that has been studied goes together with activity in the brain, and damage to the brain changes the mind. Whether the mind simply is that activity, or something more, is a real question, and we come back to it in session 11.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M41 54C33 54 27 46 29 38C27 28 37 18 51 18C65 14 83 18 89 30C95 34 95 46 87 50C83 56 73 56 69 52L67 62L60 62L61 54C55 58 47 58 41 54Z"
+       ],
+       [
+        "thin",
+        "M37 40Q45 30 53 38M51 26Q59 34 67 26M61 42Q69 34 77 42M73 30Q79 36 85 32M43 48Q51 44 57 50"
+       ],
+       [
+        "red",
+        "M52 17Q58 30 56 52"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "the touch strip"
+       ],
+       [
+        28,
+        72,
+        "front"
+       ],
+       [
+        92,
+        72,
+        "back"
+       ]
+      ],
+      "caption": "A brain seen from the side, with the front on the left. A red band runs over the top from the middle downwards: the strip where touch from the whole body arrives."
+     },
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "people",
+     "who": "Hortense Cantlie, Wilder Penfield and Edwin Boldrey, and 126 patients",
+     "when": "1937",
+     "where": "Montreal, Canada",
+     "text": "Wilder Penfield was a surgeon who operated on people with epilepsy. The brain has no pain endings of its own, so a patient could stay awake, with only the scalp numbed. Before cutting anything, Penfield touched a weak electric current to one spot of the brain's surface after another and asked what the person felt. 'A tingling in my thumb.' 'My lip.' With Edwin Boldrey he collected the answers of 126 patients into one map. Hortense Cantlie, a medical artist, drew it as a little figure with huge hands and lips, and that drawing made the idea famous.",
+     "credit": "The patients, awake and answering during their own operations, are not named in the paper, and Cantlie is often left out when the drawing is shown. The figure was drawn as a man. Careful study of how women's bodies are mapped came many decades later, and researchers said so plainly in 2013."
+    },
+    {
+     "type": "history",
+     "title": "Heart or head? An argument that lasted three thousand years",
+     "when": "About 1600 BCE to 1906",
+     "text": "An Egyptian medical scroll, copied about 1600 BCE and now called the Edwin Smith papyrus, describes head wounds and holds the oldest known written word for 'brain'. Yet Egyptian embalmers kept the heart with care and threw the brain away. In Greece, Alcmaeon of Croton argued about 500 BCE that the senses meet in the brain. Aristotle, about 150 years later, disagreed: the heart is warm and moves, he said, and the brain only cools the blood.\n\nIn India the old medical texts also disagreed with each other. The Charaka Samhita mostly places the mind in the heart. The Bhela Samhita, thought to be about as old, places the mind in the head, between the skull and the roof of the mouth. Scholars say this is very rare among early Sanskrit texts.\n\nThe heart idea was not foolish. Fear and love are felt in the chest, as you will measure in session 6. What settled the matter was evidence. Around 1011 to 1021, in Cairo, Ibn al-Haytham argued that seeing is completed in the brain and not in the eye. In the 1780s in Bologna, Luigi Galvani, working with Lucia Galeazzi Galvani, made the leg muscles of dead frogs twitch with electricity, a first sign that nerves work electrically. In 1861 in Paris, Paul Broca examined the brain of Louis Leborgne, a man who had understood speech but could say only one syllable, 'tan', and found damage in one place on the left side. And around 1888 in Spain, Santiago Ramón y Cajal, using a stain invented by Camillo Golgi in Italy, showed that the brain is made of separate cells. The two shared a Nobel Prize in 1906, and still disagreed in their prize speeches."
+    },
+    {
+     "type": "people",
+     "who": "T. S. Kanaka (Thanjavur Santhanakrishna Kanaka)",
+     "when": "1932 to 2018",
+     "where": "Chennai, Tamil Nadu",
+     "text": "T. S. Kanaka is recognised as the first woman in Asia to become a brain surgeon, and one of the first few in the world. She trained at Madras Medical College when surgery was thought of as men's work. In the 1960s and 1970s she was part of the Chennai team that began a new kind of operation in India: reaching one exact spot deep inside the brain to ease illnesses of movement. In 1975 she was among the first in India to place fine wires in the brain that give tiny pulses of electricity, a method now used around the world. After retiring she ran a free clinic.",
+     "credit": "Accounts of her life describe years of prejudice from examiners and senior surgeons, who did not believe a woman should operate on the brain, before she was allowed to do the work she had trained for."
+    },
+    {
+     "type": "open",
+     "q": "Is your mind only in your brain?",
+     "views": [
+      {
+       "who": "Most brain scientists today",
+       "view": "The mind is what a brain does, working together with the body. Change the brain and you change the mind."
+      },
+      {
+       "who": "Antonio Damasio and others who study the body's part in the mind",
+       "view": "Thinking and feeling use signals from the heart, the gut and the whole body. The gut alone has its own net of hundreds of millions of neurons. A brain in a jar would not have your mind."
+      },
+      {
+       "who": "Andy Clark and David Chalmers (1998)",
+       "view": "The mind reaches out into the tools we think with. If you always work out sums on paper or keep phone numbers in a notebook, the paper and the notebook are doing part of your thinking."
+      },
+      {
+       "who": "The Upanishads and several other Indian traditions",
+       "view": "Awareness is not produced by the body at all. The body and the brain are things that awareness knows. Session 11 gives their reasoning."
+      },
+      {
+       "who": "What science can honestly say",
+       "view": "Brain activity and experience are tightly linked, and nobody has yet explained how one gives rise to the other."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "This is page one of your Mind Book. Draw the outline of a body and write your three gaps on it: fingertip, forearm, back. Then redraw the body with each part as big as its share of feeling (huge fingers, a small back). Finish with one sentence: 'When I think, the thinking seems to be in my…'."
+    }
+   ]
+  },
+  {
+   "id": "signal",
+   "n": 2,
+   "title": "How fast is a thought?",
+   "question": "When I see something fall and catch it, how long does the message take to get from my eyes to my hand?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you found that touch from your fingertip arrives at its own place in the brain. Something must carry it there. Here is a clue you already know. When you stub a toe, you feel the knock at once, and the deep ache arrives a moment later. Two messages left the toe together and reached the brain at different times. Messages in the body have speeds, and today you measure yours.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M22 40L8 28M22 40L6 42M22 40L10 54M12 31L6 22M12 51L4 58"
+       ],
+       [
+        "paper",
+        "M16 40A8 8 0 1 0 32 40A8 8 0 1 0 16 40Z"
+       ],
+       [
+        "dark",
+        "M21.5 40A2.5 2.5 0 1 0 26.5 40A2.5 2.5 0 1 0 21.5 40Z"
+       ],
+       [
+        "thin",
+        "M32 40L88 40"
+       ],
+       [
+        "soft",
+        "M40 37H50V43H40Z"
+       ],
+       [
+        "soft",
+        "M54 37H64V43H54Z"
+       ],
+       [
+        "soft",
+        "M68 37H78V43H68Z"
+       ],
+       [
+        "fill",
+        "M88 40A3 3 0 1 0 94 40A3 3 0 1 0 88 40Z"
+       ],
+       [
+        "paper",
+        "M98 40A8 8 0 1 0 114 40A8 8 0 1 0 98 40Z"
+       ],
+       [
+        "dark",
+        "M103.5 40A2.5 2.5 0 1 0 108.5 40A2.5 2.5 0 1 0 103.5 40Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        70,
+        "branches take in"
+       ],
+       [
+        24,
+        26,
+        "cell body"
+       ],
+       [
+        59,
+        30,
+        "long fibre (axon)"
+       ],
+       [
+        96,
+        58,
+        "gap, then the next cell"
+       ]
+      ],
+      "caption": "One nerve cell. On the left, short branches lead into a round cell body. A long fibre with three wrapped sections runs to the right and ends in a small knob. After a tiny gap comes the next cell."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ruler catch and the hand chain",
+     "need": "A 30 cm ruler, a helper, paper and pencil. For the chain: three or more people and a phone or clock that shows seconds.",
+     "steps": [
+      {
+       "t": "Rest your arm on a table with your hand over the edge. Open your thumb and first finger about 2 cm. Your helper holds the ruler from the top so that its 0 mark hangs exactly between your thumb and finger.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M56 6H64V66H56Z"
+         ],
+         [
+          "thin",
+          "M56 16L60 16M56 26L60 26M56 36L60 36M56 46L60 46M56 56L60 56"
+         ],
+         [
+          "soft",
+          "M24 60H50V66H24Z"
+         ],
+         [
+          "soft",
+          "M70 60H96V66H70Z"
+         ],
+         [
+          "red",
+          "M84 20L84 44M85.2 41.7L84 44L82.8 41.7"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "0 mark between finger and thumb"
+         ],
+         [
+          98,
+          30,
+          "falls"
+         ],
+         [
+          30,
+          56,
+          "finger"
+         ],
+         [
+          92,
+          56,
+          "thumb"
+         ]
+        ],
+        "caption": "A ruler hangs upright. Its lowest mark, 0, is between a finger and a thumb that are held a little apart. An arrow shows that the ruler will fall."
+       }
+      },
+      {
+       "t": "Without any warning, your helper lets go. Pinch the ruler as fast as you can. Read the number just above your thumb: that is how many centimetres fell before you caught it."
+      },
+      {
+       "t": "Do it five times. Add the five numbers and divide by 5 to get your average. Then do five catches with your other hand."
+      },
+      {
+       "t": "The hand chain. Stand in a line or a ring holding hands, everyone with eyes closed. The first person squeezes the hand they hold. As soon as you feel a squeeze, squeeze the next hand. Send the squeeze round and round until it has passed through 20 hands, counting aloud, while someone times it."
+      },
+      {
+       "t": "Now pass the signal by a tap on the ankle instead of a squeeze of the hand. Is the chain slower?"
+      }
+     ],
+     "record": [
+      {
+       "k": "rulerAvg",
+       "label": "Average catch, writing hand",
+       "unit": "cm"
+      },
+      {
+       "k": "rulerOther",
+       "label": "Average catch, other hand",
+       "unit": "cm"
+      },
+      {
+       "k": "chainSecs",
+       "label": "Seconds for the squeeze to pass through 20 hands",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Your catch takes about a fifth of a second. What uses up most of that time?",
+     "options": [
+      "The signal travelling along the nerves from eye to brain and from brain to hand",
+      "The eye and the brain working: catching the light, noticing that the ruler moved, and choosing to pinch",
+      "Nothing in particular: a fifth of a second is too short to hold any steps"
+     ],
+     "answer": 1,
+     "why": "The travelling is the quick part. From brain to hand is about one metre, and a fast nerve fibre carries a signal at 50 metres a second or more, so that trip takes about a fiftieth of a second. The rest is work: the eye's light-catching cells take time to respond, the signal is handed from cell to cell many times as the brain works out what happened, and the muscle needs a moment to start pulling. If you chose travelling, you were right that travel takes time, as the two messages from a stubbed toe show. It is simply the smaller share here."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Where you caught the ruler",
+      "min": 1,
+      "max": 30,
+      "start": 20,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "Under 0.09 seconds. Nobody reacts to something seen this fast. You guessed when it would drop. That one does not count: try again."
+       },
+       {
+        "at": [
+         5,
+         8
+        ],
+        "say": "About 0.10 to 0.13 seconds. Faster than nearly anyone can react to sight. Probably a lucky early pinch."
+       },
+       {
+        "at": [
+         9,
+         13
+        ],
+        "say": "About 0.14 to 0.16 seconds. Very fast indeed."
+       },
+       {
+        "at": [
+         14,
+         20
+        ],
+        "say": "About 0.17 to 0.20 seconds. A quick, real reaction."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "About 0.21 to 0.25 seconds. A common, real reaction time. Being tired, cold or distracted makes it longer."
+       }
+      ]
+     },
+     "do": "Slide to your own average catch ({rulerAvg} cm) and read the time. Then slide to your other hand's average ({rulerOther} cm).",
+     "see": "A falling ruler speeds up, so the centimetres do not turn into time evenly: the first 5 cm take a tenth of a second, and the next 15 cm take only one more tenth. Your reaction time is not a mark for how clever you are. It changes through the day, with sleep and with practice, and you will use it as a measuring tool in sessions 5 and 10.",
+     "wish": "A reaction timer on the screen: a dot that changes colour after a random wait of 2 to 6 seconds; the child taps as soon as it changes; the time in thousandths of a second is shown, with the last five tries and their average, and 'too early' if the tap comes before the change."
+    },
+    {
+     "type": "know",
+     "title": "Neurons: the cells who pass the message on",
+     "text": "A neuron is a living cell with a special shape. Short branches take in signals. A cell body adds them up. One long fibre, the axon, carries the result away. The axon from your spinal cord to your big toe is a single cell's fibre about a metre long, though far thinner than a hair.\n\nThe signal is not like electricity in a wire, which travels almost at the speed of light. Along the axon's skin are tiny gates. When a gate opens, charged atoms rush through, and that makes the next gate open, and the next. So the signal is a wave of opening gates running down the fibre, a little like a row of falling dominoes that set themselves up again. In thin bare fibres it moves at about 1 metre a second. Thick fibres wrapped in a fatty layer called myelin, which is made by glia cells, carry it at up to about 100 metres a second, because the signal jumps from one gap in the wrapping to the next. That is the answer to the stubbed toe: the knock travels in fast wrapped fibres and the ache in slow bare ones.\n\nAt the end of the axon there is a gap, the synapse, far too small to see. The signal cannot jump it. The neuron lets out chemical messengers, which drift across in less than a thousandth of a second and fit into the next cell like keys in locks. One neuron can have thousands of these meeting points, and the next cell fires only if enough of them say 'go'.\n\nThis is the main picture and it is true, but it is not the whole of it. Some neurons are joined directly with no gap, glia cells take part in the signalling too, and new details are found every year.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M22 40L8 28M22 40L6 42M22 40L10 54M12 31L6 22M12 51L4 58"
+       ],
+       [
+        "paper",
+        "M16 40A8 8 0 1 0 32 40A8 8 0 1 0 16 40Z"
+       ],
+       [
+        "dark",
+        "M21.5 40A2.5 2.5 0 1 0 26.5 40A2.5 2.5 0 1 0 21.5 40Z"
+       ],
+       [
+        "thin",
+        "M32 40L88 40"
+       ],
+       [
+        "soft",
+        "M40 37H50V43H40Z"
+       ],
+       [
+        "soft",
+        "M54 37H64V43H54Z"
+       ],
+       [
+        "soft",
+        "M68 37H78V43H68Z"
+       ],
+       [
+        "fill",
+        "M88 40A3 3 0 1 0 94 40A3 3 0 1 0 88 40Z"
+       ],
+       [
+        "paper",
+        "M98 40A8 8 0 1 0 114 40A8 8 0 1 0 98 40Z"
+       ],
+       [
+        "dark",
+        "M103.5 40A2.5 2.5 0 1 0 108.5 40A2.5 2.5 0 1 0 103.5 40Z"
+       ],
+       [
+        "red",
+        "M31.6 40A2.4 2.4 0 1 0 36.4 40A2.4 2.4 0 1 0 31.6 40Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 10,
+        "path": "M0 0L54 0",
+        "dur": 2.4,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 7,
+        "dur": 2.4
+       }
+      ],
+      "caption": "A red dot, the signal, runs along the long fibre of a nerve cell from the cell body to the knob at the end, again and again. The knob pulses each time, as chemical messengers cross the gap to the next cell."
+     },
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "math",
+     "title": "From centimetres to seconds, and from seconds to speed",
+     "text": "Anything dropped falls faster and faster, in the same way every time, so the distance fallen tells you the time. Here is the table: 5 cm is 0.10 s. 11 cm is 0.15 s. 20 cm is 0.20 s. 31 cm is 0.25 s. 44 cm is 0.30 s.\n\nSpeed is distance divided by time. You can turn that round: time is distance divided by speed.",
+     "worked": [
+      {
+       "t": "Thangam's five catches were 18, 22, 16, 20 and 19 cm. Add them:",
+       "eq": "18 + 22 + 16 + 20 + 19 = 95 cm"
+      },
+      {
+       "t": "Divide by 5 for the average:",
+       "eq": "95 ÷ 5 = 19 cm, which is about 0.20 s"
+      },
+      {
+       "t": "From her brain to her hand is about 1 metre of nerve. At 50 metres a second the trip takes:",
+       "eq": "1 ÷ 50 = 0.02 s"
+      },
+      {
+       "t": "So of her 0.20 seconds, the part that is not that trip is:",
+       "eq": "0.20 − 0.02 = 0.18 s"
+      },
+      {
+       "t": "Her family's squeeze passed through 20 hands in 5 seconds. Each person took:",
+       "eq": "5 ÷ 20 = 0.25 s"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your squeeze passed through 20 hands in {chainSecs} seconds. How long did each person take?",
+       "a": "Divide your seconds by 20. If it took 6 seconds, each person took 6 ÷ 20 = 0.3 seconds. This is longer than a ruler catch for most families, because feeling a squeeze and squeezing back is a different job from seeing and pinching.",
+       "hint": "Time for one = total time ÷ number of hands."
+      },
+      {
+       "q": "A blue whale can be 25 metres long. If a touch signal from her tail travelled at 50 metres a second, how long would it take to reach her brain?",
+       "a": "25 ÷ 50 = 0.5 seconds. Half a second: a big body has slow news from its far end, which is one reason large animals have some very thick, fast fibres.",
+       "hint": "Time = distance ÷ speed."
+      },
+      {
+       "q": "Sound in air travels at about 340 metres a second. The fastest nerve fibres carry signals at about 100 metres a second. Which is faster, and about how many times?",
+       "a": "Sound, by about three and a half times. A thought is slower than a shout.",
+       "hint": "340 ÷ 100."
+      }
+     ],
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "history",
+     "title": "'Too fast to ever measure'",
+     "when": "1840s to 1952",
+     "text": "In the 1840s the German scientist Johannes Müller wrote that the speed of a nerve signal would probably never be measured, because it must be far too fast. Around 1850 his own student, Hermann von Helmholtz, measured it with a frog's leg muscle and the nerve leading to it. He set off the nerve at a point near the muscle, then at a point farther away, and timed how much later the muscle twitched. The answer was about 27 metres a second, more than ten times slower than sound in air. People were astonished that something as quick as a thought had an ordinary, measurable speed.\n\nHow the signal moves was worked out a century later. In 1952 in England, Alan Hodgkin and Andrew Huxley used the giant nerve fibre of a squid, thick enough to put a fine wire inside, to show the opening and closing gates. The frogs and the squid in these experiments were killed for them. Whether that was right is a question people still argue about, and much of this work is now done in other ways."
+    },
+    {
+     "type": "people",
+     "who": "Rita Levi-Montalcini; Shubha Tole",
+     "when": "Levi-Montalcini 1909 to 2012; Tole is working now",
+     "where": "Turin, Italy, and St. Louis, USA; Mumbai, India",
+     "text": "How does a growing fibre find its way to the right place? Rita Levi-Montalcini asked this in Italy just before the Second World War. In 1938 a law barred Jewish people from university work, so she built a small laboratory in her bedroom and studied the growing nerves of chick embryos there, with tools she made from sewing needles. In the 1950s, working in the United States with Stanley Cohen, she found a substance that makes nerve fibres grow towards it, now called nerve growth factor. They shared a Nobel Prize in 1986.\n\nIn Mumbai, Shubha Tole and her group at the Tata Institute of Fundamental Research study how a few cells in an embryo become the layered outer brain and the hippocampus, a part you will meet next time. They found that one gene, called Lhx2, acts like a switch that tells growing brain tissue which of these to become.",
+     "credit": "Levi-Montalcini's first discoveries were made in hiding, with no laboratory, no pay and no right to publish in her own country."
+    },
+    {
+     "type": "open",
+     "q": "Do only neurons carry the messages of a mind?",
+     "views": [
+      {
+       "who": "The classic view, from Santiago Ramón y Cajal onwards",
+       "view": "Neurons are the signalling cells of the brain. Glia feed, wrap and clean up after them."
+      },
+      {
+       "who": "Ben Barres (1954 to 2017) and others who study glia",
+       "view": "Glia were ignored for a century because they do not fire like neurons. They help build and remove synapses, and may shape how signals flow. Half the brain's cells cannot be only helpers."
+      },
+      {
+       "who": "Jagadish Chandra Bose (Kolkata, early 1900s); Masatsugu Toyota and Simon Gilroy (2018)",
+       "view": "Electrical signalling is not only for animals with nerves. Bose recorded electrical responses in plants. In 2018, films of a plant whose leaf was being eaten showed a wave of signal spreading to her other leaves within minutes."
+      },
+      {
+       "who": "What is agreed",
+       "view": "Neurons are the fastest signallers known in living bodies. How much of thinking depends on other cells is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Write your five catches, your average and your reaction time in seconds for each hand. Draw one neuron and label the branches, the cell body, the long fibre and the gap. Then answer: which was faster, your writing hand or the other one, and by how many hundredths of a second?"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "n": 3,
+   "title": "Where do memories go?",
+   "question": "How do I keep something in my head, why do I forget, and can I trust what I remember?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "What did you eat last night? What did you eat on the Tuesday of last week? What happened on your third birthday? The first answer comes at once, the second is probably gone, and the third may be a story you were told and a photograph you have seen. Remembering is not like playing a recording. Today you measure how much your memory holds at one time, watch it fade, and learn three ways to make it hold on.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 10L14 66L112 66"
+       ],
+       [
+        "red",
+        "M14 12C18 40 26 46 40 50C60 54 86 56 112 57"
+       ],
+       [
+        "fold",
+        "M14 12L112 12"
+       ],
+       [
+        "dark",
+        "M12.4 12A1.6 1.6 0 1 0 15.6 12A1.6 1.6 0 1 0 12.4 12Z"
+       ],
+       [
+        "dark",
+        "M20.4 41A1.6 1.6 0 1 0 23.6 41A1.6 1.6 0 1 0 20.4 41Z"
+       ],
+       [
+        "dark",
+        "M38.4 50A1.6 1.6 0 1 0 41.6 50A1.6 1.6 0 1 0 38.4 50Z"
+       ],
+       [
+        "dark",
+        "M110.4 57A1.6 1.6 0 1 0 113.6 57A1.6 1.6 0 1 0 110.4 57Z"
+       ]
+      ],
+      "text": [
+       [
+        62,
+        8,
+        "just learned: all of it"
+       ],
+       [
+        70,
+        44,
+        "most is lost early"
+       ],
+       [
+        62,
+        76,
+        "time going by"
+       ],
+       [
+        96,
+        52,
+        "then it settles"
+       ]
+      ],
+      "caption": "A graph of forgetting. The line starts high at the left, drops steeply at first, then flattens and runs nearly level to the right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How much can you hold?",
+     "need": "Paper and pencil, a helper, 15 small things from around the house (a spoon, a key, a clothes peg, a coin, a button…), a tray or plate, and a cloth to cover them.",
+     "steps": [
+      {
+       "t": "Number span. Your helper reads out numbers in a flat voice, one each second, starting with three (say 7, 2, 9). You say them back in the same order. Then four numbers, then five, and so on. The longest row you get right twice is your span."
+      },
+      {
+       "t": "Chunks. Your helper reads a ten-digit phone number one digit at a time: 9, 8, 4, 0, 2, 7, 1, 5, 6, 3. Try to say it back. Now they read a different one in three groups: 98402, 716, 53. Which was easier?"
+      },
+      {
+       "t": "The tray. Your helper puts 15 things on the tray. Look for 30 seconds. They cover the tray. Write down everything you can remember and count."
+      },
+      {
+       "t": "The story walk. Your helper sets out 15 different things. This time, as you look, place each one in your mind along a path you know well, such as from your front door to your bed: a spoon stuck in the door handle, a key hanging from the fan, a coin on your pillow. Make the pictures silly. Cover, walk the path in your mind, and write what you find.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 40H22V66H8Z"
+         ],
+         [
+          "thin",
+          "M22 62L100 62"
+         ],
+         [
+          "soft",
+          "M92 46H114V58H92Z"
+         ],
+         [
+          "fill",
+          "M37 56A3 3 0 1 0 43 56A3 3 0 1 0 37 56Z"
+         ],
+         [
+          "fill",
+          "M57 56A3 3 0 1 0 63 56A3 3 0 1 0 57 56Z"
+         ],
+         [
+          "fill",
+          "M77 56A3 3 0 1 0 83 56A3 3 0 1 0 77 56Z"
+         ],
+         [
+          "cut",
+          "M26 34L88 34M85.7 32.8L88 34L85.7 35.2"
+         ]
+        ],
+        "text": [
+         [
+          15,
+          36,
+          "door"
+         ],
+         [
+          103,
+          42,
+          "bed"
+         ],
+         [
+          60,
+          72,
+          "one thing at each stop"
+         ],
+         [
+          58,
+          28,
+          "walk it in your mind"
+         ]
+        ],
+        "caption": "A path from a door on the left to a bed on the right. Three dots along the path mark stops where one thing is placed at each."
+       }
+      },
+      {
+       "t": "Do not look at the first tray's list again. Tomorrow, write down as many of those first 15 things as you still remember."
+      }
+     ],
+     "record": [
+      {
+       "k": "span",
+       "label": "My number span",
+       "unit": "numbers"
+      },
+      {
+       "k": "trayNow",
+       "label": "Things remembered from the tray, just by looking",
+       "unit": "of 15"
+      },
+      {
+       "k": "trayStory",
+       "label": "Things remembered with the story walk",
+       "unit": "of 15"
+      },
+      {
+       "k": "trayLater",
+       "label": "Things from the first tray remembered next day",
+       "unit": "of 15"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A man learned rows of made-up words with no meaning until he could say them perfectly. One hour later, how much of that learning was still there?",
+     "options": [
+      "Nearly all of it",
+      "About nine tenths",
+      "Less than half"
+     ],
+     "answer": 2,
+     "why": "Less than half. Hermann Ebbinghaus tested this on himself in Germany and published it in 1885: after one hour, relearning the list saved him only 44 parts in 100 of the work. Forgetting is fastest right at the start and then slows down. If you guessed 'nearly all', that is how it feels, because you do not notice what you have lost. And there is good news in the test: he used meaningless words on purpose. Things that mean something to you, and things you practise again, last far longer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Days since learning the list",
+      "min": 0,
+      "max": 31,
+      "start": 0,
+      "unit": "days",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Just learned: all of it is there. But within 20 minutes Ebbinghaus's saving had dropped to 58 in 100, and within one hour to 44 in 100."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "After one day: about 34 in 100 saved. The steep fall is already over."
+       },
+       {
+        "at": [
+         2,
+         5
+        ],
+        "say": "After two days: about 28 in 100 saved. The line is flattening."
+       },
+       {
+        "at": [
+         6,
+         30
+        ],
+        "say": "After six days: about 25 in 100 saved. It has hardly moved since day two."
+       },
+       {
+        "at": [
+         31,
+         31
+        ],
+        "say": "After 31 days: about 21 in 100 saved. What survives the first days tends to stay."
+       }
+      ]
+     },
+     "do": "Slide from day 0 to day 31 and watch how much of the learning was saved. 'Saved' means how much less work it took him to relearn the list than to learn it the first time.",
+     "see": "The drop is steep in the first hour and the first day, then almost flat. That shape tells you when to practise again: soon after learning, then after a longer gap, then a longer one still. These are one man's numbers for meaningless words, so your own numbers for real things will be better. Many later studies have found the same shape."
+    },
+    {
+     "type": "know",
+     "title": "Three jobs, and a memory that is rebuilt each time",
+     "text": "Remembering is three jobs: taking something in, keeping it, and bringing it back. A memory can fail at any of the three.\n\nWhat you hold in mind right now is small. Your number span measured it. In 1956 George Miller put it at about seven things; in 2001 Nelson Cowan argued that without tricks it is nearer four. Chunking beats the limit by packing many things into one: 98402 is one chunk if you know it as a pin code.\n\nKeeping something for days or years is a different system. A curled part deep in the brain called the hippocampus (there is one on each side) is needed to store new events. The storing itself seems to happen at synapses, the gaps you met last time. In 1973, in Oslo, Tim Bliss and Terje Lømo showed, in rabbits, that when one group of neurons drives another strongly again and again, the meeting points between them grow stronger and stay stronger for hours or longer. Building this takes hours and uses new proteins, and it goes on while you sleep.\n\nBringing a memory back does not replay it. The brain rebuilds it from pieces, and fills gaps with what seems likely. In 1974 Elizabeth Loftus and John Palmer showed people a film of a car crash. Some were asked how fast the cars were going when they 'smashed into' each other, others when they 'hit' each other. The 'smashed' group gave higher speeds, and a week later more of them remembered broken glass. There was no broken glass in the film. One word had changed the memory.\n\nSo a clear, confident memory can still be wrong. That is true of everyone, and it is a reason to be gentle when two people remember the same day differently.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M41 52C33 52 27 44 29 36C27 26 37 16 51 16C65 12 83 16 89 28C95 32 95 44 87 48C83 54 73 54 69 50L67 60L60 60L61 52C55 56 47 56 41 52Z"
+       ],
+       [
+        "thin",
+        "M37 38Q45 28 53 36M51 24Q59 32 67 24M61 40Q69 32 77 40M73 28Q79 34 85 30M43 46Q51 42 57 48"
+       ],
+       [
+        "red",
+        "M52 42Q58 36 64 42Q60 48 54 46"
+       ]
+      ],
+      "text": [
+       [
+        74,
+        72,
+        "hippocampus, deep inside"
+       ],
+       [
+        60,
+        8,
+        "one on each side"
+       ]
+      ],
+      "caption": "A brain seen from the side. A small red curled shape low down in the middle marks where the hippocampus lies, deep inside."
+     },
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "math",
+     "title": "The chanting patterns that guard a memory",
+     "text": "Long before most people in India could read, some texts were carried for many centuries in memory alone. The Vedas are the best-studied case. Reciters did not only repeat the words in order. They also learned them in patterns. Number the words of a line 1, 2, 3, 4, 5.\n\nIn krama the words go in overlapping pairs: 1 2, 2 3, 3 4, 4 5. In jata each pair is said forwards, backwards and forwards: 1 2 2 1 1 2, then 2 3 3 2 2 3, and so on. In ghana the pattern is longer still: 1 2 2 1 1 2 3 3 2 1 1 2 3.\n\nWhy do this? Every word is tied to its neighbours in both directions, many times over. If one reciter slips, the pattern breaks and the slip is heard at once. It is a checking code, made of nothing but order and repetition.",
+     "worked": [
+      {
+       "t": "A line has 5 words. In krama the pairs are 1 2, 2 3, 3 4, 4 5. Number of pairs:",
+       "eq": "5 − 1 = 4 pairs"
+      },
+      {
+       "t": "Each pair has 2 words. Words spoken in krama:",
+       "eq": "4 × 2 = 8 words"
+      },
+      {
+       "t": "In jata each pair becomes 6 words (1 2 2 1 1 2). Words spoken:",
+       "eq": "4 × 6 = 24 words"
+      },
+      {
+       "t": "How many times is word 3 said in jata? It is in the pairs 2 3 and 3 4, three times in each:",
+       "eq": "3 + 3 = 6 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A line has 10 words. How many words are spoken when it is chanted in jata?",
+       "a": "There are 9 pairs and each becomes 6 words: 9 × 6 = 54 words.",
+       "hint": "Pairs = words − 1."
+      },
+      {
+       "q": "Write the krama and the jata for the line 'amma made hot dosai'.",
+       "a": "Krama: amma made, made hot, hot dosai. Jata: amma made made amma amma made; made hot hot made made hot; hot dosai dosai hot hot dosai.",
+       "hint": "Number the words 1 to 4 first."
+      },
+      {
+       "q": "Your number span was {span}. A phone number has 10 digits. Into how many chunks of 3 or 4 digits can you pack it so that the number of chunks is below your span?",
+       "a": "Three chunks, for example 4 + 3 + 3 digits. Three chunks is within almost everyone's span, which is why phone numbers are read out in groups.",
+       "hint": "4 + 3 + 3 = 10."
+      }
+     ],
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "history",
+     "title": "Memory before writing, and who was allowed to learn",
+     "when": "From at least 3,000 years ago to today",
+     "text": "The chanting patterns worked. Scholars comparing reciters from far-apart parts of India have reported that their Vedic texts match almost sound for sound, and in 2008 UNESCO placed Vedic chanting on its list of the living heritage of humanity. It should also be said plainly that for most of this history the learning was kept for men of a few castes. Women and most communities were shut out of it. The method was brilliant, and the rule about who could use it was unjust.\n\nOther peoples built their own memory tools. More than two thousand Tamil poems survive from the Sangam age, and many scholars think they were first composed and passed on by voice. Griots in West Africa have carried family histories for many generations in song. Aboriginal peoples of Australia hold knowledge of land, water and law in songs tied to places along a path, much like your story walk. The Greeks told of the poet Simonides, about 500 BCE, who used the same walk-through-a-building method.\n\nIn Telugu and Kannada country there is a living art called avadhanam, in which a performer answers eight or even a hundred questioners in turn, holding every half-finished verse in mind. And in 1981 Rajan Mahadevan, from Mangaluru, recited 31,811 digits of pi from memory. Psychologists who then studied him found that his memory for most other things was ordinary. What he had was method and years of practice."
+    },
+    {
+     "type": "people",
+     "who": "Brenda Milner and Henry Molaison",
+     "when": "Milner born 1918; Molaison 1926 to 2008; the key tests 1955 to 1962",
+     "where": "Montreal, Canada, and Hartford, USA",
+     "text": "In 1953 a surgeon removed the hippocampus from both sides of Henry Molaison's brain to stop severe seizures. The seizures eased, but from that day he could not store new events. He could chat pleasantly and then, minutes later, not know he had met you. Brenda Milner, a psychologist, tested him patiently over years. In 1962 she gave him the mirror-drawing task you will try in session 7: tracing a star while seeing your hand only in a mirror. He got better at it over three days, yet each day he said he had never seen the task before. His hands remembered what he did not. This showed that memory is not one thing. Events and skills are stored by different systems in the brain.",
+     "credit": "Henry Molaison gave more than fifty years to research and was known in every textbook only as 'H.M.' until he died. He could not remember agreeing to any of it, and people still discuss what a fair agreement would have been."
+    },
+    {
+     "type": "open",
+     "q": "Where exactly is a memory kept?",
+     "views": [
+      {
+       "who": "Most memory scientists, following Donald Hebb (1949) and Eric Kandel's work on sea slugs",
+       "view": "In the pattern of strengthened synapses between neurons. Learning changes the connections."
+      },
+      {
+       "who": "Susumu Tonegawa's group, including Xu Liu and Steve Ramirez (2012)",
+       "view": "In particular sets of cells. They tagged the neurons that were active while a mouse learned something, switched those same cells on later with light, and the mouse behaved as if remembering."
+      },
+      {
+       "who": "David Glanzman's group (2018)",
+       "view": "Part of a memory may be held inside cells. They moved RNA from trained sea slugs into untrained ones and reported that the untrained slugs then behaved as if trained. Many scientists doubt this, and it has not yet been widely repeated."
+      },
+      {
+       "who": "Where things stand",
+       "view": "Nobody can yet find a particular memory in a human brain and read what it says. Synapses are certainly part of the answer, and may not be all of it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Write your number span, your tray score by looking ({trayNow}) and your score with the story walk ({trayStory}). Tomorrow add the next-day score. Draw your story walk as a map with the things at their stops. Then write about one thing you and someone in your family remember differently, without deciding who is right."
+    }
+   ]
+  },
+  {
+   "id": "attention",
+   "n": 4,
+   "title": "The narrow door of attention",
+   "question": "Why do I miss things that are right there, and why is doing two things at once so hard?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Until you read this sentence you were not noticing the feel of your clothes on your shoulders, the hum of the fan or the fridge, or where your tongue is resting in your mouth. Now you are. Those signals were arriving the whole time, along the nerve fibres you met in session 2. Your brain was receiving them and leaving them outside your awareness. Something chooses what comes in. That something is called attention, and today you measure its cost.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 14L44 34M42.6 31.8L44 34L41.4 34M8 28L44 37M42.1 35.2L44 37L41.5 37.7M8 42L44 40M41.7 38.9L44 40L41.8 41.4M8 54L44 43M41.5 42.5L44 43L42.2 44.9M8 68L44 46M41.4 46.1L44 46L42.7 48.3"
+       ],
+       [
+        "paper",
+        "M46 22L70 34V46L46 58Z"
+       ],
+       [
+        "red",
+        "M72 40L110 40M107.7 38.8L110 40L107.7 41.2"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        8,
+        "sights, sounds, touches"
+       ],
+       [
+        58,
+        68,
+        "a narrow door"
+       ],
+       [
+        92,
+        34,
+        "what you notice"
+       ]
+      ],
+      "caption": "Five arrows come in from the left towards a funnel shape. Only one red arrow leaves the funnel on the right, labelled 'what you notice'."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The switch test and the clashing colours",
+     "need": "A phone or clock that shows seconds, a helper, paper, and four colour pens or crayons (red, blue, green, black).",
+     "steps": [
+      {
+       "t": "Say the numbers 1 to 10 aloud as fast as you can while your helper times you. Then say the letters A to J and time that. Add the two times."
+      },
+      {
+       "t": "Now switch between them: 1 A 2 B 3 C, all the way to 10 J. Time it. You said exactly the same twenty things. Compare this time with the sum of the first two."
+      },
+      {
+       "t": "Make list one: write the names of your four colours, five times each in a mixed-up order, each word in its own colour (the word RED in red ink). Twenty words."
+      },
+      {
+       "t": "Make list two: the same twenty words, but each in the wrong ink (the word RED in blue ink, GREEN in black).",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 14H54V66H10Z"
+         ],
+         [
+          "paper",
+          "M66 14H110V66H66Z"
+         ],
+         [
+          "dark",
+          "M16 22H34V27H16ZM16 34H40V39H16ZM16 46H36V51H16Z"
+         ],
+         [
+          "fill",
+          "M72 22H90V27H72ZM72 34H96V39H72ZM72 46H92V51H72Z"
+         ]
+        ],
+        "text": [
+         [
+          32,
+          10,
+          "list one: ink matches"
+         ],
+         [
+          88,
+          10,
+          "list two: ink clashes"
+         ],
+         [
+          60,
+          74,
+          "say the ink, not the word"
+         ]
+        ],
+        "caption": "Two lists of words side by side, drawn as bars. In the first list the ink colour matches each word. In the second list, drawn in another colour, the ink is different from the word."
+       }
+      },
+      {
+       "t": "Do not read the words. Say the colour of the ink of each word, as fast as you can. Time list one, then list two. Count your slips too."
+      },
+      {
+       "t": "If you read a second language (Tamil, Hindi, Malayalam, Telugu, Kannada, Bengali, Urdu…), write list two again in that script and time it. Then ask your helper to write it in a script you cannot read at all, and time that."
+      }
+     ],
+     "record": [
+      {
+       "k": "plainSecs",
+       "label": "Numbers time plus letters time",
+       "unit": "s"
+      },
+      {
+       "k": "switchSecs",
+       "label": "Switching time (1 A 2 B…)",
+       "unit": "s"
+      },
+      {
+       "k": "matchSecs",
+       "label": "List one, ink matches the word",
+       "unit": "s"
+      },
+      {
+       "k": "clashSecs",
+       "label": "List two, ink clashes with the word",
+       "unit": "s"
+      }
+     ],
+     "wish": "The clashing-colours test on the screen: colour words shown one at a time in matching or clashing ink, in English and in the family's chosen Indian script; the child taps one of four colour buttons for the ink; the app times each answer and shows the average for matching and for clashing words side by side."
+    },
+    {
+     "type": "predict",
+     "q": "You name the ink colours of clashing words written in a script you cannot read. Compared with list one, you will be…",
+     "options": [
+      "Just as slow as with the clashing list you can read",
+      "About as fast as list one, with no clash at all",
+      "Even slower, because the script is strange"
+     ],
+     "answer": 1,
+     "why": "About as fast as list one. The clash does not come from the colours. It comes from reading. Once you can read a script well, you cannot stop yourself reading it: the word arrives in your mind before you have named the ink, and the two answers get in each other's way. Marks you cannot read are only shapes, so nothing clashes. This also means the clash is a measure of how automatic your reading has become in each of your languages. If you guessed 'slower', strange things do often slow us down, so it was a fair guess."
+    },
+    {
+     "type": "know",
+     "title": "Attention chooses, and switching costs",
+     "text": "Your senses deliver far more than you can think about at once. Attention is the brain's way of choosing: it turns some signals up and others down. In 1953 Colin Cherry, in London, played people two different voices, one in each ear, and asked them to repeat one of them aloud. Afterwards they could say almost nothing about the other voice, sometimes not even which language it was in.\n\nBut the unattended voice is turned down, not switched off. In 1959 Neville Moray found that about a third of people noticed when their own name was spoken in the ear they were ignoring. Anne Treisman showed in 1960 that people will even follow a story when it jumps to the 'wrong' ear. So everything is checked a little, and important things can push through. You know this: in a noisy wedding hall you can follow one aunt's story, and still turn round when someone across the room says your name.\n\nYour switch test showed the other half. For hard tasks, the brain does not truly do two at once. It switches, and every switch takes a little time, because the rules for one task must be put down and the rules for the other picked up. You said the same twenty things both times; only the switching was added.\n\nThe clashing colours, first tested by John Ridley Stroop in the United States in 1935, show that well-practised skills run by themselves whether you want them or not. That is useful (you do not have to decide to understand your own language) and it is also why a habit is hard to stop, which is where session 7 goes.\n\nAttention is not the same in everyone, or in you from hour to hour. Sleep, hunger, worry and interest all change it, and some minds are pulled more easily by new things than others. Session 8 looks at that with respect.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "math",
+     "title": "What does one switch cost?",
+     "text": "You can work out the cost of a single switch from your own times. Between twenty things said in a row there are nineteen changes from one to the next. In '1 A 2 B' every one of those nineteen is a switch between numbers and letters.",
+     "worked": [
+      {
+       "t": "Meenakshi said 1 to 10 in 3 seconds and A to J in 4 seconds. Together:",
+       "eq": "3 + 4 = 7 s"
+      },
+      {
+       "t": "Switching (1 A 2 B…) took her 17 seconds. Extra time caused by switching:",
+       "eq": "17 − 7 = 10 s"
+      },
+      {
+       "t": "There were 19 switches. Cost of one switch:",
+       "eq": "10 ÷ 19 = about 0.5 s"
+      },
+      {
+       "t": "Her matching list took 14 seconds and her clashing list 22 seconds. Extra time for each of the 20 words:",
+       "eq": "(22 − 14) ÷ 20 = 0.4 s"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your plain time was {plainSecs} s and your switching time was {switchSecs} s. What did one switch cost you?",
+       "a": "Subtract the plain time from the switching time, then divide by 19. For example, 15 − 8 = 7, and 7 ÷ 19 is about 0.37 seconds for each switch.",
+       "hint": "Extra time ÷ 19."
+      },
+      {
+       "q": "Your matching list took {matchSecs} s and your clashing list {clashSecs} s. How much longer did each clashing word take?",
+       "a": "Subtract, then divide by 20. If the lists took 12 and 20 seconds, each clashing word cost (20 − 12) ÷ 20 = 0.4 seconds.",
+       "hint": "There are 20 words."
+      },
+      {
+       "q": "Someone doing homework looks at phone messages 30 times in an hour. Suppose each look, and getting back into the sum, costs 20 seconds. How many minutes are lost to switching?",
+       "a": "30 × 20 = 600 seconds, which is 600 ÷ 60 = 10 minutes. The 20 seconds is a made-up figure for practice, but the real cost of getting back into a hard task is often longer than that.",
+       "hint": "Multiply, then turn seconds into minutes."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anne Treisman; Varsha Sreenivasan and Sridharan Devarajan",
+     "when": "Treisman 1935 to 2018; the Bengaluru work is going on now",
+     "where": "Oxford, England, and later the United States; Indian Institute of Science, Bengaluru",
+     "text": "Anne Treisman was a student at Oxford when she ran her two-ear experiments, and she spent her life on one question: how does attention join the colour, the shape and the place of a thing into one object that you see? Her answer, published in 1980 with Garry Gelade, is still the starting point for the field.\n\nIn Bengaluru, Sridharan Devarajan's laboratory at the Indian Institute of Science studies attention as two separate things: how sharply the brain handles what it attends to, and how it chooses between options. With Varsha Sreenivasan, then a research student, the group showed that a small, ancient part in the middle of the human brain, which was known mainly for turning the eyes, is also linked with how people choose what to attend to.",
+     "credit": "The first theory, put forward by Donald Broadbent in 1958, said that ignored sounds are shut out completely. Treisman's change, that they are turned down rather than shut out, is the version that survived the evidence."
+    },
+    {
+     "type": "history",
+     "title": "Avadhanam: attention as a performing art",
+     "when": "A tradition several centuries old, alive today",
+     "text": "In Telugu, Kannada and Sanskrit there is an art called avadhanam. The word means close attention. In the form called ashtavadhanam, eight questioners sit around the performer. One gives a subject for a new verse, one forbids certain letters, one supplies a last line that must be completed, one rings a bell now and then, and the performer must keep count of the rings, while another keeps interrupting with jokes and idle talk. The performer gives each questioner one line at a time, going round the circle, and holds every unfinished verse in mind until the end. In shatavadhanam there are a hundred questioners.\n\nIs this doing eight things at once? From what you measured, probably not. It looks more like very fast, very clean switching, with a trained memory holding each task's place, and with verse-making practised until much of it runs by itself. Few scientific studies of avadhanis have been done, so how they manage it is not properly known yet. It is one of the richest attention feats anywhere, and it grew up in ordinary towns of Andhra, Telangana and Karnataka."
+    },
+    {
+     "type": "open",
+     "q": "Is attention one thing, or just one word for many things?",
+     "views": [
+      {
+       "who": "Michael Posner and colleagues (from the 1980s)",
+       "view": "Attention is like a spotlight that can be moved, and it has three working parts: staying alert, turning towards something, and settling clashes between answers."
+      },
+      {
+       "who": "Nilli Lavie (from 1995)",
+       "view": "What slips past the door depends on load. When the main task fills your mind, other things are shut out; when the task is easy, spare attention spills onto everything else, wanted or not."
+      },
+      {
+       "who": "Britt Anderson (2011) and Bernhard Hommel and colleagues (2019)",
+       "view": "There may be no single thing called attention. The word covers many different workings of the brain, and treating them as one has slowed the science. One of their papers is titled 'No one knows what attention is'."
+      },
+      {
+       "who": "What is agreed",
+       "view": "The limits you measured today are real and show up in every person tested, whatever attention finally turns out to be."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Write your four times and the cost of one switch. Draw two bars, one for the matching list and one for the clashing list. If you tried another script, add its bar. Then write about one moment this week when you missed something right in front of you, and what your attention was on instead."
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "n": 5,
+   "title": "What the brain does all night",
+   "question": "What is my brain doing while I sleep, and why do I dream?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "If you can, quietly watch someone asleep: a baby, a grandparent having an afternoon nap, a dog or a cat. Ask first if the sleeper is a person. For long stretches they lie still and breathe slowly. Then the eyelids flicker, because the eyes are darting about underneath. A dog's paws may twitch and she may make small sounds. A sleeping brain is not switched off. It passes through several different states in a fixed order, several times a night.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M12 10L12 66L114 66"
+       ],
+       [
+        "red",
+        "M12 14H16V30H20V54H30V30H34V20H37V30H42V50H50V30H54V20H60V30H64V40H70V30H74V20H84V30H88V34H92V20H106V14H112"
+       ],
+       [
+        "fill",
+        "M34 18H37V22H34ZM54 18H60V22H54ZM74 18H84V22H74ZM92 18H106V22H92Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        8,
+        "awake"
+       ],
+       [
+        28,
+        60,
+        "deep sleep"
+       ],
+       [
+        84,
+        12,
+        "dream sleep gets longer"
+       ],
+       [
+        62,
+        76,
+        "hours of the night"
+       ]
+      ],
+      "caption": "A graph of one night's sleep. The line steps down into deep sleep early in the night, climbs back, and repeats about five times. Filled bars at the top of each climb mark dream sleep, and they get longer towards morning."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A week of sleep and dreams",
+     "need": "Your notebook and a pencil kept beside your bed, a clock, and the ruler from session 2.",
+     "steps": [
+      {
+       "t": "Start now with last night. When did you fall asleep, as near as you can say, and when did you wake? Work out how long you slept."
+      },
+      {
+       "t": "Tonight, write the time just before you put out the light. Put the notebook where you can reach it without getting up."
+      },
+      {
+       "t": "In the morning, before you sit up or speak, lie still for a few breaths and ask yourself: was I dreaming? Write three words about any dream, even 'running, river, late'. Dreams fade within minutes, so write first."
+      },
+      {
+       "t": "Write your waking time, and give the morning a number from 1 (heavy and slow) to 5 (fresh)."
+      },
+      {
+       "t": "Do this for seven nights. At the end, count the mornings on which you remembered a dream."
+      },
+      {
+       "t": "On three of those days, do five ruler catches soon after waking, five in the late afternoon and five just before bed. Use the table from session 2 to turn them into times."
+      }
+     ],
+     "record": [
+      {
+       "k": "sleepHours",
+       "label": "Hours I slept last night",
+       "unit": "h"
+      },
+      {
+       "k": "dreamDays",
+       "label": "Mornings in the week when I remembered a dream",
+       "unit": "of 7"
+      },
+      {
+       "k": "bestCatch",
+       "label": "Time of day when my ruler catch was fastest (morning, afternoon or night)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "An adult sleeps for eight hours. How is their dream sleep spread through the night?",
+     "options": [
+      "One long dream just before waking",
+      "Four or five separate stretches, short at first and longer towards morning",
+      "The same amount in every hour"
+     ],
+     "answer": 1,
+     "why": "Four or five stretches. An adult's night is made of rounds of about 90 minutes each. Every round goes down into deeper sleep and comes back up, and usually ends in a stretch of dream sleep. The first one may last only a few minutes; the last can last half an hour or more. If you chose 'one long dream', that is how it seems, because the dream you remember is nearly always the last one, the one you woke from."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Hours since falling asleep",
+      "min": 0,
+      "max": 9,
+      "start": 0,
+      "unit": "h",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Drifting off. Muscles loosen, breathing slows, and the brain's electrical waves become slower. A sudden falling feeling and a jerk are common here."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Deep sleep. The brain's waves are large and slow, the heart is slow, and the sleeper is very hard to wake. Most of the night's deep sleep comes in these first hours."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "The first short stretch of dream sleep has passed, after about 90 minutes. The eyes dart, and most of the body's muscles are switched off. Then down into deep sleep again."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "The middle of the night. Each round now has less deep sleep and a longer stretch of dream sleep."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "Towards morning. Sleep is lighter and the stretches of dream sleep are longest, up to half an hour or more. Dreams from these hours are the ones most often remembered."
+       }
+      ]
+     },
+     "do": "Slide through the night, hour by hour, and read what a typical adult brain is doing. Then find the hour at which you would be if someone woke you after {sleepHours} hours.",
+     "see": "The night has a shape: deep sleep is crowded into the first part, and dream sleep into the last part. So going to bed late and getting up at the usual time cuts different sleep from getting up early after a normal bedtime. This is a typical adult pattern. Children have shorter rounds and more deep sleep, and every person's night differs a little.",
+     "wish": "A moving picture of one night: a line stepping down and up through awake, light sleep, deep sleep and dream sleep across nine hours, with a marker the child drags along it. At the marker, a small face shows the eyes still or darting and a strip shows the brain's waves (small and fast, or large and slow). Sliders for bedtime and waking time cut the night short at either end and count the minutes of deep sleep and dream sleep lost."
+    },
+    {
+     "type": "know",
+     "title": "What is known about sleep, and what is not",
+     "text": "Sleep has two main kinds. In deep sleep the brain's waves are slow and large. In dream sleep, also called REM sleep for the rapid eye movements you watched for, the brain is nearly as active as when awake, the eyes dart, and most muscles are switched off so that the dream is not acted out. Vivid, story-like dreams come mostly from REM sleep, but people woken from other stages report dreams too.\n\nWhat sleep does for certain: without it, attention, mood and memory all get worse within a day, as your ruler test may have shown. During deep sleep the body releases much of its growth hormone. And sleep strengthens what was learned. In 1994 Matthew Wilson and Bruce McNaughton recorded the neurons of rats who had run a maze. In the rats' sleep, the same neurons fired again in the same order, many times over, as if the run was being replayed.\n\nWhat is still argued over: in 2013 Maiken Nedergaard's group reported that in sleeping mice, fluid washes through the brain much faster and clears away waste. In 2024 another group, led by Nick Franks in London, measured it differently and found less clearing in sleep, not more. Both groups are still testing.\n\nSleep is timed by a clock inside the body that runs a little off 24 hours and is reset every day by light, above all morning light. Bright light late in the evening tells the clock it is still day. Groups of children's doctors commonly advise 9 to 12 hours of sleep for children of about 6 to 12, and more for younger ones. People differ in how much they need.\n\nSleep is very old and very widespread. Dolphins sleep with half the brain at a time. Fruit flies sleep, and make up for lost sleep. In 2021 Sylvia Medeiros and colleagues in Brazil filmed sleeping octopuses whose skin flashed through changing colours and patterns in a second, active kind of sleep. In 2022 Daniela Rößler found that baby jumping spiders, hanging asleep on a thread, have bouts of darting eye movements and twitching legs. Nobody knows whether an octopus or a spider dreams, and nobody can say that they do not.",
+     "unit": "sci.health.sleep"
+    },
+    {
+     "type": "math",
+     "title": "Counting a night",
+     "text": "Clock sums are easier if you cross midnight in two steps: first up to midnight, then on from midnight.",
+     "worked": [
+      {
+       "t": "Nila puts out the light at 9:15 at night and wakes at 6:30. From 9:15 to midnight is:",
+       "eq": "2 h 45 min"
+      },
+      {
+       "t": "From midnight to 6:30 is 6 h 30 min. Altogether:",
+       "eq": "2 h 45 min + 6 h 30 min = 9 h 15 min"
+      },
+      {
+       "t": "In minutes:",
+       "eq": "9 × 60 + 15 = 555 min"
+      },
+      {
+       "t": "If one round of sleep took 90 minutes, as in an adult, the number of rounds would be:",
+       "eq": "555 ÷ 90 = 6, with 15 minutes over"
+      },
+      {
+       "t": "What part of a 24-hour day is 8 hours of sleep?",
+       "eq": "8 ÷ 24 = one third"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You slept {sleepHours} hours last night. How many minutes is that, and how many 90-minute rounds would fit?",
+       "a": "Multiply your hours by 60, then divide by 90. For 10 hours: 600 minutes, and 600 ÷ 90 = 6 rounds with 60 minutes over. Your own rounds are probably shorter than 90 minutes, so you may have had more.",
+       "hint": "Hours × 60 = minutes."
+      },
+      {
+       "q": "Someone sleeps one third of every day and lives to 81. About how many years is that spent asleep?",
+       "a": "81 ÷ 3 = 27 years. More than a quarter of a century, which is a good reason to be curious about what happens in it.",
+       "hint": "One third of 81."
+      },
+      {
+       "q": "You remembered a dream on {dreamDays} mornings out of 7. Does that tell you on how many nights you dreamed?",
+       "a": "No. It tells you on how many mornings you remembered. People woken in a sleep laboratory during dream sleep report a dream most of the time, so nearly everyone dreams every night and forgets most of it.",
+       "hint": "Remembering and happening are different things, as in session 3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Eugene Aserinsky, Armond Aserinsky and Nathaniel Kleitman; Rosalind Cartwright",
+     "when": "The eye-movement discovery 1951 to 1953; Cartwright 1922 to 2021",
+     "where": "Chicago, USA",
+     "text": "Eugene Aserinsky was a student with a family to feed and a broken, cast-off brain-wave machine. To test it he wired up his eight-year-old son, Armond, night after night. Partway through the night the pens that tracked Armond's eyes began to jump wildly. Aserinsky thought the machine was faulty again. It was not: Armond's eyes were darting while he slept. With his teacher Nathaniel Kleitman he published the finding in 1953, and the idea that sleep is one long quiet blank was finished.\n\nRosalind Cartwright, also in Chicago, spent decades asking what dreams are for. She studied people going through a painful time, such as a divorce, and found that those whose dreams worked over the trouble, night after night, were more likely to have recovered their spirits a year later. She argued that dreaming helps settle strong feelings.",
+     "credit": "Armond Aserinsky, a child, was the first person whose dream sleep was ever recorded. He is rarely named."
+    },
+    {
+     "type": "history",
+     "title": "Waking, dreaming, deep sleep, and a fourth",
+     "when": "From about two thousand years ago",
+     "text": "Long before any machine could record a sleeping brain, thinkers in India treated sleep as evidence about the mind. The Mandukya Upanishad is only twelve verses long. Its date is uncertain, and scholars place it around two thousand years ago. It names three states that every person passes through: waking, dreaming, and deep dreamless sleep. Then it asks who it is that passes through all three, and names a fourth, turiya: the awareness said to be present behind the other three. This is the teaching of a tradition and not a finding of science. But notice how carefully it separates dreaming from deep sleep, a difference sleep laboratories confirmed with machines in the 1950s.\n\nIn China, around 300 BCE, the book of Zhuangzi told of a man who dreamed he was a butterfly and, on waking, wondered whether he was now a butterfly dreaming of being a man. In Tibet, Buddhist teachers taught ways of staying aware inside a dream.\n\nScience caught up with that last claim in 1975. In England, Keith Hearne asked a skilled dreamer, Alan Worsley, to move his eyes left and right in an agreed pattern when he knew he was dreaming. In dream sleep the eye muscles are not switched off. The signal appeared on the machine while every other sign showed he was fast asleep. Knowing you are dreaming, inside the dream, is real, and it is called lucid dreaming."
+    },
+    {
+     "type": "open",
+     "q": "Why do we dream?",
+     "views": [
+      {
+       "who": "Sigmund Freud (1900)",
+       "view": "Dreams are hidden wishes in disguise. This idea was famous for a century, but tests have found little support for it."
+      },
+      {
+       "who": "Allan Hobson and Robert McCarley (1977)",
+       "view": "In dream sleep the lower brain sends up bursts of activity, and the thinking parts do their best to weave a story from them. The story has no purpose of its own."
+      },
+      {
+       "who": "Robert Stickgold and other memory researchers",
+       "view": "Dreaming is what it is like to be a brain sorting the day's memories and joining them to older ones."
+      },
+      {
+       "who": "Antti Revonsuo (2000)",
+       "view": "Dreams are practice for danger. That would explain why being chased is among the most common dreams in the many countries where people have been asked."
+      },
+      {
+       "who": "Rosalind Cartwright",
+       "view": "Dreams work on strong feelings until they are easier to carry."
+      },
+      {
+       "who": "Erik Hoel (2021)",
+       "view": "Dreams are strange on purpose. Odd, mixed-up experiences stop the brain from fitting itself too narrowly to the sameness of daily life."
+      },
+      {
+       "who": "Where things stand",
+       "view": "There is no agreed answer, and more than one of these may be true."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Keep your sleep diary on this page for seven nights: lights out, waking time, hours slept, three dream words, and your morning number from 1 to 5. At the end of the week write what you noticed. Did more sleep give fresher mornings? Were your dreams about things from the day before?"
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "n": 6,
+   "title": "Where a feeling lives in your body",
+   "question": "When I am scared, angry or happy, what is happening in my body, and is the feeling in my head or in my chest?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last time a loud bang or a sudden bark made you jump. Your heart thumped. Perhaps your hands went cold, your stomach dropped and your legs felt ready to run, all before you had thought a single word. In session 1 you read that people once placed the mind in the heart. Today you find out what they were noticing. This session is about your body as much as your brain.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M53.4 10A6.6 6.6 0 1 0 66.6 10A6.6 6.6 0 1 0 53.4 10Z"
+       ],
+       [
+        "paper",
+        "M52.3 18.8H67.7L69.9 47.4H50.1Z"
+       ],
+       [
+        "thin",
+        "M52.3 21L44.6 40.8M67.7 21L75.4 40.8M55.6 47.4L54.5 67.2M64.4 47.4L65.5 67.2"
+       ],
+       [
+        "red",
+        "M56 24A4 4 0 1 0 64 24A4 4 0 1 0 56 24Z"
+       ],
+       [
+        "fill",
+        "M55 36A5 4 0 1 0 65 36A5 4 0 1 0 55 36Z"
+       ],
+       [
+        "red",
+        "M57 10A3 3 0 1 0 63 10A3 3 0 1 0 57 10Z"
+       ]
+      ],
+      "text": [
+       [
+        94,
+        10,
+        "face goes hot or pale"
+       ],
+       [
+        94,
+        24,
+        "heart beats hard"
+       ],
+       [
+        94,
+        36,
+        "stomach tightens"
+       ],
+       [
+        24,
+        40,
+        "hands go cold"
+       ]
+      ],
+      "caption": "A standing person with marks on the face, the heart and the stomach, and labels saying what each does in a strong feeling."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Listen to your heart from the inside",
+     "need": "A clock or phone that shows seconds, a helper, paper, and colour pencils.",
+     "steps": [
+      {
+       "t": "Sit still for one minute with your hands in your lap. Do not touch your wrist or chest. When your helper says 'start', count every heartbeat you can feel from the inside until they say 'stop' after 30 seconds. Write the number, even if it is small."
+      },
+      {
+       "t": "Now find your pulse: two fingers (not the thumb) laid gently on the thumb side of your inner wrist. Count the beats for 30 seconds while your helper times. Write it down. How close was your inside count?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M18 30H96Q108 30 108 40Q108 50 96 50H18Z"
+         ],
+         [
+          "paper",
+          "M58 8H66V32H58Z"
+         ],
+         [
+          "paper",
+          "M68 8H76V32H68Z"
+         ],
+         [
+          "red",
+          "M64 36A3 3 0 1 0 70 36A3 3 0 1 0 64 36Z"
+         ]
+        ],
+        "text": [
+         [
+          67,
+          62,
+          "two fingers on the wrist"
+         ],
+         [
+          30,
+          26,
+          "your arm"
+         ]
+        ],
+        "caption": "A forearm lying flat with two fingers of the other hand pressing gently on the inner wrist. A red dot marks the pulse."
+       }
+      },
+      {
+       "t": "Do 30 star jumps or run on the spot for one minute. Sit down and at once count your pulse for 30 seconds."
+      },
+      {
+       "t": "Breathe slowly for two minutes, each breath out longer than the breath in. The breathing ring below will pace you. Count your pulse again."
+      },
+      {
+       "t": "Draw six small outlines of a body. Label them angry, afraid, happy, sad, shy and proud. For each, remember a time you felt it and colour the places where your body felt more (use a warm colour) or less (a cool colour)."
+      }
+     ],
+     "record": [
+      {
+       "k": "feltBeats",
+       "label": "Heartbeats felt from inside in 30 seconds",
+       "unit": ""
+      },
+      {
+       "k": "pulseRest",
+       "label": "Pulse counted at the wrist in 30 seconds, at rest",
+       "unit": ""
+      },
+      {
+       "k": "pulseAfter",
+       "label": "Pulse in 30 seconds, after jumping",
+       "unit": ""
+      },
+      {
+       "k": "pulseCalm",
+       "label": "Pulse in 30 seconds, after slow breathing",
+       "unit": ""
+      }
+     ],
+     "safety": "Stop the jumping if you feel dizzy or unwell. Press gently on the wrist, and never press on both sides of the neck."
+    },
+    {
+     "type": "predict",
+     "q": "While you breathe out slowly, what does your heart do?",
+     "options": [
+      "It speeds up a little",
+      "It slows down a little",
+      "Nothing: breathing and heartbeat are separate"
+     ],
+     "answer": 1,
+     "why": "It slows a little. Your heart speeds up slightly each time you breathe in and slows each time you breathe out. A long nerve called the vagus, running from the lower brain to the heart, lungs and gut, presses gently on the heart's brake as you breathe out. This is normal and healthy, and it is strongest in children. If you thought they were separate, that is reasonable, since nobody can feel it without measuring. A long, slow breath out is one of the few ways you can reach your own heart's speed on purpose."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "pacer",
+      "inn": [
+       2,
+       6,
+       4
+      ],
+      "out": [
+       2,
+       10,
+       6
+      ]
+     },
+     "do": "Breathe in through your nose while the ring grows and out while it shrinks. Set breathing out to be longer than breathing in, for example 4 seconds in and 6 seconds out. Keep going for two minutes, then count your pulse.",
+     "see": "Compare your pulse after jumping ({pulseAfter} in 30 seconds) with your pulse after slow breathing ({pulseCalm}). Your heart would have slowed down after the jumping anyway, so to be fair, try it another day with two minutes of ordinary sitting in place of the slow breathing, and see whether the slow breathing brings it down further. Never hold your breath, and stop if you feel dizzy."
+    },
+    {
+     "type": "know",
+     "title": "The alarm, and how a feeling is made",
+     "text": "Deep in the brain, one on each side, is a cluster of neurons shaped like an almond, called the amygdala. It gets a rough, quick copy of what the eyes and ears take in, and it can raise the alarm before the slower, thinking parts have worked out what the thing is. That is why you jump first and then see it was only a pressure cooker whistle.\n\nThe alarm goes out in two ways. The fast way is by nerves, in a fraction of a second, at the speeds you worked out in session 2. The slower way is by chemicals carried in the blood, called hormones. Two small glands that sit on top of the kidneys release adrenaline, and within seconds the heart beats harder, breathing quickens, blood moves from the skin and gut to the big muscles (cold hands, a tight stomach), and the pupils widen. The body is ready to act.\n\nIn 1915 Walter Cannon in the United States named this 'fight or flight'. It is not the whole picture. Many animals, including us, freeze. And in 2000 Shelley Taylor pointed out that nearly all the early studies had been done on male rats and on men. Looking at females too, she described another common answer to danger: gathering the young close and seeking out others, which she called 'tend and befriend'. Half of the story had been missed because of who was studied.\n\nThe brain does not only send orders to the body. It listens to the body all the time: heartbeat, breath, the stretch of the stomach, the warmth of the skin. People differ a great deal in how well they feel their own heartbeat, as your two counts showed, and researchers such as Sarah Garfinkel in England study how that shapes the way feelings are felt. In 1884 William James in the United States, and a year later Carl Lange in Denmark, turned the usual idea upside down: we do not tremble because we are afraid, they said, we feel afraid because the brain notices the body trembling. Today most researchers think it runs both ways. The brain reads the body, guesses what the signals mean from what is going on around you, and that guess is the feeling. A fast heart before a race is called excitement. The same fast heart before a test is called fear.\n\nNo feeling is a bad one to have. Fear, anger and sadness are information about what matters to you. What you do with them is a separate thing. One well-tested help is simply to name the feeling: in 2007 Matthew Lieberman's group found that when people put a feeling into words, the amygdala's activity went down.",
+     "unit": "sci.body.messages-in-the-body"
+    },
+    {
+     "type": "math",
+     "title": "Reading a pulse",
+     "text": "A pulse is given as beats in one minute. You counted for 30 seconds, which is half a minute, so you double it.",
+     "worked": [
+      {
+       "t": "Kavya counted 41 beats in 30 seconds at rest. Beats in a minute:",
+       "eq": "41 × 2 = 82"
+      },
+      {
+       "t": "After jumping she counted 66 in 30 seconds:",
+       "eq": "66 × 2 = 132"
+      },
+      {
+       "t": "How much faster was her heart after jumping?",
+       "eq": "132 − 82 = 50 beats a minute more"
+      },
+      {
+       "t": "From the inside she had felt 30 beats when the true count was 41. As a fraction:",
+       "eq": "30 out of 41, about three quarters"
+      },
+      {
+       "t": "At 82 beats a minute, beats in one hour:",
+       "eq": "82 × 60 = 4,920"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your resting count was {pulseRest} in 30 seconds and your count after jumping was {pulseAfter}. What are they in beats a minute, and what is the difference?",
+       "a": "Double each number, then subtract. For 40 and 65: 80 and 130 beats a minute, a difference of 50.",
+       "hint": "30 seconds is half a minute."
+      },
+      {
+       "q": "At 80 beats a minute, about how many times does a heart beat in a day?",
+       "a": "80 × 60 = 4,800 in an hour. 4,800 × 24 = 115,200 in a day. More than a lakh of beats, every day, without your deciding on any of them.",
+       "hint": "Beats in an hour first, then times 24."
+      },
+      {
+       "q": "You felt {feltBeats} beats from inside and counted {pulseRest} at the wrist. Is a person who feels fewer beats worse at feelings?",
+       "a": "No. Most people feel fewer than there are, and some feel almost none. It is one way minds differ, and it can change with practice and with how calm you are.",
+       "hint": "Think about what the number measures."
+      }
+     ],
+     "unit": "sci.health.exercise-and-rest"
+    },
+    {
+     "type": "people",
+     "who": "Vidita Vaidya; Riitta Hari, Lauri Nummenmaa and colleagues",
+     "when": "Vaidya is working now; the body-map study was published in 2014",
+     "where": "Mumbai, India; Finland",
+     "text": "Vidita Vaidya leads a laboratory at the Tata Institute of Fundamental Research in Mumbai. Her group studies how the brain circuits for fear, worry and mood are built, and how experiences very early in life can set those circuits for years afterwards. Much of the work is on one chemical messenger, serotonin, in rats and mice. One of their findings is that raising this messenger's signal in very young animals can leave them more anxious as adults, while in grown animals it tends to do the opposite. The same chemical can mean different things to a brain at different times of life.\n\nIn Finland, Riitta Hari, Lauri Nummenmaa and their colleagues asked 701 people from Finland, Sweden and Taiwan to do what you just did: colour a body outline for each feeling. The maps for each feeling came out much alike across the groups. Anger lit up the chest, head and arms. Sadness dimmed the arms and legs. Happiness warmed the whole body.",
+     "credit": "The rats and mice in this research did not choose to take part. People hold different views on whether such studies are right, and many laboratories now try to use fewer animals and to cause less distress."
+    },
+    {
+     "type": "history",
+     "title": "Eight rasas, then nine",
+     "when": "About two thousand years ago to about 1000 CE",
+     "text": "One of the oldest careful lists of feelings and their signs in the body comes from the theatre. The Natyashastra, a Sanskrit book on drama, dance and music, was put together over some centuries around two thousand years ago and is linked with the name Bharata. It lists eight rasas, the feelings a performance can raise: love, laughter, sorrow, fury, courage, fear, disgust and wonder. Around 1000 CE, in Kashmir, Abhinavagupta argued for a ninth, peace, and today dancers of Bharatanatyam, Kathakali, Kuchipudi and Odissi learn the navarasa, the nine.\n\nThe same book lists eight signs that a body shows without choosing to, and that an actor must learn to call up: going still, sweating, hair standing on end, a breaking voice, trembling, changing colour, tears and fainting. Compare that with your coloured outlines.\n\nIn the 1960s and 1970s the American psychologist Paul Ekman proposed six basic feelings, each with its own face: anger, fear, disgust, sadness, happiness and surprise. He tested his photographs with the Fore people of Papua New Guinea, who had seen few outsiders. Most of his six have a close match on the Natyashastra's list."
+    },
+    {
+     "type": "open",
+     "q": "Does everyone, everywhere, have the same feelings?",
+     "views": [
+      {
+       "who": "Paul Ekman and followers",
+       "view": "A small set of feelings is built in, each with its own face and its own pattern in the body, the same in every human group."
+      },
+      {
+       "who": "Lisa Feldman Barrett",
+       "view": "No feeling has a fixed fingerprint in the face or body. The brain builds each feeling on the spot from body signals and from the feeling-words and ideas a person grew up with, so feelings differ between cultures and between people."
+      },
+      {
+       "who": "Batja Mesquita",
+       "view": "Feelings happen between people as much as inside them. In some cultures anger is 'mine, inside me'; in others it is something going wrong between us that we must mend."
+      },
+      {
+       "who": "Jaak Panksepp (1943 to 2017)",
+       "view": "The deep feeling systems are far older than humans and are shared by all mammals, among them seeking, fear, rage, care, grief at separation, and play. He recorded rats making high chirps, too high for us to hear, when they were tickled, and came to call it laughter."
+      },
+      {
+       "who": "Where things stand",
+       "view": "The body-map study leans one way and studies of feeling-words in different languages lean the other. The argument is very much alive."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Paste or redraw your six body outlines. Under each write one word for the feeling in each language you speak. Is there a feeling-word in one of your languages that has no exact match in another? Then write your pulse at rest, after jumping and after slow breathing, in beats a minute."
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "n": 7,
+   "title": "How practice rewires a brain",
+   "question": "What changes inside me when I practise something, and why is a habit so hard to stop?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of something you can now do without thinking: tying a lace, riding a cycle, plaiting hair, writing your name, flipping a dosai. The first time, it took all the attention you had, and you were slow and clumsy. Now your hands do it while you talk. In session 4 you saw that a well-practised skill, like reading, runs by itself. Today you watch a skill go from the first kind to the second, in your own hand, and put numbers on it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 10L14 66L112 66"
+       ],
+       [
+        "red",
+        "M18 16C24 40 36 50 54 54C74 58 92 59 110 60"
+       ],
+       [
+        "dark",
+        "M16.4 16A1.6 1.6 0 1 0 19.6 16A1.6 1.6 0 1 0 16.4 16Z"
+       ],
+       [
+        "dark",
+        "M28.4 38A1.6 1.6 0 1 0 31.6 38A1.6 1.6 0 1 0 28.4 38Z"
+       ],
+       [
+        "dark",
+        "M40.4 49A1.6 1.6 0 1 0 43.6 49A1.6 1.6 0 1 0 40.4 49Z"
+       ],
+       [
+        "dark",
+        "M52.4 54A1.6 1.6 0 1 0 55.6 54A1.6 1.6 0 1 0 52.4 54Z"
+       ],
+       [
+        "dark",
+        "M64.4 56A1.6 1.6 0 1 0 67.6 56A1.6 1.6 0 1 0 64.4 56Z"
+       ],
+       [
+        "dark",
+        "M76.4 58A1.6 1.6 0 1 0 79.6 58A1.6 1.6 0 1 0 76.4 58Z"
+       ]
+      ],
+      "text": [
+       [
+        62,
+        76,
+        "tries: 1, 2, 3, 4…"
+       ],
+       [
+        44,
+        14,
+        "slow at the start"
+       ],
+       [
+        84,
+        50,
+        "faster, then levelling"
+       ],
+       [
+        8,
+        40,
+        "s"
+       ]
+      ],
+      "caption": "A graph of learning. Seconds taken are high on the first try, fall quickly over the next few tries, and then fall more and more slowly."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The mirror star",
+     "need": "Paper, a pencil, a small mirror that can stand up (lean it on books; a shiny steel plate also works), a large book or a piece of card to hide your hand, a helper, and a phone or clock that shows seconds.",
+     "steps": [
+      {
+       "t": "Draw a five-pointed star about as wide as your hand. Draw a second star around it, a finger-width outside, so that you have a star-shaped path between two lines. Make eight copies, or draw eight."
+      },
+      {
+       "t": "Stand the mirror at the far edge of the paper. Your helper holds the book over your hand so that you cannot see your hand or the star directly, only in the mirror.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M22 40H98V74H22Z"
+         ],
+         [
+          "thin",
+          "M60 43L63.5 52.1L73.3 52.7L65.7 58.9L68.2 68.3L60 63L51.8 68.3L54.3 58.9L46.7 52.7L56.5 52.1ZM60 47L62.4 53.8L69.5 53.9L63.8 58.2L65.9 65.1L60 61L54.1 65.1L56.2 58.2L50.5 53.9L57.6 53.8Z"
+         ],
+         [
+          "soft",
+          "M22 6H98V34H22Z"
+         ],
+         [
+          "thin",
+          "M60 9L62.9 16L70.5 16.6L64.8 21.5L66.5 28.9L60 25L53.5 28.9L55.2 21.5L49.5 16.6L57.1 16Z"
+         ],
+         [
+          "fold",
+          "M14 37L106 37"
+         ]
+        ],
+        "text": [
+         [
+          108,
+          20,
+          "mirror"
+         ],
+         [
+          108,
+          58,
+          "paper"
+         ],
+         [
+          60,
+          78,
+          "look only in the mirror"
+         ]
+        ],
+        "caption": "A sheet of paper with a double-outlined star lies on a table. A mirror stands behind it and shows the star's reflection. A dashed line marks where a book is held to hide the hand."
+       }
+      },
+      {
+       "t": "Looking only in the mirror, trace all the way round the path between the two lines. Your helper times you and counts each time your pencil crosses a line. Expect it to feel impossible at first. That is the point."
+      },
+      {
+       "t": "Do six tries, one after the other, on fresh stars. Write the seconds and the crossings for each try."
+      },
+      {
+       "t": "Tomorrow, without any practice in between, do two more tries. Write the time of the first one."
+      },
+      {
+       "t": "No mirror? Write your full name six times with the hand you do not usually write with, timing each one."
+      }
+     ],
+     "record": [
+      {
+       "k": "try1",
+       "label": "Seconds for try 1",
+       "unit": "s"
+      },
+      {
+       "k": "try6",
+       "label": "Seconds for try 6",
+       "unit": "s"
+      },
+      {
+       "k": "cross1",
+       "label": "Line crossings on try 1",
+       "unit": ""
+      },
+      {
+       "k": "cross6",
+       "label": "Line crossings on try 6",
+       "unit": ""
+      },
+      {
+       "k": "tryNext",
+       "label": "Seconds for the first try next day",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Tomorrow, with no practice in between, your first try will most likely be…",
+     "options": [
+      "As slow as today's first try: you start again",
+      "Close to today's last try, or even a little better",
+      "Halfway between today's first and last"
+     ],
+     "answer": 1,
+     "why": "Close to your last try, and for many people slightly better. The skill was not only kept overnight, it was worked on. Several studies have found that hand skills learned in the day improve after a night's sleep without any more practice. Remember the rats in session 5 whose neurons replayed the maze. If you guessed 'start again', that would be true for the feeling of the task: it may feel just as strange tomorrow, while your hand quietly does better. This is the very task that Henry Molaison learned in session 3 without remembering that he had."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Tries so far",
+      "steps": [
+       0,
+       12,
+       0
+      ],
+      "start": 60,
+      "factor": 0.85,
+      "step": "tries",
+      "unit": "seconds for one star"
+     },
+     "do": "Add tries one at a time and watch the bars. In this picture each try takes 85 hundredths of the time of the one before, starting from 60 seconds.",
+     "see": "The first few tries save many seconds and later tries save only a few, even though each one is the same share faster. Compare the shape with your own six numbers ({try1} s down to {try6} s). This is a simple picture. Real learning is bumpier: there are flat stretches, bad days and sudden jumps. But the main shape, steep at first and then slowly levelling, shows up for nearly every skill that has been measured, from rolling cigars in a factory to typing."
+    },
+    {
+     "type": "know",
+     "title": "Practice changes the brain you practise with",
+     "text": "In session 3 you met the idea that learning strengthens synapses. Carla Shatz put it in a line that is easy to remember: cells that fire together wire together. Each time you traced the star, the neurons that guide your hand from what your eyes see in the mirror were active together, and the meeting points between them changed a little.\n\nMore than synapses change. Fibres that are used a great deal get more of the fatty wrapping you met in session 2, so their signals arrive faster and better timed. And with long practice, control of a skill moves away from the slow, effortful, attention-hungry parts at the front of the brain to deeper parts that run it smoothly. That is why you could not talk during try 1 and can chat during try 20.\n\nThese changes can be seen in grown people. In 2004 Bogdan Draganski and colleagues in Germany scanned adults before and after three months of learning to juggle. A region that handles seen movement had grown, and it shrank back when they stopped practising. And in 2000 Laurie von Melchner, Sarah Pallas and Mriganka Sur showed how far the brain's flexibility can go: in ferrets whose eyes had been connected, soon after birth, to the hearing part of the brain, that part learned to see.\n\nThe brain also learns from surprise. In the 1990s Wolfram Schultz found neurons in monkeys that fire when something turns out better than expected and go quiet when it turns out worse. A mistake is a strong signal to these neurons. Getting something wrong and finding out why is not a failure of learning. It is one of the main ways learning happens.",
+     "unit": "sci.animal-behaviour.animal-learning"
+    },
+    {
+     "type": "know",
+     "title": "Why a habit runs by itself",
+     "text": "A habit is a skill that starts itself. It has three parts: a signal (you sit down to eat), an action (you reach for the phone, or you wash your hands) and something the brain counts as a reward. After many repeats, the signal alone sets off the action, with no deciding in between.\n\nAnn Graybiel in the United States recorded from a deep part of the brain in rats learning a maze with a turn at the end. At first the neurons were busy all the way through the run. Once the run had become a habit, they fired in a burst at the start and a burst at the end, and stayed quiet in between, as if the whole run had been packed into one chunk, like the chunks of digits in session 3.\n\nA packed-up habit does not get erased. That is why 'just stop' works so badly. What works better is to change the signal (keep the phone in another room at meals), or to keep the signal and put a different action after it. It is also why a good habit, once built, costs you almost no effort: brushing teeth, putting your bag by the door, ten minutes of practice straight after breakfast.",
+     "unit": "sci.mind.brain-habits"
+    },
+    {
+     "type": "math",
+     "title": "Your learning as a graph",
+     "text": "A graph lets you see a change at a glance. Draw a line across the bottom for tries (1 to 6) and a line up the side for seconds. Put a dot for each try and join the dots.\n\nTo say how much you improved, compare the seconds saved with the seconds you started from.",
+     "worked": [
+      {
+       "t": "Rehana's six tries took 80, 52, 41, 36, 33 and 32 seconds. Seconds saved from try 1 to try 6:",
+       "eq": "80 − 32 = 48 s"
+      },
+      {
+       "t": "As a fraction of where she started:",
+       "eq": "48 out of 80 = 6 tenths, or 60 in 100"
+      },
+      {
+       "t": "Saved between tries 1 and 2:",
+       "eq": "80 − 52 = 28 s"
+      },
+      {
+       "t": "Saved between tries 5 and 6:",
+       "eq": "33 − 32 = 1 s"
+      },
+      {
+       "t": "Ten minutes of practice every day for a year:",
+       "eq": "10 × 365 = 3,650 min, about 61 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your first try took {try1} s and your sixth {try6} s. How many seconds did you save, and what fraction of your first time is that?",
+       "a": "Subtract to find the seconds saved, then put that over your first time. From 70 s down to 35 s is 35 saved out of 70, which is one half.",
+       "hint": "Saved ÷ first time."
+      },
+      {
+       "q": "Which gap on your graph is the biggest, and which the smallest? What does that tell you about when practice pays most?",
+       "a": "For nearly everyone the first gap is the biggest and the last the smallest. The early tries pay most in seconds. Later practice still matters: it makes the skill steady and automatic, which seconds do not show.",
+       "hint": "Compare try 1 to 2 with try 5 to 6."
+      },
+      {
+       "q": "Which is likely to work better: one hour of practice on Sunday, or 15 minutes on each of four days?",
+       "a": "The same 60 minutes, spread out, nearly always works better. Spacing gives the brain several nights of sleep to work on the skill, and you practise bringing it back after a gap, which is what the forgetting graph in session 3 said to do.",
+       "hint": "Think about your first try next day."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marian Diamond; Eleanor Maguire",
+     "when": "Diamond 1926 to 2017; Maguire 1970 to 2025",
+     "where": "Berkeley, USA; Dublin and London",
+     "text": "Until the 1960s most scientists believed that the brain's structure was fixed once childhood ended. In 1964 Marian Diamond and her colleagues compared rats who had lived in large shared cages with toys and company with rats who had lived alone in bare ones. The outer layer of the brain was thicker in the first group. It was the first clear evidence that experience changes the structure of a brain. She recalled that after one talk a man stood up and said loudly, 'Young lady, that brain cannot change.'\n\nEleanor Maguire asked the same question of people. London taxi drivers must pass a test called the Knowledge: about 25,000 streets, learned over three or four years. In 2000 she reported that the back part of their hippocampus was larger than in other people, and larger the longer they had driven. Then, with Katherine Woollett, she scanned trainees before and after. Those who passed had grown; those who gave up, and people who never trained, had not.",
+     "credit": "Diamond's finding was doubted for years before it was accepted, and is now so basic that it is rarely linked to her name. The rats in her study lived and died in the laboratory."
+    },
+    {
+     "type": "open",
+     "q": "Is there a best age for learning something?",
+     "views": [
+      {
+       "who": "David Hubel and Torsten Wiesel (1960s)",
+       "view": "Some abilities have a window. A kitten whose eye was kept shut during the first months never saw properly with that eye afterwards, though the eye itself was healthy. The kittens paid for this knowledge."
+      },
+      {
+       "who": "Eric Lenneberg (1967) and many language researchers",
+       "view": "The sounds and grammar of a language are picked up most easily in childhood. People argue about how sharp this window is and when it closes."
+      },
+      {
+       "who": "Pawan Sinha and Project Prakash (India, from 2005)",
+       "view": "Children and teenagers in India who had been blind from birth, and were treated years after the supposed window had shut, learned to see a great deal. Some fine detail stays hard for them, but the window is far less strict than the textbooks said."
+      },
+      {
+       "who": "Takao Hensch and others",
+       "view": "The windows are opened and closed by particular chemicals and cells in the brain, and may be opened again. The brain does not stop being able to change."
+      },
+      {
+       "who": "Where things stand",
+       "view": "Early windows are real for some things, such as sight and speech sounds. For most skills there is no closing date: people learn in different ways at different ages, as Diamond and Maguire showed."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Draw your graph of six tries, and add tomorrow's first try as a seventh dot in another colour. Under it write a habit you would like to build, with its three parts: the signal that will start it, the action, and what will feel good about it."
+    }
+   ]
+  },
+  {
+   "id": "differ",
+   "n": 8,
+   "title": "No two minds alike",
+   "question": "Does everyone's mind work the way mine does?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Close your eyes and picture an apple. How clear is it? Can you see the colour, the shine, the stalk? Some people see it almost as sharply as a photograph. Some see a dim sketch. And some see nothing at all, and are amazed to learn that 'picture it in your mind' is not just a way of speaking. None of them is doing it wrong. You have spent seven sessions measuring your own mind. Today you ask how far other minds are like it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M16 30C7 26 6 42 16 44C26 42 25 26 16 30Z"
+       ],
+       [
+        "thin",
+        "M16 30L18 25"
+       ],
+       [
+        "fill",
+        "M38 30C29 26 28 42 38 44C48 42 47 26 38 30Z"
+       ],
+       [
+        "thin",
+        "M38 30L40 25"
+       ],
+       [
+        "soft",
+        "M60 30C51 26 50 42 60 44C70 42 69 26 60 30Z"
+       ],
+       [
+        "thin",
+        "M60 30L62 25"
+       ],
+       [
+        "paper",
+        "M82 30C73 26 72 42 82 44C92 42 91 26 82 30Z"
+       ],
+       [
+        "thin",
+        "M82 30L84 25"
+       ],
+       [
+        "fold",
+        "M96 37A8 8 0 1 0 112 37A8 8 0 1 0 96 37Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        56,
+        "5"
+       ],
+       [
+        38,
+        56,
+        "4"
+       ],
+       [
+        60,
+        56,
+        "3"
+       ],
+       [
+        82,
+        56,
+        "2"
+       ],
+       [
+        104,
+        56,
+        "1"
+       ],
+       [
+        60,
+        12,
+        "how clearly do you see the apple?"
+       ],
+       [
+        60,
+        72,
+        "5 sharp as a photo … 1 no picture"
+       ]
+      ],
+      "caption": "Five apples in a row, numbered 5 to 1. The first is solid and dark, each one after it is fainter, and the last is only a dashed empty circle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A survey of the minds around you",
+     "need": "Paper, a pencil, a sheet of paper rolled into a tube, and at least six people: family, neighbours, friends, and grandparents by phone.",
+     "steps": [
+      {
+       "t": "Ask each person the same questions in the same words, and do not tell them your own answers first. One: 'Close your eyes and picture an apple. From 5 (sharp as a photo) to 1 (no picture at all), how clear is it?'"
+      },
+      {
+       "t": "Two: 'When you think, is it mostly in words that you hear, mostly in pictures, mostly in feelings, or a mix?'"
+      },
+      {
+       "t": "Three: 'Which hand do you write with?' Four: 'Which foot do you kick a ball with?' Five: hand them the paper tube and ask them to look at something through it. Note which eye they put it to."
+      },
+      {
+       "t": "Six: 'Do letters, numbers or days of the week have their own colours for you?' Seven: 'In a loud, crowded place like a wedding hall or a festival street, do you feel more awake, or worn out?'"
+      },
+      {
+       "t": "Make a tally chart: one row for each answer, one stroke for each person, every fifth stroke drawn across the other four.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M10 16L110 16M10 34L110 34M10 52L110 52M10 70L110 70M50 8L50 70"
+         ],
+         [
+          "cut",
+          "M58 20L58 30M62 20L62 30M66 20L66 30M70 20L70 30M55 29L73 21M80 20L80 30"
+         ],
+         [
+          "cut",
+          "M58 38L58 48"
+         ],
+         [
+          "cut",
+          "M58 56L58 66M62 56L62 66M66 56L66 66"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          28,
+          "right hand"
+         ],
+         [
+          30,
+          46,
+          "left hand"
+         ],
+         [
+          30,
+          64,
+          "apple 1 or 2"
+         ],
+         [
+          80,
+          12,
+          "tally"
+         ]
+        ],
+        "caption": "A tally chart with three rows. 'Right hand' has a bundle of five strokes and one more. 'Left hand' has one stroke. 'Apple 1 or 2' has three strokes."
+       }
+      },
+      {
+       "t": "Count your own answers in too. Then look for the question on which the people you asked differed most."
+      }
+     ],
+     "record": [
+      {
+       "k": "asked",
+       "label": "People I asked, counting myself",
+       "unit": ""
+      },
+      {
+       "k": "leftHand",
+       "label": "How many write with the left hand",
+       "unit": ""
+      },
+      {
+       "k": "noPicture",
+       "label": "How many scored the apple 1 or 2",
+       "unit": ""
+      },
+      {
+       "k": "inWords",
+       "label": "How many think mostly in words",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Out of every 100 people in the world, about how many write with the left hand?",
+     "options": [
+      "About 1",
+      "About 10",
+      "About 30"
+     ],
+     "answer": 1,
+     "why": "About 10. In 2020 a team led by Marietta Papadatou-Pastou put together studies of more than two million people and found a little over 10 in 100. The share has been steady for a very long time, and nobody is sure why it is ten and not fifty or zero. If your own survey gave a very different answer, both things can be true: the play below shows why a small survey often lands far from the true share."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "scoop",
+      "share": 0.1,
+      "sizes": [
+       5,
+       20,
+       50
+      ]
+     },
+     "do": "The bowl holds 100 people, and 10 of them are left-handed. Take several scoops of 5, as if you had asked 5 people. Then scoops of 20, then of 50. Watch where each scoop lands beside the true share.",
+     "see": "Scoops of 5 often give 0 in 100 or 20 in 100, or even 40. Scoops of 50 stay close to 10. You asked {asked} people, a small scoop. Your survey tells you truly about the people you asked, and only roughly about everyone else. This is why the researchers in these sessions test hundreds or thousands of people, and why one family's answers can never show what is 'normal'."
+    },
+    {
+     "type": "know",
+     "title": "Differences you cannot see from outside",
+     "text": "The apple question has a history. In 1880 Francis Galton in England asked people to picture their breakfast table and was startled to find that some, including well-known scientists, saw nothing. The matter was mostly forgotten until 2015, when Adam Zeman gave the experience of having no mind's-eye picture a name, aphantasia. Surveys suggest a few people in every hundred have it. They remember, imagine and make things as well as anyone; they do it without pictures. Inner speech varies as much. Russell Hurlburt gave people a beeper that went off at random moments and asked what was in their mind just then. Some were talking to themselves in words most of the time, and some almost never.\n\nFor a few people in every hundred the senses are joined in unusual ways: Tuesday is green, the number 7 is yellow, a note on the veena has a taste. This is called synaesthesia. People also differ in which hand, foot and eye lead, in how many colours their eyes tell apart, and in how strongly sound, light and touch arrive, which is why the same festival street delights one person and wears out another. Until someone asks, each of us assumes that everybody's mind is like our own. That is the commonest mistake people make about each other.\n\nSome differences run deeper and shape a whole life. Autistic people often take in the world in fine detail, may find eye contact, small talk or sudden change hard work, and can hold a deep, lasting interest in particular things. People with ADHD have attention that is pulled strongly towards whatever is new or interesting, and find it hard to hold it on what is dull. People with dyslexia find it hard to join written marks to speech sounds, however clever they are and however well they are taught. These are not illnesses that are caught, and nobody causes them by bad parenting or by too little effort. Brains develop along somewhat different lines from before birth, for reasons that include the genes a person is born with. No two autistic people, and no two people with dyslexia, are alike.\n\nTwo things are true together. These differences can bring real difficulty, especially in classrooms, offices and streets that were designed around the most common kind of mind. And they are part of the ordinary variety of human beings, and often come with real strengths. The word neurodiversity was made for this idea in the 1990s. It is often credited to the Australian sociologist Judy Singer; researchers showed in 2024 that it grew out of many autistic people's discussions together.\n\nReading deserves its own note. Writing is only about five thousand years old, far too new for any brain to be born ready for it. Every reader's brain has rebuilt itself to read, and brains differ in how easily they do so. How you learn is not a measure of how much you can learn. If reading, sitting still, noise or making friends is making your days hard, that is worth telling a grown-up you trust. There are people whose work is to find out what would help.",
+     "unit": "sci.mind.brains-that-struggle"
+    },
+    {
+     "type": "math",
+     "title": "From tallies to fractions, and what a small survey can say",
+     "text": "A tally becomes a fraction when you put it over the number of people asked. A fraction becomes 'so many in a hundred' when you scale it up.",
+     "worked": [
+      {
+       "t": "Anjali asked 8 people, counting herself. 1 writes with the left hand. As a fraction:",
+       "eq": "1 out of 8 = one eighth"
+      },
+      {
+       "t": "As so many in 100:",
+       "eq": "100 ÷ 8 = 12 and a half in 100"
+      },
+      {
+       "t": "If she had found 2 left-handers in her 8:",
+       "eq": "2 out of 8 = one quarter = 25 in 100"
+      },
+      {
+       "t": "One more person changed her answer from 12 in 100 to 25 in 100. In a school of 600 children, with about 10 in 100 left-handed, you would expect:",
+       "eq": "600 ÷ 10 = 60 children"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You asked {asked} people and {leftHand} write with the left hand. What fraction is that? Would one more left-hander change it a lot?",
+       "a": "Put your left-handers over your total. With 6 people, 1 left-hander is one sixth (about 17 in 100) and 2 would be one third (about 33 in 100). One person swings a small survey widely.",
+       "hint": "Left-handers ÷ people asked."
+      },
+      {
+       "q": "In a class of 30 children, about how many would you expect to be left-handed? Could a real class have none?",
+       "a": "About 3, since 10 in 100 is 1 in 10 and 30 ÷ 10 = 3. A real class could easily have none, or six. 'Expect' means the average over many classes.",
+       "hint": "One tenth of 30."
+      },
+      {
+       "q": "{noPicture} of your {asked} people scored the apple 1 or 2. Can you say what share of all people see no picture?",
+       "a": "Not from so few. You can say exactly what share of your people do. To say something about everyone you would need many hundreds of people, chosen without picking and choosing, like a big scoop.",
+       "hint": "Think of the scoops of 5."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Nandini Chatterjee Singh; Temple Grandin",
+     "when": "Chatterjee Singh's test was released in 2015; Grandin born 1947",
+     "where": "National Brain Research Centre, Manesar, Haryana; Colorado, USA",
+     "text": "For decades, the tests used in India to find out whether a child had dyslexia were in English only. A child who read Kannada or Marathi at school could be missed, or wrongly labelled as slow. Nandini Chatterjee Singh, a brain scientist who studies how people read two scripts, led a team that built the Dyslexia Assessment for Languages of India. It was first made in Hindi, Marathi, Kannada and English, tried out with several thousand children, and includes a short checklist that a class teacher can use. Indian scripts behave differently from English: each sign nearly always stands for the same sound, but there are hundreds of signs and joined signs to learn, so reading can go wrong in different places.\n\nTemple Grandin is autistic and has described her thinking as a stream of exact pictures, with words coming second. She used it to notice what frightens cattle as they are moved: a shadow across the path, a hanging chain, a patch of glare. Her designs for calmer handling are used widely in North America. She has spent much of her life explaining to schools and parents that different kinds of minds are needed.",
+     "credit": "The cattle Grandin worked with were on their way to be killed for meat. She argued that they must at least be spared fear. Many people who care about animals say the kinder answer is not to kill them at all."
+    },
+    {
+     "type": "history",
+     "title": "Minds that were 'corrected'",
+     "when": "1880 to today",
+     "text": "For most of history, a mind or body that differed from the usual was treated as something to be fixed by force.\n\nLeft-handed children, in India as in much of the world, had the pencil moved to the right hand, and sometimes the left hand tied or slapped. It still happens. No good reason for it has ever been found, and many people who went through it remember it with pain.\n\nIn 1880 a meeting of teachers in Milan, Italy, voted that deaf children must be taught to speak and lip-read and must not sign. Almost none of the people voting were deaf. For the next hundred years, in many countries, children were punished for using their hands to talk, in what was for many their first and fullest language. Sign languages are complete languages with their own grammar. India set up a national centre for Indian Sign Language in New Delhi in 2015, and the first dictionary from that centre followed in 2018.\n\nIn 2016 India's Rights of Persons with Disabilities Act named 21 conditions, among them autism and specific learning disabilities such as dyslexia, and said that schools must make room for these children. A law does not change a classroom by itself, but it changes whose job it is to do the fitting."
+    },
+    {
+     "type": "open",
+     "q": "Is a mind like this a difference, or a disorder?",
+     "views": [
+      {
+       "who": "Many doctors and the handbooks they use",
+       "view": "Autism, ADHD and dyslexia are named as disorders. A named diagnosis is what opens the door to help, extra time and support in most countries, India included."
+      },
+      {
+       "who": "Judy Singer, Nick Walker and the neurodiversity movement",
+       "view": "These are natural kinds of human minds, as left-handedness is. The aim should be to change schools and workplaces, not to make people pass as ordinary."
+      },
+      {
+       "who": "Mike Oliver (1983) and others who shaped the 'social model'",
+       "view": "Disability is made by the mismatch between a person and their surroundings. Stairs disable a wheelchair user; a ramp does not."
+      },
+      {
+       "who": "Many families of people who need help with everyday life, and groups that speak for them",
+       "view": "For some people the difficulties are severe and lifelong. Speaking only of 'difference' can hide how much support they need and deserve."
+      },
+      {
+       "who": "Many autistic people themselves",
+       "view": "Both at once: it is who I am, and some of it is hard, and I would like help with the hard parts without being told I am broken."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Copy your tally chart and turn two of the rows into bars. Write the answer that surprised you most, and who gave it. Then write five lines headed 'How my mind works': how clear your pictures are, whether you think in words, what you notice that others miss, and what wears you out."
+    }
+   ]
+  },
+  {
+   "id": "others",
+   "n": 9,
+   "title": "Who else has a mind?",
+   "question": "Do the crow on the wall, the dog in the street and the ant on the floor think and feel, and how could anyone find out?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A crow on the compound wall tilts her head and watches you carry a plate. A street dog knows which gate opens at seven and who comes out of it. Two ants meet on a trail, touch feelers, and one turns back. Last time you learned how hard it is to know another human's mind, even when you can ask them. These neighbours cannot be asked in words. Yet they are doing something. Today you look for evidence, the way the people who study animal minds do.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M34 40A16 9 0 1 0 66 40A16 9 0 1 0 34 40Z"
+       ],
+       [
+        "dark",
+        "M62 32A6 6 0 1 0 74 32A6 6 0 1 0 62 32Z"
+       ],
+       [
+        "dark",
+        "M73 30L84 33L73 35Z"
+       ],
+       [
+        "dark",
+        "M36 38L16 30L34 46Z"
+       ],
+       [
+        "thin",
+        "M48 49L46 62M56 49L56 62M42 62L50 62M52 62L60 62"
+       ],
+       [
+        "paper",
+        "M67.7 31A1.3 1.3 0 1 0 70.3 31A1.3 1.3 0 1 0 67.7 31Z"
+       ],
+       [
+        "thin",
+        "M6 62L114 62"
+       ],
+       [
+        "red",
+        "M78 26L100 18M97.4 17.6L100 18L98.3 20"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        12,
+        "watching what?"
+       ],
+       [
+        60,
+        74,
+        "what is she attending to?"
+       ]
+      ],
+      "caption": "A crow standing on a wall, head turned. A red arrow leads from her eye towards something outside the picture."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Fifteen minutes with one neighbour",
+     "need": "Your notebook, a pencil, a clock or phone that shows seconds, and somewhere to sit still: a window, a balcony, a doorstep or a park bench.",
+     "steps": [
+      {
+       "t": "Choose one animal you can watch without disturbing: a crow, a myna, a pigeon, a squirrel, a street dog, a cat, a cow, a house gecko, or the ants on a wall. Stay far enough away that they carry on as if you were not there."
+      },
+      {
+       "t": "Make a list of what they might be doing: eating, moving, resting, cleaning themselves, looking around, meeting another of their kind, calling, and 'something else'."
+      },
+      {
+       "t": "Every 30 seconds for 15 minutes, look up and put one stroke beside whatever they are doing at that instant. That gives you 30 strokes. This is the method field scientists use, and you used tallies like it in the last session."
+      },
+      {
+       "t": "Between strokes, write down anything you cannot explain. A crow hiding food and looking round first. A dog taking a longer way to avoid another dog. An ant carrying another ant."
+      },
+      {
+       "t": "Pick your most puzzling note and write two different explanations for it: one that needs the animal to be thinking about something, and one that does not. What could you watch for next time to tell which is right?"
+      }
+     ],
+     "record": [
+      {
+       "k": "who",
+       "label": "Who I watched",
+       "unit": ""
+      },
+      {
+       "k": "topAct",
+       "label": "What they did most often",
+       "unit": ""
+      },
+      {
+       "k": "puzzle",
+       "label": "The thing I could not explain (a few words)",
+       "unit": ""
+      }
+     ],
+     "safety": "Watch from a distance. Never corner, chase, touch or stare closely at a street dog, a monkey or any animal you do not know, and do not put out food without a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "Researchers in Indian cities walked up to street dogs who had never been trained by anyone. They put down two covered bowls and pointed at one. Of the dogs who came forward, what did most do?",
+     "options": [
+      "Went to either bowl, with no pattern",
+      "Went to the bowl the person pointed at",
+      "Went to the bowl the person did not point at"
+     ],
+     "answer": 1,
+     "why": "About eight in ten went to the bowl that was pointed at. Following a pointing finger sounds easy, but it means treating another being's movement as a message about something else, and even our close relatives the chimpanzees often do not do it. Debottam Bhattacharjee, Anindita Bhadra and their colleagues tested 160 free-living dogs. About half would not come near the strangers at all, which is wise of them, and tells you something too. Later work by the same laboratory found that the dogs soon stop following a person whose pointing turns out to be false."
+    },
+    {
+     "type": "know",
+     "title": "Many minds, built in many ways",
+     "text": "Here are some of the things that careful watchers have recorded.\n\nMaking tools. In 1960 Jane Goodall, in Tanzania, watched a chimpanzee she called David Greybeard strip the leaves from a twig and use it to fish termites out of their mound. Until then, textbooks said only humans made tools. Crows on the Pacific island of New Caledonia shape hooked tools from twigs and leaf edges.\n\nWords and numbers. Alex, a grey parrot who worked with Irene Pepperberg from 1977 until he died in 2007, used spoken labels for colours, shapes and materials, could say how many of a thing there were up to about six, and used 'none' for a missing amount.\n\nPlay. Jennifer Mather and Roland Anderson described octopuses pushing a floating bottle into a water jet again and again, for no food. In 2022 Samadi Galpayage and colleagues in London found that bumblebees will roll small wooden balls around, with no reward, the young bees most of all.\n\nKnowing oneself. A few elephants, apes, dolphins and magpies have used a mirror to examine a mark on their own body. In 2019 Masanori Kohda's group in Japan reported that a small fish, the cleaner wrasse, does the same.\n\nGrief. Researchers from Bengaluru, among them Sanjeeta Sharma Pokharel, have documented wild Asian elephants in India standing guard over, touching, and carrying their dead calves for days.\n\nOther worlds of sensing. Hema Somanathan's group found a carpenter bee in the forests of the Western Ghats who flies on moonless nights and can tell colours apart by starlight, when to our eyes everything is grey.\n\nNone of these animals has a brain built like ours. An octopus has more neurons in her arms than in her head. A bee's brain is about the size of a sesame seed. A bird's brain has no layered outer sheet like a mammal's. Minds are made in more than one way.",
+     "unit": "sci.animals.animal-minds"
+    },
+    {
+     "type": "know",
+     "title": "Remembering and deciding without a brain",
+     "text": "In 2000 Toshiyuki Nakagaki in Japan put a slime mould, a single giant cell with no neurons, into a maze with food at two ends. Within hours the cell had pulled back from every dead end and lay as one strand along the shortest path between them.\n\nIn Kolkata, in the early 1900s, Jagadish Chandra Bose built instruments fine enough to record a plant's responses and showed that plants answer touch, wounds and chemicals with electrical signals. He was mocked for it by some. A century later, plant electrical signalling is ordinary science, as you read in session 2.\n\nIn 2014 Monica Gagliano dropped potted touch-me-not plants (thottavadi, chui-mui, lajjalu) a short, harmless distance, again and again. At first each plant folded her leaves. After many drops the plants stopped folding, though they still folded when shaken in a different way, and they still left their leaves open for the drop weeks later. She called this learning and memory. Some scientists accept that; others think another explanation may be found.\n\nNobody knows how far experience reaches. What can be said is that sensing, remembering and choosing are found in living beings with brains, with tiny brains, and with none.",
+     "unit": "sci.mind.thinking-without-brains"
+    },
+    {
+     "type": "people",
+     "who": "Anindita Bhadra; Hema Somanathan; Anindya Sinha; Raghavendra Gadagkar",
+     "when": "All working now",
+     "where": "Kolkata; Thiruvananthapuram; Bengaluru",
+     "text": "Much of what is known about the minds of India's animals comes from people who watch them where they live.\n\nAnindita Bhadra's Dog Lab at IISER Kolkata studies free-living street dogs: how mothers share food with growing pups, and how the dogs read human faces, hands and voices. Most dogs in the world live like this and not as pets, yet until recently almost all dog science was done on pets.\n\nHema Somanathan, at IISER Thiruvananthapuram, studies how bees see, learn and choose flowers, including the night-flying carpenter bee.\n\nAnindya Sinha, at the National Institute of Advanced Studies in Bengaluru, has followed troops of bonnet macaques, the common monkeys of South India, for decades. He has described macaques who seem to keep track of what other macaques know, and to hide things from them. In 2005 he, Aparajita Datta, M. D. Madhusudan and Charudutt Mishra described the Arunachal macaque, a monkey new to science.\n\nRaghavendra Gadagkar, at the Indian Institute of Science, has spent more than forty years with one species of paper wasp that nests on Indian window frames. The wasps tell nestmates from strangers and share out the work with nobody giving orders, and when the queen is lost one wasp takes her place and is accepted by the rest without a contest.",
+     "credit": "Field assistants, forest guards and local people who know the animals by sight do much of this watching, and their names seldom appear on the papers."
+    },
+    {
+     "type": "history",
+     "title": "Machines without feeling, or beings with minds?",
+     "when": "About 2,500 years ago to 2024",
+     "text": "In Europe in the 1600s René Descartes taught that animals other than humans are machines without feeling, and some of his followers compared their cries to the creaking of a machine. This view shaped European science for three centuries and was used to excuse great cruelty.\n\nIndia's old traditions mostly began from the opposite end. Jain teaching, which goes back to Mahavira about 2,500 years ago (and, Jains hold, to teachers long before him) and was set down in the Tattvartha Sutra, holds that every living being is a jiva whose nature is awareness. It sorts beings by their senses: plants and beings of earth, water, fire and air with touch alone; worms with touch and taste; ants with smell as well; bees with sight too; and animals such as fish, birds, cattle and humans with hearing. From this follows ahimsa, the duty not to harm. The oldest Tamil grammar, the Tolkappiyam, sorts living beings in much the same way, from grass and trees with one sense up to beings with six, the sixth being mind. The counts do not match what biology has found since (ants see, and plants sense far more than touch), but the starting point, that mind is not for humans alone, was held here long before European science came round to it.\n\nIt came round slowly. In 1871 Charles Darwin wrote that the difference in mind between humans and other animals is one of degree and not of kind. In 2012 a group of brain scientists signed the Cambridge Declaration on Consciousness, saying that mammals, birds and octopuses have the brain workings needed for conscious experience. In 2024 the New York Declaration on Animal Consciousness, begun by Kristin Andrews, Jonathan Birch and Jeff Sebo and signed by hundreds of researchers, went further: there is strong support for experience in mammals and birds, and at least a realistic possibility of it in all animals with backbones and in many without, including insects, crabs and octopuses."
+    },
+    {
+     "type": "open",
+     "q": "How can we tell what another being experiences?",
+     "views": [
+      {
+       "who": "Gordon Gallup (1970)",
+       "view": "The mirror test: put a mark on an animal in a place they can see only in a mirror. If they use the mirror to inspect the mark, they know the reflection is themselves."
+      },
+      {
+       "who": "Alexandra Horowitz (2017) and Frans de Waal (1948 to 2024)",
+       "view": "The mirror test is built for animals who live by sight. Dogs fail it, yet they spend longer sniffing their own scent when it has been changed. A test must fit the animal's own world, and self-knowledge comes in degrees."
+      },
+      {
+       "who": "Jonathan Birch (2024)",
+       "view": "We cannot be certain, so we should not wait for certainty. Where there is a realistic chance that a being can suffer, we should take care in proportion to that chance."
+      },
+      {
+       "who": "Monica Gagliano and Paco Calvo",
+       "view": "Plants show learning, memory and choice, and the possibility that they experience something should be taken seriously."
+      },
+      {
+       "who": "Lincoln Taiz and colleagues (2019)",
+       "view": "The structures linked with experience in animals are absent in plants, and their responses can be explained without it."
+      },
+      {
+       "who": "What can honestly be said",
+       "view": "There is no instrument that detects experience. Nobody has shown that any living being is without it, and nobody knows how to test for it directly. Session 11 asks why this is so hard."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw the one you watched and write their tally as a bar chart. Write your puzzle and your two explanations. Then write three things you think they know about your street or home that you do not."
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "n": 10,
+   "title": "How to measure something you cannot see",
+   "question": "Nobody can see a thought. So how do scientists measure memory, attention or feeling, and how far can their numbers be trusted?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You can put a mango on a scale and hold a ruler to a wall. There is no scale for attention and no ruler for a memory. Yet look back through your book: {tipGap} cm on your fingertip, a catch of {rulerAvg} cm, a number span of {span}, a switch time, a pulse, a learning curve. Every one of those is a measurement of your mind, made from the outside, through something your body did. That is how all of mind science works. Today you learn its main tools, run a proper test of your own, and see how the tools can mislead.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 40A20 20 0 1 0 54 40A20 20 0 1 0 14 40Z"
+       ],
+       [
+        "thin",
+        "M22 58L20 72M46 58L48 72"
+       ],
+       [
+        "fill",
+        "M21.6 26A2.4 2.4 0 1 0 26.4 26A2.4 2.4 0 1 0 21.6 26Z"
+       ],
+       [
+        "fill",
+        "M31.6 20A2.4 2.4 0 1 0 36.4 20A2.4 2.4 0 1 0 31.6 20Z"
+       ],
+       [
+        "fill",
+        "M41.6 26A2.4 2.4 0 1 0 46.4 26A2.4 2.4 0 1 0 41.6 26Z"
+       ],
+       [
+        "thin",
+        "M24 26Q40 4 62 22M34 20Q46 6 62 34M44 26Q52 30 62 46"
+       ],
+       [
+        "red",
+        "M64 22L68 18L72 26L76 18L80 26L84 18L88 26L92 18L96 26L100 22"
+       ],
+       [
+        "red",
+        "M64 34Q70 26 76 34Q82 42 88 34Q94 26 100 34"
+       ],
+       [
+        "red",
+        "M64 46L67 43L70 49L73 43L76 49L79 43L82 49L85 43L88 49L91 43L94 49L97 43L100 46"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        76,
+        "small metal discs on the scalp"
+       ],
+       [
+        84,
+        12,
+        "tiny voltages, drawn as waves"
+       ]
+      ],
+      "caption": "A head with three small discs on the scalp. Wires lead from them to three wavy red lines: one jagged, one slow and smooth, one fast and small."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A fair test of your own mind",
+     "need": "Your notebook, a helper, and the things for one test you already know: the ruler (session 2), the number rows or the tray (session 3), or the clashing colour lists (session 4).",
+     "steps": [
+      {
+       "t": "Choose one question with two sides, A and B. For example: is my number span longer in silence (A) or with a song playing (B)? Is my ruler catch faster before a meal or after? Do I remember more from a tray by looking or with a story walk? Write the question."
+      },
+      {
+       "t": "Write what you expect, and why, before you begin. A guess written afterwards does not count."
+      },
+      {
+       "t": "Keep everything else the same for A and B: the same helper, the same room, the same time of day, the same kind of numbers or things."
+      },
+      {
+       "t": "You get better with practice, as session 7 showed, so do not do all of A and then all of B. Go in the order A, B, B, A, A, B, B, A, A, B, B, A. That is six of each, and practice helps both sides equally."
+      },
+      {
+       "t": "Write all twelve results in two columns. Work out the average of each column. Also write the smallest and largest number in each column."
+      },
+      {
+       "t": "Look at both. Is the gap between the two averages bigger than the spread inside each column? If the columns overlap a lot, the honest answer is 'I cannot tell yet'.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M14 8L14 66L112 66"
+         ],
+         [
+          "fill",
+          "M32 40A2 2 0 1 0 36 40A2 2 0 1 0 32 40ZM32 46A2 2 0 1 0 36 46A2 2 0 1 0 32 46ZM32 34A2 2 0 1 0 36 34A2 2 0 1 0 32 34ZM32 43A2 2 0 1 0 36 43A2 2 0 1 0 32 43ZM32 37A2 2 0 1 0 36 37A2 2 0 1 0 32 37ZM32 49A2 2 0 1 0 36 49A2 2 0 1 0 32 49Z"
+         ],
+         [
+          "dark",
+          "M82 30A2 2 0 1 0 86 30A2 2 0 1 0 82 30ZM82 38A2 2 0 1 0 86 38A2 2 0 1 0 82 38ZM82 26A2 2 0 1 0 86 26A2 2 0 1 0 82 26ZM82 34A2 2 0 1 0 86 34A2 2 0 1 0 82 34ZM82 44A2 2 0 1 0 86 44A2 2 0 1 0 82 44ZM82 22A2 2 0 1 0 86 22A2 2 0 1 0 82 22Z"
+         ],
+         [
+          "red",
+          "M26 41.5L42 41.5M76 32.3L92 32.3"
+         ]
+        ],
+        "text": [
+         [
+          34,
+          74,
+          "A"
+         ],
+         [
+          84,
+          74,
+          "B"
+         ],
+         [
+          60,
+          12,
+          "red lines: the averages"
+         ],
+         [
+          60,
+          60,
+          "do the dots overlap?"
+         ]
+        ],
+        "caption": "A chart with two columns of six dots, A and B. A short red line marks the average of each column. The dots of B are mostly higher than those of A, but several overlap."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "testQ",
+       "label": "My question (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "meanA",
+       "label": "Average for A",
+       "unit": ""
+      },
+      {
+       "k": "meanB",
+       "label": "Average for B",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In 2009 four researchers put a salmon, who had died and been bought at a fish shop, into a brain scanner, showed photographs of people, and ran the usual analysis but left out one checking step. What did the analysis report?",
+     "options": [
+      "Nothing at all, as you would expect",
+      "A small patch of 'activity' in the salmon's brain",
+      "An error message"
+     ],
+     "answer": 1,
+     "why": "It reported a patch of 'activity'. A scan is cut into many thousands of tiny blocks, and each block's signal wobbles a little by chance. Test thousands of blocks and a few will pass the test by luck alone. Craig Bennett, Abigail Baird, Michael Miller and George Wolford did this on purpose, to show why the checking step for luck can never be skipped. Many published studies at that time had skipped it. If you chose 'nothing', that is what a careful analysis does show."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       30,
+       10
+      ],
+      "amp": [
+       1,
+       10,
+       4
+      ]
+     },
+     "do": "Think of the picture as one second of a brain-wave recording. Slide 'Waves across' to change how many waves pass in one second, and 'Height' to change their size. Try 2 waves with a big height, then 10, then 25 with a small height.",
+     "see": "From 1 to 4 waves a second, tall and slow, is what deep sleep looks like (session 5). From 4 to 8 is common in drowsiness. From 8 to 12 appears over the back of the head when a person is awake and relaxed with eyes closed: this was the first rhythm ever recorded from a human, and it fades the moment the eyes open. From 13 to 30, small and fast, goes with being alert and busy. A real recording is all of these mixed together, and each wave is the summed activity of millions of neurons, so it tells you about the state of the brain and nothing about what a person is thinking."
+    },
+    {
+     "type": "know",
+     "title": "Five keyholes into a mind",
+     "text": "No tool shows a mind directly. Each one is a keyhole with its own view.\n\nOne: what a body does. Times, mistakes, choices. In 1868 Franciscus Donders in the Netherlands timed people on a simple task and on the same task with a choice added, and subtracted. The difference was the time the choosing took. You did the same in session 4 when you subtracted to find the cost of a switch. This is still the most used tool of all.\n\nTwo: electricity. In 1924 Hans Berger in Germany recorded the first brain waves from a human scalp. The voltages are a few millionths of a volt. They show changes from one thousandth of a second to the next, but only roughly where in the brain they come from.\n\nThree: blood. Busy neurons draw fresh blood. In 1990 Seiji Ogawa, a Japanese scientist working in the United States, showed that a scanner can pick up the change in the blood's oxygen. This shows where in the brain something happens to within a few millimetres, but it lags seconds behind, and it measures blood, not neurons. The coloured patches in brain pictures are not photographs of thinking. They are maps of where a careful count beat chance.\n\nFour: single cells. Very fine wires can listen to one neuron at a time. This is done mostly in other animals, which raises the questions of right and wrong you met in session 6, and sometimes in people during brain operations.\n\nFive: asking. For what an experience is like, there is no other way than to ask the person. But session 3 showed that honest reports can be wrong, and session 8 that the same words can mean different things to different people.\n\nGood mind science uses several keyholes on one question and trusts a finding only when they agree, and when other laboratories repeat it.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "Averages, spread and luck",
+     "text": "One measurement can be luck. An average of several is steadier. But two averages are almost never exactly equal, so you also need to look at how spread out the numbers are.",
+     "worked": [
+      {
+       "t": "Lakshmi's number spans in silence were 6, 7, 6, 7, 6, 7. Add them and divide by 6:",
+       "eq": "39 ÷ 6 = 6.5"
+      },
+      {
+       "t": "With a song playing: 6, 5, 6, 6, 7, 6.",
+       "eq": "36 ÷ 6 = 6.0"
+      },
+      {
+       "t": "The gap between the averages:",
+       "eq": "6.5 − 6.0 = 0.5"
+      },
+      {
+       "t": "Silence ran from 6 to 7. Song ran from 5 to 7. The columns overlap almost completely, and the gap is smaller than the spread. Honest answer:",
+       "eq": "cannot tell yet: test more"
+      },
+      {
+       "t": "The salmon. Suppose one block in every 1,000 passes the test by luck. In a scan of 8,000 blocks you should expect:",
+       "eq": "8,000 ÷ 1,000 = 8 lucky blocks"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your averages were {meanA} for A and {meanB} for B. Is the gap bigger than the spread inside each column?",
+       "a": "Look at the smallest and largest number in each column. If the columns hardly overlap, you have probably found something real. If they overlap a lot, say 'I cannot tell yet', and think about how to test again with more tries.",
+       "hint": "Compare the gap between averages with largest minus smallest in a column."
+      },
+      {
+       "q": "If you tested 20 different things about your mind, and each had a 1 in 20 chance of looking real just by luck, how many 'discoveries' would you expect from luck alone?",
+       "a": "20 × 1/20 = 1. One false discovery, on average. This is why a surprising result has to be repeated before it is believed.",
+       "hint": "Multiply the number of tests by the chance for each."
+      },
+      {
+       "q": "Why did you test in the order A, B, B, A and not A, A, A, B, B, B?",
+       "a": "Because you improve with practice. If all of B came last, B would look better just for being later. Mixing the order shares the practice between both sides.",
+       "hint": "Remember your mirror star."
+      }
+     ],
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "people",
+     "who": "Vijayalakshmi Ravindranath; Pawan Sinha and the children of Project Prakash",
+     "when": "The Srinivaspura study began in 2018; Project Prakash in 2005",
+     "where": "Bengaluru and Kolar district, Karnataka; New Delhi",
+     "text": "Almost everything known about how minds age was measured in cities in Europe and North America, on people who had been to school. Vijayalakshmi Ravindranath, who was the first director of the National Brain Research Centre and then of the Centre for Brain Research in Bengaluru, set out to change that. Her team's study in the villages of Srinivaspura, in Kolar district, is following thousands of people over 45 for many years, with memory tests, blood tests and scans. The tests themselves had to be rebuilt, because a memory test that asks someone to read a list measures schooling as much as memory. They had to be adapted to work in the languages of the villages, Kannada and Telugu, and for people who have never been to school.\n\nIn 1688 William Molyneux asked a question nobody could answer: if a person blind from birth could suddenly see, would they know by sight alone the shapes they knew by touch? Pawan Sinha's Project Prakash, begun in 2005, finds children in India who were born with treatable blindness and arranges their operations. With the families' agreement, the team then studies how sight is learned. In 2011 they had the answer. On the first days, the children could not match a shape they saw with one they had felt. Within days to weeks, they could. The link between touch and sight is learned, and learned fast.",
+     "credit": "The children and their families gave the answer to a question three centuries old. Most of them came from villages where the operation had simply never been within reach."
+    },
+    {
+     "type": "history",
+     "title": "The test that was never meant to rank children",
+     "when": "About 1800 to today",
+     "text": "Around 1800 Franz Joseph Gall, in Vienna, claimed that character could be read from the bumps of the skull. It was wrong, and it was popular for a century. Skull-measuring was used to rank peoples and to excuse slavery and colonial rule, in India among other places. It is a warning: a measurement can be careful, numerical and worthless all at once.\n\nIn 1905 in Paris, Alfred Binet and Théodore Simon made the first modern test of thinking. Its purpose was kind: to find the children who needed extra help in school. Binet wrote plainly that the score was not a fixed amount of intelligence a child was born with, and that it could change.\n\nThe test crossed to the United States, where Lewis Terman's version of 1916 made 'IQ' famous. Within a few years scores were being used to rank whole groups of people, to keep migrants out of the country and to support laws under which tens of thousands of people were stopped by force from having children. The questions assumed a particular language, schooling and way of life, so people from elsewhere scored low and were called dull.\n\nIn 1984 James Flynn showed that average scores had risen steadily all through the twentieth century, far too fast for genes to explain. Whatever the tests measure, it changes with food, health and schooling."
+    },
+    {
+     "type": "open",
+     "q": "Can one number describe a mind?",
+     "views": [
+      {
+       "who": "Charles Spearman (1904) and many who design tests today",
+       "view": "People who do well on one kind of thinking task tend to do well on others. A single score sums that up and does help predict, on average, how someone will manage in school."
+      },
+      {
+       "who": "Howard Gardner (1983)",
+       "view": "There are several separate kinds of intelligence: with words, numbers, space, music, the body, other people, oneself. This idea is loved by teachers, though tests have not clearly found the kinds to be separate."
+      },
+      {
+       "who": "Robert Serpell (1970s)",
+       "view": "A test measures what a child has had practice with. Asked to copy a pattern, children in Zambia did better building it from wire, as they did in play, and children in England did better with pencil and paper."
+      },
+      {
+       "who": "Stephen Jay Gould (1981)",
+       "view": "Turning a mind into one number, and then ranking people by it, repeats the mistake of the skull-measurers."
+      },
+      {
+       "who": "Where things stand",
+       "view": "Test scores measure something real about how a person handles school-like problems on that day, in that language. They do not measure worth, kindness, skill with the hands, or what a person could learn next."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Write up your test like a small science paper: my question, what I expected, what I kept the same, my twelve results in two columns, the two averages, and one honest sentence that begins 'I found…' or 'I cannot tell yet, because…'. Add one thing you would change if you ran it again."
+    }
+   ]
+  },
+  {
+   "id": "hard",
+   "n": 11,
+   "title": "The hardest question",
+   "question": "Why is there someone at home in my head? Why does anything feel like something?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at something red: a tomato, a hibiscus, a kumkum box. Science can describe what happens. Light of a certain kind enters your eye, cells in the eye respond, signals travel at the speeds you worked out, neurons fire. All of that could be written down by someone watching from outside. But there is one more fact that only you have: what the red looks like, to you, from inside. Is your red the same as your sister's red? How would either of you ever check? This inside view is called conscious experience. Every earlier session has been circling it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M21.2 20A4.8 4.8 0 1 0 30.8 20A4.8 4.8 0 1 0 21.2 20Z"
+       ],
+       [
+        "paper",
+        "M20.4 26.4H31.6L33.2 47.2H18.8Z"
+       ],
+       [
+        "thin",
+        "M20.4 28L14.8 42.4M31.6 28L37.2 42.4M22.8 47.2L22 61.6M29.2 47.2L30 61.6"
+       ],
+       [
+        "paper",
+        "M89.2 20A4.8 4.8 0 1 0 98.8 20A4.8 4.8 0 1 0 89.2 20Z"
+       ],
+       [
+        "paper",
+        "M88.4 26.4H99.6L101.2 47.2H86.8Z"
+       ],
+       [
+        "thin",
+        "M88.4 28L82.8 42.4M99.6 28L105.2 42.4M90.8 47.2L90 61.6M97.2 47.2L98 61.6"
+       ],
+       [
+        "red",
+        "M53 30A7 7 0 1 0 67 30A7 7 0 1 0 53 30Z"
+       ],
+       [
+        "thin",
+        "M60 23L62 19"
+       ],
+       [
+        "fold",
+        "M33 21L52 28M87 21L68 28"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        48,
+        "one tomato"
+       ],
+       [
+        26,
+        74,
+        "her red"
+       ],
+       [
+        94,
+        74,
+        "your red"
+       ],
+       [
+        60,
+        10,
+        "the same?"
+       ]
+      ],
+      "caption": "Two people look at one tomato between them. Dashed lines run from each person's head to the tomato. The words ask whether her red and your red are the same."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three experiments on your own experience",
+     "need": "A sheet of paper rolled into a tube, a bright red thing or a patch coloured with red crayon, a white wall or white paper, a pencil, and a clock that shows seconds.",
+     "steps": [
+      {
+       "t": "The hole in your hand. Hold the tube to your right eye like a telescope and keep both eyes open. Hold your left hand, palm towards you, against the side of the tube about halfway along. Look into the distance. What do you see in your hand?"
+      },
+      {
+       "t": "The colour that is not there. Stare at the centre of the red patch, without moving your eyes, while you slowly count to 30. Then look at once at the white wall and blink. What colour floats there?"
+      },
+      {
+       "t": "The cube that flips. Copy the drawing below: two squares, one a little up and to the right of the other, with their corners joined. Stare at it. After a while it will suddenly seem to turn inside out, so that the square that was at the front is at the back.",
+       "pic": {
+        "k": "draw",
+        "w": 106,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M30 30H62V62H30ZM44 18H76V50H44ZM30 30L44 18M62 30L76 18M62 62L76 50M30 62L44 50"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "which square is the front?"
+         ]
+        ],
+        "caption": "A cube drawn only as lines, with no shading, so that either the lower-left square or the upper-right square can be seen as the front face."
+       }
+      },
+      {
+       "t": "Count how many times the cube flips in one minute while you just watch. Then try for one minute to hold it still. Can you?"
+      }
+     ],
+     "record": [
+      {
+       "k": "hole",
+       "label": "Did you see a hole in your hand (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "after",
+       "label": "Colour seen on the white wall",
+       "unit": ""
+      },
+      {
+       "k": "flips",
+       "label": "Flips of the cube in one minute",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The lines of the cube on your paper do not change. So what is it that flips?",
+     "options": [
+      "The ink moves slightly on the paper",
+      "Your eyes move, so different light comes in",
+      "Your experience changes while the light reaching your eyes stays the same"
+     ],
+     "answer": 2,
+     "why": "Your experience changes. The same marks send the same light to your eyes, and yet what you see switches between two different solid cubes. So what you experience is not a copy of what arrives at the eye. It is something the brain makes, and it can make two different things from one input. The tube showed the reverse: two different inputs, one for each eye, blended into a single hand with a hole in it. Eye movements do help set off a flip, so that guess has some truth in it, but the cube also flips for people whose gaze is held perfectly still."
+    },
+    {
+     "type": "know",
+     "title": "What science has found, and what it has not",
+     "text": "Here is what has been found.\n\nExperience can be changed in exact ways. Stare at red and the cells that signal red tire, so white looks blue-green for a while, a colour that is nowhere outside you. Ewald Hering worked out this push and pull between colours in the 1870s.\n\nA great deal of the brain's work happens with no experience at all. In 1974 Lawrence Weiskrantz in England studied a man whose brain injury had left him blind in one part of his view. He said he saw nothing there. Asked to guess where a light was, he pointed to it correctly far more often than luck would allow. His brain was using sight that he did not have as an experience. This is called blindsight.\n\nThere are signs in the brain that go with being conscious. In 2013 Adenauer Casali, Marcello Massimini and colleagues gave the brain a brief magnetic tap and measured how richly the echo spread. The echo was rich in people who were awake or dreaming, and simple in deep dreamless sleep and under an anaesthetic. The method now helps doctors with patients who cannot move or speak.\n\nAnd here is what has not been found. Nobody has explained why any of this activity comes with an inside view at all. Why is the firing of neurons not just firing, in the dark, with nobody there? In 1974 the philosopher Thomas Nagel put it as a question: what is it like to be a bat? We could know everything about a bat's brain and still not know that. In 1994 David Chalmers, an Australian philosopher, gave it a name that stuck. Explaining attention, memory and report is hard work, but we know what kind of work it is. Explaining why there is experience is 'the hard problem'.\n\nThere is no agreed answer, no agreed way to measure experience directly, and no agreement on whether the question is even put the right way. What follows are the main answers people have given. Each has serious thinkers behind it.",
+     "unit": "sci.what-is-real.consciousness"
+    },
+    {
+     "type": "history",
+     "title": "India's two-thousand-year argument about awareness",
+     "when": "From about 700 BCE onwards",
+     "text": "In India this question was argued in public debate, school against school, for well over a thousand years. The schools disagreed deeply. Here are six, each with its own reasoning.\n\nThe Upanishads. The oldest date from perhaps 700 BCE. In the Brihadaranyaka Upanishad, the philosopher Gargi Vachaknavi questions the sage Yajnavalkya before a king's court, asking again and again what the world is woven upon, and Maitreyi asks him what use wealth is if it cannot free her from death. Their reasoning: everything you know is known by something. The knower cannot be one more thing that is known, any more than an eye can see itself. Awareness is the witness. Later, Shankara, by tradition born at Kaladi in Kerala in about the 8th century CE, argued that this awareness is the one reality and that bodies and brains appear within it.\n\nSamkhya held that there are two basics: awareness, which only witnesses, and nature, which does everything. Strikingly, Samkhya puts thinking, memory and the sense of 'I' on the side of nature. Only the bare witnessing is set apart, much as the 'hard problem' sets it apart.\n\nBuddhist thinkers denied that there is a lasting self at all. Look for the one who experiences, they said, and you find only a stream: body, feeling, noticing, wanting, awareness, each arising and passing. The nun Vajira said it in a verse: just as the word 'chariot' is used when the parts are put together, so we say 'a being' when these are present. The monk Nagasena later used her image in his talks with King Milinda.\n\nJain teaching holds that awareness is the very nature of every living being, and adds a rule for thinking called anekantavada, many-sidedness: reality has many sides, and any one statement about it is true only from some side.\n\nThe Nyaya school, masters of logic, argued that a lasting self is real, because 'I who saw the mango am the same I who now touch it': something must join sight, touch and memory. But for Nyaya, awareness is not the self's nature. It arises when self, mind, senses and things meet, and is absent in deep sleep.\n\nThe Charvaka or Lokayata school said that awareness comes from the body alone. As the power to make people drunk appears when certain things are mixed and left to ferment, though none has it alone, so awareness appears when the elements form a living body, and ends with it. Their own books are lost, and we know them mostly through opponents who quoted them in order to argue back.\n\nThese are teachings and arguments, not laboratory findings. They are also not one 'Indian view': they are six positions, and each has a close cousin among the views argued about in universities today."
+    },
+    {
+     "type": "know",
+     "title": "Could a machine have experience?",
+     "text": "You may have talked with a computer program that answers in fluent sentences. Does anything feel like something to it? The honest position is that nobody knows how to tell, for the same reason nobody can tell with a bat. Speaking well is not evidence either way: session 4 showed how much of language runs with no attention, and blindsight shows skilled behaviour with no experience.\n\nIn 2023 Patrick Butlin, Robert Long and seventeen other researchers took the leading scientific theories of consciousness, listed what each says a system must have, and checked the artificial intelligence programs of that time against the lists. Their conclusion was that none was a strong candidate for being conscious, and also that they could see no clear barrier to building ones that would meet the lists. Others reply that experience may need a living body that has to keep itself alive, which no program has. Which answer you find likely depends on which of the views in the next block you hold.",
+     "unit": "sci.what-is-real.other-minds"
+    },
+    {
+     "type": "people",
+     "who": "Lucia Melloni, Liad Mudrik and the Cogitate team; Christof Koch and David Chalmers",
+     "when": "1998 to 2025",
+     "where": "Laboratories in several countries; the bet was settled in New York",
+     "text": "In 1998, late at night at a conference, the brain scientist Christof Koch bet the philosopher David Chalmers a case of wine that within 25 years science would have found the pattern of brain activity that goes with consciousness.\n\nTo get real answers, Lucia Melloni, Liad Mudrik, Michael Pitts and others organised something rare. They brought together the backers of two rival theories. One, the global workspace theory, says experience happens when information is broadcast widely across the brain, with the front of the brain taking a leading part. The other, integrated information theory, says experience is a matter of how tightly a system's parts are bound into a whole, and places it mainly at the back of the brain. Each side wrote down in advance what result would count against it. Then laboratories that belonged to neither side ran the tests on 256 people.\n\nThe results, announced in 2023 and published in 2025, went against important predictions of both theories. Neither won. In June 2023 Koch stood on a stage in New York and handed Chalmers the wine. A few months later more than a hundred researchers signed a letter calling integrated information theory 'pseudoscience', and others wrote back that this was unfair. The field is in the middle of its argument.",
+     "credit": "Agreeing in public, before the test, on what would prove you wrong is hard and unusual. It was organised largely by Melloni and Mudrik, and the result was honest: no winner."
+    },
+    {
+     "type": "open",
+     "q": "What is consciousness?",
+     "views": [
+      {
+       "who": "Physicalists, such as Patricia Churchland and Anil Seth",
+       "view": "Experience is what certain processes in a living brain and body are. Seth describes it as the brain's running best guess about the world and the body, tied to staying alive. As the working details are explained, the mystery will fade, as it did for 'what is life?'."
+      },
+      {
+       "who": "Global workspace: Bernard Baars (1988), Stanislas Dehaene",
+       "view": "Something becomes conscious when it is broadcast across the brain so that memory, speech and planning can all use it."
+      },
+      {
+       "who": "Integrated information: Giulio Tononi (2004), Christof Koch",
+       "view": "Consciousness is how much a system is one whole, more than its parts. Anything with enough of this has some experience. That might include beings without brains, and would rule out today's computers."
+      },
+      {
+       "who": "Panpsychists, such as Philip Goff, Galen Strawson and Hedda Hassel Mørch",
+       "view": "Experience cannot be built from ingredients that have none. So some very faint form of it is a basic feature of matter, like mass. The hard part is explaining how tiny experiences combine into one like yours."
+      },
+      {
+       "who": "Illusionists, such as Daniel Dennett (1942 to 2024) and Keith Frankish",
+       "view": "The sense that there is an inner glow beyond what the brain does is itself something the brain produces. Explain why brains come to believe they have an unexplainable inside, and nothing is left over."
+      },
+      {
+       "who": "Dualists, from Samkhya to René Descartes",
+       "view": "Awareness and matter are two different kinds of thing. The puzzle is then how they affect each other."
+      },
+      {
+       "who": "Advaita Vedanta, and idealists today such as Bernardo Kastrup",
+       "view": "Awareness is the basic reality, and matter is how it appears. Then the puzzle is why the world is so regular and shared."
+      },
+      {
+       "who": "Buddhist philosophers; and Francisco Varela, who helped begin the meetings between scientists and the Dalai Lama in 1987",
+       "view": "There is experience but no lasting owner of it. Trained, careful attention to one's own experience is a kind of evidence that brain science should use."
+      },
+      {
+       "who": "Colin McGinn (1989)",
+       "view": "The answer may exist and yet be beyond the kind of mind humans have."
+      },
+      {
+       "who": "Where things stand",
+       "view": "Not settled. The 2025 results show that these views can at least be made to risk being wrong, which is how science moves."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Draw your flipping cube and write how many times it flipped. Then choose the two views that seem most likely to you and the one that seems least likely, and give a reason for each. There is no right answer to copy: nobody has one. End with a question about your own experience that you would most like answered."
+    }
+   ]
+  },
+  {
+   "id": "care",
+   "n": 12,
+   "title": "Kind minds, and caring for your own",
+   "question": "How do I look after my own mind, and what do I owe to all the other minds around me?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Turn back through your Mind Book. You have mapped your skin, timed a thought, watched a memory fade and saved it with a story, found the price of switching, kept a week of dreams, heard your heart from inside, drawn your own learning curve, surveyed the minds at home, watched a neighbour of another species, run a fair test, and looked straight at the hardest question there is. You know your own mind better than most grown-ups know theirs. Two things remain. You will have this mind all your life, so how do you look after it? And you live among other minds, so what follows from that? Then you make something real.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 62L114 62"
+       ],
+       [
+        "paper",
+        "M10 44H36V62H10Z"
+       ],
+       [
+        "paper",
+        "M47 44H73V62H47Z"
+       ],
+       [
+        "paper",
+        "M84 44H110V62H84Z"
+       ],
+       [
+        "fill",
+        "M21 26H25V44H21Z"
+       ],
+       [
+        "soft",
+        "M52 38H68V44H52Z"
+       ],
+       [
+        "dark",
+        "M97 30L99 36L105 36L100 40L102 46L97 42L92 46L94 40L89 36L95 36Z"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        72,
+        "ruler catch"
+       ],
+       [
+        60,
+        72,
+        "memory tray"
+       ],
+       [
+        97,
+        72,
+        "mirror star"
+       ],
+       [
+        60,
+        12,
+        "your Mind Fair"
+       ]
+      ],
+      "caption": "Three small tables in a row: one with a ruler standing on it, one with a covered tray, one with a star. Above them are the words 'your Mind Fair'."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Hold a Mind Fair",
+     "need": "Your Mind Book, the things for four or five of your experiments, paper for signs, a table or a mat for each one, and visitors: family, neighbours, friends, cousins.",
+     "steps": [
+      {
+       "t": "Choose four or five experiments from the earlier sessions that visitors can do in a few minutes: one touch or two, the ruler catch, the memory tray with a story walk, the clashing colours, the mirror star, the hole in the hand, the flipping cube, the apple question."
+      },
+      {
+       "t": "For each one, make a sign with three lines: 'Guess first' (a question), 'Now try', and, folded under so it is hidden, 'What is really happening', with the name of one person who helped find it out."
+      },
+      {
+       "t": "Run the fair. Let each visitor guess, try, and only then unfold the answer. Write each visitor's numbers on a chart beside the table, as a scientist would."
+      },
+      {
+       "t": "The kindness test. Before the fair, give your own mood a number from 1 (low) to 5 (bright). Sometime today, do one kind thing nobody asked for: fold someone's washing, fill the water bottles, sit with a grandparent, put out a bowl of water for the birds. Afterwards, give your mood a number again."
+      },
+      {
+       "t": "Write the last page of your book: 'A guide to my mind'. How I learn best. What my body does when I am angry or afraid. What calms me. How much sleep leaves me fresh. What wears me out. Who my trusted grown-ups are."
+      }
+     ],
+     "record": [
+      {
+       "k": "visitors",
+       "label": "Visitors to my Mind Fair",
+       "unit": ""
+      },
+      {
+       "k": "moodBefore",
+       "label": "My mood before the kind act (1 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "moodAfter",
+       "label": "My mood after the kind act (1 to 5)",
+       "unit": ""
+      }
+     ],
+     "safety": "At the touch table, blunt ends and gentle touches only. Let every visitor say no to any experiment."
+    },
+    {
+     "type": "predict",
+     "q": "Researchers gave people a little money in the morning. Half were told to spend it on themselves and half to spend it on someone else. That evening, which group said they felt happier?",
+     "options": [
+      "Those who spent it on themselves",
+      "Those who spent it on someone else",
+      "No difference"
+     ],
+     "answer": 1,
+     "why": "On average, those who spent it on someone else, and it did not matter whether the amount was small or larger. Elizabeth Dunn, Lara Aknin and Michael Norton reported this from Canada in 2008. Asked beforehand, most people guess the other way, so if you did too, you are in good company. Lara Aknin later found the same in children under two, who looked happier giving a treat away than getting one. An average is not a rule: a single kind act will not lift every mood, and your own before and after numbers are just one small scoop."
+    },
+    {
+     "type": "know",
+     "title": "What helps a mind",
+     "text": "Much of this you have already measured.\n\nSleep. Session 5: memory, mood and attention all rest on it.\n\nMoving. Your heart numbers in session 6 showed how quickly the body changes state. Many studies find that people who move about regularly have steadier moods and attention.\n\nOther people. In 2010 Julianne Holt-Lunstad put together 148 studies and found that people with strong ties to family and friends lived longer, on average, than people without. Humans are animals who need company.\n\nNaming. Session 6: putting a feeling into words turns the alarm down. So does a long, slow breath out.\n\nPractice in small pieces. Session 7: ten minutes a day builds more than an hour once a week, and a mistake is information.\n\nKnowing your own kind of mind. Session 8: if noise wears you out, or pictures help you more than words, that is knowledge to use, not a fault to hide.\n\nAnd one more thing, which is not in your hands. Sadness that stays for weeks, worries that will not stop, or a mind that feels too heavy or too fast are common, in children and adults. They are matters of health, like a fever that does not go down. They are not weakness and not your fault, and they are not something to manage alone or from a book. Tell a grown-up you trust: a parent, a grandparent, an aunt or uncle, a teacher, a doctor. If the first one does not listen, tell another. In India a grown-up can also phone Tele-MANAS, a free government service begun in 2022 that answers in many Indian languages.",
+     "unit": "sci.health.feelings-and-wellbeing"
+    },
+    {
+     "type": "know",
+     "title": "Knowing that others have minds",
+     "text": "In session 8 you found that the people around you picture, think and feel differently from you, in ways you could not see until you asked. In session 9 you found reasons to think the same of the crow and the dog. Understanding that another being has their own view, different from yours, is a skill the brain builds.\n\nHere is a test of it you can try with a small cousin or sibling, using two dolls, a basket, a box and a marble. Doll one puts the marble in the basket and goes out. Doll two moves the marble to the box. Doll one comes back. Where will she look for her marble? Many three-year-olds point to the box, where the marble really is. Most children a little older point to the basket, because they can now hold in mind that doll one believes something that is no longer true. Heinz Wimmer and Josef Perner made the first such test in 1983, and Uta Frith, Alan Leslie and Simon Baron-Cohen made this version in 1985. Later work suggests that even babies have some grasp of what others know, and that children who seem to fail may understand more than the test lets them show. A test must fit the mind it is testing, as with the dogs and the mirror.\n\nFeeling with someone and working out what they need are two different things, and kindness needs both. The surest method is the one you used in your survey: ask, and believe the answer.",
+     "unit": "sci.me-and-others.me-and-others"
+    },
+    {
+     "type": "math",
+     "title": "What your fair found",
+     "text": "Your fair gave you something no single test could: numbers from several different minds.",
+     "worked": [
+      {
+       "t": "Seven visitors did the ruler catch. Their averages were 15, 22, 18, 25, 19, 17 and 24 cm. Add them:",
+       "eq": "15 + 22 + 18 + 25 + 19 + 17 + 24 = 140 cm"
+      },
+      {
+       "t": "The average visitor:",
+       "eq": "140 ÷ 7 = 20 cm, about 0.20 s"
+      },
+      {
+       "t": "The fastest and the slowest were:",
+       "eq": "15 cm and 25 cm, a spread of 10 cm"
+      },
+      {
+       "t": "Five of the seven guessed wrongly that 'travelling along the nerves' takes most of the time. As a fraction:",
+       "eq": "5 out of 7"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What was the average result of your visitors on one of your tables, and where do you sit compared with it?",
+       "a": "Add their numbers and divide by how many visitors did that table. Being above or below the average of a handful of people says very little: remember the scoops of five in session 8.",
+       "hint": "Total ÷ number of visitors."
+      },
+      {
+       "q": "Your mood was {moodBefore} before your kind act and {moodAfter} after. Is that proof that kindness lifts mood?",
+       "a": "No. It is one measurement on one day, and you knew what you were hoping to find. To test it fairly you would need many days, some with a kind act and some without, in a mixed-up order, as in session 10. The big studies did just that with hundreds of people.",
+       "hint": "How many tries did your fair test in session 10 need?"
+      },
+      {
+       "q": "On which table did your visitors' guesses go wrong most often? What does that tell you?",
+       "a": "The table where most guesses were wrong is the one where the mind is least like what people assume. Those are the findings most worth sharing.",
+       "hint": "Count wrong guesses for each table."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarada Menon and R. Thara; the grandmothers of the Friendship Bench and Dixon Chibanda; Vikram Patel",
+     "when": "Menon 1923 to 2021; SCARF founded 1984; Friendship Bench from 2006",
+     "where": "Chennai, Tamil Nadu; Harare, Zimbabwe; Goa",
+     "text": "M. Sarada Menon, born in Mangaluru, was the first woman in India to become a doctor of the mind. In 1961 she took charge of the large government mental hospital in Chennai, at a time when people with illnesses of the mind were mostly locked away and forgotten. She brought in volunteers, work, and visits from families, and insisted that her patients were people who could recover and return home. After retiring she founded the Schizophrenia Research Foundation, SCARF, in 1984 with the doctor R. Thara, who led its research for decades.\n\nIn Zimbabwe, a country with very few doctors of the mind, Dixon Chibanda asked who people already trust with their troubles. The answer was grandmothers. Since 2006, grandmothers trained in a simple way of talking a problem through have sat on wooden benches outside clinics. A careful trial published in 2016 found that people who visited a grandmother's bench were much less likely to be weighed down by sadness and worry six months later than people given the usual care.\n\nIn Goa, Vikram Patel and the organisation Sangath showed the same in Indian villages and towns: ordinary people from the community, given some weeks of training, can give real help. The idea behind all three is that caring for minds is not only a job for a few experts.",
+     "credit": "The grandmothers are the ones who do the work on the benches, and most of them are named nowhere."
+    },
+    {
+     "type": "history",
+     "title": "Kindness as something to practise",
+     "when": "From about 2,300 years ago",
+     "text": "The idea that kindness should reach beyond one's own family, and beyond one's own species, is very old here. In the 3rd century BCE the emperor Ashoka had his orders cut into rock across the subcontinent. One of them records that he had arranged medical care for people and for other animals, had healing plants brought and grown where they were lacking, and had wells dug and trees planted along the roads.\n\nThe Tirukkural, the Tamil book of short verses by Tiruvalluvar, whose date scholars still argue about, gives whole chapters to love, to compassion, and to not killing. Buddhist teachers taught a daily exercise, still practised across Asia, of wishing well first to oneself, then to a friend, then to a stranger, then to someone difficult, then to all beings. Jain ahimsa, which you met in session 9, asks for care towards the smallest living beings.\n\nNotice that these traditions treat kindness as a skill that grows with practice, like your mirror star. In the last twenty-five years brain scientists have begun to test that idea, and several studies report that weeks of such practice change how people act towards strangers. The work is young, and how lasting the changes are is not yet known."
+    },
+    {
+     "type": "open",
+     "q": "Are we born kind, or do we have to learn it?",
+     "views": [
+      {
+       "who": "Felix Warneken and Michael Tomasello (2006)",
+       "view": "Children of eighteen months, with no reward and no asking, will fetch a dropped peg for a stranger who is reaching for it. Helping starts very early."
+      },
+      {
+       "who": "Inbal Ben-Ami Bartal and Peggy Mason (2011); Frans de Waal",
+       "view": "It is older than humans. A rat will work to open a trap holding another rat, and will often share chocolate afterwards. Feeling for others runs deep among mammals."
+      },
+      {
+       "who": "Sarah Blaffer Hrdy (2009)",
+       "view": "Human babies were never raised by mothers alone, but by grandmothers, aunts, fathers, brothers and sisters together. Children who could read and win over many carers did well, and that shared child-raising is what made humans so attuned to each other's minds."
+      },
+      {
+       "who": "Thinkers in the line of Thomas Hobbes (1651)",
+       "view": "People look after themselves first. Kindness beyond the family has to be taught, and kept in place by rules."
+      },
+      {
+       "who": "Many researchers today",
+       "view": "Both. The first impulse to help is there very early. Whom we count as 'one of us' and worth helping is learned, and can be widened or narrowed."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Paste in your fair signs and your visitors' charts. On the last page write 'A guide to my mind', and under it three promises: one way I will look after my own mind, one thing I will remember about other people's minds, and one thing I will do for a mind that is not human. Sign it and date it. Your Mind Book is finished, and your questions are not."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Mind Book",
+  "closing": "You now hold a book that nobody else could have written, because it is about your own mind: a map of where your skin feels most, the time one thought takes, a forgetting curve and three ways to beat it, the cost of a switch, a week of dreams, your heart counted from inside, a learning curve from your own hand, a survey of the minds at home, fifteen minutes in the life of a neighbour of another species, a fair test you designed, your own answer to the hardest question, and a guide to looking after the mind you have. You also know how each thing was found out and by whom, in Chennai, Mumbai, Bengaluru and Kolkata as well as Montreal, London and Harare, and you know which questions nobody has answered yet. Keep the book. Add to it whenever your mind surprises you."
+ }
+}

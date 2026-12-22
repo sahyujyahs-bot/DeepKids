@@ -1,0 +1,2759 @@
+{
+ "id": "light",
+ "name": "Light & Shadows",
+ "for": [
+  "Light & Shadows"
+ ],
+ "match": [
+  "light",
+  "shadow",
+  "shadows",
+  "rainbow",
+  "mirror",
+  "lens",
+  "colour",
+  "color",
+  "reflection",
+  "refraction",
+  "prism",
+  "optics",
+  "eclipse"
+ ],
+ "about": "Twelve sittings that take a child who loves light and shadows from a stick's shadow and a pinhole picture through mirrors, bending, lenses and the eye, rainbows and colour, shadow maths, eclipses and the speed of light, to living light, telescopes and the dark sky. Each sitting has something real to try with things from home, the history and people behind the idea (Jantar Mantar, Ibn al-Haytham, C. V. Raman and many more), and a page for a book the child keeps.",
+ "sessions": [
+  {
+   "id": "sunshadow",
+   "n": 1,
+   "title": "A stick that tells the time",
+   "question": "Why does my shadow grow long and short through the day, and can a stick really tell me the time?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your own shadow in the early morning, at midday, and in the late afternoon. In the morning it is long and stretches one way. At midday it is a small dark puddle by your feet. In the afternoon it is long again, but it points the other way. Your shadow is not changing by itself. Something far away is moving, or seems to be.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 66H125"
+       ],
+       [
+        "dark",
+        "M65 66V40"
+       ],
+       [
+        "fold",
+        "M65 66H108"
+       ],
+       [
+        "red",
+        "M65 66H71"
+       ],
+       [
+        "fold",
+        "M65 66H22"
+       ],
+       [
+        "fill",
+        "M9 34A5 5 0 1 0 19 34A5 5 0 1 0 9 34Z"
+       ],
+       [
+        "fill",
+        "M60 8A5 5 0 1 0 70 8A5 5 0 1 0 60 8Z"
+       ],
+       [
+        "fill",
+        "M111 34A5 5 0 1 0 121 34A5 5 0 1 0 111 34Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        48,
+        "morning"
+       ],
+       [
+        56,
+        21,
+        "midday"
+       ],
+       [
+        100,
+        48,
+        "evening"
+       ],
+       [
+        84,
+        76,
+        "shadow"
+       ],
+       [
+        2,
+        76,
+        "east"
+       ],
+       [
+        112,
+        76,
+        "west"
+       ]
+      ],
+      "caption": "One stick on flat ground. The Sun low in the east gives a long shadow pointing west. The Sun high at midday gives a very short shadow. The Sun low in the west gives a long shadow pointing east."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A stick, a stone and a day",
+     "need": "A straight stick or an old pencil, a lump of clay or a pot of soil to hold it upright, a few small stones or a piece of chalk, a piece of string, a ruler, a sunny day, and a flat sunny place (a terrace, a balcony or open ground).",
+     "steps": [
+      {
+       "t": "Push the stick upright into the soil or clay and put it in a place that stays sunny all day. It must not be moved after this. Mark the spot of the stick's base with chalk so you can put it back."
+      },
+      {
+       "t": "Early in the morning, look at the shadow of the stick. Put a stone exactly on the tip of the shadow. Measure the shadow from the base of the stick to the stone with your string, then hold the string against a ruler."
+      },
+      {
+       "t": "Do the same near midday, when the shadow is shortest, and again in the late afternoon. Leave each stone where it is."
+      },
+      {
+       "t": "Look at the three stones from above. Do they lie in a straight line, or on a curve? Draw them in your book with the stick in the middle."
+      },
+      {
+       "t": "Write down which way the morning shadow pointed, and which way the afternoon shadow pointed. You can use a compass app, or the fact that the Sun rises in the east."
+      }
+     ],
+     "record": [
+      {
+       "k": "am",
+       "label": "Morning shadow length",
+       "unit": "cm"
+      },
+      {
+       "k": "noon",
+       "label": "Midday shadow length",
+       "unit": "cm"
+      },
+      {
+       "k": "pm",
+       "label": "Afternoon shadow length",
+       "unit": "cm"
+      },
+      {
+       "k": "dirAm",
+       "label": "Which way did the morning shadow point? (a word)",
+       "unit": ""
+      }
+     ],
+     "safety": "Never look at the Sun, not even for a moment and not through glasses, a glass or a phone. Look only at the shadow on the ground."
+    },
+    {
+     "type": "predict",
+     "q": "When is your stick's shadow the shortest?",
+     "options": [
+      "Just after sunrise",
+      "When the Sun is highest in the sky",
+      "Just before sunset"
+     ],
+     "answer": 1,
+     "why": "When the Sun is highest. A Sun straight above makes the shortest shadow, because the light comes down almost along the stick. A low Sun lies across the ground and throws a long shadow. Check it against your own numbers: was {noon} cm smaller than {am} cm and {pm} cm?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How high the Sun is above the horizon",
+      "min": 10,
+      "max": 90,
+      "start": 45,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         10,
+         19
+        ],
+        "say": "Sun very low. A 1 metre stick throws a shadow between about 5.7 m and 2.9 m. Early morning or late evening."
+       },
+       {
+        "at": [
+         20,
+         34
+        ],
+        "say": "A 1 metre stick: shadow between about 2.7 m and 1.5 m."
+       },
+       {
+        "at": [
+         35,
+         50
+        ],
+        "say": "A 1 metre stick: shadow between about 1.4 m and 0.8 m. Near 45 degrees the shadow is as long as the stick."
+       },
+       {
+        "at": [
+         51,
+         70
+        ],
+        "say": "A 1 metre stick: shadow between about 0.8 m and 0.4 m."
+       },
+       {
+        "at": [
+         71,
+         90
+        ],
+        "say": "Sun nearly overhead. The shadow shrinks to a small patch, and at 90 degrees it is gone."
+       }
+      ]
+     },
+     "do": "Slide the Sun from low to high and back. Stop at 45 degrees and read the shadow. Then find the angle where the shadow is exactly the length of your stick.",
+     "see": "The shadow is never long and short by chance. The lower the Sun, the longer the shadow, and at 45 degrees a stick and its shadow are the same length. Your three stones were three points on this slider."
+    },
+    {
+     "type": "know",
+     "title": "Why the shadow moves",
+     "text": "The Earth spins once in about a day, so the Sun seems to rise in the east, climb, and set in the west. The Sun is not racing across the sky. We are turning under it. A shadow always falls on the side away from the Sun, so as the Sun seems to move across the sky, the shadow swings the other way round, like the hand of a clock.\n\nThe shadow is shortest when the Sun is highest. That moment is called solar noon. It is the true middle of the day by the Sun. It is not always 12 o'clock on a watch, because watches follow a clock time that a whole country shares, not the Sun in your own sky.\n\nWhich way does a midday shadow point? In north India it points north for most of the year. But in the south, where the Sun can climb right overhead, it depends on the season. In Chennai, in June, the Sun at noon is a little north of straight up, so the midday shadow points south. In December it points north. On two days a year in a place like Bengaluru, the Sun is exactly overhead at noon and a stick has no shadow at all. People there call these zero shadow days. They fall at about the end of April and the middle of August.\n\nThe story of the Sun's height changing over the year also tells us why we have seasons. That is told in the unit below.",
+     "unit": "sci.day-night-seasons.sun-appears-to-move"
+    },
+    {
+     "type": "math",
+     "title": "The Earth turns 15 degrees every hour",
+     "text": "One full turn is 360 degrees. The Earth takes 24 hours for one turn. That gives a number you can use to tell the time by a shadow, and a number that explains why clock time and Sun time differ in India.",
+     "worked": [
+      {
+       "t": "The Earth turns once round in 24 hours.",
+       "eq": "360 ÷ 24 = 15 degrees every hour"
+      },
+      {
+       "t": "So in the 3 hours from 9 in the morning to 12, a shadow swings round by about",
+       "eq": "3 × 15 = 45 degrees"
+      },
+      {
+       "t": "The far west of India (Gujarat) and the far east (Arunachal Pradesh) are about 29 degrees of longitude apart. Each degree is worth 4 minutes of Sun time.",
+       "eq": "29 × 4 = 116 minutes"
+      },
+      {
+       "t": "So the Sun reaches its highest point in Arunachal nearly two hours before it does in Gujarat, though both use the same clock."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many degrees does a shadow turn in 2 hours?",
+       "a": "30 degrees.",
+       "hint": "15 degrees each hour."
+      },
+      {
+       "q": "Your shadow turned from the morning stone to the afternoon stone. About how many hours passed between them?",
+       "a": "Count the angle between your two stones from the stick and divide by 15. It is a rough guess, since your stick's shadow turns a little faster or slower at different times.",
+       "hint": "Divide the angle by 15."
+      },
+      {
+       "q": "Your midday shadow was {noon} cm and your stick was how tall? Is the shadow longer or shorter than the stick?",
+       "a": "Compare the two numbers. Shorter at midday means the Sun was higher than 45 degrees.",
+       "hint": "Look back at the 45 degree rule."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sawai Jai Singh II and Jagannatha Samrat",
+     "when": "1728 to 1734 (Jaipur)",
+     "where": "Jaipur, Rajasthan, and also Delhi, Ujjain and Varanasi",
+     "text": "Jai Singh II, the ruler of Amber and Jaipur, built giant stone observatories called Jantar Mantar. Five were planned across north India: Delhi (about 1724), Jaipur (1728 to 1734), Ujjain, Varanasi and Mathura. The ones in Delhi, Jaipur, Ujjain and Varanasi still stand. The giant sundial at Jaipur, the Samrat Yantra, is about 27 metres tall. The edge of its shadow creeps along a curved scale, and visitors are told it moves about a millimetre every second, so you can watch the time pass. The Jaipur one is a World Heritage Site (2010). Jai Singh's chief scholar was Pandit Jagannatha Samrat, who translated Euclid and Ptolemy into Sanskrit and helped plan the instruments.",
+     "credit": "The masons and stone-workers who built the instruments to a tiny accuracy are not named in the records we have. Jai Singh's astronomers also drew on the much older astronomy of India and of the Arab world."
+    },
+    {
+     "type": "history",
+     "title": "Reading the shadow before there were clocks",
+     "text": "Long before clocks, people in India read shadows. The Sanskrit word for the upright rod is shanku, and texts on astronomy such as the Aryabhatiya (499 CE) use the shadow of a shanku to find direction, the time of day, and the place's position. The Sulba Sutras, old texts on building altars, describe using a rod and its shadow to find the east and west line. Day and night were also cut into smaller parts. One old Indian unit was the ghati, about 24 minutes, with 60 ghatis in a day. To measure it, a small bowl with a hole floated in water and sank in one ghati.\n\nA different kind of person measured the Sun's light itself. Anna Mani (1918 to 2001), a physicist born in Peermade, Kerala, joined India's weather service in Pune in 1948 and designed and tested the instruments that measure sunlight and set up a network of stations across India. She later became a deputy director general of the service.",
+     "when": "about 800 BCE to 1990s CE"
+    },
+    {
+     "type": "open",
+     "q": "Should India have two clock times, because the Sun reaches the east so much earlier?",
+     "views": [
+      {
+       "who": "Some people of the Northeast, and some scientists",
+       "view": "In Assam and nearby states the Sun rises before 5 in the morning in summer, and sets by 4 in the afternoon in winter, but the offices open on a clock set by Sun time far to the west. Some tea gardens even kept their own 'tea garden time' an hour ahead of the clock. A second time zone for the east would make days fit the Sun."
+      },
+      {
+       "who": "People who prefer one time for the whole country",
+       "view": "One time keeps trains, planes, banks and broadcasts simple. Two times would mean sums at every border, and some worry about mistakes. Some also say offices could simply start earlier in the east instead."
+      },
+      {
+       "who": "You, with your own shadow",
+       "view": "Whichever you prefer, the shadow does not care what the clock says. It shows the Sun's time, and you can measure the gap between the two in your own town."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your stick and your three stones from above. Write each shadow's length and the time you marked it. Then draw an arrow showing which way the Sun was, and write the date.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "straight",
+   "n": 2,
+   "title": "A hole that makes a picture",
+   "question": "Why does a tiny hole turn a bright window into an upside-down picture, and what does that say about how light travels?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time a stick made a shadow with a sharp edge. That only works if light goes in straight lines. Look at a ray of sunlight coming through a gap in a curtain, or at the beam of a torch in a dusty room. Is the beam bent or straight? Today you will use that one fact to build a camera that has no glass in it.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 40H125"
+       ],
+       [
+        "dark",
+        "M46 10h6v24h-6Z"
+       ],
+       [
+        "dark",
+        "M46 46h6v24h-6Z"
+       ],
+       [
+        "fold",
+        "M8 30L49 40L108 74"
+       ],
+       [
+        "fold",
+        "M8 50L49 40L108 6"
+       ],
+       [
+        "cut",
+        "M108 4V76"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        24,
+        "two rays"
+       ],
+       [
+        44,
+        6,
+        "hole"
+       ],
+       [
+        96,
+        78,
+        "screen"
+       ]
+      ],
+      "caption": "Rays of light travel in straight lines. Two rays from two different places both pass through a small hole. The ray from the top goes down and the ray from the bottom goes up, so on the screen the picture is upside down."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your own pinhole camera",
+     "need": "A cardboard tube or a tall cup or box (a paper cup or a small cereal carton), a piece of baking paper or tracing paper, a piece of kitchen foil, tape, a rubber band, a sharp pin, a pencil and a ruler. A grown-up pokes the pin hole.",
+     "steps": [
+      {
+       "t": "Cut off the bottom of the cup or box, or take the tube. Cover one end with the baking paper and fix it tight with tape or the rubber band. This is your screen."
+      },
+      {
+       "t": "Cover the other end with foil. Ask a grown-up to poke one tiny hole in the middle of the foil with the pin. The hole must be small, no bigger than the pin point."
+      },
+      {
+       "t": "Go to a dim place. Point the foil end at a bright window, a lit bulb, or a light outside. Look at the baking paper from behind your cupped hands, so that it is dark around your face."
+      },
+      {
+       "t": "Is the picture upside down? Move the hole closer to the screen and then further. Does the picture get bigger or smaller, brighter or fainter?"
+      },
+      {
+       "t": "Measure how far the paper is from the hole, and how tall the picture of the window is on the paper. Measure how tall the window really is and how far you are from it."
+      }
+     ],
+     "record": [
+      {
+       "k": "tube",
+       "label": "Distance from hole to screen",
+       "unit": "cm"
+      },
+      {
+       "k": "pic",
+       "label": "Height of the picture on the paper",
+       "unit": "cm"
+      },
+      {
+       "k": "real",
+       "label": "Real height of the thing you looked at",
+       "unit": "cm"
+      },
+      {
+       "k": "far",
+       "label": "Real distance from the hole to the thing",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Do not look at the Sun with it. A pinhole camera is for a window, a lamp or a bright wall."
+    },
+    {
+     "type": "predict",
+     "q": "You make the hole bigger. What happens to the picture?",
+     "options": [
+      "It gets sharper and brighter",
+      "It gets blurrier and brighter",
+      "It stays exactly the same"
+     ],
+     "answer": 1,
+     "why": "Blurrier and brighter. A bigger hole lets in more light, so the picture is brighter. But now each point on the thing sends a little spot of light onto the screen instead of a dot, and the spots overlap, so the picture goes soft. A tiny hole gives a sharp but dim picture. This is the trade a camera maker has to settle, and a lens (session 5) is the answer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "shadow",
+      "tall": 10,
+      "screen": 50,
+      "dist": [
+       10,
+       100,
+       40
+      ]
+     },
+     "do": "This is a lamp, a small puppet and a screen behind it. Slide the lamp nearer to the puppet and then further from it. Watch the shadow's height.",
+     "see": "Nearer the lamp, the shadow is bigger. Further away, the shadow shrinks toward the puppet's own size. Both are made by straight rays spreading out from a point. The same straight-ray picture, with the screen nearer or further, is why your pinhole picture changed size when you moved the paper."
+    },
+    {
+     "type": "know",
+     "title": "Light goes straight, and a picture is made of many straight lines",
+     "text": "A thing you look at is made of countless points, and each point sends light in all directions. A tiny hole picks, from each point, just one straight line of light that can reach the screen. The point at the top of a tree lines up with the bottom of the picture, and the root with the top, so the picture comes out upside down.\n\nThe size of the picture follows a rule: picture ÷ real thing = tube length ÷ distance. Your numbers {tube}, {pic}, {real} and {far} should follow it, within a small mistake. We will use this rule again when we measure a tree.\n\nThe picture is also reversed left to right. Eyes work a bit like this, and cameras do too, with a lens to gather more light.\n\nThe dappled light under a mango or neem tree is the same trick: the gaps between leaves are tiny pinholes, and every bright spot on the ground is a picture of the Sun. During a partial solar eclipse these spots turn into crescents.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Same shape, different size",
+     "text": "Two pictures that have the same shape but different sizes are called similar. Your picture on the paper and the window are similar. Lengths in one are the same number of times bigger than in the other. That number is the scale.",
+     "worked": [
+      {
+       "t": "Picture 4 cm tall. The real window is 120 cm tall. The scale is",
+       "eq": "120 ÷ 4 = 30"
+      },
+      {
+       "t": "The window is 30 times the height of the picture, so the distance from the hole to the window should be 30 times the tube length. If the tube is 15 cm,",
+       "eq": "15 × 30 = 450 cm"
+      },
+      {
+       "t": "So the window is about 4.5 metres from the hole."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A picture of a lamp post is 2 cm tall, the tube is 10 cm, and the real post is 4 metres (400 cm) tall. How far is the post?",
+       "a": "Scale = 400 ÷ 2 = 200. Distance = 10 × 200 = 2000 cm, which is 20 metres.",
+       "hint": "Find the scale first."
+      },
+      {
+       "q": "Use your own numbers: divide {real} by {pic}. Then divide {far} by {tube}. Are they nearly the same?",
+       "a": "They should be close. If they differ a lot, check your measurements.",
+       "hint": "Two divisions, then compare."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mo Di (Mozi), Ibn al-Haytham (Alhazen)",
+     "when": "about 400 BCE; about 1011 to 1021 CE",
+     "where": "China; Basra and Cairo",
+     "text": "The oldest known writing about a pinhole picture is in the Mozi, a book of the Chinese thinker Mo Di, from about 2,400 years ago: it says that light going through a small hole gives an upside-down picture, and gives the reason that light goes in straight lines. About 1,400 years later Ibn al-Haytham, born in Basra and working in Cairo, wrote the Book of Optics. He used a dark room with a small hole to test his ideas. He argued that we see because light comes into our eyes, not because our eyes send something out. Many people before him believed the opposite, among them the great Greek writers Euclid and Ptolemy. He also did something simple and bold: he tested.",
+     "credit": "Ancient thinkers in many places, including India, wrote about light and sight in their own ways, and Ibn al-Haytham built on Greek books that had been translated in Baghdad, and argued with them."
+    },
+    {
+     "type": "history",
+     "title": "The room that was a camera",
+     "text": "The Latin name 'camera obscura' means a dark room. Painters used a whole darkened room with a hole in one wall to see the scene outside as a picture on the opposite wall, and some traced it. In the 1820s Nicéphore Niépce in France fixed such a picture with light-sensitive chemicals, and that was the beginning of photographs. Every phone you hold has a camera that is a descendant of the pinhole.",
+     "when": "about 1600 CE to 1827 CE"
+    },
+    {
+     "type": "open",
+     "q": "What is light? A wave, a stream of tiny pieces, or something else?",
+     "views": [
+      {
+       "who": "Isaac Newton (1600s)",
+       "view": "Light is a stream of tiny particles that fly straight. That would explain sharp shadows."
+      },
+      {
+       "who": "Christiaan Huygens (1600s) and later Thomas Young (1801)",
+       "view": "Light is a wave. Young's test with light through two close slits made stripes that only waves can make."
+      },
+      {
+       "who": "Albert Einstein (1905) and later physicists",
+       "view": "Light comes in tiny packets called photons, yet also behaves like a wave. Physicists agree on the mathematics that gives the right answer every time, and disagree about which picture, if any, truly shows what light is."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your pinhole camera from the side with the straight rays going through the hole. Write your four measurements and your two divisions. Does the picture follow the rule?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "n": 3,
+   "title": "Bouncing light: mirrors, periscopes and kaleidoscopes",
+   "question": "How does a mirror send light back, and why does it seem to swap left and right but not up and down?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold up your right hand to a mirror. The person in the mirror lifts what looks like their left hand. But if you stand on your toes, the mirror person does not stand on their head. Why does a mirror swap one direction and not the other? Stay with that puzzle. The answer is not what most people say.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 70H110"
+       ],
+       [
+        "dark",
+        "M62 10L62 70"
+       ],
+       [
+        "fold",
+        "M20 30L62 50"
+       ],
+       [
+        "red",
+        "M62 50L100 30"
+       ],
+       [
+        "cut",
+        "M62 50L62 22"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        24,
+        "in"
+       ],
+       [
+        100,
+        24,
+        "out"
+       ],
+       [
+        66,
+        20,
+        "normal"
+       ]
+      ],
+      "caption": "A ray hits a flat mirror and bounces away. The dotted line standing straight out from the mirror is called the normal. The ray comes in at the same angle on one side of it as it leaves on the other."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the rule of the bounce",
+     "need": "A small flat mirror (a hand mirror or a make-up mirror), a torch, a sheet of paper, a pencil, a ruler, a few coins or books to prop the mirror up, and a dark-ish room.",
+     "steps": [
+      {
+       "t": "Prop the mirror upright on the paper, along a line you draw. Draw a line standing straight out from the mirror at the middle. This is the normal."
+      },
+      {
+       "t": "Shine the torch along the paper from a spot at the side, at a shallow angle, so the beam skims across the paper. Mark two dots along the incoming beam and two dots along the bounced beam."
+      },
+      {
+       "t": "Take the mirror away and join the dots with a ruler. Measure the angle each line makes with the normal, with a protractor if you have one, or with a paper corner (a square corner is 90 degrees, folded in half it is 45)."
+      },
+      {
+       "t": "Repeat with the torch at a different angle, three times in all. What do you find about the in angle and the out angle?"
+      },
+      {
+       "t": "Last, write your name on a card and hold it up to the mirror. Can you read the name in the mirror? Now write your name so that you can read it in the mirror."
+      }
+     ],
+     "record": [
+      {
+       "k": "in1",
+       "label": "Angle in, first go",
+       "unit": "degrees"
+      },
+      {
+       "k": "out1",
+       "label": "Angle out, first go",
+       "unit": "degrees"
+      },
+      {
+       "k": "in2",
+       "label": "Angle in, second go",
+       "unit": "degrees"
+      },
+      {
+       "k": "out2",
+       "label": "Angle out, second go",
+       "unit": "degrees"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two flat mirrors are put at a right angle (like the corner of a book). You look in and see how many pictures of your face?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 2,
+     "why": "Three. Each mirror makes one picture, and the two mirrors bounce a third picture between them, which is the one in the corner that turns you round properly: it shows you as other people see you. Move the mirrors closer together and you will see more. Try it in the next step."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Angle between two mirrors",
+      "min": 30,
+      "max": 180,
+      "start": 90,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         30,
+         35
+        ],
+        "say": "30 degrees: 360 ÷ 30 = 12 copies of you, counting the real one."
+       },
+       {
+        "at": [
+         36,
+         50
+        ],
+        "say": "45 degrees: 360 ÷ 45 = 8 copies of you, counting the real one."
+       },
+       {
+        "at": [
+         51,
+         70
+        ],
+        "say": "60 degrees: 360 ÷ 60 = 6 copies of you, counting the real one. This is the angle inside a kaleidoscope with three mirrors."
+       },
+       {
+        "at": [
+         71,
+         100
+        ],
+        "say": "90 degrees: 360 ÷ 90 = 4 copies of you, counting the real one: you, two side pictures, and the corner picture."
+       },
+       {
+        "at": [
+         101,
+         180
+        ],
+        "say": "A wide angle gives few copies. At 180 degrees the two mirrors are one flat mirror: you and one picture, 360 ÷ 180 = 2."
+       }
+      ]
+     },
+     "do": "Slide the angle down from 180 to 30 and watch the number of copies. Stop at 60 and think of the three mirrors in a kaleidoscope.",
+     "see": "The smaller the angle, the more copies, and the number is always 360 divided by the angle (when the angle divides 360 exactly). A kaleidoscope uses 60 degrees, so a few beads become a six-part flower."
+    },
+    {
+     "type": "know",
+     "title": "The mirror does not swap left and right",
+     "text": "A mirror swaps front and back. The mirror person's nose points towards you while yours points towards the mirror. Up stays up, and your right hand is still on the right of the picture, on the same side of the room as your real right hand. It seems to swap because we imagine ourselves walking around behind the mirror and turning to face back, which flips left and right in our mind. When you write a word and turn the page over, the same flip happens.\n\nThe mirror picture is not behind the glass. No light gets there. The picture is made by your brain, which follows the bounced rays back in a straight line and puts the object where the lines meet, as far behind the glass as the object is in front.\n\nThe rule of the bounce: the angle in equals the angle out. It works for any smooth surface, like a mirror or still water. A rough surface, such as paper or a wall, bounces light every which way, so you see the wall but not yourself.\n\nBehind a mirror there is silver or aluminium on the glass. Some old mirrors are not glass at all. In Aranmula, Kerala, a few families have for centuries cast mirrors from a bronze mixture of copper and tin, and polished the metal by hand until it shines. Their recipe is kept in the family. Because the shiny face is on the front of the metal and not behind glass, the picture is very clear, with no ghost picture from the glass.",
+     "unit": "sci.light.reflection"
+    },
+    {
+     "type": "math",
+     "title": "Angles that match",
+     "text": "Angles are measured in degrees. A full turn is 360, a quarter turn is 90. The law of reflection says the angle of the ray in and the ray out are equal, measured from the normal.",
+     "worked": [
+      {
+       "t": "A ray comes in at 30 degrees to the normal. It leaves at",
+       "eq": "30 degrees"
+      },
+      {
+       "t": "So the angle between the incoming and the outgoing ray is",
+       "eq": "30 + 30 = 60 degrees"
+      },
+      {
+       "t": "If you turn the mirror by 10 degrees, the bounced ray turns by twice as much:",
+       "eq": "2 × 10 = 20 degrees"
+      },
+      {
+       "t": "Kaleidoscope with mirrors at 60 degrees: the number of copies of one bead is",
+       "eq": "360 ÷ 60 = 6"
+      },
+      {
+       "t": "A square also has mirror lines: draw them. A square has 4 lines of symmetry (two through the middle of the sides, two corner to corner)."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A ray comes in at 50 degrees to the normal. Where does it go?",
+       "a": "It leaves at 50 degrees on the other side of the normal.",
+       "hint": "Same angle."
+      },
+      {
+       "q": "How many copies do you see with mirrors at 45 degrees?",
+       "a": "360 ÷ 45 = 8.",
+       "hint": "Divide 360 by the angle."
+      },
+      {
+       "q": "Compare your own two numbers: {in1} and {out1}. How close were they?",
+       "a": "They should be within a few degrees. A small difference is measurement error, not a failure of the rule.",
+       "hint": "Subtract the smaller from the larger."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sir David Brewster (and the glassworkers of Aranmula)",
+     "when": "1816 and long before",
+     "where": "Scotland; Aranmula, Kerala",
+     "text": "David Brewster, a Scottish scientist, invented the kaleidoscope in 1816 while studying light, and it is said to have sold in the hundreds of thousands within months. Its name comes from Greek words for 'beautiful form'. Far away in Kerala, for many generations, the metal-mirror makers of Aranmula have cast mirrors by hand, with a surface so true that it needs no glass. A periscope is just two flat mirrors in a bent tube, facing each other at 45 degrees, so that light is bounced twice.",
+     "credit": "It is often said that Brewster made little money from the kaleidoscope, because others copied it quickly. The craftspeople of Aranmula have rarely been named in books about optics even though they solved a hard problem in precise metalwork."
+    },
+    {
+     "type": "history",
+     "title": "Mirrors through time",
+     "text": "Mirrors are very old. Polished obsidian mirrors from about 6000 BCE were found in what is now Turkey, and polished bronze mirrors were common in many places, including India, for thousands of years. Glass mirrors backed with a thin silver layer were made in the 1800s. Today the biggest telescopes use huge curved mirrors, and mirrors on the Moon, left by astronauts, bounce laser light back to Earth to measure how far the Moon is.",
+     "when": "6000 BCE to now"
+    },
+    {
+     "type": "open",
+     "q": "Do other animals know that the mirror picture is them?",
+     "views": [
+      {
+       "who": "Gordon Gallup (1970)",
+       "view": "He put a mark on a chimpanzee's face while she was under anaesthetic and found the chimpanzee touched the mark when she saw it in a mirror. He took this as a sign of self-awareness."
+      },
+      {
+       "who": "Frans de Waal and others",
+       "view": "Some elephants, dolphins and magpies have passed similar mark tests. But a test built around sight may miss minds that mostly use smell or hearing: a dog may know very well who is in the room by smell."
+      },
+      {
+       "who": "Masanori Kohda and colleagues (2019)",
+       "view": "Reported that cleaner wrasse, small fish, passed a mark test too. Other scientists argued about whether the test meant the same thing for a fish."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a kaleidoscope pattern: draw one small design in a pie-slice and copy it in mirror pairs round a full circle. Add your two angle measurements and the rule.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "bend",
+   "n": 4,
+   "title": "The bent pencil",
+   "question": "Why does a pencil look bent in a glass of water, and why is a pool always deeper than it looks?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put a pencil in a glass of water and look from the side. Where the pencil goes under the water, it seems to jump sideways. It looks broken. Pull it out. It is straight. A coin at the bottom of a bowl seems nearer than it really is. The light must have bent. But straight lines? Last session you saw light bounce straight. Bending happens only at special places.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 40H125"
+       ],
+       [
+        "fill",
+        "M5 40h120v35h-120Z"
+       ],
+       [
+        "red",
+        "M25 5L70 40"
+       ],
+       [
+        "fold",
+        "M70 40L90 76"
+       ],
+       [
+        "cut",
+        "M70 40V8M70 40V76"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        34,
+        "air"
+       ],
+       [
+        8,
+        60,
+        "water"
+       ],
+       [
+        96,
+        70,
+        "ray bends"
+       ]
+      ],
+      "caption": "A ray going from air into water bends toward the line standing straight out of the surface. The bend happens right at the surface."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make things jump, bend and vanish",
+     "need": "A clear glass, a jug of water, a pencil, a coin, a small bowl, a sheet of paper, and a marker pen.",
+     "steps": [
+      {
+       "t": "Put the pencil in a glass half full of water. Look from the side, then from above, then from low down. Draw what you see each time."
+      },
+      {
+       "t": "Put a coin in the empty bowl. Step back until the near rim just hides the coin. Stay exactly still while a helper pours water in slowly. What happens to the coin?"
+      },
+      {
+       "t": "Draw an arrow on paper (pointing left) and put the paper behind a glass of water that is filled to the top. Look through the glass from the front. Which way does the arrow point now? Move the paper further back, then nearer."
+      },
+      {
+       "t": "Measure: how deep does your coin seem to be from the side, and how deep is it truly? Measure with a ruler against the glass if you can."
+      }
+     ],
+     "record": [
+      {
+       "k": "seem",
+       "label": "How deep the coin seemed",
+       "unit": "cm"
+      },
+      {
+       "k": "true",
+       "label": "How deep the coin really is",
+       "unit": "cm"
+      },
+      {
+       "k": "flip",
+       "label": "Does the arrow flip? (yes or no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the coin trick, the coin comes into view when the water is poured. Why?",
+     "options": [
+      "The water makes the coin float up",
+      "The water bends the light from the coin over the rim to your eye",
+      "The coin was never there"
+     ],
+     "answer": 1,
+     "why": "The light bends. Before, the straight ray from the coin was blocked by the rim. When water is poured, the ray bends as it leaves the water, and now reaches your eye. Your brain follows the ray back in a straight line, and so it places the coin higher than it truly is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Angle of the ray in the air",
+      "min": 0,
+      "max": 80,
+      "start": 40,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         5
+        ],
+        "say": "A ray going straight down goes straight on, with no bend."
+       },
+       {
+        "at": [
+         6,
+         25
+        ],
+        "say": "In water a ray that was 20 degrees from the vertical in the air bends to about 15 degrees."
+       },
+       {
+        "at": [
+         26,
+         45
+        ],
+        "say": "30 degrees in air becomes about 22 degrees in water. 40 becomes about 29."
+       },
+       {
+        "at": [
+         46,
+         65
+        ],
+        "say": "50 degrees in air becomes about 35 in water. 60 becomes about 41."
+       },
+       {
+        "at": [
+         66,
+         80
+        ],
+        "say": "70 becomes about 45. 80 becomes about 48. Even a ray skimming along the surface (90 degrees) bends only to about 49 degrees."
+       }
+      ]
+     },
+     "do": "Slide the angle from 0 to 80. At each step, compare the angle in air with the angle in water.",
+     "see": "The bend is small for a ray near the vertical and larger as the ray slants more, but it never goes past about 49 degrees. That is why, looking down into a pond, you see the whole world above squeezed into a cone, and why the pencil jumps only at the surface."
+    },
+    {
+     "type": "know",
+     "title": "Light slows down in water and glass, and that bends it",
+     "text": "Light is not the same speed everywhere. In empty space it goes about 300,000 kilometres every second. In water it is about a quarter slower, and in glass about a third slower. When a ray goes into a slower thing at a slant, the part of the ray that gets in first slows first, and the ray swings round, like a cart whose one wheel hits mud. Going out again it swings back.\n\nA number called the refractive index tells how much slower: about 1.33 for water and about 1.5 for glass. Ibn Sahl, a mathematician working in Baghdad about the year 984, was the first known person to write the exact rule for this bending. It was found again by Willebrord Snellius in the Netherlands in 1621 and published by René Descartes in 1637, and in many books it carries Snell's name.\n\nAt a steep slant from water into air, light can be bounced back completely, with none leaving. This is called total internal reflection, and it is how light is trapped in a glass fibre and carried round bends, across the sea floor, to bring the internet to your phone.",
+     "unit": "sci.light.refraction"
+    },
+    {
+     "type": "math",
+     "title": "A pool is not as deep as it looks",
+     "text": "The depth you see is about three quarters of the true depth, when looking almost straight down at water. The picture is a simple ratio you can check.",
+     "worked": [
+      {
+       "t": "Water's refractive index is about 4/3, so the apparent depth is true depth ÷ 4/3, which is true depth × 3/4."
+      },
+      {
+       "t": "A pond that is 80 cm deep looks about",
+       "eq": "80 × 3 ÷ 4 = 60 cm"
+      },
+      {
+       "t": "A child standing in water that seems to reach her knees (60 cm) is really in water that is",
+       "eq": "60 × 4 ÷ 3 = 80 cm"
+      },
+      {
+       "t": "This is one reason it is unsafe to jump into water you cannot see the bottom of."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A well appears 6 metres deep from the top. About how deep is it really?",
+       "a": "6 × 4 ÷ 3 = 8 metres.",
+       "hint": "Multiply by 4, divide by 3."
+      },
+      {
+       "q": "Your coin seemed {seem} cm deep and was {true} cm deep. What fraction is that? Is it near three quarters?",
+       "a": "Divide {seem} by {true}. It should be roughly 0.75, if you looked nearly straight down.",
+       "hint": "Divide the small number by the big one."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Narinder Singh Kapany",
+     "when": "1926 to 2020",
+     "where": "Moga, Punjab; London; California",
+     "text": "Narinder Singh Kapany, born in Moga in Punjab, worked with the British scientist Harold Hopkins in the 1950s on sending light through bundles of glass fibres to see inside the body. He wrote the first popular article on the idea in 1960 and gave it the name fibre optics. Today fibres of glass as thin as hair carry phone calls and the internet round the world, and doctors use thin fibres to look inside the body without a large cut. Later, Charles Kao worked out how to make glass pure enough for long fibres, and received the Nobel Prize in 2009.",
+     "credit": "Some writers say Kapany's early work did not get the credit it deserved. The Nobel Prize in 2009 did not name him. Fibre optics had many builders, and Hopkins, Kao and many engineers belong in its story."
+    },
+    {
+     "type": "history",
+     "title": "Ibn Sahl and the lost rule",
+     "text": "For thousands of years sailors and storytellers knew that things in water look wrong. Ibn Sahl's work about 984 showed that this has an exact rule. His writing was lost for a long time and was found again by a historian of science, Roshdi Rashed, in the 1990s. The same rule of bending is what lets spectacles, microscopes and telescopes be designed on paper before they are made.",
+     "when": "about 984 to 1637 CE"
+    },
+    {
+     "type": "open",
+     "q": "Can anything really be made invisible?",
+     "views": [
+      {
+       "who": "John Pendry (Imperial College London, 2006) and David Smith (Duke University)",
+       "view": "Showed that materials built from tiny parts can bend microwaves around an object. In 2006 a small cloak worked on microwaves, which our eyes cannot see."
+      },
+      {
+       "who": "Other scientists",
+       "view": "Say that a cloak for ordinary light, for all colours and all directions at once, is much harder. Today's cloaks work for a narrow band of light or from a single direction."
+      },
+      {
+       "who": "Nature",
+       "view": "Glass frogs are partly see-through. Scientists reported in 2022 that when glass frogs sleep, they hide most of their red blood in the liver, which makes them far harder to see against a leaf. How much other animals use tricks like this is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the bent pencil as you saw it from the side, and then draw the true pencil. Add the arrow rays going from the pencil to your eye, with the bend at the surface.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "lens",
+   "n": 5,
+   "title": "A piece of glass that makes a picture: lenses, eyes and glasses",
+   "question": "How does a curved piece of glass make a picture, and how does the eye do it with a bag of water?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time a tiny hole made a dim upside-down picture. A bigger hole made a bright, blurry one. A lens is the trick that gives both a bright and a sharp picture. Look at a drop of water sitting on a leaf. The leaf's veins under the drop look bigger. The drop is a tiny lens.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 40H125"
+       ],
+       [
+        "fill",
+        "M60 14Q72 40 60 66Q48 40 60 14Z"
+       ],
+       [
+        "red",
+        "M8 22L56 22L100 40"
+       ],
+       [
+        "red",
+        "M8 58L56 58L100 40"
+       ],
+       [
+        "fold",
+        "M8 40L100 40"
+       ],
+       [
+        "cut",
+        "M100 30V50"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        16,
+        "light from far"
+       ],
+       [
+        84,
+        24,
+        "bright spot"
+       ],
+       [
+        56,
+        76,
+        "lens"
+       ]
+      ],
+      "caption": "A fat middle makes a lens that bends parallel rays inward so they all meet at one point, the focus. A screen put there shows a small bright picture."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch a picture of the window",
+     "need": "A magnifying glass or a pair of reading glasses (ask a grown-up), a white sheet of paper or a plain wall, a window or a lamp across the room, a ruler, a mirror, and a pen. A clear plastic sheet or lid and a drop of water are optional.",
+     "steps": [
+      {
+       "t": "Stand a few metres from a window. Hold the lens and the paper in a line with the window, lens in front, paper behind. Slide the paper back and forth until a small, sharp picture of the window appears on it. Is it upside down?"
+      },
+      {
+       "t": "Measure from the lens to the paper when the picture is sharp. This is about the lens's focal length. Write it down."
+      },
+      {
+       "t": "Now point the lens at a lamp close to you, only about 40 cm away. Slide the paper again. Where must the paper go now, nearer to the lens or further?"
+      },
+      {
+       "t": "Put a drop of water on a clear plastic lid or sheet, and lay it on writing. Look at the drop from above. Does the writing look bigger?"
+      },
+      {
+       "t": "Eyes: stand at a mirror and close your eyes for half a minute. Open them and look at your pupil, the black circle in the middle. Does it shrink?"
+      },
+      {
+       "t": "Blind spot test: draw a small cross and, 8 cm to its right, a round dot on a sheet. Hold the paper at arm's length and close your left eye. Look at the cross with your right eye, and slowly bring the paper closer. At some distance the dot vanishes. Measure that distance."
+      }
+     ],
+     "record": [
+      {
+       "k": "focal",
+       "label": "Focal length (far picture)",
+       "unit": "cm"
+      },
+      {
+       "k": "near",
+       "label": "Lens to paper for the near lamp",
+       "unit": "cm"
+      },
+      {
+       "k": "blind",
+       "label": "Distance where the dot vanished",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never point a lens at the Sun and never look at the Sun through one. A lens can burn paper and blind an eye. Use it only on windows and lamps."
+    },
+    {
+     "type": "predict",
+     "q": "You bring the lamp closer to the lens. Where does the sharp picture move to?",
+     "options": [
+      "Nearer to the lens",
+      "Further from the lens",
+      "It stays in the same place"
+     ],
+     "answer": 1,
+     "why": "Further from the lens, and the picture grows bigger too. A far thing's picture sits close to the lens, at its focus. As the thing comes closer, the picture slides further back. A camera lens, an eye, and a slide projector all use this."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lens",
+      "f": 5,
+      "dist": [
+       6,
+       40,
+       20
+      ]
+     },
+     "do": "Start with the thing far from the lens (40 cm). Slide it closer. Watch where the picture forms and how big it is. Find the distance where the picture is the same size as the thing.",
+     "see": "When the thing is far, the picture is small and near the focus (5 cm). As the thing moves in, the picture slides away and grows. At 10 cm, twice the focal length, the picture is the same size as the thing. Closer than 5 cm there is no picture on a screen at all."
+    },
+    {
+     "type": "know",
+     "title": "A bag of water that sees",
+     "text": "Your eye is a small lens-camera about 2.4 cm across. Light first goes through a clear dome at the front, the cornea, which does most of the bending. Then it goes through the lens, which is soft and can change shape so you can focus on near things or far things. The picture lands on the retina at the back, which is made of a hundred million or more tiny light-catching cells. Rods work in dim light and see no colour. Cones work in bright light and give colour. The picture on your retina is upside down. A nerve carries the signals to the brain, which makes the picture you experience the right way up.\n\nThe dark circle in the middle is the pupil, a hole in the coloured iris. In bright light it closes, in dim light it opens. Your blind spot is where the nerve leaves the eye. There are no light-catching cells there, so the picture has a hole, and the brain fills in the gap. You did not notice it until your dot vanished.\n\nIf the eyeball is a little too long, the picture forms in front of the retina and far things look blurred. That is short sight. Glasses with a lens that spreads the rays a little fix it. If the eyeball is a little short, near things are blurred and a lens that gathers the rays fixes it. Many other animals have eyes that are not like ours at all, and we will meet some in a later session.\n\nA camera does what the eye does: a lens, a hole that changes size and a screen, but its screen is a sensor or film, not a retina.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "math",
+     "title": "Where the picture forms",
+     "text": "A lens's strength is its focal length f. The distance of the thing from the lens is u. The distance of the picture is v. They follow a rule: 1 ÷ f = 1 ÷ u + 1 ÷ v.",
+     "worked": [
+      {
+       "t": "f = 5 cm. A thing is 20 cm away. Work out 1 ÷ v = 1 ÷ 5 − 1 ÷ 20.",
+       "eq": "1 ÷ v = 4/20 − 1/20 = 3/20"
+      },
+      {
+       "t": "So v is 20 ÷ 3, which is about",
+       "eq": "6.7 cm"
+      },
+      {
+       "t": "How much bigger or smaller is the picture? Divide v by u.",
+       "eq": "6.7 ÷ 20 = 0.33"
+      },
+      {
+       "t": "The picture is about one third the height of the thing, and upside down."
+      },
+      {
+       "t": "For the same lens with the thing at 10 cm: 1 ÷ v = 1 ÷ 5 − 1 ÷ 10 = 1 ÷ 10. So v = 10 cm, and the picture is the same size as the thing.",
+       "eq": "v ÷ u = 10 ÷ 10 = 1"
+      }
+     ],
+     "ask": [
+      {
+       "q": "f = 5 cm. A thing is 6 cm away. Where does the picture form?",
+       "a": "1 ÷ v = 1/5 − 1/6 = 1/30, so v = 30 cm, and the picture is 5 times as big (30 ÷ 6).",
+       "hint": "Use thirtieths."
+      },
+      {
+       "q": "The strength of glasses is measured in dioptres: 1 divided by f in metres. What is the strength of a lens with f = 50 cm?",
+       "a": "50 cm is 0.5 m. 1 ÷ 0.5 = 2 dioptres.",
+       "hint": "Change cm to metres first."
+      },
+      {
+       "q": "Look at your own focal length {focal} cm from the window. Is it near the 5 cm lens in the sim, or different?",
+       "a": "Your lens's focal length is {focal} cm. Reading glasses are usually longer, about 30 to 50 cm.",
+       "hint": "Compare the two numbers."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Dr Govindappa Venkataswamy and Dr G. Natchiar",
+     "when": "1976 onward",
+     "where": "Madurai, Tamil Nadu",
+     "text": "Dr Govindappa Venkataswamy, called Dr V, was an eye surgeon who had a painful arthritis in his hands. He taught himself to operate again by practising. When he retired from a government hospital in 1976, he started the Aravind Eye Hospital in a rented house in Madurai with 11 beds. It grew into one of the largest eye-care groups in the world. People who can pay do so, and many people are treated for little or for free, and the money from those who can pay helps to cover the rest. His sister, Dr G. Natchiar, a surgeon, was among those who worked with him from the beginning and helped build the hospital. A cataract is a clouding of the eye's lens, and the operation removes the cloudy lens and puts in a clear plastic one. A cataract operation is very old in India: the Sushruta Samhita, an ancient medical text, describes a method.",
+     "credit": "Many of the nurses, assistants and village health workers who made Aravind's eye camps work are not named in the stories, though they find and care for the patients."
+    },
+    {
+     "type": "history",
+     "title": "Spectacles, cameras, and the woman who photographed a nation",
+     "text": "The first spectacles were made in northern Italy around 1286 (the exact maker is not known), for reading. They were a lens for each eye held in a frame. Cameras that used a lens to throw a picture on a screen came next, and in the 1820s the first picture was fixed on a plate by Nicéphore Niépce in France. In India, Raja Deen Dayal (1844 to 1905) photographed palaces and people for rulers of Hyderabad and Indore. Homai Vyarawalla (1913 to 2012), born in Navsari, Gujarat, became India's first woman press photographer. Her pictures of the first years of independent India, including Nehru and Gandhi's funeral procession, were published under other names, among them 'Dalda 13', at a time when few papers hired women photographers. She was honoured with the Padma Vibhushan in 2011.",
+     "when": "1286 CE to 2012 CE"
+    },
+    {
+     "type": "open",
+     "q": "Why are so many children short-sighted today, and can anything be done?",
+     "views": [
+      {
+       "who": "Kathryn Rose and Ian Morgan, and others who study the outdoors",
+       "view": "Studies in Sydney and in East Asia found that children who spend more time outside have less short sight. They suggest that the bright daylight itself may protect the growing eye, and some trials in schools in China tested this."
+      },
+      {
+       "who": "Researchers who point to close work",
+       "view": "Reading, screens and other close work for many hours may push the eyeball to grow longer. It is hard to separate this from time outdoors, since children who read more play out less."
+      },
+      {
+       "who": "Geneticists",
+       "view": "Short sight runs in families, so some children carry a bigger chance. Genes alone cannot explain the speed at which it has risen in a few generations. Scientists agree that several things add up. Which matter most is still being studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the eye in side view with its cornea, lens, pupil and retina, and light rays from a flower going in. Then draw your lens picture of the window with its focal length. Write your blind spot distance.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "rainbow",
+   "n": 6,
+   "title": "Splitting the light: rainbows and prisms",
+   "question": "Where do the colours of a rainbow come from, and why do they always come in the same order?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last rainbow you saw, or a patch of colour on the floor from a glass or a CD. White light came in, and out came red, orange, yellow, green, blue and violet. Where did the colours come from? Did the glass paint them? Or were they in the light all along?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 66H125"
+       ],
+       [
+        "paper",
+        "M54 56L66 22L78 56Z"
+       ],
+       [
+        "fold",
+        "M10 44L58 42"
+       ],
+       [
+        "red",
+        "M71 38L120 24"
+       ],
+       [
+        "soft",
+        "M71 38L120 36"
+       ],
+       [
+        "dark",
+        "M71 38L120 50"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        36,
+        "white light"
+       ],
+       [
+        100,
+        18,
+        "red"
+       ],
+       [
+        100,
+        34,
+        "green"
+       ],
+       [
+        98,
+        56,
+        "violet"
+       ],
+       [
+        52,
+        70,
+        "prism"
+       ]
+      ],
+      "caption": "A ray of white light goes into a glass prism. The red part is bent least and the violet part most, so the white ray fans out into a band of colours."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a rainbow at home",
+     "need": "A clear glass nearly full of water, a sunny window or a place where the Sun shines in (or a garden hose or bucket and a mug), a sheet of white paper, and a CD or DVD if you have an old one.",
+     "steps": [
+      {
+       "t": "Put the glass of water on the very edge of a table or window sill where Sun shines in, so that the sunlight passes through the water and falls on the floor or on a sheet of paper laid down. Move the glass and the paper until you see a band of colours."
+      },
+      {
+       "t": "Write the order of the colours from one edge to the other. Which colour is on the outside edge?"
+      },
+      {
+       "t": "Garden rainbow: on a sunny day, with the Sun behind you, a grown-up sprays a fine spray of water from a hose into the air in front of you. Look for the bow. Your own shadow's head falls at the centre of the circle of the bow."
+      },
+      {
+       "t": "Measure the bow with your hand: stretch your arm out and spread your hand wide. The distance from thumb tip to little fingertip is about 20 degrees of sky. The edge of the bow is about 2 hand spans from the dark spot where your head's shadow falls."
+      },
+      {
+       "t": "An old CD: tilt it in the light and look at the colours on the shiny face. These colours are made another way, by waves spreading round the tiny grooves, and the red side is the opposite side from where a prism puts it."
+      }
+     ],
+     "record": [
+      {
+       "k": "edge",
+       "label": "Colour on the outside edge (a word)",
+       "unit": ""
+      },
+      {
+       "k": "order",
+       "label": "The order of colours from outside to inside (words)",
+       "unit": ""
+      },
+      {
+       "k": "span",
+       "label": "Hand spans from shadow to the edge of the bow",
+       "unit": "spans"
+      }
+     ],
+     "safety": "Never look at the Sun, and do not put the hose spray in anyone's face."
+    },
+    {
+     "type": "predict",
+     "q": "A rainbow in the sky: where do you stand to see it?",
+     "options": [
+      "Between the Sun and the rain, with the Sun in front",
+      "With the Sun behind you and the rain in front of you",
+      "Anywhere"
+     ],
+     "answer": 1,
+     "why": "With the Sun behind you and the rain in front. Light goes into each raindrop, bounces off the back of it, and comes out going back roughly the way it came, towards the Sun. So the bow is always on the opposite side of the sky from the Sun. In the morning, the bow is in the west. In the evening, it is in the east."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How high the Sun is in the sky",
+      "min": 0,
+      "max": 60,
+      "start": 10,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         9
+        ],
+        "say": "Sun just above the horizon. The top of the bow is about 42 minus the Sun's height: between 42 and 33 degrees high. A big, tall arch."
+       },
+       {
+        "at": [
+         10,
+         24
+        ],
+        "say": "The top of the bow is between 32 and 18 degrees high. A medium arch."
+       },
+       {
+        "at": [
+         25,
+         41
+        ],
+        "say": "The top of the bow is between 17 and 1 degree high. A low, flat arch."
+       },
+       {
+        "at": [
+         42,
+         60
+        ],
+        "say": "The top of the bow would be below the horizon. From the ground you cannot see a rainbow at midday in the tropics (but you can from a hill or an aeroplane, where you may see the whole circle)."
+       }
+      ]
+     },
+     "do": "Slide the Sun from low to high. Watch the height of the top of the bow. Find the Sun height at which the bow vanishes.",
+     "see": "A bow is a circle whose middle is the dark spot at the end of your shadow. The circle is always the same size, about 42 degrees from that middle. So, the higher the Sun, the more of the circle lies below the ground. That is why rainbows come in the morning and late afternoon, and why in the tropics near midday you will rarely see one.",
+     "wish": "A big raindrop in side view. A ray of sunlight comes in from the left, bends as it enters, bounces off the back wall, and bends again on the way out. The ray is shown as a bundle of colours that spreads: red leaving at about 42 degrees from the line back to the Sun and violet at about 40. A slider moves the entry point of the ray along the drop, and the exit angle is shown."
+    },
+    {
+     "type": "know",
+     "title": "White light has all the colours in it",
+     "text": "Sunlight looks white but it is a mixture of all colours, the way a bowl of mixed beads is all one heap until you sort it. When light goes into glass or water, each colour bends by a slightly different amount: violet bends most and red least. If the glass is shaped like a wedge (a prism), the colours leave at different angles and fan out. The glass does not add colour. It only sorts what was there.\n\nIn a raindrop, light enters, bends, bounces off the back of the drop, and leaves, bending again. Each colour leaves at a slightly different angle. Red comes out at about 42 degrees from the line back to the Sun, violet at about 40 degrees. So a raindrop in the right place sends you red, and a drop a little lower sends you violet. Millions of drops, each sending you one colour, make the bow. That is why every person sees their own bow, a little different from their neighbour's. If two people stand side by side, each sees a rainbow made by different drops.\n\nSometimes a second, fainter bow appears outside the first, with its colours in the opposite order. There the light bounced twice inside each drop. Between the two bows the sky is darker, and this dark band is named after Alexander of Aphrodisias, who wrote about it around the year 200.\n\nThe spectrum does not end at red or at violet. Past red is infrared light, which we feel as heat. Past violet is ultraviolet, which tans and burns skin. Our eyes cannot see them, but some animals can sense one of them (bees see ultraviolet), and special cameras can too.",
+     "unit": "sci.light.colour"
+    },
+    {
+     "type": "math",
+     "title": "Small things and big numbers",
+     "text": "Light has a size too: the distance from one wave to the next is called the wavelength. Red light's waves are longer than violet's. They are very small, so we use a unit called a nanometre (nm), one billionth of a metre.",
+     "worked": [
+      {
+       "t": "Red light is about 700 nm. Violet is about 400 nm. The difference is",
+       "eq": "700 − 400 = 300 nm"
+      },
+      {
+       "t": "A hair is about 70,000 nm thick. How many red waves, laid end to end, would fit across a hair?",
+       "eq": "70,000 ÷ 700 = 100"
+      },
+      {
+       "t": "And how many violet waves?",
+       "eq": "70,000 ÷ 400 = 175"
+      },
+      {
+       "t": "The rainbow edge is about 42 degrees from the centre, and the full circle is 360 degrees. The fraction of the circle's way round from centre to edge is",
+       "eq": "42 ÷ 360 = about 0.12, one eighth of a turn"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A wave of green light is 550 nm. How many fit across a hair of 70,000 nm?",
+       "a": "About 127 (70,000 ÷ 550).",
+       "hint": "Divide."
+      },
+      {
+       "q": "Two bows: the second is about 51 degrees from the centre. How many degrees outside the first (42) is it?",
+       "a": "51 − 42 = 9 degrees.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "Your garden bow was {span} hand spans from the shadow's head. About how many degrees is that if one span is 20?",
+       "a": "Multiply {span} by 20. It should be near 40 (two spans).",
+       "hint": "Spans times 20."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Kamal al-Din al-Farisi and Qutb al-Din al-Shirazi; Isaac Newton",
+     "when": "about 1300; 1666 to 1672",
+     "where": "Persia (now Iran); Cambridge",
+     "text": "The first clear explanation of the rainbow came from the Persian scholar Qutb al-Din al-Shirazi and his student Kamal al-Din al-Farisi (about 1267 to 1319), who tested it with a glass ball full of water in a dark box, a model of one huge raindrop. They worked out that light bends going in, bounces once inside, and bends again going out. A German monk, Theodoric of Freiberg, found the same independently at about the same time. Four hundred years later Isaac Newton passed a ray of sunlight through a prism in a dark room, then sent the single coloured beams through a second prism. They did not split further, and when he joined all the colours with a lens they made white again. His book Opticks was published in 1704.",
+     "credit": "Farisi's work was little known in Europe for centuries. In the story of the rainbow, the builders of the glass ball and the writers in Arabic and Persian are often left out."
+    },
+    {
+     "type": "history",
+     "title": "Indra's bow and the edge of the rainbow",
+     "text": "In India the rainbow is Indradhanush, Indra's bow, in Sanskrit and in many languages of the north and south. In Tamil it is vanavil, 'the bow of the sky'. In 1800 William Herschel put a thermometer beyond the red end of a prism's colours and found it warmed: the first sign of light we cannot see, now called infrared. In 1801 Johann Ritter found light beyond the violet end that darkened silver chemicals: ultraviolet. The rainbow is only a part of a much longer family of light.",
+     "when": "about 1300 CE to 1801 CE"
+    },
+    {
+     "type": "open",
+     "q": "How many colours are in a rainbow?",
+     "views": [
+      {
+       "who": "Isaac Newton",
+       "view": "Seven. He named red, orange, yellow, green, blue, indigo and violet. Many historians think he picked seven to match the seven notes of a musical scale. In the light itself there are no steps: the colours blend smoothly into each other."
+      },
+      {
+       "who": "Johann Wolfgang von Goethe (1810)",
+       "view": "Goethe, the German poet, wrote a long book against Newton, arguing that colour comes from the meeting of light and darkness and from how we see it. Most physicists kept Newton's side on the light, but Goethe's careful notes on how colour looks to our eyes influenced artists, and some of his observations were later explained."
+      },
+      {
+       "who": "Languages of the world",
+       "view": "Different languages cut the colours into different numbers of names. Scholars have argued since 1969 about whether this changes what people see. Most agree it changes how quickly they name some colours, but the question is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the rainbow from your glass with the colours in order and say which edge was red. Draw the raindrop with its ray bending twice. Write 'two hand spans = about 40 degrees'.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "n": 7,
+   "title": "Why a leaf is green and the sea is blue",
+   "question": "What makes a thing have a colour, and why does mixing light give different answers from mixing paint?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A red cloth, a green leaf, a blue sea, a yellow marigold. Where does a thing's colour live? Is it inside the cloth, like a stain? Or is it something the cloth does to the light? Put a red cloth in a dark room and tell me what colour it is.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 66H125"
+       ],
+       [
+        "paper",
+        "M54 40H80V66H54Z"
+       ],
+       [
+        "red",
+        "M8 20L54 40"
+       ],
+       [
+        "fold",
+        "M80 40L122 20"
+       ],
+       [
+        "dark",
+        "M8 30L54 46"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        14,
+        "white light"
+       ],
+       [
+        100,
+        16,
+        "red goes back"
+       ],
+       [
+        6,
+        52,
+        "others absorbed"
+       ],
+       [
+        56,
+        76,
+        "red cloth"
+       ]
+      ],
+      "caption": "White light falls on a red cloth. The cloth soaks up most of the other colours and sends back the red. Red is the part that reaches your eye."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Paint, light and a spinning disc",
+     "need": "Poster paints or watercolours (red, yellow, blue and white), a brush, a cup of water, paper, a card or thick paper circle, a pencil, crayons, and a phone or tablet with a small drop of water (a grown-up holds it).",
+     "steps": [
+      {
+       "t": "Mix paints. Put a spot of red, a spot of yellow and a spot of blue. Mix red and yellow, then yellow and blue, then red and blue. Last, mix all three. Write down the colour you get."
+      },
+      {
+       "t": "Cut a disc of card about 8 cm across. Divide it in six wedges. Colour them red, orange, yellow, green, blue, violet in order. Push a pencil through the middle and spin it hard like a top. What colour do the wedges seem to become?"
+      },
+      {
+       "t": "Look at a leaf, and then at a tomato, in different light: under the sky, and under a yellow bulb. Does the colour change?"
+      },
+      {
+       "t": "Screens: a grown-up places a small drop of water on a phone screen showing a white or yellow patch. Look at the drop with your eye very close. The drop is a tiny lens. You may see tiny dots of red, green and blue."
+      },
+      {
+       "t": "Make two shadows of your hand with a red and a green torch (using coloured cellophane or sweet wrappers over the torch) on a white wall at the same time. What colour is the wall where both lights fall?"
+      }
+     ],
+     "record": [
+      {
+       "k": "mix3",
+       "label": "The colour when all the paints mixed (a word)",
+       "unit": ""
+      },
+      {
+       "k": "disc",
+       "label": "The colour of the spinning disc (a word)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not look at the screen drop for long, and never shine a torch into anyone's eyes."
+    },
+    {
+     "type": "predict",
+     "q": "A red apple sits in a room lit only with green light. What does the apple look like?",
+     "options": [
+      "Bright red",
+      "Very dark, almost black",
+      "Bright green"
+     ],
+     "answer": 1,
+     "why": "Very dark, almost black. A red apple soaks up green light and sends back mostly red. In a room with only green light, there is no red to send back. The colour of a thing depends on the light that falls on it as well as on the thing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Green light added to full red light",
+      "min": 0,
+      "max": 100,
+      "start": 0,
+      "unit": "percent",
+      "show": [
+       {
+        "at": [
+         0,
+         15
+        ],
+        "say": "Mostly red light. The patch looks red."
+       },
+       {
+        "at": [
+         16,
+         45
+        ],
+        "say": "A little green in the red. The patch turns orange."
+       },
+       {
+        "at": [
+         46,
+         100
+        ],
+        "say": "Equal red and green light make yellow. Add blue light too and you get white. This is how a screen makes yellow with no yellow light at all."
+       }
+      ]
+     },
+     "do": "Slide green up from nothing. Watch the patch go from red to orange to yellow. Then think of three lights, red, green and blue, all together.",
+     "see": "With light, mixing adds. Red and green light make yellow, and all three together make white. With paint, mixing takes away: each paint soaks up some colours, and mixing paints soaks up more, so all paints together look dark brown or black.",
+     "wish": "A light mixer. Three round torch beams (red, green, blue) on a dark wall, each with its own brightness slider from 0 to 10, overlapping in the middle. The overlaps show yellow, cyan and magenta, and the centre shows white when all three are full. Beside it, the same three sliders worked for paints (cyan, magenta, yellow), where the centre goes to black."
+    },
+    {
+     "type": "know",
+     "title": "A colour is a bit of the light that came back",
+     "text": "A thing that looks green sends the green part of white light to your eye. A leaf has a green pigment, chlorophyll, that soaks up red and blue light, which the plant uses to make food (see session 10), and bounces the green back. A marigold petal soaks up blue and sends back red and green, which your eye makes into yellow. White paper sends back almost all colours. Black cloth soaks up almost all.\n\nIn your eye are three kinds of cone cell, one most sensitive to red, one to green, one to blue light. Thomas Young suggested this in 1802. Your brain compares how much each one fires, and builds every colour you know from three numbers. This is why a screen needs only three kinds of tiny dots. Some people have one kind of cone that works differently, which makes red and green hard to tell apart. This is colour blindness, and it is more common in boys and men, about 1 in 12, than in girls and women, about 1 in 200, in many countries. Many other animals see colour in other ways: a bee sees ultraviolet, a dog sees fewer colours than we do, many birds have a fourth kind of cone.\n\nWhy is the sky blue? Sunlight meets the tiny air molecules, and the blue part is scattered about the sky much more than the red part. So when you look anywhere except straight at the Sun, you see scattered blue light. At sunset the light must go through a lot more air, the blue is scattered away on the long way, and the red and orange are what remain.\n\nIn Holi, the colours come from powders made from flowers, turmeric and leaves, each a pigment that soaks up some light and sends back the rest.",
+     "unit": "sci.light.colour"
+    },
+    {
+     "type": "math",
+     "title": "Parts and mixes",
+     "text": "A paint mix is a ratio. Three parts blue to one part yellow, written 3 : 1, gives a different green from one part blue to three parts yellow (1 : 3).",
+     "worked": [
+      {
+       "t": "3 parts blue and 1 part yellow is 4 parts altogether. The share that is blue is",
+       "eq": "3 ÷ 4 = three quarters"
+      },
+      {
+       "t": "To make 12 spoons of this green you need",
+       "eq": "12 × 3/4 = 9 spoons of blue and 3 of yellow"
+      },
+      {
+       "t": "The disc: six equal wedges. Each wedge takes up what fraction of the disc?",
+       "eq": "1 ÷ 6 = one sixth, which is 60 degrees"
+      }
+     ],
+     "ask": [
+      {
+       "q": "To make 20 spoons of orange from red and yellow mixed 1 : 4, how many spoons of each?",
+       "a": "One part in five is red: 4 red, 16 yellow.",
+       "hint": "Add the parts: 1 + 4 = 5."
+      },
+      {
+       "q": "Your spinning disc had six wedges at 60 degrees. If you made it with 12 wedges, how wide is each?",
+       "a": "360 ÷ 12 = 30 degrees.",
+       "hint": "Divide 360."
+      },
+      {
+       "q": "The spinning disc looked {disc}. What does that tell you about mixing light and paint?",
+       "a": "The wedges mix in your eye, so it is mixing of light, which adds up toward white or a pale grey. Paint mixing, {mix3}, takes away.",
+       "hint": "Compare with the paint mix."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "C. V. Raman and K. S. Krishnan",
+     "when": "1921 and 1928",
+     "where": "Tiruchirappalli; Kolkata; the Mediterranean Sea",
+     "text": "Chandrasekhara Venkata Raman, born in 1888 in Tiruchirappalli (Tamil Nadu), travelled by ship to England in 1921. On the ship in the Mediterranean he wondered about what was widely said then: that the sea is blue only because it mirrors the blue sky. He tested it with simple tools on board, a small prism and a polarising device, and showed that the water itself scatters blue light, just as air does. Back in India, he and his student K. S. Krishnan found in 1928 that a small part of the light scattered by a liquid changes colour, which tells us about the molecules. This is the Raman effect. Raman received the Nobel Prize in Physics in 1930, the first for an Asian scientist in science. National Science Day on 28 February marks the day in 1928 it was seen.",
+     "credit": "Krishnan, who helped find and measure the effect, was not named in the Nobel Prize. Raman worked in the Indian Association for the Cultivation of Science in Kolkata with simple equipment. Lord Rayleigh had explained the blue sky in 1871. Water also soaks up red light, which helps make deep water blue."
+    },
+    {
+     "type": "history",
+     "title": "Colours of India, and the first colour photograph",
+     "text": "The paintings in the Ajanta caves (made between about the 2nd century BCE and the 5th century CE) used local earth and mineral pigments: red and yellow ochre, green earth, black from lamp soot, and white from lime. Indigo, the blue dye, is named in Greek 'indikon', meaning 'from India'. In Andhra Pradesh, Kalamkari artists at Srikalahasti and Machilipatnam draw with a pen and colour cloth with dyes from plants such as indigo, madder and myrobalan. In 1861 James Clerk Maxwell showed the first colour photograph, a tartan ribbon made by the photographer Thomas Sutton by taking three black and white photographs through red, green and blue filters, and projecting them together. It is the same trick as your screen.",
+     "when": "about 200 BCE to 1861 CE"
+    },
+    {
+     "type": "open",
+     "q": "Is colour out in the world, or inside our heads?",
+     "views": [
+      {
+       "who": "Physicists",
+       "view": "Light has a wavelength, and a thing soaks up or sends back wavelengths. Those are in the world. 'Red' is the name of a feeling the brain makes from them."
+      },
+      {
+       "who": "Brain scientists and the dress",
+       "view": "In 2015 a photograph of a dress went round the world: some people saw it as blue and black, others as white and gold. Scientists explained that brains differ in how they guess the colour of the light falling on a thing, and so what colour the dress 'really is'."
+      },
+      {
+       "who": "Some researchers think a few women may see more colours",
+       "view": "Gabriele Jordan and colleagues in Newcastle (2010) reported a woman who may have four kinds of cone, not three, and may tell apart colours that look the same to the rest of us. The findings are still debated."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or paint your six paint mixes in a row with their names. Draw your spinning disc. Under it, write one sentence: in your own words, where does a colour live?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "shadowmaths",
+   "n": 8,
+   "title": "How tall is that tree?",
+   "question": "How can I measure a tree or a building without climbing it, using only a shadow?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand beside a tree on a sunny afternoon. Your shadow is shorter than the tree's, but in a pattern. A short child has a short shadow. A tall tree has a long one. If you could measure shadows, could you tell the height of the tree without ever reaching the top?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 70H126"
+       ],
+       [
+        "dark",
+        "M96 70V40"
+       ],
+       [
+        "dark",
+        "M22 70V10"
+       ],
+       [
+        "fold",
+        "M22 70H96"
+       ],
+       [
+        "fold",
+        "M96 70H126"
+       ],
+       [
+        "cut",
+        "M22 10L96 70"
+       ],
+       [
+        "cut",
+        "M96 40L126 70"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        40,
+        "tree"
+       ],
+       [
+        100,
+        34,
+        "stick"
+       ],
+       [
+        40,
+        66,
+        "tree's shadow"
+       ],
+       [
+        100,
+        62,
+        "stick's"
+       ]
+      ],
+      "caption": "The Sun's rays are nearly parallel. A tall tree and a short stick each make a triangle with the ground and the end of the shadow. The two triangles have the same shape, only a different size."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure a tree with a stick",
+     "need": "A straight stick or a metre ruler, a tape measure or a long string, a pen and notebook, a sunny day, and a tree, lamp post or building with its shadow on flat ground.",
+     "steps": [
+      {
+       "t": "Stand the stick upright on flat ground in the Sun, beside the tree's shadow. Measure the stick's height and the length of its shadow. Measure both in the same unit."
+      },
+      {
+       "t": "Right away, while the Sun has not moved, measure the length of the tree's shadow from the base of the tree to the tip of the shadow."
+      },
+      {
+       "t": "Do the two measurements within a minute or two of each other. The Sun moves a little every minute."
+      },
+      {
+       "t": "Do the sum in the maths part: tree height = tree shadow × stick height ÷ stick shadow."
+      },
+      {
+       "t": "Check your answer: if you can find the real height of the thing, compare. A house with three floors is about 9 to 10 metres tall."
+      },
+      {
+       "t": "Repeat the same measurement at a different time of day and see if you get the same height."
+      }
+     ],
+     "record": [
+      {
+       "k": "stick",
+       "label": "Height of the stick",
+       "unit": "cm"
+      },
+      {
+       "k": "stickSh",
+       "label": "Length of the stick's shadow",
+       "unit": "cm"
+      },
+      {
+       "k": "treeSh",
+       "label": "Length of the tree's shadow",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The stick is 1 metre long. Its shadow is 50 cm. The tree's shadow is 12 metres. How tall is the tree?",
+     "options": [
+      "6 metres",
+      "12 metres",
+      "24 metres"
+     ],
+     "answer": 2,
+     "why": "24 metres. The stick's shadow is half its height, so everything's shadow is half its height at that moment. A tree whose shadow is 12 m is twice as tall: 24 m. The rule is the same for everything standing upright in the same sunlight at the same time."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "shadow",
+      "tall": 15,
+      "screen": 60,
+      "dist": [
+       15,
+       120,
+       45
+      ]
+     },
+     "do": "A lamp casts the shadow of a 15 cm puppet on a screen 60 cm behind it. Slide the lamp near and far. Find where the shadow is exactly 3 times as tall as the puppet.",
+     "see": "A near lamp makes a giant shadow. A far lamp makes a shadow only a little taller than the puppet. With the Sun, the 'lamp' is so far away that the rays are nearly parallel, so a stick and a tree have the same shadow-to-height ratio. That is why your stick works."
+    },
+    {
+     "type": "know",
+     "title": "Similar shapes",
+     "text": "Two triangles are similar if they have the same angles. They can be big or small, but the shape is the same. Then every side of one is the same number of times as long as the matching side of the other. If one is 3 times as long as the other on one side, it is 3 times on every side. This is the secret of the stick.\n\nThe Sun is about 150 million kilometres away. The rays from it that fall on a tree and on your stick are almost exactly parallel, so they hit the ground at the same angle. That gives two triangles with the same angles: one with the tree and its shadow, one with the stick and its shadow. They are similar. So tree ÷ tree's shadow = stick ÷ stick's shadow.\n\nThe same rule explains your pinhole camera, your lens picture, and maps and models. Anything drawn to scale is a set of similar shapes.\n\nOn very special days, if the Sun is directly overhead, the shadow shrinks to nothing and the stick cannot measure height. But on those days, if you have two places far apart, the shadows tell you something much bigger, the size of the whole Earth. See the next part.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "The tree and the Earth",
+     "text": "The method is a ratio. The same trick helped a Greek librarian measure the whole Earth about 2,200 years ago.",
+     "worked": [
+      {
+       "t": "Tree height ÷ tree shadow = stick height ÷ stick shadow. So tree height = tree shadow × (stick height ÷ stick shadow)."
+      },
+      {
+       "t": "Stick 100 cm, stick shadow 50 cm, tree shadow 1,200 cm.",
+       "eq": "1,200 × (100 ÷ 50) = 1,200 × 2 = 2,400 cm = 24 m"
+      },
+      {
+       "t": "Eratosthenes, in Alexandria, found that at noon on the longest day a stick's shadow made an angle of about 7.2 degrees with the stick. In Syene (now Aswan) to the south, at the same moment, a stick had no shadow. 7.2 degrees is what fraction of a full circle?",
+       "eq": "7.2 ÷ 360 = 1/50"
+      },
+      {
+       "t": "The two towns were about 5,000 stadia apart, so the Earth's whole circuit is",
+       "eq": "50 × 5,000 = 250,000 stadia"
+      },
+      {
+       "t": "Nobody is sure how long his stadion was, about 157 to 185 metres. That gives about 39,000 to 46,000 km. The Earth's true distance round is about 40,000 km."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A stick of 80 cm has a shadow of 60 cm. A building's shadow is 45 m. How tall is the building?",
+       "a": "45 × 80 ÷ 60 = 60 m.",
+       "hint": "Building shadow times stick over stick shadow."
+      },
+      {
+       "q": "Use your own numbers: {treeSh} × {stick} ÷ {stickSh}. How tall is your tree?",
+       "a": "Multiply the first two, then divide by the third. Compare with a guess by eye.",
+       "hint": "Multiply, then divide."
+      },
+      {
+       "q": "In the puppet sim, the shadow is 15 × (d + 60) ÷ d tall when the lamp is d cm from the puppet. How tall is it when d = 30?",
+       "a": "15 × 90 ÷ 30 = 45 cm.",
+       "hint": "Work in brackets first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Eratosthenes of Cyrene and Thales of Miletus",
+     "when": "about 240 BCE; about 600 BCE",
+     "where": "Alexandria and Syene, Egypt; Miletus (now in Turkey)",
+     "text": "Eratosthenes (about 276 to 194 BCE) was the head of the great Library at Alexandria. He used two shadows, a known distance between two towns and a little geometry to find the size of the Earth. It was a cleverly simple measurement, and the answer may have been remarkably close. Thales is told in a story to have found the height of a pyramid by waiting until his own shadow was as long as he was tall, then measuring the pyramid's shadow.",
+     "credit": "Eratosthenes depended on the distance between the two towns, which was measured by Egyptian surveyors whose names we do not have."
+    },
+    {
+     "type": "history",
+     "title": "Shadows and cords in India",
+     "text": "The Sulba Sutras, Sanskrit texts for building fire altars, are named for the 'sulba', the measuring cord. They describe fixing the east and west line with a rod and its shadow, then using ropes to make right angles and to turn one shape into another of the same area. The Lilavati, a book of mathematics written by Bhaskara II in 1150, has a section of problems on the shadow of a rod. A story told for centuries says the book was named for Bhaskara's daughter, but historians have not been able to confirm it.",
+     "when": "about 800 BCE to 1150 CE"
+    },
+    {
+     "type": "open",
+     "q": "Who first knew the rule for the sides of a right-angled triangle?",
+     "views": [
+      {
+       "who": "Texts of the Baudhayana Sulba Sutra",
+       "view": "Has a rule for the diagonal of a rectangle, which is the same as a² + b² = c². Scholars date the texts from about 800 to 500 BCE, though the dates are not agreed."
+      },
+      {
+       "who": "Babylonian clay tablets",
+       "view": "A tablet called Plimpton 322, from about 1800 BCE, lists sets of numbers that fit the rule. Scholars still argue about what it was used for."
+      },
+      {
+       "who": "Greek tradition names Pythagoras",
+       "view": "The rule carries his name, though there is no writing by him and the first proofs we have are later. Chinese books also had the rule early. Many peoples found it, and nobody can say who was first."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your tree, your stick and both shadows. Mark the sun's rays as parallel lines. Write your height sum and the answer. Add a second measurement you made at a different time of day, and say if it matched.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "eclipse",
+   "n": 9,
+   "title": "Shadows in the sky: eclipses and the speed of light",
+   "question": "What happens when the Moon's shadow falls on Earth, and how long does the Sun's light take to reach us?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Sometimes in the daytime the sky goes dark, birds go quiet and the Sun becomes a thin ring or a black disc. Sometimes at night the full Moon turns coppery red. These are eclipses. They are shadows, exactly like the shadow of your stick, but made by the Moon and the Earth, and the screen they fall on is as big as a country.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M5 40A9 9 0 1 0 23 40A9 9 0 1 0 5 40Z"
+       ],
+       [
+        "paper",
+        "M73 40A3 3 0 1 0 79 40A3 3 0 1 0 73 40Z"
+       ],
+       [
+        "fill",
+        "M104 40A6 6 0 1 0 116 40A6 6 0 1 0 104 40Z"
+       ],
+       [
+        "thin",
+        "M20 32L110 37M20 48L110 43"
+       ],
+       [
+        "cut",
+        "M76 38L124 20M76 42L124 60"
+       ]
+      ],
+      "text": [
+       [
+        4,
+        56,
+        "Sun"
+       ],
+       [
+        68,
+        30,
+        "Moon"
+       ],
+       [
+        100,
+        54,
+        "Earth"
+       ]
+      ],
+      "caption": "A solar eclipse. The Moon comes between the Sun and the Earth. Its shadow is a narrow cone that touches only a small part of the Earth. Not to scale: in truth the Sun is far bigger and the Moon much further away than the picture shows."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Eclipse in your hands, and the Moon and a lentil",
+     "need": "A torch or lamp, an orange or a ball, a small ball or coin, a dark room, a dal grain (toor dal, about 5 or 6 mm wide) or a small pea, a ruler, and the Moon in the sky if it is visible (day or night).",
+     "steps": [
+      {
+       "t": "In a dark room, put the lamp on a table. Hold the orange (Earth) a metre away and a small ball (Moon) between. Move the Moon until its shadow falls on the orange. Where on the orange does the shadow fall? How large is the dark patch?"
+      },
+      {
+       "t": "Now put the Moon behind the Earth, so that the Earth's shadow falls on the Moon ball. This is a lunar eclipse."
+      },
+      {
+       "t": "Tilt the Moon's path a little, above or below the lamp's line. When does it miss? This is why eclipses do not happen every month."
+      },
+      {
+       "t": "On a night when the Moon is visible (any phase), stretch out your arm and hold a dal grain at the end of your arm in front of the Moon, so that it just covers the Moon as a disc. Do not look at the Sun. Measure how far the grain was from your eye, and how wide the grain was."
+      },
+      {
+       "t": "A solar eclipse is dangerous to look at without proper eclipse glasses (made to the standard ISO 12312-2). Never look at the Sun, even when it is mostly covered."
+      }
+     ],
+     "record": [
+      {
+       "k": "grain",
+       "label": "Width of the grain or object that covered the Moon",
+       "unit": "mm"
+      },
+      {
+       "k": "arm",
+       "label": "Distance from your eye to the grain",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Never look at the Sun, ever, during an eclipse or any other time, without proper eclipse glasses. A grown-up must be with you for any solar eclipse."
+    },
+    {
+     "type": "predict",
+     "q": "Why is there not an eclipse of the Sun every month, at every new Moon?",
+     "options": [
+      "The Moon's path is tilted a few degrees from the Earth's path round the Sun, so the shadow usually passes above or below us",
+      "The Moon is too small to make a shadow",
+      "Eclipses only happen in winter"
+     ],
+     "answer": 0,
+     "why": "The Moon's path is tilted about 5 degrees. At most new Moons the Moon passes a little above or a little below the line between the Sun and the Earth, and its shadow misses. Only when new Moon happens with the Moon crossing the line does the shadow touch the Earth."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far light has travelled",
+      "min": 0,
+      "max": 400,
+      "start": 0,
+      "unit": "thousand km",
+      "show": [
+       {
+        "at": [
+         0,
+         40
+        ],
+        "say": "Light goes about 300,000 km every second. In one second it can go round the whole Earth (about 40,000 km round) more than 7 times."
+       },
+       {
+        "at": [
+         41,
+         300
+        ],
+        "say": "A second of light is 300 thousand km on this scale. Half the distance to the Moon takes about 0.6 of a second."
+       },
+       {
+        "at": [
+         301,
+         400
+        ],
+        "say": "The Moon is about 384 thousand km away. Light from it takes about 1.3 seconds to reach us. When you look at the Moon, you see it as it was 1.3 seconds ago. The Sun is 390 times further, and its light takes about 8 minutes and 20 seconds."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 400 thousand km. See where one second of light ends, and where the Moon is.",
+     "see": "Light is fast but not instant. Everything you see is a picture from a little while ago: the Moon by about a second, the Sun by about eight minutes, other stars by years.",
+     "wish": "A model of the Sun, Moon and Earth in a line, seen from above. A slider moves the Moon round its orbit; the dark cone of its shadow sweeps over the Earth and the dark and half-dark parts of the shadow are marked. Another slider tilts the Moon's orbit by up to 5 degrees so the child can see why most months the shadow misses."
+    },
+    {
+     "type": "know",
+     "title": "Two shadows, three kinds of eclipse",
+     "text": "A solar eclipse happens at a new Moon when the Moon's shadow falls on Earth. The shadow's dark centre is narrow, at most about 270 km across, so only people in a thin path see the Sun totally covered. Everyone nearby sees only a part covered. The Moon's orbit is a little oval, so sometimes the Moon is a little further away, looks a little smaller and cannot cover the Sun, and then we see a ring of light round it: an annular eclipse. One was seen from the south of India, from Kerala, Tamil Nadu and Karnataka, on 26 December 2019.\n\nA lunar eclipse happens at a full Moon when the Moon moves into the Earth's shadow. Anyone on the night side of the Earth can see it. The Moon often goes dark red, because the only light that reaches it has bent through the Earth's air on the way, with the blue scattered out, as at sunset. You are seeing all the sunrises and sunsets in the world at once.\n\nA wonderful coincidence: the Sun is about 400 times wider than the Moon, and also about 400 times further away, so they seem almost the same size in the sky. Your dal-grain test showed how small the Moon looks: it is only about one 110th of the way across, as seen from where you stood. This will not always be so: the Moon is slowly moving away from Earth, by about 3.8 cm a year.",
+     "unit": "sci.sky.moon-phases"
+    },
+    {
+     "type": "math",
+     "title": "Same size in the sky, and how long light takes",
+     "text": "If something is 400 times bigger and 400 times further away, it looks the same size. Distances are in kilometres, and light's speed is about 300,000 km each second. Distance divided by speed gives time.",
+     "worked": [
+      {
+       "t": "Sun's width about 1,392,000 km. Moon's width about 3,474 km. The Sun is wider by",
+       "eq": "1,392,000 ÷ 3,474 = about 400"
+      },
+      {
+       "t": "Sun's distance about 150,000,000 km. Moon's distance about 384,000 km. The Sun is further by",
+       "eq": "150,000,000 ÷ 384,000 = about 390"
+      },
+      {
+       "t": "Light from the Sun takes",
+       "eq": "150,000,000 ÷ 300,000 = 500 seconds = 8 minutes 20 seconds"
+      },
+      {
+       "t": "Light from the Moon takes",
+       "eq": "384,000 ÷ 300,000 = about 1.3 seconds"
+      },
+      {
+       "t": "Your dal-grain: divide the distance from your eye ({arm} mm) by the width of the grain ({grain} mm). For the real Moon, the answer comes to",
+       "eq": "about 110"
+      },
+      {
+       "t": "The Moon's distance is about 110 of its own widths. 110 × 3,474 = about 382,000 km."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How long does light take to go the 40,000 km round the Earth?",
+       "a": "40,000 ÷ 300,000 = 0.13 of a second, so about 7 times round in one second.",
+       "hint": "Distance divided by speed."
+      },
+      {
+       "q": "Jupiter is about 780,000,000 km from the Sun. How many minutes does sunlight take to get there?",
+       "a": "780,000,000 ÷ 300,000 = 2,600 seconds, which is about 43 minutes.",
+       "hint": "Divide, then change seconds to minutes."
+      },
+      {
+       "q": "A light year is how far light goes in a year, about 9.5 million million km. The nearest star after the Sun is about 4.2 light years away. About how many million million km is that?",
+       "a": "4.2 × 9.5 = about 40 million million km.",
+       "hint": "Multiply."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Aryabhata; Pierre Janssen and the people of Guntur; Ole Rømer",
+     "when": "476 CE onward; 1868; 1676",
+     "where": "Kusumapura (near Patna); Guntur, Andhra Pradesh; Paris",
+     "text": "Aryabhata, born in 476 CE, wrote in his book Aryabhatiya (499 CE) that a lunar eclipse comes when the Moon enters the Earth's shadow, and a solar eclipse when the Moon's shadow falls on the Earth, and showed how to work out when. Many families in India also keep older traditions about eclipses, such as the story of Rahu and Ketu, and the day is kept with prayer and fasting. On 18 August 1868, a total solar eclipse crossed India. The French astronomer Pierre Janssen watched at Guntur, in Andhra, and saw a bright yellow line in the Sun's light that no known substance made. It was a new element, later named helium after the Greek word for the Sun. Ole Rømer, a Dane working in Paris, noticed in 1676 that the eclipses of Jupiter's moon Io by Jupiter's shadow came later when the Earth was further from Jupiter. He realised that light takes time to cross the gap, and made the first estimate of its speed.",
+     "credit": "In October 1868 Norman Lockyer in England saw the same yellow line, using a method that did not need an eclipse, and helium was named by Lockyer and Edward Frankland. Janssen's reports, as far as we know them, do not name the local people who helped him at Guntur."
+    },
+    {
+     "type": "history",
+     "title": "Measuring the speed of light",
+     "text": "The number worked out from Rømer's results, by Christiaan Huygens, was about 220,000 km each second. That is too slow, but it showed that light is not instant. In 1849 Hippolyte Fizeau in France sent a beam of light through the gaps of a spinning toothed wheel to a distant mirror and back, and measured about 313,000 km each second. Today, the speed of light in empty space is fixed as exactly 299,792,458 metres each second, and the metre is defined from it.",
+     "when": "1676 CE to 1983 CE"
+    },
+    {
+     "type": "open",
+     "q": "Did Sayana know the speed of light in the 14th century?",
+     "views": [
+      {
+       "who": "Some modern writers",
+       "view": "Sayana, a scholar at the Vijayanagara court who died in 1387, wrote a commentary on the Rigveda. A verse he quotes says that the Sun crosses 2,202 yojanas in half a nimesha. If you convert the old units in one way, the answer is close to the speed of light."
+      },
+      {
+       "who": "Many historians of astronomy and science",
+       "view": "The verse comes in a hymn to the Sun and does not mention light. The size of a yojana and a nimesha differs in different texts, so many different results can be made. They say the match is a coincidence of the numbers, not a measurement."
+      },
+      {
+       "who": "What both sides agree on",
+       "view": "The verse is a real piece of old writing worth reading in its context, and no record shows that anyone in 14th century Vijayanagara measured light with a mirror or a wheel. It is a good example of why we ask for the method, not just the number."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the Sun, Moon and Earth in a line for a solar eclipse and again for a lunar eclipse. Write your dal grain numbers and the answer to arm ÷ grain. Add the time light takes from the Moon and from the Sun.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "living",
+   "n": 10,
+   "title": "Light that feeds, guides and glows",
+   "question": "Which living beings need light, which see it, and which make their own?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A plant on a windowsill leans towards the window. A moth circles a lamp. A cat's eyes shine green in a torch beam. A firefly blinks in the dark. All these are living beings dealing with light in their own way. Light is not just something we use for seeing. It is food, a map, and a signal.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 70H125"
+       ],
+       [
+        "fill",
+        "M20 70L20 40"
+       ],
+       [
+        "dark",
+        "M20 40Q26 28 40 32"
+       ],
+       [
+        "dark",
+        "M20 50Q14 40 6 42"
+       ],
+       [
+        "fill",
+        "M103 18A7 7 0 1 0 117 18A7 7 0 1 0 103 18Z"
+       ],
+       [
+        "thin",
+        "M96 24L50 36M98 28L52 44M102 12L54 30"
+       ]
+      ],
+      "text": [
+       [
+        88,
+        6,
+        "light"
+       ],
+       [
+        6,
+        76,
+        "a young plant"
+       ]
+      ],
+      "caption": "A young plant bending toward the light. The side away from the light grows faster, so the stem curves."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Sprouts in light and dark",
+     "need": "Two cups, a handful of whole moong (green gram) or chana, soaked overnight, cotton wool or kitchen towel, water, a cardboard box or a dark cupboard, and a sunny window sill. This takes five days, so do it first and read on while you wait.",
+     "steps": [
+      {
+       "t": "Put damp cotton in each cup and place a few soaked seeds on top of each. Keep the cotton damp, not drowned."
+      },
+      {
+       "t": "Put one cup on a bright window sill. Put the other in the dark cupboard or under a box."
+      },
+      {
+       "t": "Each day, check both and sprinkle a little water. Do not leave the dark cup out in the light, except for a quick look."
+      },
+      {
+       "t": "On day 5, measure the sprouts in each cup. Look at their colour, how thick they are, and which way they lean."
+      },
+      {
+       "t": "Optional: put a box over the light cup with a hole cut in one side. Which way do the sprouts lean?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tall",
+       "label": "Height of the sprouts in the light",
+       "unit": "mm"
+      },
+      {
+       "k": "dark",
+       "label": "Height of the sprouts in the dark",
+       "unit": "mm"
+      },
+      {
+       "k": "colourDark",
+       "label": "Colour of the sprouts in the dark (a word)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "After five days, which sprouts are taller?",
+     "options": [
+      "The ones in the light",
+      "The ones in the dark, and they are pale and thin",
+      "They are both the same"
+     ],
+     "answer": 1,
+     "why": "The ones in the dark are usually taller and pale. In the dark, a sprout puts all the food stored in the seed into stretching, searching for light. Without light there is no green chlorophyll. Once the sprout reaches light, the stem slows down and the leaves turn green. Look at your cups."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M16 35A4 4 0 1 0 24 35A4 4 0 1 0 16 35Z"
+       ],
+       [
+        "fill",
+        "M51 20A4 4 0 1 0 59 20A4 4 0 1 0 51 20Z"
+       ],
+       [
+        "fill",
+        "M86 40A4 4 0 1 0 94 40A4 4 0 1 0 86 40Z"
+       ],
+       [
+        "fill",
+        "M66 56A4 4 0 1 0 74 56A4 4 0 1 0 66 56Z"
+       ],
+       [
+        "fill",
+        "M26 58A4 4 0 1 0 34 58A4 4 0 1 0 26 58Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 0,
+        "path": "M20 35 Q30 25 40 33",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 1,
+        "path": "M55 20 Q65 12 75 22",
+        "dur": 7,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M90 40 Q100 32 108 40",
+        "dur": 5,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M70 56 Q60 62 50 56",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M30 58 Q38 50 46 58",
+        "dur": 7,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 0,
+        "dur": 1.6
+       },
+       {
+        "item": 1,
+        "dur": 2.1
+       },
+       {
+        "item": 2,
+        "dur": 1.3
+       },
+       {
+        "item": 3,
+        "dur": 1.9
+       },
+       {
+        "item": 4,
+        "dur": 2.4
+       }
+      ],
+      "caption": "Fireflies drifting and glowing on a dark night, each with its own rhythm. In some places, fireflies slowly come to flash all together."
+     },
+     "do": "Watch the fireflies. Does any pair seem to flash in time together? Count the flashes of one in 10 seconds.",
+     "see": "Each firefly flashes in its own pattern, which other fireflies of its kind know and use to find each other. Some kinds of fireflies, in Southeast Asia and elsewhere, gradually fall into a shared rhythm, and whole trees blink together."
+    },
+    {
+     "type": "know",
+     "title": "Eating light, and seeing it in many ways",
+     "text": "Plants catch light and make food from it: they take in water and carbon dioxide and use light to build sugar, giving out oxygen. This is photosynthesis. The green chlorophyll in the leaf soaks up mostly red and blue light and bounces back the green. Jan Ingenhousz, a Dutch doctor working in England, showed in 1779 that plants make this change only in light and only in their green parts. Plants also sense the direction of light: the stem bends toward it, and some flowers open or close with the time of day.\n\nAnimals see light in many ways. A bee sees ultraviolet and finds the pattern on a flower that points towards the nectar. Owls have huge eyes for dim light. In a cat, a mirror layer behind the retina bounces light back for a second chance to be caught, which is why a cat's eyes shine in a torch beam. A scallop has up to a hundred or more small eyes along its edge, each with a tiny curved mirror. A box jellyfish has 24 eyes, some of which look up, and no big brain. A dragonfly's eye is made of thousands of tiny units. Many creatures use polarised light to steer, and dung beetles have been shown to use the Milky Way to roll their ball in a straight line.\n\nOur own bodies use light too. The skin makes vitamin D when sunlight falls on it, and in India, where the Sun is strong, many people are still low in vitamin D, for several reasons, including indoor lives and clothing, and, some studies suggest, because darker skin makes it more slowly. The same melanin that gives skin its colour guards cells against harmful ultraviolet.",
+     "unit": "sci.plants.photosynthesis"
+    },
+    {
+     "type": "people",
+     "who": "Marie Dacke; Jagadish Chandra Bose",
+     "when": "2013; 1900s",
+     "where": "Lund, Sweden, and South Africa; Kolkata",
+     "text": "Marie Dacke, a Swedish biologist, and her team showed in 2013 that dung beetles can roll their dung ball in a straight line on a moonless night by looking at the band of the Milky Way. When they covered the beetles' eyes with little cardboard hats, the beetles lost their path. Jagadish Chandra Bose (1858 to 1937), of Kolkata, built very sensitive instruments to measure how plants respond to touch, heat and light. He argued that plants sense and respond much as animals do. Some of his claims were questioned at the time, but his measuring instruments, such as the crescograph, were remarkable.",
+     "credit": "Bose often worked with little money and met a lot of doubt. The instrument makers and assistants in Kolkata who built his devices are rarely named."
+    },
+    {
+     "type": "history",
+     "title": "Cold light",
+     "text": "Some living things make their own light. In a firefly, a chemical called luciferin joins with oxygen, using the cell's energy, with the help of a protein called luciferase, and gives out light with almost no heat, so it is called cold light. Many animals living in the open deep sea make light, some to attract food, some to hide, and some to warn. On some Indian beaches, in the monsoon and after, waves have been reported to glow blue at night, when billions of tiny sea creatures called Noctiluca are disturbed. In the Western Ghats, in Maharashtra's villages such as Purushwadi, fireflies gather on trees at the start of the monsoon and light them up.",
+     "when": "1600s to now"
+    },
+    {
+     "type": "open",
+     "q": "Do plants perceive their world?",
+     "views": [
+      {
+       "who": "Researchers who say plants sense and respond in clever ways",
+       "view": "Plants measure the length of the day, the direction of light and many chemicals, remember a few signals for a time, and send messages inside their bodies. Some such as Stefano Mancuso and Monica Gagliano argue this is a kind of intelligence."
+      },
+      {
+       "who": "Lincoln Taiz and a group of plant scientists (2019)",
+       "view": "Wrote that we have no good evidence that plants have consciousness, and warned about claiming too much. They say the careful word is 'respond'."
+      },
+      {
+       "who": "The honest middle",
+       "view": "Everyone agrees plants do astonishing things with light. What it is like, if anything, to be a plant is not known, and we do not have a test. A plant is not a mere thing. A plant is a living being who responds to the world."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two cups of sprouts side by side with their heights. Write one sentence about how plants, animals or fireflies use light. Draw one animal's eye that you like, and say how it differs from yours.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "darksky",
+   "n": 11,
+   "title": "Gathering faint light: telescopes and the vanishing night",
+   "question": "Why can I see so few stars from my city, and how does a telescope see what my eyes cannot?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "On a night away from the city lights, the sky can be crowded with thousands of stars and a pale band of the Milky Way. From a bright city street you may count only a handful. The stars have not gone. Something in the way is drowning them out: light we made ourselves.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 70H125"
+       ],
+       [
+        "dark",
+        "M20 50h6v20h-6Z"
+       ],
+       [
+        "dark",
+        "M32 40h8v30h-8Z"
+       ],
+       [
+        "dark",
+        "M46 52h6v18h-6Z"
+       ],
+       [
+        "soft",
+        "M10 50Q40 14 90 44"
+       ],
+       [
+        "fill",
+        "M98.8 12A1.2 1.2 0 1 0 101.2 12A1.2 1.2 0 1 0 98.8 12Z"
+       ],
+       [
+        "fill",
+        "M110.8 22A1.2 1.2 0 1 0 113.2 22A1.2 1.2 0 1 0 110.8 22Z"
+       ],
+       [
+        "fill",
+        "M86.8 8A1.2 1.2 0 1 0 89.2 8A1.2 1.2 0 1 0 86.8 8Z"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        34,
+        "glow of the city"
+       ],
+       [
+        90,
+        30,
+        "few stars"
+       ]
+      ],
+      "caption": "A town sends light up into the air. The air and dust scatter it back down as a glow that hides faint stars."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count the stars in a patch of sky",
+     "need": "A paper tube (a kitchen roll), a red torch (a torch with a layer of red cellophane or red paper over it), a notebook, a pencil, a grown-up to come outside with you at night, and a clear night.",
+     "steps": [
+      {
+       "t": "Go outside with your grown-up. Point the paper tube at a patch of sky you can find again, for example the Saptarishi (the Big Dipper) or the three stars of Orion's belt in the winter, or the Southern Cross if you are in the far south. Hold it steady so you look through the tube."
+      },
+      {
+       "t": "Count the stars you can see inside the tube. Do it first with a bright light nearby, like a street light or a lit window. Write the number."
+      },
+      {
+       "t": "Now stand in the shadow of a wall or tree so the lights are out of your eyes, and wait. After 10 minutes, count the same patch again. Wait for 20 minutes and count once more. Use only the red torch to write."
+      },
+      {
+       "t": "If you can, repeat from another place: a dark park, a village, a hilltop or a terrace with no lights. Compare the counts."
+      },
+      {
+       "t": "Notice what happens to your eyes while you wait."
+      }
+     ],
+     "record": [
+      {
+       "k": "bright",
+       "label": "Stars counted with bright light near",
+       "unit": "stars"
+      },
+      {
+       "k": "after10",
+       "label": "Stars counted after 10 minutes in the dark",
+       "unit": "stars"
+      },
+      {
+       "k": "after20",
+       "label": "Stars counted after 20 minutes",
+       "unit": "stars"
+      }
+     ],
+     "safety": "Go outside at night only with a grown-up. Do not wander in the dark."
+    },
+    {
+     "type": "predict",
+     "q": "A telescope has a big front mirror 10 times wider than your eye's dark-adapted pupil (7 mm, so a 70 mm mirror). How many times more light does it gather?",
+     "options": [
+      "10 times",
+      "20 times",
+      "100 times"
+     ],
+     "answer": 2,
+     "why": "100 times. Light gathered depends on the area of the opening, and the area grows as the square of the width. A mirror 10 times as wide has 10 × 10 = 100 times the area. That is why a telescope shows stars far too faint for your eye."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lens",
+      "f": 20,
+      "dist": [
+       25,
+       200,
+       100
+      ]
+     },
+     "do": "This is the big front lens of a telescope. Start with the thing at 25 cm and slide it far away, to 200 cm. Watch where the picture forms.",
+     "see": "For a faraway thing, the picture forms near the focal length, 20 cm from the lens, and hardly moves however far away the thing goes. That is why a telescope can make a clear small picture of a star and an eyepiece can magnify it."
+    },
+    {
+     "type": "know",
+     "title": "Faint light, wasted light",
+     "text": "A telescope is a light bucket. Its big lens or mirror catches much more light than the pupil of an eye, and brings it to a focus where an eyepiece or camera can use it. Galileo, in 1609, heard of a Dutch glass-maker's invention (Hans Lippershey had applied for a patent in 1608) and made his own, and saw mountains on the Moon, four moons of Jupiter, and many more stars than we can see by eye. Isaac Newton made a telescope in 1668 with a curved mirror instead of a lens, and big telescopes today are made with mirrors. Radio telescopes catch invisible radio light, which is also light, as session 6 showed.\n\nYour own eye has a bucket too. In the dark, the pupil opens, the rod cells take over, and over about half an hour the eye becomes thousands of times more sensitive. One bright light in the eye undoes it in a moment. This is why you used a red torch, which rods hardly notice.\n\nLight pollution is light that goes where nobody wants it, up into the sky. The air scatters it into a glow over the town, and the faintest stars are lost. About eight out of ten people in the world, and more in many countries, live under a sky with some of this glow, and about a third of all people can no longer see the Milky Way from where they live. It also harms other living beings. On the beaches of Odisha, where Olive ridley sea turtles come to nest, the lights of roads and villages can confuse hatchlings, who find the sea by following the brighter horizon over the water. Migrating birds, moths and fireflies are drawn off course. And in our own bodies, special light-sensing cells in the eye tell the brain when it is day. Bright light late at night, especially blue-rich light, can push back sleep.",
+     "unit": "sci.sky.stargazing"
+    },
+    {
+     "type": "math",
+     "title": "Squares and light",
+     "text": "Area grows faster than width. A circle of width w has area about 0.785 × w × w (this is π ÷ 4 times w times w). To compare two circles, you only need the ratio of widths, squared.",
+     "worked": [
+      {
+       "t": "Pupil width 7 mm, a hand telescope's lens 70 mm. Width ratio:",
+       "eq": "70 ÷ 7 = 10"
+      },
+      {
+       "t": "Area ratio is the ratio squared:",
+       "eq": "10 × 10 = 100"
+      },
+      {
+       "t": "The Vainu Bappu Telescope in Kavalur, Tamil Nadu, has a mirror 2.3 metres wide, which is 2,300 mm. Compared with the 7 mm pupil, the ratio is",
+       "eq": "2,300 ÷ 7 = about 329, squared about 108,000"
+      },
+      {
+       "t": "So that big mirror gathers about 100,000 times as much light as one eye."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A telescope with a 140 mm lens. How many times more light than a 7 mm pupil?",
+       "a": "140 ÷ 7 = 20, so 20 × 20 = 400 times.",
+       "hint": "Divide, then multiply the answer by itself."
+      },
+      {
+       "q": "You counted {bright} stars with the bright light and {after20} after 20 minutes. How many times as many is that?",
+       "a": "Divide {after20} by {bright}. If the first is 0, say how many more you saw.",
+       "hint": "Divide the larger by the smaller."
+      },
+      {
+       "q": "If the Moon has to be 4 times further away to look 4 times smaller in width, how much smaller is its area in the sky?",
+       "a": "4 × 4 = 16 times smaller.",
+       "hint": "Square the ratio."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Cecilia Payne-Gaposchkin and Vainu Bappu",
+     "when": "1925; 1927 to 1982",
+     "where": "Harvard, USA; Madras, Kodaikanal and Kavalur, India",
+     "text": "Cecilia Payne, an English-born astronomer, read the light of the stars with a prism-like instrument, and in 1925 showed in her thesis that stars are made mostly of hydrogen and helium. At first the senior astronomer Henry Norris Russell told her that this could not be true, and she held back in her thesis. Later he reached the same result another way and agreed. The finding is now rightly credited to her. Manali Kallat Vainu Bappu, born in Madras in 1927, worked at Harvard and found a comet in 1949 with two colleagues (Bappu–Bok–Newkirk), and in 1957 with Olin Wilson showed that the width of one dark line in a star's light tells you how bright the star truly is, called the Wilson–Bappu effect. He came back to India and led the building of the Kavalur observatory in Tamil Nadu, whose 2.3 metre telescope carries his name.",
+     "credit": "Payne-Gaposchkin became a full professor at Harvard only in 1956, many years after her great discovery."
+    },
+    {
+     "type": "history",
+     "title": "India under the stars",
+     "text": "At Pune, the Giant Metrewave Radio Telescope, planned by Govind Swarup (1929 to 2020) and built in the 1990s, has thirty dishes, each 45 metres across, spread over a wide area. At Hanle in Ladakh, at about 4,500 metres, the Indian Astronomical Observatory sits under one of the clearest and darkest skies in the world, and in 2022 the area around it was announced as India's first Dark Sky Reserve. The old Jantar Mantar of session 1 looked at the same sky with stone.",
+     "when": "1609 CE to 2022 CE"
+    },
+    {
+     "type": "open",
+     "q": "How much night lighting do we really need?",
+     "views": [
+      {
+       "who": "The International Dark-Sky Association, founded in 1988, and many astronomers",
+       "view": "Lights should shine down, not up or sideways, be no brighter than needed, and be warm in colour. They say shielded lights save energy and need not cost any safety."
+      },
+      {
+       "who": "People worried about safety",
+       "view": "Streets feel safer lit, and some people want more light, not less. Studies of whether more light cuts crime have been mixed, and no one has settled it."
+      },
+      {
+       "who": "Wildlife and sleep researchers",
+       "view": "Say many living beings, including us, need real darkness, and that cities should dim and shield lights near beaches, forests and bedrooms. Exactly how much harm is done is still being measured."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your three star counts and draw the patch of sky as you saw it, with a dot for each star, once before and once after the dark wait. Add one idea for your own street.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "lightshow",
+   "n": 12,
+   "title": "Your own shadow play and light show",
+   "question": "Can I put everything I have found about light into one show for my family?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a dark room, a single lamp and a white sheet are enough to bring a rabbit, a tiger or a whole village to life. Everything you have found out about light is in that sheet: straight rays, shadows that grow and shrink, soft edges, mirrors, colours. Today you build the stage and perform.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M5 70H125"
+       ],
+       [
+        "fill",
+        "M9 40A5 5 0 1 0 19 40A5 5 0 1 0 9 40Z"
+       ],
+       [
+        "paper",
+        "M78 12h3v58h-3Z"
+       ],
+       [
+        "dark",
+        "M46 50L52 30L56 34L60 28L58 50Z"
+       ],
+       [
+        "soft",
+        "M14 40L78 24M14 40L78 56"
+       ],
+       [
+        "fill",
+        "M96 40L100 30L104 34L108 28L106 40Z"
+       ]
+      ],
+      "text": [
+       [
+        6,
+        52,
+        "lamp"
+       ],
+       [
+        40,
+        64,
+        "puppet"
+       ],
+       [
+        84,
+        8,
+        "sheet"
+       ]
+      ],
+      "caption": "A shadow play. A lamp, a flat puppet between the lamp and a white sheet, and the audience on the other side of the sheet who see the shadow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build the stage and the show",
+     "need": "A white sheet or thin cloth, a torch or phone torch or a small lamp, card or cereal box cardboard, blunt scissors, tape, straws or pencils or ice-cream sticks for handles, coloured cellophane or sweet wrappers, a clear glass of water, a mirror, a ruler, and a grown-up to cut the fine details.",
+     "steps": [
+      {
+       "t": "Make your stage: hang the sheet across a doorway or between two chairs, so the audience sits on one side, and you work on the other side with the lamp. In the Shadow stream of this app there is a project, 'Make a shadow puppet show', with more ideas."
+      },
+      {
+       "t": "Plan three short acts, each using something you have learned. Act 1: a story with 2 or 3 puppets using shadows that grow and shrink. Act 2: coloured light using cellophane over the torch, and mixing two colours on the sheet. Act 3: a surprise from the mirror, the glass of water (a rainbow or a bent picture), or a pinhole."
+      },
+      {
+       "t": "Cut your puppets from card, with blunt scissors, and a grown-up cuts any fine holes. Tape a straw or stick to each as a handle. Keep the puppets flat and close to the sheet."
+      },
+      {
+       "t": "Try the sizes. Measure your puppet's height, the lamp's distance from the puppet, and the puppet's distance from the sheet. Measure its shadow. Check the rule."
+      },
+      {
+       "t": "Rehearse once, then perform for your family. Ask them one question afterwards: which act did they like best, and why?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tall",
+       "label": "Height of one puppet",
+       "unit": "cm"
+      },
+      {
+       "k": "lampTo",
+       "label": "Distance from the lamp to the puppet",
+       "unit": "cm"
+      },
+      {
+       "k": "sheetTo",
+       "label": "Distance from the puppet to the sheet",
+       "unit": "cm"
+      },
+      {
+       "k": "shadowH",
+       "label": "Height of its shadow on the sheet",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Use a torch or phone torch, never a candle or a flame near the sheet. A grown-up does any cutting that needs a sharp point."
+    },
+    {
+     "type": "predict",
+     "q": "Your puppet is 12 cm tall. The sheet is 80 cm behind it. You move the lamp from 80 cm to 20 cm from the puppet. What happens to the shadow?",
+     "options": [
+      "It gets smaller",
+      "It stays the same",
+      "It gets bigger and fainter at the edges"
+     ],
+     "answer": 2,
+     "why": "It gets bigger, and the edges go soft. A nearer lamp means the rays leave at a wider spread, so the shadow grows. From 80 cm the shadow is 24 cm tall. From 20 cm it is 60 cm tall. Also, a big, near light source makes a fuzzy-edged shadow, a very small one makes a sharp one."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "shadow",
+      "tall": 12,
+      "screen": 80,
+      "dist": [
+       20,
+       160,
+       60
+      ]
+     },
+     "do": "Put in your own puppet's numbers if you can. Slide the lamp from 20 cm to 160 cm. Find the distance where the shadow is exactly twice as tall as the puppet.",
+     "see": "The shadow is 12 × (d + 80) ÷ d. It is twice as tall when d + 80 = 2d, so when the lamp is 80 cm away. Closer than this, the shadow is more than twice the size. Does your measured shadow agree with the formula?"
+    },
+    {
+     "type": "know",
+     "title": "Sharp shadows, soft shadows",
+     "text": "A very small bright lamp, like a torch bulb or a distant Sun, makes a shadow with a hard edge. A big light, like a window or a tube light, makes a shadow with a soft edge: in the middle the darkest part (the umbra), around it a half-dark fringe (the penumbra) where only part of the light is blocked. The Moon's shadow in an eclipse has the same two parts, which is why people just outside the path of totality see only a partial eclipse.\n\nA puppet close to the sheet gives a sharp shadow, because the rays from different parts of the lamp do not have room to spread. Move it away from the sheet and the shadow grows and softens. Puppeteers use this: a puppet that floats away from the screen seems to become huge and ghostly.\n\nColour on a stage is added light. Put red cellophane on one torch and green on another, and where their beams cross on the white sheet you see yellow. A shadow in a coloured beam is not black: it is lit by the other colour. Try putting your hand in the path of two coloured torches and see the two coloured shadows.\n\nSomething strange about shadows: they are made by no thing, only by missing light, and they can move faster than light. If you swing a torch quickly towards a far wall, the spot of light sweeps along the wall faster than light, but nothing is travelling along the wall, so there is no message in it.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "people",
+     "who": "Lotte Reiniger and the puppeteers of southern and eastern India",
+     "when": "1926; today",
+     "where": "Berlin; Kerala, Karnataka, Andhra Pradesh and Odisha",
+     "text": "Lotte Reiniger (1899 to 1981) cut her figures out of black card with scissors, joined them with fine hinges, and moved them frame by frame under a camera. Her film The Adventures of Prince Achmed (1926) is the oldest surviving full-length animated film. In India, shadow puppet theatre has its own forms. Tholpavakoothu in Kerala is played in temples, using leather puppets and lamps, to tell the Kamba Ramayanam. Togalu Gombeyatta in Karnataka, Tholu Bommalata in Andhra Pradesh, and Ravana Chhaya in Odisha are others, and each uses its own style of puppets, music and stories.",
+     "credit": "These art forms were kept alive by families of puppeteers, who passed on the skills from generation to generation, often with little money. Among those who worked with her on Achmed were her husband Carl Koch and the artists Walter Ruttmann and Berthold Bartosch. Women who made early animation are often missing from film histories."
+    },
+    {
+     "type": "history",
+     "title": "The shadow who was a wife, and the shadow plays of Asia",
+     "text": "In the Puranas there is a story that Sanjna, the wife of Surya the Sun, found his light too strong. She left her shadow, Chhaya, to take her place, and Chhaya lived with Surya and had children. The Greek thinker Plato told another famous story, of people who see only shadows on a cave wall and think that is the whole world. Shadow plays go back a very long way in Asia: Wayang kulit of Java was recognised by UNESCO in 2003. Exactly when shadow theatre began, and where, is not known for certain.",
+     "when": "a very long time ago to now"
+    },
+    {
+     "type": "open",
+     "q": "What is a shadow: a thing, or nothing at all?",
+     "views": [
+      {
+       "who": "The philosopher Roberto Casati",
+       "view": "In his book on shadows, he argues that shadows are real: we see them, point at them, follow them, count them, and say how big they are. We learn from them."
+      },
+      {
+       "who": "A physicist's view",
+       "view": "A shadow is a place where light has been blocked, so it is an absence, not something that exists by itself. Nothing flows from the shadow."
+      },
+      {
+       "who": "The stories",
+       "view": "In many stories, a shadow is something more: Chhaya in Indian tradition, and people in many places have believed a shadow carries something of the person. A good shadow play makes the audience feel that shadows are alive."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write or draw your show: the story, the three acts, the puppets, and the sizes of the puppet and its shadow. Add one page: the most surprising thing you learned about light, and one question you still have.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Light Book",
+  "closing": "By the end your child has a book in their own hand: a record of a shadow stick through a day, a pinhole camera with its measurements, a mirror-bounce rule and a kaleidoscope pattern, a bent pencil and the depth sum, a lens picture of a window with its focal length and a blind spot test, a home rainbow, paint and light mixes, a tree measured by its shadow, a coin-and-Moon sum and the time light takes from the Sun, two cups of sprouts grown in light and dark, a star count from a dark and a bright place, and a real shadow play and light show performed for the family. They also have a list of questions science has not yet settled."
+ }
+}

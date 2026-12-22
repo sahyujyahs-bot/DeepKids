@@ -1,0 +1,2899 @@
+{
+ "id": "society",
+ "name": "Society & Rules",
+ "for": [
+  "Society & Rules",
+  "Politics"
+ ],
+ "match": [
+  "rules",
+  "law",
+  "laws",
+  "society",
+  "politics",
+  "government",
+  "vote",
+  "voting",
+  "election",
+  "constitution",
+  "rights",
+  "democracy",
+  "justice",
+  "panchayat"
+ ],
+ "about": "Twelve sittings for a child who asks who makes the rules and whether they are fair: why groups need rules, how votes are counted and why the method changes the winner, how India's Constitution was made and by whom, panchayats, courts, how a bill becomes a law, children's rights, taxes and budgets, people who changed unfair rules, telling news from rumour, and disagreeing well. Every sitting has something real to do at home or on the street, takes no side between parties, leaders, faiths or nations, and the journey ends with the child's family writing and signing a constitution of their own.",
+ "sessions": [
+  {
+   "id": "rules",
+   "n": 1,
+   "title": "Would a game be better with no rules?",
+   "question": "Rules stop me doing what I want. So why does every game, every home and every country have them, and who gets to make them?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last game you played: kabaddi, hide-and-seek, ludo, cricket in the lane. Somebody said 'that's not allowed' at least once. Now think where that rule came from. Nobody in your lane wrote the rules of hide-and-seek, yet everybody knows them, and you have probably changed one yourselves ('the terrace is out of bounds'). Today you play a game with no rules, then make the rules, and find out what a rule really is.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 66H110"
+       ],
+       [
+        "cut",
+        "M60 20V66"
+       ],
+       [
+        "fill",
+        "M27 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "fill",
+        "M25 60V50a6 6 0 0 1 12 0V60Z"
+       ],
+       [
+        "fill",
+        "M85 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "fill",
+        "M83 60V50a6 6 0 0 1 12 0V60Z"
+       ],
+       [
+        "red",
+        "M56 30a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "thin",
+        "M40 40Q50 26 56 29M64 29Q72 26 80 40"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "the line is a rule"
+       ],
+       [
+        31,
+        74,
+        "player"
+       ],
+       [
+        89,
+        74,
+        "player"
+       ]
+      ],
+      "caption": "Two players on either side of a line drawn on the ground, with a ball between them. The line means something only because both players agree that it does."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The game with no rules",
+     "need": "A soft ball or a scrunched ball of paper, a pencil and paper, and one or two other people of any age.",
+     "steps": [
+      {
+       "t": "Round one. Say only this: 'Here is a ball. The aim is to win.' Start a timer for one minute and play. Do not explain anything else, even if people ask."
+      },
+      {
+       "t": "Stop and talk. What did people do? Did anyone ask 'How do I win?' Did anyone make up a rule on the spot? Give round one a fun score from 1 to 5."
+      },
+      {
+       "t": "Round two. Each player secretly writes one rule on a slip. Read them all out and play for two minutes with every rule at once, even if they clash. Give it a fun score."
+      },
+      {
+       "t": "Round three. Sit together and choose three rules that everyone will follow. Notice HOW you chose: did the oldest decide, did the loudest decide, did you vote, or did you talk until all agreed? Write the three rules down and play for three minutes. Give it a fun score."
+      },
+      {
+       "t": "Last, change one rule so that the youngest or slowest player has a fair chance: a shorter throw, an extra turn, a bigger target. Play once more. Was the game better or worse for everyone?"
+      }
+     ],
+     "record": [
+      {
+       "k": "fun0",
+       "label": "Fun score with no rules (1 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "fun3",
+       "label": "Fun score with three agreed rules (1 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "howChosen",
+       "label": "How we chose the rules (one decided, vote, or all agreed)",
+       "unit": ""
+      }
+     ],
+     "safety": "Play away from glass, the stove and the stairs."
+    },
+    {
+     "type": "predict",
+     "q": "About a hundred years ago in Switzerland, Jean Piaget sat down with children playing marbles and asked the older ones, aged about ten to twelve: 'Could you change the rules of this game?' What did most of them say?",
+     "options": [
+      "No. The rules come from grown-ups and can never be changed",
+      "Yes, if all the players agree to the change",
+      "Marbles has no rules"
+     ],
+     "answer": 1,
+     "why": "The older children told him a rule is an agreement among players, so the players may change it if everyone agrees. The youngest children he asked said the rules were ancient and untouchable (even while they broke them happily). If you chose the first answer, you answered like many of the five-year-olds Piaget met, and like many grown-ups who think laws fell from the sky. Later researchers, among them Judith Smetana and Elliot Turiel from the 1980s on, found that even three- and four-year-olds can tell two kinds of rule apart: 'do not hit' is wrong even if a teacher allows it, but 'no pyjamas at school' is only a custom that people could change."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of rules in the game",
+      "min": 0,
+      "max": 30,
+      "start": 3,
+      "unit": "rules",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No rules. Nobody knows what counts as winning, so there is nothing to try for. The strongest or the loudest simply takes the ball."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "One or two rules. Now there is a game: an aim, and one thing you may not do. But arguments start quickly, because many situations are not covered."
+       },
+       {
+        "at": [
+         3,
+         7
+        ],
+        "say": "A handful of rules. Enough to settle most arguments, few enough to remember. Most street games in the world live here."
+       },
+       {
+        "at": [
+         8,
+         15
+        ],
+        "say": "Many rules. Fair in more situations, but new players need time to learn, and somebody has to remember them all. Games like cricket and chess need a rule book and a referee."
+       },
+       {
+        "at": [
+         16,
+         30
+        ],
+        "say": "A great many rules. Every case is covered, but nobody can hold them all in their head. Now you need people whose job is to know the rules. In a country those people are lawyers and judges."
+       }
+      ]
+     },
+     "do": "Slide from 0 up to 30. At each stop, think of a game you know with about that many rules.",
+     "see": "Too few rules and the game falls apart. Too many and only experts can play. Every group, from four friends to a country of 140 crore people, has to find its own place on this slider. Your fun scores, {fun0} and {fun3}, are two points on it."
+    },
+    {
+     "type": "know",
+     "title": "A rule is an agreement",
+     "text": "A rule is a promise about what we will all do, made so that people can do something together. Without the rule 'drive on the left', no one could use a road. The rule takes away one freedom (to drive where you like) and gives back a bigger one (to arrive alive).\n\nRules come in kinds. Rules of a game last as long as the game. Customs are things people do because their families and neighbours do, such as taking off slippers at the door. Nobody wrote them, and they differ from house to house and place to place. Laws are rules that a whole society makes through an agreed method, writes down, and backs with courts and police.\n\nA good question to ask of any rule is the one you met in round three: who made this, and who was in the room? A rule made by one person for everyone else is an order. A rule made by the people who must live under it is an agreement. Through most of history, most rules were made by a few people: kings, landowners, priests, elders, and nearly always men. Much of this journey is about how that changed, and where it has not changed yet.\n\nA second question: who does this rule help, and who does it cost? Your last change, for the youngest player, shows that the same rule for everyone is not always fair to everyone.",
+     "unit": "sci.me-and-others.playing-fair"
+    },
+    {
+     "type": "know",
+     "title": "Other animals keep rules too",
+     "text": "Humans are animals, and we are not the only animals who live by rules.\n\nWatch two dogs about to play. One drops her chest to the ground with her tail up. This is the play bow, and it means 'what comes next is play, not a fight'. Marc Bekoff, who watched dogs, wolves and coyotes at play for many years in the United States, found that the bigger animal often holds back her strength and lets the smaller one win sometimes, and that a young coyote who bites too hard or cheats finds the others will not play with her.\n\nOn coral reefs, small fish called cleaner wrasse eat pests off the skin of bigger fish. A cleaner would rather bite a tasty bit of the big fish's own skin. Redouan Bshary and his team found that a big fish who is bitten chases the cleaner or swims away to another cleaner, and that cleaners behave better when other fish are watching.\n\nElephant families follow the oldest female, who remembers where water is in a drought. Hens sort out who eats first, and then mostly stop fighting about it.\n\nWhat we know so far: many animals who live in groups have ways of saying what is allowed and ways of answering a cheat. Whether a wolf or a fish feels anything like our sense of 'that's unfair' is not known. The open question below is about that.",
+     "unit": "sci.animal-behaviour.animal-societies"
+    },
+    {
+     "type": "people",
+     "who": "Elinor Ostrom, and the farmers and forest villages she learned from",
+     "when": "Ostrom lived 1933 to 2012; her best-known book came out in 1990",
+     "where": "United States; Nepal, India, Kenya, Switzerland, Spain and many more places",
+     "text": "In 1968 a scientist named Garrett Hardin wrote that anything shared by everyone, such as a grazing field, a forest or a fishing ground, is sure to be ruined, because each person will take a little too much. The only cures, many people concluded, were to sell the shared thing to private owners or to have the government run it.\n\nElinor Ostrom did something simple: she went and looked. She and her students studied hundreds of real places where ordinary people had shared water, forests and pastures for generations without ruining them. In Nepal her team compared canals that farmers had built and run themselves with canals built by government engineers. The farmers' own canals were rougher, but they often delivered water more fairly and grew more crops, because the farmers had made the rules, watched one another, and fixed quarrels quickly.\n\nShe found the same things in place after place: clear edges (who may use this), rules made by the users themselves, someone keeping watch, small punishments first, and a quick, cheap way to settle arguments. In 2009 she became the first woman to receive the Nobel prize in economics.\n\nIndia is full of what she described. In the hills of Uttarakhand, villages have run their own forest councils, the van panchayats, under rules first set down in 1931 after years of protest against the colonial forest department. In Tamil Nadu, the old custom called kudimaramathu had each village clean and mend its own water tank together.",
+     "credit": "Ostrom always said the knowledge belonged to the farmers, herders and fishers who had worked out these rules long before any professor arrived. Their names are mostly not recorded."
+    },
+    {
+     "type": "open",
+     "q": "Is a sense of fairness born in us, or do we learn it?",
+     "views": [
+      {
+       "who": "Sarah Brosnan and Frans de Waal, who studied capuchin monkeys in 2003",
+       "view": "Two monkeys did the same small job. One was paid with cucumber and the other with a grape, which capuchins like far more. The one who got cucumber often refused her pay or threw it out. They concluded that a dislike of unequal pay is older than humans."
+      },
+      {
+       "who": "Other researchers who repeated such tests with chimpanzees and other apes",
+       "view": "Some found no such effect, and argued that the animal may simply be disappointed at seeing a grape and not getting one, without comparing herself to her partner at all. The tests are still argued over."
+      },
+      {
+       "who": "Katherine McAuliffe, Peter Blake and colleagues, who tested children in seven countries, India among them (2015)",
+       "view": "Children everywhere refused a deal that gave them less than another child. But refusing a deal that gave them MORE appeared only in some societies, and only in older children. So part of fairness seems to come early and everywhere, and part is learned from the people around us."
+      },
+      {
+       "who": "Joseph Henrich and a team who played sharing games in fifteen small societies around the world (2001)",
+       "view": "What people thought a fair share was differed widely from place to place, and followed how people in that place lived and traded. Fairness, on this view, is mostly rules we learn."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Start your book. Write the three rules your players agreed on, and how you chose them ({howChosen}). Then write one rule in your home or lane that you think is fair, and one you would change. For the one you would change, write who made it and who was in the room.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "votes",
+   "n": 2,
+   "title": "Eleven ballots, three winners",
+   "question": "When we cannot all agree, what is the fairest way for a group to choose?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the last session you noticed how your rules got chosen: {howChosen}. Today is about that 'how'. Eleven people in one family are choosing Sunday's outing: a hill walk, the museum or a picnic by the lake. Each person writes all three in order. The picture shows only their first choices: hill 5, museum 4, lake 2. The hill has the most. But 5 out of 11 is less than half. Six people wanted something else more. Is the hill really what this family wants?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M15 68H105"
+       ],
+       [
+        "fill",
+        "M24 18H44V68H24Z"
+       ],
+       [
+        "fill",
+        "M50 28H70V68H50Z"
+       ],
+       [
+        "fill",
+        "M76 48H96V68H76Z"
+       ],
+       [
+        "cut",
+        "M10 13H110"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        75,
+        "Hill"
+       ],
+       [
+        60,
+        75,
+        "Museum"
+       ],
+       [
+        86,
+        75,
+        "Lake"
+       ],
+       [
+        34,
+        24,
+        "5"
+       ],
+       [
+        60,
+        34,
+        "4"
+       ],
+       [
+        86,
+        44,
+        "2"
+       ],
+       [
+        84,
+        9,
+        "half of 11 is here"
+       ]
+      ],
+      "caption": "A bar graph of first choices from eleven voters: hill 5, museum 4, lake 2. A dashed line above all three bars marks five and a half, which is half of eleven. No bar reaches it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count the same slips four ways",
+     "need": "Eleven small slips of paper, a pencil, a table. For the last step, three people or more (phone calls count).",
+     "steps": [
+      {
+       "t": "Make the eleven ballots. On 5 slips write 'Hill, Lake, Museum' from top to bottom. On 4 slips write 'Museum, Lake, Hill'. On 2 slips write 'Lake, Museum, Hill'. The top line is that voter's first choice."
+      },
+      {
+       "t": "Count 1, most first choices. Sort the slips into piles by the top line only. Which pile is biggest?"
+      },
+      {
+       "t": "Count 2, knock-out. Take away the smallest pile. Look at the second line on each of those slips and move the slip to that pile. Which of the two piles is bigger now?"
+      },
+      {
+       "t": "Count 3, points. Every slip gives 2 points to its top line, 1 to its middle line and 0 to its bottom line. Add up the points for each outing."
+      },
+      {
+       "t": "Count 4, face to face. Take two outings at a time and ignore the third. For Hill against Lake, count the slips where Hill is written above Lake, and the slips where Lake is above Hill. Do the same for Lake against Museum and for Museum against Hill. Does one outing beat both the others?"
+      },
+      {
+       "t": "Now a real vote. Pick a small real decision with three options, ask at least three people to rank them on slips, and count it all four ways."
+      }
+     ],
+     "record": [
+      {
+       "k": "w1",
+       "label": "Winner by most first choices",
+       "unit": ""
+      },
+      {
+       "k": "w2",
+       "label": "Winner by knock-out",
+       "unit": ""
+      },
+      {
+       "k": "w3",
+       "label": "Winner by points",
+       "unit": ""
+      },
+      {
+       "k": "w4",
+       "label": "Winner face to face (or 'none')",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Three friends rank three snacks. Asha writes: murukku, banana chips, peanuts. Bhavani writes: banana chips, peanuts, murukku. Chitra writes: peanuts, murukku, banana chips. Counted face to face, which snack beats both the others?",
+     "options": [
+      "Murukku",
+      "Banana chips",
+      "None of them: they go round in a circle"
+     ],
+     "answer": 2,
+     "why": "Murukku beats banana chips 2 to 1 (Asha and Chitra put it higher). Banana chips beat peanuts 2 to 1. And peanuts beat murukku 2 to 1. Round and round, like stone, paper, scissors. Each friend is perfectly sensible, yet the group has no favourite. A French mathematician, Nicolas de Condorcet, found this loop in 1785, and it is named after him. If you picked a snack, your sum for that pair was right. You only needed to check the third pair too."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🗳️",
+      "total": 11,
+      "pick": "the eleven ballots, as you sort each one into a pile",
+      "caption": "Eleven ballot papers to tap, one for each slip you sort."
+     },
+     "do": "Lay out your eleven slips. For each count, tap a ballot here every time you place a slip on a pile, so that none is counted twice or missed.",
+     "see": "Every count uses all eleven slips, and no voter changes a single word. Only the rule for reading the slips changes, and the winner changes with it.",
+     "wish": "Eleven ballot cards, each showing its three ranked choices. Four buttons: 'Most first choices', 'Knock-out', 'Points' and 'Face to face'. Pressing one makes the cards slide into piles step by step (for points, coins drop into three jars; for face to face, three small two-way contests are shown in turn) and the winner lights up. Running all four shows Hill, Museum, Lake and Lake from the same cards."
+    },
+    {
+     "type": "know",
+     "title": "Every way of counting has a price",
+     "text": "Most first choices. Quick, and anyone can check it. India fills each seat in the Lok Sabha and the state assemblies this way: whoever gets the most votes in a place wins, even with fewer than half. Its price is what you saw: a winner whom most voters did not choose.\n\nKnock-out. The weakest option is removed and those votes pass on, until someone has a majority. Australia and Ireland vote like this, and so do the people who elect India's President. Its price: the lake, which nobody disliked, went out first.\n\nPoints. Good for finding the choice most people can live with. Its price: voters can cheat by putting a strong rival last on purpose.\n\nFace to face. If one option beats every other, it is hard to argue against. Its price is the snack loop: sometimes there is no such option.\n\nThere are ways without any counting, too. Drawing lots gives every name the same chance, and nobody can buy a lot. Talking until all agree, called consensus, leaves no losers but can take very long. You will try that in session 11.\n\nOther animals also decide together. In Botswana, Reena Walker, Neil Jordan and their team (2017) watched packs of African wild dogs getting ready to hunt. The more dogs sneezed, the more likely the pack was to set off, and when the leading pair had not started things, about ten sneezes were needed. The team says honestly that they cannot be sure a sneeze means 'yes'. Among African buffalo, Herbert Prins reported that the grown females stand up, gaze in one direction and lie down again, and at dusk the herd moves off in about the direction most of them faced. If you have done the Debates journey, you have already met the honeybee scouts who choose a new home.",
+     "unit": "sci.animal-behaviour.animal-communication"
+    },
+    {
+     "type": "math",
+     "title": "The four counts, worked",
+     "text": "Write the ballots as three groups. H is the hill, M the museum, L the lake. 5 slips say H, L, M. 4 slips say M, L, H. 2 slips say L, M, H. A majority means more than half. Half of 11 is 5 and a half, so a majority of 11 is 6.",
+     "worked": [
+      {
+       "t": "Most first choices:",
+       "eq": "H 5, M 4, L 2. Hill wins, without a majority"
+      },
+      {
+       "t": "Knock-out: L is smallest and goes out. Both its slips have M next.",
+       "eq": "M: 4 + 2 = 6, H: 5. Museum wins"
+      },
+      {
+       "t": "Points for H: top of 5 slips, bottom of 6.",
+       "eq": "5 × 2 + 6 × 0 = 10"
+      },
+      {
+       "t": "Points for M: top of 4, middle of 2, bottom of 5.",
+       "eq": "4 × 2 + 2 × 1 = 10"
+      },
+      {
+       "t": "Points for L: top of 2, middle of 9.",
+       "eq": "2 × 2 + 9 × 1 = 13. Lake wins"
+      },
+      {
+       "t": "Face to face, Lake against Hill: the 4 M-slips and the 2 L-slips put L above H.",
+       "eq": "L 6, H 5"
+      },
+      {
+       "t": "Face to face, Lake against Museum: the 5 H-slips and the 2 L-slips put L above M.",
+       "eq": "L 7, M 4. Lake beats both"
+      },
+      {
+       "t": "Check the points: each slip gives 2 + 1 + 0 = 3, and there are 11 slips.",
+       "eq": "11 × 3 = 33 and 10 + 10 + 13 = 33"
+      }
+     ],
+     "ask": [
+      {
+       "q": "For a group of 20, how many is a majority? And for a group of 21?",
+       "a": "11 for both. Half of 20 is 10, so more than half is 11. Half of 21 is 10 and a half, so more than half is also 11.",
+       "hint": "Halve the number, then take the next whole number above that."
+      },
+      {
+       "q": "In your own real vote the winners were {w1}, {w2}, {w3} and {w4}. Were they all the same?",
+       "a": "With a clear favourite, all four counts agree. They pull apart when first choices are split and one option is many people's second choice, as the lake was.",
+       "hint": "Look for an option that few put first and hardly anyone put last."
+      },
+      {
+       "q": "A candidate wins a seat with 35 votes out of every 100. How many out of every 100 voted for someone else?",
+       "a": "65. That is nearly two voters in every three.",
+       "hint": "100 − 35."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Ramon Llull, Jean-Charles de Borda, Nicolas de Condorcet and Kenneth Arrow",
+     "when": "Llull about 1232 to 1316; Borda's method 1770; Condorcet's essay 1785; Arrow's proof 1951",
+     "where": "Majorca; France; United States",
+     "text": "The points count is named after Borda, a French naval engineer, and the face-to-face count after Condorcet, who thought Borda's method could be cheated. The two argued about it in the French Academy of Sciences. Long before either, Ramon Llull of Majorca had described face-to-face counting for choosing the head of a convent of nuns. His writing on it lay unnoticed in libraries until 2001.\n\nIn 1951 Kenneth Arrow, then a student, asked whether some cleverer rule could escape all these troubles. He wrote down a short list of things any fair rule for ranked ballots ought to do, each of which sounds obvious, and proved that with three or more options no rule can do all of them at once. He later received the Nobel prize in economics. His proof does not say voting is useless. It says every group must choose which trouble it would rather live with.",
+     "credit": "Condorcet also wrote, in 1790, that women should have the same right to vote as men, at a time when almost nobody in power agreed. His wife, Sophie de Grouchy, was a writer and translator in her own right, and the gatherings she hosted were where many of these ideas were argued out."
+    },
+    {
+     "type": "history",
+     "title": "A pot of palm leaves, and 17 crore voters",
+     "text": "On the stone wall of a temple hall at Uthiramerur, near Kanchipuram in Tamil Nadu, inscriptions from about 1,100 years ago, in the time of the Chola king Parantaka I, set out how the village filled its committees for tanks, gardens and accounts. Each ward wrote names on palm-leaf tickets. The tickets went into a pot, the pot was shaken before the whole assembly, and, as the inscription is usually translated, a young boy who could not know what was inside drew one out. The system is called kudavolai, 'pot and leaf'. It was drawing lots, not voting. And the rules for whose name could go in were narrow: a man, between 35 and 70, owning land and a house, and learned in the sacred texts. Every woman and most of the men of the village were shut out.\n\nIn 1950 India did something no large country had done at its birth: the Constitution gave the vote to every adult, woman or man, rich or poor, able to read or not, all at once. The first general election ran from October 1951 to February 1952, with about 17 crore people on the rolls. Most could not read, so the first Chief Election Commissioner, Sukumar Sen, had each candidate given a picture symbol and a separate ballot box. One hard fact: many women had been written down only as 'wife of' or 'mother of' some man. Sen ruled that a voter must be listed under her own name, and close to 28 lakh women were left off the rolls that first time. They were added in later elections.\n\nThe ink mark on a voter's finger has been used since 1962, and the voting age came down from 21 to 18 in 1989.",
+     "when": "About 920 CE; 1951 to 1952; 1989"
+    },
+    {
+     "type": "open",
+     "q": "India counts 'most votes wins the seat'. Would another way be fairer?",
+     "views": [
+      {
+       "who": "Dr B. R. Ambedkar and most of the Constituent Assembly, in 1949",
+       "view": "Most-votes-wins is simple enough for every voter to understand and check, in a country where most people could not then read, and it usually produces a government that can last."
+      },
+      {
+       "who": "Members who argued against them in the Assembly, such as Kazi Syed Karimuddin",
+       "view": "Seats should be shared out in proportion to votes, so that a group with one-fifth of the votes gets about one-fifth of the seats. Otherwise small groups spread across many places may win nothing at all."
+      },
+      {
+       "who": "Countries such as Germany, South Africa, Sri Lanka and New Zealand",
+       "view": "They use proportional or mixed systems. Supporters say fewer votes are wasted. Critics say such systems often need several parties to bargain before a government can form, which voters cannot control."
+      },
+      {
+       "who": "Kenneth Arrow's proof",
+       "view": "No ranked system escapes every trouble. The honest question is not 'which is perfect' but 'which fault can we best live with here'."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the bar graph of the eleven first choices. Under it write the four winners in a row. Then write which count you would choose for your own family's decisions, and the price you are willing to pay for it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "making",
+   "n": 3,
+   "title": "Who wrote India's rule book?",
+   "question": "My game needed three rules. How do you write the rules for a whole country, and who gets to write them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Your game in session 1 had three rules, and it took a few minutes to agree on them. On 9 December 1946, about 200 people sat down in a hall in Delhi to begin writing the rules for a country of more than 30 crore people, speaking hundreds of languages, following many faiths, a country that had been ruled from Britain and was about to be free, and was about to be divided. They were called the Constituent Assembly. Today you meet them, read the first sentence they wrote for you, and see how long it took.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M38 14H82V66H38Z"
+       ],
+       [
+        "dark",
+        "M38 14H44V66H38Z"
+       ],
+       [
+        "thin",
+        "M50 26H76M50 33H76M50 40H76M50 47H68"
+       ],
+       [
+        "cut",
+        "M8 74H112"
+       ],
+       [
+        "red",
+        "M12 71V77M108 71V77"
+       ]
+      ],
+      "text": [
+       [
+        62,
+        21,
+        "WE, THE PEOPLE"
+       ],
+       [
+        14,
+        69,
+        "1946"
+       ],
+       [
+        106,
+        69,
+        "1950"
+       ],
+       [
+        60,
+        79,
+        "nearly three years of work"
+       ]
+      ],
+      "caption": "A thick book whose first page begins 'We, the people'. Under it a line runs from 1946 to 1950: nearly three years of work."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Read the first sentence, and copy one line as the calligrapher did",
+     "need": "Paper, a pencil or pen, a watch or phone timer, and a grown-up to read with.",
+     "steps": [
+      {
+       "t": "Read the Preamble aloud together, slowly. Here it is: 'WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC and to secure to all its citizens: JUSTICE, social, economic and political; LIBERTY of thought, expression, belief, faith and worship; EQUALITY of status and of opportunity; and to promote among them all FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation; IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.'"
+      },
+      {
+       "t": "It is one single sentence. Find who is speaking (the first three words) and what they do (the last few words). Everything in between is a promise."
+      },
+      {
+       "t": "Find the four big promises: justice, liberty, equality, fraternity. Fraternity means treating one another as members of one family. For each, say one place you saw it kept or broken this week, at home or on your street."
+      },
+      {
+       "t": "The whole Constitution was written out by hand, in flowing letters, by a calligrapher named Prem Behari Narain Raizada. Copy the words 'We, the people of India' in your most beautiful writing while someone times you."
+      },
+      {
+       "t": "Ask the oldest person you can reach, in person or by phone: 'What do you remember of the first time you voted?' Write down one thing they say."
+      }
+     ],
+     "record": [
+      {
+       "k": "copySecs",
+       "label": "Seconds to copy five words beautifully",
+       "unit": "s"
+      },
+      {
+       "k": "bigWord",
+       "label": "The promise that matters most to me (one word)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "From its first meeting to the day the Constitution was adopted, how long did the Constituent Assembly take?",
+     "options": [
+      "About three weeks",
+      "About three months",
+      "Nearly three years"
+     ],
+     "answer": 2,
+     "why": "From 9 December 1946 to 26 November 1949: two years, eleven months and about eighteen days. The draft was printed and opened to the public for months, thousands of changes were proposed, and every article was read out, argued over and voted on. If you guessed weeks or months, think of your own three rules: now picture 395 of them, with around 300 people in the room, each speaking for lakhs of others."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Months since the first meeting (December 1946)",
+      "min": 0,
+      "max": 37,
+      "start": 0,
+      "unit": "months",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "December 1946 and January 1947. The Assembly meets on 9 December. Jawaharlal Nehru proposes the aims: a free republic, with justice, equality and freedom for all, and protection for minorities. The aims are agreed on 22 January 1947."
+       },
+       {
+        "at": [
+         2,
+         7
+        ],
+        "say": "February to July 1947. Committees get to work on rights, on the states, on minorities. On 22 July the Assembly adopts the national flag."
+       },
+       {
+        "at": [
+         8,
+         9
+        ],
+        "say": "August 1947. Independence at midnight on 14 August, and Partition. Hansa Mehta presents the flag to the Assembly on behalf of the women of India. On 29 August a Drafting Committee of seven is chosen, with Dr B. R. Ambedkar in the chair."
+       },
+       {
+        "at": [
+         10,
+         13
+        ],
+        "say": "October 1947. B. N. Rau, the Assembly's adviser, finishes a first full draft, built from the committees' decisions and his study of many countries' constitutions. The Drafting Committee starts going through it line by line."
+       },
+       {
+        "at": [
+         14,
+         22
+        ],
+        "say": "February 1948. The Drafting Committee's Draft Constitution is printed and published. For about eight months anyone in India may read it and send in comments."
+       },
+       {
+        "at": [
+         23,
+         34
+        ],
+        "say": "November 1948 to October 1949. Ambedkar presents the draft on 4 November 1948. Article by article, the Assembly argues, amends and votes. More than 7,000 changes are proposed and over 2,000 are taken up."
+       },
+       {
+        "at": [
+         35,
+         36
+        ],
+        "say": "November 1949. On 25 November Ambedkar gives his closing speech, with thanks and warnings. On 26 November the Constitution is adopted. That date is now Constitution Day."
+       },
+       {
+        "at": [
+         37,
+         37
+        ],
+        "say": "January 1950. Members sign the hand-written copies on 24 January. On 26 January 1950 the Constitution comes into force, and India is a republic."
+       }
+      ]
+     },
+     "do": "Slide slowly from month 0 to month 37. Stop wherever the words change and read them out.",
+     "see": "Most of the time went into two things: letting the public read the draft, and arguing over each article in the open. The slow parts were the parts where the most people had a say."
+    },
+    {
+     "type": "know",
+     "title": "A rule book for the rule-makers",
+     "text": "A constitution is the rule about rules. Ordinary laws tell people what they may and may not do. A constitution tells the government what IT may and may not do: who can make a law, how, who can strike a law down, and what no government may ever take from a person.\n\nIndia's Constitution came out of the freedom struggle. People who had been jailed for speaking, kept out of temples and schools by caste, or denied the vote for being women or poor, now wrote down that these things must not happen again. The Assembly also read widely. Much of the machinery came from the Government of India Act of 1935. The idea of rights that courts must protect was sharpened by the United States; the 'directive principles', goals the government should work towards, by Ireland; the parliamentary system by Britain. When critics called this borrowing, Ambedkar answered that nobody owns the basic ideas of a constitution, and that what matters is fitting them to the country.\n\nThree honest notes. First, the Assembly was not chosen by all Indians. Its members were picked by provincial assemblies that only a small share of adults had been allowed to elect. Critics said so at the time. Second, the words 'socialist', 'secular' and 'integrity' in the Preamble were not there in 1949. They were added in 1976, during the Emergency, and people still argue about whether they should have been added in that way. In 2024 the Supreme Court declined to remove them. Third, the Constitution was written to be changed. It has been amended more than a hundred times.",
+     "unit": "sci.india.freedom-struggle"
+    },
+    {
+     "type": "know",
+     "title": "Six families of rights, and eleven duties",
+     "text": "Part III of the Constitution lists the fundamental rights. A government that breaks one can be taken to court. They come in six families.\n\nEquality: the law treats everyone alike. No one may be kept out of a shop, well, road or job for their religion, caste, sex or birthplace. Untouchability is abolished (Article 17). Freedom: to speak, to meet peacefully, to form groups, to move and live anywhere in India, to do any lawful work; and no one may be deprived of life or liberty except by law. Against exploitation: no forced labour, and no child under 14 in a factory, a mine or other dangerous work. Freedom of religion: to follow, practise and spread any faith, or none. Culture and education: every group may keep its language and script and run its schools. And the right to go straight to the Supreme Court if any of these is broken (Article 32). Ambedkar called that last one the heart and soul of the whole Constitution, because a right you cannot enforce is only a wish.\n\nNone of these is unlimited. Freedom of speech, for example, can be limited by law for reasons the Constitution names, such as public order or another person's good name, and courts decide whether a limit is reasonable. The list has changed too: a right to property was taken out of this Part in 1978, and a right to education for every child from 6 to 14 was added in 2002.\n\nDuties were not in the 1950 Constitution. Ten were added in 1976 and an eleventh in 2002. Among them: to respect the Constitution, to promote harmony among all the people of India, to give up practices that insult the dignity of women, to protect forests, lakes, rivers and wild life and have compassion for living creatures, to develop a scientific temper and the spirit of asking questions, and for parents to see that their children go to school. A court can enforce a right. It cannot, in general, punish you for not doing a duty, and people disagree about whether it should be so.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "people",
+     "who": "The fifteen women of the Assembly, among them Dakshayani Velayudhan, Hansa Mehta, Durgabai Deshmukh, Ammu Swaminathan, Begum Aizaz Rasul, Annie Mascarene and Renuka Ray",
+     "when": "The Assembly sat from 1946 to 1950",
+     "where": "They came from Kochi, Palakkad, Thiruvananthapuram, Rajahmundry, Bombay, Lucknow, Bengal and elsewhere",
+     "text": "Of roughly 300 members, fifteen were women. Here are seven.\n\nDakshayani Velayudhan (1912 to 1978) was born on the island of Mulavukad near Kochi into the Pulaya community, whom caste rules had barred from public roads and schools. She is remembered as among the first Dalit women in India to take a college degree. At 34 she was the youngest member and the only Dalit woman in the Assembly. She argued that ending untouchability needed more than a line in a book: it depended on how people would behave afterwards.\n\nHansa Mehta (1897 to 1995), from Gujarat, worked on the committee that wrote the fundamental rights. In the same years she sat on the United Nations commission that wrote the Universal Declaration of Human Rights. Its first line was to begin 'All men are born free and equal'. She argued that in many countries 'men' would be read to leave women out. It became 'All human beings'.\n\nDurgabai Deshmukh (1909 to 1981), from Rajahmundry in Andhra, had gone to jail in the salt satyagraha, studied law afterwards and founded the Andhra Mahila Sabha. In the Assembly she spoke often on courts and judges.\n\nAmmu Swaminathan (1894 to 1978), from Palakkad in Kerala, never went to school and was taught at home. She told the Assembly that the world could no longer say India denied her women equal rights, and she also complained that the Constitution was too long to carry in a pocket.\n\nBegum Aizaz Rasul (1909 to 2001), the only Muslim woman member, argued against separate reserved seats for religious minorities, saying they would keep communities apart. Others in her own community disagreed with her.\n\nAnnie Mascarene (1902 to 1963), a lawyer from Thiruvananthapuram, had been jailed several times in the struggle for elected government in Travancore. Renuka Ray (1904 to 1997), from Bengal, pressed for women's equal rights in inheritance and marriage.",
+     "credit": "For decades most schoolbooks named only the men of the Assembly. The other eight women were Sarojini Naidu, Rajkumari Amrit Kaur, Sucheta Kripalani, Vijaya Lakshmi Pandit, Purnima Banerjee, Kamla Chaudhry, Leela Roy and Malati Choudhury."
+    },
+    {
+     "type": "people",
+     "who": "Dr B. R. Ambedkar, B. N. Rau, S. N. Mukherjee and the Drafting Committee",
+     "when": "Ambedkar 1891 to 1956; Rau 1887 to 1953",
+     "where": "Ambedkar was born at Mhow in today's Madhya Pradesh; Rau at Mangaluru in Karnataka",
+     "text": "Bhimrao Ambedkar was born into the Mahar community, treated as untouchable. As a schoolboy he had to sit apart on a sack he carried from home, and could drink water only if someone of a higher caste poured it for him. He went on to earn doctorates in New York and London. As chairman of the Drafting Committee he explained and defended the draft, article by article, for the better part of two years, often while unwell. Another member, T. T. Krishnamachari, told the Assembly that of the seven on the committee, one had resigned, one had died, others were away or ill, and so the load fell mostly on Ambedkar.\n\nBenegal Narsing Rau was a judge and civil servant, and the Assembly's Constitutional Adviser. He was not a member and had no vote. He wrote notes for the committees, travelled to the United States, Canada, Ireland and Britain to ask judges and scholars for advice, and by October 1947 had prepared the first full draft that the Drafting Committee then worked over. Surendra Nath Mukherjee, the chief draftsman, turned each decision into exact legal words.\n\nIn his last speech, on 25 November 1949, Ambedkar said the credit given to him did not really belong to him. Part, he said, belonged to Rau, who had prepared the rough draft; part to the committee members; and a larger share to Mukherjee.",
+     "credit": "The hand-written copy was lettered by Prem Behari Narain Raizada and decorated by Nandalal Bose and artists of Santiniketan. The Preamble page was designed by Beohar Rammanohar Sinha."
+    },
+    {
+     "type": "open",
+     "q": "Who should be called the maker of the Constitution?",
+     "views": [
+      {
+       "who": "The most widely held view in India",
+       "view": "Dr Ambedkar is its chief architect. He chaired the committee that shaped the final text, carried it through the Assembly, and gave it its concern for those whom society had kept down."
+      },
+      {
+       "who": "Some writers, more loudly in recent years",
+       "view": "B. N. Rau deserves that name, because the first complete draft was his. Others answer that a first draft is a base, and that the committees and the Assembly changed a great deal of it."
+      },
+      {
+       "who": "Ambedkar himself, on 25 November 1949",
+       "view": "He shared the credit out: to Rau, to Mukherjee, to the committee, and to the Assembly for its discipline."
+      },
+      {
+       "who": "Granville Austin, a historian who studied the Assembly's papers (1966)",
+       "view": "It was the work of many hands, and most big questions were settled by members talking until nearly all could agree, not by one side outvoting the other."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your hand-lettered 'We, the people of India'. Those five words took you {copySecs} seconds. The whole Constitution has well over a lakh of words: no wonder the calligrapher needed months. Under it write the promise you chose ({bigWord}) and why. Then make a page for one of the fifteen women: her name, where she came from, and one thing she argued for.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "panchayat",
+   "n": 4,
+   "title": "Who looks after our street?",
+   "question": "The streetlight outside is broken. Who is supposed to fix it, and can my family have a say?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "The Constitution you read about in the last session sets up a Parliament in Delhi. But Delhi does not know that the light outside your gate went out on Tuesday. The decisions closest to your life, about the tap, the drain, the lane, the rubbish, the anganwadi, are made much nearer home, by people your neighbours elected and whom you can walk up to and talk to. Today you find out who they are.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M44 6H76V20H44Z"
+       ],
+       [
+        "soft",
+        "M30 26H90V40H30Z"
+       ],
+       [
+        "paper",
+        "M14 46H106V60H14Z"
+       ],
+       [
+        "thin",
+        "M60 20V26M60 40V46"
+       ],
+       [
+        "cut",
+        "M6 68H114"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        15,
+        "District"
+       ],
+       [
+        60,
+        35,
+        "Block"
+       ],
+       [
+        60,
+        55,
+        "Village: gram panchayat"
+       ],
+       [
+        60,
+        76,
+        "gram sabha: every adult voter"
+       ]
+      ],
+      "caption": "Three boxes stacked like steps: the district council on top, the block council in the middle, the village's gram panchayat below. Under them all is a long line for the gram sabha, the meeting of every adult voter in the village."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Walk your street like a ward member",
+     "need": "A notebook, a pencil, and a grown-up to walk with for fifteen minutes.",
+     "steps": [
+      {
+       "t": "Walk one street or lane slowly, from end to end. List every shared thing that somebody must look after: streetlights, the road surface, drains, taps or a hand pump, rubbish bins, a park, a bus stop, trees, the water bowl someone keeps for birds and street dogs."
+      },
+      {
+       "t": "Count the streetlights. Come back at dusk, or ask a neighbour, to find how many of them work."
+      },
+      {
+       "t": "Mark each thing on your list: working well, needs repair, or missing."
+      },
+      {
+       "t": "Find out the name or number of your ward, and whether you live under a gram panchayat (a village), or a municipality or corporation (a town or city). An electricity bill, a property-tax receipt or a neighbour will tell you."
+      },
+      {
+       "t": "Ask two neighbours: 'Who is our ward member (or councillor, or panchayat president)?' Write the name if they know. Many grown-ups do not, and that is a finding too."
+      }
+     ],
+     "record": [
+      {
+       "k": "lightsOn",
+       "label": "Streetlights that work",
+       "unit": ""
+      },
+      {
+       "k": "lightsOff",
+       "label": "Streetlights that do not work",
+       "unit": ""
+      },
+      {
+       "k": "wardName",
+       "label": "My ward's name or number",
+       "unit": ""
+      }
+     ],
+     "safety": "Walk with a grown-up, keep to the edge of the road, and do not touch electric poles, wires or open drains."
+    },
+    {
+     "type": "predict",
+     "q": "A few times a year a village holds its gram sabha to look at the panchayat's plans and accounts. Who has the right to attend and speak?",
+     "options": [
+      "Only the elected members",
+      "Only the head of each household",
+      "Every adult on the village's voter list"
+     ],
+     "answer": 2,
+     "why": "Every adult voter of the village is a member of the gram sabha, by the Constitution itself. A daily-wage worker, a grandmother and a college student have the same right to stand up and ask where the money went. It is the one place in India's government where people decide directly and not through someone they elected. If you chose 'head of each household', that is how many village meetings worked for centuries, with one man speaking for each family. The law changed. In many places the habit is still catching up."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       6,
+       3
+      ],
+      "brushes": [
+       [
+        "Kept for women",
+        "cdf"
+       ],
+       [
+        "Open to anyone",
+        "cdgoal"
+       ]
+      ],
+      "mirror": false,
+      "cell": 1,
+      "unit": "seats"
+     },
+     "do": "This is a panchayat with 18 ward seats. Paint exactly one-third of them 'Kept for women' and the rest 'Open to anyone'. Check your count under the picture. Then repaint so that half are kept for women.",
+     "see": "One-third of 18 is 6. Half is 9. Remember that a woman may also stand for an open seat, so the seats kept for women are the least number of women there can be, never the most. At the next election the kept seats move to different wards, so that every ward takes its turn."
+    },
+    {
+     "type": "know",
+     "title": "Government in three layers, and a fourth under them",
+     "text": "In the countryside there are three layers. The gram panchayat looks after one village or a few small ones. Each ward of the village elects a member, and there is a head, called sarpanch, pradhan, mukhiya or president in different states. Above it is the block council, and above that the district council. Under all three is the gram sabha you just met.\n\nTowns and cities have municipalities and corporations in place of panchayats. Each ward elects a councillor, and the councillors together run the town, with a mayor or chairperson.\n\nThe Constitution lists what these bodies may be given charge of: 29 subjects for panchayats, among them drinking water, village roads, primary schools, health centres, street lighting, small irrigation and markets. How much real power and money they get is decided by each state, and it differs a great deal from state to state. Elections must be held every five years, run by a State Election Commission.\n\nSeats are kept for groups who were long shut out. Scheduled Castes and Scheduled Tribes get seats in proportion to their share of the people there. And not less than one-third of all seats, and of all the heads' posts, are kept for women. About twenty states have raised this to half. Bihar was the first, in 2006.\n\nNot every place follows this pattern. Nagaland, Meghalaya, Mizoram and some hill areas keep their own older village councils, and the Constitution lets them.",
+     "unit": "sci.community.community-and-helpers"
+    },
+    {
+     "type": "math",
+     "title": "One-third, and 'not less than'",
+     "text": "To find one-third, divide by 3. The law says 'not less than one-third', so when the division leaves a remainder you must round UP: rounding down would give less than a third.",
+     "worked": [
+      {
+       "t": "A panchayat has 18 seats.",
+       "eq": "18 ÷ 3 = 6 seats kept for women"
+      },
+      {
+       "t": "A panchayat has 10 seats. 10 ÷ 3 is 3 with 1 left over. Three seats would be less than a third.",
+       "eq": "so 4 seats"
+      },
+      {
+       "t": "Check: 3 out of 10 is 30 in a hundred; one-third is a little over 33 in a hundred.",
+       "eq": "30 < 33, so 3 is too few"
+      },
+      {
+       "t": "In a state that keeps half the seats, a panchayat of 18 has",
+       "eq": "18 ÷ 2 = 9 seats kept for women"
+      },
+      {
+       "t": "In 2024, 74 women were elected to the 543 seats of the Lok Sabha. One-third of 543 is",
+       "eq": "543 ÷ 3 = 181"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A municipality has 40 wards. How many must be kept for women at the least?",
+       "a": "14. 40 ÷ 3 is 13 with 1 left over, and 13 would be less than one-third.",
+       "hint": "Divide by 3 and round up."
+      },
+      {
+       "q": "On your walk, {lightsOn} lights worked and {lightsOff} did not. What fraction of the lights on your street are working?",
+       "a": "Add the two numbers to get all the lights. The working ones over that total is your fraction. If 6 work and 2 do not, it is 6 out of 8, which is three-quarters.",
+       "hint": "Working lights ÷ all lights."
+      },
+      {
+       "q": "74 women out of 543 members: is that more or less than one-third? About what fraction is it?",
+       "a": "Much less. One-third would be 181. 74 is a little under one-seventh.",
+       "hint": "543 ÷ 74 is a bit more than 7."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "The women pradhans of Birbhum and Udaipur, with Esther Duflo, Lori Beaman and Raghabendra Chattopadhyay, who measured what changed",
+     "when": "Studies published in 2004 and 2012",
+     "where": "Birbhum district in West Bengal; Udaipur district in Rajasthan",
+     "text": "When seats were first kept for women, many people said it would change nothing: the women would be stand-ins and their husbands would run things. Because the law chooses the reserved villages by turn, like drawing lots, researchers could make a fair test. They compared villages whose head's post happened to be reserved for a woman with villages where it was not.\n\nIn Birbhum, women who came to the village meetings asked most often about drinking water and roads. In villages headed by women, the panchayat spent more on drinking water and roads. In Udaipur, women asked most about drinking water, and women-headed panchayats built more water points. The leaders had listened to those who were seldom heard before.\n\nA later study in Birbhum found something slower and deeper. In villages that had had a woman head for two terms, parents' hopes for their daughters rose to nearly match their hopes for their sons, and teenage girls stayed longer in school.\n\nThe doubters had a point too. In many places a husband does sit in his wife's chair and take her decisions. People call him the 'sarpanch pati'. Several states and courts have ruled against the practice, and it has not ended.",
+     "credit": "The pradhans themselves, mostly women who had never held any office and many of whom had little schooling, are not named in the studies. In Kerala, the women's neighbourhood groups of Kudumbashree, begun in 1998, have sent thousands of their members into panchayats."
+    },
+    {
+     "type": "history",
+     "title": "From the village hall to the 73rd Amendment",
+     "text": "Village assemblies are old in India. The Uthiramerur pots of session 2 are one example. When the Constitution was being written, two great leaders disagreed about them. Gandhi wanted free India built upwards from self-governing villages. Ambedkar, who had lived what a village did to those at the bottom of caste, told the Assembly that the village was a den of narrow-mindedness and that the Constitution should protect the individual person. In 1950 panchayats got only one line, among the goals the government 'should' work towards.\n\nIn 1959 Rajasthan and Andhra Pradesh were the first states to set up the three-layer system. In many states elections were then put off for years. So in December 1992 Parliament passed the 73rd Amendment (and the 74th, for towns). It came into force on 24 April 1993, now kept as Panchayati Raj Day, and it made elections, the gram sabha and reserved seats compulsory everywhere it applies.\n\nWhat about Parliament itself? In 2023 Parliament passed the 106th Amendment, which keeps one-third of seats in the Lok Sabha and the state assemblies for women. At the time of writing, late in 2026, the amendment is law but no seat has yet been reserved under it: it says the reservation begins only after constituency boundaries are redrawn following the next census. A proposal in April 2026 to begin sooner did not win the two-thirds vote it needed. Ask a grown-up to help you find out where this stands today.",
+     "when": "1948 to 1950; 1959; 1992 to 1993; 2023 to 2026"
+    },
+    {
+     "type": "open",
+     "q": "Do seats kept for women, or for any group, make government fairer?",
+     "views": [
+      {
+       "who": "Esther Duflo, Raghabendra Chattopadhyay and other researchers who compared villages",
+       "view": "Yes, by measurement: leaders from a group that was left out spend on what that group needs, and after seeing women lead, voters become more willing to elect women to open seats as well."
+      },
+      {
+       "who": "Critics who point to the 'sarpanch pati'",
+       "view": "A seat is not the same as power. Where a woman is elected only to be a stand-in for a male relative, the count of women rises and nothing else does. Training, schooling and time in the job matter as much as the seat."
+      },
+      {
+       "who": "Critics of rotation",
+       "view": "Because the reserved ward changes at each election, a good member often cannot stand again from the same ward and loses what she has learned. Some states now keep a ward reserved for two terms for this reason."
+      },
+      {
+       "who": "Begum Aizaz Rasul and some other members of the Constituent Assembly, speaking then about seats for religious groups",
+       "view": "Any separate seat keeps people thinking of themselves as apart. Better that everyone compete for every seat. Others in the Assembly answered that equal rules, applied to people who start unequal, keep them unequal."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a map of the street you walked, with every shared thing marked: working, needs repair, or missing. Write your ward ({wardName}) and the name of your ward member or councillor if you found it. Keep this page. You will need it in session 9.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "courts",
+   "n": 5,
+   "title": "Who decides when both sides say they are right?",
+   "question": "My sister says I broke it. I say I didn't. Who should decide, and how can they be fair to both of us?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Rules are not enough. Sooner or later two people both believe the rule is on their side, or one says the other broke it. If the stronger one simply decides, the rule means nothing. So every society needs a third person who is not part of the quarrel, and a careful way of listening. That is all a court is. Look at the picture: three people, and the one in the middle belongs to neither side.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M46 30H74V42H46Z"
+       ],
+       [
+        "fill",
+        "M56 18a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "soft",
+        "M16 46a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "soft",
+        "M14 68V58a6 6 0 0 1 12 0V68Z"
+       ],
+       [
+        "soft",
+        "M96 46a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "soft",
+        "M94 68V58a6 6 0 0 1 12 0V68Z"
+       ],
+       [
+        "cut",
+        "M28 52L44 42M92 52L76 42"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        38,
+        "judge"
+       ],
+       [
+        20,
+        76,
+        "one side"
+       ],
+       [
+        100,
+        76,
+        "other side"
+       ],
+       [
+        60,
+        10,
+        "belongs to neither side"
+       ]
+      ],
+      "caption": "A judge sits at a desk in the middle. One person stands on the left and another on the right. Dashed lines run from each of them to the judge, who belongs to neither side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Hold a home court",
+     "need": "Three people (or two people and a row of toys as the public), paper and pencil, and a small made-up case. Here is one: 'Six laddus were on the plate. Now there are four. Meenu says Appu ate two. Appu says he was in the bathroom.'",
+     "steps": [
+      {
+       "t": "Choose who will be Meenu's side, who will be Appu's side, and who will be the judge. The judge must not be the best friend of either. Each side takes two minutes alone to think what happened and what could prove it."
+      },
+      {
+       "t": "First hearing, done the wrong way on purpose. The judge listens ONLY to Meenu's side, then writes a verdict on a slip and folds it without showing anyone."
+      },
+      {
+       "t": "Second hearing, done properly. Appu's side now speaks for the same length of time. Nobody interrupts. Then the judge may ask each side two questions."
+      },
+      {
+       "t": "Evidence. Each side may show or name one thing that can be checked: crumbs on a shirt, wet footprints from the bathroom, someone who was in the room. The judge looks at each one."
+      },
+      {
+       "t": "The judge writes a second verdict, and this time must give reasons: 'I decide this, because of that.' Read out both slips. Did the verdict change after hearing the other side?"
+      },
+      {
+       "t": "Swap roles and try a new case of your own."
+      }
+     ],
+     "record": [
+      {
+       "k": "changed",
+       "label": "Did the verdict change after the second side spoke? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "reasons",
+       "label": "Number of reasons the judge gave",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A judge is given a case, and finds that one of the two sides is her own sister. What should she do?",
+     "options": [
+      "Hear the case, but try extra hard to be fair",
+      "Step aside and let another judge hear it",
+      "Decide quickly in her sister's favour"
+     ],
+     "answer": 1,
+     "why": "She steps aside. Lawyers call it recusal. The rule is very old: nobody should be a judge in their own cause. The point is not that she would cheat. She might be perfectly fair, and still the losing side could never be sure. Justice has to be fair and also be seen to be fair. If you chose 'try extra hard', that was a kind thought about the judge, but think how the other side would feel on losing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H114"
+       ],
+       [
+        "soft",
+        "M8 56H42V70H8Z"
+       ],
+       [
+        "soft",
+        "M42 40H78V70H42Z"
+       ],
+       [
+        "soft",
+        "M78 24H112V70H78Z"
+       ],
+       [
+        "red",
+        "M17 51a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ]
+      ],
+      "text": [
+       [
+        25,
+        65,
+        "District court"
+       ],
+       [
+        60,
+        58,
+        "High Court"
+       ],
+       [
+        95,
+        46,
+        "Supreme Court"
+       ],
+       [
+        60,
+        10,
+        "a case can climb"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M20 51L36 51L52 35L68 35L86 19L104 19",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "caption": "Three steps, each higher than the last: the district court, the High Court and the Supreme Court. A red dot, standing for one case, starts on the lowest step and climbs to the top."
+     },
+     "do": "Watch the red dot. It is one case. Count how many courts it passes through.",
+     "see": "A case starts in a lower court near where the people live. A side that believes the judge got the law wrong can appeal to the High Court of the state, and from there, sometimes, to the Supreme Court in Delhi. Each step up means more judges looking at it, and more time and money. Most cases never climb. They end on the first step."
+    },
+    {
+     "type": "know",
+     "title": "How a court tries to be fair",
+     "text": "Your home court used the main rules of every court. Hear the other side: no verdict until both have spoken. No judge in their own cause. Decide on evidence that can be checked, not on who is louder, richer or better liked. Give reasons in the open, so that anyone can see how the decision was reached and a higher court can check it.\n\nOne more rule protects a person accused of a crime: she or he is treated as innocent until the other side proves the charge. The accuser carries the load of proof. That is why Meenu's side had to show something, and Appu did not have to prove he was in the bathroom.\n\nIndia has one ladder of courts for the whole country. District and lower courts stand in every district. There are 25 High Courts. At the top is the Supreme Court, which first sat on 28 January 1950, two days after the Constitution began. Judges cannot be removed by a government for giving a verdict it dislikes. That independence is the reason a single citizen can win a case against the government itself.\n\nCourts do one thing more. If a law made by Parliament breaks the Constitution, the High Courts and the Supreme Court can strike that law down. And under Article 32, a person whose fundamental right has been broken can go straight to the Supreme Court.\n\nAn honest note: the ladder is slow. At the time of writing about five crore cases are waiting in India's courts, and many people wait in jail for years before their trial ends. The sum behind this is simple: if 12 new cases arrive each day and 10 are finished, the queue grows by 2 a day, which is 400 more in 200 working days. Free legal aid is the right of every woman and child, of Scheduled Caste and Scheduled Tribe members, of people in custody and of the poor, though many do not know it. Lok Adalats, 'people's courts', settle small disputes in a day when both sides agree.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "people",
+     "who": "Cornelia Sorabji, Anna Chandy and Fathima Beevi",
+     "when": "Sorabji 1866 to 1954; Chandy 1905 to 1996; Beevi 1927 to 2023",
+     "where": "Nashik and Kolkata; Thiruvananthapuram; Pathanamthitta in Kerala",
+     "text": "Cornelia Sorabji was the first woman to study law at Oxford, where she sat the examination in 1892. Back in India she was not allowed to plead in court, because the rules did not let any woman be enrolled as a lawyer. For years she worked instead for women who lived in seclusion and owned property but could not, by custom, meet a male lawyer, so that relatives cheated them freely. The rule against women lawyers was removed by law in 1923.\n\nAnna Chandy took her law degree in Thiruvananthapuram in 1926, edited a magazine arguing for women's rights, and in 1937 was appointed a judge of the lowest court in Travancore. She is counted as the first woman judge in India. In 1959 she became a judge of the Kerala High Court, the first woman on any High Court in the country.\n\nFathima Beevi, from Pathanamthitta, worked her way up from that same lowest rung. In 1989 she became the first woman judge of the Supreme Court, thirty-nine years after it opened.",
+     "credit": "Count the years. Women were kept out of India's courtrooms as lawyers until 1923, and it took until 1989 for one to reach the top court. Even now only a small share of High Court and Supreme Court judges are women."
+    },
+    {
+     "type": "people",
+     "who": "Hussainara Khatoon and Kapila Hingorani",
+     "when": "1979",
+     "where": "Jails of Bihar; the Supreme Court in Delhi",
+     "text": "In 1979 a newspaper printed a report on prisoners in Bihar who had never been tried. Some had waited in jail for longer than the longest sentence they could have got if found guilty. They were poor, and nobody had gone to court for them. One of them was a woman named Hussainara Khatoon.\n\nKapila Hingorani (1927 to 2013), a lawyer in Delhi, read the report. She had never met the prisoners, and by the old rule only the person wronged could bring a case. She went to the Supreme Court anyway. The judges, led by Justice P. N. Bhagwati, heard her, said that a quick trial is part of the right to life and liberty, and ordered releases. Tens of thousands of such prisoners across the country were freed in the months that followed.\n\nThis opened a door called public interest litigation. Anyone may now go to the High Court or Supreme Court on behalf of people too poor, too frightened or too far away to go themselves. Judges such as V. R. Krishna Iyer treated even a letter or a postcard from a prisoner as a proper case. Since then such cases have been brought for bonded labourers, for rivers and forests, and for children.\n\nNot everyone thinks the door should be so wide. Some judges and scholars say courts have used it to take decisions that belong to elected governments, which voters can remove and judges they cannot.",
+     "credit": "Kapila Hingorani worked on the case with her husband, Nirmal Hingorani. The prisoners' names are in the case title because she put them there."
+    },
+    {
+     "type": "history",
+     "title": "A cow rings the bell",
+     "text": "People have long told stories about what a fair ruler owes to the weakest. A Tamil legend tells of the Chola king called Manuneedhi Cholan, who hung a bell at his gate for anyone seeking justice. One day a cow rang it. Her calf had been killed under the wheels of the prince's chariot. The king, the story says, ruled that his own son must face the same punishment that anyone else would. A statue of the king stands in the grounds of the Madras High Court. It is a legend, and a hard one, but notice who is given the right to be heard: an animal, against a prince.\n\nThe emperor Ashoka, about 2,250 years ago, had it cut in stone that his officers must be even-handed in hearing cases and in punishments. The Mughal emperor Jahangir wrote in his memoirs that in 1605 he had a golden chain with bells hung from Agra fort to the riverbank, so that anyone refused justice could shake it. Whether ordinary people ever dared to is not known.\n\nIn many countries justice is drawn as a woman with a blindfold, scales and a sword. The blindfold means she does not look at who you are. In 2024 a new statue was placed in India's Supreme Court with open eyes and the Constitution in her hand in place of the sword.",
+     "when": "Legend; about 250 BCE; 1605; 2024"
+    },
+    {
+     "type": "open",
+     "q": "Can a river, a forest or an animal have rights that a court must protect?",
+     "views": [
+      {
+       "who": "Christopher Stone, a law teacher in the United States (1972)",
+       "view": "Companies and ships are treated as 'persons' in court though they cannot speak. Trees and rivers could be too, with a human guardian speaking for them, as a guardian speaks for a baby."
+      },
+      {
+       "who": "The Whanganui tribes of Aotearoa New Zealand, and its Parliament (2017)",
+       "view": "The Whanganui River is an ancestor, a living whole. After more than a century of the tribes saying so, a law now recognises the river as a legal person, with two guardians, one named by the tribes."
+      },
+      {
+       "who": "The Uttarakhand High Court (2017) and the state government that appealed",
+       "view": "The High Court declared the Ganga and the Yamuna to be living persons with rights. The state government asked: if a river is a person, who is answerable when she floods? The Supreme Court put the order on hold."
+      },
+      {
+       "who": "The Supreme Court of India in 2014, and in 2023",
+       "view": "In 2014 the Court said animals have a right to live with dignity and without needless pain, and stopped jallikattu, the bull-taming sport. Many people in Tamil Nadu protested that the sport is part of their culture and that they care for their bulls. The state passed a new law with safeguards, and in 2023 the Court upheld that law."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write up your home court: the case, what each side said, the evidence, and the judge's verdict with reasons. Then answer: the first verdict was written after hearing one side only. Did it change ({changed})? The judge gave {reasons} reasons: write them out. What does all this tell you about deciding quickly?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "n": 6,
+   "title": "How does an idea become a law?",
+   "question": "If I think there should be a new rule for everyone, how would it ever become a real law?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every law began as one person's sentence: 'There ought to be a rule that...' Between that sentence and a law that courts will enforce lies a long, slow road with many gates, and at each gate someone can say 'stop', or 'change this word'. Today you send a rule of your own down that road at home, and you count exactly how many 'yes' votes each gate needs.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 30H26V50H6Z"
+       ],
+       [
+        "soft",
+        "M36 30H56V50H36Z"
+       ],
+       [
+        "soft",
+        "M66 30H86V50H66Z"
+       ],
+       [
+        "fill",
+        "M96 30H114V50H96Z"
+       ],
+       [
+        "cut",
+        "M26 40H36M56 40H66M86 40H96"
+       ],
+       [
+        "thin",
+        "M33 38L36 40L33 42M63 38L66 40L63 42M93 38L96 40L93 42"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        42,
+        "Bill"
+       ],
+       [
+        46,
+        42,
+        "House 1"
+       ],
+       [
+        76,
+        42,
+        "House 2"
+       ],
+       [
+        105,
+        42,
+        "Law"
+       ],
+       [
+        60,
+        20,
+        "every gate can say stop"
+       ],
+       [
+        60,
+        62,
+        "talk, change, vote"
+       ]
+      ],
+      "caption": "Four boxes in a row joined by arrows: a bill, the first House, the second House, and a law. Under them: talk, change, vote."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pass a bill at home",
+     "need": "Paper, a pencil, and at least three people. Four or more is better, so that you can have two Houses.",
+     "steps": [
+      {
+       "t": "Write a bill: one new rule for your home, in one or two clear sentences. For example: 'On Sunday mornings no one in this house uses a screen before 10 o'clock.' Give it a name and a date."
+      },
+      {
+       "t": "Split the family into two Houses, any way you like: children and grown-ups, or upstairs and downstairs. One person alone can be a House."
+      },
+      {
+       "t": "First reading: read the bill aloud to the first House. Nobody argues yet. They only hear what is proposed."
+      },
+      {
+       "t": "Second reading: go through it phrase by phrase. Anyone may propose a change, called an amendment ('make it 9 o'clock', 'not when calling grandmother'). Vote on each amendment by raised hands and write in those that win."
+      },
+      {
+       "t": "Third reading: read the final wording and vote on the whole bill. Write the count of yes and no."
+      },
+      {
+       "t": "Carry the bill to the second House and do the same. If they change a word, the bill must go back to the first House to agree. A bill passes only when both Houses agree on exactly the same words."
+      },
+      {
+       "t": "Last gate: the oldest person at home signs it. Now pin it up where everyone can read it. A rule nobody can read is not fair to enforce."
+      }
+     ],
+     "record": [
+      {
+       "k": "billYes",
+       "label": "Yes votes in the final vote (both Houses added)",
+       "unit": ""
+      },
+      {
+       "k": "billNo",
+       "label": "No votes in the final vote",
+       "unit": ""
+      },
+      {
+       "k": "amends",
+       "label": "Amendments that were accepted",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The Lok Sabha has 543 elected seats. Suppose every member is present and votes. What is the smallest number of 'yes' votes that passes an ordinary bill?",
+     "options": [
+      "271",
+      "272",
+      "543"
+     ],
+     "answer": 1,
+     "why": "272. An ordinary bill needs a majority: more than half of those voting. Half of 543 is 271 and a half, so 271 is just under half and 272 is the first number over it. If you said 271, you halved correctly and then stopped one step short: half is not yet 'more than half'."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "'Yes' votes, with all 543 members present and voting",
+      "min": 0,
+      "max": 543,
+      "start": 250,
+      "unit": "votes",
+      "show": [
+       {
+        "at": [
+         0,
+         271
+        ],
+        "say": "Not a majority. The bill fails. Even 271 is less than half of 543."
+       },
+       {
+        "at": [
+         272,
+         361
+        ],
+        "say": "A majority. An ordinary bill passes this House. But this is not enough to change the Constitution."
+       },
+       {
+        "at": [
+         362,
+         542
+        ],
+        "say": "Two-thirds or more (two-thirds of 543 is 362). Enough in this House even for a change to the Constitution, which must then win in the other House as well."
+       },
+       {
+        "at": [
+         543,
+         543
+        ],
+        "say": "Every single member says yes. This almost never happens, and it is not needed."
+       }
+      ]
+     },
+     "do": "Slide to find the exact number where the words change from 'fails' to 'passes', and the exact number where a change to the Constitution becomes possible.",
+     "see": "Ordinary laws turn on one number, 272. Changing the Constitution is made deliberately harder: 362. The harder gate is there so that the rule about rules cannot be rewritten by a bare majority that happens to be in power for a few years.",
+     "wish": "A half-circle of 543 small seats. The slider (or tapping) turns seats to 'yes' one block at a time; two marked lines sit at 272 and 362, and the words say whether an ordinary bill or a change to the Constitution would pass. A second small slider for 'members present' shows how the lines move when some members are absent."
+    },
+    {
+     "type": "know",
+     "title": "The road a bill travels",
+     "text": "Parliament has two Houses. The Lok Sabha has 543 members, each elected directly by the voters of one area, for up to five years. The Rajya Sabha has 245 at present, most of them chosen by the elected members of the state assemblies, for six years each, with a third of them changing every two years. So one House feels the mood of the last election and the other moves more slowly.\n\nA bill is a proposed law. Most are written by a ministry of the government. Any member may bring one too, but such private members' bills almost never get through: only fourteen have become law, the last in 1970.\n\nIn each House a bill has three readings, like yours. Between them a bill is often sent to a committee: a smaller group of members from different parties who can call experts and members of the public and go through it line by line. Much of the careful work happens there, away from the cameras. When both Houses have passed the same words, the bill goes to the President, who signs it or, once, may send it back to be thought over. Then it is printed in the official Gazette and is a law.\n\nParliament cannot make laws on everything. The Constitution has three lists. Some matters are for the Union alone, such as defence, railways and currency. Some are for the states, such as police, public health and farming. A third list, with education, forests and marriage in it, is shared. That is why school rules differ from Kerala to Punjab.\n\nAnd one gate comes after the end of the road. If a law breaks the Constitution, a court can strike it down.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "math",
+     "title": "Majorities, two-thirds and the smallest meeting",
+     "text": "Three numbers decide almost everything in a House: how many must be present for the meeting to count (the quorum), how many make a majority, and how many make two-thirds.",
+     "worked": [
+      {
+       "t": "Quorum: one-tenth of the House must be present. For 543 members,",
+       "eq": "543 ÷ 10 = 54.3, so 55 members"
+      },
+      {
+       "t": "Suppose only 55 are present and all vote. A majority of 55 is",
+       "eq": "28 votes"
+      },
+      {
+       "t": "So an ordinary bill could, in the thinnest case, pass with 28 of 543 members saying yes. This is why who turns up matters."
+      },
+      {
+       "t": "A change to the Constitution needs two-thirds of those present and voting, AND more than half of all members (272), whoever is absent."
+      },
+      {
+       "t": "A real case. In April 2026 a bill to change the Constitution was voted on in the Lok Sabha. 528 members voted: 298 yes, 230 no. Two-thirds of 528 is",
+       "eq": "528 ÷ 3 × 2 = 352"
+      },
+      {
+       "t": "298 is a clear majority, but it is short of two-thirds by",
+       "eq": "352 − 298 = 54. The bill did not pass"
+      },
+      {
+       "t": "Courts count too. In 1973 thirteen Supreme Court judges decided whether Parliament may change any part of the Constitution at all. They split",
+       "eq": "7 to 6"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your bill got {billYes} yes and {billNo} no. Was that a majority? Was it two-thirds?",
+       "a": "Add the two numbers for the total. A majority is more than half the total. For two-thirds, divide the total by 3, double it, and see if the yes votes reach that.",
+       "hint": "For 5 voters: majority is 3; two-thirds is 3.33, so 4."
+      },
+      {
+       "q": "A state assembly has 234 members, all present. How many yes votes pass an ordinary bill?",
+       "a": "118. Half of 234 is 117, and a majority must be more than half.",
+       "hint": "When the total is even, exactly half is a tie, not a majority."
+      },
+      {
+       "q": "In the 7 to 6 decision, how many judges would have had to think differently for the result to flip?",
+       "a": "One.",
+       "hint": "Move one judge from the 7 to the 6."
+      }
+     ],
+     "unit": "math.number-sense.comparing-ordering"
+    },
+    {
+     "type": "people",
+     "who": "Naurti Bai, Sushila Devi, Aruna Roy, Shankar Singh, Nikhil Dey and the Mazdoor Kisan Shakti Sangathan",
+     "when": "The Sangathan was formed in 1990; the national law came in 2005",
+     "where": "Devdungri and the villages of central Rajasthan",
+     "text": "Can people with no seat in any House get a law made? Here is one that began in a mud hut.\n\nIn villages of Rajasthan in the 1980s and 1990s, labourers on government worksites were often paid less than the legal wage and told that the records showed they had not done the work. Nobody was allowed to see the records. Naurti Bai, a Dalit woman labourer of Harmara, had already led her fellow workers in a wage strike in 1981 that ended in a Supreme Court judgment in their favour. In 1990 a group of workers and farmers formed the Mazdoor Kisan Shakti Sangathan, with Aruna Roy, who had left the civil service, Shankar Singh and Nikhil Dey living among them in Devdungri.\n\nFrom December 1994 they held public hearings, the jan sunwai. Copies of the panchayat's bills and muster rolls, obtained with great difficulty, were read aloud to the whole village. People heard their own names against wages they had never received, and the names of the dead listed as workers. In 1996 they sat in protest for forty days in the town of Beawar, asking for one thing: the right to see the papers. Sushila Devi, one of the women of the Sangathan, is remembered for putting it this way: when she sends her son to the market with ten rupees she asks him for the accounts, so why may she not ask the government, which spends crores in her name? Their slogan was 'Our money, our accounts'.\n\nTamil Nadu passed a right to information law in 1997, Rajasthan in 2000, and Parliament passed one for all of India in 2005. Any citizen can now ask most government offices for information for a fee of ten rupees, and must be answered within thirty days.",
+     "credit": "The law was written and passed by members of Parliament, pressed by a national campaign of many groups, journalists and lawyers. Its first authors were labourers, most of whom could not read the papers they demanded to see. Naurti Bai later learned to use a computer and was elected sarpanch of her village in 2010."
+    },
+    {
+     "type": "history",
+     "title": "A law made about women who were not all asked",
+     "text": "Muthulakshmi Reddy (1886 to 1968), from Pudukkottai in Tamil Nadu, was one of the first women doctors in India. In 1927 she was named to the Madras Legislative Council and became the first woman legislator in British India. She brought a bill to end the devadasi custom, under which girls were dedicated to temples for life. She and campaigners such as Moovalur Ramamirtham, who was born into that community, saw the custom as the lifelong exploitation of girls who had never been given a choice.\n\nSome devadasi women disagreed. Led by the singer and scholar Bangalore Nagarathnamma, they sent petitions saying that they were artists and keepers of music and dance, that they owned property and could read when most women could not, and that the bill would take their living and their standing and offer nothing in return. The law was passed in Madras in 1947.\n\nHistorians still weigh this. The custom did hold many girls in a life they had not chosen. The dance was then taken up by others and renamed, and many of the families who had carried it for centuries were pushed aside. A law can be aimed at a real wrong and still be made without listening to everyone it changes. When you write a rule for others, ask who has not been asked.",
+     "when": "1927 to 1947"
+    },
+    {
+     "type": "open",
+     "q": "Should people vote on laws themselves, or choose representatives to do it for them?",
+     "views": [
+      {
+       "who": "Switzerland, where citizens vote on laws several times a year",
+       "view": "People are bound only by laws they have themselves accepted. But in 1959 Swiss men voted against letting women vote in national elections, and women won that right only in 1971. A direct vote is only as fair as the list of who may vote."
+      },
+      {
+       "who": "The framers of India's Constitution",
+       "view": "Elected representatives can study a bill for weeks, hear experts, and bargain so that smaller groups are not simply outvoted. And courts can protect rights even against a majority."
+      },
+      {
+       "who": "India's gram sabhas",
+       "view": "At village size, people can decide directly, face to face, about things they know at first hand. The larger and more distant the question, the harder this becomes."
+      },
+      {
+       "who": "Ireland's Citizens' Assembly (2016 to 2018)",
+       "view": "A third way: 99 citizens were picked by lot, like the Uthiramerur tickets, given months to hear every side, and asked to recommend what the law should be. Parliament and then a public vote followed several of their recommendations. Critics say 99 people chosen by chance answer to nobody."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in your bill with its {amends} accepted amendments written in, the vote counts and the signature. Then draw the road a bill travels in Parliament as a row of gates, and mark the gate where you think the most careful work is done.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "children",
+   "n": 7,
+   "title": "Do children have rights of their own?",
+   "question": "Grown-ups make all the rules. Is there anything the rules promise to me, just because I am a child?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "So far the people making the rules have all been grown-ups: voters, members, judges. You cannot vote for another few years. Yet rules are made about you all the time: when you go to school, what work you may do, who may decide where you live. For a very long time, in most countries, the law treated a child almost as the property of the father. Today you find out what has changed, and you work out for yourself which things a child cannot do without.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 20H34V38H8Z"
+       ],
+       [
+        "paper",
+        "M47 20H73V38H47Z"
+       ],
+       [
+        "paper",
+        "M86 20H112V38H86Z"
+       ],
+       [
+        "soft",
+        "M8 48H34V66H8Z"
+       ],
+       [
+        "soft",
+        "M47 48H73V66H47Z"
+       ],
+       [
+        "soft",
+        "M86 48H112V66H86Z"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        31,
+        "clean water"
+       ],
+       [
+        60,
+        31,
+        "school"
+       ],
+       [
+        99,
+        31,
+        "a say"
+       ],
+       [
+        21,
+        59,
+        "sweets"
+       ],
+       [
+        60,
+        59,
+        "a phone"
+       ],
+       [
+        99,
+        59,
+        "own room"
+       ],
+       [
+        60,
+        12,
+        "need or want?"
+       ]
+      ],
+      "caption": "Six cards in two rows. The top row says clean water, school, a say. The bottom row says sweets, a phone, own room. The heading asks: need or want?"
+     }
+    },
+    {
+     "type": "try",
+     "title": "The sixteen cards",
+     "need": "Sixteen slips of paper, a pencil, and one other person to argue with.",
+     "steps": [
+      {
+       "t": "Write one of these on each slip: clean water; enough good food; a home; a doctor when ill; school; time and space to play; a name and a country; protection from being hurt; being listened to; clean air; someone who loves and looks after me; a phone; sweets; my own room; new clothes in fashion; a bicycle."
+      },
+      {
+       "t": "Spread them out. You are setting up life for every child in a new town. Sort the slips into two rows: things every child MUST have, and things that are nice to have."
+      },
+      {
+       "t": "Bad news: the town can afford only twelve. Take four away. Talk over each one before it goes."
+      },
+      {
+       "t": "Worse news: only eight. Take four more. Notice which ones you fight hardest to keep."
+      },
+      {
+       "t": "Look at the eight that are left. Is 'being listened to' still there? Is 'play'? Would a child in a fishing village, a child who uses a wheelchair, or a child who works have kept the same eight?"
+      }
+     ],
+     "record": [
+      {
+       "k": "hardest",
+       "label": "The card that was hardest to give up",
+       "unit": ""
+      },
+      {
+       "k": "keptPlay",
+       "label": "Did 'play' and 'being listened to' survive? (both, one or neither)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In 1989 the United Nations agreed on a Convention on the Rights of the Child: a promise by governments about every person under 18. How many of the world's countries have formally bound themselves to it?",
+     "options": [
+      "About half",
+      "Every country but one",
+      "Only the rich countries"
+     ],
+     "answer": 1,
+     "why": "Every country but one: 196 have ratified it, which makes it the most widely accepted human-rights agreement there is. India did so in December 1992. The one country that has signed but never ratified is the United States, where some argue it would interfere with parents' rights and with states' own laws. If you guessed 'about half', it is a fair guess about how the world usually agrees on things. This is a rare case."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Age",
+      "min": 0,
+      "max": 18,
+      "start": 8,
+      "unit": "years",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Birth. A child has a right to a name and a nationality from the first day. In India a birth should be registered within 21 days."
+       },
+       {
+        "at": [
+         1,
+         5
+        ],
+        "say": "Under six. The government is meant to provide vaccines, health checks, food and early learning through anganwadi centres, which began in 1975."
+       },
+       {
+        "at": [
+         6,
+         13
+        ],
+        "say": "Six to thirteen. Free and compulsory education is a fundamental right. No one may employ a child of this age. The one thing allowed is helping in the family's own work after school hours, if it is not dangerous."
+       },
+       {
+        "at": [
+         14,
+         15
+        ],
+        "say": "Fourteen and fifteen. The Constitution's school guarantee runs up to 14, though many states pay for school beyond it. The law now allows work, but not in mines, with explosives or in other dangerous jobs."
+       },
+       {
+        "at": [
+         16,
+         17
+        ],
+        "say": "Sixteen and seventeen. Still a child in law: protected by the child-protection laws, and not able to vote, marry or sign a contract. At 16 one may get a licence for a small gearless scooter."
+       },
+       {
+        "at": [
+         18,
+         18
+        ],
+        "say": "Eighteen. An adult: may vote, hold a full driving licence and sign contracts. A woman may marry at 18 and a man at 21, by the law at the time of writing."
+       }
+      ]
+     },
+     "do": "Slide to your own age and read what the law says. Then slide to the age of someone younger and someone older in your family.",
+     "see": "The law draws lines at 6, 14, 16 and 18. Real children do not change overnight on a birthday, so every one of these lines is a choice that people made, and people argue about each of them. Several countries now let 16-year-olds vote, Austria since 2007, and the United Kingdom's Parliament is considering it at the time of writing."
+    },
+    {
+     "type": "know",
+     "title": "From needs to rights",
+     "text": "A need is something you cannot live or grow well without. A right is a need that others have promised, in law, to respect. That promise turns 'please' into 'you must'.\n\nThe Convention has 54 articles. Four ideas run through all of them. Every right belongs to every child, whoever their parents are, whatever their sex, caste, religion, language or body. In any decision about a child, the child's best interests come first. Every child has the right to live and to grow as fully as she or he can. And every child has the right to say what they think in matters that affect them, and to have it taken seriously (Article 12). There is even a right to rest and play (Article 31).\n\nIndia's Constitution had some of this from 1950: no child under 14 in a factory or mine, and a goal of schooling for all. The goal became an enforceable right in 2002, and a law of 2009 says how: a school within reach, no fees and no entrance tests, at least one teacher for every 30 children in classes 1 to 5, and a quarter of the seats in most private schools kept for children from poorer families. A hot midday meal in government schools was made compulsory across the country by a Supreme Court order in 2001, in a case brought by citizens. Tamil Nadu had been serving school meals for decades before.\n\nAn honest note: a right on paper is not a right in life until someone makes it real. Many children in India still work, many girls still leave school early, and many schools still lack the teachers the law requires. The law gives families something firm to point to when they ask.",
+     "unit": "sci.basic-needs.basic-needs"
+    },
+    {
+     "type": "know",
+     "title": "When a child is not safe",
+     "text": "Some rights are about protection. No one is allowed to hurt a child, touch a child in a way that feels wrong or frightening, make a child keep that secret, or send a child away to work. This is true even when the person is a relative, a teacher or someone important. It is never the child's fault.\n\nIndia has laws for this, and special children's courts and child welfare committees in every district. It also has a telephone number that a child can call free, at any hour, from any phone: 1098. It began in Mumbai in 1996 (you will meet the woman who started it below) and is now run by the government, linked to the emergency number 112.\n\nThe most useful thing to know is the simplest: tell a grown-up you trust, and if that grown-up does not listen, tell another. Being listened to is your right, and you kept or lost that card yourself an hour ago.",
+     "unit": "sci.health.safe-touch"
+    },
+    {
+     "type": "math",
+     "title": "How many teachers does the law promise?",
+     "text": "The 2009 law sets a ratio for classes 1 to 5: at least one teacher for every 30 children. A ratio lets you work out what a school of any size is owed.",
+     "worked": [
+      {
+       "t": "A primary school has 120 children.",
+       "eq": "120 ÷ 30 = 4 teachers at least"
+      },
+      {
+       "t": "A school has 100 children. 100 ÷ 30 is 3 with 10 children left over. Those ten need a teacher too.",
+       "eq": "so 4 teachers"
+      },
+      {
+       "t": "A school has 45 children and one teacher. It is short by",
+       "eq": "2 − 1 = 1 teacher"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A village school has 200 children in classes 1 to 5. How many teachers must it have at the least?",
+       "a": "7. Six teachers cover 180 children, and the other 20 still need one.",
+       "hint": "200 ÷ 30, then round up."
+      },
+      {
+       "q": "How many children are in your own class, or in a class you know? Is it more or fewer than 30?",
+       "a": "Count them. If it is more than 30 in classes 1 to 5 of a school covered by the law, the school is owed another teacher.",
+       "hint": "Count heads, or ask the teacher."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Eglantyne Jebb, Janusz Korczak and Jeroo Billimoria",
+     "when": "Jebb 1876 to 1928; Korczak 1878 to 1942; Billimoria began Childline in 1996",
+     "where": "England; Warsaw in Poland; Mumbai",
+     "text": "In 1919, just after the First World War, Eglantyne Jebb stood in a London square handing out leaflets with a photograph of a starving Austrian child. Austria had been the enemy, and she was arrested and fined. She used the trial to raise money, founded Save the Children with her sister Dorothy Buxton, and in 1923 wrote five short sentences on what the world owes every child. The League of Nations adopted them the next year. They were the seed of the 1989 Convention.\n\nJanusz Korczak, a children's doctor in Warsaw, ran a home for Jewish orphans as a small republic. The children had their own parliament, their own newspaper, and a court where a child could bring a case against another child or against a grown-up, Korczak included. He was once made to answer there himself. He wrote that children are not people of tomorrow but people today. In 1942 the Nazi occupiers sent the children to be killed. Korczak was offered ways to save himself, refused to leave them, and died with them.\n\nJeroo Billimoria taught social work in Mumbai. Children who lived on railway platforms began phoning her at night when they were ill or in trouble, because they had her number and nobody else's. She saw that what they needed was a number that would always answer. In 1996 she started Childline, 1098, and trained street children themselves to help run it.",
+     "credit": "It was Poland that proposed the Convention to the United Nations in 1978, and Korczak's ideas were part of the reason. And the first people to answer Childline's phones included young people who had themselves grown up on the street."
+    },
+    {
+     "type": "open",
+     "q": "Should all work by children be banned?",
+     "views": [
+      {
+       "who": "Kailash Satyarthi and the Bachpan Bachao Andolan (begun 1980), and the International Labour Organization",
+       "view": "Yes. A working child loses school, health and childhood, and stays poor as an adult. Employers hire children because they can be paid less and cannot fight back. Only a full ban, properly enforced, plus free school, ends it."
+      },
+      {
+       "who": "Bhima Sangha, a union of working children formed in Karnataka in 1990, and similar children's unions in Latin America and Africa",
+       "view": "Many children work because their families would go hungry otherwise. A ban pushes their work out of sight and makes it more dangerous. Stop the harmful work, they say, protect the rest, let it fit around school, and above all ask working children before making laws about them."
+      },
+      {
+       "who": "India's law since 2016",
+       "view": "A middle path: no employment under 14, but a child may help in the family's own work after school. The government said this respects how many Indian families live and learn their trades. Many child-rights groups answered that 'family work' is hard to check and can hide long hours."
+      },
+      {
+       "who": "Bolivia",
+       "view": "In 2014, after working children marched and bargained with the government, Bolivia allowed some work from age 10 with safeguards. International bodies protested, and the country's own constitutional court struck the lower age down in 2018."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your final eight cards. Circle the one that was hardest to give up ({hardest}). Write whether 'play' and 'being listened to' survived ({keptPlay}). Then write one rule about children, at home or in the country, that you think children themselves should have been asked about, and what you would have said.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "n": 8,
+   "title": "Who pays for the streetlight?",
+   "question": "Nobody in my family bought the road, the streetlight or the school. So who paid for them, and where did the money come from?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Go back to your street map from session 4. Not one thing on it was bought by your family alone: the road, the lights, the drain, the bus stop. And think of the judges of session 5, the teachers the law promised in session 7, the vaccine in a baby's arm. Somebody pays for all of it. That somebody is you. Every time anyone buys a packet of biscuits, a small part of the price goes to the government. It is printed on the bill, and today you go looking for it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M36 6H84V74H36Z"
+       ],
+       [
+        "thin",
+        "M42 18H78M42 26H78M42 34H78"
+       ],
+       [
+        "cut",
+        "M40 42H80"
+       ],
+       [
+        "red",
+        "M40 46H80V60H40Z"
+       ],
+       [
+        "thin",
+        "M42 68H78"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        13,
+        "BILL"
+       ],
+       [
+        60,
+        51,
+        "CGST 2.5%"
+       ],
+       [
+        60,
+        58,
+        "SGST 2.5%"
+       ],
+       [
+        60,
+        72,
+        "TOTAL"
+       ],
+       [
+        102,
+        53,
+        "the tax"
+       ]
+      ],
+      "caption": "A shop bill. Near the bottom, inside a red box, two lines say CGST 2.5 percent and SGST 2.5 percent. That is the tax, just above the total."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Bill detective",
+     "need": "Three printed bills or receipts from the last month (a restaurant, a grocery or clothes shop, a phone recharge, a medicine shop), a pencil, and a grown-up to help read the small print.",
+     "steps": [
+      {
+       "t": "On each bill, hunt for the letters GST. You will usually find two lines, CGST and SGST, each with a percent and an amount in rupees. Circle them."
+      },
+      {
+       "t": "For each bill write three numbers: the price before tax, the tax, and the total you paid."
+      },
+      {
+       "t": "Find something at home with 'MRP' printed on it and read the words after it: 'inclusive of all taxes'. The tax is hidden inside that price. You paid it without seeing it."
+      },
+      {
+       "t": "Now look for things with NO tax. Ask the grown-up whether loose rice, fresh vegetables or milk carried GST the last time they bought them."
+      },
+      {
+       "t": "Last, walk through your day. List five things you used today that your family did not pay for directly: the road, a streetlight, a government bus that charges less than it costs to run, a park, a vaccine, a school, the police."
+      }
+     ],
+     "record": [
+      {
+       "k": "billPrice",
+       "label": "Price before tax on one bill",
+       "unit": "₹"
+      },
+      {
+       "k": "billTax",
+       "label": "Tax on that bill (CGST + SGST)",
+       "unit": "₹"
+      },
+      {
+       "k": "freeThings",
+       "label": "Shared things I used today",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A restaurant bill shows CGST 2.5% and SGST 2.5% as two lines of exactly the same amount. Why two lines?",
+     "options": [
+      "The restaurant is charging the tax twice by mistake",
+      "Half goes to the Union government and half to the state government",
+      "One is tax and the other is the waiter's tip"
+     ],
+     "answer": 1,
+     "why": "C stands for Central and S for State. The tax is split down the middle: half to the Union government in Delhi and half to the government of the state where you ate. A state also gets back a share of what the Union collects. If you thought of a tip, that is a different thing: a tip goes to the staff and nobody is obliged to pay it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "Schools and health",
+        "cdf"
+       ],
+       [
+        "Roads, water, lights",
+        "cdgoal"
+       ],
+       [
+        "Everything else",
+        "cdx"
+       ]
+      ],
+      "mirror": false,
+      "cell": 1,
+      "unit": "paise"
+     },
+     "do": "This grid is one rupee of your town's money: 100 squares, one paisa each. You are the council. Paint every square with one of the three brushes to show how you would spend the rupee. 'Everything else' has to cover staff salaries, rubbish collection, parks, and paying back loans.",
+     "see": "You cannot paint 101 squares. To give more to one thing, you must take squares from another. Every budget in the world, your home's and India's, is this same grid. People who agree about nearly everything else still argue about how to paint it."
+    },
+    {
+     "type": "know",
+     "title": "Where the money comes from, and where it goes",
+     "text": "A government has three main ways to get money. Taxes: payments the law requires. Fees and earnings: train tickets, licence fees, profits of companies the government owns. And borrowing: money that must be paid back later, with interest, out of future taxes.\n\nTaxes come in two kinds. A direct tax is paid by a person or company on what they earn, such as income tax. In India only people earning above a set amount pay income tax, so only a few people in every hundred do. An indirect tax is folded into the price of things, and everyone who buys pays it, a child buying a pencil included. Since 1 July 2017 most indirect taxes in India have been joined into one, the Goods and Services Tax, with a few rates. The rates are changed from time to time by a council of the Union and all the states. At the time of writing most taxed things are at 5 or 18 percent, and many basic foods are at zero.\n\nWhere does it go? On things that are shared and that no shop could sell you one at a time. You cannot buy your own private stretch of road, or defence for one house, or clean air for one family. It goes on schools, hospitals, courts, police, pensions, food rations, and on interest for old loans.\n\nEach year on 1 February the Union's finance minister presents the budget: a plan of what will come in and what will go out. Parliament must vote on it. No government may collect a tax or spend a rupee without a law. That rule is very old and was hard-won, as you will see below. States and panchayats have their own budgets too.",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "math",
+     "title": "Percent: so many in every hundred",
+     "text": "Percent means 'out of every hundred'. A tax of 5 percent means 5 rupees on every 100 rupees of price. For other prices, find 1 percent first (divide by 100), then multiply.",
+     "worked": [
+      {
+       "t": "A meal costs ₹400. 1 percent of 400 is 4. So 5 percent is",
+       "eq": "5 × 4 = ₹20"
+      },
+      {
+       "t": "The bill:",
+       "eq": "400 + 20 = ₹420"
+      },
+      {
+       "t": "The ₹20 is split:",
+       "eq": "₹10 to the Union, ₹10 to the state"
+      },
+      {
+       "t": "A school bag costs ₹1,000 before tax, at 18 percent. 1 percent of 1,000 is 10.",
+       "eq": "18 × 10 = ₹180 tax, so ₹1,180"
+      },
+      {
+       "t": "A quick way to find 5 percent: take one-tenth, then halve it. For ₹260:",
+       "eq": "26, then ₹13"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your bill showed a price of ₹{billPrice} and tax of ₹{billTax}. What percent was the tax?",
+       "a": "Divide the tax by the price and multiply by 100. For example ₹9 on ₹180 is 9 ÷ 180 × 100 = 5 percent. It should match the two percents printed on the bill, added together.",
+       "hint": "CGST percent + SGST percent."
+      },
+      {
+       "q": "A family spends ₹2,000 in a month on things taxed at 5 percent and ₹1,000 on things taxed at 18 percent. How much tax did they pay?",
+       "a": "₹100 + ₹180 = ₹280.",
+       "hint": "Work out each part, then add."
+      },
+      {
+       "q": "Two families each pay that same ₹280. One earns ₹10,000 a month and the other ₹1,00,000. For which family is it a bigger share of what they earn?",
+       "a": "The first. ₹280 is 2.8 percent of ₹10,000, but only 0.28 percent of ₹1,00,000. This is why people say taxes on goods weigh more on the poor.",
+       "hint": "280 out of 10,000, against 280 out of 1,00,000."
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "people",
+     "who": "Devaki Jain, and the women whose days she counted",
+     "when": "Born 1933; the village studies were in the 1970s",
+     "where": "Born in Mysuru; the studies were in villages of Rajasthan and West Bengal",
+     "text": "A budget counts money. But a great deal of the work that keeps a country alive is never paid: cooking, fetching water and firewood, minding babies, nursing the old. Because nobody pays for it, for a long time nobody counted it, and the women who did most of it were written down in the census as 'not working'.\n\nDevaki Jain, an economist, thought the way to find out who works was to watch what people actually do all day. In the 1970s she and her colleagues sat in village homes in Rajasthan and West Bengal and noted how every hour was spent by women, men, girls and boys. The official figures, they found, had missed a large part of women's and children's work.\n\nIdeas like hers slowly changed what governments count. India ran its first countrywide time-use survey in 2019. It found that women spent about five hours a day on unpaid housework, and men about an hour and a half. Since 2005 the Union budget has also come with a statement of how much of the spending is meant to reach women and girls.",
+     "credit": "The women who let researchers follow them from the well to the field to the stove are not named in the reports. Without the hours of their days there would have been nothing to count."
+    },
+    {
+     "type": "history",
+     "title": "No tax without a say: salt",
+     "text": "An old Indian saying, found in texts such as the Mahabharata, tells a king to take tax as a bee takes nectar from a flower: enough to make honey, never so much that the flower is harmed. Kings by custom took a share of the harvest, often given as one-sixth, and were expected to give protection, tanks and roads in return. Whether they did was up to the king.\n\nThe idea that people must AGREE to a tax through those they elect grew up over centuries. In the 1760s Britain's colonies in America, taxed by a Parliament where they had no seat, made it a slogan: no taxation without representation.\n\nIndia had the same quarrel with the same Parliament. The British government taxed salt and forbade Indians to make their own, though the sea leaves it free on the shore and the poorest labourer needs it as much as the richest merchant. On 12 March 1930 Gandhi set out from Sabarmati with 78 companions and walked about 385 kilometres in 24 days to the sea at Dandi, where he picked up a lump of salt. He had planned a march of men only. Kamaladevi Chattopadhyay went to him and argued that women must be part of it, and they were: across India women made and sold salt openly. When Gandhi was jailed, Sarojini Naidu led the marchers at the Dharasana salt works. In the Tamil country, C. Rajagopalachari led a march from Tiruchirappalli to the shore at Vedaranyam, and Rukmini Lakshmipathi was jailed there, the first woman imprisoned in the salt satyagraha.\n\nTens of thousands were jailed that year. The salt tax itself lasted until 1947.",
+     "when": "Ancient sayings; 1760s; 1930; 1947"
+    },
+    {
+     "type": "open",
+     "q": "What is a fair way to share the cost of the things we all use?",
+     "views": [
+      {
+       "who": "Supporters of one flat rate, as in Estonia since 1994",
+       "view": "Everyone pays the same percent of what they earn. It is simple, hard to dodge, and treats every rupee alike. Someone who earns ten times as much already pays ten times as much."
+      },
+      {
+       "who": "Supporters of rising rates, which India's income tax uses",
+       "view": "A person with little needs every rupee for food and rent. A person with a great deal can spare a larger share without hardship. So the percent should rise with income."
+      },
+      {
+       "who": "Thomas Piketty, Lucas Chancel, Nitin Kumar Bharti and Anmol Somanchi (2024)",
+       "view": "Their study argues that the gap between India's richest and the rest is now very wide, and proposes a small yearly tax on the very largest fortunes to pay for schools and health."
+      },
+      {
+       "who": "Economists and business groups who disagree",
+       "view": "High taxes on the rich lead people to hide money, move it abroad or invest less, so the country ends up with fewer jobs and sometimes less tax. Better to keep rates moderate and make sure everyone actually pays."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in one bill with the tax lines circled, and write what percent it was. List the shared things you used today ({freeThings}). Then copy your painted rupee as a 10 by 10 grid in three colours, and write one sentence defending your biggest share to someone who would have painted it differently.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "voices",
+   "n": 9,
+   "title": "Can ordinary people change a rule?",
+   "question": "What can someone do about an unfair rule if they are not a minister, a judge or even a voter?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You now know the official road: vote, bill, Houses, courts. But many of the people you have met in this journey had no place on that road. The women of Devdungri could not read the records. Hussainara Khatoon was in jail. When Hansa Mehta was born, in 1897, there was only one country on Earth where a woman could vote for the national parliament. Rules have been changed again and again by people who were told they had no say. Today you look at how they did it, and you take one small real step yourself, about something on your own street.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H114"
+       ],
+       [
+        "fill",
+        "M17 44a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "fill",
+        "M15 62V54a5 5 0 0 1 10 0V62Z"
+       ],
+       [
+        "fill",
+        "M37 44a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "fill",
+        "M35 62V54a5 5 0 0 1 10 0V62Z"
+       ],
+       [
+        "fill",
+        "M57 44a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "fill",
+        "M55 62V54a5 5 0 0 1 10 0V62Z"
+       ],
+       [
+        "fill",
+        "M77 44a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "fill",
+        "M75 62V54a5 5 0 0 1 10 0V62Z"
+       ],
+       [
+        "fill",
+        "M97 44a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "fill",
+        "M95 62V54a5 5 0 0 1 10 0V62Z"
+       ],
+       [
+        "paper",
+        "M30 14H90V30H30Z"
+       ],
+       [
+        "thin",
+        "M40 30V40M80 30V40"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        24,
+        "WE ASK FOR..."
+       ],
+       [
+        60,
+        77,
+        "many people, one clear request"
+       ]
+      ],
+      "caption": "Five people stand in a row under one banner that begins 'We ask for'. Many people, one clear request."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One real letter, with names under it",
+     "need": "Your street map from session 4, paper, a pen, and a grown-up to help deliver or post the letter.",
+     "steps": [
+      {
+       "t": "Choose ONE real thing from your map that needs fixing and that the panchayat or municipality is responsible for. A light that does not work is a good choice (you counted {lightsOff})."
+      },
+      {
+       "t": "Write a short, polite letter to your ward member or councillor. Four things only: what is wrong, exactly where (the pole number or the nearest house), since when, and what you ask them to do. No angry words: a letter that is easy to say yes to works best."
+      },
+      {
+       "t": "With your grown-up, show it to neighbours and ask those who agree to sign their names under yours. Count the signatures."
+      },
+      {
+       "t": "Deliver it by hand to the ward office, or post it, or have the grown-up send it through the town's complaint phone number or app. Ask for a complaint number or a stamped copy, and write down the date."
+      },
+      {
+       "t": "Mark your calendar for two weeks from now. Check whether anything has happened. If nothing has, write a second, equally polite letter that mentions the first and its date."
+      }
+     ],
+     "record": [
+      {
+       "k": "signs",
+       "label": "Signatures on my letter",
+       "unit": ""
+      },
+      {
+       "k": "sentOn",
+       "label": "Date the letter was sent",
+       "unit": ""
+      }
+     ],
+     "safety": "Knock on doors only with your grown-up beside you."
+    },
+    {
+     "type": "predict",
+     "q": "On 1 December 1955 in Montgomery, in the United States, Rosa Parks refused to give up her bus seat to a white passenger and was arrested. The Black citizens of the city then refused to ride the buses at all. How long did they keep it up?",
+     "options": [
+      "One day",
+      "About a month",
+      "More than a year"
+     ],
+     "answer": 2,
+     "why": "381 days. Some forty thousand people walked to work, shared cars and rode mules through a whole year until the Supreme Court of the United States ruled that separate seating on buses broke the country's constitution. If you guessed a day or a month, that is how long most protests last. This one held because it was organised: car pools, meetings every week, and a court case running alongside."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1890,
+      "max": 2020,
+      "start": 1890,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1890,
+         1892
+        ],
+        "say": "No country lets women vote for its national parliament."
+       },
+       {
+        "at": [
+         1893,
+         1905
+        ],
+        "say": "1893: New Zealand, after Kate Sheppard and others gather about 32,000 signatures on a petition roll some 270 metres long. Australia follows in 1902, but shuts out most Aboriginal women and men until 1962."
+       },
+       {
+        "at": [
+         1906,
+         1917
+        ],
+        "say": "1906: Finland. Women there may also stand for election, and nineteen win seats the next year."
+       },
+       {
+        "at": [
+         1918,
+         1920
+        ],
+        "say": "1918: Britain, but only women over 30 who own or rent property. Equal terms come in 1928. 1920: the United States, though many Black women and men are kept from voting until a law of 1965."
+       },
+       {
+        "at": [
+         1921,
+         1943
+        ],
+        "say": "1921: Madras is the first province of British India to let women vote, on the same narrow property terms as men. 1931: Sri Lanka gives the vote to all adults."
+       },
+       {
+        "at": [
+         1944,
+         1949
+        ],
+        "say": "1944: France. By now women vote in most of Europe and the Americas."
+       },
+       {
+        "at": [
+         1950,
+         1970
+        ],
+        "say": "1950: India's Constitution gives every adult the vote in one stroke, women and men together, with no test of property or reading."
+       },
+       {
+        "at": [
+         1971,
+         2004
+        ],
+        "say": "1971: Switzerland, where men had voted 'no' in 1959. 1994: South Africa holds its first election in which people of every colour may vote."
+       },
+       {
+        "at": [
+         2005,
+         2020
+        ],
+        "say": "2005: Kuwait. 2015: women vote for the first time in Saudi Arabia, in local elections."
+       }
+      ]
+     },
+     "do": "Slide slowly from 1890 to 2020. Count how many years lie between the first country and the last one you see.",
+     "see": "It took well over a hundred years, country by country, and in every one of them women were first told no. Nowhere was the vote handed over without people asking, writing, marching and going to jail for it. Notice too who was left out even after 'women' got the vote."
+    },
+    {
+     "type": "know",
+     "title": "The toolbox",
+     "text": "People who want a rule changed have many tools, and India's Constitution protects most of them. You may speak and write. You may meet and march, peacefully and without weapons. You may form a union or an association. You may petition any authority, as you did today. You may ask for records under the right to information. You may go to court for yourself or for others. You may vote, and at 18 you may stand for a ward seat yourself.\n\nSome movements have gone further and broken a law openly, on purpose, to show that the law was unjust: making salt, sitting in a forbidden seat, walking on a forbidden road. This is called civil disobedience or satyagraha. Those who did it did not hide or run. They took the punishment in public, and the open question below is about them.\n\nDoes peaceful protest work? Erica Chenoweth and Maria Stephan gathered every large campaign they could find from 1900 to 2006, 323 in all, that tried to bring down a government or end foreign rule. The non-violent ones had succeeded about twice as often as the violent ones. Other scholars have questioned how the campaigns were sorted, and Chenoweth's own later counts show non-violent campaigns succeeding less often in recent years. So here is what we know so far: peaceful movements have often won, more often than most people expect, and nobody can promise that one will.\n\nAnd movements can be right about one thing while others are right about another. For more than thirty years the Narmada Bachao Andolan, led by Medha Patkar with adivasi and farming families of the valley, opposed the Sardar Sarovar dam, because it would drown the villages, fields and forests of many thousands of families. Supporters of the dam, among them farmers in the dry districts of Gujarat and Rajasthan, pointed to the drinking water, irrigation and electricity it would bring to millions. The World Bank withdrew its loan in 1993. The Supreme Court allowed the dam in 2000, by two judges to one, on condition that the displaced families were resettled. The dam was completed in 2017. People still disagree about whether the resettlement was done as promised, and about whether the dam was worth its cost.",
+     "unit": "sci.india.freedom-struggle"
+    },
+    {
+     "type": "people",
+     "who": "The satyagrahis of Vaikom and of Mahad",
+     "when": "Vaikom 1924 to 1925; Mahad 1927",
+     "where": "Vaikom in Travancore, today's Kerala; Mahad in Maharashtra",
+     "text": "In the town of Vaikom, the public roads around the Mahadeva temple were closed to people of the castes treated as 'low'. They were not asking to enter the temple, only to walk on the road. On 30 March 1924 three men walked together towards the forbidden signboard: Kunjappy, a Pulaya; Bahuleyan, an Ezhava; and Govinda Panicker, a Nair. They were arrested. Three more came the next day, and so on, day after day, for twenty months.\n\nThe movement was begun by T. K. Madhavan, K. Kelappan and K. P. Kesava Menon, with the blessing of the teacher Narayana Guru. When its leaders were jailed, E. V. Ramasamy, called Periyar, came from Erode in the Tamil country to lead it and was jailed twice. His wife Nagammai and his sister Kannammal organised the women. Sikhs came from Punjab to run a free kitchen. Mannathu Padmanabhan led a long march of upper-caste supporters to the capital, to show the ruler that they too wanted the roads opened. Gandhi came to negotiate. In November 1925 three of the four roads were opened to all. It was a half-victory. But in 1936 Travancore opened its temples themselves to everyone, one of the first states in India to do so.\n\nAt Mahad in 1927 the town council had already declared the Chavdar tank open to all, and yet nobody of the 'untouchable' castes dared to drink from it. On 20 March Dr Ambedkar led several thousand people to the tank and drank. The marchers were attacked afterwards, and the tank was 'purified' by those who opposed them. Ambedkar took the matter to court, and ten years later the courts confirmed the right. His point was that the law had already changed, and the custom had not.",
+     "credit": "Kerala and Tamil Nadu remember Vaikom differently: accounts differ on how much of the result was owed to Gandhi's negotiation, to Periyar's leadership or to the local organisers. The three men who walked first are named far less often than any of the leaders."
+    },
+    {
+     "type": "people",
+     "who": "Gaura Devi and the women of Reni; Amrita Devi; the villagers of Salkani; Wangari Maathai",
+     "when": "1974; 1730 by tradition; 1983; 1977",
+     "where": "Uttarakhand; Rajasthan; Karnataka; Kenya",
+     "text": "In the hill villages of Uttarakhand the forest was firewood, fodder, water and protection from landslides, and the work of gathering all these was women's work. The government had sold the right to fell trees near the village of Reni to a contractor. On 26 March 1974 the men of the village had been called away to a distant town. The loggers arrived. A girl saw them and ran to Gaura Devi, who led the village women's group. She and 27 women and girls went up to the forest, stood between the men and the trees, and stayed through the night. The loggers left. The movement was called Chipko, 'to hug', and had begun the year before at Mandal village with Chandi Prasad Bhatt's workers' cooperative. Sunderlal Bahuguna carried its message on foot across the Himalaya. In 1980 the government banned the felling of green trees in those hills for fifteen years.\n\nThe idea was older. The Bishnoi people of Rajasthan tell that in 1730, at Khejarli, Amrita Devi put her arms round a khejri tree to stop a king's men from cutting it, and that she and 362 others were killed before the king stopped the felling.\n\nAnd it travelled. In 1983 villagers of Salkani in the forests of Uttara Kannada, in Karnataka, walked to the trees marked for felling and held them. They called it Appiko, the Kannada word for the same embrace. In Kenya, Wangari Maathai (1940 to 2011) began the Green Belt Movement in 1977, paying village women a small sum for every seedling they raised. They have planted tens of millions of trees. She was beaten and jailed for opposing a tower in Nairobi's main park, the tower was never built, and in 2004 she received the Nobel peace prize.",
+     "credit": "The prizes and the fame for Chipko went mostly to Bhatt and Bahuguna. The women who stood in the forest at Reni were, for years, hardly named."
+    },
+    {
+     "type": "people",
+     "who": "Claudette Colvin, Jo Ann Robinson and Rosa Parks",
+     "when": "1955 to 1956",
+     "where": "Montgomery, Alabama, United States",
+     "text": "Nine months before Rosa Parks, on 2 March 1955, a fifteen-year-old schoolgirl named Claudette Colvin was told to give up her bus seat to a white woman. She had been studying her country's constitution at school. She said it was her constitutional right to stay, and was dragged off the bus by police and arrested. The leaders of the Black community decided not to build their campaign around her: she was a teenager, poor, and soon afterwards pregnant, and they feared the newspapers would attack her.\n\nRosa Parks, a seamstress who had worked for civil rights for years, was arrested on 1 December. That same night Jo Ann Robinson, a college teacher, stayed up printing tens of thousands of leaflets calling for a one-day boycott, and her students carried them all over town before morning. One day became 381.\n\nThe case that actually ended bus segregation was brought in the names of four women who had been mistreated on the buses. Claudette Colvin was one of them, and she gave evidence in court. She was sixteen.",
+     "credit": "For fifty years most histories told this as the story of one tired woman and one great preacher. Colvin's part and Robinson's night at the printing machine were left out."
+    },
+    {
+     "type": "open",
+     "q": "Is it ever right to break a rule in order to change it?",
+     "views": [
+      {
+       "who": "M. K. Gandhi",
+       "view": "Yes, when the law is unjust and asking has failed, but only openly, without violence or hatred, and accepting the punishment willingly. The suffering of the law-breaker is what moves the other side."
+      },
+      {
+       "who": "Dr B. R. Ambedkar, in his last speech to the Constituent Assembly (1949)",
+       "view": "Such methods were right when people had no other way. Now that the Constitution gives every adult a vote and a path to the courts, he said, people should hold fast to those and give up law-breaking. Otherwise anyone who loses a vote may claim the same excuse."
+      },
+      {
+       "who": "Martin Luther King Jr., writing from jail in Birmingham (1963)",
+       "view": "There are just laws and unjust laws. A law that a majority forces on a minority who had no part in making it is unjust, and one may break it, openly and lovingly, and accept the penalty. Waiting, he wrote, has almost always meant never."
+      },
+      {
+       "who": "Britain's two women's-vote movements",
+       "view": "Millicent Fawcett's group kept strictly to the law: petitions, meetings, patient persuasion. Emmeline Pankhurst's group broke windows and went on hunger strike in jail. Historians still disagree about which of them did more to win the vote, and whether the second helped or harmed the first."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in a copy of your letter and write how many signed it ({signs}) and the date it went ({sentOn}). Leave half a page empty under it with the heading 'What happened next', and come back to fill it in. Then make a page for one person from today whom you had never heard of.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "n": 10,
+   "title": "How do I know what is true?",
+   "question": "A message on the family phone says something shocking. Everyone is forwarding it. How can I tell if it is true?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Everything in this journey depends on people knowing what is going on. You cannot vote well, sign a petition, or judge a case on a rumour. The women of Devdungri in session 6 changed a law by reading out the real records. Today is about the opposite: how a false story travels, why your own mind helps it along, and three questions that stop it. First, watch what happens to a perfectly true sentence when it passes through a few friendly mouths.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M9 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "fill",
+        "M41 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "fill",
+        "M73 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "fill",
+        "M105 36a4 4 0 1 0 8 0a4 4 0 1 0-8 0Z"
+       ],
+       [
+        "cut",
+        "M20 36H38M52 36H70M84 36H102"
+       ],
+       [
+        "thin",
+        "M35 34L38 36L35 38M67 34L70 36L67 38M99 34L102 36L99 38"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        50,
+        "7 mangoes"
+       ],
+       [
+        45,
+        50,
+        "7 mangoes?"
+       ],
+       [
+        77,
+        50,
+        "11 mangoes"
+       ],
+       [
+        106,
+        50,
+        "a tree fell"
+       ],
+       [
+        60,
+        16,
+        "the same message, passed on"
+       ]
+      ],
+      "caption": "Four heads in a row with arrows between them. Under the first it says 7 mangoes; under the second, 7 mangoes with a question mark; under the third, 11 mangoes; under the last, a tree fell. The same message, passed on."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The whisper chain, and three questions",
+     "need": "Four people or more (or two people and a phone, taking turns to ring relatives), paper and pencil. For the second part, a grown-up with a phone.",
+     "steps": [
+      {
+       "t": "Write this sentence on a slip and show it to nobody: 'On Thursday at four Lakshmi aunty brings seven ripe mangoes from Salem.' It has twelve words."
+      },
+      {
+       "t": "Whisper it once, at normal speed, into the first person's ear. No repeats. That person whispers what they heard to the next, and so on to the last, who says it aloud."
+      },
+      {
+       "t": "Write down what came out. Count how many of the twelve words arrived in the right place. Look at which kinds of words were lost: the number, the day, the names?"
+      },
+      {
+       "t": "Run it again with a new sentence, but this time each person may ask the one before, 'Did you say...?' once. Count again. Checking with the source is the whole trick."
+      },
+      {
+       "t": "Now a real one. Ask your grown-up to pick one forwarded message or headline from their phone (nothing frightening). Ask it three questions. WHO says this: is a person or an office named? HOW do they know: were they there, or did they 'hear'? WHO ELSE says so: can you find it in two places that do not copy each other, such as a known newspaper and an official website?"
+      },
+      {
+       "t": "Give your verdict: true, false, or cannot tell yet. 'Cannot tell yet' is an honest and respectable answer."
+      }
+     ],
+     "record": [
+      {
+       "k": "wordsKept",
+       "label": "Words out of 12 that survived the chain",
+       "unit": ""
+      },
+      {
+       "k": "wordsKept2",
+       "label": "Words that survived when checking was allowed",
+       "unit": ""
+      },
+      {
+       "k": "verdict",
+       "label": "My verdict on the real message",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Three researchers, Soroush Vosoughi, Deb Roy and Sinan Aral, traced about 126,000 news stories that had been passed around on Twitter over eleven years. Which travelled faster and further: the true ones or the false ones?",
+     "options": [
+      "The true ones",
+      "The false ones",
+      "No difference"
+     ],
+     "answer": 1,
+     "why": "The false ones, by a long way. A false story took about one-sixth of the time a true one took to reach 1,500 people, and was much more likely to be passed on. The researchers checked whether automatic 'bot' accounts were to blame. They were not: people were. False stories tended to be more surprising, and surprise makes us want to tell someone. If you guessed that truth wins, that is what we all hope, and it is why this needs teaching. The study was published in 2018 and looked at one platform."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Rounds of forwarding, if each person sends it to 5 new people",
+      "steps": [
+       0,
+       10,
+       0
+      ],
+      "start": 1,
+      "factor": 5,
+      "step": "rounds",
+      "unit": "people getting it this round"
+     },
+     "do": "One person makes up a story and sends it to 5 people. Slide to round 1. Each of those sends it to 5 more: round 2. Keep going, and say each number aloud before you slide.",
+     "see": "5, 25, 125, 625... By round 8 it is over 3 lakh, and by round 10 nearly a crore, from one person, and each sender only ever saw their own five. Nobody in the chain feels they did much. This is why one pause, by one person, cuts off a whole branch of the tree. Now imagine that four out of every five people pause, and only one in five forwards it to five others. On average each person then passes it to just one, and 1 × 1 × 1 never grows. Above one, a story spreads. Below one, it dies out. Doctors watch the very same number when an illness spreads.",
+     "wish": "A branching picture: one dot sends to five, each of those to five. The child taps any dot to make that person 'pause and check'; the whole branch below that dot goes grey and a counter shows how many people the pause spared. A slider sets how many each person forwards to (1 to 5)."
+    },
+    {
+     "type": "know",
+     "title": "Rumour, news, opinion",
+     "text": "A rumour is a claim that travels without anyone having checked it. It may be true or false. What makes it a rumour is that nobody in the chain knows.\n\nNews is a report that someone has taken the trouble to check before telling you. A careful reporter goes to the place or to people who were there, gets the same fact from at least two sources who did not get it from each other, names who said what, and prints a correction when she gets it wrong. A newspaper or channel that never admits a mistake is not more reliable. It is less.\n\nAn opinion is what someone thinks about the facts. 'The bridge fell on Monday' is news. 'The bridge should never have been built' is opinion. Good newspapers keep the two on separate pages. Much of what reaches a phone mixes them.\n\nWhen Sarah McGrew and Sam Wineburg at Stanford University watched professional fact-checkers at work in 2017, they saw one habit above all. Shown an unfamiliar website, university students and even historians stayed on the page and studied it. The fact-checkers left it almost at once, opened new tabs, and searched for what others said about that source. You did the same with your third question.\n\nThree more things to know. A real photograph can be given a false caption: an old flood shown as today's. Computers can now make pictures, voices and videos of things that never happened, so 'I saw the video' is no longer proof. And every source has an owner, and often advertisers, who may have reasons to say or not say something. That does not make it false. It is one more thing to ask.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "know",
+     "title": "Your own mind helps the rumour",
+     "text": "Two habits of every human brain make false stories easy to believe.\n\nThe first: we check harder when we dislike a claim than when we like it. A message that says something bad about people we already distrust feels obviously true, and we forward it without the three questions. Peter Wason showed in 1960, with a simple number puzzle, that people look for examples that fit their idea and seldom look for one that would break it.\n\nThe second: a thing heard many times starts to feel true. Lynn Hasher, David Goldstein and Thomas Toppino found in 1977 that people rated statements as more likely true simply because they had seen them before, weeks earlier. A forward that arrives from three different aunts feels three times as true, though all three got it from the same stranger.\n\nSo the most useful rule is about yourself. When a message makes you angry, frightened or delighted and your thumb is already moving to forward it, that feeling is the signal to stop. In 2018, after rumours on phones had led to mobs attacking innocent people in several Indian states, the messaging company WhatsApp limited forwarding to five chats at a time, and later to one for messages already forwarded many times. The company reported that the spread of such messages dropped sharply.",
+     "unit": "sci.health.safe-messages"
+    },
+    {
+     "type": "people",
+     "who": "The reporters of Khabar Lahariya, among them Kavita Devi and Meera Devi",
+     "when": "Begun in 2002",
+     "where": "Chitrakoot and Banda districts in the Bundelkhand region of Uttar Pradesh",
+     "text": "In 2002 a group of women in Chitrakoot started a newspaper called Khabar Lahariya, 'waves of news'. They were Dalit, Adivasi, Muslim and other rural women. Some had learned to read as adults. None came from the families that newspapers usually hire from. They wrote in Bundeli, the language people there actually speak and which the big papers did not print.\n\nThey walked or took shared jeeps to villages where no reporter went, and wrote about what they found: a hand pump broken for a year, wages unpaid, a road that existed only in the records, violence against women that the police had not written down. Officials who would not have let them through the door found themselves answering questions from women they had been used to ignoring. More than once, a report was followed by the pump being mended or the wages being paid.\n\nWhen phones spread to the villages, they taught themselves to film and moved to video. A documentary about them, 'Writing with Fire', was nominated for an Academy Award in 2022.\n\nThey show what news is for. Someone goes and looks, asks the person in charge, and tells everyone else.",
+     "credit": "The paper was started with the help of a Delhi organisation, Nirantar, which worked on women's literacy. The reporters, who took the risks, have often been left out of lists of India's notable journalists."
+    },
+    {
+     "type": "history",
+     "title": "Newspapers and those who feared them",
+     "text": "The first newspaper printed in India was Hicky's Bengal Gazette, begun in Kolkata in January 1780 by an Irishman, James Augustus Hicky. He printed gossip and sharp attacks on the East India Company's officers. Within two years the Company's government had jailed him and seized his press. Rulers and newspapers have been uneasy neighbours ever since.\n\nIndian-language papers followed: Ram Mohan Roy's Bengali weekly in 1821, a Gujarati paper in Mumbai in 1822 that is still printed today, Tamil, Marathi, Urdu, Malayalam and Telugu papers through the century. In 1878 the colonial government passed a law that let it seize the press of any paper in an Indian language that criticised it, while leaving English papers alone. One Bengali paper in Kolkata, the Amrita Bazar Patrika, is said to have turned itself into an English paper within days to escape it.\n\nThe Constitution of free India protects the freedom of speech, and courts have held that this covers the press. That freedom has been tested. During the Emergency of 1975 to 1977 newspapers had to show their pages to a government censor before printing. Some editors left the editorial space blank in protest, and readers understood.\n\nThe quarrel is no simpler today. A free press can print things that are false or cruel. A controlled press prints only what the controller allows. Every country sits somewhere between, and argues about where.",
+     "when": "1780; 1821 and 1822; 1878; 1975 to 1977"
+    },
+    {
+     "type": "open",
+     "q": "Who, if anyone, should stop false stories from spreading?",
+     "views": [
+      {
+       "who": "John Stuart Mill, in 'On Liberty' (1859)",
+       "view": "Nobody should have the power to silence a claim. If it is true, we lose the truth. If it is false, we lose the chance to see clearly why. People learn to judge by meeting bad arguments, not by being shielded from them."
+      },
+      {
+       "who": "People who have seen rumours turn into mob violence",
+       "view": "A false story can get someone killed before any correction catches up. Companies that earn money from messages spreading have a duty to slow or remove the dangerous ones, and governments a duty to make them."
+      },
+      {
+       "who": "The Bombay High Court in 2024",
+       "view": "It struck down a rule that would have let a government unit mark news about the government's own work as false. The worry: if the one being reported on decides what is true, who checks the checker?"
+      },
+      {
+       "who": "Finland's schools",
+       "view": "Teach every child, from the first years of school, to ask your three questions, across every subject. A population that checks for itself needs less protecting. Critics answer that this takes a generation and rumours move in minutes."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write both whisper-chain results: {wordsKept} of 12 words, then {wordsKept2} of 12 when checking was allowed. What fraction of the words was lost each time? Write the three questions in your own words on a small card and keep it near the family phone. Then write your verdict on the real message ({verdict}) and how you reached it.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "calm",
+   "n": 11,
+   "title": "Why does my heart thump when someone disagrees with me?",
+   "question": "When someone says I am wrong, my face goes hot and I cannot think. What is my body doing, and how do people ever manage to disagree well?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every session so far has had people disagreeing in it: about the game's rules, about how to count, about dams and child work and who wrote the Constitution. A society is not a group of people who agree. It is a group who have found ways to disagree without breaking apart. That work is done by bodies, with hearts and breath and hot faces, and your body has opinions of its own about being contradicted. Today you measure them. Put two fingers on the inside of your wrist, below the thumb, and find the beat.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M20 30H100V52H20Z"
+       ],
+       [
+        "paper",
+        "M20 30H34V52H20Z"
+       ],
+       [
+        "red",
+        "M54 38a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "red",
+        "M62 44a3 3 0 1 0 6 0a3 3 0 1 0-6 0Z"
+       ],
+       [
+        "thin",
+        "M57 20V34M65 20V40"
+       ]
+      ],
+      "text": [
+       [
+        27,
+        43,
+        "thumb side"
+       ],
+       [
+        61,
+        15,
+        "two fingers here"
+       ],
+       [
+        60,
+        64,
+        "count the beats for 15 seconds"
+       ]
+      ],
+      "caption": "The inside of a wrist. Two fingers rest on it just below the thumb side, where the pulse can be felt. Count the beats for 15 seconds."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A hot argument, a slow breath and a circle",
+     "need": "One or two other people, a timer, a pencil, and any small object to pass round: a spoon, a shell, a pebble.",
+     "steps": [
+      {
+       "t": "Sit still for two minutes. Count your pulse for 15 seconds while someone times you. Write the number."
+      },
+      {
+       "t": "The hot argument. Pick a silly question on which you can take opposite sides: 'Mangoes are better than bananas.' 'Mornings are better than evenings.' For two minutes argue as fast and as hard as you can. Interrupting is allowed. Insults are not. Stop on the timer and count your pulse for 15 seconds straight away."
+      },
+      {
+       "t": "The slow breath. For one minute breathe in gently through your nose while counting to four, and out slowly while counting to six. Use the breathing ring in the next box if you like. Count your pulse again."
+      },
+      {
+       "t": "The circle. Take the same silly question. Only the person holding the object may speak. Before you give your own view, you must first say back what the last speaker said, until they nod: 'You are saying that...'. Then pass the object on. Go round three times. Anyone may say 'pass'."
+      },
+      {
+       "t": "Count your pulse one last time. To turn any of your counts into beats a minute, multiply by 4, because four lots of 15 seconds make a minute: 21 beats in 15 seconds is 21 × 4 = 84 a minute. Then answer together: in which version did you learn something about what the other person actually thinks?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pRest",
+       "label": "Beats in 15 seconds, at rest",
+       "unit": ""
+      },
+      {
+       "k": "pHot",
+       "label": "Beats in 15 seconds, after the hot argument",
+       "unit": ""
+      },
+      {
+       "k": "pSlow",
+       "label": "Beats in 15 seconds, after slow breathing",
+       "unit": ""
+      },
+      {
+       "k": "pCircle",
+       "label": "Beats in 15 seconds, after the circle",
+       "unit": ""
+      }
+     ],
+     "safety": "Breathe gently and never hold your breath. If you feel dizzy, stop and breathe normally."
+    },
+    {
+     "type": "predict",
+     "q": "Keep your fingers on your pulse and breathe slowly and deeply for a minute. When does the beat slow down a little?",
+     "options": [
+      "While breathing in",
+      "While breathing out",
+      "It never changes with the breath"
+     ],
+     "answer": 1,
+     "why": "While breathing out. With each breath in, the heart speeds up slightly, and with each breath out it slows. A long nerve called the vagus, running from the brain to the heart, eases off during the in-breath and presses the brake again on the out-breath. The effect is small and easiest to feel in children and young people. So a breath with a long, slow 'out' gives the brake more time. If you could not feel any change, try again lying down. Some people's pulse shows it more than others."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "pacer",
+      "inn": [
+       2,
+       8,
+       4
+      ],
+      "out": [
+       2,
+       10,
+       6
+      ],
+      "caption": "A ring that grows while you breathe in and shrinks while you breathe out."
+     },
+     "do": "Set 'in' to 4 and 'out' to 6. Breathe with the ring for ten breaths, with two fingers on your pulse.",
+     "see": "The out-breath is longer than the in-breath, and there is no holding. After a few breaths most people feel their shoulders drop. You have changed nothing about the argument, only the state of the body that has to think about it."
+    },
+    {
+     "type": "know",
+     "title": "The body's alarm",
+     "text": "Your body has a very old alarm for danger. Deep in the brain, small almond-shaped clusters of nerve cells called the amygdalae check everything you see and hear for threat, and they work faster than your careful thinking does. When they sound, glands above your kidneys release adrenaline. Your heart beats faster and harder. Breath comes quicker. Blood moves to the big muscles and away from the skin of the hands and from digestion. Your face may flush. You are ready to fight, to run or to freeze.\n\nThe alarm is very good for a snake on the path. The trouble is that it cannot tell a snake from the sentence 'you are wrong'. Being contradicted in front of others, losing a vote, being laughed at: to the alarm these are threats too, because for an animal who lives in groups, being pushed out of the group was once as dangerous as any snake.\n\nWhen the alarm is loud, the front part of the brain works less well. This is the part that weighs reasons, holds two ideas at once and imagines how things look to someone else. Amy Arnsten and others have shown this in many studies. That is why, in the hot argument, you probably repeated yourself and stopped hearing the other side. You were not being stupid. Your body had chosen speed over thought.\n\nHumans share this alarm with other mammals, and with birds, lizards and fish in their own forms. A frightened dog or cow has the same racing heart. What we know so far is that the alarm is fast, old and widely shared. Just how thinking and feeling trade places in the brain is still being worked out.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "know",
+     "title": "What the circle did",
+     "text": "The circle changed three things, and each speaks to the alarm.\n\nOne voice at a time. Nobody can be shouted down, so nobody needs to shout. The body stops bracing for interruption.\n\nSaying it back. To repeat the other person's point so that they nod, you have to stop preparing your answer and listen. For the other person, hearing their own idea said fairly is the strongest signal there is that they are not under attack. If you did the Debates journey, this is the same skill you practised there as 'say it as well as they can'.\n\nSlowness. Passing an object takes time. The out-breath gets its turn.\n\nNotice what the circle did not do. It did not make you agree. Mangoes and bananas still have their supporters. Disagreeing well does not mean ending the disagreement. It means that when you finish, each side can state the other's view correctly, both know what the difference really is, and the group is still a group.\n\nThe Constituent Assembly managed this on some of the hardest questions it faced. In September 1949 it argued for three days, fiercely, about language: should Hindi be the one national language of India? Members from the South and from Bengal feared being made second-class in their own country. Members from the North felt a free nation needed a language of its own. The result, proposed by K. M. Munshi and N. Gopalaswami Ayyangar, named no national language at all: Hindi would be the official language of the Union's government, English would continue alongside it, and every state would choose its own. Hardly anyone got all they wanted. Nearly everyone could live with it.",
+     "unit": "sci.health.feelings-and-wellbeing"
+    },
+    {
+     "type": "people",
+     "who": "Shelley Taylor, and the clan mothers of the Haudenosaunee",
+     "when": "Taylor's paper was published in 2000; the Haudenosaunee league is many centuries old",
+     "where": "United States; the lands of the Mohawk, Oneida, Onondaga, Cayuga, Seneca and Tuscarora nations, in today's United States and Canada",
+     "text": "For most of the 1900s, scientists described the body's alarm as 'fight or flight'. Shelley Taylor, a psychologist, noticed something about the studies behind that phrase: most had been done on male rats and on men. She and her colleagues went through the research again, and looked at many other animals. Under threat, they argued, many animals, and females especially, do a third thing: they gather the young close and move towards others for safety. She called it 'tend and befriend'. Scientists still debate how far the pattern differs between females and males. But her question changed the field: whose bodies was the textbook written from?\n\nLong before, some societies had built their politics on the idea that calm, gathered talk is how a group survives. The Haudenosaunee, whom Europeans called the Iroquois, joined five nations (later six) under what they call the Great Law of Peace. Scholars disagree about the date, and some put it before 1200. Each nation sends chiefs to a grand council, which talks until it reaches one mind. Nothing is decided by a bare majority. The chiefs are men, but they are chosen by the clan mothers, the senior women of each family line, who can also warn a chief who behaves badly and, after three warnings, take his title away.",
+     "credit": "Haudenosaunee people have kept this system going through centuries of pressure to give it up, and they describe it in their own words. What is written here is an outsider's short summary."
+    },
+    {
+     "type": "history",
+     "title": "Meeting rules, 2,000 years old and more",
+     "text": "The Buddhist community of monks and nuns, the sangha, wrote down exact rules for its meetings well over two thousand years ago. A proposal had to be stated clearly before the whole gathering. It was then put to them up to three times. Silence meant agreement, and anyone who objected had to speak. If they could not agree, they could vote with small coloured sticks, which a trusted member collected and counted. Nuns held their own meetings under the same kind of rules. The first of them, by tradition, was Mahapajapati Gotami, who had asked the Buddha for women's right to join.\n\nIn the 1650s in England the Quakers gave up voting in their meetings altogether. They sit, often in long silences, until a clerk can write down 'the sense of the meeting' and nobody objects.\n\nIn the Khasi hills of Meghalaya each locality has a council called the dorbar shnong, where matters are talked through in the open. Khasi families trace their line and pass on property through mothers. Yet by custom the dorbar has been a meeting of men, with a male headman. Khasi women's groups and others have challenged this, some localities now seat women, and the argument continues.",
+     "when": "More than 2,000 years ago; the 1650s; today"
+    },
+    {
+     "type": "open",
+     "q": "Is it better to decide by majority vote, or to keep talking until everyone agrees?",
+     "views": [
+      {
+       "who": "The Haudenosaunee council and the Quakers",
+       "view": "A decision that leaves a losing side leaves a wound. Talking until all can accept the result takes longer and produces decisions that people actually carry out."
+      },
+      {
+       "who": "Jo Freeman, writing about women's groups she had worked in (about 1970)",
+       "view": "Groups that refuse votes and formal rules do not end up without leaders. They end up with hidden ones, usually the most confident talkers and their friends, whom nobody chose and nobody can remove. Clear rules protect the quiet."
+      },
+      {
+       "who": "Alexis de Tocqueville (1835) and John Stuart Mill (1859)",
+       "view": "Majority voting has its own danger: 51 can ride over 49 again and again. They called it the tyranny of the majority."
+      },
+      {
+       "who": "Dr B. R. Ambedkar and the design of India's Constitution",
+       "view": "Use both. Let the majority decide ordinary questions, since things must get decided. But put rights beyond the reach of any majority, and give courts the job of guarding them, so that losing a vote never means losing your dignity."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Multiply your four counts ({pRest}, {pHot}, {pSlow}, {pCircle}) by 4 and draw them as a bar graph in beats a minute. Which bar is tallest, and which is closest to rest? Under it write the three rules of the circle. Then finish this sentence about someone you often argue with: 'What they actually think is... and the real difference between us is...'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "n": 12,
+   "title": "We, the people of this house",
+   "question": "Can I write a real constitution, for my own home or street, that everyone will agree to live by?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have now done, in small, almost everything a constituent assembly does. You made rules and noticed who made them. You counted votes four ways. You read a preamble, walked a ward, held a court, passed a bill, sorted needs from wants, painted a budget, sent a petition, checked a rumour and sat in a circle. Today you put it together into one document for a real group of people: your home, or the families on your street or your floor. It will be short. India's is the longest national constitution in the world, and Ammu Swaminathan wished it would fit in a pocket. Yours can.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M34 6H86V74H34Z"
+       ],
+       [
+        "thin",
+        "M40 16H80"
+       ],
+       [
+        "soft",
+        "M40 22H80V28H40Z"
+       ],
+       [
+        "thin",
+        "M40 34H80M40 40H80M40 46H72"
+       ],
+       [
+        "cut",
+        "M40 54H80"
+       ],
+       [
+        "thin",
+        "M42 62Q46 56 50 62Q54 68 58 62M64 62Q68 56 72 62"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        13,
+        "We, the people of..."
+       ],
+       [
+        60,
+        27,
+        "rights"
+       ],
+       [
+        98,
+        40,
+        "how we decide"
+       ],
+       [
+        98,
+        56,
+        "how we change it"
+       ],
+       [
+        60,
+        71,
+        "signed"
+       ]
+      ],
+      "caption": "A single page. At the top: We, the people of. Below it a band for rights, lines for how we decide, a dashed line for how we change it, and signatures at the bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Hold your own constituent assembly",
+     "need": "Everyone who lives in your home (or one person from each family on your street or floor), a large sheet of paper, pens, your notebook from the earlier sessions, and the talking object from session 11.",
+     "steps": [
+      {
+       "t": "Call the assembly. Everyone who will live under the rules must be invited, the youngest included. Agree first how you will decide today: use the count you chose in session 2, or the circle of session 11."
+      },
+      {
+       "t": "Ask who is not in the room but will be affected: a baby, a grandparent far away, a helper who works in the house, the cat, the street dogs, the neem tree by the gate. For each, name someone present who will speak for them."
+      },
+      {
+       "t": "Preamble. Begin 'We, the people of...' and write one sentence saying who you are and what you want your home or street to be. Look back at the promise you chose in session 3 ({bigWord})."
+      },
+      {
+       "t": "Rights. Write four to six things that every member has, whatever their age: for example to be listened to, to rest and play, to privacy for their own things, to be safe from being hit or mocked. Use your eight cards from session 7."
+      },
+      {
+       "t": "Duties and shared work. Who does what, and how is it shared fairly? Remember the unpaid hours that Devaki Jain counted."
+      },
+      {
+       "t": "Deciding and disagreeing. How will new rules be made? Who settles a quarrel, and what happens when the judge is one of the two sides? If there is shared money (a festival fund, pocket money, a street collection), who sees the accounts?"
+      },
+      {
+       "t": "Changing it. Write how many must agree before this constitution can be changed. Make it harder than making an ordinary rule, but not impossible."
+      },
+      {
+       "t": "Read the whole thing aloud. Vote to adopt it. Everyone signs, or makes their mark, with the date. Pin it where all can read it."
+      }
+     ],
+     "record": [
+      {
+       "k": "articles",
+       "label": "Number of articles in our constitution",
+       "unit": ""
+      },
+      {
+       "k": "adoptYes",
+       "label": "Votes to adopt it",
+       "unit": ""
+      },
+      {
+       "k": "amendRule",
+       "label": "How many must agree to change it",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "India's Constitution has been changed more than a hundred times since 1950. The United States' has been changed 27 times since 1789. Which statement is true of both?",
+     "options": [
+      "A good constitution is never changed",
+      "Each can be changed, but only by a harder rule than the one for ordinary laws",
+      "Whoever leads the government can change it"
+     ],
+     "answer": 1,
+     "why": "Both can be changed, and both make it deliberately harder than passing a normal law. In India that means two-thirds in each House, and for some changes the agreement of half the states as well. No leader can do it alone. If you chose 'never changed', think of what would have been lost: the vote at 18, the right to school and the 73rd Amendment that gave you a ward member to write to were all changes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "In a home of 6 people, how many must agree to change the constitution?",
+      "min": 1,
+      "max": 6,
+      "start": 4,
+      "unit": "of 6",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Any one person can change the rules. Then they are not rules: they are whatever the last person wanted. This is how a home runs when one person simply decides."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "Two or three of six: half or less. A rule could be changed and changed back the same evening, with the house split down the middle."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Four of six: two-thirds. More than a bare majority, so a change needs wide support. But two people who disagree can be overruled, so the rights you wrote must protect them."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Five of six. Hard to change, and it cannot be done against two people together."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Everyone must agree. Nobody can ever be overruled, and any one person can block every change for ever, even a change the other five badly need."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 6 and read each one. Find where your own rule ({amendRule}) sits.",
+     "see": "Too easy to change, and the constitution protects nobody. Too hard, and it cannot be mended when it turns out to be wrong. There is no correct number. There is only the trade you choose, with your eyes open."
+    },
+    {
+     "type": "know",
+     "title": "What every constitution has to answer",
+     "text": "Look at what you wrote. Under different headings, every constitution in the world answers the same five questions.\n\nWho are we, and what are we for? That is the preamble.\n\nWhat may never be done to any one of us? Those are the rights. They matter most for whoever is smallest, newest or most often outvoted.\n\nWho decides, and how? In a country this is the legislature that makes laws, the government that carries them out, and the courts that settle disputes. A French thinker, Montesquieu, argued in 1748 that these three powers must sit in different hands, so that each can check the others. A person who makes the rule, enforces it and judges it is a king, whatever the title.\n\nWho checks the deciders? Elections, courts, a free press, the right to see the accounts, the right to petition. You have used a small version of each.\n\nHow do we change it? You just chose.\n\nEvery constitution also leaves someone out. The United States' begins 'We the People', and when it was written in 1787 the word did not cover enslaved people, Native peoples or women. Olympe de Gouges rewrote France's declaration of rights in 1791 to include women, and was put to death two years later. India's in 1950 was wider than any before it at its birth, and still had to be widened afterwards. Read your own once more and ask the question from step two: who is not in it?",
+     "unit": "sci.india.government-and-rights"
+    },
+    {
+     "type": "math",
+     "title": "How hard is it to change?",
+     "text": "For any group you can work out three gates: a majority, two-thirds and everyone. Remember to round UP when the division is not exact, as you did for the panchayat seats.",
+     "worked": [
+      {
+       "t": "A home of 5. A majority is more than 2 and a half:",
+       "eq": "3"
+      },
+      {
+       "t": "Two-thirds of 5 is 3.33...:",
+       "eq": "so 4"
+      },
+      {
+       "t": "A street of 12 families. A majority is more than 6:",
+       "eq": "7"
+      },
+      {
+       "t": "Two-thirds of 12:",
+       "eq": "12 ÷ 3 × 2 = 8"
+      },
+      {
+       "t": "With an 'everyone' rule, the number of people who can block a change is",
+       "eq": "1"
+      },
+      {
+       "t": "With a two-thirds rule on that street of 12, a change is blocked by",
+       "eq": "12 − 8 + 1 = 5 families"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your constitution has {articles} articles. India's began with 395. About how many times as long was India's?",
+       "a": "Divide 395 by your number. With 8 articles, India's was about 49 times as long: 8 × 49 = 392.",
+       "hint": "395 ÷ your number."
+      },
+      {
+       "q": "For your own group, how many is a majority? How many is two-thirds? Which did you choose for changing the constitution ({amendRule}), and how many people does it take to block a change?",
+       "a": "Block number = group size − your number + 1. If 6 people need 4 to agree, then 3 can block.",
+       "hint": "Count how many 'no' votes make the 'yes' votes fall short."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Dr B. R. Ambedkar and Dakshayani Velayudhan, on what paper cannot do",
+     "when": "November 1949",
+     "where": "The Constituent Assembly, New Delhi",
+     "text": "On 25 November 1949, the day before the Constitution was adopted, Ambedkar gave the Assembly three warnings that had nothing to do with any article.\n\nFirst, he said, a constitution is only as good as the people who work it. A good one in bad hands will turn out badly, and a poor one in good hands may turn out well.\n\nSecond, he warned against hero-worship. In religion, he said, devotion may be a road to the soul's good. In politics, laying one's freedom at the feet of any great person, however great, is a sure road to losing it.\n\nThird, he said that from 26 January 1950 India would enter a life of contradictions: in politics, one person, one vote; in daily life, old inequalities of caste and wealth still in place. Political equality would not last, he said, unless equality in ordinary life was built under it, and liberty, equality and fraternity were kept together.\n\nDakshayani Velayudhan, the youngest member, made the same point more shortly: how the Constitution worked would depend on how people conducted themselves afterwards, more than on the wording of the law.\n\nBoth were telling the Assembly that it had not finished anything. The same is true of your sheet of paper on the wall. Its worth will be decided on an ordinary Tuesday, when someone would rather not follow it.",
+     "credit": "These speeches were made by two people born into communities that the old rules had treated as untouchable, speaking to an Assembly in which they were a small minority."
+    },
+    {
+     "type": "open",
+     "q": "Should a constitution be easy to change, or hard?",
+     "views": [
+      {
+       "who": "Thomas Jefferson, in a letter of 1789",
+       "view": "The earth belongs to the living. No generation has the right to bind the next, so every constitution should run out and be written afresh about every nineteen years."
+      },
+      {
+       "who": "James Madison, answering him",
+       "view": "A constitution that is always being rewritten never gathers the respect that makes people obey it without force. Stability is itself a thing of value."
+      },
+      {
+       "who": "Jawaharlal Nehru and most of the Constituent Assembly",
+       "view": "Make it firm but not rigid. A constitution that cannot bend to a changing country will be broken instead. So India's can be amended by Parliament without a fresh assembly."
+      },
+      {
+       "who": "The Supreme Court of India in 1973, by 7 judges to 6",
+       "view": "Parliament may amend any part, but may not destroy the basic structure, such as democracy, the rule of law and the courts' independence. Supporters say this has saved the Constitution from being hollowed out. Critics say the judges gave themselves a power the text does not give them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your constitution into your book in your best hand, as Prem Behari Narain Raizada copied India's, with everyone's signature under it. Write the vote ({adoptYes}) and the date. Decorate the border if you wish: the artists of Santiniketan did.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Last page. Set a date three months from now and write it here: 'First review of our constitution'. On that day, call the assembly again and ask three questions. Which article did we keep best? Which did we break most? What should we amend? Then write one thing in your country's rules that you would like to help change, and what you can already do about it now.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Rules and Rights",
+  "closing": "By the end your child has a book in their own hand: three game rules and how they were chosen; eleven ballots counted four ways; a hand-lettered 'We, the people of India' and a page for one of the fifteen women of the Constituent Assembly; a map of their street showing who looks after what; the record of a home court with a reasoned verdict; a bill passed by two Houses of the family; eight cards of what no child can do without; a shop bill with the tax circled and a rupee painted as a budget; a real letter to the ward member with neighbours' signatures and a space for what happened next; a whisper-chain result and a three-question card by the family phone; a graph of their own pulse in an argument and in a circle; and, on the wall at home, a constitution that everyone signed, with a date set to review it. They have met people from Kochi to Kenya who changed rules without holding any office, they have seen the same question answered differently by honest people, and they know which questions are still open."
+ }
+}
