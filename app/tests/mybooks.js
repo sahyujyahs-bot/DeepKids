@@ -185,6 +185,20 @@ const PNG = Buffer.from(
     });
   });
   out.push("added to a unit: " + att);
+  out.push(
+    "lesson without its own questions: " +
+      (await p.evaluate(() => {
+        const day = { days: [{ steps: [{ do: "Read it" }] }], words: [["seed", "a baby plant"]] },
+          bad = (x) => {
+            try {
+              mbPack(x, { title: "t" });
+            } catch (e) {
+              return e.message;
+            }
+          };
+        return JSON.stringify([mbPack(day, { title: "t" }).check.length, bad({}), bad({ days: [] })]);
+      })),
+  );
   if (process.env.SHOT) {
     await p.evaluate(() => document.querySelectorAll(".mbcard details").forEach((d) => (d.open = true)));
     await p.locator(".mbcard").first().screenshot({ path: process.env.SHOT });
