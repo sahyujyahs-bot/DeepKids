@@ -525,6 +525,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.5": {
+  "src": "media/img/sci.forces.changing-motion.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.9,
+  "crop": [
+   0.0,
+   0.2983,
+   1.0,
+   0.7017
+  ]
+ },
  "story.0": "media/img/sci.forces.changing-motion.L3/story.0.webp",
  "story.2": "media/img/sci.forces.changing-motion.L3/story.2.webp",
  "story.3": "media/img/sci.forces.changing-motion.L3/story.3.webp",

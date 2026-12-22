@@ -734,12 +734,54 @@
       "Mango flower",
       "Mango flower",
       "Mango flower",
-      "Sunflower",
-      "Sunflower",
-      "Sunflower",
-      "Sunflower",
-      "Sunflower",
-      "Sunflower",
+      {
+       "f": "Sunflower",
+       "img": {
+        "src": "media/cards/insects-L4-g2-0-12.jpg",
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 0.784
+       }
+      },
+      {
+       "f": "Sunflower",
+       "img": {
+        "src": "media/cards/insects-L4-g2-0-13.jpg",
+        "credit": "Sindhu Haridas, CC BY, via iNaturalist",
+        "ar": 0.751
+       }
+      },
+      {
+       "f": "Sunflower",
+       "img": {
+        "src": "media/cards/insects-L4-g2-0-14.jpg",
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist",
+        "ar": 1.46
+       }
+      },
+      {
+       "f": "Sunflower",
+       "img": {
+        "src": "media/cards/insects-L4-g2-0-15.jpg",
+        "credit": "Manav Dhamani, CC BY, via iNaturalist",
+        "ar": 0.562
+       }
+      },
+      {
+       "f": "Sunflower",
+       "img": {
+        "src": "media/cards/insects-L4-g2-0-16.jpg",
+        "credit": "Ramnarayan K, CC BY, via iNaturalist",
+        "ar": 1.333
+       }
+      },
+      {
+       "f": "Sunflower",
+       "img": {
+        "src": "media/cards/insects-L4-g2-0-17.jpg",
+        "credit": "Michelle W. （鍾偉瑋）, CC BY, via iNaturalist",
+        "ar": 1.25
+       }
+      },
       "Brinjal flower",
       "Brinjal flower",
       "Brinjal flower",

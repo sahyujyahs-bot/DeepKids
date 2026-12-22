@@ -257,6 +257,39 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.motion.newtons-laws.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.909,
+  "crop": [
+   0.0562,
+   0.3383,
+   0.8875,
+   0.62
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.motion.newtons-laws.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.585,
+  "crop": [
+   0.0575,
+   0.0933,
+   0.9275,
+   0.78
+  ]
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.motion.newtons-laws.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.974,
+  "crop": [
+   0.0312,
+   0.365,
+   0.9375,
+   0.6333
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.motion.newtons-laws.L5/setup.e1.0.webp",
   "drawn": true,
@@ -315,6 +348,17 @@
    0.0433,
    0.96,
    0.93
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.motion.newtons-laws.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.382,
+  "crop": [
+   0.07,
+   0.0767,
+   0.86,
+   0.83
   ]
  },
  "story.0": {

@@ -525,8 +525,22 @@
         "ar": 1.034
        }
       },
-      "Mahseer",
-      "Shark",
+      {
+       "f": "Mahseer",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g1-0-01.jpg",
+        "credit": "Jagdish Singh Negi, CC BY, via iNaturalist",
+        "ar": 1.961
+       }
+      },
+      {
+       "f": "Shark",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g1-0-02.jpg",
+        "credit": "Pauline Walsh Jacobson, CC BY, via iNaturalist",
+        "ar": 1.333
+       }
+      },
       {
        "f": "Seahorse",
        "img": {
@@ -575,7 +589,14 @@
         "ar": 0.75
        }
       },
-      "Tadpole",
+      {
+       "f": "Tadpole",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g1-0-09.jpg",
+        "credit": "ClickerHappy, via Pixabay",
+        "ar": 1.732
+       }
+      },
       {
        "f": "Garden lizard",
        "img": {
@@ -875,14 +896,70 @@
      "kind": "cards",
      "title": "8 role cards: 4 LIZARD and 4 SPARROW. Use as many as you have players.",
      "items": [
-      "LIZARD",
-      "LIZARD",
-      "LIZARD",
-      "LIZARD",
-      "SPARROW",
-      "SPARROW",
-      "SPARROW",
-      "SPARROW"
+      {
+       "f": "LIZARD",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-00.jpg",
+        "credit": "Devika M B, CC BY, via iNaturalist",
+        "ar": 1.333
+       }
+      },
+      {
+       "f": "LIZARD",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-01.jpg",
+        "credit": "OnePlanet, CC BY, via iNaturalist",
+        "ar": 1.071
+       }
+      },
+      {
+       "f": "LIZARD",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-02.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist",
+        "ar": 1.02
+       }
+      },
+      {
+       "f": "LIZARD",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-03.jpg",
+        "credit": "Swarochi Tathagath, CC BY, via iNaturalist",
+        "ar": 0.749
+       }
+      },
+      {
+       "f": "SPARROW",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-04.jpg",
+        "credit": "Parth Kansara, CC BY, via iNaturalist",
+        "ar": 0.801
+       }
+      },
+      {
+       "f": "SPARROW",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-05.jpg",
+        "credit": "Malaika Mathew Chawla, CC BY, via iNaturalist",
+        "ar": 0.75
+       }
+      },
+      {
+       "f": "SPARROW",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-06.jpg",
+        "credit": "John Brew, CC BY, via iNaturalist",
+        "ar": 1.207
+       }
+      },
+      {
+       "f": "SPARROW",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-0-07.jpg",
+        "credit": "Luciano Massa, CC BY, via iNaturalist",
+        "ar": 1.498
+       }
+      }
      ]
     },
     {
@@ -894,7 +971,14 @@
       "COLD NIGHT",
       "WINTER WIND",
       "MONSOON RAIN",
-      "SNOW"
+      {
+       "f": "SNOW",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L3-g2-1-05.jpg",
+        "credit": "adege, via Pixabay",
+        "ar": 1.501
+       }
+      }
      ]
     },
     {

@@ -449,6 +449,22 @@
    0.6905
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.509,
+  "crop": [
+   0.0,
+   0.02,
+   1.0,
+   0.8833
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

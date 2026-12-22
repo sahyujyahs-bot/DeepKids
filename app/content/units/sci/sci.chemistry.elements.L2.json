@@ -1720,15 +1720,43 @@
      "kind": "cards",
      "title": "16 cards to cut out, making 8 pairs",
      "items": [
-      "Gold",
+      {
+       "f": "Gold",
+       "img": {
+        "src": "media/cards/elements-L2-g2-0-00.jpg",
+        "credit": "Stevebidmead, via Pixabay",
+        "ar": 1.333
+       }
+      },
       "Gold earrings",
       "Silver",
       "A kolusu, a silver anklet",
-      "Iron",
+      {
+       "f": "Iron",
+       "img": {
+        "src": "media/cards/elements-L2-g2-0-04.jpg",
+        "credit": "analogicus, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "A heavy black tawa",
-      "Copper",
+      {
+       "f": "Copper",
+       "img": {
+        "src": "media/cards/elements-L2-g2-0-06.jpg",
+        "credit": "disign, via Pixabay",
+        "ar": 1.778
+       }
+      },
       "The wire inside a cable",
-      "Aluminium",
+      {
+       "f": "Aluminium",
+       "img": {
+        "src": "media/cards/elements-L2-g2-0-08.jpg",
+        "credit": "analogicus, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "Kitchen foil",
       "Carbon",
       "The black in a pencil",

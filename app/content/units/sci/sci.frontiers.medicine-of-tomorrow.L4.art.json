@@ -234,6 +234,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.479,
+  "crop": [
+   0.0825,
+   0.0933,
+   0.865,
+   0.78
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.e1.0.webp",
   "drawn": true,
@@ -291,6 +302,17 @@
    0.11,
    0.885,
    0.78
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.frontiers.medicine-of-tomorrow.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.514,
+  "crop": [
+   0.095,
+   0.1433,
+   0.81,
+   0.7133
   ]
  },
  "story.0": {

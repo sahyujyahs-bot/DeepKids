@@ -490,8 +490,22 @@
      "title": "12 rule cards to cut out",
      "items": [
       "Hair or fur",
-      "Feathers",
-      "Scales",
+      {
+       "f": "Feathers",
+       "img": {
+        "src": "media/cards/sorting-living-things-L2-g1-1-01.jpg",
+        "credit": "shuppet, via Pixabay",
+        "ar": 1.501
+       }
+      },
+      {
+       "f": "Scales",
+       "img": {
+        "src": "media/cards/sorting-living-things-L2-g1-1-02.jpg",
+        "credit": "christels, via Pixabay",
+        "ar": 1.778
+       }
+      },
       "A hard shell or a hard outer case",
       "Bare, wet skin",
       "No legs",

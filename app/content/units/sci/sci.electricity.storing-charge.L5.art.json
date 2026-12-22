@@ -260,6 +260,17 @@
    0.9258
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.electricity.storing-charge.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.13,
+  "crop": [
+   0.1325,
+   0.0767,
+   0.76,
+   0.8967
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.storing-charge.L5/setup.e1.0.webp",
   "drawn": true,
@@ -285,6 +296,39 @@
   "src": "media/img/sci.electricity.storing-charge.L5/setup.e1.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.electricity.storing-charge.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.342,
+  "crop": [
+   0.12,
+   0.1267,
+   0.785,
+   0.78
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.electricity.storing-charge.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 3.016,
+  "crop": [
+   0.0325,
+   0.3967,
+   0.935,
+   0.4133
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.electricity.storing-charge.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.619,
+  "crop": [
+   0.0,
+   0.1767,
+   1.0,
+   0.8233
+  ]
  },
  "story.0": {
   "src": "media/img/sci.electricity.storing-charge.L5/story.0.webp",

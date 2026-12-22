@@ -314,6 +314,17 @@
    0.8743
   ]
  },
+ "spot.5": {
+  "src": "media/img/sci.planet-earth.structure-of-earth.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 0.973,
+  "crop": [
+   0.145,
+   0.0267,
+   0.71,
+   0.9733
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.planet-earth.structure-of-earth.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

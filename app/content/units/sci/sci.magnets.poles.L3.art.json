@@ -379,6 +379,17 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.1": {
+  "src": "media/img/sci.magnets.poles.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 1.148,
+  "crop": [
+   0.1075,
+   0.0833,
+   0.7862,
+   0.9133
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.magnets.poles.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -470,6 +470,22 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.3": {
+  "src": "media/img/sci.light.colour.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 0.924,
+  "crop": [
+   0.2112,
+   0.1433,
+   0.58,
+   0.8367
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.light.colour.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.light.colour.L3/story.0.webp",
   "drawn": true,

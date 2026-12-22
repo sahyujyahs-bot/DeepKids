@@ -348,6 +348,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.states.liquids-up-close.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.277,
+  "crop": [
+   0.0888,
+   0.0133,
+   0.8238,
+   0.86
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.states.liquids-up-close.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.181,
+  "crop": [
+   0.03,
+   0.1033,
+   0.79,
+   0.8917
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.states.liquids-up-close.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -282,6 +282,17 @@
    0.7317
   ]
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.order-chaos.cause-and-effect.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 0.946,
+  "crop": [
+   0.17,
+   0.0433,
+   0.66,
+   0.93
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.order-chaos.cause-and-effect.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -2700,7 +2700,14 @@
       "A big turban",
       "A veshti or a lungi",
       "A phiran, a long woollen gown",
-      "Chappals",
+      {
+       "f": "Chappals",
+       "img": {
+        "src": "media/cards/clothes-L1-g1-1-12.jpg",
+        "credit": "stux, via Pixabay",
+        "ar": 1.501
+       }
+      },
       "A school uniform",
       "A soft cotton saree",
       "Gloves and a mask",

@@ -320,6 +320,17 @@
    0.8568
   ]
  },
+ "setup.a4.2": {
+  "src": "media/img/sci.sound.adding-waves.L5/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.227,
+  "crop": [
+   0.0562,
+   0.0317,
+   0.8862,
+   0.9633
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.sound.adding-waves.L5/setup.e1.0.webp",
   "drawn": true,
