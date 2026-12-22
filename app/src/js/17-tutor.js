@@ -1004,7 +1004,13 @@ function tutListen() {
   r.interimResults = true;
   r.continuous = false;
   T.rec = r;
-  let heard = "";
+  let heard = "",
+    sound = false;
+  r.onstart = () => tutMicSay("Listening… take your time");
+  r.onspeechstart = () => {
+    sound = true;
+    tutMicSay("I can hear you…");
+  };
   r.onresult = (e) => {
     heard = [...e.results].map((x) => x[0].transcript).join(" ");
     clearTimeout(T.grace); // still talking
@@ -1014,6 +1020,8 @@ function tutListen() {
   r.onend = () => {
     if (T.rec !== r) return;
     T.rec = null;
+    if (sound && !heard.trim() && !T.said)
+      toast("I heard a sound but couldn't make out words. Try again, or type it.", 4000);
     // he is thinking: keep an ear open, and don't count it as a quiet listen
     if (!heard.trim() && T.busy) return T.hands && setTimeout(tutListen, 300);
     T.quiet = heard.trim() || T.said ? 0 : (T.quiet || 0) + 1;
@@ -1043,11 +1051,19 @@ function tutListen() {
     T.hands = false;
     toast(why, 6000);
   };
-  try {
-    r.start();
-  } catch (e) {
-    T.rec = null;
-  }
+  // Chrome sometimes refuses a start that comes right after a stop: try once more before saying so
+  const go = (again) => {
+    try {
+      r.start();
+    } catch (e) {
+      if (again && T.rec === r) return setTimeout(() => T.rec === r && go(false), 400);
+      T.rec = null;
+      T.hands = false;
+      toast("The microphone wouldn't start. Tap 🎤 to try again, or type.", 4000);
+      tutMic();
+    }
+  };
+  go(true);
   tutMic();
 }
 function tutStopListen() {
@@ -1069,8 +1085,13 @@ function tutMic() {
   b.classList.toggle("on", !!TUT?.rec);
   // while the microphone is open, the box says so: speak when it does, and take your time
   const ta = document.querySelector("#fxTutor textarea");
+  tutMicSay(TUT?.rec ? "Listening… take your time" : "");
+}
+// what the microphone is doing, in the box where the child is looking
+function tutMicSay(text) {
+  const ta = document.querySelector("#fxTutor textarea");
   ta.dataset.ph ||= ta.placeholder;
-  ta.placeholder = TUT?.rec ? "Listening… take your time" : ta.dataset.ph;
+  ta.placeholder = text || ta.dataset.ph;
 }
 function tutMicTap() {
   const T = TUT;
