@@ -166,84 +166,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "paper",
-        "M10 30H110V70H10Z"
-       ],
-       [
-        "dark",
-        "M6 70H114V74H6Z"
-       ],
-       [
-        "thin",
-        "M28 62A2 2 0 1 0 32 62A2 2 0 1 0 28 62Z"
-       ],
-       [
-        "thin",
-        "M49.5 64A2.5 2.5 0 1 0 54.5 64A2.5 2.5 0 1 0 49.5 64Z"
-       ],
-       [
-        "thin",
-        "M72 62A2 2 0 1 0 76 62A2 2 0 1 0 72 62Z"
-       ],
-       [
-        "thin",
-        "M91.5 64A2.5 2.5 0 1 0 96.5 64A2.5 2.5 0 1 0 91.5 64Z"
-       ],
-       [
-        "red",
-        "M40.8 60A1.2 1.2 0 1 0 43.2 60A1.2 1.2 0 1 0 40.8 60Z"
-       ],
-       [
-        "red",
-        "M82.8 60A1.2 1.2 0 1 0 85.2 60A1.2 1.2 0 1 0 82.8 60Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 2,
-        "path": "M30 62L28 34",
-        "dur": 4,
-        "loop": true
-       },
-       {
-        "item": 3,
-        "path": "M52 64L55 34",
-        "dur": 5,
-        "loop": true
-       },
-       {
-        "item": 4,
-        "path": "M74 62L72 34",
-        "dur": 3.5,
-        "loop": true
-       },
-       {
-        "item": 5,
-        "path": "M94 64L96 34",
-        "dur": 4.5,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 6,
-        "dur": 1.5
-       },
-       {
-        "item": 7,
-        "dur": 1.5
-       }
-      ],
-      "caption": "A slice through pancake batter on a hot tawa. Red dots are the places where soda meets something sour. Bubbles of gas form there, swell and rise through the batter to the top."
+      "k": "batter"
      },
-     "do": "Watch one bubble from the bottom to the top. Then look at a real pancake or dosa and find the holes the bubbles left.",
-     "see": "The gas is made inside the batter, everywhere at once, wherever a grain of soda meets a little acid. Each bubble pushes the batter around itself outward. Thousands of them together lift the whole pancake.",
-     "wish": "A cross-section of batter on a tawa. Grains of soda (dots) meet drops of acid (another colour); at each meeting a small bubble appears, grows as it warms and rises; some bubbles pop at the top and leave a hole; the whole batter slowly gets taller. A slider for 'how much soda' would be ideal: none (stays flat), right amount (rises), too much (rises, then turns yellowish with a 'soapy' label)."
+     "do": "Slide 'How much soda' from none up to the most. At the right amount, watch one bubble from the bottom to the top. Then look at a real pancake or dosa and find the holes the bubbles left.",
+     "see": "The gas is made inside the batter, everywhere at once, wherever a grain of soda meets a little acid. Each bubble pushes the batter around itself outward. Thousands of them together lift the whole pancake. With no soda there is no gas and the batter stays flat. With too much, the extra soda finds no acid left to meet, and the batter turns yellowish and soapy."
     },
     {
      "type": "know",
@@ -1006,56 +932,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "paper",
-        "M6 8H114V72H6Z"
-       ],
-       [
-        "cut",
-        "M16 22Q30 10 42 26T70 20T104 26"
-       ],
-       [
-        "cut",
-        "M14 40Q34 52 50 36T82 44T106 38"
-       ],
-       [
-        "cut",
-        "M16 58Q28 46 46 60T76 54T104 60"
-       ],
-       [
-        "thin",
-        "M27.8 32A2.2 2.2 0 1 0 32.2 32A2.2 2.2 0 1 0 27.8 32ZM55.8 30A2.2 2.2 0 1 0 60.2 30A2.2 2.2 0 1 0 55.8 30ZM83.8 34A2.2 2.2 0 1 0 88.2 34A2.2 2.2 0 1 0 83.8 34ZM37.8 50A2.2 2.2 0 1 0 42.2 50A2.2 2.2 0 1 0 37.8 50ZM69.8 50A2.2 2.2 0 1 0 74.2 50A2.2 2.2 0 1 0 69.8 50ZM91.8 50A2.2 2.2 0 1 0 96.2 50A2.2 2.2 0 1 0 91.8 50Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 1,
-        "path": "M0 0L0 3L0 0",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 3,
-        "path": "M0 0L0 -3L0 0",
-        "dur": 3,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 4,
-        "dur": 2
-       }
-      ],
-      "caption": "Inside kneaded dough. Long gluten strands run side by side like the threads of a cloth, with round starch grains and gas bubbles held between them."
+      "k": "gluten"
      },
-     "do": "Look at the long strands and the round grains between them. Then press and fold your real dough ten more times and picture the strands lining up.",
-     "see": "Before kneading the strands lie in a tangle, like a heap of wool. Each push and fold pulls them straighter and lays them beside each other, like wool combed and woven into cloth. Cloth can hold what a heap of wool cannot. A kneaded dough can hold gas.",
-     "wish": "Two-stage picture of dough under a 'kneads' slider. At 0 kneads: short curly protein strands in a random tangle with starch grains between them. As the slider rises: strands uncurl, link end to end and line up into parallel sheets. A second control 'rest' lets the stretched strands relax (slightly wavy again). Finally gas bubbles appear and the sheet stretches round each bubble without breaking."
+     "do": "Slide 'Pushes and folds' up from 0 and watch the strands. Then slide 'Rest', and last add gas. Then press and fold your real dough ten more times and picture the strands lining up.",
+     "see": "Before kneading the strands lie in a tangle, like a heap of wool. Each push and fold pulls them straighter and lays them beside each other, like wool combed and woven into cloth. Cloth can hold what a heap of wool cannot. A kneaded dough can hold gas. (This is a simple picture of something more complicated: real gluten is two proteins joined into a net.)"
     },
     {
      "type": "know",
@@ -2071,54 +1951,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "paper",
-        "M20 16H100V64H20Z"
-       ],
-       [
-        "soft",
-        "M34 26H86V54H34Z"
-       ],
-       [
-        "fill",
-        "M48 34H72V46H48Z"
-       ],
-       [
-        "red",
-        "M8 40L18 40M15.4 38.6L18 40L15.4 41.4"
-       ],
-       [
-        "red",
-        "M112 40L102 40M104.6 41.4L102 40L104.6 38.6"
-       ],
-       [
-        "red",
-        "M60 6L60 14M61.4 11.4L60 14L58.6 11.4"
-       ],
-       [
-        "red",
-        "M60 76L60 66M58.6 68.6L60 66L61.4 68.6"
-       ]
-      ],
-      "pulses": [
-       {
-        "item": 2,
-        "dur": 3
-       },
-       {
-        "item": 1,
-        "dur": 4
-       }
-      ],
-      "caption": "A block of batter heated from all sides. The outer layer is set, the next layer is setting, and the small centre is still wet batter. The wet centre shrinks as heat arrives."
+      "k": "cake"
      },
-     "do": "Watch the wet middle. Which part of the cake sets last?",
-     "see": "The cooked zone grows inward from every side that touches heat, and the raw zone shrinks toward the centre. The last raw spot is always the point furthest from every hot surface. That spot is where the toothpick goes.",
-     "wish": "A cake cross-section with a 'minutes' slider and a 'thickness' control (thin, thick). Colour shows temperature creeping inward from every heated face; a boundary line marks where the batter has set (about 80 degrees) and moves toward the centre; the surface turns brown only after it dries. With the thick setting the surface browns and then darkens before the boundary reaches the centre, showing why thick bakes need gentler heat for longer."
+     "do": "Slide the minutes on and watch the wet middle. Which part of the cake sets last? Then make the cake thicker and slide again: what happens to the top before the middle sets?",
+     "see": "The cooked zone grows inward from every side that touches heat, and the raw zone shrinks toward the centre. The last raw spot is always the point furthest from every hot surface. That spot is where the toothpick goes. In a thick cake the top can brown, and then darken, before the middle has set. That is why thick bakes need gentler heat for longer."
     },
     {
      "type": "know",

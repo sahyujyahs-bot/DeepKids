@@ -414,86 +414,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M4 30H116"
-       ],
-       [
-        "fill",
-        "M4 54H116V76H4Z"
-       ],
-       [
-        "dark",
-        "M80 14V60M76 14H84"
-       ],
-       [
-        "soft",
-        "M4 30H116V54H4Z"
-       ],
-       [
-        "cut",
-        "M28.2 8A1.8 1.8 0 1 0 31.8 8A1.8 1.8 0 1 0 28.2 8Z"
-       ],
-       [
-        "cut",
-        "M46.2 6A1.8 1.8 0 1 0 49.8 6A1.8 1.8 0 1 0 46.2 6Z"
-       ],
-       [
-        "red",
-        "M78.2 58A1.8 1.8 0 1 0 81.8 58A1.8 1.8 0 1 0 78.2 58Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 4,
-        "path": "M30 8L30 30L34 56",
-        "dur": 5,
-        "loop": true
-       },
-       {
-        "item": 5,
-        "path": "M48 6L48 30L44 58",
-        "dur": 6,
-        "loop": true
-       },
-       {
-        "item": 6,
-        "path": "M80 58L80 16",
-        "dur": 1.5,
-        "loop": true
-       }
-      ],
-      "text": [
-       [
-        24,
-        26,
-        "ground"
-       ],
-       [
-        30,
-        68,
-        "wet rock (aquifer)"
-       ],
-       [
-        98,
-        12,
-        "pump"
-       ],
-       [
-        30,
-        44,
-        "dry soil"
-       ]
-      ],
-      "caption": "A slice through the ground. Two rain drops fall and creep slowly down through dry soil into a blue layer of wet rock. A pump pipe on the right pulls a red drop up quickly, again and again."
+      "k": "aquifer"
      },
-     "do": "Watch the two rain drops going down and the pump's drop coming up. Count how many drops the pump lifts in the time one rain drop takes to arrive.",
-     "see": "The pump is fast and the rain is slow. Rain has to soak down through soil and rock, which can take months or years, and much of the rain runs off or dries up before it gets there. If pumps take water out faster than rain puts it in, the top of the wet layer, called the water table, sinks. Then every well has to be dug deeper. It is the pond from session 1 again, only hidden under your feet.",
-     "wish": "A slice through the ground with rain falling, some running off a hard road and some soaking through soil into an aquifer whose water level is shown. A slider for the number of pumps and a switch for a rain pit or johad: with more pumps the water level drops and the shallow well goes dry first; with the pit, more rain reaches the aquifer and the level slowly rises."
+     "do": "Slide the years on with 2 pumps, then with 8. Watch the rain drops going down and the pump's drops coming up, and count how many drops the pump lifts in the time one rain drop takes to arrive. Then dig a rain pit and slide the years again.",
+     "see": "The pump is fast and the rain is slow. Rain has to soak down through soil and rock, which can take months or years, and much of the rain runs off or dries up before it gets there. If pumps take water out faster than rain puts it in, the top of the wet layer, called the water table, sinks. Then every well has to be dug deeper. It is the pond from session 1 again, only hidden under your feet."
     },
     {
      "type": "know",
@@ -2001,12 +1925,8 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Carbon dioxide in the air, in parts per million (ppm)",
-      "min": 180,
-      "max": 450,
-      "start": 280,
-      "unit": "ppm",
+      "k": "climate",
+      "h": 94,
       "show": [
        {
         "at": [
@@ -2045,9 +1965,8 @@
        }
       ]
      },
-     "do": "Start at 180 and slide slowly up to 430. Read each message, and notice how much of the slider belongs to the last few decades.",
-     "see": "For hundreds of thousands of years the number stayed inside a narrow band. In about 250 years, and mostly in the last 70, it has left that band. We know the extra comes from burning coal, oil and gas because carbon from those fuels carries a chemical fingerprint that can be read in the air, and because the amount matches what has been burned. (4 in 10,000 is the same as 400 in a million.)",
-     "wish": "The Sun on the left sending yellow rays through a layer of air to the ground. The ground sends up red heat rays. Dots of carbon dioxide in the air catch some red rays and send them off in all directions, half back down. A slider adds or removes dots from 180 to 450 ppm, and a thermometer for the ground rises or falls slowly to match, with the years 1750, 1958 and today marked on the slider."
+     "do": "Start at 180 and slide slowly up to 430. Read each message, watch the heat rays and the thermometer, and notice how much of the slider belongs to the last few decades.",
+     "see": "For hundreds of thousands of years the number stayed inside a narrow band. In about 250 years, and mostly in the last 70, it has left that band. We know the extra comes from burning coal, oil and gas because carbon from those fuels carries a chemical fingerprint that can be read in the air, and because the amount matches what has been burned. (4 in 10,000 is the same as 400 in a million.)"
     },
     {
      "type": "know",

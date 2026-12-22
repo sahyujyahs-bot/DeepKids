@@ -73,3 +73,7 @@ Written December 2026. Structure: 12 sessions, 9 to 10 blocks each, one hands-on
 
 1. Session 2 (water): a slice through the ground with rain, run-off from a hard road, soil and an aquifer with a visible water level; a slider for the number of pumps and a switch for a rain pit or johad.
 2. Session 8 (climate): sunlight in, heat rays out, carbon dioxide dots catching and re-sending them; a slider from 180 to 450 ppm with a ground thermometer and the years 1750, 1958 and today marked.
+
+## Wish animations built
+- Session 3 (water): `aquifer`, sliders for pumps, a rain pit (0 or 1) and years. Water table moves by (pumps minus rain put back) in made-up units (rain puts back 2 a year, 5 with a pit, each pump takes 1) and the words say the units are made up. Shallow well dries at 18 units of depth and the pump at 44. Raindrops soak slowly, the pump's drop rises fast.
+- Session 4 (climate): `climate`, sun, heat rays, dots of carbon dioxide (one per 10 ppm), a slow ground thermometer and marks for 1750, 1958 and 2025. Heat rays caught go from 1 to 4 of 5 across the slider (a picture, not a measurement). The thermometer uses 3 °C for each doubling, said in the words with its range (about 2.5 to 4), and the words say the real ice ages were colder because ice sheets and dust added to it. The original sentences for each stretch of the slider are kept.

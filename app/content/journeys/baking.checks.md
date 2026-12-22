@@ -60,3 +60,8 @@ File: `baking.json`. Twelve sessions. Written to sit beside `cooking.json` witho
 - The journey pancake (1 cup flour, 1 cup thin buttermilk, 1 tablespoon sugar, ¼ teaspoon soda, pinch of salt) was not test-cooked here. Batter thickness will vary with the flour; the count "about 6 small pancakes" is an estimate and the maths uses the child's own count where it can.
 - Steaming times for the 1 cm and 3 cm katori cakes are the child's to measure; none are claimed.
 - The chew test for sweetness is faint and some people do not notice it; the text says so.
+
+## Wish animations built
+- Session 2 (puff): `batter`, a cross-section of batter on a tawa with a "how much soda" slider (0 to 10). Soda grains and acid drops meet and make a bubble that grows, rises and pops; holes stay at the top; none stays flat and too much turns yellow and "soapy". Only a few bubbles are drawn (the words say a real pancake has millions).
+- Session 6 (gluten): `gluten`, strands under sliders for pushes and folds, rest and gas. Tangle to parallel sheets; rest makes them wavy again; gas is held only when the strands are lined up. A simple picture of a net of two proteins (the words say so). The slider is in pushes, not a measured number.
+- Session 9 (heat): `cake`, minutes and thickness sliders. The heat is a real one-direction conduction sum (diffusivity about 0.0723 cm² a minute, which puts a 4 cm cake's middle at 80 °C at about 35 minutes). The surface is kept at 100 °C while wet and then rises to 180 °C; browning counts the time above 120 °C. It is a simple picture: top and bottom heat only, no tin sides, and the surface thresholds are chosen for the picture, not measured.

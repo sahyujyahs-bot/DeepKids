@@ -62,3 +62,6 @@ Hands-on work was chosen not to repeat `stream/sound.json` (band box, straw pipe
 1. Session 3 (bow): the bowed string as two straight pieces with a corner racing round, sticking and slipping at the bow, with a bow-pressure slider.
 2. Session 4 (pipes): air shown as dots in a closed pipe and an open pipe, with a length slider and a button to close the end.
 3. Session 5 (drums): a round skin shaking in four chosen ways, with a paste slider that moves the overtone numbers.
+
+## Wish animation built
+- Session 3 (bow): `bow`, a string seen from above with a corner running round the lens, "sticks" and "slips back" as it passes the bow; sliders for bow pressure and for the bow's distance from the bridge. The working band follows the Schelleng result (least force about 1 over the distance from the bridge, most about 1 over its square) with made-up numbers on the slider (the words say so). Bow speed is not a slider; the `see` text still mentions it.

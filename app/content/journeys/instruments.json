@@ -799,39 +799,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How hard the bow presses on the string",
-      "min": 0,
-      "max": 100,
-      "start": 45,
-      "unit": "",
-      "show": [
-       {
-        "at": [
-         0,
-         20
-        ],
-        "say": "Too light. The hair skates over the string without gripping it properly. The sound is thin, airy and whistly."
-       },
-       {
-        "at": [
-         21,
-         70
-        ],
-        "say": "The hair grips the string, carries it aside, and lets it snap back once in every shake. A clear, steady note. Pressing harder inside this range makes the note brighter and a little louder."
-       },
-       {
-        "at": [
-         71,
-         100
-        ],
-        "say": "Too heavy. The string cannot snap back on time. The grip holds too long and lets go at the wrong moments. The sound is a crunch or a scratch."
-       }
-      ]
+      "k": "bow"
      },
-     "do": "Slide from the lightest touch to the heaviest and read what the string does.",
-     "see": "There is a band in the middle where bowing works. Where the band lies changes with how fast the bow moves and how near the bridge it is: close to the bridge, the bow must press harder. A learner's scratchy sound is the bow outside the band. Finding the band, on every note, is a great part of learning the violin.",
-     "wish": "A bowed string seen from the side, slowed down: the string is two straight pieces meeting at a sharp corner. The corner races along the string to one end, turns, and races back, tracing a lens shape. While the corner is on the far side of the bow the string sticks to the moving bow hair; when the corner passes under the bow the string slips back. A slider sets bow pressure; too light or too heavy breaks the pattern."
+     "do": "Slide the pressure from the lightest touch to the heaviest and read what the string does. Then move the bow nearer the bridge, and find where the working band went.",
+     "see": "There is a band in the middle where bowing works. Where the band lies changes with how fast the bow moves and how near the bridge it is: close to the bridge, the bow must press harder. A learner's scratchy sound is the bow outside the band. Finding the band, on every note, is a great part of learning the violin."
     },
     {
      "type": "know",
