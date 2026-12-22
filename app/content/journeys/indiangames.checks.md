@@ -112,3 +112,6 @@ Most confirmations came from Wikipedia pages fetched on the day, which is a weak
 1. Session 3 (`turn`): chaser rounding the pole with a speed slider and lean.
 2. Session 4 (`kho`): a playable kho chain.
 3. Session 8 (`lagori`): a self-tossing coin with 1, 20 and 200 tosses and a settling bar.
+
+## Wish animation (making)
+- kho block 3 `chain`: playable kho-kho in one lane with the rules (back to the chaser, no passed sitters, no turning back, round the pole flips her side). The runner is a simple dodger. The old count-24 activity is kept as the next block.

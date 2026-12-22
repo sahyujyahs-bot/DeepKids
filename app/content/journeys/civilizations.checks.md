@@ -98,3 +98,8 @@ Oral tradition as history; how early the Indus beginnings go (Bhirrana); whether
 
 ## Not done
 - Not seen in the app (no build was run, as instructed). The journey is not added to any list in `app/build/combined/build.py`; that is for whoever wires it in.
+
+## Wish animations (people)
+- `trade` (trade): a month slider with the monsoon winds and a ship; checked all twelve months at both widths. Wind strengths and the ship's place per month are schematic; the sentence says the real crossing took about forty days.
+- `realms` (kingdoms): a year slider from 600 BCE to 1700 CE with soft numbered patches; the sentence says the patches are soft. Dates for realms the page text does not give (for example Harsha, Chalukyas, Rashtrakutas, Palas, Bahmani, Gajapatis, Marathas) are approximate and should be checked by a person.
+- `river` (endings): a year slider from 2600 to 1300 BCE; the river thins, towns fade, villages appear. A schematic, not a map.

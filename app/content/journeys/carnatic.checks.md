@@ -57,3 +57,7 @@ Built with a small script (kept in the scratchpad, not in the repo); the JSON pa
 - Capital `S` is used for the upper Sa throughout (explained in sessions 3 and 12).
 - `math` blocks in sessions 3, 4, 6 and 11 carry a `unit` link (number patterns, logic puzzles, balance and missing numbers, likely and unlikely); JOURNEYS.md lists `unit` only on `know`, so the app may ignore these.
 - Session 11 is best spread over three or four days and needs a phone or radio with a grown-up's help; session 10's try needs a concert listing or ten videos chosen by a grown-up.
+
+## Wish animations built
+- Session 2 (sruti): `drone`, Sa as 2 waves always, an upper note with a slider (1.2 to 9.2 in steps of 0.2, so the whole numbers are exact and the numbers between wobble) and a loudness slider; the two waves and a frozen "both added" line; a "Hear it" button hums both for ten seconds. The `do` text now says to count on the middle line. The notes named are the standard ones (3 to 2 Pa, 2 to 1 upper Sa, 5 to 4 pure Ga, 9 to 8 Ri); 7 to 2 is said not to be a usual note.
+- Session 5 (mela): `mela`, tap Ri, Ga, Ma, Dha and Ni; the 12 rungs light, the number (1 to 72) and name show and the scale is played; a grid of 72 fills. The names are the standard 72 (checked: 22 Kharaharapriya, 29 Dheerasankarabharanam, 65 Mechakalyani, 15 Mayamalavagowla follow from the rule in the session). The sound is in the even steps of a keyboard (the words say real singing sits a little differently); the scale tapped is marked found as soon as it is chosen.

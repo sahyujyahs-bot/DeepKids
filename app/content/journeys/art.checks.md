@@ -136,3 +136,7 @@ Sums in the `math` blocks and sliders (mix fractions, shadow lengths from 10 ÷ 
 - Session 11: Dulari Devi's award year is deliberately left out.
 - Three `wish` animations are asked for (sessions 2, 3 and 9). Until they exist, each of those blocks uses an ordinary slider that works by itself.
 - The phone-and-water-drop step in session 2 is done by a grown-up; a magnifying glass does the same job if a family prefers.
+
+## Wish animations (matter)
+- Mix (session 2, `spoonmix`): ideal-paint model, so real paints mix a little differently. Every recipe is shown.
+- Shadow (session 3, `ballshade`): shadow length 2r ÷ sin(angle); at 15° and a 5 cm radius it is 38.6 cm. Matches the old text.

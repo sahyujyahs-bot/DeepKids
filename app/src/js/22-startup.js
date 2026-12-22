@@ -397,7 +397,9 @@ setInterval(() => {
     toast(greetWord() + (pname() ? ", " + pname() : "") + "! Time to get up");
   }
   const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
-  if (!busy && !filePickerOpen() && !(ui.sheet && sheet.open) && (rollDay() || tab === "today")) render();
+  // a moving picture the child is working in (sliders, buttons) would start over, so the clock waits
+  const playing = !!document.querySelector(".mosim");
+  if (!busy && !filePickerOpen() && !(ui.sheet && sheet.open) && (rollDay() || (tab === "today" && !playing))) render();
 }, 20000);
 // a phone's file picker takes the page away; the file box must still be on the page when the choice comes back
 const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;

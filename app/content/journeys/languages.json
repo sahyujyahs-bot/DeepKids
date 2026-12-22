@@ -145,21 +145,106 @@
     {
      "type": "play",
      "pic": {
-      "k": "wave",
-      "freq": [
-       1,
-       10,
-       3
+      "k": "mouth",
+      "places": [
+       [
+        "Lips",
+        [
+         "pa",
+         "pha",
+         "ba",
+         "bha",
+         "ma"
+        ],
+        42,
+        "ப"
+       ],
+       [
+        "Teeth",
+        [
+         "ta",
+         "tha",
+         "da",
+         "dha",
+         "na"
+        ],
+        36,
+        "த"
+       ],
+       [
+        "Ridge",
+        [
+         "cha",
+         "chha",
+         "ja",
+         "jha",
+         "nya"
+        ],
+        26,
+        "ச"
+       ],
+       [
+        "Curled",
+        [
+         "ṭa",
+         "ṭha",
+         "ḍa",
+         "ḍha",
+         "ṇa"
+        ],
+        31,
+        "ட"
+       ],
+       [
+        "Back",
+        [
+         "ka",
+         "kha",
+         "ga",
+         "gha",
+         "nga"
+        ],
+        21,
+        "க"
+       ]
       ],
-      "amp": [
-       1,
-       10,
-       5
+      "scripts": [
+       [
+        "Roman letters only",
+        0
+       ],
+       [
+        "Devanagari",
+        2304
+       ],
+       [
+        "Bengali",
+        2432
+       ],
+       [
+        "Gujarati",
+        2688
+       ],
+       [
+        "Telugu",
+        3072
+       ],
+       [
+        "Kannada",
+        3200
+       ],
+       [
+        "Malayalam",
+        3328
+       ],
+       [
+        "Tamil",
+        -1
+       ]
       ]
      },
-     "do": "Hum a low note with your fingers on your throat, then slide up to a high one, like a siren. As you do, move the first slider up. Then hum softly and loudly and move the second slider.",
-     "see": "The first slider is how many times the wave shakes each second. More shakes a second is a higher note: when you hum high, the folds in your throat are stretched tighter and shake faster. The second slider is how big each shake is, which is loudness. The picture is slowed down a great deal. When you speak, your folds open and close more than a hundred times every second, and a child's folds, being shorter, move faster than a grown-up's.",
-     "wish": "The side of a head cut away, with a tongue the child can move to five places (lips, teeth, ridge, curled back to the roof, far back). At each place the picture names two or three sounds made there, in the child's chosen script and in Roman letters, and two switches add the throat buzz (voiced) and the puff of air (aspirated) so that pa, pha, ba and bha can be seen as four settings of one place."
+     "do": "Press a place to move the tongue there. Then press Throat buzz and Puff of air on and off, and watch one place make four sounds: pa, pha, ba, bha. Say each one with your fingers on your throat and a paper strip at your lips. Press Next script to see the letters in another script.",
+     "see": "Between pa and ba, or ta and da, your tongue does not move at all. Only two things change: the buzz, and the puff of air. The buzz is the two folds in your throat shaking, which they do more than a hundred times every second when you speak; a child's folds, being shorter, shake faster than a grown-up's, and faster shaking is a higher note. That is why the letter chart has a row of five for each place: plain, puffed, buzzing, buzzing with a puff, and through the nose. Tamil writes one letter for each place, because in its old words the buzz and the puff do not change the meaning. The picture is a simple side view of a head, not a scan."
     },
     {
      "type": "know",
@@ -1446,18 +1531,196 @@
     {
      "type": "play",
      "pic": {
-      "k": "tree",
-      "branch": 2,
-      "depth": [
-       1,
-       6,
-       3
-      ],
-      "what": "Times a language has split"
+      "k": "family",
+      "fams": [
+       {
+        "name": "Indo-Aryan, in Indo-European",
+        "old": "Far back: one language, from which every Indo-European language has grown.",
+        "groups": [
+         {
+          "name": "Indo-Aryan, in India",
+          "langs": [
+           [
+            "Hindi",
+            "do",
+            "teen"
+           ],
+           [
+            "Bengali",
+            "dui",
+            "tin"
+           ],
+           [
+            "Marathi",
+            "don",
+            "teen"
+           ],
+           [
+            "Gujarati",
+            "be",
+            "tran"
+           ]
+          ]
+         },
+         {
+          "name": "Cousins outside India",
+          "langs": [
+           [
+            "Persian",
+            "do",
+            "se"
+           ],
+           [
+            "English",
+            "two",
+            "three"
+           ]
+          ]
+         }
+        ],
+        "note": "Indo-European also holds Persian and English: compare do and two. Indo-Aryan languages very likely gained their curled-back sounds from languages already here, and Dravidian and Munda languages took thousands of words and some grammar from Indo-Aryan."
+       },
+       {
+        "name": "Dravidian",
+        "old": "Far back: one language, from which every Dravidian language has grown.",
+        "groups": [
+         {
+          "name": "South",
+          "langs": [
+           [
+            "Tamil",
+            "irandu",
+            "moondru"
+           ],
+           [
+            "Malayalam",
+            "randu",
+            "moonnu"
+           ],
+           [
+            "Kannada",
+            "eradu",
+            "mooru"
+           ]
+          ]
+         },
+         {
+          "name": "South-central",
+          "langs": [
+           [
+            "Telugu",
+            "rendu",
+            "moodu"
+           ]
+          ]
+         }
+        ],
+        "note": "Tamil and Malayalam are the closest cousins here. Brahui, spoken far away in Balochistan, is Dravidian too."
+       },
+       {
+        "name": "Austroasiatic",
+        "old": "Far back: one language, from which every Austroasiatic language has grown.",
+        "groups": [
+         {
+          "name": "Munda",
+          "langs": [
+           [
+            "Santali",
+            "bar",
+            "pe"
+           ]
+          ]
+         },
+         {
+          "name": "Khasi",
+          "langs": [
+           [
+            "Khasi",
+            "ar",
+            "lai"
+           ]
+          ]
+         }
+        ],
+        "note": "Santali and the other Munda languages, and Khasi in Meghalaya, are cousins. Their relatives include Khmer in Cambodia and Vietnamese."
+       },
+       {
+        "name": "Tibeto-Burman",
+        "old": "Far back: one language, from which every Tibeto-Burman language has grown.",
+        "groups": [
+         {
+          "name": "Himalaya",
+          "langs": [
+           [
+            "Tibetan",
+            "nyi",
+            "sum"
+           ]
+          ]
+         },
+         {
+          "name": "North-east",
+          "langs": [
+           [
+            "Meitei",
+            "ani",
+            "ahum"
+           ],
+           [
+            "Bodo",
+            "nwi",
+            "tham"
+           ]
+          ]
+         }
+        ],
+        "note": "Part of the Sino-Tibetan family: distant relatives include Burmese and the Chinese languages. The groups here are by place; linguists group them differently."
+       },
+       {
+        "name": "Andaman families",
+        "old": "Far back: no one knows. These are two separate families, and nobody has found a relative of either.",
+        "groups": [
+         {
+          "name": "Great Andamanese family",
+          "langs": [
+           [
+            "Great Andamanese"
+           ]
+          ]
+         },
+         {
+          "name": "Jarawa and Onge family",
+          "langs": [
+           [
+            "Jarawa"
+           ],
+           [
+            "Onge"
+           ]
+          ]
+         }
+        ],
+        "note": "They have no known relatives anywhere, and no words for two and three are shown here. The Sentinelese language has never been recorded."
+       },
+       {
+        "name": "Nihali, on its own",
+        "old": "Far back: no one knows. Nihali has no known family at all.",
+        "groups": [
+         {
+          "name": "No known family",
+          "langs": [
+           [
+            "Nihali"
+           ]
+          ]
+         }
+        ],
+        "note": "Nihali is spoken by a small community on the border of Maharashtra and Madhya Pradesh."
+       }
+      ]
      },
-     "do": "Start with one language at the top. Each step down, every group of speakers divides in two: some stay, some move across a river or a mountain. Slide from 1 to 6 and count the languages in the bottom row.",
-     "see": "After six splits one language has become 64. This is a simple picture. Real languages do not split neatly in two at regular times: some divide into many, some die out, and neighbours keep borrowing from each other long after they part. The idea it shows is real, though: small changes that pile up separately, over many grandmothers and granddaughters, turn one language into many. Nobody decides to do this, and no generation notices it happening.",
-     "wish": "A language family tree the child can open branch by branch. Five trunks side by side for the families of India (Indo-Aryan within Indo-European, Dravidian, Austroasiatic, Tibeto-Burman, the Andaman families), plus a few languages standing alone. Tapping a trunk opens its main branches and then the languages, each showing the word for 'two' and 'three', so cousins can be compared. A time slider fades in the branches from old to recent, and dotted sideways lines show borrowing between neighbours in different families."
+     "do": "Tap a family to open it. Then press Older to go back to its first language and Newer to bring in its branches and then its languages today. Compare the words for two and three: which are cousins?",
+     "see": "Inside each family the words for two and three are cousins, because the family was once a single language whose speakers spread out and slowly began to speak differently. This is a simple picture. Real languages do not divide neatly in two at regular times: some divide into many, some die out, and neighbours keep borrowing from each other long after they part (the dotted lines). The idea it shows is real, though: small changes that pile up separately, over many grandmothers and granddaughters, turn one language into many. Nobody decides to do this, and no generation notices it happening."
     },
     {
      "type": "know",

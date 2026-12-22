@@ -56,3 +56,8 @@ Journey `mind` for the interests Brain, Mind, Consciousness. 12 sessions, 9 or 1
 - Session 2 (`play`): a reaction timer on the screen (tap when the dot changes; last five tries and average).
 - Session 4 (`try`): the clashing-colours test on the screen, in English and an Indian script, timed.
 - Session 5 (`play`): one night's sleep as a line the child drags along, with bedtime and waking sliders that show which sleep is cut.
+
+## Wish animation (making)
+- signal block 3 `reaction`: a real tap-when-it-lights test with a random 2 to 6 s wait and the last five times as bars. The old ruler slider is kept as the next block. Screen times include the device's own delay; the text says so.
+- attention step 2 `stroop`: eight matching and eight clashing words, timed, in English or another script. The nine Indian-language colour words were typed from memory and should be checked by a speaker of each.
+- sleep block 3 `night`: a night as a hypnogram with sliders for the minutes cut at each end; it counts deep and dream minutes lost. It describes what each stretch holds, not a prediction for any child. It is a simple picture: real nights vary.

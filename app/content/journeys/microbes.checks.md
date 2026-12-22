@@ -43,3 +43,7 @@ File: `microbes.json`. Twelve sessions (see, kinds, curd, ground, inside, soap, 
 - No tasting of any experiment result; no culturing from the body, toilets or drains; mould bags sealed and never opened; a grown-up boils the milk and bins the bags; no drop of water in sunlight.
 - Not stated: the number of microbes in the world, any made-up study or quote. The made-up numbers in the "drugs" and "rot" maths blocks are marked as made up.
 - Kamala Sohonie is in the rot session (neera and yeast) because her work does fit there; she is not a vaccine scientist.
+
+## Wish animations built
+- **ground session, block 4 (`roots`):** 1 to 5 plants in soil, each with three pulsing root lumps; blue dots (nitrogen from the air) go into a lump, violet dots (usable nitrogen) come out and go up the plant, yellow dots (sugar) go down. Simplified: few big lumps and dots standing for countless molecules; said in the text.
+- **soap session, block 4 (`soap`):** four patches of oily dirt on skin. Each Rub (about 5 s in the picture) brings soap round one patch, tails in and heads out, and lifts it; Rinse carries away the patches that soap reached and leaves the others. Simplified: the 5 s per press and four patches are a modelling choice to show why 20 seconds matters.

@@ -117,3 +117,6 @@ All sums in the `math` blocks and slider bands (steam volume, spoons and cups, b
 ## Rules checked
 
 JSON parses; 12 sessions, 8 to 10 blocks each; every `unit` id exists; every `{record}` used in a maths text belongs to the same session; none of the banned phrases; microbes, yeasts and the pepper vine are "they", "who" and "she"; every flame, knife, hot oil and pressure cooker step is given to a grown-up, with a named job for the child. A real `play` in 11 of 12 sessions (session 11 has none).
+
+## Wish animation built
+- Session 4 (feast): `plate`, tap 12 foods onto a plate with a plate-model layout (grain, protein and fat, vegetables and fruit); four bars from rough marks of 0 to 3 per food (these marks are the author's rounded reading of what each food is rich in, not measured amounts, and the words say "rough marks"). Egg, fish and curd are marked blue and the words say they are for families who eat them. The count of different plant foods is in the words; the yesterday-and-planned-day count is still done in the head.

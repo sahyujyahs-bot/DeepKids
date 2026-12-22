@@ -153,3 +153,7 @@ Sums in the `math` blocks (thread lengths, lever ratios, remainders, cutting siz
 - Three `wish` animations: a woven square the child shears by dragging (session 3), the full lock stitch in slow motion (session 6), and a symmetry stitching pad (session 9).
 - The word "unit" is avoided in the text (the repeating piece of a border is called "the repeat"), because it is one of our filing words.
 - Made-up people: Nila, Fathima, Yazhini, Meenakshi, Ammu, Bhavani, Rinchen, Lakshmi (women and girls), Karthik and Imran (boys who stitch).
+
+## Wish animation (making)
+- machine block 3 `lockstitch`: the hook turns once per needle stroke, in step; four stages by button, or play slowly. A simple cartoon: some machines have other hooks.
+- symmetry block 3 `pad`: stitch on an 8 by 8 cloth with 1, 2, 4 mirrors, half and quarter turn; counts placed and pattern stitches. The windmill animation is kept as the next block.

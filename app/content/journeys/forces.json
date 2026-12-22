@@ -961,7 +961,7 @@
     {
      "type": "math",
      "title": "Distance, time and the speed graph",
-     "text": "If you know two of the three (distance, time, speed) you can find the third. A graph shows it as a picture: time goes across, distance goes up. A steeper line means a faster mover.",
+     "text": "If you know two of the three (distance, time, speed) you can find the third. A graph shows it as a picture: time goes across, distance goes up. A steeper line means a faster mover. Try it in the picture: slide the speed and watch the line. Press Keep to leave a line behind and compare it with a faster or slower one.",
      "worked": [
       {
        "t": "You ran 10 metres in 2.5 seconds:",
@@ -981,50 +981,15 @@
       }
      ],
      "pic": {
-      "k": "draw",
-      "w": 130,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M18 10V66H120"
-       ],
-       [
-        "fold",
-        "M18 66L112 14"
-       ],
-       [
-        "red",
-        "M18 66L112 38"
-       ],
-       [
-        "fill",
-        "M16 66A2 2 0 1 0 20 66A2 2 0 1 0 16 66Z"
-       ]
-      ],
-      "text": [
-       [
-        4,
-        10,
-        "distance"
-       ],
-       [
-        86,
-        78,
-        "time"
-       ],
-       [
-        78,
-        14,
-        "fast"
-       ],
-       [
-        86,
-        36,
-        "slow"
-       ]
-      ],
-      "caption": "A distance-time graph. Two lines start at the corner. The steeper line is the faster runner. The shallower line is the slower."
+      "k": "runplot",
+      "w": 120,
+      "h": 84,
+      "speed": [
+       1,
+       12,
+       4,
+       0.5
+      ]
      },
      "ask": [
       {
@@ -1042,8 +1007,7 @@
        "a": "100 ÷ 9.58 is about 10.4 m/s, which is about 37.6 km/h.",
        "hint": "Divide 100 by 9.58."
       }
-     ],
-     "wish": "A live speed graph: as the child changes a speed slider, a distance-against-time line is drawn on a graph beside a small runner crossing a track. For now, the slider shows the numbers."
+     ]
     },
     {
      "type": "people",
@@ -1470,54 +1434,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 130,
-      "h": 60,
-      "items": [
-       [
-        "thin",
-        "M5 40H125"
-       ],
-       [
-        "fill",
-        "M12 32A8 8 0 1 0 28 32A8 8 0 1 0 12 32Z"
-       ],
-       [
-        "fold",
-        "M62 32A8 8 0 1 0 78 32A8 8 0 1 0 62 32Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 1,
-        "path": "M20 32H60",
-        "dur": 2,
-        "loop": true
-       },
-       {
-        "item": 2,
-        "path": "M70 32H115",
-        "dur": 2.5,
-        "loop": true
-       }
-      ],
-      "text": [
-       [
-        10,
-        56,
-        "goes, then stops"
-       ],
-       [
-        80,
-        56,
-        "starts to move"
-       ]
-      ],
-      "caption": "A moving marble goes toward a resting marble. In a real collision of two equal hard marbles, the first stops and the second moves off with the first one's speed."
+      "k": "bump",
+      "w": 120,
+      "h": 58
      },
-     "do": "Watch the loop and picture it with your marbles. Then repeat it on your track and try sending a big marble at a small one.",
-     "see": "Equal marbles swap: the first stops and the second goes. A big marble does not stop at the hit: it keeps going on with the small one rushing ahead. The push was shared out, but nothing was lost.",
-     "wish": "Two trolleys on a track with sliders for each one's mass and speed; the child presses go and sees the speeds afterward and the totals of mass × speed before and after."
+     "do": "Press Go with the first setting: a 3 kg trolley at 4 m/s hits a resting 1 kg trolley. Add up mass × speed before and after. Then try two equal masses, and a big trolley hitting a small one. Then repeat it on your track with marbles.",
+     "see": "Equal masses swap: the first stops and the second goes. A big one does not stop at the hit: it keeps going on with the small one rushing ahead. The push was shared out, but nothing was lost: mass × speed adds up to the same total before and after. (These are hard, bouncy trolleys. Trolleys that stuck together would move off as one, and the total would still be the same.)"
     },
     {
      "type": "know",
@@ -2530,48 +2452,19 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 130,
-      "h": 80,
-      "items": [
-       [
-        "fill",
-        "M49 40A16 16 0 1 0 81 40A16 16 0 1 0 49 40Z"
-       ],
-       [
-        "fold",
-        "M35 40A30 30 0 1 0 95 40A30 30 0 1 0 35 40Z"
-       ],
-       [
-        "red",
-        "M62 10A3 3 0 1 0 68 10A3 3 0 1 0 62 10Z"
-       ]
+      "k": "fall",
+      "w": 120,
+      "h": 84,
+      "speed": [
+       0,
+       12,
+       5,
+       0.1
       ],
-      "moves": [
-       {
-        "item": 2,
-        "path": "M65 10A30 30 0 1 1 64.9 10",
-        "dur": 6,
-        "loop": true
-       }
-      ],
-      "text": [
-       [
-        78,
-        44,
-        "Earth"
-       ],
-       [
-        92,
-        12,
-        "satellite"
-       ]
-      ],
-      "caption": "A satellite goes round the Earth along a circle. It is falling toward the Earth all the time, but it also moves sideways so fast that it keeps missing."
+      "mountain": true
      },
-     "do": "Watch the satellite go round. Imagine a cannon on a high mountain, firing faster and faster. Where does the ball land each time?",
-     "see": "A satellite does not 'escape gravity'. It falls toward the Earth, and moves sideways so fast that the Earth's curve keeps falling away beneath it. At a height of 400 km this takes a speed of about 7.7 kilometres each second.",
-     "wish": "Newton's cannon: a mountain top, a cannon with a speed slider. As the child raises the speed the ball lands farther each time, until it goes right round the Earth and passes the cannon again."
+     "do": "Fire the cannon from the top of a very tall mountain. Start slow and raise the speed a little at a time. Where does the ball land each time? Press Keep to leave a dotted trail, and find the speed at which the ball goes right round and passes the cannon again.",
+     "see": "A satellite does not 'escape gravity'. It falls toward the Earth, and moves sideways so fast that the Earth's curve keeps falling away beneath it. At a height of 400 km this takes a speed of about 7.7 kilometres each second. Faster than about 10.9 km/s it leaves for good. The mountain here is 400 km tall, far taller than any real one (Everest is under 9 km), and the picture leaves out the air and the Earth's spin."
     },
     {
      "type": "know",

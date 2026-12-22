@@ -1320,46 +1320,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How high the Sun is in the sky",
-      "min": 0,
-      "max": 60,
-      "start": 10,
-      "unit": "degrees",
-      "show": [
-       {
-        "at": [
-         0,
-         9
-        ],
-        "say": "Sun just above the horizon. The top of the bow is about 42 minus the Sun's height: between 42 and 33 degrees high. A big, tall arch."
-       },
-       {
-        "at": [
-         10,
-         24
-        ],
-        "say": "The top of the bow is between 32 and 18 degrees high. A medium arch."
-       },
-       {
-        "at": [
-         25,
-         41
-        ],
-        "say": "The top of the bow is between 17 and 1 degree high. A low, flat arch."
-       },
-       {
-        "at": [
-         42,
-         60
-        ],
-        "say": "The top of the bow would be below the horizon. From the ground you cannot see a rainbow at midday in the tropics (but you can from a hill or an aeroplane, where you may see the whole circle)."
-       }
-      ]
+      "k": "raindrop",
+      "h": 118
      },
-     "do": "Slide the Sun from low to high. Watch the height of the top of the bow. Find the Sun height at which the bow vanishes.",
-     "see": "A bow is a circle whose middle is the dark spot at the end of your shadow. The circle is always the same size, about 42 degrees from that middle. So, the higher the Sun, the more of the circle lies below the ground. That is why rainbows come in the morning and late afternoon, and why in the tropics near midday you will rarely see one.",
-     "wish": "A big raindrop in side view. A ray of sunlight comes in from the left, bends as it enters, bounces off the back wall, and bends again on the way out. The ray is shown as a bundle of colours that spreads: red leaving at about 42 degrees from the line back to the Sun and violet at about 40. A slider moves the entry point of the ray along the drop, and the exit angle is shown."
+     "do": "Slide the ray's entry point from the middle of the drop up towards its top. Watch where the red and the violet leave: which entry point turns the light back the most? Then slide the Sun from low to high, watch the height of the top of the bow, and find the Sun height at which the bow vanishes.",
+     "see": "A bow is a circle whose middle is the dark spot at the end of your shadow. The circle is always the same size, about 42 degrees from that middle. So, the higher the Sun, the more of the circle lies below the ground. That is why rainbows come in the morning and late afternoon, and why in the tropics near midday you will rarely see one. Inside the drop, red turns back by at most about 42 degrees and violet by about 40, and many rays leave at nearly those angles, so the light piles up there and the bow is bright with red on the outside."
     },
     {
      "type": "know",
@@ -1556,39 +1521,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Green light added to full red light",
-      "min": 0,
-      "max": 100,
-      "start": 0,
-      "unit": "percent",
-      "show": [
-       {
-        "at": [
-         0,
-         15
-        ],
-        "say": "Mostly red light. The patch looks red."
-       },
-       {
-        "at": [
-         16,
-         45
-        ],
-        "say": "A little green in the red. The patch turns orange."
-       },
-       {
-        "at": [
-         46,
-         100
-        ],
-        "say": "Equal red and green light make yellow. Add blue light too and you get white. This is how a screen makes yellow with no yellow light at all."
-       }
-      ]
+      "k": "lightmix"
      },
-     "do": "Slide green up from nothing. Watch the patch go from red to orange to yellow. Then think of three lights, red, green and blue, all together.",
-     "see": "With light, mixing adds. Red and green light make yellow, and all three together make white. With paint, mixing takes away: each paint soaks up some colours, and mixing paints soaks up more, so all paints together look dark brown or black.",
-     "wish": "A light mixer. Three round torch beams (red, green, blue) on a dark wall, each with its own brightness slider from 0 to 10, overlapping in the middle. The overlaps show yellow, cyan and magenta, and the centre shows white when all three are full. Beside it, the same three sliders worked for paints (cyan, magenta, yellow), where the centre goes to black."
+     "do": "Red torch is full and the others are off. Slide green up from nothing and watch the middle where the red and green beams overlap go from red to orange to yellow. Then slide blue up too. Now look at the paint side, which uses the same sliders: what happens when all three are full?",
+     "see": "With light, mixing adds. Red and green light make yellow, and all three together make white. With paint, mixing takes away: each paint soaks up some colours, and mixing paints soaks up more, so all paints together look dark brown or black."
     },
     {
      "type": "know",
@@ -2000,39 +1936,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How far light has travelled",
-      "min": 0,
-      "max": 400,
-      "start": 0,
-      "unit": "thousand km",
-      "show": [
-       {
-        "at": [
-         0,
-         40
-        ],
-        "say": "Light goes about 300,000 km every second. In one second it can go round the whole Earth (about 40,000 km round) more than 7 times."
-       },
-       {
-        "at": [
-         41,
-         300
-        ],
-        "say": "A second of light is 300 thousand km on this scale. Half the distance to the Moon takes about 0.6 of a second."
-       },
-       {
-        "at": [
-         301,
-         400
-        ],
-        "say": "The Moon is about 384 thousand km away. Light from it takes about 1.3 seconds to reach us. When you look at the Moon, you see it as it was 1.3 seconds ago. The Sun is 390 times further, and its light takes about 8 minutes and 20 seconds."
-       }
-      ]
+      "k": "eclipseline",
+      "h": 100
      },
-     "do": "Slide from 0 to 400 thousand km. See where one second of light ends, and where the Moon is.",
-     "see": "Light is fast but not instant. Everything you see is a picture from a little while ago: the Moon by about a second, the Sun by about eight minutes, other stars by years.",
-     "wish": "A model of the Sun, Moon and Earth in a line, seen from above. A slider moves the Moon round its orbit; the dark cone of its shadow sweeps over the Earth and the dark and half-dark parts of the shadow are marked. Another slider tilts the Moon's orbit by up to 5 degrees so the child can see why most months the shadow misses."
+     "do": "Slide the Moon round its orbit and watch the Earth picture: Earth as the Sun sees it, with the Moon's shadow on it. The shadow crosses Earth only very near new Moon, so the dial is finer there. Then raise the tilt to 5 degrees and slide again: why does the shadow miss? Last, look at the two bars: where does one second of light end, and where is the Moon?",
+     "see": "Most months the Moon's shadow passes above or below Earth, because the Moon's orbit is tilted. Light is also fast but not instant. Everything you see is a picture from a little while ago: the Moon by about a second, the Sun by about eight minutes, other stars by years."
     },
     {
      "type": "know",

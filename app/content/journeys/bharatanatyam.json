@@ -864,14 +864,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "●",
-      "total": 17,
-      "pick": "Tap the slots where your pattern sounds. Leave the gaps untapped. The 17th is the landing."
+      "k": "slots",
+      "h": 48
      },
-     "do": "Tap out your three-sound ending, then clear it and tap out the five-sound one. Then try a pattern of only one sound, said three times with equal gaps.",
-     "see": "The tapped slots plus the untapped ones always come to 17. A one-sound pattern needs gaps of 7. Every pattern that works from slot 1 has an odd number of sounds: 1, 3 or 5.",
-     "wish": "A row of 17 slots under a running tala (8 beats, 2 slots each, a marker moving along). The child sets the pattern length, the gap and the starting slot with three small sliders; the slots light up, the syllables are shown, and a chime rings if the last sound lands on slot 17."
+     "do": "Set three sounds, a gap and a start slot, and slide until the last sound lands on slot 17 and the chime rings. Then try five sounds. Then try a pattern of only one sound, said three times with equal gaps.",
+     "see": "The tapped slots plus the untapped ones always come to 17. A one-sound pattern needs gaps of 7. Every pattern that works from slot 1 has an odd number of sounds: 1, 3 or 5."
     },
     {
      "type": "know",

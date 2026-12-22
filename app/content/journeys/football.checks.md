@@ -106,3 +106,6 @@ Calculations (shooting angles, coin chances, ruler-drop times, penalty times, ar
 - Heading: the journey has a fixed rule of no heading, and presents the science as unsettled.
 - No lens with the key "football" was found in `lenses.json`, so nothing was linked from there.
 - `wish` animations asked for (3): the spinning ball with air streams and a spin slider (session 1); a draggable shooter with the angle to goal and the equal-angle circle (session 5); a turnable football shape for counting faces, edges and corners (session 9).
+
+## Moving pictures built from wishes (motion group)
+- Session ball, block 4 (`football`): a truncated icosahedron built from its 60 corners (checked in code: 60 corners, 90 edges, 12 pentagons, 20 hexagons, each edge between 2 panels and each corner among 3); turned with two sliders; tapping colours a panel (counted as pentagons and hexagons) or lights edges or corners with a running count. When all are lit the words show 12 × 5 + 20 × 6 = 180 sides, shared by 2 panels: 90 edges, and 12 pentagons × 5 corners: 60 corners. The ball does not turn by dragging; sliders turn it.

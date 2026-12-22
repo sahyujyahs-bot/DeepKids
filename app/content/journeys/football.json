@@ -2525,14 +2525,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "⬡",
-      "total": 32,
-      "pick": "the panels of a classic football: 12 pentagons, then 20 hexagons"
+      "k": "football",
+      "w": 120,
+      "h": 84
      },
-     "do": "Tap 12 panels for the pentagons and stop to check the total. Then tap the rest for the hexagons.",
-     "see": "12 and 20 make 32 panels. Each pentagon has 5 sides and each hexagon 6, and you will use those numbers in a moment to count every edge and corner of the ball without touching it.",
-     "wish": "A classic football shape (a truncated icosahedron) that the child turns with a finger. Tapping a panel colours it and adds to one of two counters, pentagons and hexagons. A second mode lights up edges or corners as they are tapped, with a running count."
+     "do": "Tap 12 panels for the pentagons and stop to check the total. Then tap the rest for the hexagons. Use the sliders to turn the ball and reach the panels round the back. Then try Edges and Corners.",
+     "see": "12 and 20 make 32 panels. Each pentagon has 5 sides and each hexagon 6, and you will use those numbers in a moment to count every edge and corner of the ball without touching it."
     },
     {
      "type": "know",

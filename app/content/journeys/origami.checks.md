@@ -68,3 +68,6 @@ Script checks: the file parses; all `unit` ids exist (sci.materials.properties, 
 ## Safe and philosophy rules
 
 Scissors only with a grown-up (sessions 4 and 12, the squares). No sharp tool alone: the trisect session uses a blunt pencil only. Warm water for the paper-making is poured by a grown-up. Living beings (elephants, ladybirds, earwigs, birds, plants) are named as someones with "she", "their" or by name, or without a pronoun; leaves are spoken of as parts of a plant. About 80 per cent of made-up and credited people lead with women where there is a choice: Cai Lun is a man by history, but unnamed workers, Gallivan, Knight, Thakral, Kresling, Kuribayashi, Beloch, Cantlie, Fuse, Oppenheimer and Kamaladevi are named and credited. Many views are given in every `open` block. India: Madras, Thanjavur, Kashmir, Sanganer, Kalpi, Kumarappa, Gujarat kites, palm leaves in the south, leaf folds in Kerala.
+
+## Wish animation (making)
+- trisect block 3 `trisect`: Abe's fold drawn from the numbers for any angle from 45 to 85 degrees (the corner lands on the 3 cm crease, the 6 cm dot on the slanted line); the opened sheet shows three wedges, each a third. Angles checked by calculation at 45, 60 and 85 degrees.

@@ -1189,14 +1189,21 @@
     {
      "type": "play",
      "pic": {
+      "k": "chain"
+     },
+     "do": "You are the chaser, in gold. Press Run to go along the lane, and tap a sitter whose back is to you to give a kho. Try to touch the runner, in blue. Try tapping a sitter you have already passed, and try to cross the lane: what does the chain say?",
+     "see": "The sitters face opposite ways in turn, so a kho is always one or two steps away. That is how the chaser changes side without crossing the lane. She cannot cross the lane, cannot turn back and cannot give a kho to a sitter she has passed. It is a simple picture of the rules; the real game has more."
+    },
+    {
+     "type": "play",
+     "pic": {
       "k": "count",
       "items": "🧍",
       "total": 24,
       "pick": "Four friends, A, B, C and D, sit in a row. Cross off one figure for each different order you can write down: ABCD, ABDC, ACBD…"
      },
      "do": "Write the orders in a list and cross off a figure for each. Work in a pattern so that you miss none: first every order that starts with A, then every order that starts with B, and so on.",
-     "see": "There are 6 orders that start with A, 6 with B, 6 with C and 6 with D: 24 in all, so every figure gets crossed off. One more friend made four times as many orders.",
-     "wish": "A kho-kho chain seen from above that the child can play: eight sitters facing opposite ways in turn, a chaser who runs one way along one side, and a runner who dodges. Tapping a sitter the chaser is passing gives the kho: the sitter springs up on the side she faces and the old chaser drops into her place. The animation refuses a kho to a sitter the chaser has already passed and refuses any crossing of the lane."
+     "see": "There are 6 orders that start with A, 6 with B, 6 with C and 6 with D: 24 in all, so every figure gets crossed off. One more friend made four times as many orders."
     },
     {
      "type": "know",

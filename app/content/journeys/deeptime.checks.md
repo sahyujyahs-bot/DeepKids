@@ -53,3 +53,7 @@ Written December 2026. "Searched" means confirmed by a web search during writing
 - Session 6 says Janaki Ammal was looked down on for her caste and sidelined at Coimbatore (widely reported in biographies; wording kept plain).
 - Made-up children's names: Nila, Yazhini, Kavya, Fathima, Ammu, Sahana (all girls; mostly southern names).
 - No `lenses.json` entry existed for this key.
+
+## Wish animations built
+- **select session, block 4 (`select`):** 40 beetles in two colours (circles and squares, so colour is not the only cue) on a coloured ground. Bird comes takes half, picking the more visible colour more often (Pickier / Less picky set how much more); Next generation doubles the survivors; Violet ground / Yellow ground reverse the winner; bars show each generation. Slider wishes became buttons (this kind has buttons, not sliders). The text keeps the original 110, 121, 133 and 7, 25, 40 generations numbers (1.1 to the powers 3, 7, 25, 40: 1.33, 1.95, 10.8, 45.3).
+- **whale session, block 4 (`skeletons`):** six side-view outlines (Pakicetus, Ambulocetus, Indohyus, Kutchicetus, Dorudon, a dolphin) that fade into one another along a time slider, with the ear bone, nostril and hip and hind leg picked out in colour. The wish said five and named six; six are drawn. Indohyus is said to be a close cousin, not an ancestor. Dates are "about". The drawings are simple outlines, not measured skeletons, and the text says it is a simple picture.

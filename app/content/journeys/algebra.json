@@ -204,46 +204,14 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Coins taken off each side",
-      "min": 0,
-      "max": 3,
-      "start": 0,
-      "unit": "coins",
-      "show": [
-       {
-        "at": [
-         0,
-         0
-        ],
-        "say": "Left: the bag and 3 coins. Right: 9 coins. Level."
-       },
-       {
-        "at": [
-         1,
-         1
-        ],
-        "say": "Take 1 coin off each side. Left: the bag and 2 coins. Right: 8 coins. Still level."
-       },
-       {
-        "at": [
-         2,
-         2
-        ],
-        "say": "Take 2 coins off each side. Left: the bag and 1 coin. Right: 7 coins. Still level."
-       },
-       {
-        "at": [
-         3,
-         3
-        ],
-        "say": "Take 3 coins off each side. Left: the bag alone. Right: 6 coins. Still level, so the bag holds 6 coins."
-       }
-      ]
+      "k": "scales",
+      "coins": 3,
+      "right": 9,
+      "w": 120,
+      "h": 84
      },
-     "wish": "Two-pan scales with a bag marked x. Buttons let the child add or remove the same coins from both sides; the beam stays level if both sides change the same way and tips if only one side changes. A button 'open the bag' at the end.",
-     "do": "Slide from 0 to 3 and watch the left and right sides.",
-     "see": "Each time we take the same number from both sides, the scale stays level, so the two sides are still equal. After 3 steps the bag stands alone, and its weight is written right there on the other side."
+     "do": "Press 'Both −1' three times and watch the scales: the beam stays level and the bag ends up alone. Then press 'Start again' and press 'Left −1': what does the beam do? When you think you know what is in the bag, press 'Open the bag' to check.",
+     "see": "Each time we take the same number from both sides, the scale stays level, so the two sides are still equal. After 3 steps the bag stands alone, and its weight is written right there on the other side. Take coins from one side only and the beam tips: the two sides are no longer equal."
     },
     {
      "type": "know",
@@ -1460,12 +1428,13 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Metres walked in every 10 seconds",
+      "k": "plot",
+      "label": "Metres in 10 seconds",
       "min": 0,
       "max": 20,
       "start": 10,
       "unit": "m",
+      "h": 96,
       "show": [
        {
         "at": [
@@ -1497,9 +1466,8 @@
        }
       ]
      },
-     "wish": "A graph plotter: a grid with a straight line whose slope the child changes with a slider (metres every 10 seconds), with dots at each 2 seconds and the table showing beside it.",
-     "do": "Slide from 0 to 20 and read what kind of walk it is.",
-     "see": "The bigger the number, the steeper the line. The slope of the line is the speed. A graph lets you read speed without a clock or a sum."
+     "do": "Slide from 0 to 20 and read what kind of walk it is. Each time, look at the dots and at the table under the graph: how many metres after 2 seconds, after 6, after 10?",
+     "see": "The bigger the number, the steeper the line. The slope of the line is the speed. A graph lets you read speed without a clock or a sum: the dots and the table say the very same thing as the line."
     },
     {
      "type": "know",

@@ -625,28 +625,251 @@
     {
      "type": "play",
      "pic": {
-      "k": "paint",
-      "size": [
-       8,
-       8
-      ],
-      "brushes": [
+      "k": "cloth",
+      "w": 120,
+      "h": 80,
+      "base": [
        [
-        "Red thread",
-        "cdf"
+        "paper",
+        "M82 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
        ],
        [
-        "Yellow thread",
-        "cdgoal"
+        "paper",
+        "M94 12.5L97.5 15L94 16.5"
+       ],
+       [
+        "paper",
+        "M84 21H92L94 24V46H82V24Z"
+       ],
+       [
+        "paper",
+        "M82 46H94L93 74H84Z"
+       ],
+       [
+        "paper",
+        "M83 74H98V77.5H83Z"
+       ],
+       [
+        "thin",
+        "M88 25L87 43"
        ]
       ],
-      "mirror": true,
-      "cell": 1,
-      "unit": "stitches"
+      "sets": [
+       {
+        "name": "Nivi sari",
+        "len": 5.46,
+        "wide": 1.2,
+        "steps": [
+         {
+          "say": "Wrap once round the waist and tuck the end in: about 70 cm of cloth.",
+          "m": 0.7,
+          "items": [
+           [
+            "fill",
+            "M81 42H95V49H81Z"
+           ],
+           [
+            "fill",
+            "M81 49L95 49L97 74L79 74Z"
+           ]
+          ]
+         },
+         {
+          "say": "Fold seven pleats, each 10 cm wide, and tuck them in at the front: 7 × 20 cm of cloth.",
+          "m": 1.4,
+          "items": [
+           [
+            "fill",
+            "M93 49H101L103 74H95Z"
+           ],
+           [
+            "cut",
+            "M96 49L97 74M98.5 49L99.5 74M101 49L102 74"
+           ]
+          ]
+         },
+         {
+          "say": "Carry the rest across the chest and over the shoulder. It hangs down the back as the pallu.",
+          "m": 3.36,
+          "items": [
+           [
+            "fill",
+            "M94 44L84 24L88 22L97 41Z"
+           ],
+           [
+            "fill",
+            "M79 24H85V66H79Z"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Kodava sari",
+        "len": 5.46,
+        "wide": 1.2,
+        "steps": [
+         {
+          "say": "Wrap once round the waist and tuck the end in: about 70 cm of cloth.",
+          "m": 0.7,
+          "items": [
+           [
+            "fill",
+            "M81 42H95V49H81Z"
+           ],
+           [
+            "fill",
+            "M81 49L95 49L97 74L79 74Z"
+           ]
+          ]
+         },
+         {
+          "say": "The same pleats, but made at the back, and tucked in there. The front is smooth.",
+          "m": 1.4,
+          "items": [
+           [
+            "fill",
+            "M73 49H81L81 74H73Z"
+           ],
+           [
+            "cut",
+            "M75 49V74M77 49V74M79 49V74"
+           ]
+          ]
+         },
+         {
+          "say": "Bring the rest up and over the shoulder.",
+          "m": 3.36,
+          "items": [
+           [
+            "fill",
+            "M82 44L92 24L95 26L85 46Z"
+           ],
+           [
+            "fill",
+            "M92 26H97V60H92Z"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Veshti",
+        "len": 2.5,
+        "wide": 1.1,
+        "steps": [
+         {
+          "say": "Wrap one turn round the waist: about 70 cm.",
+          "m": 0.7,
+          "items": [
+           [
+            "fill",
+            "M81 42H95V48H81Z"
+           ]
+          ]
+         },
+         {
+          "say": "Wrap a second turn, so the ends overlap in front, and let the cloth hang to the ankles.",
+          "m": 0.7,
+          "items": [
+           [
+            "fill",
+            "M81 48H95L96 74H80Z"
+           ]
+          ]
+         },
+         {
+          "say": "Fold the loose end into a pleat and tuck it in at the front.",
+          "m": 1.1,
+          "items": [
+           [
+            "fill",
+            "M92 50H99L99 68L92 72Z"
+           ],
+           [
+            "cut",
+            "M95.5 50V70"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Turban",
+        "len": 5,
+        "wide": 0.5,
+        "steps": [
+         {
+          "say": "Take the first turn round the head: about 60 cm.",
+          "m": 0.6,
+          "items": [
+           [
+            "fill",
+            "M81.5 11Q88 6 94.5 11V14Q88 10 81.5 14Z"
+           ]
+          ]
+         },
+         {
+          "say": "Wind it round and round, each turn a little higher, until the head is covered.",
+          "m": 3.6,
+          "items": [
+           [
+            "fill",
+            "M81 15Q80 3 88 3Q96 3 95 15Q88 9 81 15Z"
+           ],
+           [
+            "cut",
+            "M82 9Q88 5 94 9"
+           ]
+          ]
+         },
+         {
+          "say": "Tuck the last end in.",
+          "m": 0.8,
+          "items": [
+           [
+            "fill",
+            "M92 5L99 9L95 11Z"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Shawl",
+        "len": 2,
+        "wide": 1,
+        "steps": [
+         {
+          "say": "Lay the middle across the back of the shoulders.",
+          "m": 1,
+          "items": [
+           [
+            "fill",
+            "M81 22H95L97 36H79Z"
+           ]
+          ]
+         },
+         {
+          "say": "Let the two ends hang down, one in front and one behind.",
+          "m": 1,
+          "items": [
+           [
+            "fill",
+            "M92 24H97V52H92Z"
+           ],
+           [
+            "fill",
+            "M79 24H84V52H79Z"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
      },
-     "do": "Each square is one stitch on a border. Mirror is on, so every stitch you place is copied on the other side. Make a motif: a flower, a peacock's tail, a lamp, a star. Then count your stitches under the picture.",
-     "see": "You placed only half the stitches. The mirror made the rest. Embroiderers who make Kasuti in north Karnataka, Phulkari in Punjab and the red-and-black work of Toda women in the Nilgiris build many of their patterns this way, by counting threads, with no drawing on the cloth. A pattern that can be counted can be taught by voice, from a mother to a daughter, with nothing written down.",
-     "wish": "A rectangle of cloth beside a simple standing figure, with five buttons: Nivi sari, Kodava sari (pleats at the back), veshti, turban, shawl. Pressing one shows the cloth wrapping round the figure step by step, with the length used so far counted in metres, so the child sees one rectangle become five garments."
+     "do": "Press a garment, then press Next to wrap the cloth round the figure one step at a time. Watch the metres of cloth used so far. Then press another garment: it is the same kind of rectangle.",
+     "see": "One plain rectangle became five different garments, and nothing was cut or sewn. The sari, the veshti, the turban and the shawl are each one way of wrapping, and every family and region has its own ways of tying them: the two saris here use the same cloth and the same waist, with the pleats in front or at the back. These drawings show one way for each, with round lengths (a six-yard sari is 546 cm; the other lengths vary from cloth to cloth), and the figure is only a simple outline. A wrapped garment is shaped by the wearer every morning, so it fits anyone."
     },
     {
      "type": "know",
@@ -1091,74 +1314,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Years from now, for a calendar that follows only the Moon",
-      "min": 0,
-      "max": 33,
-      "start": 0,
-      "unit": "years",
-      "show": [
-       {
-        "at": [
-         0,
-         0
-        ],
-        "say": "Start. Say the month of fasting, Ramzan, begins today, on a hot day in summer."
-       },
-       {
-        "at": [
-         1,
-         2
-        ],
-        "say": "Each year it begins about 11 days earlier: 11 days after one year, 22 after two. Still the same season."
-       },
-       {
-        "at": [
-         3,
-         3
-        ],
-        "say": "Three years: about 33 days earlier, a whole month. Calendars that mix Moon and Sun (most Hindu, Buddhist, Jewish and Chinese calendars) now add a thirteenth month to catch up. The Islamic calendar is purposely kept to the Moon alone, and keeps sliding."
-       },
-       {
-        "at": [
-         4,
-         8
-        ],
-        "say": "Four to eight years: 44 to 88 days earlier. The fast has moved back from summer into spring. The days of fasting are shorter and cooler."
-       },
-       {
-        "at": [
-         9,
-         16
-        ],
-        "say": "Nine to sixteen years: 100 to 175 days earlier. The fast moves through late winter into midwinter, with the shortest days of the year in northern countries."
-       },
-       {
-        "at": [
-         17,
-         24
-        ],
-        "say": "Seventeen to twenty-four years: the fast passes back through autumn."
-       },
-       {
-        "at": [
-         25,
-         32
-        ],
-        "say": "Twenty-five to thirty-two years: back into the rains and late summer."
-       },
-       {
-        "at": [
-         33,
-         33
-        ],
-        "say": "About thirty-three years: 33 times 11 is 363 days, nearly a full Sun year. The fast is back where it began. A person who lives long keeps Ramzan in every season, twice over."
-       }
+      "k": "rings",
+      "sun": 365,
+      "moon": 354,
+      "month": 30,
+      "years": 40,
+      "seasons": [
+       "Summer",
+       "Autumn",
+       "Winter",
+       "Spring"
       ]
      },
-     "do": "Slide one year at a time to 3 and read. Then slide on to 33.",
-     "see": "A Moon-only calendar is simple and exact: anyone can look up and see the month begin. Its festivals visit every season in turn. A Sun-linked calendar keeps each festival in its season, which a harvest festival needs, at the cost of extra rules. Neither is the better calendar. Each does the job its people want from it.",
-     "wish": "Two rings turning together like gears: an outer Sun ring of 365 days marked with the four seasons, and an inner Moon ring of 12 months totalling 354 days. A 'next year' button turns both once, so the child sees the Moon ring finish 11 days short; a switch for 'add a 13th month when 30 days behind' shows a mixed calendar snapping back while the Moon-only calendar keeps drifting."
+     "do": "Press Next year and watch both rings turn. The outer ring is the Sun year of 365 days with its seasons; the middle ring is twelve Moon months, 354 days. How many days does the Moon ring come short each year? Keep pressing, up to 33 years. Then switch on the 13th month and press Next year again.",
+     "see": "A Moon-only calendar is simple and exact: anyone can look up and see the month begin. Its festivals visit every season in turn. A Sun-linked calendar keeps each festival in its season, which a harvest festival needs, at the cost of extra rules. Neither is the better calendar. Each does the job its people want from it. (In the picture the 13th month is a simple rule: add one whenever the calendar is 30 days behind. Real calendars that mix the Moon and the Sun each use their own rules, and the seasons shown are four equal quarters, as in much of north India.)"
     },
     {
      "type": "know",
@@ -1663,18 +1832,132 @@
     {
      "type": "play",
      "pic": {
-      "k": "tree",
-      "branch": 2,
-      "depth": [
-       1,
-       6,
-       3
+      "k": "lamps",
+      "box": [
+       66,
+       128,
+       35,
+       -9
       ],
-      "what": "Tellers in a row"
+      "land": [
+       "asia",
+       "lanka",
+       "sumatra",
+       "java",
+       "borneo",
+       "luzon",
+       "mindanao"
+      ],
+      "lamps": [
+       [
+        "Valmiki",
+        "Sanskrit",
+        77.5,
+        29.5,
+        "The oldest full telling we have, honoured as the work of the sage Valmiki."
+       ],
+       [
+        "Kamban",
+        "Tamil",
+        79.2,
+        10.9,
+        "About the twelfth century he composed the Iramavataram, shaped by Tamil poetry and deep devotion."
+       ],
+       [
+        "Jain tellings",
+        "Prakrit",
+        73,
+        23.5,
+        "Jain poets have told the story for at least 1,500 years, in keeping with non-violence: in their tellings Rama himself does not kill Ravana."
+       ],
+       [
+        "Java",
+        "Old Javanese",
+        110.3,
+        -7.5,
+        "Danced and played with shadow puppets for a thousand years, and carved along the walls of the Prambanan temple."
+       ],
+       [
+        "Cambodia",
+        "Khmer",
+        104.5,
+        12.8,
+        "The Reamker. Scenes of the story are carved on the walls of Angkor Wat."
+       ],
+       [
+        "Thailand",
+        "Thai",
+        100.8,
+        14.5,
+        "The Ramakien, 'the glory of Rama'. Scenes from it cover the long walls of the royal temple in Bangkok, and Thai kings have taken the name Rama."
+       ],
+       [
+        "Laos",
+        "Lao",
+        102.5,
+        18.5,
+        "Phra Lak Phra Lam: the names the Lao tellers give to Rama's brother Lakshmana and to Rama."
+       ],
+       [
+        "Myanmar",
+        "Burmese",
+        96,
+        20.5,
+        "The Yama Zatdaw, the Burmese telling."
+       ],
+       [
+        "Malaysia",
+        "Malay",
+        102,
+        4.6,
+        "The Hikayat Seri Rama, a Malay telling."
+       ],
+       [
+        "Philippines",
+        "Maranao",
+        124.4,
+        7.9,
+        "The Maranao people of the southern Philippines tell the Maharadia Lawana."
+       ],
+       [
+        "Krittibas",
+        "Bengali",
+        88.4,
+        23.6,
+        "In the fifteenth century Krittibas Ojha told it in Bengali."
+       ],
+       [
+        "Molla",
+        "Telugu",
+        79.3,
+        16.4,
+        "A potter's daughter. She wrote it in clear, everyday Telugu, kept it short, and, the accounts say, refused to dedicate it to any king."
+       ],
+       [
+        "Chandrabati",
+        "Bengali",
+        90.8,
+        24.4,
+        "The first woman poet known in Bengali. Her telling, left unfinished, has been read as the story told from Sita's side."
+       ],
+       [
+        "Tulsidas",
+        "Awadhi",
+        82.8,
+        26.2,
+        "In the sixteenth century, the Ramcharitmanas, sung in homes across north India."
+       ],
+       [
+        "Ezhuthachan",
+        "Malayalam",
+        76.1,
+        10.6,
+        "In the sixteenth century. Many Kerala families read his telling aloud in the month of Karkidakam."
+       ]
+      ]
      },
-     "do": "Suppose each teller makes one small choice: keep a detail exactly as heard, or change it. Slide the number of tellers in a row from 1 up to 6 and read the number of endings.",
-     "see": "After 6 tellers there are 64 different ways the story could have come out, from one small choice each. A real story has hundreds of details and has passed through far more than six mouths. Your three tellers gave you {diffs} differences. That many versions exist does not mean people have been careless with a story. It means the story is alive.",
-     "wish": "A simple map from India across to Southeast Asia. A lamp starts in north India labelled 'Valmiki, Sanskrit'. As the child taps 'next', lamps light one by one with a name and language: Kamban (Tamil), Jain tellings (Prakrit), Java (Old Javanese), Cambodia (Reamker), Thailand (Ramakien), Laos, Myanmar, Malaysia, the Philippines, and back in India Krittibas (Bengali), Molla (Telugu), Chandrabati (Bengali), Tulsidas (Awadhi), Ezhuthachan (Malayalam). Each lamp shows one line on what that telling is known for."
+     "do": "Press Next lamp and light the tellings of the Ramayana one by one, from north India across the sea and back again. Read what each is known for. No lamp is the 'real' one: each is a telling people made their own.",
+     "see": "Suppose each teller makes one small choice: keep a detail exactly as heard, or change it. After 6 tellers in a row there are 64 different ways the story could have come out (2 × 2 × 2 × 2 × 2 × 2), from one small choice each. A real story has hundreds of details and has passed through far more than six mouths, and the fifteen lamps are only some of its tellings. Your three tellers gave you {diffs} differences. That many versions exist does not mean people have been careless with a story. It means the story is alive. (The lamps are placed roughly, and the map has no borders.)"
     },
     {
      "type": "know",

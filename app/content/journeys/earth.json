@@ -332,53 +332,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Millions of years of drifting at 5 cm a year (a plain, steady speed)",
-      "min": 0,
-      "max": 60,
-      "start": 0,
-      "unit": "million years",
-      "show": [
-       {
-        "at": [
-         0,
-         0
-        ],
-        "say": "Zero years: no distance yet."
-       },
-       {
-        "at": [
-         1,
-         10
-        ],
-        "say": "1 million years is 50 km. Ten million is 500 km: about as far as Chennai to Bengaluru and a bit more."
-       },
-       {
-        "at": [
-         11,
-         20
-        ],
-        "say": "Up to 1,000 km: the distance from Chennai to Hyderabad by road is about 630 km."
-       },
-       {
-        "at": [
-         21,
-         45
-        ],
-        "say": "Between about 1,000 and 2,250 km: crossing most of India."
-       },
-       {
-        "at": [
-         46,
-         60
-        ],
-        "say": "2,300 to 3,000 km: nearly the length of India from Kashmir to Kanyakumari (about 3,200 km). Real India went even further, because it moved faster for a long time."
-       }
-      ]
+      "k": "plates",
+      "w": 120,
+      "h": 84
      },
-     "do": "Slide from 0 to 60 million years and watch the distance grow.",
-     "see": "Tiny steps become a huge journey. Plates do not hurry; they have all the time there is.",
-     "wish": "A morph map: India as a shape moving north from near Madagascar and Antarctica at the south to touch Asia at about 50 million years ago, with the Himalaya rising where it meets. A time slider moves it."
+     "do": "Slide from 100 million years ago to today and watch India travel north and meet Asia.",
+     "see": "Tiny steps become a huge journey. Plates do not hurry; they have all the time there is. This is a simple map: the shapes are rough, and India's real speed changed along the way."
     },
     {
      "type": "know",
@@ -1834,39 +1793,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "How much hotter the land is than the sea",
-      "min": 0,
-      "max": 20,
-      "start": 2,
-      "unit": "degrees C",
-      "show": [
-       {
-        "at": [
-         0,
-         2
-        ],
-        "say": "Land and sea about the same: the pull is weak. No monsoon."
-       },
-       {
-        "at": [
-         3,
-         10
-        ],
-        "say": "Land warmer: moist sea air flows in. Clouds and rain."
-       },
-       {
-        "at": [
-         11,
-         20
-        ],
-        "say": "A strong difference: a strong flow. Heavy rain, as in the peak of the monsoon."
-       }
-      ]
+      "k": "monsoon",
+      "w": 120,
+      "h": 84
      },
-     "do": "Slide the difference up and watch what the air does.",
-     "see": "This is the simplest picture. The real monsoon also depends on the rain belt moving north with the Sun, on the heated Tibetan plateau, on the ocean's heat and on winds near the equator.",
-     "wish": "An animation of India and the Indian Ocean through the year: winds blowing from the north-east in winter and from the south-west in summer, with the rain belt sweeping north from the equator and back."
+     "do": "Slide through the months of the year and watch the winds turn round, and the rain belt travel north and back.",
+     "see": "This is the simplest picture. The real monsoon also depends on the rain belt moving north with the Sun, on the heated Tibetan plateau, on the ocean's heat and on winds near the equator."
     },
     {
      "type": "know",

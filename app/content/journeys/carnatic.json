@@ -145,21 +145,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "wave",
-      "freq": [
-       1,
-       8,
-       2
-      ],
-      "amp": [
-       1,
-       10,
-       5
-      ]
+      "k": "drone",
+      "h": 92
      },
-     "do": "Set the first slider to 2 and count the waves you can see. Now set it to 4 and count again. Then try 3. Last, move only the second slider.",
-     "see": "At 4 there are exactly twice as many waves in the same space as at 2. Two notes like that are a Sa and the next Sa above. At 3 there are one and a half times as many as at 2. That is a Sa and its Pa. The second slider makes the wave taller, which is loudness. It does not change the count, so it does not change the note.",
-     "wish": "A drone that the child can hear: one slider sets the Sa (a low hum that keeps sounding), and a second slider moves another note above it. The words show the ratio of the two (for example '3 to 2: Pa'), and the two waves are drawn one above the other so the child can see and hear when they lock together and when they wobble."
+     "do": "Press Hear it. Set the first slider to 2 and count the waves you can see on the middle line. Now set it to 4 and count again. Then try 3. Slide between the whole numbers and listen. Last, move only the second slider.",
+     "see": "At 4 there are exactly twice as many waves in the same space as at 2. Two notes like that are a Sa and the next Sa above. At 3 there are one and a half times as many as at 2. That is a Sa and its Pa. The second slider makes the wave taller, which is loudness. It does not change the count, so it does not change the note. Between the whole numbers the waves slip against each other and the sound wobbles."
     },
     {
      "type": "know",
@@ -1013,14 +1003,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🎵",
-      "total": 36,
-      "pick": "Each note is one scale with the lower Ma. Cross them off six at a time: one row for each Ri and Ga pair."
+      "k": "mela",
+      "h": 118
      },
-     "do": "Tap the notes off in rows of six, saying the Ri and Ga pair for each row: (2,3), (2,4), (2,5), (3,4), (3,5), (4,5). When all 36 are gone, say what you would have to do to reach 72.",
-     "see": "Six rows of six make 36. That is every scale with the lower Ma. Do the whole thing once more with the higher Ma and you have 36 + 36 = 72. The scales are numbered in just this order: 1 to 36 use the lower Ma and 37 to 72 use the higher Ma.",
-     "wish": "A melakarta builder: the child taps one Ri and Ga pair, one Ma and one Dha and Ni pair on a picture of the ladder. The seven chosen rungs light up, and the scale's number (1 to 72) and its name appear, and the scale is played if sound is possible. A grid of 72 small squares fills in as the child finds each one."
+     "do": "Choose the lower Ma. Tap one Ri and one Ga, then tap each of the six Dha and Ni pairs and watch six squares fill. Do this for each Ri and Ga pair: (2,3), (2,4), (2,5), (3,4), (3,5), (4,5). When all 36 are filled, say what you would have to do to reach 72.",
+     "see": "Six rows of six make 36. That is every scale with the lower Ma. Do the whole thing once more with the higher Ma and you have 36 + 36 = 72. The scales are numbered in just this order: 1 to 36 use the lower Ma and 37 to 72 use the higher Ma."
     },
     {
      "type": "know",

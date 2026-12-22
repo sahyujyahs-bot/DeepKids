@@ -96,3 +96,6 @@ Result codes: C = confirmed by calculation or program during writing, M = from m
 - Sarasvati and other Indian puzzle names were left out because they could not be confirmed.
 - No records, rankings or speedcubing times are given.
 - No pictures from the web: every picture is drawn by code. Three `wish` animations are asked for (sessions 7, 10 and 11).
+
+## Wish animation (making)
+- impossible block 3 `tiles`: a real 15-puzzle with the 14-15 swap start and a fair start. The pigeonhole slider is kept as the next block.

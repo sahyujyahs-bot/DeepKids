@@ -378,15 +378,49 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🗳️",
-      "total": 11,
-      "pick": "the eleven ballots, as you sort each one into a pile",
-      "caption": "Eleven ballot papers to tap, one for each slip you sort."
+      "k": "vote",
+      "w": 120,
+      "h": 94,
+      "options": [
+       "Hill",
+       "Museum",
+       "Lake"
+      ],
+      "ballots": [
+       [
+        5,
+        [
+         0,
+         2,
+         1
+        ]
+       ],
+       [
+        4,
+        [
+         1,
+         2,
+         0
+        ]
+       ],
+       [
+        2,
+        [
+         2,
+         1,
+         0
+        ]
+       ]
+      ],
+      "rules": [
+       "first",
+       "knock",
+       "points",
+       "face"
+      ]
      },
-     "do": "Lay out your eleven slips. For each count, tap a ballot here every time you place a slip on a pile, so that none is counted twice or missed.",
-     "see": "Every count uses all eleven slips, and no voter changes a single word. Only the rule for reading the slips changes, and the winner changes with it.",
-     "wish": "Eleven ballot cards, each showing its three ranked choices. Four buttons: 'Most first choices', 'Knock-out', 'Points' and 'Face to face'. Pressing one makes the cards slide into piles step by step (for points, coins drop into three jars; for face to face, three small two-way contests are shown in turn) and the winner lights up. Running all four shows Hill, Museum, Lake and Lake from the same cards."
+     "do": "Each slip here is one voter's list: the top square is their first choice, then second, then last. Lay out your eleven slips and sort them yourself for each count. Then check your piles here: press each way of counting in turn, and 'Next step' until the winner lights up. Write down the four winners.",
+     "see": "Every count uses all eleven slips, and no voter changes a single word. Only the rule for reading the slips changes, and the winner changes with it."
     },
     {
      "type": "know",
@@ -1330,46 +1364,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "'Yes' votes, with all 543 members present and voting",
-      "min": 0,
-      "max": 543,
-      "start": 250,
-      "unit": "votes",
-      "show": [
-       {
-        "at": [
-         0,
-         271
-        ],
-        "say": "Not a majority. The bill fails. Even 271 is less than half of 543."
-       },
-       {
-        "at": [
-         272,
-         361
-        ],
-        "say": "A majority. An ordinary bill passes this House. But this is not enough to change the Constitution."
-       },
-       {
-        "at": [
-         362,
-         542
-        ],
-        "say": "Two-thirds or more (two-thirds of 543 is 362). Enough in this House even for a change to the Constitution, which must then win in the other House as well."
-       },
-       {
-        "at": [
-         543,
-         543
-        ],
-        "say": "Every single member says yes. This almost never happens, and it is not needed."
-       }
-      ]
+      "k": "house",
+      "label": "'Yes' votes",
+      "start": 250
      },
-     "do": "Slide to find the exact number where the words change from 'fails' to 'passes', and the exact number where a change to the Constitution becomes possible.",
-     "see": "Ordinary laws turn on one number, 272. Changing the Constitution is made deliberately harder: 362. The harder gate is there so that the rule about rules cannot be rewritten by a bare majority that happens to be in power for a few years.",
-     "wish": "A half-circle of 543 small seats. The slider (or tapping) turns seats to 'yes' one block at a time; two marked lines sit at 272 and 362, and the words say whether an ordinary bill or a change to the Constitution would pass. A second small slider for 'members present' shows how the lines move when some members are absent."
+     "do": "Slide the 'yes' votes to find the exact number where the words change from 'fails' to 'passes', and the exact number where a change to the Constitution becomes possible. Then slide 'Members present and voting' down to 300, and then to 100, and watch the two lines. Which one moves, and which one stays where it is?",
+     "see": "Ordinary laws turn on one number, 272, when every member is present. Changing the Constitution is made deliberately harder: 362. The harder gate is there so that the rule about rules cannot be rewritten by a bare majority that happens to be in power for a few years. When members are away, the line for an ordinary bill comes down with the number present, but a change to the Constitution never needs fewer than 272 yes votes, whoever turns up."
     },
     {
      "type": "know",
@@ -2364,21 +2364,16 @@
     {
      "type": "play",
      "pic": {
-      "k": "grow",
-      "what": "Rounds of forwarding, if each person sends it to 5 new people",
-      "steps": [
-       0,
-       10,
-       0
+      "k": "spread",
+      "fwd": [
+       1,
+       5,
+       5
       ],
-      "start": 1,
-      "factor": 5,
-      "step": "rounds",
-      "unit": "people getting it this round"
+      "h": 84
      },
-     "do": "One person makes up a story and sends it to 5 people. Slide to round 1. Each of those sends it to 5 more: round 2. Keep going, and say each number aloud before you slide.",
-     "see": "5, 25, 125, 625... By round 8 it is over 3 lakh, and by round 10 nearly a crore, from one person, and each sender only ever saw their own five. Nobody in the chain feels they did much. This is why one pause, by one person, cuts off a whole branch of the tree. Now imagine that four out of every five people pause, and only one in five forwards it to five others. On average each person then passes it to just one, and 1 × 1 × 1 never grows. Above one, a story spreads. Below one, it dies out. Doctors watch the very same number when an illness spreads.",
-     "wish": "A branching picture: one dot sends to five, each of those to five. The child taps any dot to make that person 'pause and check'; the whole branch below that dot goes grey and a counter shows how many people the pause spared. A slider sets how many each person forwards to (1 to 5)."
+     "do": "One person makes up a story and sends it to 5 people, and each of them to 5 more: count the dots in each row. Now tap one dot in the middle row: that person pauses and checks, and the whole branch below goes grey. Read how many people the pause spared by round 8. Then slide 'Each person forwards it to' down to 1.",
+     "see": "5, 25, 125, 625... By round 8 it is over 3 lakh, and by round 10 nearly a crore, from one person, and each sender only ever saw their own five. Nobody in the chain feels they did much. This is why one pause, by one person, cuts off a whole branch of the tree. Now imagine that four out of every five people pause, and only one in five forwards it to five others. On average each person then passes it to just one, and 1 × 1 × 1 never grows. Above one, a story spreads. Below one, it dies out. Doctors watch the very same number when an illness spreads."
     },
     {
      "type": "know",

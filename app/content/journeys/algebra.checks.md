@@ -33,3 +33,7 @@
 
 ## Sims
 - The brief's `balance` sim is the standing-on-one-foot lean; the algebra balance is a `slider` with a `wish` for scales. Second `wish`: a graph plotter (session 6). Two wishes in all.
+
+## Wish animations (December 2026)
+- balance, block 3: `scales`. Two pans and a bag that holds 6 coins (nine on the right less three on the left), hidden until Open the bag. Take 1 off both sides: level; take 1 off one side only: the beam tips. The beam turns smoothly; the words say when the bag stands alone and so what it holds.
+- graphs, block 3: `plot`. A distance–time graph of a steady walk: the slope slider is metres in every 10 seconds, with a dot every 2 seconds and the table of seconds and metres under the dots. The sentences were re-cut so that "10 to 15 metres in 10 seconds" is only said for 10 to 15.

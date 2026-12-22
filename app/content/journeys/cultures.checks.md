@@ -85,3 +85,8 @@ Written December 2026. For: "World Cultures". Strictly descriptive and non-ranki
 - Session 10 includes the 1962 internment of Chinese-Indians at Deoli in four sentences.
 - Session 11 tells of residential schools in Canada, the US and Australia, and of the Criminal Tribes Act in British India, briefly and without graphic detail, and explains why the child is being told.
 - No made-up characters carry the teaching; nearly all named people are real, and women are named first wherever the history allows (Satsue Mito, Irawati Karve, Agnieszka Sorokowska, Jnanadanandini Devi, Kamaladevi Chattopadhyay, Rta Kapur Chishti, Sarah Tishkoff, Mata Khivi, Didi Contractor, Yasmeen Lari, Molla, Chandrabati, Teejan Bai, Lal Ded, Saraswathi Gora, Sarah Cohen, the Siddi quilters, Boa Sr, Anvita Abbi, Savitribai Phule, Phyllis Webstad, Jessie Little Doe Baird, Hema Rairkar).
+
+## Wish animations (people)
+- `cloth` (session cloth): Nivi and Kodava sari, veshti, turban, shawl; the child chooses a garment and steps through the folds. Checked at 390 and 320 px, every step, no overflow. The sari lengths come from the session's own maths (0.70 + 1.40 + 3.36 = 5.46 m); the veshti, turban and shawl lengths are round "about" figures. The earlier mirrored-embroidery stand-in was replaced, so that idea no longer appears.
+- `rings` (calendar): Sun ring, Moon ring and the 13th month, stepped over eight years and back. Checked at both widths; the days behind are calculated, not typed in.
+- `lamps` (stories): fifteen lamps on a rough coast map, one fact each, taken from the session's text. The map is a simple outline, with no borders.

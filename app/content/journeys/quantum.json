@@ -1036,14 +1036,13 @@
     },
     {
      "type": "play",
-     "wish": "The two-gap experiment, dot by dot. A source on the left, a wall with two gaps, a screen on the right. Dots appear on the screen one at a time at places chosen by chance from the true two-gap wave pattern, and stay. A slider sets how many have landed (1 to 5,000) and a small bar chart beside the screen counts dots in each band. A switch 'detector at the gaps: off / on': when on, a small mark shows which gap each one passed, and the dots build two overlapping heaps with no stripes. A second switch closes one gap: one wide heap, no stripes.",
      "pic": {
-      "k": "slider",
-      "label": "Electrons that have landed on the screen so far",
-      "min": 1,
-      "max": 5000,
-      "start": 1,
-      "unit": "electrons",
+      "k": "twogaps",
+      "label": "How many have landed (dial 0 to 100; the words say how many)",
+      "n": [
+       1,
+       5000
+      ],
       "show": [
        {
         "at": [
@@ -1080,10 +1079,12 @@
         ],
         "say": "Clear bright and dark stripes, the same as light waves make through two gaps. Every dot was one whole electron. With a detector at the gaps that records which gap each electron used, the stripes do not form: you get a plain spread with no dark bands."
        }
-      ]
+      ],
+      "detSay": "Two overlapping heaps and no stripes. The detector tells which gap each electron went through, and with it the stripes are gone. Each dot is still one whole electron.",
+      "oneSay": "One wide heap and no stripes. With one gap shut there is nothing to make stripes: they need both gaps open."
      },
-     "do": "Slide slowly from 1 electron up to 5,000 and read what the screen shows at each stage.",
-     "see": "No single dot tells you anything. The stripes exist only in the crowd. This is the heart of quantum physics: the wave does not say where one electron will land. It gives the chance of each place, and the chances show up when many have landed."
+     "do": "Slide the dial slowly from 1 electron up to 5,000 and read what the screen shows at each stage. Then switch the detector on and slide again, and then shut one gap and slide again.",
+     "see": "No single dot tells you anything. The stripes exist only in the crowd. This is the heart of quantum physics: the wave does not say where one electron will land. It gives the chance of each place, and the chances show up when many have landed. Put a detector at the gaps, or shut one gap, and the stripes are gone."
     },
     {
      "type": "know",
@@ -1307,93 +1308,10 @@
     {
      "type": "know",
      "title": "Steps, not a ramp",
-     "wish": "An energy ladder for hydrogen. Rungs 1 to 6 drawn closer together towards the top. The child taps a rung to lift the electron there; the electron then drops to rung 2 and a wiggly photon flies off, drawn in the real colour of that line (red from 3, blue-green from 4, blue-violet from 5, violet from 6), and a line of that colour lights up in a dark strip below, building the spectrum. A drop to rung 1 sends off a photon marked 'ultraviolet: invisible'.",
      "text": "Think of the energy an electron can have inside an atom as a staircase, not a ramp. The electron can be on step 1, or step 2, or step 3, and never in between. These are called energy levels.\n\nWhen an electron drops from a higher step to a lower one, the energy difference leaves the atom as one photon. A big drop makes a photon with a lot of energy: violet, or ultraviolet. A small drop makes a red or infrared one. Because the steps are fixed, the colours are fixed. To climb, the electron must take in exactly the right amount: from a photon of the right colour, or from a knock in a hot flame.\n\nEach element has a different number of protons pulling on its electrons, so each has a different staircase and a different set of colours. Sodium, which is in salt, has one drop that gives yellow-orange light. That was the flash you saw at the stove, and it is the colour of the old orange street lamps.\n\nThe word quantum means a fixed amount. People say 'a quantum leap' to mean a huge change. In physics it is the smallest change there can be.\n\nNiels Bohr proposed the staircase for hydrogen in 1913. He pictured electrons circling like planets, which was wrong, but the steps were right. In 1925 and 1926 Werner Heisenberg, Max Born, Pascual Jordan, Erwin Schrödinger and Paul Dirac built the full theory, in which the steps come out of the electron's wave, as the notes come out of your rope.",
      "pic": {
-      "k": "draw",
-      "w": 120,
-      "h": 78,
-      "items": [
-       [
-        "cut",
-        "M30 70H90"
-       ],
-       [
-        "cut",
-        "M30 40H90"
-       ],
-       [
-        "cut",
-        "M30 26H90"
-       ],
-       [
-        "cut",
-        "M30 19H90"
-       ],
-       [
-        "cut",
-        "M30 15H90"
-       ],
-       [
-        "red",
-        "M45 26L45 39M46.1 37.1L45 39L43.9 37.1"
-       ],
-       [
-        "red",
-        "M60 19L60 39M61.1 37.1L60 39L58.9 37.1"
-       ],
-       [
-        "red",
-        "M75 15L75 39M76.1 37.1L75 39L73.9 37.1"
-       ],
-       [
-        "fill",
-        "M43.2 26A1.8 1.8 0 1 0 46.8 26A1.8 1.8 0 1 0 43.2 26Z"
-       ]
-      ],
-      "text": [
-       [
-        100,
-        71,
-        "step 1"
-       ],
-       [
-        100,
-        41,
-        "step 2"
-       ],
-       [
-        100,
-        27,
-        "3"
-       ],
-       [
-        100,
-        20,
-        "4"
-       ],
-       [
-        100,
-        14,
-        "5"
-       ],
-       [
-        45,
-        50,
-        "red"
-       ],
-       [
-        61,
-        56,
-        "blue-green"
-       ],
-       [
-        78,
-        50,
-        "violet"
-       ]
-      ],
-      "caption": "The energy steps of a hydrogen atom drawn as rungs that get closer together towards the top. Arrows show an electron dropping to step 2 from steps 3, 4 and 5. The short drop gives red light, the longer drops give blue-green and blue-violet."
+      "k": "hladder",
+      "h": 96
      },
      "unit": "sci.the-very-small.quantum"
     },
@@ -2003,22 +1921,11 @@
     },
     {
      "type": "play",
-     "wish": "A tunnelling picture. A wave of chance rolls in from the left and meets a wall drawn as a tall block. Most of the wave bounces back; inside the wall the wave shrinks quickly; a small wave carries on at the far side. Slider one makes the wall thicker, and the wave on the far side shrinks very fast. Slider two makes the wall taller. A counter fires 1,000 particles and shows how many are found on each side.",
      "pic": {
-      "k": "grow",
-      "what": "Particles that get through",
-      "steps": [
-       0,
-       6,
-       0
-      ],
-      "start": 1000000,
-      "factor": 0.1,
-      "step": "layers of wall",
-      "unit": "out of every 1,000,000"
+      "k": "barrier"
      },
-     "do": "This is a made-up wall in which every layer lets through one particle in ten. Add layers one at a time and watch how many of a million particles reach the far side.",
-     "see": "One layer: 100,000 get through. Two layers: 10,000. Six layers: just 1 in a million. Each extra layer does not take away a fixed number: it divides by ten again. Real walls follow the same kind of rule with their own numbers. This is why tunnelling matters for electrons and protons crossing very thin walls, and why you will never tunnel through a door."
+     "do": "This is a made-up wall. Press Thicker to add one layer at a time, and press Fire 1,000 each time: how many of the thousand are found beyond the wall? Then make the wall Taller and fire again.",
+     "see": "At the starting height every layer lets through one particle in ten. One layer: 100,000 out of a million get through. Two layers: 10,000. Six layers: just 1 in a million. Each extra layer does not take away a fixed number: it divides by ten again. A taller wall divides by more each time. Real walls follow the same kind of rule with their own numbers. This is why tunnelling matters for electrons and protons crossing very thin walls, and why you will never tunnel through a door."
     },
     {
      "type": "know",

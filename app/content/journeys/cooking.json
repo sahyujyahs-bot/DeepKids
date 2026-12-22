@@ -3152,14 +3152,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🥕",
-      "total": 12,
-      "pick": "Tap one for each different vegetable, fruit, green leaf, grain, pulse, nut or seed you ate yesterday. A different kind each time."
+      "k": "plate",
+      "h": 100
      },
-     "do": "Think back through yesterday, meal by meal, and tap once for each different plant food. Then do it for your planned day.",
-     "see": "No single food has everything a body needs, so the count of different foods tells you a lot. If your planned day scores higher than yesterday did, your plan has done its job.",
-     "wish": "A plate the child fills by dragging foods onto it (rice, ragi, roti, dal, egg, fish, curd, greens, vegetables, fruit, nuts, oil). As it fills, bars show energy, protein, vitamins and minerals, and fibre, and the plate shows which part is still empty."
+     "do": "Tap foods onto the plate, and keep adding until no bar is short and no part of the plate is empty. Then think back through yesterday, meal by meal, and count the different plant foods you ate. Then do it for your planned day.",
+     "see": "No single food has everything a body needs, so the count of different foods tells you a lot. If your planned day scores higher than yesterday did, your plan has done its job. On the plate you can see it too: no single food fills every bar."
     },
     {
      "type": "know",

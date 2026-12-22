@@ -2546,6 +2546,14 @@
     {
      "type": "play",
      "pic": {
+      "k": "tiles"
+     },
+     "do": "Start with the swapped board: slide the tiles about and watch the counter. Can you get 14 and 15 the right way round? Then press the other button. That board was scrambled by the app's own slides: solve it, and feel the difference.",
+     "see": "Both boards have 15 tiles and one gap, and both look easy. The second can always be solved, because slides can be run backwards. The first can never be solved, and slides only move it between arrangements that are all out of reach of the solved board. Not finding a way is not the same as proving there is none: the next parts show how to know."
+    },
+    {
+     "type": "play",
+     "pic": {
       "k": "slider",
       "label": "People in the room",
       "min": 1,
@@ -2569,7 +2577,6 @@
        }
       ]
      },
-     "wish": "A four by four sliding tile board the child taps. It starts with 14 and 15 swapped and a slide counter. A second button starts from a board that can be solved, scrambled by the app's own moves, so the child feels the difference.",
      "do": "Slide the number of people up from 1. Notice the exact moment where sharing becomes certain, not just likely.",
      "see": "At 13, sharing a birth month is certain. It does not depend on who is in the room. The idea is called the pigeonhole principle: 13 pigeons in 12 holes means at least one hole has two pigeons."
     },

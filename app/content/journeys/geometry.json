@@ -1884,72 +1884,34 @@
     {
      "type": "play",
      "pic": {
-      "k": "morph",
-      "w": 120,
-      "h": 80,
-      "label": "How far the triangle has flipped over the mirror line",
-      "min": 0,
-      "max": 100,
-      "start": 0,
-      "unit": "%",
-      "items": [
+      "k": "floortile",
+      "tile": [
        [
-        "thin",
-        "M60 8V72",
-        "M60 8V72"
+        0,
+        0
        ],
        [
-        "soft",
-        "M20 60L50 60L20 20Z",
-        "M20 60L50 60L20 20Z"
+        0,
+        1
        ],
        [
-        "fill",
-        "M20 60L50 60L20 20Z",
-        "M100 60L70 60L100 20Z"
+        0,
+        2
+       ],
+       [
+        1,
+        2
        ]
       ],
-      "show": [
-       {
-        "at": [
-         0,
-         5
-        ],
-        "say": "The triangle is where it started. Its copy sits on top of it."
-       },
-       {
-        "at": [
-         6,
-         45
-        ],
-        "say": "The triangle is turning over, like a page of a book."
-       },
-       {
-        "at": [
-         46,
-         54
-        ],
-        "say": "It stands on its edge, flat on the mirror line."
-       },
-       {
-        "at": [
-         55,
-         94
-        ],
-        "say": "The other side is showing now."
-       },
-       {
-        "at": [
-         95,
-         100
-        ],
-        "say": "A mirror picture of the first triangle. A flip puts a shape on the other side of the line."
-       }
-      ]
+      "floor": [
+       6,
+       4
+      ],
+      "w": 120,
+      "h": 80
      },
-     "do": "Slide from 0 to 100 and watch the triangle flip across the line.",
-     "see": "A tiling machine uses three kinds of move. A slide moves a tile along. A flip turns it over, as here. A turn spins it round a point. Floors and patterns are made by repeating these.",
-     "wish": "A tile that the child can drag, turn by quarter turns and flip over, with a floor that shows when the shapes fit edge to edge with no gaps."
+     "do": "Tap the floor to slide the tile there. Turn it by quarter turns, or flip it over, and press Place to leave a copy. Keep going until the floor has no gaps and the copies fit edge to edge. If the tile goes dark, it sits on a copy already placed: slide it or turn it.",
+     "see": "A tiling machine uses three kinds of move. A slide moves a tile along. A flip turns it over. A turn spins it round a point. Floors and patterns are made by repeating these."
     },
     {
      "type": "know",

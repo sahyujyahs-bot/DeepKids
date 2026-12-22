@@ -1782,21 +1782,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "grow",
-      "what": "Generations",
-      "steps": [
-       0,
-       40,
-       0
-      ],
-      "start": 100,
-      "factor": 1.1,
-      "step": "generations",
-      "unit": "of the kind with a small advantage (the other kind stays at 100)"
+      "k": "select"
      },
-     "do": "Imagine two kinds of beetle, 100 of each. One kind is very slightly better hidden, so that in each generation they leave 11 young for every 10 the other kind leaves. Slide the generations forward.",
-     "see": "For the first few generations you can hardly see a difference: 110, 121, 133. After 7 generations the better-hidden kind has doubled. After 25 there are more than ten times as many, and after 40 more than forty times. A real place has room for only so many beetles, so in the end the better-hidden kind crowds the other out. An advantage far too small to notice in one lifetime is enough.",
-     "wish": "A small field of about 40 dots in two colours on a coloured background. A 'bird' button removes half the dots, taking the easier-to-see colour more often (a slider sets how much more often). A 'Next generation' button doubles the survivors. A bar underneath shows the share of each colour, generation by generation. A second slider changes the background colour, so the child can reverse which colour wins."
+     "do": "Here are 40 beetles, half violet and half yellow, on violet ground. Press 'Bird comes': the bird takes half of them and picks the ones that stand out more often. Then press 'Next generation': each beetle left has two young like itself. Do it again and again and watch the bars. Then press 'Yellow ground' and keep going. Try 'Less picky' and 'Pickier bird' too.",
+     "see": "The beetles that are harder to see leave more young, so their share grows every round, and the other kind fades. Change the ground and the winner changes: nothing is better in itself, only better for that place. This is a simple picture. Real beetles do not all breed at once, and the change is slower. Even a tiny edge adds up: if one kind leaves 11 young for every 10 that the other leaves, from 100 of each, the numbers go 110, 121, 133. After 7 generations the better-hidden kind has nearly doubled. After 25 there are more than ten times as many, and after 40 more than forty times. A real place has room for only so many beetles, so in the end the better-hidden kind crowds the other out. An advantage far too small to notice in one lifetime is enough."
     },
     {
      "type": "know",
@@ -2057,101 +2046,115 @@
     {
      "type": "play",
      "pic": {
-      "k": "morph",
+      "k": "skeletons",
       "w": 120,
       "h": 80,
-      "label": "Million years ago",
+      "label": "Time",
       "min": 0,
       "max": 50,
       "start": 50,
       "unit": "million years ago",
-      "items": [
-       [
-        "paper",
-        "M10 44L26 32L44 26L66 27L86 33L100 38L114 34L100 42L70 52L44 54L24 50Z",
-        "M22 40L32 32L44 30L64 29L82 31L88 36L110 34L88 40L66 46L44 46L32 44Z"
-       ],
-       [
-        "cut",
-        "M40 52L50 62",
-        "M46 46L44 66"
-       ],
-       [
-        "cut",
-        "M40 52L50 62",
-        "M52 46L52 66"
-       ],
-       [
-        "cut",
-        "M84 47L86 50",
-        "M80 44L84 66"
-       ],
-       [
-        "cut",
-        "M84 47L86 50",
-        "M74 45L76 66"
-       ],
-       [
-        "dark",
-        "M29 28L32 28L32 31L29 31Z",
-        "M22 38L25 38L25 41L22 41Z"
-       ],
-       [
-        "dark",
-        "M23 41L25 41L25 43L23 43Z",
-        "M30 35L32 35L32 37L30 37Z"
-       ]
-      ],
-      "text": [],
-      "caption": "A simple side view of an animal's body that changes as the slider moves. At 50 million years ago the animal has four legs, a thin tail and a nostril at the tip of the snout. Towards today the body grows long and smooth, the front legs become flippers, the hind legs shrink to almost nothing, the tail thickens, and the nostril moves to the top of the head.",
-      "show": [
-       [
-        [
-         49,
-         50
+      "stages": [
+       {
+        "name": "Pakicetus",
+        "at": 50,
+        "say": "A land animal with four long legs and a nostril at the tip of its snout. Its thick ear bone is a clue that it is a close cousin of whales. Fossils are from Pakistan and India.",
+        "body": "M6 41L20 35L30 32Q52 27 76 30Q90 31 98 37L114 58L110 60L96 46Q88 48 78 47Q56 49 38 47L30 44L12 45Z",
+        "bones": "M9 41L22 36L31 35L31 43L12 44ZM32 36Q54 31 78 34Q90 36 98 42L112 58M44 34Q45.5 40.5 44 47M52 34Q53.5 40.5 52 47M60 34Q61.5 40.5 60 47M68 34Q69.5 40.5 68 47M42 47L40 58L42 68L46 68M36 47L34 58L36 68L40 68",
+        "legs": "M88 40L92 52L88 62L90 68L94 68",
+        "ear": [
+         29,
+         39
         ],
-        "Pakicetus, found in Pakistan. About the size of a wolf, with four running legs and a long tail. From outside you would never guess. But the ear bone has a thick, heavy wall: the mark of a whale."
-       ],
-       [
-        [
-         47,
-         48
-        ],
-        "Indohyus, found in Kashmir: the size of a large cat, hoofed, a plant-eater with heavy bones for wading, and a cousin of the first whales. And Ambulocetus, from Pakistan: about three metres long, with huge hind feet, who could walk on land and swim."
-       ],
-       [
-        [
-         43,
+        "nose": [
+         7,
+         41
+        ]
+       },
+       {
+        "name": "Ambulocetus",
+        "at": 49,
+        "say": "A big, crocodile-like animal with short legs and large back feet. It could walk and swim. Fossils are from Pakistan.",
+        "body": "M5 49L22 44L30 41Q54 38 82 42Q98 44 114 52L112 56L96 50Q82 53 62 53Q42 53 34 52L28 51L8 53Z",
+        "bones": "M6 49L22 45L30 44L30 51L10 52ZM32 43Q56 40 82 44Q98 46 112 54M46 41Q47.5 47.0 46 53M54 41Q55.5 47.0 54 53M62 41Q63.5 47.0 62 53M70 41Q71.5 47.0 70 53M44 52L42 60L38 64L46 64",
+        "legs": "M82 44L86 56L84 62L94 62",
+        "ear": [
+         28,
          46
         ],
-        "The whales of Kutch. Bones from the lignite mines and dry stream beds of Gujarat show long-snouted swimmers with strong tails and short legs, at home along the coast."
-       ],
-       [
-        [
-         35,
-         42
+        "nose": [
+         6,
+         49
+        ]
+       },
+       {
+        "name": "Indohyus",
+        "at": 48,
+        "say": "A small, deer-like animal from Kashmir, India. It was not a whale's ancestor, but a close cousin: its ear bone and its heavy bones are like theirs. Its nostril is at the tip of the snout.",
+        "body": "M16 40L26 35L32 33Q50 29 70 32Q80 33 84 38L90 44L86 46L80 44Q70 46 56 46Q42 46 36 45L30 43L18 44Z",
+        "bones": "M17 40L28 36L33 36L33 43L20 44ZM34 36Q52 32 72 35Q80 37 88 43M46 33Q47.5 39.0 46 45M54 33Q55.5 39.0 54 45M62 33Q63.5 39.0 62 45M40 45L38 56L39 68M35 45L33 56L34 68",
+        "legs": "M76 40L80 52L76 62L78 68",
+        "ear": [
+         31,
+         39
         ],
-        "Basilosaurus and Dorudon: whales who never came ashore. They still had hind legs, with knees and toes, about as long as your arm, on bodies of five to eighteen metres."
-       ],
-       [
-        [
-         1,
-         34
+        "nose": [
+         17,
+         40
+        ]
+       },
+       {
+        "name": "Kutchicetus",
+        "at": 46,
+        "say": "A long, slim swimmer from Kutch, Gujarat, with a strong tail and small legs. Its nostril is a little way back from the tip of the snout.",
+        "body": "M5 41L22 35L30 33Q54 31 80 37Q96 41 108 38L114 33L112 41L114 47L108 44Q96 49 80 48Q54 50 34 48L28 46L8 46Z",
+        "bones": "M7 41L21 36L30 35L30 44L10 46ZM32 36Q56 34 80 40Q96 44 110 41M46 34Q47.5 41.0 46 48M54 34Q55.5 41.0 54 48M62 34Q63.5 41.0 62 48M70 34Q71.5 41.0 70 48M44 49L48 58L44 62",
+        "legs": "M84 47L88 55L85 59",
+        "ear": [
+         29,
+         39
         ],
-        "Whales split into two great branches: those with teeth, who find their food with sound, and those who strain the sea through plates of baleen."
-       ],
-       [
-        [
-         0,
-         0
+        "nose": [
+         12,
+         39
+        ]
+       },
+       {
+        "name": "Dorudon",
+        "at": 40,
+        "say": "A fully ocean animal, about five metres long. Its hind legs were tiny and could not carry its weight, and its nostril had moved far back on the snout. Fossils are from Egypt.",
+        "body": "M4 44L22 38L32 35Q60 31 94 38Q104 41 108 38L114 30L112 40L114 50L108 46Q94 54 66 53Q44 53 30 50L24 48L6 48Z",
+        "bones": "M6 44L22 39L32 38L32 48L10 48ZM32 38Q60 34 92 40Q102 42 110 40M46 36Q47.5 44.0 46 52M54 36Q55.5 44.0 54 52M62 36Q63.5 44.0 62 52M70 36Q71.5 44.0 70 52M78 36Q79.5 44.0 78 52M44 51L52 62L60 60",
+        "legs": "M88 47L90 53",
+        "ear": [
+         30,
+         43
         ],
-        "Today. A blue whale can be 30 metres long. Deep inside, near the tail, lie two small bones not joined to the backbone: all that is left of the hips. A whale still unborn grows small buds of hind legs for a short while, and then the buds shrink away."
-       ]
+        "nose": [
+         18,
+         39
+        ]
+       },
+       {
+        "name": "Dolphin",
+        "at": 0,
+        "say": "Today the nostril is the blowhole on top of the head, and there are no hind legs outside the body. Small hip bones are still inside it.",
+        "body": "M4 45L14 43Q18 36 28 34Q60 28 92 38Q104 42 110 40L116 32L114 42L116 52L108 47Q96 54 70 54Q44 54 30 50Q22 48 14 47L4 47ZM66 31L72 22L78 33",
+        "bones": "M5 45L15 42L30 38L32 48L12 47ZM28 38Q60 33 92 41Q102 43 110 42M46 36Q47.5 44.0 46 52M54 36Q55.5 44.0 54 52M62 36Q63.5 44.0 62 52M70 36Q71.5 44.0 70 52M78 36Q79.5 44.0 78 52M44 52L52 62L58 58",
+        "legs": "M90 48L97 50",
+        "ear": [
+         33,
+         44
+        ],
+        "nose": [
+         27,
+         35
+        ]
+       }
       ]
      },
-     "do": "Slide slowly from 50 million years ago to today. Watch the nostril and the hind legs.",
-     "see": "The nostril moves from the tip of the snout to the top of the head, where a swimmer can breathe without lifting the face. The hind legs shrink but never quite vanish. This is a simple picture. The real story was not one animal changing shape. It was many kinds, living side by side, most of whom left no descendants.",
-     "wish": "The same idea drawn properly: a row of five side-view skeletons with soft body outlines (Pakicetus, Indohyus, Ambulocetus, Kutchicetus, Dorudon and a modern dolphin) that the slider fades between, with the ear bone, the nostril and the hip and hind-leg bones picked out in colour in every one."
+     "do": "Slide slowly from 50 million years ago to today. Watch the three coloured things: the red nostril, the yellow ear bone, and the hip and hind leg in green-blue. Where does the nostril go? What happens to the hind leg?",
+     "see": "The nostril moves from the tip of the snout to the top of the head, where a swimmer can breathe without lifting the face. The hind legs shrink but never quite vanish: even a dolphin keeps small hip bones inside its body. This is a simple picture, and the fade is only to help your eye. The real story was not one animal changing shape. It was many kinds, living side by side, most of whom left no descendants. Indohyus, for example, was a close cousin and not an ancestor, and Pakicetus, Indohyus and Kutchicetus were all found in India or Pakistan."
     },
     {
      "type": "know",

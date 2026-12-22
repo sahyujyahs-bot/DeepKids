@@ -5911,163 +5911,22 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 92,
-      "h": 85,
-      "items": [
-       [
-        "paper",
-        "M14 4H86V76H14Z"
-       ],
-       [
-        "soft",
-        "M14 67h9v9h-9ZM14 49h9v9h-9ZM14 31h9v9h-9ZM14 13h9v9h-9ZM23 58h9v9h-9ZM23 40h9v9h-9ZM23 22h9v9h-9ZM23 4h9v9h-9ZM32 67h9v9h-9ZM32 49h9v9h-9ZM32 31h9v9h-9ZM32 13h9v9h-9ZM41 58h9v9h-9ZM41 40h9v9h-9ZM41 22h9v9h-9ZM41 4h9v9h-9ZM50 67h9v9h-9ZM50 49h9v9h-9ZM50 31h9v9h-9ZM50 13h9v9h-9ZM59 58h9v9h-9ZM59 40h9v9h-9ZM59 22h9v9h-9ZM59 4h9v9h-9ZM68 67h9v9h-9ZM68 49h9v9h-9ZM68 31h9v9h-9ZM68 13h9v9h-9ZM77 58h9v9h-9ZM77 40h9v9h-9ZM77 22h9v9h-9ZM77 4h9v9h-9Z"
-       ],
-       [
-        "paper",
-        "M68.9 71.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0Z"
-       ],
-       [
-        "fill",
-        "M68.9 8.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0Z"
-       ],
-       [
-        "fill",
-        "M59.9 17.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0Z"
-       ],
-       [
-        "fill",
-        "M68.9 17.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0Z"
-       ],
-       [
-        "fill",
-        "M77.9 17.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0 -7.2 0Z"
-       ],
-       [
-        "dark",
-        "M16 74.5L21 74.5L21 70.5L21.5 70.5L21.5 68.5L20.1 68.5L20.1 69.5L19.2 69.5L19.2 68.5L17.8 68.5L17.8 69.5L16.9 69.5L16.9 68.5L15.5 68.5L15.5 70.5L16 70.5Z"
-       ]
-      ],
-      "text": [
-       [
-        18.5,
-        82,
-        "a"
-       ],
-       [
-        9,
-        73.3,
-        "1"
-       ],
-       [
-        27.5,
-        82,
-        "b"
-       ],
-       [
-        9,
-        64.3,
-        "2"
-       ],
-       [
-        36.5,
-        82,
-        "c"
-       ],
-       [
-        9,
-        55.3,
-        "3"
-       ],
-       [
-        45.5,
-        82,
-        "d"
-       ],
-       [
-        9,
-        46.3,
-        "4"
-       ],
-       [
-        54.5,
-        82,
-        "e"
-       ],
-       [
-        9,
-        37.3,
-        "5"
-       ],
-       [
-        63.5,
-        82,
-        "f"
-       ],
-       [
-        9,
-        28.3,
-        "6"
-       ],
-       [
-        72.5,
-        82,
-        "g"
-       ],
-       [
-        9,
-        19.3,
-        "7"
-       ],
-       [
-        81.5,
-        82,
-        "h"
-       ],
-       [
-        9,
-        10.3,
-        "8"
-       ],
-       [
-        72.5,
-        73.3,
-        "K"
-       ],
-       [
-        72.5,
-        10.3,
-        "K"
-       ],
-       [
-        63.5,
-        19.3,
-        "P"
-       ],
-       [
-        72.5,
-        19.3,
-        "P"
-       ],
-       [
-        81.5,
-        19.3,
-        "P"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 7,
-        "path": "M18.5 71.5L18.5 8.5L18.5 8.6",
-        "dur": 3.5,
-        "loop": true
-       }
-      ],
-      "caption": "A white rook slides up the board from a1 to a8 and gives checkmate along the top row. The black king is shut in behind his own three pawns."
+      "k": "ladder",
+      "setup": "ladder",
+      "h": 86
      },
-     "do": "Watch the rook. Each time it lands, name the five squares next to the black king and say why he cannot use each one.",
-     "see": "Two of his squares, f8 and h8, are on the row the rook attacks. The other three have his own pawns on them. Players often push one of those pawns one step early in the game, to give the king a little window to escape through.",
-     "wish": "The ladder mate as a step-by-step board: the child taps the rook that should move next and where it goes; the black king then runs to a square of his own choosing; a wrong rook move is shown gently with the king escaping down the board."
+     "do": "Play the ladder: White to move, with the rooks on a4 and b1. Tap a rook, then the square it should go to. Black's king chooses where he runs, so each game may differ. Then try a wrong move, such as taking the rook on a4 away from its row, and watch the king escape.",
+     "see": "The two rooks climb like two feet on a ladder: one guards the row below the king while the other gives check, so the king can only go up. It does not matter where he chooses to run. At the top row he has no way left. If a rook leaves its row the king slips down through the gap."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "ladder",
+      "setup": "backrow",
+      "h": 86
+     },
+     "do": "Gold pieces are White. Tap the rook, then the square it goes to. Each time it lands, name the five squares next to the black king and say why he cannot use each one. Then take back and try another rook move, and watch what Black does.",
+     "see": "Two of his squares, f8 and h8, are on the row the rook attacks. The other three have his own pawns on them. Players often push one of those pawns one step early in the game, to give the king a little window to escape through."
     },
     {
      "type": "know",
@@ -6880,92 +6739,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 85,
-      "h": 78,
-      "items": [
-       [
-        "paper",
-        "M14 4H79V69H14Z"
-       ],
-       [
-        "soft",
-        "M14 56h13v13h-13ZM14 30h13v13h-13ZM14 4h13v13h-13ZM27 43h13v13h-13ZM27 17h13v13h-13ZM40 56h13v13h-13ZM40 30h13v13h-13ZM40 4h13v13h-13ZM53 43h13v13h-13ZM53 17h13v13h-13ZM66 56h13v13h-13ZM66 30h13v13h-13ZM66 4h13v13h-13Z"
-       ],
-       [
-        "thin",
-        "M20.5 62.5L33.5 36.5L20.5 10.5L46.5 23.5L72.5 10.5L59.5 36.5L72.5 62.5L46.5 49.5L59.5 23.5L33.5 10.5L20.5 36.5L33.5 62.5L59.5 49.5L72.5 23.5L46.5 10.5L20.5 23.5L33.5 49.5L59.5 62.5L72.5 36.5L59.5 10.5L33.5 23.5L20.5 49.5L46.5 36.5L72.5 49.5L46.5 62.5"
-       ],
-       [
-        "dark",
-        "M16.9 66.8L24.5 66.8L24.5 62.5L23.4 59.3L21.7 57.9L20.9 59L19.1 59.6L16.2 62.5L17 63.9L19.6 62.8L17.9 65.1Z"
-       ]
-      ],
-      "text": [
-       [
-        20.5,
-        75,
-        "a"
-       ],
-       [
-        9,
-        64.3,
-        "1"
-       ],
-       [
-        33.5,
-        75,
-        "b"
-       ],
-       [
-        9,
-        51.3,
-        "2"
-       ],
-       [
-        46.5,
-        75,
-        "c"
-       ],
-       [
-        9,
-        38.3,
-        "3"
-       ],
-       [
-        59.5,
-        75,
-        "d"
-       ],
-       [
-        9,
-        25.3,
-        "4"
-       ],
-       [
-        72.5,
-        75,
-        "e"
-       ],
-       [
-        9,
-        12.3,
-        "5"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M20.5 62.5L33.5 36.5L20.5 10.5L46.5 23.5L72.5 10.5L59.5 36.5L72.5 62.5L46.5 49.5L59.5 23.5L33.5 10.5L20.5 36.5L33.5 62.5L59.5 49.5L72.5 23.5L46.5 10.5L20.5 23.5L33.5 49.5L59.5 62.5L72.5 36.5L59.5 10.5L33.5 23.5L20.5 49.5L46.5 36.5L72.5 49.5L46.5 62.5",
-        "dur": 30,
-        "loop": true
-       }
-      ],
-      "caption": "A knight makes a tour of the 5 by 5 board, hopping along the thin line. It lands on every one of the 25 squares exactly once."
+      "k": "tour"
      },
-     "do": "Watch the knight go round once. Then try to follow its route on your own grid by writing the numbers as it lands.",
-     "see": "The knight clears out the corners and edges early and saves the middle for last. Corner squares have only two ways in and out, so they must be visited while both ways are still free. That is why the 'lonely squares first' trick works so often.",
-     "wish": "A knight's tour board the child plays on (5 by 5, 6 by 6 or 8 by 8): tap a square to hop there; visited squares show their number; squares the knight can hop to next glow, each with a small count of its onward hops; an undo button; a message when the knight is stuck or the tour is complete."
+     "do": "Pick the 5 × 5 board and tap a corner to put the knight down. Hop from square to square, each only once. If you get stuck, press Undo and try another way. Look at the small numbers in the squares you can hop to.",
+     "see": "Corner squares have only two ways in and out, so they must be visited while both ways are still free. That is why the 'lonely squares first' trick works so often: the square with the smallest number is the lonely one. Tours that clear the corners and edges early often save the middle for last. Not every start works: on the 5 × 5 board a tour has to start on a square of the corners' colour."
     },
     {
      "type": "know",

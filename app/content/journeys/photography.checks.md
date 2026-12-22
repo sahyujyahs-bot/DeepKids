@@ -57,3 +57,6 @@ No web search was available while writing. Every claim below comes from the writ
 - `wish` animations asked for (3): session 3 (a room camera whose hole size the child changes), session 4 (a lens with a draggable object and a screen), session 7 (a sensor close-up with a counted pixel and its colour filter).
 - Women named first where they exist: Homai Vyarawalla, Anna Mani, Anna Atkins, Julia Margaret Cameron, Dorothea Lange, Dayanita Singh. Sessions 2, 3, 4, 7 and 8 name mainly men because that is how the records survive; each says so in its `credit` and names the overlooked people (Mohists, Isaacs, unnamed spectacle makers, the technicians and programmers).
 - South India: Madurai (Aravind, Tripe, Meenakshi temple), Tiruchirappalli (Raman), Kerala (Anna Mani), Thanjavur, Srirangam, Chennai, Hyderabad; names for imagined children were not used, to avoid invention.
+
+## Wish animations (matter)
+- Pixels (session 4, `pixelsensor`): the photo is drawn at the chosen size and the close-up shows the Bayer pattern. The light counts scale with square size and are only for show; tapping a square reads its count.

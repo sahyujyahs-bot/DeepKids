@@ -148,3 +148,6 @@ No posture or step is taught. Sessions 1, 4 and 12 say that a teacher teaches th
 1. Session 1: a tala wheel with a hand showing each action and a click on each beat.
 2. Session 3: 17 slots under a running tala, with sliders for pattern length, gap and start, and a chime on a correct landing.
 3. Session 5: a stick dancer whose arm turns to the slider's angle, with a mirror switch.
+
+## Wish animation built
+- Session 3 (fit): `slots`, 17 slots under a running 8-beat tala; sliders for sounds (1 to 6), gap and start slot; the syllables are shown (ta, ta ka, ta ki ta, ta ka di mi, ta dhin gi na tom, ta ka di mi ta ka) and a chime rings on slot 17. Syllables for 2, 4 and 6 sounds are common ones chosen for the picture; the session itself uses only the three- and five-sound ones.

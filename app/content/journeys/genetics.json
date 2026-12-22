@@ -549,57 +549,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "cut",
-        "M8 28L112 28"
-       ],
-       [
-        "cut",
-        "M8 52L112 52"
-       ],
-       [
-        "thin",
-        "M14 28L14 52M22 28L22 52M30 28L30 52M38 28L38 52M46 28L46 52M54 28L54 52M62 28L62 52M70 28L70 52M78 28L78 52M86 28L86 52M94 28L94 52M102 28L102 52M110 28L110 52"
-       ],
-       [
-        "red",
-        "M4 40A4 4 0 1 0 12 40A4 4 0 1 0 4 40Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 3,
-        "path": "M8 40L112 40",
-        "dur": 6,
-        "loop": true
-       }
-      ],
-      "text": [
-       [
-        60,
-        14,
-        "one strand"
-       ],
-       [
-        60,
-        66,
-        "the partner strand"
-       ],
-       [
-        60,
-        76,
-        "red dot: the copying enzyme"
-       ]
-      ],
-      "caption": "DNA drawn as a flat ladder. A red dot, standing for a copying enzyme, travels along the ladder from left to right."
+      "k": "dnacopy",
+      "seq": "ATGCCGTAGCTA"
      },
-     "do": "Watch the red dot travel along the ladder. The dot stands for the enzyme that copies DNA. Count the rungs the dot passes in one trip.",
-     "see": "In a real cell the ladder is unzipped down the middle and each half is used as a pattern to build a new partner, so one ladder becomes two identical ladders. In your cells the copying enzymes add roughly 50 letters every second, and many of them work at once along each DNA molecule.",
-     "wish": "A DNA ladder of about 12 rungs with letters A, T, G, C. A 'copy' button unzips the ladder from one end; free letters drift in and the correct partner (A with T, G with C) snaps onto each half, until two identical ladders stand side by side. A 'wrong letter' button lets the child try to place a mismatched letter and see it rejected."
+     "do": "Press 'Copy one rung' a few times and watch the red dot, the copying enzyme, open the ladder. Each half collects its partner letters. Then press 'Wrong letter' and see what happens to a letter that does not fit. Press 'Copy all' and read the two ladders from top to bottom.",
+     "see": "In a real cell the ladder is unzipped down the middle and each half is used as a pattern to build a new partner, so one ladder becomes two identical ladders. Each new ladder has one old strand and one new strand. A goes only with T (two small links) and G only with C (three), which is why the copy comes out the same. This is a simple picture: in a cell the enzymes work along both halves at once and in short pieces, and they check what they have built. In your cells the copying enzymes add roughly 50 letters every second, and many of them work at once along each DNA molecule."
     },
     {
      "type": "know",
@@ -806,18 +760,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "tree",
-      "branch": 4,
-      "depth": [
-       1,
-       4,
-       1
-      ],
-      "what": "Letters in one code word"
+      "k": "codon",
+      "rna": "AUGGCUGAAUAA"
      },
-     "do": "Each branch point is a choice of one letter: A, U, G or C. Slide from one letter to two, then three, then four. Read the number of endings each time.",
-     "see": "Each ending is one possible word. One letter gives 4 words, two give 16, three give 64, four give 256. Life uses three: the smallest size that covers 20 amino acids. Because 64 is more than 20, most amino acids have several words that mean the same thing.",
-     "wish": "A codon reader: a strip of RNA letters the child can edit, a ribosome that slides along three letters at a time when 'read' is pressed, a small table that lights up the matching word, and a chain of coloured beads that grows by one bead per word until a STOP word is reached. Changing one letter and reading again shows whether the chain changes."
+     "do": "Press 'Read' and watch the ribosome slide along the RNA three letters at a time. The table lights up the word it is reading, and a bead joins the chain. Keep going until STOP. Then tap one letter in the strip to change it and read again. Does the chain change? Try the last letter of a word, then the first.",
+     "see": "Each place in a word has four choices (A, U, G or C), so one letter gives 4 words, two give 16, three give 64, four give 256. Life uses three: the smallest size that covers 20 amino acids. Because 64 is more than 20, most amino acids have several words that mean the same thing, so some changes leave the chain exactly as it was. Other changes swap one bead for a different one, or turn a word into STOP and end the chain early. This is a simple picture: a real ribosome is a large machine made of RNA and proteins, and it starts at a start word and works along a much longer strip. The colours repeat, so read the names."
     },
     {
      "type": "know",
@@ -1018,17 +965,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "scoop",
-      "share": 0.25,
-      "sizes": [
-       8,
-       24,
-       80
-      ]
+      "k": "cross"
      },
-     "do": "The bowl holds 100 seeds. The 25 coloured ones will grow short and the other 75 will grow tall. Press 'Scoop 8' ten times and watch where the scoops land on the line. Clear. Do the same with 'Scoop 24' and then 'Scoop 80'.",
-     "see": "Small scoops jump about: sometimes no short plants at all, sometimes half. Big scoops stay close to a quarter. This is why counting a few plants could never show the rule, and why Mendel grew and counted thousands.",
-     "wish": "A pea-cross machine: the child picks each parent (TT, Tt or tt) with two buttons; 'grow 10 seeds' adds ten small plants, tall or short, each made by a fair random draw of one copy from each parent; a running tally shows tall, short and the ratio, so the child can watch the ratio settle towards 3 to 1 as the count grows."
+     "do": "Choose each parent with the buttons (T is the tall copy, t the short copy; a plant is tall if it has even one T). Press 'Grow 10' and watch the plants appear, then press it again and again, and 'Grow 100'. Watch the tall and short counts and the green bar: where does it settle? Then pick other parents.",
+     "see": "Each seed gets one copy from each parent, chosen by chance. With two Tt parents, one seed in four gets two t copies and grows short, so the long-run answer is 3 tall to 1 short. With ten plants the count jumps about: sometimes no short plants at all, sometimes half. With hundreds it stays close to the black line. This is why counting a few plants could never show the rule, and why Mendel grew and counted thousands."
     },
     {
      "type": "know",

@@ -550,25 +550,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "paint",
-      "size": [
-       10,
-       10
+      "k": "circle",
+      "t": [
+       1,
+       12,
+       3
       ],
-      "brushes": [
-       [
-        "3 rows of 4",
-        "cdf"
-       ],
-       [
-        "4 rows of 3",
-        "cdgoal"
-       ]
+      "n": [
+       10,
+       60,
+       12
       ]
      },
-     "do": "With the first brush, paint 3 rows with 4 squares in each. Somewhere else, with the second brush, paint 4 rows with 3 squares in each. Read the counts. Then clear them and paint 12 squares as 2 rows of 6, and as 6 rows of 2.",
-     "see": "3 rows of 4 and 4 rows of 3 are the same rectangle turned on its side, so they must hold the same number of squares. That is a reason, not just a check: it shows that for ANY two numbers, the order of multiplying does not matter. One picture has explained half the times tables.",
-     "wish": "A multiplication circle. A circle with numbered points and two sliders: one for the times table (1 to 12) and one for how many points are on the circle (10, 12, 24, 60). A line draws itself from 0, hopping by the table number each time, until it closes. The words say how many points it touched and which other table draws the same picture."
+     "do": "Slide the times table to 3, with 12 points on the circle. The line hops 3 points at a time from 0 until it closes. Count its hops. Now slide the table to 4. Then try 5 and 12, and other numbers of points. Read the words each time: which other table draws the very same picture?",
+     "see": "With 12 points, the 3 times table draws a square (4 hops of 3) and the 4 times table draws a triangle (3 hops of 4). Both add up to 12, so 4 × 3 and 3 × 4 are the same number. It is the same for any two numbers: 3 rows of 4 squares turned on its side are 4 rows of 3 squares, with not one square more or less. That is why the order of multiplying does not matter. The circle shows more: the 3 and the 9 tables draw the same picture, and so do the 5 and the 7. Hopping forward 9 round 12 points is the same as hopping back 3."
     },
     {
      "type": "know",
@@ -1213,25 +1208,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "paint",
-      "size": [
-       12,
-       7
-      ],
-      "brushes": [
-       [
-        "Makes a rectangle",
-        "cdf"
-       ],
-       [
-        "One row only",
-        "cdgoal"
-       ]
-      ]
+      "k": "sieve",
+      "w": 120,
+      "h": 96
      },
-     "do": "Pick a number, say 12. With the first brush, try to paint exactly that many squares as a full rectangle with more than one row. Do the same for 15, 16 and 18. Then try 7, 11 and 13. When only a single row works, paint that row with the second brush.",
-     "see": "12 makes rectangles of 2 by 6 and 3 by 4. 16 even makes a square. But 7, 11 and 13 can only be one long row: they are primes. A prime is a number with exactly two dividers, 1 and itself.",
-     "wish": "The sieve in motion. A grid of the numbers 1 to 100 with a button for each of 2, 3, 5 and 7. Pressing a button colours every multiple of that number in turn, hop by hop, so the child sees the stripes and diagonals form. At the end the untouched numbers glow as the primes, with a count, and twin primes are joined by a small arc."
+     "do": "Press 2s, then 3s, 5s and 7s, and watch which numbers get crossed out, one hop at a time. Look at 12: which buttons crossed it out? Do the same for 15, 16 and 18. Then press Primes, find 7, 11 and 13 among the glowing numbers, and count all the glowing ones.",
+     "see": "12 is crossed out by 2s and by 3s: it makes rectangles of 2 by 6 and 3 by 4. 16 even makes a square. But 7, 11 and 13 are never crossed out, because they can only make one long row: they are primes. A prime is a number with exactly two dividers, 1 and itself. The 2s and 5s make stripes in the grid, and the 3s and 7s make slanting lines. When they have all done their crossing out, the numbers left standing are the primes."
     },
     {
      "type": "know",
@@ -1654,119 +1636,12 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
+      "k": "hotel",
       "w": 124,
-      "h": 60,
-      "items": [
-       [
-        "thin",
-        "M14 26h16v18h-16ZM32 26h16v18h-16ZM50 26h16v18h-16ZM68 26h16v18h-16ZM86 26h16v18h-16ZM104 26h16v18h-16Z"
-       ],
-       [
-        "fill",
-        "M18 35A4 4 0 1 0 26 35A4 4 0 1 0 18 35Z"
-       ],
-       [
-        "fill",
-        "M36 35A4 4 0 1 0 44 35A4 4 0 1 0 36 35Z"
-       ],
-       [
-        "fill",
-        "M54 35A4 4 0 1 0 62 35A4 4 0 1 0 54 35Z"
-       ],
-       [
-        "fill",
-        "M72 35A4 4 0 1 0 80 35A4 4 0 1 0 72 35Z"
-       ],
-       [
-        "fill",
-        "M90 35A4 4 0 1 0 98 35A4 4 0 1 0 90 35Z"
-       ],
-       [
-        "red",
-        "M2 35A4 4 0 1 0 10 35A4 4 0 1 0 2 35Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 1,
-        "path": "M22 35H40",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 2,
-        "path": "M40 35H58",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 3,
-        "path": "M58 35H76",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 4,
-        "path": "M76 35H94",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 5,
-        "path": "M94 35H112",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 6,
-        "path": "M6 35H22",
-        "dur": 3,
-        "loop": true
-       }
-      ],
-      "text": [
-       [
-        19,
-        22,
-        "1"
-       ],
-       [
-        37,
-        22,
-        "2"
-       ],
-       [
-        55,
-        22,
-        "3"
-       ],
-       [
-        73,
-        22,
-        "4"
-       ],
-       [
-        91,
-        22,
-        "5"
-       ],
-       [
-        109,
-        22,
-        "6"
-       ],
-       [
-        40,
-        56,
-        "everyone moves up one room"
-       ]
-      ],
-      "caption": "A full hotel with rooms numbered 1 to 6 and beyond. Every guest moves one room to the right at the same moment, and a new guest, in red, walks into room 1."
+      "h": 62
      },
-     "do": "Watch every guest step one room to the right at the same time while the new guest takes room 1. Then picture the doubling move: where does the guest in room 50 go? Who ends up in room 50?",
-     "see": "In an endless hotel, 'full' does not mean 'no room'. There is always a next room for each guest to move to, because the row has no last room. Endless plus one is still endless, and endless plus endless is still endless. David Hilbert told this story in a lecture in 1924 to show how differently the endless behaves.",
-     "wish": "Hilbert's hotel with buttons. A long row of numbered rooms scrolling off to the right, each with a guest. Button one: 'One new guest' (everyone shifts up one, room 1 is free). Button two: 'An endless bus' (everyone moves to double her room number, all odd rooms empty and fill with bus passengers). The words say where the guest from a chosen room went."
+     "do": "Press 'One new guest' and watch every guest step one room to the right at the same time while the new guest takes room 1. Press 'Start again', then 'An endless bus': where does the guest in room 3 go? Tap other guests to follow them. Then press 'Follow room 50': where does that guest go, and who ends up in room 50?",
+     "see": "In an endless hotel, 'full' does not mean 'no room'. There is always a next room for each guest to move to, because the row has no last room. Endless plus one is still endless, and endless plus endless is still endless. David Hilbert told this story in a lecture in 1924 to show how differently the endless behaves."
     },
     {
      "type": "know",
