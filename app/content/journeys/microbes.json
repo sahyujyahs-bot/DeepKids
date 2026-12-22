@@ -782,73 +782,15 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M4 30H116"
-       ],
-       [
-        "dark",
-        "M60 30V10M60 30C50 40 40 46 28 58M60 30C70 40 80 46 92 58M60 30V66"
-       ],
-       [
-        "fill",
-        "M31 52A3 3 0 1 0 37 52A3 3 0 1 0 31 52ZM85 54A3 3 0 1 0 91 54A3 3 0 1 0 85 54ZM57 58A3 3 0 1 0 63 58A3 3 0 1 0 57 58Z"
-       ],
-       [
-        "cut",
-        "M18.2 6A1.8 1.8 0 1 0 21.8 6A1.8 1.8 0 1 0 18.2 6Z"
-       ],
-       [
-        "red",
-        "M34.2 52A1.8 1.8 0 1 0 37.8 52A1.8 1.8 0 1 0 34.2 52Z"
-       ]
-      ],
-      "caption": "A dal or groundnut plant with a root. Blue dots, which are nitrogen from the air, travel down into small lumps on the roots. Red dots travel up the plant as nitrogen the plant can use.",
-      "moves": [
-       {
-        "item": 3,
-        "path": "M20 6Q30 30 36 50",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 4,
-        "path": "M36 52Q50 40 60 28L60 14",
-        "dur": 3,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 2,
-        "dur": 1.5
-       }
-      ],
-      "text": [
-       [
-        26,
-        10,
-        "air"
-       ],
-       [
-        88,
-        70,
-        "lumps on roots"
-       ],
-       [
-        78,
-        18,
-        "into the plant"
-       ]
+      "k": "roots",
+      "plants": [
+       1,
+       5,
+       2
       ]
      },
-     "do": "Watch the dots for a few turns. The lumps on the roots are home to bacteria called rhizobia.",
-     "see": "Plants need nitrogen to build their proteins. The air is nearly four-fifths nitrogen, but plants cannot use it in that form. Rhizobia in the root lumps of dal, groundnut, peas and beans change it into a form the plant can use, and the plant feeds them sugar in return. That is why farmers grow pulses and then another crop: the soil is richer afterwards.",
-     "wish": "Under the soil, bacteria clusters pulsing in root lumps with nitrogen dots entering and leaving; a slider for the number of plants."
+     "do": "Watch the dots for a few turns: blue goes into a root lump, violet comes out, and yellow goes in from the plant. The lumps on the roots are home to bacteria called rhizobia. Slide the number of plants up and down.",
+     "see": "Plants need nitrogen to build their proteins. The air is nearly four-fifths nitrogen, but plants cannot use it in that form. Rhizobia in the root lumps of dal, groundnut, peas and beans change it into a form the plant can use, and the plant feeds them sugar in return. That is why farmers grow pulses and then another crop: the soil is richer afterwards. This is a simple picture: the lumps are drawn few and big, and the dots stand for a very large number of tiny molecules."
     },
     {
      "type": "know",
@@ -1195,77 +1137,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M4 66H116"
-       ],
-       [
-        "dark",
-        "M52 56A8 8 0 1 0 68 56A8 8 0 1 0 52 56Z"
-       ],
-       [
-        "fill",
-        "M25.5 16A2.5 2.5 0 1 0 30.5 16A2.5 2.5 0 1 0 25.5 16Z"
-       ],
-       [
-        "fill",
-        "M89.5 16A2.5 2.5 0 1 0 94.5 16A2.5 2.5 0 1 0 89.5 16Z"
-       ],
-       [
-        "fill",
-        "M57.5 10A2.5 2.5 0 1 0 62.5 10A2.5 2.5 0 1 0 57.5 10Z"
-       ],
-       [
-        "red",
-        "M60 64L60 72"
-       ]
-      ],
-      "caption": "Dirt on the skin shown as a dark blob. Three small soap dots move in to surround it, then it is lifted away by the water.",
-      "moves": [
-       {
-        "item": 2,
-        "path": "M28 16L52 50",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 3,
-        "path": "M92 16L68 50",
-        "dur": 3,
-        "loop": true
-       },
-       {
-        "item": 4,
-        "path": "M60 10L60 46",
-        "dur": 3,
-        "loop": true
-       }
-      ],
-      "text": [
-       [
-        60,
-        78,
-        "the skin"
-       ],
-       [
-        60,
-        28,
-        "soap"
-       ],
-       [
-        96,
-        52,
-        "dirt or germ"
-       ]
-      ]
+      "k": "soap"
      },
-     "do": "Watch the soap dots move in on the dark blob of dirt, over and over.",
-     "see": "The soap gathers round the blob, lifts it up, and the water carries it off. That is why rubbing for the full 20 seconds matters: the soap needs time to reach everything.",
-     "wish": "Soap molecules as small shapes with a round head and a long tail. They gather around a drop of oil on skin with their tails pointing in, lift it, and a stream of water carries the whole ball away; the child can press 'rub' and 'rinse'."
+     "do": "Press 'Rub' once and watch the soap move in on a patch of oily dirt: the long tails turn in and the round heads face out. Rub again, one press at a time. Then press 'Rinse'. Try it once with only one rub before you rinse, and once with four.",
+     "see": "The soap gathers round the oily dirt with its tails in the oil and its heads in the water, lifts it off the skin, and the water carries it off. That is why rubbing for the full 20 seconds matters: the soap needs time to reach everything. If you rinse too soon, the patches that the soap has not reached stay on your skin. This is a simple picture: real dirt is thousands of tiny patches, soap molecules are far smaller than they are drawn, and germs are washed away in the same way."
     },
     {
      "type": "know",

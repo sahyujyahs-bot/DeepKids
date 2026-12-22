@@ -149,3 +149,6 @@ Mechanical checks run: the JSON parses; 12 sessions, 9 or 10 blocks each, kinds 
 
 1. Session 2 (roots): a jar the child tips on its side, with an hours slider; the root tip curves to the new down and the grains in the tip slide first.
 2. Session 8 (sense): the child taps a leaf to 'bite' it and a glow spreads along the veins to the other leaves, with a seconds counter.
+
+## Wish animations built
+- **sense session, block 4 (`sense`):** a plant about 10 cm tall with five leaves. The child taps a leaf; a glow runs along its vein, stalk and the stem at a millimetre a second (computed from the drawing's lengths, 61 to 107 seconds), each other leaf turns violet when the glow arrives and shows its arrival time, with a counter of the plant's seconds. The picture plays ten times faster. The seconds counter runs by itself rather than as a stopwatch the child sees; the colour only stands for "defences on".

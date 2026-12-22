@@ -122,3 +122,8 @@ Web searches were run on 22 Dec 2026 for the items marked (web). The rest are st
 1. Session 3: a DNA ladder that unzips and copies, with a "wrong letter" try.
 2. Session 4: a codon reader, where a ribosome steps along editable RNA and a bead chain grows.
 3. Session 5: a pea-cross machine with a running tally and ratio.
+
+## Wish animations built
+- **dna session, block 4 (`dnacopy`):** a ladder of 12 rungs; the child presses Copy one rung or Copy all and the red dot (the copying enzyme) opens the ladder while each half takes its partner letters, ending in two identical ladders (old strand plus new strand each). Wrong letter shows a mismatched letter being refused. A with T has two links drawn, G with C three. Simplified: real copying works on both strands at once, in short pieces, and checks its work; said in the text.
+- **code session, block 4 (`codon`):** 4 words of RNA (Met-Ala-Glu-STOP). The child taps any letter to change it, presses Read (one word) or Read all, and sees the ribosome frame move, the code table light the word, and a bead chain grow to STOP; the sentence says whether the chain matches the first strip. The table is the standard code (checked as a 64-letter string). Simplified: no start-word search; bead colours repeat (the text says to read the names).
+- **peas session, block 4 (`cross`):** the child picks each parent (TT, Tt, tt), grows 10 or 100 seeds by a fair draw of one copy from each parent, and watches tall and short counts and a bar settle towards the expected share (black line). Every one of the six parent pairs gives 0, 1:1, 3:1 or all short as expected.

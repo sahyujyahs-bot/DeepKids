@@ -1229,79 +1229,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M4 14L116 74"
-       ],
-       [
-        "soft",
-        "M14 20Q28 14 42 20Q28 26 14 20Z"
-       ],
-       [
-        "dark",
-        "M12 20Q28 27 44 20L46 23Q28 33 10 23Z"
-       ],
-       [
-        "soft",
-        "M48 40Q62 34 76 40Q62 46 48 40Z"
-       ],
-       [
-        "dark",
-        "M46 40Q62 47 78 40L80 43Q62 53 44 43Z"
-       ],
-       [
-        "soft",
-        "M82 58Q96 52 110 58Q96 64 82 58Z"
-       ],
-       [
-        "dark",
-        "M80 58Q96 65 112 58L114 61Q96 71 78 61Z"
-       ],
-       [
-        "fill",
-        "M25.5 20A2.5 2.5 0 1 0 30.5 20A2.5 2.5 0 1 0 25.5 20Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 7,
-        "path": "M28 20L44 32L62 40L78 52L96 58L114 72",
-        "dur": 6,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 1,
-        "dur": 3
-       }
-      ],
-      "text": [
-       [
-        28,
-        10,
-        "first tank"
-       ],
-       [
-        62,
-        30,
-        "second"
-       ],
-       [
-        96,
-        48,
-        "third"
-       ]
-      ],
-      "caption": "Three tanks one below another on a gentle slope. A drop of water leaves the first tank, flows down to the second, then to the third, and finally leaves at the bottom."
+      "k": "tank"
      },
-     "do": "Press play and follow one drop of water from the top tank to the bottom.",
-     "see": "Tanks were built in chains. When the top tank is full, the extra spills through a stone weir into a channel that feeds the next tank down, and so on, sometimes through dozens of tanks. The same water is used again and again, and a flood is slowed at every step.",
-     "wish": "A slope seen from the side on which the child places one, two or three bunds by tapping, then presses 'rain'. Water runs down, fills each tank in turn and spills to the next; a counter shows how much water was caught, how much soaked in and how much ran off, and a bund placed with no spillway breaks in a big storm."
+     "do": "Tap the plus signs to build one, two or three bunds on the slope. Tap a bund again to give it a stone weir, a low notch where extra water can spill. Press 'Light rain' and watch the water run down and fill the tanks. Then try 'Big storm' with plain bunds, and again with stone weirs. Read what was caught, what soaked in and what ran off.",
+     "see": "Tanks were built in chains. When the top tank is full, the extra spills through a stone weir into a channel that feeds the next tank down, and so on, sometimes through dozens of tanks. The same water is used again and again, and a flood is slowed at every step. A bund with no weir can break in a big storm, which is why old tanks have weirs. This is a simple picture: the numbers are parts of the water that fell, chosen to show the idea, not measured."
     },
     {
      "type": "know",

@@ -2260,62 +2260,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "thin",
-        "M6 72H114"
-       ],
-       [
-        "cut",
-        "M60 72V14M60 54L30 44M60 44L92 32M60 30L34 18"
-       ],
-       [
-        "fill",
-        "M30 44Q23.1 37.1 14.2 41.2Q21.1 48.1 30 44ZM92 32Q100.9 36.1 107.8 29.2Q98.9 25.1 92 32ZM34 18Q28.5 11.5 20.5 14.4Q26 20.9 34 18ZM60 14Q65.2 8.8 62.1 2.2Q56.9 7.4 60 14Z"
-       ],
-       [
-        "dark",
-        "M16 40L20 44L15 47Z"
-       ],
-       [
-        "red",
-        "M23.4 43A2.6 2.6 0 1 0 28.6 43A2.6 2.6 0 1 0 23.4 43Z"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 4,
-        "path": "M26 43L60 54V44L92 32L60 44V30L34 18L60 30V14",
-        "dur": 6,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 3,
-        "dur": 1.5
-       }
-      ],
-      "text": [
-       [
-        22,
-        58,
-        "a bite here"
-       ],
-       [
-        96,
-        22,
-        "the news arrives"
-       ]
-      ],
-      "caption": "A plant with four leaves. One low leaf has a bite taken out of the edge. A red dot starts at the bitten leaf, travels along the stalk to the stem, and goes up the stem to the leaves that have not been touched."
+      "k": "sense"
      },
-     "do": "Press play. The dark notch is a caterpillar's bite. Follow the red dot from the bitten leaf to each of the others.",
-     "see": "In 2018 Masatsugu Toyota and Simon Gilroy filmed this in a real plant. They used plants whose cells glow when a signal passes, and watched the glow leave a wounded leaf and reach distant leaves within about two minutes, moving roughly a millimetre a second. Leaves that the caterpillar had not yet touched began making defence chemicals. The signal travels in the plant's veins. A nerve signal in your arm travels thousands of times faster, but the plant's news does arrive.",
-     "wish": "A plant with several leaves. The child taps any leaf to 'bite' it. A soft glow spreads from that leaf along its vein, down the stalk, through the stem and out into each other leaf in turn, with a seconds counter running, so that the further leaves light up later. Each leaf that the glow reaches changes shade to show that the leaf's defences are switched on."
+     "do": "Tap a leaf to bite it. The dark notch is a caterpillar's bite. Watch the glow, the plant's signal, travel from the bitten leaf down its stalk, along the stem and out to each of the others, and read the seconds. Which leaf is reached last? Tap a different leaf and see whether that changes.",
+     "see": "In 2018 Masatsugu Toyota and Simon Gilroy filmed this in a real plant. They used plants whose cells glow when a signal passes, and watched the glow leave a wounded leaf and reach distant leaves within about two minutes, moving roughly a millimetre a second. Leaves that the caterpillar had not yet touched began making defence chemicals. The signal travels in the plant's veins. A nerve signal in your arm travels thousands of times faster, but the plant's news does arrive. This is a simple picture: the colour change only shows that defences are on, the plant is drawn about 10 cm tall, and the picture plays ten times faster than real time."
     },
     {
      "type": "know",

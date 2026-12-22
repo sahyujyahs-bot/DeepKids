@@ -145,75 +145,13 @@
      "title": "One heart, two pumps, two loops",
      "text": "Your heart is a hollow muscle with four rooms. It is really two pumps side by side, beating together. The right side takes in blood that has come back from the body and sends it on a short loop to the lungs. There the blood lets go of carbon dioxide and picks up oxygen. It returns to the left side, which has the thickest wall, and the left side sends it on the long loop to everywhere else: brain, toes, skin, and the heart muscle itself, which has blood vessels of its own.\n\nVessels that carry blood away from the heart are arteries. They have thick, stretchy walls, and the tap you felt at your wrist is an artery wall bulging as a wave of pressure passes. Arteries branch into capillaries, tubes so narrow that red blood cells pass in single file. Through those thin walls oxygen and food move out to the cells, and waste moves in. Capillaries join up into veins, which carry blood back. At rest, a drop of blood takes about a minute to go round.\n\nBlood is a crowd in a liquid. A watery, straw-coloured liquid called plasma carries sugar, salts and messages. In it travel red blood cells, who carry oxygen; white blood cells, who defend you (the Microbes journey follows them); and platelets, who plug a leak. Blood is always red. It is bright red when full of oxygen and dark red when it has given oxygen away. It is never blue. Veins look bluish through skin because of how light passes through skin, and drawings use blue only to tell the two loops apart.\n\nNot every heart is built the same way. About one baby in a hundred is born with a heart shaped a little differently, and many of them need no treatment, while others are helped by an operation. Blood differs too: people belong to blood groups such as A, B, AB and O. In 1952, in Bombay, Dr Y. M. Bhende and his colleagues found a very rare group that had been mistaken for O. It is still called the Bombay blood group, and people who have it can only receive blood from one another.",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "soft",
-        "M46 6H74V20H46Z"
-       ],
-       [
-        "soft",
-        "M40 60H80V74H40Z"
-       ],
-       [
-        "fill",
-        "M53 40A7 7 0 1 0 67 40A7 7 0 1 0 53 40Z"
-       ],
-       [
-        "thin",
-        "M60 40C30 34 30 13 46 13M74 13C90 13 90 34 60 40M60 40C90 46 90 67 80 67M40 67C30 67 30 46 60 40"
-       ],
-       [
-        "red",
-        "M58 40A2 2 0 1 0 62 40A2 2 0 1 0 58 40Z"
-       ]
-      ],
-      "text": [
-       [
-        60,
-        15,
-        "lungs"
-       ],
-       [
-        60,
-        69,
-        "the body"
-       ],
-       [
-        16,
-        40,
-        "heart"
-       ],
-       [
-        100,
-        22,
-        "short loop"
-       ],
-       [
-        100,
-        58,
-        "long loop"
-       ]
-      ],
-      "caption": "A heart in the middle with two loops of tube. A dot of blood leaves the heart, goes up round the short loop through the lungs, comes back to the heart, then goes down round the long loop through the body and returns. The heart pulses.",
-      "moves": [
-       {
-        "item": 4,
-        "path": "M60 40C30 34 30 13 46 13L74 13C90 13 90 34 60 40C90 46 90 67 80 67L40 67C30 67 30 46 60 40",
-        "dur": 8,
-        "loop": true
-       }
-      ],
-      "pulses": [
-       {
-        "item": 2,
-        "dur": 0.8
-       }
+      "k": "heartloop",
+      "bpm": [
+       40,
+       180,
+       75
       ]
      },
-     "wish": "A blood-flow story the child steps through: a heart with its four rooms and valves that open and shut, dark red blood entering the right side, going to the lungs, coming back bright red to the left side and out to the body; a slider for beats a minute makes the whole loop run faster.",
      "unit": "sci.body.heart-blood-breath"
     },
     {
@@ -417,21 +355,20 @@
     {
      "type": "play",
      "pic": {
-      "k": "pacer",
+      "k": "lung",
       "inn": [
-       2,
-       6,
-       3
-      ],
-      "out": [
        2,
        8,
        4
+      ],
+      "out": [
+       2,
+       10,
+       6
       ]
      },
-     "do": "Breathe along with the ring for one minute. Then make the out-breath a little longer than the in-breath and breathe along again.",
-     "see": "You just changed your breathing on purpose. You cannot do that with your heartbeat or your digestion. Breathing is one of the few things in the body that runs by itself and can also be taken over, which is why yoga's breath practices (pranayama), singing and swimming all train it. The Yoga journey has a session on what a slow out-breath does to the heart. If you ever feel dizzy, stop and breathe as you normally do.",
-     "wish": "The bottle lung as a moving model: a slider pulls the diaphragm down and up, the chest space grows, dots of air move in through the windpipe and the two lungs fill; a second view shows ribs swinging out like bucket handles."
+     "do": "First slide 'Pull the diaphragm down' and watch the bottle model and your chest: the space grows, air flows in and the lungs fill. Then breathe along with the ring for one minute. Then make the out-breath a little longer than the in-breath and breathe along again.",
+     "see": "In the bottle the sheet is pulled by hand. In you, the diaphragm, a sheet of muscle under the lungs, pulls down by itself and the ribs swing up and out, so the space inside gets bigger and air is pushed in by the air outside. You just changed your breathing on purpose. You cannot do that with your heartbeat or your digestion. Breathing is one of the few things in the body that runs by itself and can also be taken over, which is why yoga's breath practices (pranayama), singing and swimming all train it. The Yoga journey has a session on what a slow out-breath does to the heart. If you ever feel dizzy, stop and breathe as you normally do. This is a simple picture: real lungs are not balloons but a branching tree of tiny tubes."
     },
     {
      "type": "know",
@@ -2854,14 +2791,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "count",
-      "items": "🙂",
-      "total": 20,
-      "pick": "Twenty people have joined a trial of a medicine for headaches. Ten got the medicine and ten got a look-alike with nothing in it, chosen by coin. Roll your die once for each face: for the first ten, a 1 to 4 means 'better within an hour'; for the last ten, a 1 to 3 does. Tap each face that got better."
+      "k": "trial"
      },
-     "do": "Play it through once and write down how many of the first ten and how many of the last ten you tapped. Clear it and play it twice more.",
-     "see": "With only ten people in each group, the result swings a great deal from one run to the next, and sometimes the look-alike group does better even though the medicine really helps. Luck alone can make a difference of two or three. That is why real trials enrol hundreds or thousands of people, and why one trial is never the last word.",
-     "wish": "A trial machine: the child picks a group size (10, 100, 1,000) and how much the medicine truly helps (nothing, a little, a lot); a coin sorts the people into two groups, each person turns green or stays grey, and the two totals are shown side by side; pressing 'run again' many times shows how much luck moves the result at each size."
+     "do": "Choose 10 a group and 'Helps a lot'. Press 'Run once' and look at the two groups, then press 'Run 20 times' and look at the dots: each dot is one trial, showing how far ahead the medicine was. Then try 'No help' with 10 a group. Then do it all again with 100 and with 1,000 a group.",
+     "see": "With only ten people in each group, the result swings a great deal from one run to the next, and sometimes the look-alike group does better even though the medicine really helps. Even with a medicine that does nothing, luck alone can make one group look better by two or three people in ten. With 1,000 in each group the dots bunch close together near the true gap. That is why real trials enrol hundreds or thousands of people, and why one trial is never the last word. This is a simple picture: real trials also check who the people are, keep them from knowing which group they are in, and follow them for longer."
     },
     {
      "type": "know",

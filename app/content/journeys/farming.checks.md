@@ -157,3 +157,6 @@ Timing to know about: seeds need days. Session 1 sets up the sprouting test; ses
 4. Andhra Pradesh natural farming: the part played by women's self-help groups.
 5. Arrival dates of ragi and jowar in South India (text gives a wide range).
 6. Rahibai Popere's birth year.
+
+## Wish animations built
+- **tank session, block 4 (`tank`):** the child taps three sites on a slope to build a plain bund, a bund with a stone weir, or none, then presses Light rain or Big storm. Tanks fill in turn (top first), extra water spills over a weir to the next tank, and a plain bund breaks in a big storm and sends its water on. The counters (caught, soaked in, ran off) always add up to what fell. Simplified: the numbers are chosen to show the idea (a quarter of what flows over ground soaks in), not measured; the text says so.
