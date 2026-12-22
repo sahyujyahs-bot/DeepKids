@@ -1,0 +1,100 @@
+{
+  "sci.chemistry.elements": [
+    {
+      "id": "periodic-table-map",
+      "title": "The periodic table as a map",
+      "why": "Build the table one element at a time and see families that behave alike line up in columns."
+    }
+  ],
+  "sci.chemistry.kinds-of-reactions": [
+    {
+      "id": "join-split-swap-burn",
+      "title": "Join, split, swap, burn",
+      "why": "Run four kinds of reaction with model atoms and count that no atom is made or lost."
+    }
+  ],
+  "sci.chemistry.names-and-formulas": [
+    {
+      "id": "ion-jigsaw",
+      "title": "The ion jigsaw",
+      "why": "Add plus and minus ions until the charges cancel, and read off the formula."
+    }
+  ],
+  "sci.chemistry.chemistry-in-industry": [
+    {
+      "id": "refinery-tower",
+      "title": "The refinery tower",
+      "why": "Turn up the furnace and watch crude oil split into gas, petrol, kerosene and diesel at different heights."
+    }
+  ],
+  "sci.chemistry-detectives.finding-out-whats-inside": [
+    {
+      "id": "ink-up-the-strip",
+      "title": "Ink travels up the strip",
+      "why": "Watch black ink dots split into coloured bands on wet paper, and work out which pen wrote the note."
+    }
+  ],
+  "sci.changes.chemical-reactions": [
+    {
+      "id": "rust-uses-air",
+      "title": "Rust uses up the air",
+      "why": "Slide the days on and see rusting steel wool take the oxygen out of a glass of air while the water climbs."
+    }
+  ],
+  "sci.changes.reversible-and-irreversible": [
+    {
+      "id": "egg-threads",
+      "title": "A cooking egg",
+      "why": "Heat egg white and watch its folded threads open and tangle, then try to cool them back."
+    }
+  ],
+  "sci.forces.four-forces": [
+    {
+      "id": "nucleus-tug",
+      "title": "Inside the nucleus",
+      "why": "Move a proton away from a nucleus and compare the short-reach strong pull with the electric push."
+    }
+  ],
+  "sci.forces.measuring-forces": [
+    {
+      "id": "read-it-right",
+      "title": "Read it right",
+      "why": "Look at a forcemeter from above, below and eye level, and see the reading shift."
+    }
+  ],
+  "sci.forces.everyday-forces": [
+    {
+      "id": "force-diagrams",
+      "title": "Force diagram builder",
+      "why": "Find the forces on a book, a bucket, a kite and a falling cone by asking what touches and what pulls from afar."
+    }
+  ],
+  "sci.energy.e-mc2": [
+    {
+      "id": "jar-on-balance",
+      "title": "The closed jar and the balance",
+      "why": "See how tiny the mass carried away by a torch's light is, on a dial enlarged a trillion times."
+    }
+  ],
+  "sci.gravity.spacetime": [
+    {
+      "id": "sheet-and-marbles",
+      "title": "Stretched sheet and marbles",
+      "why": "Roll a marble past a heavy ball on a sheet, then see the three ways this famous model misleads."
+    }
+  ],
+  "sci.energy.energy-in-living-things": [
+    {
+      "id": "moong-in-dark",
+      "title": "Dark cupboard moong",
+      "why": "Grow one moong seed in the dark and one by a window, and watch the seed's food store run down."
+    }
+  ],
+  "sci.materials.magnetic-materials": [
+    {
+      "id": "plate-follows-magnet",
+      "title": "The plate that follows a magnet",
+      "why": "Spin magnets over aluminium, copper and plastic and see swirls of current drag the metal along."
+    }
+  ]
+}
