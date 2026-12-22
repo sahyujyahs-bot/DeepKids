@@ -120,7 +120,8 @@
       if(!isPrivate(path)){const [coll,...rest]=path.split("/");return sharedDoc(coll,rest.join("/"))}
       return {
         async get(){const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},
-        async set(obj){const {error}=await docs().upsert({path,owner:uid,data:obj,updated_at:new Date().toISOString()});if(error)throw err("db_error",error.message)},
+        async set(obj){const at=new Date().toISOString(),{error}=await docs().upsert({path,owner:uid,data:obj,updated_at:at});if(error)throw err("db_error",error.message);return at},
+        async stamp(){const {data,error}=await docs().select("updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return data?new Date(data.updated_at).toISOString():""},
         async update(obj){const cur=(await this.get()).data()||{};return this.set({...cur,...obj})},
         async delete(){const {error}=await docs().delete().eq("path",path);if(error)throw err("db_error",error.message)},
         onSnapshot(cb,onErr){let last=null,stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(last!==null&&v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
